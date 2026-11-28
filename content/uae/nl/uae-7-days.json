@@ -165,7 +165,7 @@
  "sources": [
   {
    "label": "Dubai Airports: van en naar de luchthaven",
-   "supports": "De Red Line van de Dubai Metro verbindt Terminal 1 en 3 van DXB; Red Line en Green Line; passen en nol-kaarten te koop bij loketten en automaten in Terminal 1 en 3; de S'hail-app van RTA om reizen te plannen"
+   "supports": "De Red Line van de Dubai Metro verbindt Terminal 1 en 3 van DXB; Red Line en Green Line; vervoerspassen en nol-kaarten te koop bij loketten en automaten in Terminal 1 en 3; de S'hail-app van RTA om reizen te plannen"
   },
   {
    "label": "RTA: Dubai Metro",
@@ -355,8 +355,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

@@ -113,7 +113,7 @@
   },
   {
    "q": "Czy mogę dodać Salalah lub Musandam do tygodnia w Omanie?",
-   "a": "Nie w tej pętli: oba miejsca wymagają lotu lub długiego przejazdu i oba leżą na obszarach, których niektóre rządy odradzają. Najpierw przeczytaj [zdrowie i bezpieczeństwo](oman/health-and-safety-oman); [dziesięciodniowa trasa](oman/oman-10-days) daje zamiast tego więcej czasu na północ."
+   "a": "Nie w tej pętli: oba miejsca wymagają lotu lub długiego przejazdu i oba leżą na obszarach, które niektóre rządy odradzają. Najpierw przeczytaj [zdrowie i bezpieczeństwo](oman/health-and-safety-oman); [dziesięciodniowa trasa](oman/oman-10-days) daje zamiast tego więcej czasu na północ."
   },
   {
    "q": "Czy potrzebuję wizy do Omanu?",
@@ -413,8 +413,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

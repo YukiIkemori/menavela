@@ -5,7 +5,7 @@
  "name": "Hälsa och säkerhet i Turkiet",
  "province": "Turkiet",
  "title": "Är Turkiet säkert? Gränsråd, jordbävningar, bedrägerier, sjukhus och lagar",
- "description": "Var Storbritanniens, Tysklands och Kanadas regeringar drar gränserna i Turkiet, plus 112, jordbävningar, kranvatten, havet, bedrägerier i Istanbul, lagarna och sjukhusen.",
+ "description": "Storbritanniens, Tysklands och Kanadas reseråd för olika delar av Turkiet, plus 112, jordbävningar, kranvatten, havet, bedrägerier i Istanbul, lagarna och sjukhusen.",
  "searchIntent": "är Turkiet säkert att resa till, reseråd Turkiet syriska gränsen, reseråd Turkiet Kanada Tyskland, nödnummer Turkiet 112, jordbävningar Turkiet Istanbul AFAD, kan man dricka kranvatten i Turkiet, barbedrägeri Istanbul Beyoğlu, taxibedrägeri Istanbul, metanol Turkiet alkohol, export av antikviteter Turkiet fängelse, lag mot att förolämpa Atatürk, drönarregler Turkiet registrering, reseförsäkring Turkiet EU-kort, sjukhus i Turkiet för turister, rabies gatuhundar Turkiet, ripströmmar Turkiet stränder",
  "intro": "De flesta resor till Turkiet går snett på helt vardagliga sätt: en barnota i Beyoğlu som är många gånger vad drinkarna var värda, en telefon som försvinner på en full spårvagn, en orolig mage av kranvatten, en ripström utanför en semesterstrand, ett vackert gammalt mynt i resväskan på flygplatsen. De områden som regeringar varnar för ligger längst i sydost, längs gränserna mot Syrien och Irak, långt från Istanbul, Kappadokien och kusterna. Den här guiden går igenom de gränserna och sedan 112, jordbävningar, vatten och värme, havet, bedrägerier, lagarna, försäkring och sjukhus.",
  "answer": "Storbritannien avråder från alla resor inom 10 km från den syriska gränsen, och Tyskland från icke nödvändiga resor till gränsområdena mot Syrien och Irak. Kanada avråder från alla resor inom 10 km från gränserna mot Syrien och Irak. Istanbul, Kappadokien, Egeiska kusten och Turkosa kusten ligger långt från de här områdena. Ring **112** för polis, ambulans eller brandkår. Köp en försäkring som täcker medicinsk hemtransport: GHIC- och EHIC-korten (det europeiska sjukförsäkringskortet) gäller inte i Turkiet, och privata sjukhus vill oftast ha en deposition före behandlingen. Drick vatten på flaska. I Istanbul tar du en taxi med taxameter eller via app: enligt stadens taxa som gäller sedan 20 juli 2026 startar taxametern på TRY 71,94 och lägger till TRY 47,92 per kilometer.",
@@ -23,7 +23,7 @@
  ],
  "sections": [
   {
-   "title": "Var regeringarna drar gränserna",
+   "title": "Vad regeringarnas reseråd säger",
    "paragraphs": [
     "Storbritanniens, Tysklands och Kanadas regeringar avråder bara från resor till delar av landets yttersta sydost, inte till Turkiet som helhet. Storbritannien avråder från alla resor inom 10 km från den syriska gränsen, och Tyskland från icke nödvändiga resor till gränsområdena mot Syrien och Irak. Längs gränsen mot Syrien nämner Tyskland de turkiska provinserna Şanlıurfa och Mardin. Kanada avråder från alla resor inom 10 km från gränserna mot Syrien och Irak, och från icke nödvändiga resor till provinserna Hakkari och Şırnak.",
     "För resten av landet uppmanar Kanada till ”en hög grad av försiktighet” på grund av terrorism och risken för stora demonstrationer. Inget av ställena i våra Turkietguider ligger i områdena ovan. Provinsen Hatay gränsar till Syrien och drabbades av jordbävningarna i februari 2023. Storbritannien varnar för att vägar i Hatay som leder mot gränsen kan stängas med kort varsel.",
@@ -265,8 +265,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

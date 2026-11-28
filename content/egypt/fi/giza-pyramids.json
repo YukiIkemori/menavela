@@ -45,7 +45,7 @@
     "Ulkomaiset aikuiset maksavat Gizan tasangosta **EGP 700** ja opiskelijat EGP 350; egyptiläiset maksavat EGP 60 ja EGP 30. Tasanko on avoinna joka päivä klo 08.00–16.00. Alle kuusivuotiaat lapset pääsevät tasangolle ilmaiseksi. Opiskelijoilla on oltava voimassa oleva opiskelijakortti, ja heidän on oltava enintään 24-vuotiaita. Puhelimella kuvaamiseen ei tarvita lupaa.",
     "| Lippu (ulkomaiset kävijät) | Aikuinen | Opiskelija |\n| --- | ---: | ---: |\n| Gizan tasanko | EGP 700 | EGP 350 |\n| Suuri pyramidi, sisätilat | EGP 1 000 | EGP 500 |\n| Khafren pyramidi, sisätilat | EGP 280 | EGP 140 |\n| Menkauren pyramidi, sisätilat | EGP 280 | EGP 140 |\n| Meresankh III:n hauta | EGP 200 | EGP 100 |",
     "Jokaiseen sisätilalippuun tarvitaan lisäksi tasangon lippu. Suuren pyramidin käytävät ovat suljettuina klo 12.00–13.00, ja työläisten hautausmaan lippua (EGP 400) myydään vain, jos lippuja ostetaan vähintään viisi.",
-    "Osta liput verkosta ministeriön viralliselta lippusivustolta egymonuments.com, Experience Egypt -sovelluksesta tai paikan päältä lipputiskeiltä ja itsepalveluautomaateista; Visa ja Mastercard käyvät kaikissa myyntikanavissa. Liput ovat voimassa yhtenä päivänä, eikä niitä hyvitetä tai korvata, jos ne katoavat.",
+    "Osta liput verkosta ministeriön viralliselta lippusivustolta egymonuments.com, Experience Egypt -sovelluksesta tai paikan päältä lipputiskeiltä ja itsepalveluautomaateista; Visa ja Mastercard käyvät kaikissa myyntikanavissa. Liput ovat voimassa vain valitsemanasi päivänä, eikä niitä hyvitetä tai korvata, jos ne katoavat.",
     "Vuodesta 2025 lähtien kävijät ovat tulleet sisään pyramidien eteläpuolella olevan **Kairo–Fayoum-tien vierailijakeskuksen** kautta vanhan Mena House -hotellin vieressä olleen portin sijaan. Yksityisautot ja turistibussit eivät enää aja tasangon poikki: pysäkkien välillä kulkevat sähköbussit, ja hevos- ja kameliratsastusta säännellään. Kysy vierailijakeskuksessa, sisältyykö bussi lippuusi. Jos lähdet hevos- tai kameliratsastukselle, sovi koko hinta, valuutta ja reitti ennen lähtöä ja maksa vasta lopuksi."
    ]
   },
@@ -318,8 +318,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

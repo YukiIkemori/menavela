@@ -5,7 +5,7 @@
  "name": "Bedste tid at besøge Egypten",
  "province": "Egypten",
  "title": "Bedste tid til Egypten: Nilens varme, ramadan og Det Røde Hav måned for måned",
- "description": "Hvornår du skal rejse til Egypten: kølige måneder i Luxor og Aswan, 41 °C om sommeren i syd, vinterregn i Alexandria, ramadan 2027 og havet måned for måned.",
+ "description": "Hvornår du skal rejse til Egypten: kølige måneder i Luxor og Aswan, 41 °C om sommeren i syd, vinterregn i Alexandria, ramadan 2027 og Det Røde Hav måned for måned.",
  "searchIntent": "Bedste måneder at besøge Egypten: kølig sæson i Luxor og Aswan, sommervarme, regn i Alexandria, ramadan 2027, solfestivalen i Abu Simbel og vandtemperaturer i Det Røde Hav",
  "intro": "Spørgsmålet om vejret i Egypten handler mest om varme. Der falder næsten ingen regn syd for Kairo, så du vælger mellem de kølige, travle måneder ved templerne i Luxor og Aswan og den lange, varme sommer, når Det Røde Hav er varmest. Nedenfor får hver måned en vurdering for en første rejse langs Nilen, med det, som ramadanen og de to eid-fester ændrer, og havtemperaturerne til en uge med strand eller dykning.",
  "answer": "Til en første rejse bør du tage af sted mellem oktober og april. Seks nætter dækker Kairo eller Giza, Luxor og Aswan med to nætter hvert sted; ni nætter lægger et Nilkrydstogt eller Abu Simbel og Alexandria eller Det Røde Hav til. Fra juni til august når Luxor og Aswan i gennemsnit 41 °C om eftermiddagen, så begynd hver dag ved åbningen kl. 06:00. Kongernes Dal koster EGP 750 for en udenlandsk voksen. Abu Simbel koster EGP 750, eller EGP 1.200 på solfestivalens dage den 22. februar og den 22. oktober. Book først nattoget eller flyet til Luxor eller Aswan, derefter krydstogtet og værelserne i Luxor og Aswan; til den 22. februar også et værelse i Abu Simbel. Ramadanen 2027 ventes at begynde omkring den 7. februar, og eid al-fitr ventes omkring den 9. marts.",
@@ -234,8 +234,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

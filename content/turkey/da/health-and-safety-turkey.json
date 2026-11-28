@@ -5,7 +5,7 @@
  "name": "Sundhed og sikkerhed i Tyrkiet",
  "province": "Tyrkiet",
  "title": "Er Tyrkiet sikkert? Grænseråd, jordskælv, svindel, hospitaler og lovene",
- "description": "Hvor den britiske, tyske og canadiske regering trækker grænserne i Tyrkiet, plus 112, jordskælv, vand fra hanen, havet, svindel i Istanbul, lovene og hospitaler.",
+ "description": "Hvor den britiske, tyske og canadiske regering fraråder rejser i Tyrkiet, plus 112, jordskælv, vand fra hanen, havet, svindel i Istanbul, lovene og hospitaler.",
  "searchIntent": "er Tyrkiet sikkert at rejse til, rejsevejledning Tyrkiet grænsen til Syrien, rejsevejledning Tyrkiet Canada Tyskland, alarmnummer Tyrkiet 112, jordskælv Tyrkiet Istanbul AFAD, kan man drikke vand fra hanen i Tyrkiet, barsvindel Istanbul Beyoğlu, taxasvindel Istanbul, metanol Tyrkiet alkohol, udførsel af antikviteter Tyrkiet fængsel, lov om fornærmelse af Atatürk, droneregler Tyrkiet registrering, rejseforsikring Tyrkiet GHIC, hospitaler i Tyrkiet for turister, rabies gadehunde Tyrkiet, returstrøm strande Tyrkiet",
  "intro": "De fleste rejser til Tyrkiet går galt på helt almindelige måder: en barregning i Beyoğlu på mange gange, hvad drinksene var værd, en telefon, der bliver taget i en overfyldt sporvogn, en dårlig mave efter vand fra hanen, en returstrøm ud for en feriestrand, en køn gammel mønt i kufferten i lufthavnen. De områder, regeringerne advarer imod, ligger i det fjerne sydøst langs grænserne til Syrien og Irak, langt fra Istanbul, Kappadokien og kysterne. Denne guide gennemgår de grænser og derefter 112, jordskælv, vand og hede, havet, svindel, lovene, forsikring og hospitaler.",
  "answer": "Storbritannien fraråder alle rejser inden for 10 km af den syriske grænse, og Tyskland fraråder ikke-nødvendige rejser til grænseområderne mod Syrien og Irak. Canada fraråder alle rejser inden for 10 km af den syriske og den irakiske grænse. Istanbul, Kappadokien, ægæerkysten og Turkiskysten ligger langt fra disse områder. Ring **112** for politi, ambulance eller brandvæsen. Køb en forsikring med sygetransport hjem: GHIC- og EHIC-kortene gælder ikke i Tyrkiet, og private hospitaler vil som regel have et depositum før behandling. Drik vand på flaske. I Istanbul skal du tage en taxa med taksameter eller en app-taxa: Efter byrådets takst, der har gældt siden 20. juli 2026, starter taksameteret på TRY 71,94 og lægger TRY 47,92 til pr. kilometer.",
@@ -23,7 +23,7 @@
  ],
  "sections": [
   {
-   "title": "Hvor regeringerne trækker grænserne",
+   "title": "Hvilke områder regeringerne fraråder",
    "paragraphs": [
     "Den britiske, tyske og canadiske regering fraråder kun rejser til dele af det fjerne sydøst, ikke til Tyrkiet som helhed. Storbritannien fraråder alle rejser inden for 10 km af den syriske grænse, og Tyskland fraråder ikke-nødvendige rejser til grænseområderne mod Syrien og Irak. Langs grænsen til Syrien nævner Tyskland provinserne Şanlıurfa og Mardin. Canada fraråder alle rejser inden for 10 km af grænserne til Syrien og Irak og ikke-nødvendige rejser til provinserne Hakkari og Şırnak.",
     "For resten af landet beder Canada om \"en høj grad af forsigtighed\" på grund af terrorisme og risikoen for store demonstrationer. Ingen af stederne i vores Tyrkiet-guider ligger i områderne ovenfor. Provinsen Hatay grænser op til Syrien og blev ramt af jordskælvene i februar 2023. Storbritannien advarer om, at veje i Hatay, der fører mod grænsen, kan blive lukket med kort varsel.",
@@ -265,8 +265,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

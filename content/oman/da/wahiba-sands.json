@@ -3,7 +3,7 @@
  "source": "wahiba-sands",
  "sourceModifiedAt": "2026-11-28",
  "name": "Wahiba Sands",
- "province": "Ash Sharqiyah Nord",
+ "province": "North Al Sharqiyah",
  "title": "Wahiba Sands: en nat i en ørkenlejr med Wadi Bani Khalid",
  "description": "En nat i Wahiba (Sharqiyah) Sands: valg af lejr, adgang til sandet fra Al Wasil, Wadi Bani Khalid på vejen, og hvordan du planlægger natten.",
  "searchIntent": "Planlæg en nat i Wahiba (Sharqiyah) Sands: hvilken ørkenlejr, adgang til sandet fra Al Wasil og Bidiyah, Wadi Bani Khalid på vejen, køreturen fra Nizwa og videre til Sur",
@@ -243,8 +243,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

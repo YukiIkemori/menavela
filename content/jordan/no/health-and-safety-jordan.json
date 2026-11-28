@@ -5,7 +5,7 @@
  "name": "Helse og sikkerhet i Jordan",
  "province": "Jordan",
  "title": "Er Jordan trygt? Reiseråd, sykehus, vaksiner, veier og lover",
- "description": "Hvor britiske, tyske, franske og kanadiske reiseråd trekker grensene i Jordan, numrene du bør lagre, sykehus og forsikring, vaksiner, flomfare, veier og lover.",
+ "description": "Hvilke områder britiske, tyske, franske og kanadiske reiseråd fraråder i Jordan, numrene du bør lagre, sykehus og forsikring, vaksiner, flomfare, veier og lover.",
  "searchIntent": "er Jordan trygt å reise til, reiseråd Jordan 2026, reisevarsel Jordan Tyskland Frankrike Storbritannia Canada, områder å unngå i Jordan, reiseråd Aqaba, reiseråd Azraq Mafraq, nødnummer Jordan 911, sykehus i Amman for turister, reiseforsikring Jordan evakuering, vaksiner til Jordan, rabies Jordan, springvann Jordan, flomfare Petra Wadi Mujib, kjøre i mørket i Jordan, Uber Careem Jordan, lover i Jordan alkohol narkotika droner fotografering, hiv-test Jordan, metanol alkohol Jordan",
  "intro": "Jordan har lenge vært et av de roligere landene i Midtøsten, og de fleste reiser går fortsatt galt på helt vanlige måter: en mageinfeksjon fra springvann, en leiebil på en ubelyst ørkenvei etter mørkets frembrudd, en kløfttur dagen etter kraftig regn, en veske som er blitt liggende i en parkert bil ved Dødehavet. Siden den regionale konflikten som begynte tidlig i 2026, har myndighetene imidlertid trukket nye linjer på kartet, og de er uenige om hvor langt disse linjene rekker. Denne guiden viser hva hvert land sier, og går deretter gjennom forsikring og sykehus, numrene du bør lagre, vaksiner, varme og flomfare, veiene og lovene.",
  "answer": "Les rådene fra ditt eget lands myndigheter før du bestiller, for linjene er forskjellige. Tyskland fraråder reiser som ikke er nødvendige, til hele Jordan. Storbritannia, Frankrike og Canada fraråder bare reiser til navngitte områder, som tabellen nedenfor viser, og en reise mot myndighetenes råd kan gjøre forsikringen din ugyldig. Kjøp en forsikring som dekker medisinsk behandling og evakuering for hele ruten: moderne helsetjenester finnes først og fremst i Amman, og behandling må ofte betales kontant på forhånd. Lagre 911 for politi, ambulanse og brannvesen. Hepatitt A og stivkrampe anbefales for de fleste reisende, og springvannet er ikke drikkevann. Ikke kjør mellom byer etter mørkets frembrudd, hold deg unna wadiene etter regn, og regn med trafikkbøter på stedet på mellom JOD 15 og 150. Et opphold på mer enn 30 dager krever en hiv-test, med en helseattest som koster JOD 20, ifølge britiske myndigheter.",
@@ -23,7 +23,7 @@
  ],
  "sections": [
   {
-   "title": "Hvor myndighetene trekker grensene, og hvor uenige de er",
+   "title": "Hvilke områder myndighetene fraråder, og hvor uenige de er",
    "paragraphs": [
     "Myndighetene i ulike land vurderer den samme regionale konflikten svært forskjellig når det gjelder Jordan, så den første avgjørelsen er hvilke råd forsikringen din følger. Siden konflikten i regionen begynte tidlig i 2026, har Iran skutt raketter og droner over hele Midtøsten, og jordansk territorium er blitt overfløyet og til tider angrepet. For reisende er de største risikoene nedfall av vrakrester etter avskjæringer samt kansellerte fly og stengte luftrom på kort varsel. De fire landene som sammenlignes her, trekker disse linjene:",
     "| Land | Generelt nivå | Områder som frarådes | Sist oppdatert |\n| --- | --- | --- | --- |\n| Tyskland (Auswärtiges Amt) | Fraråder reiser som ikke er nødvendige, til resten av landet | Fraråder sterkt det umiddelbare grenseområdet mot Syria, nordøst og grenseregionen mot Irak | Uendret siden 29. oktober 2026 |\n| Frankrike (France Diplomatie) | Skjerpet årvåkenhet | Fraråder formelt grensene mot Syria og Irak; fraråder sterkt områdene Azraq og Mafraq; fraråder, med mindre det er tvingende grunner, byen Ma'an, beltet langs den røde sonen, grensesonen mot de palestinske områdene, nordøst og byen Aqaba med omegn | Sikkerhetssiden 30. oktober 2026 |\n| Storbritannia (FCDO) | Ingen fraråding | Alle reiser innenfor 3 km fra grensen mot Syria | 18. november 2026 |\n| Canada | Utvis stor forsiktighet | Alle reiser innenfor 5 km fra grensene mot Irak og Syria og øst for Ruwaished; reiser som ikke er nødvendige, til guvernementet Zarqa og til guvernementet Mafraq vest for og inkludert Ruwaished | 28. oktober 2026 |",
@@ -217,8 +217,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)"
+  "translator": "Claude (Opus)",
+  "reviewedAt": "2026-11-28"
  }
 }

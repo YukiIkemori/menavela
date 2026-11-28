@@ -122,3 +122,37 @@ Open: German "Flughafen Kairo" vs "Internationaler Flughafen Kairo" and "Cheops-
 variants in some guides; Romanian "trenul de dormit" understandable but not idiomatic; the "2.45 minutes" metro
 headway in transport-egypt sources is probably 2 min 45 s in the English (check before review).
 Next: `menavela-review-translation` by an agent that did not precheck, then `menavela-publish` only when Yuki asks.
+
+
+## Translation review (Claude, 2026-11-28)
+
+- Stage: **translation-reviewed** (skill `menavela-review-translation`, step 0b). Reviewer: a separate Claude thread that
+  neither translated nor prechecked. All overlays marked `reviewed`; the country stays **hidden**, site noindex.
+- Mechanical: `translation_check.py egypt` 0 errors in every language (before and after the fixes); generate + validate pass
+  (1981 pages, 0 indexable); unit tests 320 OK.
+- Residual sample: 150 long strings per language with new seeds (31128601-31128614, de..ro in site order), by fresh
+  workers. Acceptance: at most 5 real errors and at most 1 booking-critical. Every error found was fixed and grepped.
+- Cross-language sweeps (all six countries, every language, by fresh workers) of the sentences misread somewhere in the
+  samples: governments' / advisories' "lines" and "draw the line(s)" rendered as national borders (the most common
+  error, in nearly every language); "return" fares read as the way back (da, pl, de, fi); a named pass written as the
+  word for passport (de da no sv nl fi cs); "plan visits around the prayer times" turned into "outside/avoid" (Turkey,
+  most languages); "per seat"; "for two sharing" per-person costs read as a total for two (oman-trip-cost, several
+  languages); "book X first around [holiday]" read as "not until"; Giza "tickets are for one date".
+- Strings changed in this review (sample fixes + sweeps + full re-reviews), per language: see the last column.
+
+| Lang | Sample seed | Errors / booking-critical | Result | Strings changed |
+|---|---|---|---|---|
+| de | 31128601 | 0 / 0 | PASS | 10 |
+| fr | 31128602 | 1 / 0 | PASS | 10 |
+| it | 31128603 | 0 / 0 | PASS | 4 |
+| es | 31128604 | 0 / 0 | PASS | 9 |
+| sv | 31128605 | 3 / 0 | PASS | 11 |
+| nl | 31128606 | 1 / 0 | PASS | 14 |
+| da | 31128607 | 1 / 0 | PASS | 16 |
+| no | 31128608 | 2 / 0 | PASS | 14 |
+| fi | 31128609 | 2 / 0 | PASS | 20 |
+| pl | 31128610 | 2 / 0 | PASS | 15 |
+| pt | 31128611 | 2 / 0 | PASS | 11 |
+| cs | 31128612 | 2 / 0 | PASS | 14 |
+| hu | 31128613 | 0 / 0 | PASS | 9 |
+| ro | 31128614 | 1 / 1 | PASS | 12 |

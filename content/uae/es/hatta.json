@@ -8,7 +8,7 @@
  "description": "Hatta en un día o una noche desde Dubái: el autobús H02, kayaks en el lago de la presa, el pueblo tradicional, Wadi Hub, alojamientos de montaña y el coste del día.",
  "searchIntent": "Planificar una excursión de un día o una noche en Hatta desde Dubái con el autobús Hatta Express, kayak en la presa de Hatta, el Hatta Heritage Village, Hatta Wadi Hub, senderismo y costes",
  "intro": "Hatta es el pueblo de montaña de Dubái, un enclave en los montes Hajar cerca de la frontera con Omán, a unos 90 minutos de la ciudad. Picos pardos y desnudos rodean un lago verde formado por una presa, donde puedes remar en kayak entre los acantilados, y bajo la presa un pueblo de adobe restaurado, con un fuerte y dos torres en lo alto de las colinas, muestra cómo se vivía aquí antes de los años del petróleo. Da para un día completo desde [Dubái](uae/dubai) en autobús o en coche; una noche en un alojamiento de montaña añade la luz del atardecer, una mañana tranquila y los senderos.",
- "answer": "Haz de Hatta una excursión de un día desde Dubái entre octubre y principios de mayo: el autobús Hatta Express de la RTA (H02) sale de la estación de autobuses de Dubai Mall por AED 25 por trayecto, y un kayak doble en la presa cuesta AED 150. El pueblo tradicional es gratuito. Con todo incluido, el día sale por unos AED 410 para dos. Añade una noche solo si quieres hacer senderismo; los alojamientos de Hatta Wadi Hub son la primera opción para reservar.",
+ "answer": "Haz de Hatta una excursión de un día desde Dubái entre octubre y principios de mayo: el autobús Hatta Express de la RTA (H02) sale de la estación de autobuses de Dubai Mall por AED 25 por trayecto, y un kayak doble en la presa cuesta AED 150. El pueblo tradicional es gratuito. Con todo incluido, el día sale por unos AED 410 para dos. Añade una noche solo si quieres hacer senderismo; lo primero que conviene reservar son los alojamientos de Hatta Wadi Hub.",
  "duration": "1 día desde Dubái, o 1 noche (2 días)",
  "base": "Tu hotel de Dubái, o una noche en un alojamiento junto a Hatta Wadi Hub",
  "season": "Hatta es una excursión para la estación fresca: Hatta Wadi Hub abre del 1 de octubre al 5 de mayo, y los complejos de glamping abren su temporada a finales de septiembre y cierran algunas de sus unidades en verano. Las montañas son más frescas que la costa, pero el sol de verano sobre la roca desnuda sigue siendo implacable.",
@@ -245,8 +245,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

@@ -133,3 +133,37 @@
   Canadian advice title). The fi kas "hammasahven (mercan)" is kept (Sparidae); a sample worker's "meriahven"
   (redfish) was reverted.
 - Scratch (not committed): `.work/translations/turkey/`, `.work/qa/turkey/` (fix lists, samples, QUEUE.txt).
+
+
+## Translation review (Claude, 2026-11-28)
+
+- Stage: **translation-reviewed** (skill `menavela-review-translation`, step 0b). Reviewer: a separate Claude thread that
+  neither translated nor prechecked. All overlays marked `reviewed`; the country stays **hidden**, site noindex.
+- Mechanical: `translation_check.py turkey` 0 errors in every language (before and after the fixes); generate + validate pass
+  (1981 pages, 0 indexable); unit tests 320 OK.
+- Residual sample: 150 long strings per language with new seeds (31128501-31128514, de..ro in site order), by fresh
+  workers. Acceptance: at most 5 real errors and at most 1 booking-critical. Every error found was fixed and grepped.
+- Cross-language sweeps (all six countries, every language, by fresh workers) of the sentences misread somewhere in the
+  samples: governments' / advisories' "lines" and "draw the line(s)" rendered as national borders (the most common
+  error, in nearly every language); "return" fares read as the way back (da, pl, de, fi); a named pass written as the
+  word for passport (de da no sv nl fi cs); "plan visits around the prayer times" turned into "outside/avoid" (Turkey,
+  most languages); "per seat"; "for two sharing" per-person costs read as a total for two (oman-trip-cost, several
+  languages); "book X first around [holiday]" read as "not until"; Giza "tickets are for one date".
+- Strings changed in this review (sample fixes + sweeps + full re-reviews), per language: see the last column.
+
+| Lang | Sample seed | Errors / booking-critical | Result | Strings changed |
+|---|---|---|---|---|
+| de | 31128501 | 1 / 1 | PASS | 17 |
+| fr | 31128502 | 0 / 0 | PASS | 4 |
+| it | 31128503 | 0 / 0 | PASS | 3 |
+| es | 31128504 | 0 / 0 | PASS | 3 |
+| sv | 31128505 | 0 / 0 | PASS | 11 |
+| nl | 31128506 | 0 / 0 | PASS | 3 |
+| da | 31128507 | 1 / 0 | PASS | 16 |
+| no | 31128508 | 2 / 0 | PASS | 19 |
+| fi | 31128509 | 0 / 0 | PASS | 10 |
+| pl | 31128510 | 0 / 0 | PASS | 5 |
+| pt | 31128511 | 1 / 0 | PASS | 4 |
+| cs | 31128512 | 1 / 0 | PASS | 3 |
+| hu | 31128513 | 0 / 0 | PASS | 5 |
+| ro | 31128514 | 0 / 0 | PASS | 4 |

@@ -8,7 +8,7 @@
  "description": "Emiratens helgdagar och stora evenemang 2027 månad för månad: ramadan, de två eid, Dubai Shopping Festival, Liwa, Al Dhafra, Art Dubai och Abu Dhabi Grand Prix.",
  "searchIntent": "Planera en resa till Förenade Arabemiraten 2027 kring festivaler och helgdagar: datum för ramadan 2027, eid al-fitr och eid al-adha, nationaldagen (Eid Al Etihad), Dubai Shopping Festival, Liwa Festival, Al Dhafra Festival, Sharjah Light Festival, Sharjah Biennial, Art Dubai, Dubai World Cup och Abu Dhabi Grand Prix.",
  "intro": "Evenemangsåret i Förenade Arabemiraten följer de svala månaderna. Från oktober till april fyller Dubai Shopping Festival, Global Village, Sharjah Biennial, kameltävlingarna i Al Dhafra och dynracen i Liwa kalendern, och året avslutas med Eid Al Etihad, nationaldagen, och Formel 1-finalen i Abu Dhabi. Ramadan och de två eid följer månen och flyttas ungefär elva dagar tidigare varje år; 2027 infaller ramadan i februari och mars. Den här kalendern berättar vad varje evenemang är, var det hålls och vad det ändrar för din resa.",
- "answer": "Boka rummet först för de stora fasta datumen. I vinter **körs Abu Dhabi Grand Prix den 4–6 december 2026** på Yas Marina, Eid Al Etihad är allmän helgdag den 2 och 3 december, och **Dubai Shopping Festival** pågår över nyår, från den 4 december 2026 till den 17 januari 2027. För ökenfestivalerna bör du ge Liwa en natt nära Moreeb Dune (11 december 2026 till 2 januari 2027). År 2027 väntas ramadan börja den **7 februari 2027** eller kring det datumet, med eid al-fitr omkring den 9 mars och eid al-adha omkring den 16 maj, och Grand Prix återkommer den 10–12 december 2027. Inträdet till Sheikh Zayed Festival i Al Wathba kostar AED 10, allmänt inträde till festivalområdet i Liwa är gratis, och biljetter till Global Village kostar från AED 25 måndag till torsdag.",
+ "answer": "Inför de stora fasta datumen bokar du rummet först. I vinter **körs Abu Dhabi Grand Prix den 4–6 december 2026** på Yas Marina, Eid Al Etihad är allmän helgdag den 2 och 3 december, och **Dubai Shopping Festival** pågår över nyår, från den 4 december 2026 till den 17 januari 2027. För ökenfestivalerna bör du ge Liwa en natt nära Moreeb Dune (11 december 2026 till 2 januari 2027). År 2027 väntas ramadan börja den **7 februari 2027** eller kring det datumet, med eid al-fitr omkring den 9 mars och eid al-adha omkring den 16 maj, och Grand Prix återkommer den 10–12 december 2027. Inträdet till Sheikh Zayed Festival i Al Wathba kostar AED 10, allmänt inträde till festivalområdet i Liwa är gratis, och biljetter till Global Village kostar från AED 25 måndag till torsdag.",
  "duration": "En racehelg i Formel 1 pågår från fredag till söndag, och en ökenfestival kräver minst en övernattning.",
  "base": "Dubai för Shopping Festival, Art Dubai och Dubai World Cup, Abu Dhabi (Yas Island) för Grand Prix, Sharjah för biennalen och en natt i Liwa för ökenfestivalerna.",
  "season": "De flesta festivaler infaller mellan oktober och april; ramadan infaller i februari och mars 2027.",
@@ -280,8 +280,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

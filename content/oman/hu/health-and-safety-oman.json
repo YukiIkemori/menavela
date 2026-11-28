@@ -5,9 +5,9 @@
  "name": "Egészség és biztonság Ománban",
  "province": "Omán",
  "title": "Biztonságos-e Omán? Utazási tanácsok, vádik, utak, egészség és törvények",
- "description": "Hol húznak határt a kormányok Ománban, mit jelent a regionális feszültség a járatokra, hirtelen vádi-áradások, tevék, éjszakai utak, biztosítás, oltások, 9999, törvények.",
+ "description": "Utazási figyelmeztetések Ománban, mit jelent a regionális feszültség a járatokra, hirtelen vádi-áradások, tevék, éjszakai utak, biztosítás, oltások, 9999, törvények.",
  "searchIntent": "biztonságos-e Omán 2026, Omán utazási tanácsok Egyesült Királyság Franciaország Németország Kanada, Salalah Musandam Duqm utazási figyelmeztetés, jemeni határ, regionális feszültség járatok Omán, segélyhívó szám Omán 9999, kórházak Muscatban turistáknak, utasbiztosítás Omán, oltások Ománhoz, malária dengue MERS Omán, vádi hirtelen áradás, vezetés Ománban tevék éjszaka, ittas vezetés zéró tolerancia, alkoholtörvények Omán, nem házas párok szálloda Omán, ramadáni szabályok, drón e-cigaretta VPN Omán",
- "intro": "A mindennapokban Omán nyugodt, a bűnözés nagyon alacsony. A látogatók számára a fő kockázatot az utak, az eső utáni vádik és a déli hőség jelentik. 2026-ban a nagyobb kérdés a térség: az év elején kezdődött konfliktus légtereket zárt le és célpontokat ért az Öböl körül, a kormányok pedig ma eltérő határokat húznak Omán térképén. Ez az útmutató először ezeket a határokat mutatja be, utána a segélyhívó számot, a biztosítást és a kórházakat, az oltásokat, az időjárást, az utakat és a sivatagot, végül azokat a törvényeket, amelyekbe a látogatók bele szoktak futni.",
+ "intro": "A mindennapokban Omán nyugodt, a bűnözés nagyon alacsony. A látogatók számára a fő kockázatot az utak, az eső utáni vádik és a déli hőség jelentik. 2026-ban a nagyobb kérdés a térség: az év elején kezdődött konfliktus légtereket zárt le és célpontokat ért az Öböl körül, a kormányok pedig ma Omán térképén eltérő területekre adnak ki figyelmeztetést. Ez az útmutató először ezeket a figyelmeztetéseket mutatja be, utána a segélyhívó számot, a biztosítást és a kórházakat, az oltásokat, az időjárást, az utakat és a sivatagot, végül azokat a törvényeket, amelyekbe a látogatók bele szoktak futni.",
  "answer": "A kormányok álláspontja eltér, ezért foglalás előtt olvassa el a saját kormánya tanácsait. Kanada egész Ománba nem javasolja a nem feltétlenül szükséges utazást. Franciaország Salalah térségébe, Duqmba, Musandamba és a jemeni határhoz nem javasolja az utazást, kivéve, ha arra halaszthatatlan ok van. Németország nem javasolja az utazást Musandamba és a jemeni határ közvetlen környékére. Az Egyesült Királyság nem nevez meg kerülendő területet, de figyelmeztet, hogy a regionális feszültségek rövid időn belül a légtér lezárásához vezethetnek. Az útmutatók útvonalai északon maradnak, Muscat, Nizwa, a hegyek, a Wahiba-sivatag és Sur között. Mentse el a 9999-et, a Királyi Ománi Rendőrség segélyhívó számát mentőhöz, tűzoltósághoz és rendőrséghez. Kössön olyan biztosítást, amely fedezi az orvosi kezelést és a hazaszállítást: a magánklinikák általában előleget kérnek, egy ki nem fizetett számla pedig megakadályozhatja a kiutazását. Muscaton kívül úgy tervezze az autózást, hogy sötétedés előtt véget érjen. Ne menjen a vádikba, ha heves esőt jeleznek előre, és utána még legalább egy napig se. Az úton a szervezetében lévő bármilyen mennyiségű alkohol pénzbírságot és börtönt vonhat maga után, a közlekedési bírságok pedig OMR 3000-ig terjednek.",
  "duration": "Körülbelül 8 héttel a repülés előtt kezdje: utazási klinika, hazaszállítást is fedező biztosítás és a kormánya tanácsai",
  "base": "Nincs szükség szálláshelyre; a tanácsok Muscatra, a Hadzsar-hegységre, a Wahiba-sivatagra, a keleti partra és a köztük futó utakra vonatkoznak",
@@ -23,7 +23,7 @@
  ],
  "sections": [
   {
-   "title": "Hol húzzák meg a határokat a kormányok",
+   "title": "Mely területekre figyelmeztetnek a kormányok",
    "paragraphs": [
     "A kormányok álláspontja eltér, és ezek a különbségek döntik el, hová mehet biztosítási fedezettel. Kanada a térség instabil biztonsági helyzete miatt nem javasolja a nem feltétlenül szükséges utazást Omán egészébe; beszámol arról, hogy rakéta- és dróntámadások értek célpontokat Ománban, és ezek megzavarhatják a légi közlekedést, az utazóknak pedig azt tanácsolja, hogy ne közelítsék meg a jemeni határt.",
     "Franciaország nem javasolja az utazást Salalah, Duqm és Musandam térségébe, valamint a jemeni határövezetbe, kivéve, ha arra halaszthatatlan ok van, az ország többi részét pedig fokozott éberséget igénylő területnek tekinti. Aki Dhofarban a parti sávon túlra utazik, legyen különösen óvatos, és hagyja meg valakinél a pontos útvonalát és menetrendjét.",
@@ -204,8 +204,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

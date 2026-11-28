@@ -5,7 +5,7 @@
  "name": "Dinheiro no Egito",
  "province": "Egito",
  "title": "Numerário ou cartão no Egito? Libras, dólares, multibancos, bilhetes e baksheesh",
- "description": "Pagar no Egito: a libra e a taxa, que numerário levar, cartão nos grandes sítios, multibancos, comboios pagos em dólares, baksheesh e limites de numerário.",
+ "description": "Pagar no Egito: a libra e a taxa, que numerário levar, cartão nos grandes sítios, multibancos, comboios pagos em dólares, baksheesh e limites de numerário na fronteira.",
  "searchIntent": "posso pagar com cartão no Egito, taxa de câmbio da libra egípcia, numerário ou cartão Egito, bilhetes só com cartão pirâmides, os sítios egípcios aceitam numerário, multibancos no Egito com cartão estrangeiro, que moeda levar para o Egito, dólares americanos no Egito, quantas libras egípcias posso levar, limite de declaração de numerário Egito, visto à chegada em numerário USD 30, pagar comboios no Egito em dólares, gorjetas no Egito, baksheesh, conversão dinâmica de moeda Egito, burlas com cartões em lojas no Egito",
  "intro": "No Egito paga-se de duas maneiras ao mesmo tempo. Os grandes templos e museus vendem os bilhetes por cartão bancário, enquanto os táxis, os cafés, as bancas dos mercados e as muitas pequenas gorjetas de um dia de passeio continuam a funcionar com libras egípcias em numerário, e um visto comprado à chegada ou um bilhete de comboio para estrangeiros paga-se em dólares americanos ou em euros. Este guia explica a libra e a sua taxa de câmbio, que numerário levar na mala, onde o seu cartão funciona e que sítios só aceitam cartão, como usar os multibancos, como os comboios e os mercados recebem os pagamentos, como funciona o baksheesh e quanto numerário pode levar através da fronteira.",
  "answer": "Pague os grandes locais de interesse com cartão e tudo o que é pequeno em numerário. As bilheteiras, as máquinas de self-service e o site oficial de reservas do ministério das antiguidades aceitam Visa e Mastercard. Levante libras egípcias (EGP) num multibanco de um banco com um cartão de crédito e guarde notas pequenas para táxis, cafés, mercados e baksheesh. Leve dólares americanos para o visto e para os comboios: o visto em papel à chegada custa USD 30 em numerário nos quiosques e, no aeroporto do Cairo, o visto digital custa USD 36, pago com cartão nas máquinas ou em numerário nos balcões dos bancos. Só pode levar EGP 5000 para dentro ou para fora do Egito.",
@@ -220,8 +220,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

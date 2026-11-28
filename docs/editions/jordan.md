@@ -116,3 +116,37 @@
   "Jordan Tourism Board" translated vs kept in English in sv body text; FCDO label wording varies in nl;
   pl keeps "granice" for "lines" in health and solo-female (metaphor, consistent).
 - Scratch (not committed): `.work/qa/jordan/` (fix files fid-LANG-GROUP.json, samples, xlang-*.json).
+
+
+## Translation review (Claude, 2026-11-28)
+
+- Stage: **translation-reviewed** (skill `menavela-review-translation`, step 0b). Reviewer: a separate Claude thread that
+  neither translated nor prechecked. All overlays marked `reviewed`; the country stays **hidden**, site noindex.
+- Mechanical: `translation_check.py jordan` 0 errors in every language (before and after the fixes); generate + validate pass
+  (1981 pages, 0 indexable); unit tests 320 OK.
+- Residual sample: 150 long strings per language with new seeds (31128101-31128114, de..ro in site order), by fresh
+  workers. Acceptance: at most 5 real errors and at most 1 booking-critical. Every error found was fixed and grepped.
+- Cross-language sweeps (all six countries, every language, by fresh workers) of the sentences misread somewhere in the
+  samples: governments' / advisories' "lines" and "draw the line(s)" rendered as national borders (the most common
+  error, in nearly every language); "return" fares read as the way back (da, pl, de, fi); a named pass written as the
+  word for passport (de da no sv nl fi cs); "plan visits around the prayer times" turned into "outside/avoid" (Turkey,
+  most languages); "per seat"; "for two sharing" per-person costs read as a total for two (oman-trip-cost, several
+  languages); "book X first around [holiday]" read as "not until"; Giza "tickets are for one date".
+- Strings changed in this review (sample fixes + sweeps + full re-reviews), per language: see the last column.
+
+| Lang | Sample seed | Errors / booking-critical | Result | Strings changed |
+|---|---|---|---|---|
+| de | 31128101 | 1 / 0 | PASS | 10 |
+| fr | 31128102 | 0 / 0 | PASS | 14 |
+| it | 31128103 | 1 / 0 | PASS | 4 |
+| es | 31128104 | 1 / 0 | PASS | 10 |
+| sv | 31128105 | 0 / 0 | PASS | 8 |
+| nl | 31128106 | 0 / 0 | PASS | 2 |
+| da | 31128107 | 2 / 0 | PASS | 7 |
+| no | 31128108 | 2 / 0 | PASS | 4 |
+| fi | 31128109 | 0 / 0 | PASS | 22 |
+| pl | 31128110 | 1 / 0 | PASS | 7 |
+| pt | 31128111 | 0 / 0 | PASS | 0 |
+| cs | 31128112 | 0 / 0 | PASS | 2 |
+| hu | 31128113 | 0 / 0 | PASS | 2 |
+| ro | 31128114 | 0 / 0 | PASS | 10 |

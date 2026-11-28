@@ -148,3 +148,37 @@
   (ouarzazate answer, faqs[0].a) said the reader drives in es sv nl da no fi pt hu; 14 strings fixed. "Driving
   yourself", "self-driver" and the hammam participles were correct in every language.
 - Final: translation_check 0 errors in all 14 languages; edition_lint 0/0/0; build and validate pass (0 indexable).
+
+
+## Translation review (Claude, 2026-11-28)
+
+- Stage: **translation-reviewed** (skill `menavela-review-translation`, step 0b). Reviewer: a separate Claude thread that
+  neither translated nor prechecked. All overlays marked `reviewed`; the country stays **hidden**, site noindex.
+- Mechanical: `translation_check.py morocco` 0 errors in every language (before and after the fixes); generate + validate pass
+  (1981 pages, 0 indexable); unit tests 320 OK.
+- Residual sample: 150 long strings per language with new seeds (31128401-31128414, de..ro in site order), by fresh
+  workers. Acceptance: at most 5 real errors and at most 1 booking-critical. Every error found was fixed and grepped.
+- Cross-language sweeps (all six countries, every language, by fresh workers) of the sentences misread somewhere in the
+  samples: governments' / advisories' "lines" and "draw the line(s)" rendered as national borders (the most common
+  error, in nearly every language); "return" fares read as the way back (da, pl, de, fi); a named pass written as the
+  word for passport (de da no sv nl fi cs); "plan visits around the prayer times" turned into "outside/avoid" (Turkey,
+  most languages); "per seat"; "for two sharing" per-person costs read as a total for two (oman-trip-cost, several
+  languages); "book X first around [holiday]" read as "not until"; Giza "tickets are for one date".
+- Strings changed in this review (sample fixes + sweeps + full re-reviews), per language: see the last column.
+
+| Lang | Sample seed | Errors / booking-critical | Result | Strings changed |
+|---|---|---|---|---|
+| de | 31128401 | 0 / 0 | PASS | 15 |
+| fr | 31128402 | 1 / 0 | PASS | 9 |
+| it | 31128403 | 0 / 0 | PASS | 26 |
+| es | 31128404 | 1 / 0 | PASS | 7 |
+| sv | 31128405 | 0 / 0 | PASS | 8 |
+| nl | 31128406 | 1 / 1 | PASS | 6 |
+| da | 31128407 | 2 / 0 | PASS | 20 |
+| no | 31128408 | 0 / 0 | PASS | 10 |
+| fi | 31128409 | 0 / 0 | PASS | 12 |
+| pl | 31128410 | 1 / 0 | PASS | 7 |
+| pt | 31128411 | 4 / 0 | PASS | 26 |
+| cs | 31128412 | 0 / 0 | PASS | 7 |
+| hu | 31128413 | 0 / 0 | PASS | 8 |
+| ro | 31128414 | 1 / 1 | PASS | 7 |

@@ -112,7 +112,7 @@
    "supports": "De islamiske måneder varer 29 eller 30 dage afhængigt af, hvornår månen ses; UAE Astronomy Centres beregninger for 2027 (ikke brugt til datoerne i teksten)."
   },
   {
-   "label": "Det britiske udenrigsministerium (FCDO): rejsevejledning for Oman, safety and security",
+   "label": "Det britiske udenrigsministerium (FCDO): rejsevejledning for Oman, sikkerhed",
    "supports": "Under ramadanen må du ikke spise, drikke, ryge eller tygge tyggegummi offentligt om dagen, heller ikke i din bil; hoteller og restauranter kan adskille gæster, der ikke faster, med skærme; fasten giver træthed sidst på eftermiddagen og tidligt om aftenen."
   },
   {
@@ -164,7 +164,7 @@
    "supports": "Turister OMR 5."
   },
   {
-   "label": "Canadas regering: Oman travel advice",
+   "label": "Canadas regering: rejsevejledning for Oman",
    "supports": "Undgå ikke-nødvendige rejser til Oman (senest opdateret 6. august 2026); i 2027 ventes ramadanen at begynde den 7. februar eller omkring den dato."
   },
   {
@@ -251,8 +251,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

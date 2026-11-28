@@ -11,7 +11,7 @@
  "answer": "Book seks nætter: to i Amman, to i Wadi Musa ved Petra, én i en lejr i Wadi Rum og én ved Det Døde Hav, og en lejebil fra Queen Alia-lufthavnen til hele ugen. Køb Jordan Wanderer-passet (JOD 70), før du flyver. Det dækker én dag i Petra, Jerash, Kerak og Wadi Rum, og det fritager dig for visumgebyret på JOD 40, hvis du køber det før ankomsten og bliver mindst to hele nætter (tre dage). Book først jeepturen i Wadi Rum med overnatning i lejren (JOD 70 pr. person for to hos Wadi Rum Nomads), fordi dag 5 er bygget op omkring turens start kl. 09:30. I mellemklassen koster ugen for to voksne omkring JOD 1.250, omkring JOD 630 pr. person, før flyrejsen: værelser, lejebil og brændstof, mad, billetter, turen og lejren i Wadi Rum, SIM-kort og en buffer på 10 %.",
  "duration": "7 dage / 6 nætter: Amman 2, Petra 2, Wadi Rum 1, Det Døde Hav 1",
  "base": "Nat 1-2 i Jabal Al-Hussein, Amman; nat 3-4 i Wadi Musa ved indgangen til Petra; nat 5 i en lejr i Wadi Rum Protected Area; nat 6 ved bredden af Det Døde Hav",
- "season": "Ruten fungerer bedst i april og maj og fra oktober til starten af november, hvor Ammans gennemsnitlige maksimumtemperaturer er 22,6°C til 27,8°C om foråret og 27,1°C til 20,4°C om efteråret, med lidt regn. Indtil 1. marts 2027 lukker Petra kl. 17:00, og dagen på King's Highway har knapt med dagslys, så forlad Amman senest kl. 08:00. Sommerdagene i Petra og Wadi Rum er meget varme: begynd ved åbningstid, og hvil midt på dagen.",
+ "season": "Ruten fungerer bedst i april og maj og fra oktober til starten af november, hvor Ammans gennemsnitlige maksimumtemperaturer er 22,6°C til 27,8°C om foråret og 27,1°C til 20,4°C om efteråret, med kun lidt regn. Indtil 1. marts 2027 lukker Petra kl. 17:00, og dagen på King's Highway har knapt med dagslys, så forlad Amman senest kl. 08:00. Sommerdagene i Petra og Wadi Rum er meget varme: begynd ved åbningstid, og hvil midt på dagen.",
  "stayText": "Book {places} som én rundtur fra Queen Alia-lufthavnen: to nætter i Amman, to ved Petra, én nat i lejr i Wadi Rum og én ved Det Døde Hav.",
  "keywords": [
   "Jordan rejserute 7 dage",
@@ -369,8 +369,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)"
+  "translator": "Claude (Opus)",
+  "reviewedAt": "2026-11-28"
  }
 }

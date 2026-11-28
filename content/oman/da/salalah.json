@@ -8,7 +8,7 @@
  "description": "Frankrig fraråder rejser til Salalah-regionen. Hvis du skal af sted: khareef eller vinter, Al Baleed, Wadi Darbat, Mughsail og hvor du bor.",
  "searchIntent": "om man skal besøge Salalah trods rejsevejledningerne, khareef eller vinter, Al Baleed og røgelsesstederne, Wadi Darbat, Mughsail og hvor man skal bo",
  "intro": "Salalah ligger i Dhofar, Omans sydligste region, langt fra Muscat med fly: en kystby med sandstrande under grønne bjerge, med den gamle røgelsesby Al Baleed i udkanten og, fra juni til september, khareef, hvor tåge og lette byger dækker sletterne og bjergene. Den er ikke en del af vores ruter i Oman. Denne guide er til læsere, der alligevel rejser dertil, for familiens eller arbejdets skyld eller af en anden grund.",
- "answer": "Frankrig fraråder rejser til Salalah-regionen, medmindre der er en tvingende grund, og Canada fraråder ikke-nødvendige rejser til hele Oman; læs først dit eget lands rejsevejledning. Hvis du alligevel tager af sted, så flyv fra Muscat til Salalah International Airport (SLL): Oman Air og SalamAir flyver ruten direkte med returbilletter på KAYAK fra omkring USD 111. Book tre nætter ved kysten nær Al Baleed: én dag til byen og Al Baleed, én mod øst til Taqah, Wadi Darbat og Mirbat og én mod vest til blæsehullerne ved Mughsail. Discover Cars viser lejebiler i lufthavnen fra omkring USD 14 om dagen, men i august ligger gennemsnittet på omkring USD 56 om dagen. I khareef, fra juni til september, skal du booke værelset og bilen først: det er Dhofars travleste sæson.",
+ "answer": "Frankrig fraråder rejser til Salalah-regionen, medmindre der er en tvingende grund, og Canada fraråder ikke-nødvendige rejser til hele Oman; læs først dit eget lands rejsevejledning. Hvis du alligevel tager af sted, så flyv fra Muscat til Salalah International Airport (SLL): Oman Air og SalamAir flyver ruten direkte med tur-retur-billetter på KAYAK fra omkring USD 111. Book tre nætter ved kysten nær Al Baleed: én dag til byen og Al Baleed, én mod øst til Taqah, Wadi Darbat og Mirbat og én mod vest til blæsehullerne ved Mughsail. Discover Cars viser lejebiler i lufthavnen fra omkring USD 14 om dagen, men i august ligger gennemsnittet på omkring USD 56 om dagen. I khareef, fra juni til september, skal du booke værelset og bilen først: det er Dhofars travleste sæson.",
  "duration": "3 nætter i Salalah med fly frem og tilbage fra Muscat",
  "base": "Salalah, på kyststrækningen nær Al Baleed",
  "season": "Khareef, Dhofars monsunsæson, varer fra juni til september og bringer tåge, lette byger, grønne bakker, vandfald med fuld styrke og årets travleste uger. Dhofar Kommunes sæson med arrangementer i 2026 løb fra den 21. juni til den 21. september. Fra oktober til april er Salalah tør med gennemsnitlige maksimumtemperaturer på 28–32 °C og færre end to regnvejrsdage om måneden.",
@@ -62,8 +62,8 @@
   {
    "title": "Fly fra Muscat og hvor du sover i Salalah",
    "paragraphs": [
-    "Salalah International Airport (SLL) ligger omkring 1 time og 40 minutter fra Muscat med fly. Oman Airs vinterfartplan 2026/27, fra den 25. oktober 2026, har op til fem fly om dagen mellem Muscat og Salalah, og SalamAir flyver også Muscat–Salalah. KAYAK viste returbilletter fra omkring USD 111 med SalamAir og USD 179 med Oman Air. Ad landevejen ligger Muscat omkring 1.000 km væk, og meget af strækningen går gennem tom ørken. Lej en bil i lufthavnen til de to dagsture; [transportguiden](oman/transport-oman) dækker flyene og lejebilerne.",
-    "Bo alle tre nætter samme sted ved kysten nær Al Baleed, så begge dagsture starter på kystvejen; tjek køretiden for hver af dem i en kortapp aftenen før. Khareef er den kommercielle sæson for Dhofars hoteller, så book tidligt til juni til september."
+    "Salalah International Airport (SLL) ligger omkring 1 time og 40 minutter fra Muscat med fly. Oman Airs vinterfartplan 2026/27, fra den 25. oktober 2026, har op til fem fly om dagen mellem Muscat og Salalah, og SalamAir flyver også Muscat–Salalah. KAYAK viste tur-retur-billetter fra omkring USD 111 med SalamAir og USD 179 med Oman Air. Ad landevejen ligger Muscat omkring 1.000 km væk, og meget af strækningen går gennem tom ørken. Lej en bil i lufthavnen til de to dagsture; [transportguiden](oman/transport-oman) dækker flyene og lejebilerne.",
+    "Bo alle tre nætter samme sted ved kysten nær Al Baleed, så begge dagsture starter på kystvejen; tjek køretiden for hver af dem i en kortapp aftenen før. Khareef er den kommercielle sæson for Dhofars hoteller, så book tidligt, hvis du rejser fra juni til september."
    ]
   }
  ],
@@ -195,7 +195,7 @@
   },
   {
    "label": "KAYAK: fly fra Muscat til Salalah",
-   "supports": "Salam Air og Oman Air flyver direkte; gennemsnitlig rejsetid 1 t 40 min; nylige returtilbud fra USD 111 (Salam Air) og USD 179 (Oman Air), læst den 28. november 2026."
+   "supports": "Salam Air og Oman Air flyver direkte; gennemsnitlig rejsetid 1 t 40 min; nylige tur-retur-tilbud fra USD 111 (Salam Air) og USD 179 (Oman Air), læst den 28. november 2026."
   },
   {
    "label": "Discover Cars: billeje i Salalah lufthavn",
@@ -237,8 +237,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

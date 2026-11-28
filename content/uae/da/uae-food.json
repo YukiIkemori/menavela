@@ -133,9 +133,9 @@
  "hotelBases": [],
  "offers": [
   {
-   "title": "Guidet tur i Dubais gamle bydel med souks, streetfood og en tur med abra",
+   "title": "Guidet tur i Dubais gamle bydel med souker, streetfood og en tur med abra",
    "location": "Dubai",
-   "fit": "En guidet gåtur gennem det gamle Dubai og dets souks med smagsprøver på streetfood og en overfart med abra, som titlen siger; tjek, hvilke retter smagsprøverne omfatter, når du booker."
+   "fit": "En guidet gåtur gennem det gamle Dubai og dets souker med smagsprøver på streetfood og en overfart med abra, som titlen siger; tjek, hvilke retter smagsprøverne omfatter, når du booker."
   }
  ],
  "sources": [
@@ -231,8 +231,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

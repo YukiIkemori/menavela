@@ -155,3 +155,38 @@ Fix counts include name unifications found in the same read; unify passes and sw
 - Tooling note: re-running `translation_batch.py apply` wipes keywords added directly to the uae-7-days / uae-10-days
   overlays; re-add them after any re-apply.
 - Next stage: menavela-review-translation by an agent that did not translate or precheck. uae stays hidden.
+
+
+## Translation review (Claude, 2026-11-28)
+
+- Stage: **translation-reviewed** (skill `menavela-review-translation`, step 0b). Reviewer: a separate Claude thread that
+  neither translated nor prechecked. All overlays marked `reviewed`; the country stays **hidden**, site noindex.
+- Mechanical: `translation_check.py uae` 0 errors in every language (before and after the fixes); generate + validate pass
+  (1981 pages, 0 indexable); unit tests 320 OK.
+- Residual sample: 150 long strings per language with new seeds (31128301-31128314, de..ro in site order), by fresh
+  workers. Acceptance: at most 5 real errors and at most 1 booking-critical. Every error found was fixed and grepped.
+- Danish failed the first sample (2 booking-critical rows: "a return" read as the journey back). Two fresh workers re-read every Danish string (19 fixes, 4 booking-critical: the Fujairah day passes written as bare "pas" = passport, "book first around National Day" read as "not until"), then a new sample passed.
+- Cross-language sweeps (all six countries, every language, by fresh workers) of the sentences misread somewhere in the
+  samples: governments' / advisories' "lines" and "draw the line(s)" rendered as national borders (the most common
+  error, in nearly every language); "return" fares read as the way back (da, pl, de, fi); a named pass written as the
+  word for passport (de da no sv nl fi cs); "plan visits around the prayer times" turned into "outside/avoid" (Turkey,
+  most languages); "per seat"; "for two sharing" per-person costs read as a total for two (oman-trip-cost, several
+  languages); "book X first around [holiday]" read as "not until"; Giza "tickets are for one date".
+- Strings changed in this review (sample fixes + sweeps + full re-reviews), per language: see the last column.
+
+| Lang | Sample seed | Errors / booking-critical | Result | Strings changed |
+|---|---|---|---|---|
+| de | 31128301 | 0 / 0 | PASS | 8 |
+| fr | 31128302 | 0 / 0 | PASS | 0 |
+| it | 31128303 | 1 / 0 | PASS | 4 |
+| es | 31128304 | 0 / 0 | PASS | 4 |
+| sv | 31128305 | 0 / 0 | PASS | 7 |
+| nl | 31128306 | 0 / 0 | PASS | 7 |
+| da | 31128307 | 3 / 2 | FAIL; full re-review of every string, then 31129307: 1/150, 0 -> PASS | 26 |
+| no | 31128308 | 1 / 0 | PASS | 6 |
+| fi | 31128309 | 0 / 0 | PASS | 24 |
+| pl | 31128310 | 0 / 0 | PASS | 7 |
+| pt | 31128311 | 0 / 0 | PASS | 3 |
+| cs | 31128312 | 0 / 0 | PASS | 2 |
+| hu | 31128313 | 3 / 0 | PASS | 6 |
+| ro | 31128314 | 0 / 0 | PASS | 3 |

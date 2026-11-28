@@ -59,7 +59,7 @@
    "title": "Junat Kairosta, asemat ja liikkuminen",
    "paragraphs": [
     "Aleksandrian junat lähtevät **Ramsesin asemalta** Kairon keskustasta (Al Shohadaan metroasema, kuten [Kairon oppaamme](egypt/cairo) selittää). Pikajunat, niiden joukossa espanjalaisvalmisteinen Talgo, pysähtyvät **Sidi Gaberin** asemalla ja päättyvät **Misrin asemalle** vanhaan keskustaan Attarinen kaupunginosan viereen. Misrin asema on näistä kahdesta lähempänä katakombeja, Pompeiuksen pylvästä ja Kom el-Dikkaa.",
-    "Egyptin valtionrautateiden sivusto enr.gov.eg ja sen sovellus näyttävät aikataulut ja vapaat paikat, mutta myyvät lippuja vain egyptiläisten hinnoin, joten ulkomaalaiset ostavat lippunsa aseman lipputoimistosta, jossa paikkoja voi varata enintään seitsemän päivää etukäteen. Paluulippuja ei aina myydä asemalla, jolta matkasi alkaa. Päiväretkellä suunnittele aikataulu Talgon mukaan: Seat61:n kopiossa valtionrautateiden aikataulusta Talgo 2025 lähtee Ramsesista kello 08:00 ja saapuu Aleksandriaan kello 10:30, ja Talgo 2026 lähtee Aleksandriasta kello 18:50 ja saapuu Ramsesiin kello 21:20. VIP-pikajunia kulkee myös päivän mittaan, esimerkiksi menosuuntaan 09:00–11:30 ja takaisin 15:00–17:30. Riippumaton junamatkaopas Seat61 ilmoittaa vuoden 2026 alun ulkomaalaisten yhdensuuntaisiksi hinnoiksi Talgossa USD 50 ensimmäisessä luokassa tai USD 40 toisessa ja VIP- ja pikajunissa USD 40 tai USD 35. [Liikenneoppaamme](egypt/transport-egypt) vertaa junaluokkia ja muita tapoja liikkua Egyptissä.",
+    "Egyptin valtionrautateiden sivusto enr.gov.eg ja sen sovellus näyttävät aikataulut ja vapaat paikat, mutta myyvät lippuja vain egyptiläisten hinnoin, joten ulkomaalaiset ostavat lippunsa aseman lipputoimistosta, jossa paikkoja voi varata enintään seitsemän päivää etukäteen. Meno-paluulippuja ei aina myydä asemalla, jolta matkasi alkaa. Päiväretkellä suunnittele aikataulu Talgon mukaan: Seat61:n kopiossa valtionrautateiden aikataulusta Talgo 2025 lähtee Ramsesista kello 08:00 ja saapuu Aleksandriaan kello 10:30, ja Talgo 2026 lähtee Aleksandriasta kello 18:50 ja saapuu Ramsesiin kello 21:20. VIP-pikajunia kulkee myös päivän mittaan, esimerkiksi menosuuntaan 09:00–11:30 ja takaisin 15:00–17:30. Riippumaton junamatkaopas Seat61 ilmoittaa vuoden 2026 alun ulkomaalaisten yhdensuuntaisiksi hinnoiksi Talgossa USD 50 ensimmäisessä luokassa tai USD 40 toisessa ja VIP- ja pikajunissa USD 40 tai USD 35. [Liikenneoppaamme](egypt/transport-egypt) vertaa junaluokkia ja muita tapoja liikkua Egyptissä.",
     "Aleksandriassa nähtävyydet ovat liian kaukana toisistaan, jotta ryhmien välillä voisi kävellä: ota taksi tai kyytipalvelun auto asemalta katakombeille, kävele Pompeiuksen pylväälle, aja sitten Qaitbayhin ja edelleen Cornichea pitkin kirjastolle. Kyytisovelluksia käytetään Aleksandriassa laajasti: Careem näyttää hinnan sovelluksessa ennen kuin vahvistat kyydin, ja inDrivessa tarjoat itse oman hintasi. Jos katutaksin mittari ei ole päällä, sovi hinnasta ennen kuin nouset kyytiin. Raml Station, Kom el-Dikka ja kreikkalais-roomalainen museo ovat niin lähellä toisiaan, että niiden välillä voi kävellä toisena aamuna. Ulkomailta tulevat lennot laskeutuvat Kairoon tai Aleksandrian omalle lentoasemalle Borg El Arabiin."
    ]
   },
@@ -206,7 +206,7 @@
   },
   {
    "label": "Egyptin matkailuviranomainen, Experience Egypt: hyödyllistä tietoa",
-   "supports": "Ilmastoidut junat Kairon ja Aleksandrian välillä; aikataulut ja verkkoliput Egyptin rautateiden verkkosivustolla; paikkoja voi varata enintään seitsemän päivää etukäteen; paluulippuja ei välttämättä myydä matkan lähtöpaikassa."
+   "supports": "Ilmastoidut junat Kairon ja Aleksandrian välillä; aikataulut ja verkkoliput Egyptin rautateiden verkkosivustolla; paikkoja voi varata enintään seitsemän päivää etukäteen; meno-paluulippuja ei välttämättä myydä matkan lähtöpaikassa."
   },
   {
    "label": "Ranskan Eurooppa- ja ulkoministeriö: Egypti, hyödyllistä tietoa",
@@ -288,8 +288,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

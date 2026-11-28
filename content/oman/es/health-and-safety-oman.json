@@ -5,9 +5,9 @@
  "name": "Salud y seguridad en Omán",
  "province": "Omán",
  "title": "¿Es seguro Omán? Recomendaciones de viaje, wadis, carreteras, salud y leyes",
- "description": "Los límites que trazan los gobiernos en Omán, la tensión regional y los vuelos, crecidas en wadis, camellos y carreteras de noche, seguro, vacunas, el 9999 y las leyes.",
+ "description": "Qué desaconseja cada gobierno en Omán, la tensión regional y los vuelos, crecidas en wadis, camellos y carreteras de noche, seguro, vacunas, el 9999 y las leyes.",
  "searchIntent": "es seguro viajar a Omán 2026, recomendaciones de viaje Omán Reino Unido Francia Alemania Canadá, aviso de viaje Salalah Musandam Duqm, frontera con Yemen, tensiones regionales vuelos Omán, número de emergencias Omán 9999, hospitales en Muscat para turistas, seguro de viaje Omán, vacunas para Omán, malaria dengue MERS Omán, crecidas repentinas en wadis, conducir en Omán camellos de noche, tolerancia cero alcohol al volante, leyes sobre alcohol en Omán, parejas no casadas en hoteles de Omán, normas del Ramadán, drones vapeadores VPN Omán",
- "intro": "En el día a día, Omán es tranquilo y la delincuencia es muy baja. Los principales riesgos para los visitantes son las carreteras, los wadis después de la lluvia y el calor del mediodía. La gran pregunta en 2026 es la región: el conflicto que empezó a principios de año ha cerrado espacios aéreos y ha alcanzado objetivos en torno al Golfo, y los gobiernos trazan ahora líneas distintas en el mapa de Omán. Esta guía expone primero esas líneas y después el número de emergencias, el seguro y los hospitales, las vacunas, el clima, las carreteras y el desierto, y las leyes que pillan desprevenidos a los visitantes.",
+ "intro": "En el día a día, Omán es tranquilo y la delincuencia es muy baja. Los principales riesgos para los visitantes son las carreteras, los wadis después de la lluvia y el calor del mediodía. La gran pregunta en 2026 es la región: el conflicto que empezó a principios de año ha cerrado espacios aéreos y ha alcanzado objetivos en torno al Golfo, y los gobiernos señalan ahora zonas distintas en el mapa de Omán. Esta guía expone primero esas recomendaciones y después el número de emergencias, el seguro y los hospitales, las vacunas, el clima, las carreteras y el desierto, y las leyes que pillan desprevenidos a los visitantes.",
  "answer": "Los gobiernos no coinciden, así que lee las recomendaciones de tu propio gobierno antes de reservar. Canadá desaconseja los viajes no esenciales a todo Omán. Francia desaconseja la región de Salalah, Duqm, Musandam y la frontera con Yemen salvo por un motivo imperativo. Alemania desaconseja viajar a Musandam y a la zona inmediata de la frontera con Yemen. El Reino Unido no señala ninguna zona que evitar, pero advierte de que las tensiones regionales pueden cerrar el espacio aéreo con poca antelación. Las rutas de estas guías se quedan en el norte, entre Muscat, Nizwa, las montañas, Wahiba Sands y Sur. Guarda el 9999, el número de emergencias de la Policía Real de Omán, para ambulancias, bomberos y policía. Contrata un seguro que cubra el tratamiento médico y la repatriación: las clínicas privadas suelen pedir un depósito, y una factura sin pagar puede impedirte salir del país. Fuera de Muscat, planifica los trayectos en coche para terminarlos antes de que oscurezca. No entres en los wadis cuando se prevean lluvias fuertes ni durante al menos un día después. En la carretera, cualquier cantidad de alcohol en el organismo puede acarrear una multa y cárcel, y las multas de tráfico llegan hasta OMR 3.000.",
  "duration": "Empieza unas 8 semanas antes de volar: consulta de medicina del viajero, seguro con repatriación y las recomendaciones de tu gobierno",
  "base": "No hace falta una base; las recomendaciones cubren Muscat, los montes Hajar, Wahiba Sands, la costa este y las carreteras que los unen",
@@ -23,7 +23,7 @@
  ],
  "sections": [
   {
-   "title": "Dónde trazan los gobiernos los límites",
+   "title": "Qué desaconseja cada gobierno",
    "paragraphs": [
     "Los gobiernos no coinciden, y esas diferencias deciden adónde puedes ir con cobertura del seguro. Canadá desaconseja los viajes no esenciales a Omán en su conjunto por la inestable situación de seguridad en la región; informa de que ataques con misiles y drones han alcanzado objetivos en Omán y podrían alterar los vuelos, y pide a los viajeros que no se acerquen a la frontera yemení.",
     "Francia desaconseja viajar a las regiones de Salalah, Duqm y Musandam y a la zona fronteriza con Yemen, salvo por un motivo imperativo, y considera el resto del país una zona de vigilancia reforzada. Quien viaje por Dhofar más allá de la franja costera debe extremar la precaución y dejar a alguien una ruta y un horario precisos.",
@@ -204,8 +204,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

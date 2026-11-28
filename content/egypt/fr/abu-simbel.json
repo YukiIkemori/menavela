@@ -157,7 +157,7 @@
   },
   {
    "label": "Foreign Office britannique (FCDO) : Égypte, avertissements et assurance",
-   "supports": "Le FCDO déconseille tous les déplacements sauf essentiels dans la zone située à l'ouest de la vallée du Nil et du delta du Nil, avec des exceptions dont Louxor, Qena, Assouan, Abou Simbel et la Vallée des Rois (page mise à jour le 27 octobre 2026)."
+   "supports": "Le FCDO déconseille tout déplacement non essentiel dans la zone située à l'ouest de la vallée du Nil et du delta du Nil, avec des exceptions dont Louxor, Qena, Assouan, Abou Simbel et la Vallée des Rois (page mise à jour le 27 octobre 2026)."
   },
   {
    "label": "Foreign Office britannique (FCDO) : Égypte, sûreté et sécurité",
@@ -247,8 +247,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

@@ -5,9 +5,9 @@
  "name": "Terveys ja turvallisuus Omanissa",
  "province": "Oman",
  "title": "Onko Oman turvallinen? Matkustusohjeet, wadit, tiet, terveys ja lait",
- "description": "Mihin hallitukset vetävät rajat Omanissa, mitä alueellinen jännite merkitsee lennoille, wadien äkkitulvat, kamelit ja yöajo, vakuutus, rokotteet, 9999 ja lait.",
+ "description": "Mitä hallitukset neuvovat Omanista, mitä alueellinen jännite merkitsee lennoille, wadien äkkitulvat, kamelit ja yöajo, vakuutus, rokotteet, 9999 ja lait.",
  "searchIntent": "onko Oman turvallinen matkakohde 2026, Omanin matkustusohjeet Iso-Britannia Ranska Saksa Kanada, Salalah Musandam Duqm matkustusvaroitus, Jemenin raja, alueelliset jännitteet lennot Oman, hätänumero Oman 9999, sairaalat Muscatissa turisteille, matkavakuutus Oman, rokotukset Omaniin, malaria denguekuume MERS Oman, wadien äkkitulvat, autoilu Omanissa kamelit yöllä, rattijuopumus nollatoleranssi, alkoholilait Oman, naimattomat parit hotelli Oman, ramadanin säännöt, droonit sähkötupakat VPN Oman",
- "intro": "Arjessa Oman on rauhallinen ja rikollisuus hyvin vähäistä. Matkailijoiden suurimmat riskit ovat tiet, wadit sateen jälkeen ja keskipäivän kuumuus. Suurempi kysymys vuonna 2026 on alue: vuoden alussa alkanut konflikti on sulkenut ilmatilaa ja iskenyt kohteisiin Persianlahden ympärillä, ja hallitukset vetävät nyt Omanin kartalle erilaisia rajoja. Tämä opas esittelee ensin nuo rajat, sitten hätänumeron, vakuutuksen ja sairaalat, rokotteet, sään, tiet ja aavikon sekä lait, joihin matkailijat kompastuvat.",
+ "intro": "Arjessa Oman on rauhallinen ja rikollisuus hyvin vähäistä. Matkailijoiden suurimmat riskit ovat tiet, wadit sateen jälkeen ja keskipäivän kuumuus. Suurempi kysymys vuonna 2026 on alue: vuoden alussa alkanut konflikti on sulkenut ilmatilaa ja iskenyt kohteisiin Persianlahden ympärillä, ja hallitukset rajaavat nyt Omanin kartalta eri alueita vältettäviksi. Tämä opas esittelee ensin nuo linjaukset, sitten hätänumeron, vakuutuksen ja sairaalat, rokotteet, sään, tiet ja aavikon sekä lait, joihin matkailijat kompastuvat.",
  "answer": "Hallitusten ohjeet eroavat toisistaan, joten lue oman maasi hallituksen matkustusohjeet ennen kuin varaat. Kanada kehottaa välttämään muuta kuin välttämätöntä matkustamista koko Omaniin. Ranska kehottaa välttämään matkustamista Salalahin alueelle, Duqmiin, Musandamiin ja Jemenin rajalle, ellei siihen ole pakottavaa syytä. Saksa kehottaa välttämään matkustamista Musandamiin ja välittömälle Jemenin raja-alueelle. Iso-Britannia ei nimeä vältettäviä alueita, mutta varoittaa, että alueelliset jännitteet voivat sulkea ilmatilan lyhyellä varoitusajalla. Näiden oppaiden reitit pysyvät pohjoisessa Muscatin, Nizwan, vuorten, Wahiba Sandsin ja Surin välillä. Tallenna puhelimeesi 9999, Omanin kuninkaallisen poliisin hätänumero, ambulanssia, palokuntaa ja poliisia varten. Osta vakuutus, joka kattaa sairaanhoidon ja kotiinkuljetuksen: yksityisklinikat vaativat yleensä takuumaksun, ja maksamaton lasku voi estää sinua lähtemästä maasta. Muscatin ulkopuolella suunnittele ajot niin, että ne päättyvät ennen pimeää. Pysy poissa wadeista, kun rankkasadetta on ennustettu, ja vielä vähintään vuorokausi sen jälkeen. Tiellä mikä tahansa määrä alkoholia elimistössäsi voi johtaa sakkoon ja vankeuteen, ja liikennesakot nousevat jopa OMR 3 000:een.",
  "duration": "Aloita noin 8 viikkoa ennen lentoa: matkailuklinikka, kotiinkuljetuksen kattava vakuutus ja oman hallituksesi matkustusohjeet",
  "base": "Tukikohtaa ei tarvita; ohjeet koskevat Muscatia, Hajar-vuoria, Wahiba Sandsia, itärannikkoa ja niiden välisiä teitä",
@@ -23,7 +23,7 @@
  ],
  "sections": [
   {
-   "title": "Mihin hallitukset vetävät rajat",
+   "title": "Mitä alueita hallitukset kehottavat välttämään",
    "paragraphs": [
     "Hallitusten ohjeet eroavat toisistaan, ja erot ratkaisevat, minne voit mennä vakuutusturvan kanssa. Kanada kehottaa välttämään muuta kuin välttämätöntä matkustamista koko Omaniin alueen epävakaan turvallisuustilanteen vuoksi; se kertoo, että ohjus- ja drooni-iskut ovat osuneet kohteisiin Omanissa ja voisivat häiritä lentoja, ja kehottaa matkailijoita välttämään Jemenin rajan lähestymistä.",
     "Ranska kehottaa välttämään matkustamista Salalahin, Duqmin ja Musandamin alueille sekä Jemenin raja-alueelle, ellei siihen ole pakottavaa syytä, ja pitää muuta maata alueena, jolla on noudatettava erityistä valppautta. Jokaisen, joka matkustaa Dhofarissa rannikkokaistaleen ulkopuolella, pitäisi olla erityisen varovainen ja jättää jollekulle tarkka reitti ja aikataulu.",
@@ -204,8 +204,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

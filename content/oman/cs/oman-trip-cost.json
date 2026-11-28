@@ -5,7 +5,7 @@
  "name": "Náklady na cestu do Ománu",
  "province": "Omán",
  "title": "Kolik stojí 7 dní v Ománu? Tři rozpočty pro dva",
- "description": "Týden v Ománu s půjčeným autem pro dva: asi OMR 215 na osobu s nízkým rozpočtem, OMR 275 ve střední kategorii či OMR 480 v komfortu, plus asi OMR 12 na osobu za palivo.",
+ "description": "Týden v Ománu autem: asi OMR 215 na osobu s nízkým rozpočtem, OMR 275 ve střední kategorii či OMR 480 v komfortu při dvou v pokoji, plus asi OMR 12 na osobu za palivo.",
  "searchIntent": "Kolik stojí 7denní cesta do Ománu: celkový rozpočet pro Muscat, Nizwu, Wahiba Sands a Sur v úrovni nízký rozpočet, střední kategorie a komfort, s pokoji, jídlem, půjčeným autem, palivem, vstupenkami a letem z Londýna.",
  "intro": "Většina prvních cest do Ománu je týdenní okruh v půjčeném autě z Muscatu: dvě noci v hlavním městě, dvě v Nizwě pod horami, noc v pouštním kempu ve Wahiba Sands a noc v Suru kvůli želvám v Ras al Jinz. Velké náklady tvoří pokoje a auto a pouštní kemp je v každé úrovni nejdražší jednotlivou nocí. Tento průvodce oceňuje okruh ve třech úrovních, se všemi pokoji, jídly, autem a vstupenkami, a pak přidává let z Londýna.",
  "answer": "Sedm dní a šest nocí v Ománu stojí asi **OMR 215 na osobu s nízkým rozpočtem**, **OMR 275 ve střední kategorii** nebo **OMR 480 v komfortu**, pro dva lidi ve sdíleném pokoji. To pokrývá všechny pokoje, tři jídla denně, půjčené SUV z letiště Muscat, památky a 10% rezervu; palivo na okruh přidá asi OMR 12 na osobu, při ceně OMR 0,229 za litr benzínu M91. Velká mešita sultána Kábúse vybírá vstupné OMR 8 a pozorování želv v Ras al Jinz stojí OMR 12 na dospělého turistu (od 12 let). Zpáteční let z Londýna za asi GBP 550 přidá asi OMR 280 na osobu, takže týden ve střední kategorii vyjde i s palivem a letem asi na OMR 567 na osobu. Jako první rezervujte pouštní kemp s transferem od dálnice, pozorování želv v Ras al Jinz (v rezervační kanceláři rezervace, telefonicky nebo e-mailem) a auto.",
@@ -303,8 +303,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

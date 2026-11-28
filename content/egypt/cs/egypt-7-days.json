@@ -11,7 +11,7 @@
  "answer": "Rezervujte šest nocí: dvě v Gíze, dvě v Luxoru a dvě v Asuánu. Nejdřív zarezervujte tři věci: vstupenku na určený čas do Velkého egyptského muzea na tickets.gem.eg a dva lety EgyptAir, Káhira–Luxor 3. den a Asuán–Káhira 7. den. Muzeum stojí dospělého cizince 1 830 EGP, vstupenka do areálu pyramid v Gíze 700 EGP a Údolí králů 750 EGP. Vlak Luxor–Asuán 5. den jede asi tři hodiny a místo v první třídě stojí asi 40 USD. Pokoje, dva lety, vlak, jízda z letiště v Káhiře, vstupenky, jídlo a 10% rezerva vyjdou asi na 85 300 EGP pro dva dospělé ve společném pokoji, tedy 42 600 EGP na osobu; taxíky v Luxoru a Asuánu, lodě a váš mezinárodní let se platí zvlášť.",
  "duration": "7 dní / 6 nocí: Gíza 2, Luxor 2, Asuán 2",
  "base": "1. a 2. noc v Gíze u pyramid; 3. a 4. noc na východním břehu Luxoru; 5. a 6. noc na nábřeží Corniche v Asuánu",
- "season": "Plán se nejsnáze zvládá v zimě, kterou egyptské ministerstvo cestovního ruchu uvádí od listopadu do března. Léto, od května do září, je horké a suché. V Luxoru a Asuánu je průměrné denní maximum od června do srpna asi 41 °C, takže v té době začínejte každý den hned v otevírací době a polední hodiny trávte uvnitř.",
+ "season": "Plán se nejsnáze zvládá v zimě, kterou egyptské ministerstvo cestovního ruchu uvádí od listopadu do března. Léto, od května do září, je horké a suché. V Luxoru a Asuánu je průměrné denní maximum od června do srpna asi 41 °C, takže v té době začínejte každý den hned při otevření a polední hodiny trávte uvnitř.",
  "stayText": "Zarezervujte {places} jako tři dvounoční pobyty; rozpočet uvádí přibližnou cenu každého hotelu.",
  "keywords": [
   "Egypt 7 dní",
@@ -26,7 +26,7 @@
     "Na každém místě bydlete v jednom hotelu: **Gíza na 1. a 2. noc**, **Luxor na 3. a 4. noc** a **Asuán na 5. a 6. noc**. 3. den je den letu, 5. den den vlaku a 7. den končí letem z Asuánu do Káhiry a vaším letem domů, ne další nocí v hotelu. Plán počítá s tím, že 1. den přiletíte na Mezinárodní letiště Káhira.",
     "Každý hotel je vybraný podle toho, kde stojí. **Giza Pyramids View Inn** je v Gíze, kvůli náhorní plošině a Velkému egyptskému muzeu. **Aracan Eatabe Luxor Hotel** je na východním břehu nedaleko Luxorského chrámu. **Philae Hotel Aswan** je na nábřeží Corniche, silnici podél řeky, která vede Asuánem. Rozpočet níže uvádí přibližnou cenu každého z nich.",
     "Držitelé britského pasu obvykle potřebují vízum. Vízum pro jeden vstup vydané po příletu stojí 30 USD v hotovosti na schválených letištích a platí až 30 dní. Na Mezinárodním letišti Káhira, kam tato trasa přilétá, jde o digitální vízum za 36 USD včetně servisního poplatku 6 USD, které zaplatíte kartou v automatech nebo v hotovosti u bankovních přepážek. E-vízum z visa2egypt.gov.eg stojí 30 USD za jeden vstup a platí se kartou před odletem. Váš pas musí platit ještě nejméně šest měsíců po příjezdu a mít jednu prázdnou stranu. [Průvodce vstupem](egypt/entry-egypt) popisuje pravidla pro další státní příslušnosti a postup žádosti. Platební karty se přijímají ve velkých městech a turistických destinacích, ale taxíky a malé obchody chtějí hotovost, takže mějte egyptské libry (EGP) u sebe každý den.",
-    "Britská vláda nedoporučuje cesty kromě nezbytných do oblasti západně od údolí Nilu a nilské delty, ale mezi výjimkami jmenuje Luxor, Asuán, Abú Simbel a Údolí králů, takže tato trasa přes Gízu a údolím Nilu zůstává mimo její varování. Jiné vlády vedou hranice po svém; náš [průvodce zdravím a bezpečností](egypt/health-and-safety-egypt) shrnuje jejich doporučení."
+    "Britská vláda nedoporučuje cesty kromě nezbytných do oblasti západně od údolí Nilu a nilské delty, ale mezi výjimkami jmenuje Luxor, Asuán, Abú Simbel a Údolí králů, takže tato trasa přes Gízu a údolím Nilu zůstává mimo její varování. Jiné vlády vymezují rizikové oblasti po svém; náš [průvodce zdravím a bezpečností](egypt/health-and-safety-egypt) shrnuje jejich doporučení."
    ]
   },
   {
@@ -396,8 +396,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

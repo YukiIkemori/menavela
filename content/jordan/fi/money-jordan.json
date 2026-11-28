@@ -62,7 +62,7 @@
   {
    "title": "Mitä viisumi, bussit ja kohteet maksavat",
    "paragraphs": [
-    "Nämä ovat hinnat, jotka muovaavat ensimmäistä matkaa. Jordan Pass säästää yleensä rahaa heti, kun Petra on reitillä: yhden päivän Petran lippu maksaa JOD 50 ja viisumi JOD 40, yhteensä enemmän kuin JOD 70:n Wanderer-passi. [Petran opas](jordan/petra) kertoo lippusäännöistä.",
+    "Nämä ovat hinnat, jotka muovaavat ensimmäistä matkaa. Jordan Pass säästää yleensä rahaa heti, kun Petra on reitillä: yhden päivän Petran lippu maksaa JOD 50 ja viisumi JOD 40, yhteensä enemmän kuin JOD 70:n Wanderer-paketti. [Petran opas](jordan/petra) kertoo lippusäännöistä.",
     "| Kohde | Hinta |\n| --- | ---: |\n| Kertaviisumi rajalta | JOD 40 |\n| Jordan Pass: Wanderer / Explorer / Expert | JOD 70 / 75 / 80 |\n| Petra, yksi päivä (Jordaniassa yöpyvät) | JOD 50 |\n| Jerash | JOD 10 |\n| Wadi Rum | JOD 5 |\n| JETT-bussi Amman (Abdali)–Petra, aikuinen, yhteen suuntaan | JOD 10 paikalta, yhteensä JOD 11 aikuiselta verkossa |\n| Royal Jordanianin City Terminal Shuttle lentoasemalta (RJ:n matkustajat) | JOD 4 |\n| Maastapoistumisvero maarajalla | JOD 10 |",
     "Jerash ja Wadi Rum kuuluvat Jordan Passin kattamiin kohteisiin. Suojelualueiden maksuihin voi tulla veroa päälle: Jordanian matkailuneuvoston mukaan Danan biosfäärialue maksaa ulkomaalaisille JOD 10 sekä 16 % veroa. Koko matkan hinnasta huoneineen ja aterioineen kertoo [matkan kustannusten opas](jordan/jordan-trip-cost)."
    ]
@@ -192,8 +192,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)"
+  "translator": "Claude (Opus)",
+  "reviewedAt": "2026-11-28"
  }
 }

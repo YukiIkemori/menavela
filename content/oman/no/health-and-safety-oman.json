@@ -5,9 +5,9 @@
  "name": "Helse og sikkerhet i Oman",
  "province": "Oman",
  "title": "Er Oman trygt? Reiseråd, wadier, veier, helse og loven",
- "description": "Hvor myndighetene trekker grensene i Oman, hva regional spenning betyr for fly, flom i wadiene, kameler og nattkjøring, forsikring, vaksiner, 9999 og lovene.",
+ "description": "Hvilke områder myndighetene fraråder i Oman, hva regional spenning betyr for fly, flom i wadiene, kameler og nattkjøring, forsikring, vaksiner, 9999 og lovene.",
  "searchIntent": "er Oman trygt å besøke 2026, reiseråd Oman Storbritannia Frankrike Tyskland Canada, reiseadvarsel Salalah Musandam Duqm, grensen mot Jemen, regionale spenninger flyreiser Oman, nødnummer Oman 9999, sykehus i Muscat for turister, reiseforsikring Oman, vaksiner til Oman, malaria denguefeber MERS Oman, plutselige flommer i wadier, kjøring i Oman kameler om natten, nulltoleranse for promillekjøring, alkohollover Oman, ugifte par hotell Oman, regler under ramadan, droner e-sigaretter VPN Oman",
- "intro": "I hverdagen er Oman rolig, og kriminaliteten er svært lav. De største risikoene for besøkende er veiene, wadiene etter regn og middagsvarmen. Det større spørsmålet i 2026 er regionen: en konflikt som begynte tidlig på året, har stengt luftrom og rammet mål rundt Gulfen, og myndighetene i ulike land trekker nå ulike grenser på kartet over Oman. Denne guiden går først gjennom disse grensene, deretter nødnummeret, forsikring og sykehus, vaksiner, været, veiene og ørkenen, og lovene som overrasker besøkende.",
+ "intro": "I hverdagen er Oman rolig, og kriminaliteten er svært lav. De største risikoene for besøkende er veiene, wadiene etter regn og middagsvarmen. Det større spørsmålet i 2026 er regionen: en konflikt som begynte tidlig på året, har stengt luftrom og rammet mål rundt Gulfen, og myndighetene i ulike land markerer nå ulike områder på kartet over Oman. Denne guiden går først gjennom disse rådene, deretter nødnummeret, forsikring og sykehus, vaksiner, været, veiene og ørkenen, og lovene som overrasker besøkende.",
  "answer": "Myndighetene i ulike land gir ulike råd, så les rådene fra ditt eget lands myndigheter før du bestiller. Canada fraråder ikke-nødvendige reiser til hele Oman. Frankrike fraråder reiser til Salalah-regionen, Duqm, Musandam og grensen mot Jemen, med mindre det foreligger en tvingende grunn. Tyskland fraråder reiser til Musandam og den umiddelbare grenseregionen mot Jemen. Storbritannia nevner ingen områder som bør unngås, men advarer om at regionale spenninger kan stenge luftrommet på kort varsel. Rutene i disse guidene holder seg i nord, mellom Muscat, Nizwa, fjellene, Wahiba Sands og Sur. Lagre 9999, nødnummeret til Royal Oman Police, for ambulanse, brannvesen og politi. Kjøp en forsikring som dekker medisinsk behandling og hjemtransport: private klinikker krever vanligvis et depositum, og en ubetalt regning kan hindre deg i å forlate landet. Utenfor Muscat bør du planlegge kjøreturene slik at de er ferdige før det blir mørkt. Hold deg unna wadiene når det er meldt kraftig regn, og i minst en dag etterpå. På veien kan all alkohol i blodet gi bot og fengsel, og trafikkbøter går opp til OMR 3 000.",
  "duration": "Begynn rundt 8 uker før du flyr: reisemedisinsk klinikk, forsikring med hjemtransport og rådene fra ditt lands myndigheter",
  "base": "Du trenger ingen base; rådene gjelder Muscat, Hajar-fjellene, Wahiba Sands, østkysten og veiene mellom dem",
@@ -23,7 +23,7 @@
  ],
  "sections": [
   {
-   "title": "Hvor myndighetene trekker grensene",
+   "title": "Hvilke områder myndighetene fraråder",
    "paragraphs": [
     "Myndighetene i ulike land gir ulike råd, og forskjellene avgjør hvor du kan reise med forsikringsdekning. Canada fraråder ikke-nødvendige reiser til Oman som helhet på grunn av den ustabile sikkerhetssituasjonen i regionen; landet melder at missil- og droneangrep har rammet mål i Oman og kan forstyrre flytrafikken, og ber reisende unngå å nærme seg grensen mot Jemen.",
     "Frankrike fraråder reiser til regionene Salalah, Duqm og Musandam og til grensesonen mot Jemen, med mindre det foreligger en tvingende grunn, og regner resten av landet som et område med skjerpet årvåkenhet. Alle som reiser i Dhofar utenfor kyststripen, bør være særlig forsiktige og legge igjen en nøyaktig rute og tidsplan hos noen.",
@@ -204,8 +204,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

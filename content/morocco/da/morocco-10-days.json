@@ -344,7 +344,7 @@
   },
   {
    "label": "Royal Air Maroc: fly til Casablanca (Storbritannien)",
-   "supports": "Returpriser på økonomiklasse London–Casablanca vist fra GBP 155,06 til GBP 373,20 afhængigt af lufthavnen i London."
+   "supports": "Tur-retur-priser på økonomiklasse London–Casablanca vist fra GBP 155,06 til GBP 373,20 afhængigt af lufthavnen i London."
   },
   {
    "label": "Orange Maroc: forudbetalt SIM-kort",
@@ -390,8 +390,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

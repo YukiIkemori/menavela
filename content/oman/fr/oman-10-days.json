@@ -8,7 +8,7 @@
  "description": "10 jours en voiture de location : Muscat, une nuit au Jebel Akhdar, Nizwa avec Bahla et Jebel Shams, camp dans le désert, tortues de Sur et deux nuits à Muscat.",
  "searchIntent": "Itinéraire de dix jours à Oman, road trip de 10 jours à Oman, Muscat Jebel Akhdar Nizwa Bahla Jabrin Jebel Shams Wahiba Sands Sur Ras al Jinz Wadi Shab îles Daymaniyat, neuf nuits, location de 4x4, budget tout compris pour deux",
  "intro": "Dix jours laissent respirer le nord d'Oman. L'itinéraire reprend la boucle classique du [programme de sept jours](oman/oman-7-days) en y ajoutant trois choses : une nuit en altitude sur le plateau du [Jebel Akhdar](oman/jebel-akhdar) avant Nizwa, une journée à Nizwa pour les forts de Bahla et de Jabrin en plus du canyon du Jebel Shams, et deux dernières nuits à Muscat avec une journée en bateau aux îles Daymaniyat. Vous conduisez la même voiture de location depuis l'aéroport pendant tout le voyage, et ce doit être un quatre-quatre ou une voiture électrique pour la route du plateau.",
- "answer": "Réservez neuf nuits : deux à Muscat, une sur le Jebel Akhdar, deux à Nizwa, une dans un camp des Wahiba Sands, une à Sur et deux de plus à Muscat, avec un quatre-quatre ou une voiture électrique loué à l'aéroport de Muscat pour tout le voyage. Réservez d'abord la voiture, le camp dans le désert et la visite des tortues à Ras al Jinz. La Grande Mosquée du Sultan Qaboos fait payer un droit d'entrée de OMR 8, et les adultes touristes (12 ans et plus) paient OMR 12 pour l'observation des tortues du soir à Ras al Jinz. Sur place, deux adultes partageant des chambres de milieu de gamme paient à partir d'environ **OMR 428 par personne, OMR 855 pour deux**, journée en bateau aux Daymaniyat comprise. Le carburant pour l'itinéraire ajoute environ OMR 24 par voiture, et un vol aller-retour depuis Londres environ OMR 280 par personne : le voyage revient donc à environ OMR 720 chacun avec le carburant et le vol. Le château de Jabrin fait payer son propre tarif au guichet.",
+ "answer": "Réservez neuf nuits : deux à Muscat, une sur le Jebel Akhdar, deux à Nizwa, une dans un camp des Wahiba Sands, une à Sur et deux de plus à Muscat, avec un quatre-quatre ou une voiture électrique loués à l'aéroport de Muscat pour tout le voyage. Réservez d'abord la voiture, le camp dans le désert et la visite des tortues à Ras al Jinz. La Grande Mosquée du Sultan Qaboos fait payer un droit d'entrée de OMR 8, et les adultes touristes (12 ans et plus) paient OMR 12 pour l'observation des tortues du soir à Ras al Jinz. Sur place, deux adultes partageant des chambres de milieu de gamme paient à partir d'environ **OMR 428 par personne, OMR 855 pour deux**, journée en bateau aux Daymaniyat comprise. Le carburant pour l'itinéraire ajoute environ OMR 24 par voiture, et un vol aller-retour depuis Londres environ OMR 280 par personne : le voyage revient donc à environ OMR 720 chacun avec le carburant et le vol. Le château de Jabrin fait payer son propre tarif au guichet.",
  "duration": "10 jours / 9 nuits : Muscat 2, Jebel Akhdar 1, Nizwa 2, Wahiba Sands 1, Sur 1, Muscat 2",
  "base": "Nuits 1 et 2 à Muscat ; nuit 3 sur le Jebel Akhdar ; nuits 4 et 5 à Nizwa ; nuit 6 dans un camp des Wahiba Sands ; nuit 7 à Sur ; nuits 8 et 9 à Muscat (Shatti al Qurum)",
  "season": "Prévoyez le voyage entre novembre et avril : le désert et les wadis sont éprouvants dans la chaleur de l'été, et de mai à octobre, les bateaux rejoignent toujours les récifs des Daymaniyat, mais il est interdit de débarquer sur les îles. Les wadis peuvent déborder après de fortes pluies entre octobre et mars : surveillez donc les prévisions avant les journées au Wadi Bani Khalid et au Wadi Shab. Le Jebel Akhdar est beaucoup plus frais que la côte : emportez une couche chaude pour la nuit sur le plateau.",
@@ -460,8 +460,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

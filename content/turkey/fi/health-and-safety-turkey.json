@@ -5,7 +5,7 @@
  "name": "Terveys ja turvallisuus Turkissa",
  "province": "Turkki",
  "title": "Onko Turkki turvallinen? Rajat, maanjäristykset, huijaukset, sairaalat ja lait",
- "description": "Missä Britannian, Saksan ja Kanadan hallitukset vetävät rajat Turkissa sekä 112, maanjäristykset, hanavesi, meri, Istanbulin huijaukset, lait ja sairaalat.",
+ "description": "Mitä Britannian, Saksan ja Kanadan hallitukset neuvovat Turkista sekä 112, maanjäristykset, hanavesi, meri, Istanbulin huijaukset, lait ja sairaalat.",
  "searchIntent": "onko Turkki turvallinen matkakohde, Turkki matkustustiedote Syyrian raja, Turkki matkustusneuvot Kanada Saksa, Turkin hätänumero 112, maanjäristykset Turkki Istanbul AFAD, voiko Turkissa juoda hanavettä, Istanbul baarihuijaus Beyoğlu, Istanbul taksihuijaus, metanoli Turkki alkoholi, muinaisesineiden vienti Turkki vankila, Atatürkin loukkaaminen laki, drooni säännöt Turkki rekisteröinti, matkavakuutus Turkki EU-sairaanhoitokortti, sairaalat Turkissa turisteille, raivotauti kulkukoirat Turkki, repeävät virtaukset Turkin rannat",
  "intro": "Useimmat Turkin-matkat menevät pieleen arkisilla tavoilla: Beyoğlun baarilasku, joka on moninkertainen juomien arvoon nähden, tungokseen raitiovaunuun kadonnut puhelin, hanavedestä tullut vatsatauti, lomakeskuksen rannan repeävä virtaus tai kaunis vanha kolikko matkalaukussa lentoasemalla. Alueet, joista hallitukset varoittavat, sijaitsevat kaukana kaakossa Syyrian ja Irakin rajoilla, kaukana Istanbulista, Kappadokiasta ja rannikoilta. Tämä opas käy läpi nuo rajat ja sen jälkeen numeron 112, maanjäristykset, veden ja helteen, meren, huijaukset, lait, vakuutukset ja sairaalat.",
  "answer": "Iso-Britannia kehottaa välttämään kaikkea matkustamista 10 km:n säteellä Syyrian rajasta, ja Saksa välttämään muuta kuin välttämätöntä matkustamista Syyrian ja Irakin raja-alueille. Kanada kehottaa välttämään kaikkea matkustamista 10 km:n säteellä Syyrian ja Irakin rajoista. Istanbul, Kappadokia, Egeanmeren rannikko ja Turkoosi rannikko ovat kaukana näistä alueista. Soita **112**, kun tarvitset poliisia, ambulanssia tai palokuntaa. Osta vakuutus, joka kattaa sairaskuljetuksen kotimaahan: EU-sairaanhoitokortti (EHIC) ja brittien GHIC eivät ole voimassa Turkissa, ja yksityissairaalat vaativat yleensä ennakkomaksun ennen hoitoa. Juo pullovettä. Istanbulissa käytä taksamittarilla ajavaa taksia tai sovelluksella tilattua taksia: kaupunginvaltuuston 20. heinäkuuta 2026 voimaan tulleen taksan mukaan mittari alkaa 71,94 TRY:stä ja lisää 47,92 TRY kilometriltä.",
@@ -23,7 +23,7 @@
  ],
  "sections": [
   {
-   "title": "Missä hallitukset vetävät rajat",
+   "title": "Mitä alueita hallitukset kehottavat välttämään",
    "paragraphs": [
     "Ison-Britannian, Saksan ja Kanadan hallitukset kehottavat välttämään matkustamista vain osiin kaukaista kaakkoa, eivät koko Turkkiin. Iso-Britannia kehottaa välttämään kaikkea matkustamista 10 km:n säteellä Syyrian rajasta, ja Saksa välttämään muuta kuin välttämätöntä matkustamista Syyrian ja Irakin raja-alueille. Syyrian vastaisella raja-alueella Saksa mainitsee erikseen Turkin Şanlıurfan ja Mardinin maakunnat. Kanada kehottaa välttämään kaikkea matkustamista 10 km:n säteellä Syyrian ja Irakin rajoista sekä muuta kuin välttämätöntä matkustamista Hakkarin ja Şırnakin maakuntiin.",
     "Muualla maassa Kanada kehottaa noudattamaan ”suurta varovaisuutta” terrorismin ja laajojen mielenosoitusten mahdollisuuden vuoksi. Mikään Turkki-oppaidemme kohteista ei sijaitse edellä mainituilla alueilla. Hatayn maakunta rajautuu Syyriaan, ja sitä koettelivat helmikuun 2023 maanjäristykset. Iso-Britannia varoittaa, että Hatayssa rajalle johtavia teitä voidaan sulkea lyhyellä varoitusajalla.",
@@ -265,8 +265,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

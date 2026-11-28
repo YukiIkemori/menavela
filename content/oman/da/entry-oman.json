@@ -8,7 +8,7 @@
  "description": "Hvilke pas giver 14 dage i Oman uden visum, hvad du skal vise ved grænsen, hvornår du skal have e-visummet til OMR 20, toldreglerne og vejene ind fra UAE.",
  "searchIntent": "Indrejsekrav til Oman for indehavere af britiske, EU-, amerikanske, canadiske og australske pas: 14 dage uden visum, dokumenter ved grænsen, pris og varighed for Omans e-visum, passets gyldighed, bøder for at overskride opholdet, toldfrie kvoter og deklaration af kontanter, medicin, e-cigaretter, droner, landegrænser til UAE",
  "intro": "For de fleste europæiske, nordamerikanske og australasiatiske pas kræver Oman intet visum ved et ophold på op til 14 dage, kun de rigtige dokumenter i skranken. Hvis du bliver længere end 14 dage, eller dit pas ikke står på listen, skal du have visum. Royal Oman Police udsteder visa online som e-visa, og du søger, før du flyver. Denne guide tager reglerne i den rækkefølge, du møder dem: listen over visumfrie lande, dokumenterne, der bliver tjekket i skranken, e-visummet, told og medicin, lufthavnen og grænseovergangene på vejene fra De Forenede Arabiske Emirater.",
- "answer": "Indehavere af britiske, amerikanske, canadiske, australske, newzealandske, japanske og de fleste europæiske pas kan besøge Oman uden visum i op til 14 dage; opholdet kan ikke forlænges. Ved grænsen skal du kunne vise et pas, der er gyldigt i mindst seks måneder, en retur- eller videreførende billet, en bekræftet hotelbooking og en rejsesygeforsikring. Til en rejse på mere end 14 dage skal du før afrejsen søge om det usponsorerede turist-e-visum på evisa.rop.gov.om: OMR 20 for et ophold med én indrejse på op til 30 dage. At overskride opholdet koster OMR 10 om dagen, og kontanter eller guld til en værdi af mere end OMR 6.000 skal deklareres i tolden. Lad e-cigaretterne blive hjemme, medbring recepter på din medicin, og book den første nat, før du lander, for den booking er et af de dokumenter, der bliver tjekket.",
+ "answer": "Indehavere af britiske, amerikanske, canadiske, australske, newzealandske, japanske og de fleste europæiske pas kan besøge Oman uden visum i op til 14 dage; opholdet kan ikke forlænges. Ved grænsen skal du kunne vise et pas, der er gyldigt i mindst seks måneder, en returbillet eller en billet til videre rejse, en bekræftet hotelbooking og en rejsesygeforsikring. Til en rejse på mere end 14 dage skal du før afrejsen søge om det usponsorerede turist-e-visum på evisa.rop.gov.om: OMR 20 for et ophold med én indrejse på op til 30 dage. At overskride opholdet koster OMR 10 om dagen, og kontanter eller guld til en værdi af mere end OMR 6.000 skal deklareres i tolden. Lad e-cigaretterne blive hjemme, medbring recepter på din medicin, og book den første nat, før du lander, for den booking er et af de dokumenter, der bliver tjekket.",
  "duration": "Planlæg indrejsen, før du booker: det visumfrie ophold er 14 dage, turist-e-visummet op til 30",
  "base": "Ankom til Muscat International Airport (MCT) med dit første hotel booket",
  "season": "Reglerne gælder hele året; tæl dine dage, før du vælger en rejse på mere end to uger",
@@ -33,7 +33,7 @@
   {
    "title": "Hvad betjenten i skranken beder om",
    "paragraphs": [
-    "Hav disse ting klar ved paskontrollen: et pas, der er gyldigt i mindst seks måneder, en retur- eller videreførende billet, en bekræftet hotelreservation, bevis for en rejsesygeforsikring og penge nok til dit ophold. Storbritannien regner de seks måneder fra den dag, du ankommer, og Frankrig fra den dag, du rejser ud. Et pas, der er gyldigt i seks måneder efter din afrejsedato, opfylder begge krav.",
+    "Hav disse ting klar ved paskontrollen: et pas, der er gyldigt i mindst seks måneder, en returbillet eller en billet til videre rejse, en bekræftet hotelreservation, bevis for en rejsesygeforsikring og penge nok til dit ophold. Storbritannien regner de seks måneder fra den dag, du ankommer, og Frankrig fra den dag, du rejser ud. Et pas, der er gyldigt i seks måneder efter din afrejsedato, opfylder begge krav.",
     "Det visumfrie ophold registreres med et stempel i dit pas. Omans indrejseregler kræver hverken indrejsekort eller forhåndsregistrering online: medmindre du skal have et e-visum, er passet og dokumenterne ovenfor alt, hvad du skal vise. Du skal også have et bevis for vaccination mod gul feber (fra ni måneders alderen) i tre tilfælde: hvis du kommer fra et land med risiko for gul feber, hvis du kommer fra Rwanda eller Tanzania, eller hvis du har tilbragt mere end 12 timer i transit i en lufthavn i et sådant land.",
     "Oman anerkender ikke dobbelt statsborgerskab, og myndighederne kan beholde et af passene hos en rejsende, der også har et omansk pas. Tyskland bemærker, at flyselskaber i nogle tilfælde har nægtet at flyve indehavere af midlertidige tyske pas til Oman."
    ]
@@ -197,8 +197,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

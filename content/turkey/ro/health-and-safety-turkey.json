@@ -5,7 +5,7 @@
  "name": "Sănătate și siguranță în Turcia",
  "province": "Turcia",
  "title": "Este Turcia sigură? Zonele de graniță, cutremure, țepe, spitale și legi",
- "description": "Unde trasează limite guvernele britanic, german și canadian în Turcia, plus 112, cutremure, apa de la robinet, marea, țepele din Istanbul, legile și spitalele.",
+ "description": "Ce recomandă guvernele britanic, german și canadian pentru Turcia, plus 112, cutremure, apa de la robinet, marea, țepele din Istanbul, legile și spitalele.",
  "searchIntent": "este Turcia sigură pentru turiști, avertismente de călătorie Turcia granița cu Siria, avertisment de călătorie Turcia Canada Germania, număr de urgență Turcia 112, cutremure Turcia Istanbul AFAD, se poate bea apă de la robinet în Turcia, țeapa din baruri Istanbul Beyoglu, țeapa cu taxiul Istanbul, metanol alcool Turcia, export antichități Turcia închisoare, lege insultarea lui Atatürk, reguli drone Turcia înregistrare, asigurare de călătorie Turcia GHIC, spitale în Turcia pentru turiști, rabie câini fără stăpân Turcia, curenți de rupere plaje Turcia",
  "intro": "Cele mai multe călătorii în Turcia merg prost în moduri obișnuite: o notă de plată la un bar din Beyoğlu de multe ori mai mare decât valoarea băuturilor, un telefon furat într-un tramvai aglomerat, o indigestie de la apa de la robinet, un curent de rupere în largul unei plaje de stațiune, o monedă veche și frumoasă în valiză la aeroport. Zonele despre care avertizează guvernele se află în extremitatea de sud-est, de-a lungul granițelor cu Siria și Irakul, departe de Istanbul, Capadocia și coaste. Acest ghid prezintă aceste limite, apoi numărul 112, cutremurele, apa și căldura, marea, țepele, legile, asigurarea și spitalele.",
  "answer": "Regatul Unit recomandă evitarea oricărei călătorii pe o rază de 10 km de granița cu Siria, iar Germania evitarea călătoriilor neesențiale în zonele de graniță cu Siria și Irakul. Canada recomandă evitarea oricărei călătorii pe o rază de 10 km de granițele cu Siria și Irakul. Istanbulul, Capadocia, Marea Egee și Coasta Turcoaz sunt departe de aceste zone. Formați **112** pentru poliție, ambulanță sau pompieri. Cumpărați o asigurare cu repatriere medicală: cardurile GHIC și EHIC nu sunt valabile în Turcia, iar spitalele private cer de obicei un avans înainte de tratament. Beți apă îmbuteliată. În Istanbul, luați un taxi cu aparat de taxat sau unul comandat prin aplicație: conform tarifului primăriei în vigoare din 20 iulie 2026, aparatul pornește de la TRY 71,94 și adaugă TRY 47,92 pe kilometru.",
@@ -23,7 +23,7 @@
  ],
  "sections": [
   {
-   "title": "Unde trasează guvernele limitele",
+   "title": "Ce recomandă guvernele",
    "paragraphs": [
     "Guvernele britanic, german și canadian recomandă evitarea călătoriilor doar în anumite părți din extremitatea de sud-est, nu în Turcia în ansamblu. Regatul Unit recomandă evitarea oricărei călătorii pe o rază de 10 km de granița cu Siria, iar Germania evitarea călătoriilor neesențiale în zonele de graniță cu Siria și Irakul. Pentru zona de graniță cu Siria, Germania numește provinciile turcești Şanlıurfa și Mardin. Canada recomandă evitarea oricărei călătorii pe o rază de 10 km de granițele cu Siria și Irakul, precum și evitarea călătoriilor neesențiale în provinciile Hakkari și Şırnak.",
     "Pentru restul țării, Canada cere „un grad ridicat de prudență” din cauza terorismului și a posibilității unor demonstrații de amploare. Niciunul dintre locurile din ghidurile noastre despre Turcia nu se află în zonele de mai sus. Provincia Hatay se învecinează cu Siria și a fost lovită de cutremurele din februarie 2023. Regatul Unit avertizează că drumurile din Hatay care duc spre graniță pot fi închise fără preaviz.",
@@ -265,8 +265,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }
