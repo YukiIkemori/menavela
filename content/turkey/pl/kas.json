@@ -92,7 +92,7 @@
    "title": "Dojazd do Kaşu: lotniska i autobusy wzdłuż wybrzeża",
    "paragraphs": [
     "Kaş nie ma własnego lotniska; zwykle przylatuje się na lotnisko w Antalyi (AYT), 192 km na wschód. Z lotniska tramwaj AntRay jedzie przez centrum miasta na dworzec autobusowy w Antalyi, a dojeżdżają tam też autobusy miejskie. Zapłać przy kasowniku zbliżeniową kartą bankową albo kup Antalyakart (TRY 100 za kartę) w automacie biletowym lub u sprzedawcy; jedną kartą można zapłacić za więcej niż jedną osobę. 29-miejscowe midibusy Batı Antalya Tur odjeżdżają kilka razy dziennie ze stanowiska 7 terminalu powiatowego (İlçeler Terminali) na dworcu autobusowym. Jazda wzdłuż wybrzeża do Kaşu trwa około 4 godzin i kosztuje TRY 485. Sieć firmy obsługuje też Kekovę i Kalkan.",
-    "Dalaman (DLM), na zachodzie, pasuje do podróży łączącej Kaş z [Fethiye](turkey/fethiye). Bus Havaş i linia Muttaş 48-25 jeżdżą z lotniska na dworzec autobusowy w Fethiye. Stamtąd autokary Pamukkale Turizm pokonują 111 km do Kaşu w około 2 h 15, z biletami od TRY 460. Nasz [przewodnik po transporcie](turkey/transport-turkey) omawia trasy i przewoźników.",
+    "Dalaman (DLM), na zachodzie, pasuje do podróży łączącej Kaş z [Fethiye](turkey/fethiye). Bus Havaş i linia Muttaş 48-25 jeżdżą z lotniska na dworzec autobusowy w Fethiye. Stamtąd autokary Pamukkale Turizm pokonują około 110 km do Kaşu w mniej więcej 2 godziny, z biletami od TRY 460. Nasz [przewodnik po transporcie](turkey/transport-turkey) omawia trasy i przewoźników.",
     "Większość osób przyjeżdża z Antalyi lub Fethiye i wyjeżdża w drugą stronę, więc Kaş mieści się między nimi na trasie wzdłuż wybrzeża. Zalecenia dla podróżnych do Turcji podaje nasz [przewodnik po zdrowiu i bezpieczeństwie](turkey/health-and-safety-turkey)."
    ]
   },
@@ -124,7 +124,7 @@
   },
   {
    "q": "Jak dojechać z Antalyi do Kaşu?",
-   "a": "Midibusem Batı Antalya Tur z terminalu powiatowego na dworcu autobusowym w Antalyi: kilka razy dziennie, około 4 godzin, TRY 485. Tramwaj AntRay jedzie z lotniska na dworzec autobusowy. Z Dalaman jedź przez Fethiye, a potem autokarem Pamukkale Turizm do Kaşu, około 2 h 15."
+   "a": "Midibusem Batı Antalya Tur z terminalu powiatowego na dworcu autobusowym w Antalyi: kilka razy dziennie, około 4 godzin, TRY 485. Tramwaj AntRay jedzie z lotniska na dworzec autobusowy. Z Dalaman jedź przez Fethiye, a potem autokarem Pamukkale Turizm do Kaşu, około 2 godzin."
   },
   {
    "q": "Czy początkujący mogą nurkować w Kaşu?",
@@ -269,7 +269,7 @@
   },
   {
    "label": "Pamukkale Turizm: autobus Fethiye–Kaş (po turecku)",
-   "supports": "Około 111 km; około 2 h 15; bilety od TL 460."
+   "supports": "Około 110 km; około 2 godzin; bilety od TL 460 (odczyt z 28 listopada 2026)."
   },
   {
    "label": "Lotnisko w Antalyi (Fraport TAV): autobusy i transport zbiorowy",
@@ -289,7 +289,7 @@
   "onward": "Jedź tramwajem AntRay na dworzec autobusowy w Antalyi, a potem midibusem Batı Antalya Tur ze stanowiska 7 jego terminalu powiatowego: około 4 godzin, TRY 485. Drugą możliwością jest lotnisko Dalaman (DLM), z dojazdem przez Fethiye.",
   "alternative": {
    "name": "lotnisko Dalaman",
-   "note": "Jedź busem Havaş lub linią Muttaş 48-25 na dworzec autobusowy w Fethiye, a potem autokarem Pamukkale Turizm do Kaşu: około 2 h 15, od TRY 460."
+   "note": "Jedź busem Havaş lub linią Muttaş 48-25 na dworzec autobusowy w Fethiye, a potem autokarem Pamukkale Turizm do Kaşu: około 2 godzin, od TRY 460."
   }
  },
  "photos": {
@@ -315,9 +315,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude (Opus, direct translation, no MT engine)"
  }
 }

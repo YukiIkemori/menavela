@@ -92,7 +92,7 @@
    "title": "Jak se dostat do Kaşe: letiště a pobřežní autobusy",
    "paragraphs": [
     "Kaş nemá vlastní letiště; obvykle se létá do Antalye (AYT), 192 km na východ. Z letiště jezdí tramvaj AntRay přes centrum města na autobusové nádraží v Antalyi a z letiště tam jezdí i městské autobusy. Plaťte u validátoru bezkontaktní bankovní kartou, nebo si v automatu či u prodejce kupte kartu Antalyakart (TRY 100 za kartu); jednou kartou lze zaplatit za více cestujících. Midibusy Batı Antalya Tur s 29 místy odjíždějí několikrát denně z nástupiště 7 okresního terminálu (İlçeler Terminali) na autobusovém nádraží. Jízda podél pobřeží do Kaşe trvá asi 4 hodiny a stojí TRY 485. Síť společnosti obsluhuje i Kekovu a Kalkan.",
-    "Dalaman (DLM) na západě se hodí pro cestu, která spojuje Kaş s [Fethiye](turkey/fethiye). Z letiště jezdí na autobusové nádraží ve Fethiye shuttle Havaş a linka Muttaş 48-25. Odtud jedou autobusy Pamukkale Turizm 111 km do Kaşe asi 2 h 15 min, s jízdným od TRY 460. Trasy a dopravce popisuje náš [průvodce dopravou](turkey/transport-turkey).",
+    "Dalaman (DLM) na západě se hodí pro cestu, která spojuje Kaş s [Fethiye](turkey/fethiye). Z letiště jezdí na autobusové nádraží ve Fethiye shuttle Havaş a linka Muttaş 48-25. Odtud jedou autobusy Pamukkale Turizm zhruba 110 km do Kaşe asi 2 hodiny, s jízdným od TRY 460. Trasy a dopravce popisuje náš [průvodce dopravou](turkey/transport-turkey).",
     "Většina lidí přijíždí z Antalye nebo z Fethiye a odjíždí opačným směrem, takže Kaş na pobřežní trase zapadá mezi ně. Cestovní doporučení pro Turecko najdete v našem [průvodci zdravím a bezpečností](turkey/health-and-safety-turkey)."
    ]
   },
@@ -124,7 +124,7 @@
   },
   {
    "q": "Jak se dostanu z Antalye do Kaşe?",
-   "a": "Midibusem Batı Antalya Tur z okresního terminálu autobusového nádraží v Antalyi: několikrát denně, asi 4 hodiny, TRY 485. Z letiště na autobusové nádraží jezdí tramvaj AntRay. Z Dalamanu jeďte přes Fethiye a pak autobusem Pamukkale Turizm do Kaşe, asi 2 h 15 min."
+   "a": "Midibusem Batı Antalya Tur z okresního terminálu autobusového nádraží v Antalyi: několikrát denně, asi 4 hodiny, TRY 485. Z letiště na autobusové nádraží jezdí tramvaj AntRay. Z Dalamanu jeďte přes Fethiye a pak autobusem Pamukkale Turizm do Kaşe, asi 2 hodiny."
   },
   {
    "q": "Mohou se v Kaşi potápět začátečníci?",
@@ -269,7 +269,7 @@
   },
   {
    "label": "Pamukkale Turizm: autobus Fethiye–Kaş (turecky)",
-   "supports": "Asi 111 km; asi 2 h 15 min; jízdné od TL 460."
+   "supports": "Asi 110 km; asi 2 hodiny; jízdné od TL 460 (čteno 28. listopadu 2026)."
   },
   {
    "label": "Letiště Antalya (Fraport TAV): autobusy a hromadná doprava",
@@ -289,7 +289,7 @@
   "onward": "Jeďte tramvají AntRay na autobusové nádraží v Antalyi a pak midibusem Batı Antalya Tur z nástupiště 7 okresního terminálu: asi 4 hodiny, TRY 485. Druhou možností je přílet na letiště Dalaman (DLM) a cesta přes Fethiye.",
   "alternative": {
    "name": "Letiště Dalaman",
-   "note": "Jeďte shuttlem Havaş nebo linkou Muttaş 48-25 na autobusové nádraží ve Fethiye a pak autobusem Pamukkale Turizm do Kaşe: asi 2 h 15 min, od TRY 460."
+   "note": "Jeďte shuttlem Havaş nebo linkou Muttaş 48-25 na autobusové nádraží ve Fethiye a pak autobusem Pamukkale Turizm do Kaşe: asi 2 hodiny, od TRY 460."
   }
  },
  "photos": {
@@ -315,9 +315,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude (Opus, direct translation, no MT engine)"
  }
 }
