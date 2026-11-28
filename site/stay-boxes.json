@@ -1,9 +1,100 @@
 {
   "_about": "Generated Stay22 boxes on practical guides (Yuki, 3 November 2026; affiliate clicks are the site's one KPI). 'events': festival and event guides get a 'rooms for the festival dates' box right after the short answer. Each item names a row of calendar.json; 'where' overrides the row's place with a guide ('country/slug', whose first hotel base is searched) or a town (searched as 'town, country'). Confirmed day-precise dates are passed to Stay22 as check-in on the first day and up to two nights; an item's 'nightsBefore' (nights before the first day) and 'nights' override that when the guide says to arrive earlier (affiliate-fit audit, November 2026). 'arrival': entry, first-trip, best-time, money and payment guides get a 'rooms for your first nights' box after their first section, from the first two hotel bases of the country's gateway guide. 'hold': guides in the title test (judged 9-10 November) get neither box until 'until'.",
-  "events": {},
-  "arrival": {},
+  "events": {
+    "uae/festivals-and-events-uae": [
+      {
+        "row": "uae-liwa-international-festival"
+      },
+      {
+        "row": "uae-abu-dhabi-grand-prix",
+        "nights": 3
+      },
+      {
+        "row": "uae-new-years-eve",
+        "where": "uae/dubai"
+      },
+      {
+        "row": "uae-new-years-eve",
+        "where": "uae/ras-al-khaimah"
+      }
+    ],
+    "oman/festivals-and-events-oman": [
+      {
+        "row": "oman-muscat-nights"
+      },
+      {
+        "row": "oman-muscat-marathon"
+      },
+      {
+        "row": "oman-khareef-dhofar-season"
+      }
+    ],
+    "jordan/festivals-and-events-jordan": [
+      {
+        "row": "jordan-jerash-festival",
+        "where": "jordan/amman"
+      },
+      {
+        "row": "jordan-petra-desert-marathon"
+      }
+    ],
+    "egypt/festivals-and-events-egypt": [
+      {
+        "row": "egypt-abu-simbel-sun-festival-february",
+        "nightsBefore": 1,
+        "nights": 1
+      },
+      {
+        "row": "egypt-abu-simbel-sun-festival-october",
+        "nightsBefore": 1,
+        "nights": 1
+      }
+    ],
+    "morocco/festivals-and-events-morocco": [
+      {
+        "row": "morocco-fes-sacred-music"
+      },
+      {
+        "row": "morocco-mawazine"
+      },
+      {
+        "row": "morocco-gnaoua-festival"
+      },
+      {
+        "row": "morocco-marrakech-film-festival"
+      }
+    ],
+    "turkey/festivals-and-events-turkey": [
+      {
+        "row": "turkey-selcuk-camel-wrestling"
+      },
+      {
+        "row": "turkey-istanbul-film-festival"
+      },
+      {
+        "row": "turkey-anzac-day-gallipoli",
+        "where": "turkey/canakkale-and-troy",
+        "nightsBefore": 1,
+        "nights": 1
+      },
+      {
+        "row": "turkey-istanbul-music-festival"
+      }
+    ]
+  },
+  "arrival": {
+    "uae": "uae/dubai",
+    "oman": "oman/muscat",
+    "jordan": "jordan/amman",
+    "egypt": "egypt/cairo",
+    "morocco": "morocco/marrakech",
+    "turkey": "turkey/istanbul"
+  },
   "placeNames": {
-    "_about": "Short place shown in the boxes instead of a guide's title: a literal name, or 'country' for the country's name in the page language."
+    "_about": "Short place shown in the boxes instead of a guide's title: a literal name, or 'country' for the country's name in the page language.",
+    "turkey/canakkale-and-troy": "Çanakkale",
+    "turkey/ephesus-and-selcuk": "Selçuk",
+    "jordan/petra": "Wadi Musa"
   },
   "hold": {
     "until": "2026-11-08",

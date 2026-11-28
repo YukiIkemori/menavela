@@ -1,6 +1,6 @@
 # MenaVela status
 
-Updated 2026-11-28. Steps follow chapter 9 of the build guide ("menavela 構築説明書（AsiaVela方式）").
+Updated 2026-11-29. Steps follow chapter 9 of the build guide ("menavela 構築説明書（AsiaVela方式）").
 [Yuki] / [dots] marks work that needs an account; dots receives requests through the relay, by way of the
 project's dots thread.
 
@@ -53,9 +53,56 @@ project's dots thread.
 
 - [ ] Per country: `country.json`, `registry.json`, official-sources and entry-table rows, ministry pages in
       `site/readers.json`, country photo (CC 4.0 / CC0 / PD), `make_og.py`.
+      Entry-table rows, country photos and OG images: done 2026-11-29, see C2.
 - [ ] Place-name table per language for main cities, airports and currencies (AED, OMR, JOD, EGP, MAD, TRY are
       in `tools/translation_currency.json`; check the aliases against the first guides).
 - [ ] Strong types first: entry and visa, where to stay, Ramadan and festivals, money and safety.
+
+## C2. Region data (2026-11-29; how it was made and how to maintain it: `docs/region-data.md`)
+
+Done, in all 15 languages, for the six hidden countries (the calendar and entry pages are built only once a
+country is public):
+
+- [x] Festival calendar rows, `site/calendar.json`: 120 rows for 2027 (uae 23, oman 17, jordan 14, egypt 19,
+      morocco 26, turkey 21): 28 confirmed, 32 provisional, 60 expected, 25 "book early". Event markup for 14
+      rows (`site/event-markup.json`), one Klook box (`site/klook.json`).
+- [x] Entry table rows, `site/entry-table.json`: 6 rows (visa-free: uae, oman, morocco; visa: jordan, egypt;
+      mixed: turkey), each with the reader's own-passport line (`yours`) per language, shown on the entry guides.
+- [x] Americas columns, `site/entry-americas.json`: 42 cells (US, CA, MX, BR, AR, CL, CO × 6 countries), 6 notes;
+      research note `docs/research/entry-americas-2026-11-29.md`.
+- [x] 12Go, `site/twelvego.json`: 22 boxes on 11 routes, `TWELVEGO_PLACES` in `generate.py` (15 places). Links
+      carry no ID until `twelveGoId` is in `site/partners.json`.
+- [x] Country photos and licence table: `site/image-licenses.json` (6), captions in `site/photo-copy.json`,
+      `-480.webp` thumbnails and `site/assets/og/<country>.jpg`.
+- [x] Stay boxes, `site/stay-boxes.json`: 19 festival hotel buttons on the six festivals guides, arrival
+      cities, short place names.
+- [x] Independent check of every row (a verifier per country that did not produce it) and of every translated
+      string (a checker per language that did not translate it).
+
+Open:
+
+- [ ] Ramadan 2027 start: the calendar says 8 February (Ramadan 8 February to 8 March, Eid al-Fitr from
+      9 March); the country guides say "on or around 7 February" (uae, oman, jordan, egypt, morocco: festivals,
+      best-time, first-trip and a few other guides). Align the guides in their next English revision.
+- [ ] Other guide disagreements found while checking the data (guides not edited): uae festivals guide gives
+      Eid al-Fitr "8 to 11 March" (data 9 to 11) and places the Al Dhafra finale beyond what the release says;
+      uae entry guide counts six months from arrival for everyone (Sweden's embassy counts from departure);
+      oman jebel-akhdar lacks the 2026 festival edition and the festivals guide the second Isra and Mi'raj of
+      2027 (25 December); jordan festivals guide says Run Jordan has no next date (AIMS lists 2 April 2027);
+      egypt festivals guide expects the Abu al-Haggag moulid in late January 2027 (no official source, no row);
+      turkey antalya says Aspendos is "every summer" (ministry: September); turkey entry guide names only
+      Bulgaria and Romania for identity cards (ministry list: 21 countries) and says "most EU countries" for the
+      180-day period (11 of 26).
+- [ ] 10 Americas cells without a confirmed length of stay (uae and egypt: MX, BR, AR, CL, CO), shown with the
+      note "length of stay not confirmed". Fill when an official page states it.
+- [ ] `costSummary` is missing in `oman-trip-cost` and `morocco-trip-cost`: the budget hub fails the build as
+      soon as those countries are public (launch blocker).
+- [ ] Translation overlays of the country guides are `reviewed`, not `published` (step of `menavela-publish`).
+- [ ] Calendar `where` texts that are not a guide (e.g. "Emirate of Abu Dhabi") have no per-language field;
+      country lists sort accented names last (Ägypten, Égypte). Both cosmetic.
+- [ ] Not done: 12Go for Marrakech–Fes and Istanbul–Cappadocia (no schedule read), no 12Go box for Oman;
+      `-480` thumbnails for guide photos (`tools/make_thumbs.py`); Commons re-check of 5 of 6 country photos
+      (429 on the day); English wording notes in `docs/region-data.md`.
 
 ## D. Launch day / E. After launch
 

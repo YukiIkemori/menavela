@@ -1,6 +1,6 @@
 {
   "path": "middle-east-entry-requirements",
-  "modifiedAt": "2026-11-03",
+  "modifiedAt": "2026-11-29",
   "langs": {
     "en": {
       "nav": "Middle East entry rules at a glance",
@@ -114,7 +114,7 @@
       "guideLink": "Guida completa",
       "articleLink": "Confrontate tutti i {countries} paesi: requisiti d’ingresso in Medio Oriente in sintesi",
       "frontTitle": "Regole sui visti per {countries} paesi, in una tabella",
-      "frontText": "Dove con un passaporto britannico, dell’UE, norvegese o svizzero vi servono un visto, un’autorizzazione online o una carta d’arrivo, e quanto potete restare. Consultate ogni riga e guida per le eccezioni legate alla nazionalità.",
+      "frontText": "Dove con un passaporto britannico, dell’UE, norvegese o svizzero vi servono un visto, un’autorizzazione online o una carta di sbarco, e quanto potete restare. Consultate ogni riga e guida per le eccezioni legate alla nazionalità.",
       "frontButton": "Confronta le regole d'ingresso",
       "officialLink": "Fonte ufficiale"
     },
@@ -438,5 +438,1037 @@
       "officialLink": "Sursă oficială"
     }
   },
-  "rows": []
+  "rows": [
+    {
+      "country": "uae",
+      "guide": "entry-uae",
+      "kind": "free",
+      "checkedOn": "2026-11-28",
+      "visa": {
+        "en": "British, German, French, Spanish and Dutch passport holders need no visa before they fly and may stay up to 90 days within a 180-day period. Irish citizens get a free 30-day visa on arrival. The UAE sorts other eligible nationalities into a 30-day and a 90-day group and can change the lists, so find your passport on its visa-on-arrival page before you book.",
+        "de": "Inhaber britischer, deutscher, französischer, spanischer und niederländischer Pässe brauchen vor dem Abflug kein Visum und dürfen bis zu 90 Tage innerhalb eines Zeitraums von 180 Tagen bleiben. Irische Staatsangehörige erhalten ein kostenloses Visum bei Ankunft für 30 Tage. Die VAE teilen andere berechtigte Staatsangehörigkeiten in eine 30-Tage- und eine 90-Tage-Gruppe ein und können die Listen ändern; suchen Sie Ihren Pass daher vor der Buchung auf der Seite der VAE zum Visum bei Ankunft.",
+        "fr": "Les titulaires d’un passeport britannique, allemand, français, espagnol ou néerlandais n’ont pas besoin de visa avant le vol et peuvent rester jusqu’à 90 jours sur une période de 180 jours. Les citoyens irlandais obtiennent un visa gratuit de 30 jours à l’arrivée. Les EAU répartissent les autres nationalités admissibles entre un groupe de 30 jours et un groupe de 90 jours et peuvent modifier ces listes : cherchez donc votre passeport sur leur page consacrée au visa à l’arrivée avant de réserver.",
+        "it": "I titolari di passaporto britannico, tedesco, francese, spagnolo e olandese non hanno bisogno di un visto prima del volo e possono restare fino a 90 giorni in un periodo di 180 giorni. I cittadini irlandesi ricevono all'arrivo un visto gratuito di 30 giorni. Gli Emirati Arabi Uniti dividono le altre nazionalità ammesse in un gruppo da 30 giorni e uno da 90 giorni e possono modificare gli elenchi: cercate il vostro passaporto nella loro pagina sul visto all'arrivo prima di prenotare.",
+        "es": "Los titulares de pasaporte británico, alemán, francés, español y neerlandés no necesitan visado antes de volar y pueden quedarse hasta 90 días dentro de un periodo de 180 días. Los ciudadanos irlandeses reciben un visado gratuito de 30 días a la llegada. Los EAU reparten a las demás nacionalidades admitidas en un grupo de 30 días y otro de 90 días y pueden cambiar las listas, así que busca tu pasaporte en su página de visado a la llegada antes de reservar.",
+        "sv": "Innehavare av brittiskt, tyskt, franskt, spanskt och nederländskt pass behöver inget visum innan de flyger och får stanna i upp till 90 dagar under en period på 180 dagar. Irländska medborgare får ett kostnadsfritt visum vid ankomst för 30 dagar. Förenade Arabemiraten delar in andra berättigade nationaliteter i en 30-dagarsgrupp och en 90-dagarsgrupp och kan ändra listorna, så leta upp ditt pass på landets sida om visum vid ankomst innan du bokar.",
+        "nl": "Houders van een Brits, Duits, Frans, Spaans of Nederlands paspoort hebben geen visum nodig voordat ze vliegen en mogen maximaal 90 dagen binnen een periode van 180 dagen blijven. Ierse staatsburgers krijgen bij aankomst een gratis visum voor 30 dagen. De VAE delen andere nationaliteiten die in aanmerking komen in een groep van 30 dagen en een groep van 90 dagen in en kunnen de lijsten wijzigen, dus zoek je paspoort op hun pagina over het visum bij aankomst op voordat je boekt.",
+        "da": "Indehavere af britiske, tyske, franske, spanske og nederlandske pas behøver intet visum, før de flyver, og må blive i op til 90 dage inden for en periode på 180 dage. Irske statsborgere får et gratis visum ved ankomst på 30 dage. UAE deler andre berettigede nationaliteter op i en 30-dagesgruppe og en 90-dagesgruppe og kan ændre listerne, så find dit pas på landets side om visum ved ankomst, før du booker.",
+        "no": "Innehavere av britisk, tysk, fransk, spansk og nederlandsk pass trenger ikke visum før de flyr, og kan bli i opptil 90 dager i løpet av en periode på 180 dager. Irske statsborgere får et gratis visum ved ankomst for 30 dager. Emiratene deler andre kvalifiserte nasjonaliteter inn i en 30-dagersgruppe og en 90-dagersgruppe og kan endre listene, så finn passet ditt på Emiratenes side om visum ved ankomst før du bestiller.",
+        "fi": "Britannian, Saksan, Ranskan, Espanjan ja Alankomaiden passin haltijat eivät tarvitse viisumia ennen lentoa, ja he saavat oleskella enintään 90 päivää 180 päivän jakson aikana. Irlannin kansalaiset saavat maksuttoman 30 päivän viisumin saapuessaan. Arabiemiirikunnat jakavat muut oikeutetut kansalaisuudet 30 päivän ja 90 päivän ryhmään ja voivat muuttaa luetteloita, joten etsi passisi maan viisumi saapuessa -sivulta ennen kuin varaat.",
+        "pl": "Posiadacze paszportów brytyjskich, niemieckich, francuskich, hiszpańskich i niderlandzkich nie potrzebują wizy przed wylotem i mogą przebywać do 90 dni w okresie 180 dni. Obywatele Irlandii dostają po przylocie bezpłatną wizę na 30 dni. Pozostałe uprawnione narodowości ZEA dzielą na grupę 30-dniową i grupę 90-dniową i mogą zmieniać te listy, więc przed rezerwacją znajdź swój paszport na ich stronie o wizach po przylocie.",
+        "pt": "Os titulares de passaporte britânico, alemão, francês, espanhol e neerlandês não precisam de visto antes de voar e podem ficar até 90 dias num período de 180 dias. Os cidadãos irlandeses recebem um visto gratuito de 30 dias à chegada. Os EAU dividem as outras nacionalidades elegíveis num grupo de 30 dias e num grupo de 90 dias e podem alterar as listas, por isso procure o seu passaporte na página de visto à chegada dos EAU antes de reservar.",
+        "cs": "Držitelé britských, německých, francouzských, španělských a nizozemských pasů nepotřebují před odletem žádné vízum a mohou zůstat až 90 dní během 180denního období. Irští občané dostanou po příletu zdarma vízum na 30 dní. Ostatní oprávněné státní příslušnosti řadí SAE do skupiny pro 30 dní a skupiny pro 90 dní a seznamy může změnit, proto si svůj pas před rezervací najděte na emirátské stránce o vízech po příletu.",
+        "ro": "Titularii de pașapoarte britanice, germane, franceze, spaniole și olandeze nu au nevoie de viză înainte de zbor și pot sta cel mult 90 de zile într-o perioadă de 180 de zile. Cetățenii irlandezi primesc la sosire o viză gratuită de 30 de zile. EAU împart celelalte cetățenii eligibile într-o grupă de 30 de zile și una de 90 de zile și pot modifica listele, așa că găsiți-vă pașaportul pe pagina lor despre viza la sosire înainte de a rezerva.",
+        "hu": "A brit, német, francia, spanyol és holland útlevéllel rendelkezőknek a repülés előtt nem kell vízum, és egy 180 napos időszakon belül legfeljebb 90 napig maradhatnak. Az ír állampolgárok érkezéskor ingyenes, 30 napos vízumot kapnak. Az EAE a többi jogosult állampolgárságot egy 30 napos és egy 90 napos csoportba sorolja, és a listákat módosíthatja, ezért foglalás előtt keresse meg útlevelét az érkezéskori vízumról szóló oldalán."
+      },
+      "before": {
+        "en": "Nothing to file for a tourist visit. Controlled medicines need approval from the Ministry of Health and Prevention before you travel, and cash, cheques, gold or gems worth more than AED 60,000 must be declared through the Afseh system.",
+        "de": "Für einen touristischen Besuch ist nichts einzureichen. Kontrollierte Medikamente brauchen vor der Reise eine Genehmigung des Ministeriums für Gesundheit und Prävention, und Bargeld, Schecks, Gold oder Edelsteine im Wert von mehr als AED 60.000 müssen über das System Afseh angemeldet werden.",
+        "fr": "Aucune démarche à effectuer pour une visite touristique. Les médicaments contrôlés nécessitent une autorisation du ministère de la Santé et de la Prévention avant le voyage, et les espèces, chèques, or ou pierres précieuses d’une valeur supérieure à AED 60 000 doivent être déclarés via le système Afseh.",
+        "it": "Nessuna pratica da presentare per una visita turistica. I medicinali controllati richiedono l'approvazione del Ministero della Salute e della Prevenzione prima del viaggio, e contanti, assegni, oro o pietre preziose di valore superiore a AED 60.000 vanno dichiarati tramite il sistema Afseh.",
+        "es": "Ningún trámite para una visita turística. Los medicamentos controlados necesitan la aprobación del Ministerio de Sanidad y Prevención antes de viajar, y el efectivo, los cheques, el oro o las piedras preciosas por valor de más de AED 60.000 deben declararse a través del sistema Afseh.",
+        "sv": "Inget att fylla i eller lämna in för ett turistbesök. Kontrollerade läkemedel kräver godkännande från hälsoministeriet (Ministry of Health and Prevention) innan du reser, och kontanter, checkar, guld eller ädelstenar värda mer än AED 60 000 måste deklareras via systemet Afseh.",
+        "nl": "Voor een toeristisch bezoek hoef je niets aan te vragen. Voor medicijnen onder toezicht heb je vóór de reis toestemming nodig van het ministerie van Volksgezondheid en Preventie, en contant geld, cheques, goud of edelstenen ter waarde van meer dan AED 60.000 moet je aangeven via het Afseh-systeem.",
+        "da": "Der er intet at indsende til et turistbesøg. Kontrolleret medicin kræver godkendelse fra sundhedsministeriet (Ministry of Health and Prevention), før du rejser, og kontanter, checks, guld eller ædelsten til en værdi af mere end AED 60.000 skal deklareres via Afseh-systemet.",
+        "no": "Ingenting å sende inn for et turistbesøk. Kontrollerte medisiner krever godkjenning fra helsedepartementet (Ministry of Health and Prevention) før du reiser, og kontanter, sjekker, gull eller edelstener verdt mer enn AED 60 000 må deklareres gjennom systemet Afseh.",
+        "fi": "Turistimatkaa varten ei tarvitse hakea eikä ilmoittaa mitään etukäteen. Valvotut lääkkeet tarvitsevat terveys- ja ennaltaehkäisyministeriön luvan ennen matkaa, ja yli AED 60 000:n arvoinen käteinen, shekit, kulta tai jalokivet on ilmoitettava Afseh-järjestelmän kautta.",
+        "pl": "Przy wizycie turystycznej nie musisz niczego zgłaszać. Leki kontrolowane wymagają przed podróżą zgody Ministerstwa Zdrowia i Profilaktyki, a gotówkę, czeki, złoto lub kamienie szlachetne o wartości powyżej AED 60 000 trzeba zadeklarować w systemie Afseh.",
+        "pt": "Nada a tratar para uma visita turística. Os medicamentos controlados precisam de autorização do Ministério da Saúde e Prevenção antes de viajar, e dinheiro, cheques, ouro ou pedras preciosas de valor superior a AED 60 000 têm de ser declarados através do sistema Afseh.",
+        "cs": "Pro turistickou návštěvu není třeba nic vyřizovat. Kontrolované léky vyžadují před cestou povolení ministerstva zdravotnictví a prevence (Ministry of Health and Prevention) a hotovost, šeky, zlato nebo drahokamy v hodnotě přes AED 60 000 je nutné ohlásit přes systém Afseh.",
+        "ro": "Nimic de depus pentru o vizită turistică. Medicamentele controlate au nevoie de aprobarea Ministerului Sănătății și Prevenției înainte de călătorie, iar numerarul, cecurile, aurul sau pietrele prețioase cu o valoare de peste AED 60.000 trebuie declarate prin sistemul Afseh.",
+        "hu": "Turisztikai látogatáshoz semmit sem kell benyújtania. Az ellenőrzött gyógyszerekhez utazás előtt az Egészségügyi és Megelőzési Minisztérium engedélye kell, az AED 60 000-nél nagyobb értékű készpénzt, csekket, aranyat vagy drágakövet pedig az Afseh rendszeren keresztül be kell jelenteni."
+      },
+      "passport": {
+        "en": "Valid for at least six months from the day you enter the UAE. German provisional passports are not accepted for entry.",
+        "de": "Mindestens sechs Monate gültig ab dem Tag Ihrer Einreise in die VAE. Deutsche vorläufige Reisepässe werden für die Einreise nicht akzeptiert.",
+        "fr": "Valable au moins six mois à compter du jour de votre entrée aux EAU. Les passeports provisoires allemands ne sont pas acceptés pour l’entrée.",
+        "it": "Valido per almeno sei mesi dal giorno in cui entrate negli Emirati Arabi Uniti. I passaporti provvisori tedeschi non sono accettati per l'ingresso.",
+        "es": "Válido al menos seis meses desde el día en que entras en los EAU. Los pasaportes provisionales alemanes no se aceptan para la entrada.",
+        "sv": "Giltigt i minst sex månader från den dag du reser in i Förenade Arabemiraten. Tyska provisoriska pass godtas inte för inresa.",
+        "nl": "Nog minstens zes maanden geldig vanaf de dag waarop je de VAE binnenkomt. Duitse voorlopige paspoorten worden niet geaccepteerd voor inreis.",
+        "da": "Gyldigt i mindst seks måneder fra den dag, du rejser ind i UAE. Tyske midlertidige pas accepteres ikke til indrejse.",
+        "no": "Gyldig i minst seks måneder fra den dagen du reiser inn i Emiratene. Midlertidige tyske pass godtas ikke for innreise.",
+        "fi": "Voimassa vähintään kuusi kuukautta siitä päivästä, jona saavut Arabiemiirikuntiin. Saksan väliaikaisia passeja ei hyväksytä maahantuloon.",
+        "pl": "Ważny co najmniej sześć miesięcy od dnia wjazdu do ZEA. Niemieckie paszporty tymczasowe nie są akceptowane przy wjeździe.",
+        "pt": "Válido por pelo menos seis meses a contar do dia em que entra nos EAU. Os passaportes provisórios alemães não são aceites para entrada.",
+        "cs": "Platný alespoň šest měsíců ode dne vstupu do SAE. Německé prozatímní pasy se pro vstup nepřijímají.",
+        "ro": "Valabil cel puțin șase luni din ziua intrării în EAU. Pașapoartele provizorii germane nu sunt acceptate pentru intrare.",
+        "hu": "Az EAE-be való belépés napjától számítva legalább hat hónapig érvényes. A német ideiglenes útleveleket belépéshez nem fogadják el."
+      },
+      "official": "https://beta.government.ae/en/information-and-services/visa-and-emirates-id/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae/visa-on-arrival",
+      "yours": {
+        "de": {
+          "text": "Mit einem deutschen Reisepass brauchen Sie für einen touristischen Besuch von bis zu 90 Tagen innerhalb von 180 Tagen kein Visum, sofern es ein biometrischer Reisepass ist; vorläufige Reisepässe werden für die Einreise nicht akzeptiert. Österreichische Reisepässe fallen unter die Befreiung von der Visumpflicht für Kurzaufenthalte zwischen der EU und den VAE: bis zu 90 Tage innerhalb eines beliebigen Zeitraums von 180 Tagen. Schweizer Pässe fallen nicht unter die EU-Befreiung, und wir haben keine offizielle Seite gefunden, die die Regel für die Schweiz nennt: Fragen Sie vor der Buchung bei der Botschaft der VAE in Bern nach. Ihr Reisepass muss ab dem Tag Ihrer Einreise in die VAE noch mindestens sechs Monate gültig sein.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://www.auswaertiges-amt.de/de/reiseundsicherheit/vereinigtearabischeemiratesicherheit-202332",
+            "https://data.consilium.europa.eu/doc/document/ST-6945-2015-INIT/en/pdf",
+            "https://beta.government.ae/en/information-and-services/visa-and-emirates-id/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae/visa-on-arrival"
+          ]
+        },
+        "fr": {
+          "text": "Avec un passeport français, vous n’avez pas besoin de visa : un tampon apposé à l’arrivée permet de rester jusqu’à 90 jours, en un ou plusieurs séjours, sur 180 jours. Les passeports belges et luxembourgeois relèvent de l’exemption de visa de court séjour entre l’UE et les EAU : jusqu’à 90 jours sur toute période de 180 jours. Les passeports suisses ne relèvent pas de l’exemption de l’UE, et nous n’avons trouvé aucune page officielle qui énonce la règle applicable aux Suisses : renseignez-vous auprès de l’ambassade des EAU à Berne avant de réserver. Votre passeport doit être valable au moins six mois à compter du jour de votre entrée aux EAU.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://www.diplomatie.gouv.fr/fr/information-par-pays/emirats-arabes-unis/conseils-aux-voyageurs-entree-sejour",
+            "https://data.consilium.europa.eu/doc/document/ST-6945-2015-INIT/en/pdf",
+            "https://beta.government.ae/en/information-and-services/visa-and-emirates-id/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae/visa-on-arrival"
+          ]
+        },
+        "it": {
+          "text": "Con un passaporto italiano non vi serve un visto richiesto in anticipo per una visita turistica: in base all'esenzione dal visto per soggiorni di breve durata tra l'UE e gli Emirati Arabi Uniti potete restare fino a 90 giorni in un qualsiasi periodo di 180 giorni, e non potete svolgere un lavoro retribuito. Il passaporto deve essere valido per almeno sei mesi dal giorno in cui entrate negli Emirati Arabi Uniti. Gli Emirati Arabi Uniti possono modificare gli elenchi delle nazionalità: controllate la loro pagina sul visto all'arrivo prima di prenotare.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://data.consilium.europa.eu/doc/document/ST-6945-2015-INIT/en/pdf",
+            "https://beta.government.ae/en/information-and-services/visa-and-emirates-id/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae/visa-on-arrival"
+          ]
+        },
+        "es": {
+          "text": "Con pasaporte español no necesitas visado: puedes quedarte hasta 90 días, en una sola estancia o en varias, en cada periodo de 180 días contado desde tu primera entrada. Tu pasaporte debe tener una validez de al menos seis meses desde el día en que entras en los EAU. Los EAU pueden cambiar sus listas de nacionalidades, así que consulta su página de visado a la llegada antes de reservar.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Emiratos%20%C3%81rabes%20Unidos",
+            "https://beta.government.ae/en/information-and-services/visa-and-emirates-id/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae/visa-on-arrival"
+          ]
+        },
+        "sv": {
+          "text": "Med svenskt pass behöver du inget visum för upp till 90 dagar under en period på 180 dagar. Sveriges ambassad anger att passet ska vara giltigt i minst sex månader räknat från den dag du planerar att lämna Förenade Arabemiraten (Förenade Arabemiratens regering räknar från den dag du reser in), och svenska provisoriska pass godtas inte för inresa. Förenade Arabemiraten kan ändra sina listor över nationaliteter, så kontrollera landets sida om visum vid ankomst innan du bokar.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.swedenabroad.se/sv/om-utlandet-för-svenska-medborgare/förenade-arabemiraten/reseinformation/ambassadens-reseinformation/in--och-utresebestämmelser/",
+            "https://beta.government.ae/en/information-and-services/visa-and-emirates-id/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae/visa-on-arrival"
+          ]
+        },
+        "nl": {
+          "text": "Met een Nederlands paspoort heb je geen visum nodig: je krijgt bij aankomst een gratis visumstempel, voor maximaal 90 dagen binnen 180 dagen. Belgische paspoorten vallen onder de visumvrijstelling voor kort verblijf tussen de EU en de VAE: maximaal 90 dagen binnen elke periode van 180 dagen. Je paspoort moet nog minstens zes maanden geldig zijn vanaf de dag waarop je de VAE binnenkomt. De VAE kunnen hun nationaliteitenlijsten wijzigen, dus controleer hun pagina over het visum bij aankomst voordat je boekt.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://www.nederlandwereldwijd.nl/reisadvies/verenigde-arabische-emiraten",
+            "https://data.consilium.europa.eu/doc/document/ST-6945-2015-INIT/en/pdf",
+            "https://beta.government.ae/en/information-and-services/visa-and-emirates-id/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae/visa-on-arrival"
+          ]
+        },
+        "da": {
+          "text": "Med dansk pas behøver du intet visum til et ophold på højst 90 dage. Dit pas skal være gyldigt i seks måneder fra den dag, du rejser ind i UAE. UAE kan ændre sine nationalitetslister, så tjek landets side om visum ved ankomst, før du booker.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://um.dk/rejse-og-ophold/rejse-til-udlandet/pas-og-visum/de-forenede-arabiske-emirater/",
+            "https://beta.government.ae/en/information-and-services/visa-and-emirates-id/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae/visa-on-arrival"
+          ]
+        },
+        "no": {
+          "text": "Med norsk pass trenger du ikke å søke om visum for et opphold på opptil 90 dager i løpet av en periode på 180 dager. Passet ditt må være gyldig i minst seks måneder til når du ankommer Emiratene. Emiratene kan endre nasjonalitetslistene sine, så sjekk Emiratenes side om visum ved ankomst før du bestiller.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_emiratene/id2428549/",
+            "https://beta.government.ae/en/information-and-services/visa-and-emirates-id/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae/visa-on-arrival"
+          ]
+        },
+        "fi": {
+          "text": "Suomen passilla et tarvitse etukäteen hankittua viisumia turistimatkalle: EU:n ja Arabiemiirikuntien välisen lyhytaikaista oleskelua koskevan viisumivapauden nojalla saat oleskella enintään 90 päivää minkä tahansa 180 päivän jakson aikana, etkä saa tehdä palkkatyötä. Passisi on oltava voimassa vähintään kuusi kuukautta siitä päivästä, jona saavut Arabiemiirikuntiin. Arabiemiirikunnat voivat muuttaa kansalaisuusluetteloitaan, joten tarkista maan viisumi saapuessa -sivu ennen kuin varaat.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://data.consilium.europa.eu/doc/document/ST-6945-2015-INIT/en/pdf",
+            "https://beta.government.ae/en/information-and-services/visa-and-emirates-id/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae/visa-on-arrival"
+          ]
+        },
+        "pl": {
+          "text": "Z polskim paszportem nie musisz załatwiać wizy z wyprzedzeniem na wizytę turystyczną: na mocy umowy między UE a ZEA o zniesieniu wiz krótkoterminowych możesz przebywać do 90 dni w dowolnym okresie 180 dni i nie możesz podejmować pracy zarobkowej. Twój paszport musi być ważny co najmniej sześć miesięcy od dnia wjazdu do ZEA. ZEA mogą zmieniać swoje listy narodowości, więc przed rezerwacją sprawdź ich stronę o wizach po przylocie.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://data.consilium.europa.eu/doc/document/ST-6945-2015-INIT/en/pdf",
+            "https://beta.government.ae/en/information-and-services/visa-and-emirates-id/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae/visa-on-arrival"
+          ]
+        },
+        "pt": {
+          "text": "Com passaporte português, não precisa de tratar de visto com antecedência para uma visita turística: ao abrigo da isenção de visto para estadias de curta duração entre a UE e os EAU, pode ficar até 90 dias em qualquer período de 180 dias, e não pode exercer trabalho remunerado. O seu passaporte tem de ser válido por pelo menos seis meses a contar do dia em que entra nos EAU. Os EAU podem alterar as suas listas de nacionalidades, por isso consulte a página de visto à chegada dos EAU antes de reservar.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://data.consilium.europa.eu/doc/document/ST-6945-2015-INIT/en/pdf",
+            "https://beta.government.ae/en/information-and-services/visa-and-emirates-id/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae/visa-on-arrival"
+          ]
+        },
+        "cs": {
+          "text": "S českým pasem nepotřebujete pro turistickou návštěvu žádné vízum vyřízené předem: podle dohody o zrušení krátkodobých víz mezi EU a SAE můžete zůstat až 90 dní během jakéhokoli 180denního období a nesmíte vykonávat placenou práci. Váš pas musí být platný alespoň šest měsíců ode dne vstupu do SAE. SAE může své seznamy státních příslušností změnit, proto si před rezervací ověřte emirátskou stránku o vízech po příletu.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://data.consilium.europa.eu/doc/document/ST-6945-2015-INIT/en/pdf",
+            "https://beta.government.ae/en/information-and-services/visa-and-emirates-id/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae/visa-on-arrival"
+          ]
+        },
+        "ro": {
+          "text": "Cu pașaport românesc nu aveți nevoie de viză obținută în prealabil pentru o vizită turistică: în temeiul scutirii de viză pentru șederi de scurtă durată dintre UE și EAU, puteți sta cel mult 90 de zile în orice perioadă de 180 de zile și nu aveți voie să desfășurați activități remunerate. Pașaportul trebuie să fie valabil cel puțin șase luni din ziua intrării în EAU. EAU își pot modifica listele de cetățenii, așa că verificați pagina lor despre viza la sosire înainte de a rezerva.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://data.consilium.europa.eu/doc/document/ST-6945-2015-INIT/en/pdf",
+            "https://beta.government.ae/en/information-and-services/visa-and-emirates-id/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae/visa-on-arrival"
+          ]
+        },
+        "hu": {
+          "text": "Magyar útlevéllel turisztikai látogatáshoz nem kell előre vízumot intéznie: az EU és az EAE közötti, rövid távú tartózkodásra szóló vízummentesség alapján bármely 180 napos időszakon belül legfeljebb 90 napig maradhat, fizetett munkát pedig nem vállalhat. Útlevelének az EAE-be való belépés napjától számítva legalább hat hónapig érvényesnek kell lennie. Az EAE módosíthatja az állampolgársági listáit, ezért foglalás előtt nézze meg az érkezéskori vízumról szóló oldalát.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://data.consilium.europa.eu/doc/document/ST-6945-2015-INIT/en/pdf",
+            "https://beta.government.ae/en/information-and-services/visa-and-emirates-id/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae/visa-on-arrival"
+          ]
+        }
+      }
+    },
+    {
+      "country": "oman",
+      "guide": "entry-oman",
+      "kind": "free",
+      "checkedOn": "2026-11-29",
+      "visa": {
+        "en": "No visa for up to 14 days; the stay cannot be extended. The UK, every EU country, Iceland, Liechtenstein, Norway and Switzerland are on the Foreign Ministry's list. Longer trips: tourist e-visa at evisa.rop.gov.om before you fly, OMR 20 for a single entry of up to 30 days.",
+        "de": "Kein Visum für bis zu 14 Tage; der Aufenthalt kann nicht verlängert werden. Das Vereinigte Königreich, alle EU-Länder, Island, Liechtenstein, Norwegen und die Schweiz stehen auf der Liste des Außenministeriums. Längere Reisen: touristisches E-Visum auf evisa.rop.gov.om vor dem Abflug, OMR 20 für einen Aufenthalt mit einmaliger Einreise von bis zu 30 Tagen.",
+        "fr": "Pas de visa pour un séjour de 14 jours au maximum ; ce séjour ne peut pas être prolongé. Le Royaume-Uni, tous les pays de l’UE, l’Islande, le Liechtenstein, la Norvège et la Suisse figurent sur la liste du ministère des Affaires étrangères. Voyages plus longs : e-visa touristique sur evisa.rop.gov.om avant le vol, OMR 20 pour une entrée unique et un séjour de 30 jours au maximum.",
+        "it": "Nessun visto per un soggiorno fino a 14 giorni; il soggiorno non può essere prorogato. Il Regno Unito, tutti i paesi dell'UE, l'Islanda, il Liechtenstein, la Norvegia e la Svizzera sono nell'elenco del Ministero degli Esteri. Viaggi più lunghi: visto turistico elettronico su evisa.rop.gov.om prima del volo, OMR 20 per un ingresso singolo fino a 30 giorni.",
+        "es": "Sin visado hasta 14 días; la estancia no se puede prorrogar. El Reino Unido, todos los países de la UE, Islandia, Liechtenstein, Noruega y Suiza están en la lista del Ministerio de Asuntos Exteriores. Viajes más largos: visado electrónico de turista en evisa.rop.gov.om antes de volar, OMR 20 por una sola entrada de hasta 30 días.",
+        "sv": "Inget visum för upp till 14 dagar; vistelsen kan inte förlängas. Storbritannien, alla EU-länder, Island, Liechtenstein, Norge och Schweiz finns på utrikesministeriets lista. Längre resor: turist-e-visum på evisa.rop.gov.om innan du flyger, OMR 20 för en vistelse med en inresa på upp till 30 dagar.",
+        "nl": "Geen visum voor maximaal 14 dagen; het verblijf kan niet worden verlengd. Het VK, alle EU-landen, IJsland, Liechtenstein, Noorwegen en Zwitserland staan op de lijst van het ministerie van Buitenlandse Zaken. Langere reizen: toeristisch e-visum op evisa.rop.gov.om voordat je vliegt, OMR 20 voor een verblijf met één binnenkomst van maximaal 30 dagen.",
+        "da": "Intet visum i op til 14 dage; opholdet kan ikke forlænges. Storbritannien, alle EU-lande, Island, Liechtenstein, Norge og Schweiz står på udenrigsministeriets liste. Længere rejser: turist-e-visum på evisa.rop.gov.om, før du flyver, OMR 20 for én indrejse på op til 30 dage.",
+        "no": "Ikke visum for opptil 14 dager; oppholdet kan ikke forlenges. Storbritannia, alle EU-land, Island, Liechtenstein, Norge og Sveits står på utenriksdepartementets liste. Lengre reiser: turist-e-visum på evisa.rop.gov.om før du flyr, OMR 20 for én innreise på opptil 30 dager.",
+        "fi": "Ei viisumia enintään 14 päivän oleskeluun; oleskelua ei voi pidentää. Britannia, kaikki EU-maat, Islanti, Liechtenstein, Norja ja Sveitsi ovat ulkoministeriön listalla. Pidemmät matkat: turistien e-viisumi osoitteesta evisa.rop.gov.om ennen lentoa, OMR 20 yhden maahantulon oleskeluun, joka kestää enintään 30 päivää.",
+        "pl": "Bez wizy do 14 dni; pobytu nie można przedłużyć. Wielka Brytania, wszystkie kraje UE, Islandia, Liechtenstein, Norwegia i Szwajcaria są na liście Ministerstwa Spraw Zagranicznych. Dłuższe podróże: turystyczna e-wiza na evisa.rop.gov.om przed wylotem, OMR 20 za jednokrotny wjazd i pobyt do 30 dni.",
+        "pt": "Sem visto até 14 dias; a estadia não pode ser prolongada. O Reino Unido, todos os países da UE, a Islândia, o Liechtenstein, a Noruega e a Suíça constam da lista do Ministério dos Negócios Estrangeiros. Viagens mais longas: visto eletrónico de turista em evisa.rop.gov.om antes de voar, OMR 20 para uma entrada única de até 30 dias.",
+        "cs": "Bez víza až na 14 dní; pobyt nelze prodloužit. Na seznamu ministerstva zahraničí jsou Spojené království, všechny země EU, Island, Lichtenštejnsko, Norsko a Švýcarsko. Delší cesty: turistické e-vízum na evisa.rop.gov.om před odletem, OMR 20 za jeden vstup až na 30 dní.",
+        "ro": "Fără viză pentru cel mult 14 zile; șederea nu poate fi prelungită. Regatul Unit, toate țările UE, Islanda, Liechtenstein, Norvegia și Elveția se află pe lista Ministerului de Externe. Călătorii mai lungi: viză electronică turistică pe evisa.rop.gov.om, înainte de zbor, OMR 20 pentru o singură intrare de până la 30 de zile.",
+        "hu": "Legfeljebb 14 napra nem kell vízum; a tartózkodás nem hosszabbítható meg. Az Egyesült Királyság, minden uniós ország, Izland, Liechtenstein, Norvégia és Svájc szerepel a Külügyminisztérium listáján. Hosszabb utakhoz: turista e-vízum az evisa.rop.gov.om oldalon a repülés előtt, OMR 20 egyszeri belépésre és legfeljebb 30 napos tartózkodásra."
+      },
+      "before": {
+        "en": "No arrival card or online pre-registration. Have a return or onward ticket, a confirmed hotel booking, proof of travel health insurance and enough money for your stay ready at the border.",
+        "de": "Keine Einreisekarte und keine Online-Voranmeldung. Halten Sie an der Grenze ein Rück- oder Weiterreiseticket, eine bestätigte Hotelbuchung, einen Nachweis über eine Reisekrankenversicherung und genug Geld für Ihren Aufenthalt bereit.",
+        "fr": "Ni carte d’arrivée ni préenregistrement en ligne. Ayez sous la main à la frontière un billet de retour ou de continuation, une réservation d’hôtel confirmée, une attestation d’assurance santé de voyage et des moyens suffisants pour votre séjour.",
+        "it": "Nessuna carta di sbarco né preregistrazione online. Alla frontiera tenete pronti un biglietto di ritorno o di proseguimento, una prenotazione alberghiera confermata, la prova di un'assicurazione sanitaria di viaggio e denaro sufficiente per il soggiorno.",
+        "es": "Sin tarjeta de llegada ni registro previo en línea. Ten a mano en la frontera un billete de vuelta o de continuación de viaje, una reserva de hotel confirmada, un justificante de seguro médico de viaje y dinero suficiente para tu estancia.",
+        "sv": "Inget ankomstkort och ingen förhandsregistrering online. Ha en returbiljett eller biljett för vidareresa, en bekräftad hotellbokning, intyg om reseförsäkring som täcker sjukvård och tillräckligt med pengar för vistelsen redo vid gränsen.",
+        "nl": "Geen aankomstkaart en geen online voorregistratie. Houd aan de grens een retour- of doorreisticket, een bevestigde hotelboeking, een bewijs van een reisziektekostenverzekering en genoeg geld voor je verblijf bij de hand.",
+        "da": "Intet indrejsekort og ingen forhåndsregistrering online. Hav en returbillet eller en billet til videre rejse, en bekræftet hotelbooking, bevis for en rejsesygeforsikring og penge nok til dit ophold klar ved grænsen.",
+        "no": "Ikke noe ankomstkort og ingen forhåndsregistrering på nett. Ha en returbillett eller en billett videre, en bekreftet hotellbestilling, dokumentasjon på reiseforsikring som dekker helse, og nok penger til oppholdet klare på grensen.",
+        "fi": "Ei saapumiskorttia eikä ennakkorekisteröitymistä verkossa. Pidä rajalla valmiina paluu- tai jatkolippu, vahvistettu hotellivaraus, todiste matkasairausvakuutuksesta ja riittävästi rahaa oleskeluasi varten.",
+        "pl": "Nie ma karty przylotu ani wcześniejszej rejestracji online. Na granicy miej przygotowane: bilet powrotny lub na dalszą podróż, potwierdzoną rezerwację hotelu, dowód podróżnego ubezpieczenia zdrowotnego i wystarczające środki na pobyt.",
+        "pt": "Não há cartão de chegada nem pré-registo online. Tenha à mão, na fronteira, um bilhete de regresso ou de continuação de viagem, uma reserva de hotel confirmada, prova de um seguro de saúde de viagem e dinheiro suficiente para a sua estadia.",
+        "cs": "Žádná příjezdová karta ani online předregistrace. Na hranici mějte připravenou zpáteční letenku nebo letenku do další země, potvrzenou rezervaci hotelu, doklad o cestovním zdravotním pojištění a dostatek peněz na pobyt.",
+        "ro": "Niciun card de sosire și nicio preînregistrare online. Pregătiți pentru frontieră un bilet de întoarcere sau de continuare a călătoriei, o rezervare de hotel confirmată, dovada asigurării medicale de călătorie și suficienți bani pentru ședere.",
+        "hu": "Nincs érkezési kártya és online előzetes regisztráció. A határon legyen kéznél retúr vagy továbbutazási jegy, visszaigazolt szállodafoglalás, az utazási egészségbiztosítás igazolása és a tartózkodáshoz elegendő pénz."
+      },
+      "passport": {
+        "en": "Valid at least six months: the UK counts from the day you arrive, France from the day you leave. Six months after your departure date meets both.",
+        "de": "Mindestens sechs Monate gültig: Das Vereinigte Königreich zählt ab dem Tag Ihrer Ankunft, Frankreich ab dem Tag Ihrer Ausreise. Sechs Monate nach Ihrem Ausreisedatum erfüllen beides.",
+        "fr": "Valable au moins six mois : le Royaume-Uni compte à partir du jour de votre arrivée, la France à partir du jour de votre départ. Six mois après votre date de départ satisfont aux deux règles.",
+        "it": "Valido per almeno sei mesi: il Regno Unito li conta dal giorno in cui arrivate, la Francia dal giorno in cui lasciate il paese. Sei mesi dopo la data in cui lasciate l'Oman soddisfano entrambe le regole.",
+        "es": "Válido al menos seis meses: el Reino Unido cuenta desde el día de llegada, Francia desde el día de salida. Seis meses después de tu fecha de salida cumplen ambas normas.",
+        "sv": "Giltigt i minst sex månader: Storbritannien räknar från den dag du anländer, Frankrike från den dag du reser ut. Sex månader efter ditt utresedatum uppfyller båda.",
+        "nl": "Nog minstens zes maanden geldig: het VK telt vanaf de dag van aankomst, Frankrijk vanaf de dag van vertrek. Met zes maanden na je vertrekdatum voldoe je aan beide.",
+        "da": "Gyldigt i mindst seks måneder: Storbritannien regner fra den dag, du ankommer, Frankrig fra den dag, du rejser ud. Seks måneder efter din udrejsedato opfylder begge krav.",
+        "no": "Gyldig i minst seks måneder: Storbritannia regner fra dagen du ankommer, Frankrike fra dagen du reiser ut. Seks måneder etter utreisedatoen din oppfyller begge.",
+        "fi": "Voimassa vähintään kuusi kuukautta: Britannia laskee ajan saapumispäivästäsi, Ranska lähtöpäivästäsi. Kuusi kuukautta lähtöpäiväsi jälkeen täyttää molemmat.",
+        "pl": "Ważny co najmniej sześć miesięcy: Wielka Brytania liczy od dnia przyjazdu, Francja od dnia wyjazdu. Sześć miesięcy po dacie wyjazdu spełnia oba wymogi.",
+        "pt": "Válido por pelo menos seis meses: o Reino Unido conta a partir do dia em que chega, a França a partir do dia em que sai. Seis meses depois da sua data de partida cumprem as duas regras.",
+        "cs": "Platný nejméně šest měsíců: Spojené království je počítá ode dne příjezdu, Francie ode dne odjezdu. Šest měsíců po datu odjezdu splňuje obojí.",
+        "ro": "Valabil cel puțin șase luni: Regatul Unit socotește din ziua sosirii, Franța din ziua plecării. Șase luni după data plecării îndeplinesc ambele cerințe.",
+        "hu": "Legalább hat hónapig érvényes: az Egyesült Királyság az érkezés napjától, Franciaország a távozás napjától számítja. A távozás napja után hat hónapig érvényes útlevél mindkettőnek megfelel."
+      },
+      "official": "https://www.fm.gov.om/en/visitors/entry-visas/",
+      "yours": {
+        "de": {
+          "text": "Deutsche, österreichische und Schweizer Pässe stehen auf der Liste der visumbefreiten Länder des omanischen Außenministeriums: kein Visum für einen Aufenthalt von bis zu 14 Tagen, der nicht verlängert werden kann. Für eine längere Reise beantragen Sie vor dem Abflug das touristische E-Visum auf evisa.rop.gov.om (OMR 20, einmalige Einreise, bis zu 30 Tage).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.fm.gov.om/en/visitors/entry-visas/",
+            "https://www.diplomatie.gouv.fr/fr/information-par-pays/oman/conseils-aux-voyageurs-entree-sejour"
+          ]
+        },
+        "fr": {
+          "text": "Les passeports français, belges, suisses et luxembourgeois figurent sur la liste d’exemption de visa du ministère omanais des Affaires étrangères : pas de visa pour un séjour de 14 jours au maximum, qui ne peut pas être prolongé. Pour un voyage plus long, demandez avant le vol l’e-visa touristique sur evisa.rop.gov.om (OMR 20, entrée unique, 30 jours au maximum).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.fm.gov.om/en/visitors/entry-visas/",
+            "https://www.diplomatie.gouv.fr/fr/information-par-pays/oman/conseils-aux-voyageurs-entree-sejour"
+          ]
+        },
+        "it": {
+          "text": "I passaporti italiani sono nell'elenco delle esenzioni dal visto del Ministero degli Esteri dell'Oman: nessun visto per un soggiorno fino a 14 giorni, che non può essere prorogato. Per un viaggio più lungo, richiedete prima del volo il visto turistico elettronico su evisa.rop.gov.om (OMR 20, ingresso singolo, fino a 30 giorni).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.fm.gov.om/en/visitors/entry-visas/",
+            "https://www.diplomatie.gouv.fr/fr/information-par-pays/oman/conseils-aux-voyageurs-entree-sejour"
+          ]
+        },
+        "es": {
+          "text": "Los pasaportes españoles están en la lista de exención de visado del Ministerio de Asuntos Exteriores de Omán: sin visado para una estancia de hasta 14 días, que no se puede prorrogar. Para un viaje más largo, solicita antes de volar el visado electrónico de turista en evisa.rop.gov.om (OMR 20, una sola entrada, hasta 30 días).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.fm.gov.om/en/visitors/entry-visas/",
+            "https://www.diplomatie.gouv.fr/fr/information-par-pays/oman/conseils-aux-voyageurs-entree-sejour"
+          ]
+        },
+        "sv": {
+          "text": "Svenska pass finns på det omanska utrikesministeriets lista över visumbefriade länder: inget visum för en vistelse på upp till 14 dagar, som inte kan förlängas. För en längre resa ansöker du innan du flyger om turist-e-visumet på evisa.rop.gov.om (OMR 20, en inresa, upp till 30 dagar).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.fm.gov.om/en/visitors/entry-visas/",
+            "https://www.diplomatie.gouv.fr/fr/information-par-pays/oman/conseils-aux-voyageurs-entree-sejour"
+          ]
+        },
+        "nl": {
+          "text": "Nederlandse en Belgische paspoorten staan op de lijst van visumvrije landen van het Omaanse ministerie van Buitenlandse Zaken: geen visum voor een verblijf van maximaal 14 dagen, dat niet kan worden verlengd. Voor een langere reis vraag je voordat je vliegt het toeristische e-visum aan op evisa.rop.gov.om (OMR 20, één binnenkomst, maximaal 30 dagen).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.fm.gov.om/en/visitors/entry-visas/",
+            "https://www.diplomatie.gouv.fr/fr/information-par-pays/oman/conseils-aux-voyageurs-entree-sejour"
+          ]
+        },
+        "da": {
+          "text": "Danske pas står på det omanske udenrigsministeriums liste over visumfritagne lande: intet visum til et ophold på op til 14 dage, som ikke kan forlænges. Til en længere rejse skal du, før du flyver, søge om turist-e-visummet på evisa.rop.gov.om (OMR 20, én indrejse, op til 30 dage).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.fm.gov.om/en/visitors/entry-visas/",
+            "https://www.diplomatie.gouv.fr/fr/information-par-pays/oman/conseils-aux-voyageurs-entree-sejour"
+          ]
+        },
+        "no": {
+          "text": "Norske pass står på det omanske utenriksdepartementets liste over visumfritak: ikke visum for et opphold på opptil 14 dager, som ikke kan forlenges. For en lengre reise søker du før du flyr om turist-e-visumet på evisa.rop.gov.om (OMR 20, én innreise, opptil 30 dager).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.fm.gov.om/en/visitors/entry-visas/",
+            "https://www.diplomatie.gouv.fr/fr/information-par-pays/oman/conseils-aux-voyageurs-entree-sejour"
+          ]
+        },
+        "fi": {
+          "text": "Suomen passit ovat Omanin ulkoministeriön viisumivapaiden maiden listalla: viisumia ei tarvita enintään 14 päivän oleskeluun, jota ei voi pidentää. Pidempää matkaa varten hae ennen lentoa turistien e-viisumia osoitteessa evisa.rop.gov.om (OMR 20, yksi maahantulo, enintään 30 päivää).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.fm.gov.om/en/visitors/entry-visas/",
+            "https://www.diplomatie.gouv.fr/fr/information-par-pays/oman/conseils-aux-voyageurs-entree-sejour"
+          ]
+        },
+        "pl": {
+          "text": "Polskie paszporty są na liście zwolnień z obowiązku wizowego omańskiego Ministerstwa Spraw Zagranicznych: bez wizy na pobyt do 14 dni, którego nie można przedłużyć. Na dłuższą podróż złóż przed wylotem wniosek o turystyczną e-wizę na evisa.rop.gov.om (OMR 20, jednokrotny wjazd, do 30 dni).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.fm.gov.om/en/visitors/entry-visas/",
+            "https://www.diplomatie.gouv.fr/fr/information-par-pays/oman/conseils-aux-voyageurs-entree-sejour"
+          ]
+        },
+        "pt": {
+          "text": "Os passaportes portugueses constam da lista de isenção de visto do Ministério dos Negócios Estrangeiros de Omã: sem visto para uma estadia de até 14 dias, que não pode ser prolongada. Para uma viagem mais longa, peça antes de voar o visto eletrónico de turista em evisa.rop.gov.om (OMR 20, entrada única, até 30 dias).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.fm.gov.om/en/visitors/entry-visas/",
+            "https://www.diplomatie.gouv.fr/fr/information-par-pays/oman/conseils-aux-voyageurs-entree-sejour"
+          ]
+        },
+        "cs": {
+          "text": "České pasy jsou na seznamu zemí osvobozených od víz, který vede ománské ministerstvo zahraničí: bez víza na pobyt až 14 dní, který nelze prodloužit. Na delší cestu požádejte před odletem o turistické e-vízum na evisa.rop.gov.om (OMR 20, jeden vstup, až 30 dní).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.fm.gov.om/en/visitors/entry-visas/",
+            "https://www.diplomatie.gouv.fr/fr/information-par-pays/oman/conseils-aux-voyageurs-entree-sejour"
+          ]
+        },
+        "ro": {
+          "text": "Pașapoartele românești se află pe lista țărilor scutite de viză a Ministerului de Externe al Omanului: fără viză pentru o ședere de cel mult 14 zile, care nu poate fi prelungită. Pentru o călătorie mai lungă, solicitați înainte de zbor viza electronică turistică pe evisa.rop.gov.om (OMR 20, o singură intrare, până la 30 de zile).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.fm.gov.om/en/visitors/entry-visas/",
+            "https://www.diplomatie.gouv.fr/fr/information-par-pays/oman/conseils-aux-voyageurs-entree-sejour"
+          ]
+        },
+        "hu": {
+          "text": "A magyar útlevél szerepel az ománi Külügyminisztérium vízummentességi listáján: legfeljebb 14 napos tartózkodáshoz nem kell vízum, és ez a tartózkodás nem hosszabbítható meg. Hosszabb úthoz a repülés előtt igényelje a turista e-vízumot az evisa.rop.gov.om oldalon (OMR 20, egyszeri belépés, legfeljebb 30 nap).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.fm.gov.om/en/visitors/entry-visas/",
+            "https://www.diplomatie.gouv.fr/fr/information-par-pays/oman/conseils-aux-voyageurs-entree-sejour"
+          ]
+        }
+      }
+    },
+    {
+      "country": "jordan",
+      "guide": "entry-jordan",
+      "kind": "visa",
+      "checkedOn": "2026-11-29",
+      "visa": {
+        "en": "Visa on arrival: UK, EU, Norwegian and Swiss passports are not on the Interior Ministry's prior-approval list, so you buy a single-entry visa at Queen Alia airport or Aqaba's airport for JOD 40; it allows a stay of one month. A Jordan Pass (from JOD 70) bought before arrival waives the fee if you stay at least two whole nights (three days). Arrivals at Aqaba's port, airport or land border, except Wadi Araba, get the Aqaba special economic zone visa free of charge if they leave within one month through the same border.",
+        "de": "Visum bei Ankunft: Britische, EU-, norwegische und Schweizer Pässe stehen nicht auf der Liste des Innenministeriums für die vorherige Genehmigung; Sie kaufen daher am Flughafen Queen Alia oder am Flughafen von Aqaba ein Visum für die einmalige Einreise für JOD 40; es erlaubt einen Aufenthalt von einem Monat. Ein vor der Ankunft gekaufter Jordan Pass (ab JOD 70) erlässt die Gebühr, wenn Sie mindestens zwei volle Nächte (drei Tage) bleiben. Wer über den Hafen, den Flughafen oder eine Landgrenze von Aqaba einreist, außer über Wadi Araba, erhält ein kostenloses Visum der Sonderwirtschaftszone, wenn er innerhalb eines Monats über dieselbe Grenze ausreist.",
+        "fr": "Visa à l’arrivée : les passeports britanniques, de l’UE, norvégiens et suisses ne figurent pas sur la liste des nationalités soumises à autorisation préalable du ministère de l’Intérieur ; vous achetez donc un visa à entrée unique à l’aéroport Queen Alia ou à l’aéroport d’Aqaba pour JOD 40 ; il permet un séjour d’un mois. Un Jordan Pass (à partir de JOD 70) acheté avant l’arrivée dispense de ces frais si vous restez au moins deux nuits complètes (trois jours). Les voyageurs qui arrivent par le port, l’aéroport ou la frontière terrestre d’Aqaba, sauf Wadi Araba, obtiennent gratuitement le visa de la zone spéciale s’ils repartent dans un délai d’un mois par la même frontière.",
+        "it": "Visto all'arrivo: i passaporti britannici, UE, norvegesi e svizzeri non sono nell'elenco del Ministero dell'Interno delle nazionalità soggette ad autorizzazione preventiva, quindi acquistate un visto a ingresso singolo all'aeroporto Queen Alia o all'aeroporto di Aqaba per JOD 40; consente un soggiorno di un mese. Un Jordan Pass (da JOD 70) acquistato prima dell'arrivo vi esenta dalla tassa del visto se restate almeno due notti intere (tre giorni). Chi arriva al porto, all'aeroporto o al confine terrestre di Aqaba, tranne Wadi Araba, riceve un visto gratuito della zona economica speciale se lascia il paese entro un mese dalla stessa frontiera.",
+        "es": "Visado a la llegada: los pasaportes británicos, de la UE, noruegos y suizos no están en la lista de aprobación previa del Ministerio del Interior, así que compras un visado de una sola entrada en el aeropuerto Reina Alia o en el aeropuerto de Áqaba por JOD 40; permite una estancia de un mes. Un Jordan Pass (desde JOD 70) comprado antes de la llegada te exime de la tasa si te quedas al menos dos noches completas (tres días). Quienes llegan por el puerto, el aeropuerto o la frontera terrestre de Áqaba, salvo Wadi Araba, obtienen un visado gratuito de la zona si salen en el plazo de un mes por la misma frontera.",
+        "sv": "Visum vid ankomst: brittiska pass, EU-pass samt norska och schweiziska pass finns inte på inrikesministeriets lista över nationaliteter som behöver förhandsgodkännande, så du köper ett visum för en inresa på Queen Alia-flygplatsen eller Aqabas flygplats för JOD 40; det tillåter en vistelse på en månad. Ett Jordan Pass (från JOD 70) som köps före ankomsten slopar avgiften om du stannar minst två hela nätter (tre dagar). Anländer du via Aqabas hamn, flygplats eller landgräns, utom Wadi Araba, får du ett kostnadsfritt zonvisum om du reser ut inom en månad via samma gränsövergång.",
+        "nl": "Visum bij aankomst: Britse, EU-, Noorse en Zwitserse paspoorten staan niet op de lijst van het ministerie van Binnenlandse Zaken met nationaliteiten die vooraf toestemming nodig hebben, dus je koopt op de luchthaven Queen Alia of de luchthaven van Aqaba een visum voor één binnenkomst voor JOD 40; daarmee mag je één maand blijven. Met een Jordan Pass (vanaf JOD 70) die je vóór aankomst koopt, vervallen de kosten als je minstens twee volle nachten (drie dagen) blijft. Kom je aan via de haven, de luchthaven of de landgrens van Aqaba, behalve Wadi Araba, dan krijg je een gratis zonevisum als je binnen één maand via dezelfde grens vertrekt.",
+        "da": "Visum ved ankomst: britiske pas, EU-pas, norske og schweiziske pas står ikke på indenrigsministeriets liste over nationaliteter, der skal have forhåndsgodkendelse, så du køber et visum til én indrejse i Queen Alia-lufthavnen eller Aqabas lufthavn for JOD 40; det giver ophold i én måned. Et Jordan Pass (fra JOD 70) købt før ankomsten fritager dig for gebyret, hvis du bliver mindst to hele nætter (tre dage). Ankommer du til Aqabas havn, lufthavn eller landegrænse, undtagen Wadi Araba, får du et gratis zonevisum, hvis du rejser ud inden for én måned gennem den samme grænseovergang.",
+        "no": "Visum ved ankomst: britiske pass, EU-pass, norske og sveitsiske pass står ikke på innenriksdepartementets liste over nasjonaliteter som trenger forhåndsgodkjenning, så du kjøper et visum for én innreise på Queen Alia-flyplassen eller flyplassen i Aqaba for JOD 40; det gir et opphold på én måned. Et Jordan Pass (fra JOD 70) kjøpt før ankomst fjerner gebyret hvis du blir minst to hele netter (tre dager). Ankommer du Aqabas havn, flyplass eller landegrense, unntatt Wadi Araba, får du et gratis sonevisum hvis du reiser ut innen én måned over den samme grensen.",
+        "fi": "Viisumi saapuessa: Britannian, EU-maiden, Norjan ja Sveitsin passit eivät ole sisäministeriön ennakkohyväksyntää vaativien listalla, joten ostat kertaviisumin Queen Alian lentoasemalta tai Akaban lentoasemalta hintaan JOD 40; se sallii kuukauden oleskelun. Ennen saapumista ostettu Jordan Pass (alkaen JOD 70) poistaa maksun, jos viivyt vähintään kaksi kokonaista yötä (kolme päivää). Akaban satamaan, lentoasemalle tai maarajalle saapuvat, Wadi Arabaa lukuun ottamatta, saavat Akaban erityisalueen viisumin maksutta, jos he lähtevät kuukauden kuluessa saman rajan kautta.",
+        "pl": "Wiza po przylocie: paszportów brytyjskich, unijnych, norweskich i szwajcarskich nie ma na liście wcześniejszej zgody Ministerstwa Spraw Wewnętrznych, więc wizę jednokrotnego wjazdu kupujesz na lotnisku Queen Alia albo na lotnisku w Akabie za JOD 40; pozwala ona na pobyt przez jeden miesiąc. Jordan Pass (od JOD 70) kupiony przed przyjazdem znosi tę opłatę, jeśli zostajesz co najmniej dwie pełne noce (trzy dni). Osoby, które przybywają do portu, na lotnisko lub na granicę lądową Akaby, z wyjątkiem przejścia Wadi Araba, dostają bezpłatną wizę strefową, jeśli wyjadą w ciągu jednego miesiąca przez tę samą granicę.",
+        "pt": "Visto à chegada: os passaportes britânicos, da UE, noruegueses e suíços não constam da lista de aprovação prévia do Ministério do Interior, por isso compra um visto de entrada única no aeroporto Rainha Alia ou no aeroporto de Aqaba por JOD 40; o visto permite uma estadia de um mês. Um Jordan Pass (a partir de JOD 70) comprado antes da chegada dispensa a taxa se ficar pelo menos duas noites completas (três dias). Quem chega pelo porto, pelo aeroporto ou pela fronteira terrestre de Aqaba, exceto Wadi Araba, recebe um visto gratuito da zona se sair no prazo de um mês pela mesma fronteira.",
+        "cs": "Vízum po příletu: britské pasy, pasy EU, norské a švýcarské pasy nejsou na seznamu ministerstva vnitra pro předchozí schválení, takže si jednorázové vízum koupíte na letišti královny Alii nebo na letišti v Akabě za JOD 40; umožňuje pobyt na jeden měsíc. Jordan Pass (od JOD 70) koupený před příjezdem poplatek promíjí, pokud zůstanete alespoň dvě celé noci (tři dny). Kdo přijede do přístavu, na letiště nebo na pozemní hranici v Akabě, kromě přechodu Wadi Araba, dostane bezplatné vízum zóny Akaba, pokud do jednoho měsíce odjede přes stejnou hranici.",
+        "ro": "Viză la sosire: pașapoartele britanice, din UE, norvegiene și elvețiene nu se află pe lista Ministerului de Interne a naționalităților care au nevoie de aprobare prealabilă, așa că o viză cu o singură intrare se cumpără pe aeroportul Queen Alia sau pe aeroportul din Aqaba pentru JOD 40; ea permite un sejur de o lună. Un Jordan Pass (de la JOD 70) cumpărat înainte de sosire scutește de taxă dacă stați cel puțin două nopți întregi (trei zile). Cei care sosesc prin portul, aeroportul sau granița terestră a Aqabei, cu excepția Wadi Araba, primesc gratuit o viză de zonă dacă pleacă în termen de o lună prin același punct de frontieră.",
+        "hu": "Vízum érkezéskor: a brit, uniós, norvég és svájci útlevél nem szerepel a Belügyminisztérium előzetes jóváhagyást igénylő állampolgárságokat felsoroló listáján, így az egyszeri belépésre jogosító vízumot az Alia Királyné repülőtéren vagy az akabai repülőtéren veheti meg JOD 40-ért; ez egy hónapos tartózkodást enged. Az érkezés előtt megvett Jordan Pass (JOD 70-től) elengedi a díjat, ha legalább két teljes éjszakát (három napot) marad. Aki Akaba kikötőjében, repülőterén vagy szárazföldi határán érkezik, Wadi Araba kivételével, ingyenes zónavízumot kap, ha egy hónapon belül ugyanazon a határon távozik."
+      },
+      "before": {
+        "en": "Nothing to file. If Petra is on your route, buy and print a Jordan Pass before you fly. The King Hussein (Allenby) Bridge issues no visas: get an e-visa from the Interior Ministry before you cross there.",
+        "de": "Nichts einzureichen. Wenn Petra auf Ihrer Route liegt, kaufen Sie vor dem Abflug einen Jordan Pass und drucken Sie ihn aus. An der King-Hussein-Brücke (Allenby) werden keine Visa ausgestellt: Besorgen Sie sich ein E-Visum des Innenministeriums, bevor Sie dort die Grenze überqueren.",
+        "fr": "Aucune démarche à effectuer. Si Pétra figure sur votre itinéraire, achetez et imprimez un Jordan Pass avant le vol. Le pont du Roi-Hussein (Allenby) ne délivre aucun visa : obtenez un e-visa auprès du ministère de l’Intérieur avant d’y passer la frontière.",
+        "it": "Nessuna pratica da presentare. Se Petra è sul vostro itinerario, acquistate e stampate un Jordan Pass prima del volo. Il ponte King Hussein (Allenby) non rilascia visti: procuratevi un visto elettronico del Ministero dell'Interno prima di attraversare il confine lì.",
+        "es": "Ningún trámite. Si Petra está en tu ruta, compra e imprime un Jordan Pass antes de volar. El puente Rey Hussein (Allenby) no emite visados: obtén un visado electrónico del Ministerio del Interior antes de cruzar por allí.",
+        "sv": "Inget att fylla i eller lämna in. Om Petra finns på din rutt, köp och skriv ut ett Jordan Pass innan du flyger. King Hussein-bron (Allenby) utfärdar inga visum: skaffa ett e-visum från inrikesministeriet innan du passerar där.",
+        "nl": "Je hoeft niets aan te vragen. Ligt Petra op je route, koop en print dan een Jordan Pass voordat je vliegt. Bij de King Hussein Bridge (Allenby) worden geen visa afgegeven: vraag een e-visum aan bij het ministerie van Binnenlandse Zaken voordat je daar de grens oversteekt.",
+        "da": "Der er intet at indsende. Hvis Petra er på din rute, så køb og print et Jordan Pass, før du flyver. King Hussein-broen (Allenby) udsteder ikke visum: skaf et e-visum fra indenrigsministeriet, før du krydser dér.",
+        "no": "Ingenting å sende inn. Hvis Petra er på ruten din, kjøper du et Jordan Pass og skriver det ut før du flyr. King Hussein-/Allenbybroen utsteder ikke visum: skaff deg et e-visum fra innenriksdepartementet før du krysser der.",
+        "fi": "Mitään ei tarvitse hakea tai ilmoittaa etukäteen. Jos Petra on reitilläsi, osta ja tulosta Jordan Pass ennen lentoa. King Husseinin (Allenbyn) sillalla ei myönnetä viisumeita: hanki sisäministeriön e-viisumi ennen kuin ylität rajan siellä.",
+        "pl": "Nie musisz niczego zgłaszać. Jeśli Petra jest na twojej trasie, kup i wydrukuj Jordan Pass przed wylotem. Most Króla Husajna (Allenby) nie wydaje wiz: zanim przekroczysz tam granicę, uzyskaj e-wizę w Ministerstwie Spraw Wewnętrznych.",
+        "pt": "Nada a tratar. Se Petra estiver no seu percurso, compre e imprima um Jordan Pass antes de voar. A ponte Rei Hussein (Allenby) não emite vistos: obtenha um visto eletrónico do Ministério do Interior antes de atravessar por lá.",
+        "cs": "Není třeba nic vyřizovat. Pokud máte na trase Petru, kupte a vytiskněte si Jordan Pass před odletem. Most krále Husajna (Allenbyho most) víza nevydává: než tudy pojedete, obstarejte si e-vízum od ministerstva vnitra.",
+        "ro": "Nimic de depus. Dacă Petra se află pe traseul dumneavoastră, cumpărați și tipăriți un Jordan Pass înainte de zbor. Podul King Hussein (Allenby) nu eliberează vize: obțineți o viză electronică de la Ministerul de Interne înainte de a trece pe acolo.",
+        "hu": "Semmit sem kell benyújtania. Ha Petra is szerepel az útvonalán, a repülés előtt vegye meg és nyomtassa ki a Jordan Passt. A Huszein Király- (Allenby-) hídon nem adnak ki vízumot: ha ott kel át, előtte szerezzen e-vízumot a Belügyminisztériumtól."
+      },
+      "passport": {
+        "en": "Six months beyond the day you leave: that meets the UK and German rule (six months from arrival) and Canada's (six months beyond departure).",
+        "de": "Sechs Monate über den Tag Ihrer Ausreise hinaus: Das erfüllt die britische und die deutsche Regel (sechs Monate ab der Ankunft) und die kanadische (sechs Monate über die Ausreise hinaus).",
+        "fr": "Six mois au-delà du jour de votre départ : cela satisfait à la règle britannique et allemande (six mois à compter de l’arrivée) et à celle du Canada (six mois au-delà du départ).",
+        "it": "Sei mesi oltre il giorno in cui lasciate il paese: così rispettate la regola britannica e tedesca (sei mesi dall'arrivo) e quella del Canada (sei mesi oltre la partenza).",
+        "es": "Seis meses más allá del día en que salgas: así cumples la norma del Reino Unido y de Alemania (seis meses desde la llegada) y la de Canadá (seis meses más allá de la salida).",
+        "sv": "Sex månader efter den dag du reser ut: det uppfyller den brittiska och den tyska regeln (sex månader från ankomsten) och Kanadas (sex månader efter utresan).",
+        "nl": "Zes maanden na de dag waarop je vertrekt: daarmee voldoe je aan de Britse en Duitse regel (zes maanden vanaf aankomst) en aan die van Canada (zes maanden na vertrek).",
+        "da": "Seks måneder efter den dag, du rejser ud: det opfylder den britiske og den tyske regel (seks måneder fra ankomsten) og Canadas (seks måneder efter udrejsen).",
+        "no": "Seks måneder etter dagen du reiser ut: det oppfyller den britiske og den tyske regelen (seks måneder fra ankomst) og Canadas (seks måneder etter avreise).",
+        "fi": "Kuusi kuukautta lähtöpäiväsi jälkeen: se täyttää Britannian ja Saksan säännön (kuusi kuukautta saapumisesta) ja Kanadan säännön (kuusi kuukautta lähdön jälkeen).",
+        "pl": "Sześć miesięcy po dniu wyjazdu: spełnia to wymóg brytyjski i niemiecki (sześć miesięcy od przyjazdu) oraz kanadyjski (sześć miesięcy po wyjeździe).",
+        "pt": "Seis meses para além do dia em que sai: isso cumpre a regra do Reino Unido e da Alemanha (seis meses a contar da chegada) e a do Canadá (seis meses para além da partida).",
+        "cs": "Šest měsíců po dni odjezdu: tím splníte britské a německé pravidlo (šest měsíců od příjezdu) i kanadské (šest měsíců po odjezdu).",
+        "ro": "Șase luni după ziua plecării: astfel sunt îndeplinite regula Regatului Unit și a Germaniei (șase luni de la sosire) și cea a Canadei (șase luni după plecare).",
+        "hu": "A távozás napján túl hat hónapig érvényes: ez megfelel a brit és a német szabálynak (hat hónap az érkezéstől) és a kanadainak (hat hónap a távozáson túl)."
+      },
+      "official": "https://www.moi.gov.jo/Ar/Pages/الدول_الجنسيات_المقيدة_وغير_المقيدة",
+      "yours": {
+        "de": {
+          "text": "Mit einem deutschen, österreichischen oder Schweizer Pass brauchen Sie ein Visum, aber keinen Antrag im Voraus: Keines dieser Länder steht auf der Liste des Innenministeriums mit den Staatsangehörigkeiten, die eine vorherige Genehmigung brauchen. Kaufen Sie das Visum für die einmalige Einreise bei der Ankunft am Flughafen für JOD 40; es erlaubt einen Aufenthalt von einem Monat. Ein vor der Ankunft gekaufter Jordan Pass erlässt die Gebühr, wenn Sie mindestens zwei volle Nächte (drei Tage) bleiben.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.moi.gov.jo/Ar/Pages/الدول_الجنسيات_المقيدة_وغير_المقيدة",
+            "https://www.jordanpass.jo/Contents/FAQs.aspx"
+          ]
+        },
+        "fr": {
+          "text": "Avec un passeport français, belge, suisse ou luxembourgeois, il vous faut un visa, mais aucune demande à l’avance : aucun de ces pays ne figure sur la liste du ministère de l’Intérieur des nationalités soumises à autorisation préalable. Achetez le visa à entrée unique à l’arrivée à l’aéroport pour JOD 40 ; il permet un séjour d’un mois. Un Jordan Pass acheté avant l’arrivée dispense de ces frais si vous restez au moins deux nuits complètes (trois jours).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.moi.gov.jo/Ar/Pages/الدول_الجنسيات_المقيدة_وغير_المقيدة",
+            "https://www.jordanpass.jo/Contents/FAQs.aspx"
+          ]
+        },
+        "it": {
+          "text": "Con un passaporto italiano vi serve un visto, ma nessuna domanda in anticipo: l'Italia non è nell'elenco del Ministero dell'Interno delle nazionalità soggette ad autorizzazione preventiva. Acquistate il visto a ingresso singolo all'arrivo in aeroporto per JOD 40; consente un soggiorno di un mese. Un Jordan Pass acquistato prima dell'arrivo vi esenta dalla tassa del visto se restate almeno due notti intere (tre giorni).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.moi.gov.jo/Ar/Pages/الدول_الجنسيات_المقيدة_وغير_المقيدة",
+            "https://www.jordanpass.jo/Contents/FAQs.aspx"
+          ]
+        },
+        "es": {
+          "text": "Con pasaporte español necesitas visado, pero no tienes que solicitarlo con antelación: España no está en la lista del Ministerio del Interior de nacionalidades que necesitan aprobación previa. Compra el visado de una sola entrada a la llegada al aeropuerto por JOD 40; permite una estancia de un mes. Un Jordan Pass comprado antes de la llegada te exime de la tasa si te quedas al menos dos noches completas (tres días).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.moi.gov.jo/Ar/Pages/الدول_الجنسيات_المقيدة_وغير_المقيدة",
+            "https://www.jordanpass.jo/Contents/FAQs.aspx"
+          ]
+        },
+        "sv": {
+          "text": "Med svenskt pass behöver du visum men ingen ansökan i förväg: Sverige finns inte på inrikesministeriets lista över nationaliteter som behöver förhandsgodkännande. Köp visumet för en inresa vid ankomsten på flygplatsen för JOD 40; det tillåter en vistelse på en månad. Ett Jordan Pass som köps före ankomsten slopar avgiften om du stannar minst två hela nätter (tre dagar).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.moi.gov.jo/Ar/Pages/الدول_الجنسيات_المقيدة_وغير_المقيدة",
+            "https://www.jordanpass.jo/Contents/FAQs.aspx"
+          ]
+        },
+        "nl": {
+          "text": "Met een Nederlands of Belgisch paspoort heb je een visum nodig, maar je hoeft het niet vooraf aan te vragen: geen van deze landen staat op de lijst van het ministerie van Binnenlandse Zaken met nationaliteiten die vooraf toestemming nodig hebben. Koop het visum voor één binnenkomst bij aankomst op de luchthaven voor JOD 40; daarmee mag je één maand blijven. Met een Jordan Pass die je vóór aankomst koopt, vervallen de kosten als je minstens twee volle nachten (drie dagen) blijft.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.moi.gov.jo/Ar/Pages/الدول_الجنسيات_المقيدة_وغير_المقيدة",
+            "https://www.jordanpass.jo/Contents/FAQs.aspx"
+          ]
+        },
+        "da": {
+          "text": "Med dansk pas skal du have visum, men du behøver ikke at søge på forhånd: Danmark står ikke på indenrigsministeriets liste over nationaliteter, der skal have forhåndsgodkendelse. Køb visummet til én indrejse ved ankomsten i lufthavnen for JOD 40; det giver ophold i én måned. Et Jordan Pass købt før ankomsten fritager dig for gebyret, hvis du bliver mindst to hele nætter (tre dage).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.moi.gov.jo/Ar/Pages/الدول_الجنسيات_المقيدة_وغير_المقيدة",
+            "https://www.jordanpass.jo/Contents/FAQs.aspx"
+          ]
+        },
+        "no": {
+          "text": "Med norsk pass trenger du visum, men ingen søknad på forhånd: Norge står ikke på innenriksdepartementets liste over nasjonaliteter som trenger forhåndsgodkjenning. Kjøp visumet for én innreise ved ankomst på flyplassen for JOD 40; det gir et opphold på én måned. Et Jordan Pass kjøpt før ankomst fjerner gebyret hvis du blir minst to hele netter (tre dager).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.moi.gov.jo/Ar/Pages/الدول_الجنسيات_المقيدة_وغير_المقيدة",
+            "https://www.jordanpass.jo/Contents/FAQs.aspx"
+          ]
+        },
+        "fi": {
+          "text": "Suomen passilla tarvitset viisumin mutta et etukäteen tehtävää hakemusta: Suomi ei ole sisäministeriön listalla kansalaisuuksista, jotka tarvitsevat ennakkohyväksynnän. Osta kertaviisumi saapuessasi lentoasemalta hintaan JOD 40; se sallii kuukauden oleskelun. Ennen saapumista ostettu Jordan Pass poistaa maksun, jos viivyt vähintään kaksi kokonaista yötä (kolme päivää).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.moi.gov.jo/Ar/Pages/الدول_الجنسيات_المقيدة_وغير_المقيدة",
+            "https://www.jordanpass.jo/Contents/FAQs.aspx"
+          ]
+        },
+        "pl": {
+          "text": "Z polskim paszportem potrzebujesz wizy, ale nie musisz składać wniosku z wyprzedzeniem: Polski nie ma na liście narodowości Ministerstwa Spraw Wewnętrznych, które potrzebują wcześniejszej zgody. Wizę jednokrotnego wjazdu kup po przylocie na lotnisku za JOD 40; pozwala ona na pobyt przez jeden miesiąc. Jordan Pass kupiony przed przyjazdem znosi tę opłatę, jeśli zostajesz co najmniej dwie pełne noce (trzy dni).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.moi.gov.jo/Ar/Pages/الدول_الجنسيات_المقيدة_وغير_المقيدة",
+            "https://www.jordanpass.jo/Contents/FAQs.aspx"
+          ]
+        },
+        "pt": {
+          "text": "Com passaporte português, precisa de visto, mas não de um pedido com antecedência: Portugal não consta da lista do Ministério do Interior das nacionalidades que precisam de aprovação prévia. Compre o visto de entrada única à chegada, no aeroporto, por JOD 40; o visto permite uma estadia de um mês. Um Jordan Pass comprado antes da chegada dispensa a taxa se ficar pelo menos duas noites completas (três dias).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.moi.gov.jo/Ar/Pages/الدول_الجنسيات_المقيدة_وغير_المقيدة",
+            "https://www.jordanpass.jo/Contents/FAQs.aspx"
+          ]
+        },
+        "cs": {
+          "text": "S českým pasem potřebujete vízum, ale nemusíte o ně žádat předem: Česko není na seznamu národností, které podle ministerstva vnitra potřebují předchozí schválení. Jednorázové vízum si kupte po příletu na letišti za JOD 40; umožňuje pobyt na jeden měsíc. Jordan Pass koupený před příjezdem poplatek promíjí, pokud zůstanete alespoň dvě celé noci (tři dny).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.moi.gov.jo/Ar/Pages/الدول_الجنسيات_المقيدة_وغير_المقيدة",
+            "https://www.jordanpass.jo/Contents/FAQs.aspx"
+          ]
+        },
+        "ro": {
+          "text": "Cu pașaport românesc aveți nevoie de viză, dar nu de o cerere depusă în prealabil: România nu se află pe lista Ministerului de Interne a naționalităților care au nevoie de aprobare prealabilă. Cumpărați viza cu o singură intrare la sosire, pe aeroport, pentru JOD 40; ea permite un sejur de o lună. Un Jordan Pass cumpărat înainte de sosire scutește de taxă dacă stați cel puțin două nopți întregi (trei zile).",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.moi.gov.jo/Ar/Pages/الدول_الجنسيات_المقيدة_وغير_المقيدة",
+            "https://www.jordanpass.jo/Contents/FAQs.aspx"
+          ]
+        },
+        "hu": {
+          "text": "Magyar útlevéllel vízum kell, de előzetes kérelem nem: Magyarország nem szerepel a Belügyminisztérium azon listáján, amely az előzetes jóváhagyásra kötelezett állampolgárságokat sorolja fel. Az egyszeri belépésre jogosító vízumot érkezéskor a repülőtéren vegye meg JOD 40-ért; ez egy hónapos tartózkodást enged. Az érkezés előtt megvett Jordan Pass elengedi a díjat, ha legalább két teljes éjszakát (három napot) marad.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.moi.gov.jo/Ar/Pages/الدول_الجنسيات_المقيدة_وغير_المقيدة",
+            "https://www.jordanpass.jo/Contents/FAQs.aspx"
+          ]
+        }
+      }
+    },
+    {
+      "country": "egypt",
+      "guide": "entry-egypt",
+      "kind": "visa",
+      "checkedOn": "2026-11-28",
+      "visa": {
+        "en": "Visa needed, bought online or on arrival. E-visa from visa2egypt.gov.eg: USD 30 single entry, USD 65 multiple entries; the UK, every EU member, Norway and Switzerland are on its list. Visa on arrival: USD 30 in cash, valid for up to 30 days, for UK, EU and Norwegian passports (USD 36 as a digital visa at Cairo airport). UK and EU citizens who fly into Sharm el-Sheikh and stay under 15 days only in Sharm el-Sheikh, Dahab, Nuweiba or Taba get a free entry stamp instead.",
+        "de": "Visum nötig, online oder bei der Ankunft gekauft. E-Visum über visa2egypt.gov.eg: USD 30 für die einmalige Einreise, USD 65 für die mehrfache Einreise; das Vereinigte Königreich, alle EU-Mitgliedstaaten, Norwegen und die Schweiz stehen auf der Liste des Portals. Visum bei Ankunft: USD 30 in bar, bis zu 30 Tage gültig, für britische, EU- und norwegische Pässe (USD 36 als digitales Visum am Flughafen Kairo). Britische und EU-Staatsangehörige, die nach Scharm El-Scheich fliegen und weniger als 15 Tage ausschließlich in Scharm El-Scheich, Dahab, Nuweiba oder Taba bleiben, erhalten stattdessen einen kostenlosen Einreisestempel.",
+        "fr": "Visa obligatoire, acheté en ligne ou à l’arrivée. E-visa sur visa2egypt.gov.eg : USD 30 pour une entrée unique, USD 65 pour des entrées multiples ; le Royaume-Uni, tous les États membres de l’UE, la Norvège et la Suisse figurent sur sa liste. Visa à l’arrivée : USD 30 en espèces, valable jusqu’à 30 jours, pour les passeports britanniques, de l’UE et norvégiens (USD 36 sous forme de visa numérique à l’aéroport du Caire). Les citoyens britanniques et de l’UE qui arrivent en avion à Charm el-Cheikh et restent moins de 15 jours uniquement à Charm el-Cheikh, Dahab, Nuweiba ou Taba obtiennent à la place un tampon d’entrée gratuit.",
+        "it": "Serve un visto, acquistato online o all'arrivo. Visto elettronico su visa2egypt.gov.eg: USD 30 per un ingresso singolo, USD 65 per ingressi multipli; il Regno Unito, tutti gli Stati membri dell'UE, la Norvegia e la Svizzera sono nel suo elenco. Visto all'arrivo: USD 30 in contanti, valido fino a 30 giorni, per i passaporti britannici, UE e norvegesi (USD 36 come visto digitale all'aeroporto del Cairo). I cittadini britannici e dell'UE che arrivano in aereo a Sharm el-Sheikh e restano meno di 15 giorni soltanto a Sharm el-Sheikh, Dahab, Nuweiba o Taba ricevono invece un timbro d'ingresso gratuito.",
+        "es": "Visado necesario, comprado en línea o a la llegada. Visado electrónico de visa2egypt.gov.eg: USD 30 una sola entrada, USD 65 entradas múltiples; el Reino Unido, todos los miembros de la UE, Noruega y Suiza están en su lista. Visado a la llegada: USD 30 en efectivo, válido hasta 30 días, para pasaportes británicos, de la UE y noruegos (USD 36 como visado digital en el aeropuerto de El Cairo). Los ciudadanos británicos y de la UE que vuelan a Sharm el-Sheij y se quedan menos de 15 días solo en Sharm el-Sheij, Dahab, Nuweiba o Taba reciben en su lugar un sello de entrada gratuito.",
+        "sv": "Visum krävs och köps online eller vid ankomsten. E-visum från visa2egypt.gov.eg: USD 30 för en inresa, USD 65 för flera inresor; Storbritannien, alla EU-länder, Norge och Schweiz finns på portalens lista. Visum vid ankomst: USD 30 kontant, giltigt i upp till 30 dagar, för brittiska pass, EU-pass och norska pass (USD 36 som digitalt visum på Kairos flygplats). Brittiska medborgare och EU-medborgare som flyger till Sharm el-Sheikh och stannar kortare tid än 15 dagar och bara i Sharm el-Sheikh, Dahab, Nuweiba eller Taba får i stället en kostnadsfri inresestämpel.",
+        "nl": "Visum nodig, online of bij aankomst te koop. E-visum via visa2egypt.gov.eg: USD 30 voor één binnenkomst, USD 65 voor meerdere binnenkomsten; het VK, alle EU-lidstaten, Noorwegen en Zwitserland staan op de lijst van dat portaal. Visum bij aankomst: USD 30 contant, maximaal 30 dagen geldig, voor Britse, EU- en Noorse paspoorten (USD 36 als digitaal visum op de luchthaven van Caïro). Britse en EU-burgers die naar Sharm-el-Sheikh vliegen en korter dan 15 dagen uitsluitend in Sharm-el-Sheikh, Dahab, Nuweiba of Taba verblijven, krijgen in plaats daarvan een gratis inreisstempel.",
+        "da": "Visum kræves og købes online eller ved ankomsten. E-visum fra visa2egypt.gov.eg: USD 30 for én indrejse, USD 65 for flere indrejser; Storbritannien, alle EU-lande, Norge og Schweiz står på portalens liste. Visum ved ankomst: USD 30 kontant, gyldigt i op til 30 dage, for britiske, EU- og norske pas (USD 36 som digitalt visum i Kairos lufthavn). Britiske statsborgere og EU-borgere, der flyver til Sharm el-Sheikh og bliver under 15 dage og kun i Sharm el-Sheikh, Dahab, Nuweiba eller Taba, får i stedet et gratis indrejsestempel.",
+        "no": "Visum kreves, kjøpt på nett eller ved ankomst. E-visum fra visa2egypt.gov.eg: USD 30 for én innreise, USD 65 for flere innreiser; Storbritannia, alle EU-land, Norge og Sveits står på listen der. Visum ved ankomst: USD 30 kontant, gyldig i opptil 30 dager, for britiske pass, EU-pass og norske pass (USD 36 som digitalt visum på flyplassen i Kairo). Britiske borgere og EU-borgere som flyr til Sharm el-Sheikh og blir under 15 dager bare i Sharm el-Sheikh, Dahab, Nuweiba eller Taba, får i stedet et gratis innreisestempel.",
+        "fi": "Viisumi tarvitaan, ja sen voi ostaa verkosta tai saapuessa. E-viisumi osoitteesta visa2egypt.gov.eg: USD 30 kertamaahantulolla, USD 65 monikertaisella maahantulolla; Britannia, kaikki EU:n jäsenmaat, Norja ja Sveitsi ovat sen listalla. Saapumisviisumi: USD 30 käteisenä, voimassa enintään 30 päivää, Britannian, EU-maiden ja Norjan passeille (USD 36 digitaalisena viisumina Kairon lentoasemalla). Britannian ja EU-maiden kansalaiset, jotka lentävät Sharm el-Sheikhiin ja oleskelevat alle 15 päivää ainoastaan Sharm el-Sheikhissä, Dahabissa, Nuweibassa tai Tabassa, saavat viisumin sijaan ilmaisen maahantuloleiman.",
+        "pl": "Wiza jest potrzebna; kupujesz ją online albo po przylocie. E-wiza z visa2egypt.gov.eg: USD 30 za jednokrotny wjazd, USD 65 za wielokrotny wjazd; Wielka Brytania, wszystkie państwa UE, Norwegia i Szwajcaria są na jej liście. Wiza po przylocie: USD 30 gotówką, ważna do 30 dni, dla paszportów brytyjskich, unijnych i norweskich (USD 36 jako wiza cyfrowa na lotnisku w Kairze). Obywatele Wielkiej Brytanii i UE, którzy przylatują do Szarm el-Szejk i zostają krócej niż 15 dni wyłącznie w Szarm el-Szejk, Dahabie, Nuweibie lub Tabie, dostają zamiast niej bezpłatną pieczątkę wjazdową.",
+        "pt": "Visto necessário, comprado online ou à chegada. Visto eletrónico de visa2egypt.gov.eg: USD 30 para uma entrada única, USD 65 para entradas múltiplas; o Reino Unido, todos os Estados-Membros da UE, a Noruega e a Suíça constam da sua lista. Visto à chegada: USD 30 em numerário, válido por até 30 dias, para passaportes britânicos, da UE e noruegueses (USD 36 como visto digital no aeroporto do Cairo). Os cidadãos do Reino Unido e da UE que voam para Sharm el-Sheikh e ficam menos de 15 dias apenas em Sharm el-Sheikh, Dahab, Nuweiba ou Taba recebem, em vez disso, um carimbo de entrada gratuito.",
+        "cs": "Vízum je nutné, koupíte ho online nebo po příletu. E-vízum z visa2egypt.gov.eg: 30 USD pro jeden vstup, 65 USD pro více vstupů; na jeho seznamu jsou Spojené království, všechny členské státy EU, Norsko a Švýcarsko. Vízum po příletu: 30 USD v hotovosti, platí až 30 dní, pro britské pasy, pasy EU a norské pasy (36 USD jako digitální vízum na letišti v Káhiře). Občané Spojeného království a EU, kteří přiletí do Šarm aš-Šajchu a zůstanou méně než 15 dní jen v Šarm aš-Šajchu, Dahabu, Nuvajbě nebo Tabě, dostanou místo víza bezplatné vstupní razítko.",
+        "ro": "Viză necesară, cumpărată online sau la sosire. Viză electronică de pe visa2egypt.gov.eg: USD 30 pentru o singură intrare, USD 65 pentru intrări multiple; Regatul Unit, toate statele membre ale UE, Norvegia și Elveția se află pe lista portalului. Viză la sosire: USD 30 în numerar, valabilă până la 30 de zile, pentru pașapoartele britanice, din UE și norvegiene (USD 36 ca viză digitală pe aeroportul din Cairo). Cetățenii britanici și ai UE care zboară la Sharm el-Sheikh și stau mai puțin de 15 zile doar în Sharm el-Sheikh, Dahab, Nuweiba sau Taba primesc în schimb o ștampilă de intrare gratuită.",
+        "hu": "Vízum kell, amely online vagy érkezéskor vehető meg. E-vízum a visa2egypt.gov.eg oldalról: USD 30 egyszeri belépésre, USD 65 többszöri belépésre; az Egyesült Királyság, minden uniós tagállam, Norvégia és Svájc szerepel a listáján. Érkezési vízum: USD 30 készpénzben, legfeljebb 30 napig érvényes, brit, uniós és norvég útlevélhez (a kairói repülőtéren digitális vízumként USD 36). Azok a brit és uniós állampolgárok, akik Sarm es-Sejkbe repülnek, és 15 napnál rövidebb ideig kizárólag Sarm es-Sejkben, Dahabban, Nuweibában vagy Tabában tartózkodnak, ehelyett ingyenes belépési bélyegzőt kapnak."
+      },
+      "before": {
+        "en": "E-visa: apply at least 7 days before you fly and print it. Visa on arrival: bring USD 30 in cash; at Cairo, pay USD 36 by card at the machines or in cash at the bank counters.",
+        "de": "E-Visum: Beantragen Sie es mindestens 7 Tage vor dem Abflug und drucken Sie es aus. Visum bei Ankunft: Bringen Sie USD 30 in bar mit; in Kairo zahlen Sie USD 36 mit Karte an den Automaten oder bar an den Bankschaltern.",
+        "fr": "E-visa : faites la demande au moins 7 jours avant le vol et imprimez-le. Visa à l’arrivée : prévoyez USD 30 en espèces ; au Caire, payez USD 36 par carte aux bornes ou en espèces aux guichets des banques.",
+        "it": "Visto elettronico: richiedetelo almeno 7 giorni prima del volo e stampatelo. Visto all'arrivo: portate USD 30 in contanti; al Cairo pagate USD 36 con carta ai terminali self-service o in contanti agli sportelli bancari.",
+        "es": "Visado electrónico: solicítalo al menos 7 días antes de volar e imprímelo. Visado a la llegada: lleva USD 30 en efectivo; en El Cairo, paga USD 36 con tarjeta en las máquinas o en efectivo en los mostradores de los bancos.",
+        "sv": "E-visum: ansök minst 7 dagar innan du flyger och skriv ut det. Visum vid ankomst: ta med USD 30 kontant; i Kairo betalar du USD 36 med kort i automaterna eller kontant vid bankluckorna.",
+        "nl": "E-visum: vraag het minstens 7 dagen voordat je vliegt aan en print het. Visum bij aankomst: neem USD 30 contant mee; in Caïro betaal je USD 36 met een kaart bij de automaten of contant bij de bankbalies.",
+        "da": "E-visum: ansøg mindst 7 dage, før du flyver, og print det. Visum ved ankomst: medbring USD 30 kontant; i Kairo betaler du USD 36 med kort i automaterne eller kontant ved bankskrankerne.",
+        "no": "E-visum: søk minst 7 dager før du flyr, og skriv det ut. Visum ved ankomst: ta med USD 30 i kontanter; i Kairo betaler du USD 36 med kort i automatene eller kontant ved bankskrankene.",
+        "fi": "E-viisumi: hae sitä vähintään 7 päivää ennen lentoa ja tulosta se. Saapumisviisumi: ota mukaan USD 30 käteisenä; Kairossa maksa USD 36 kortilla automaateilla tai käteisellä pankkitiskeillä.",
+        "pl": "E-wiza: złóż wniosek co najmniej 7 dni przed wylotem i wydrukuj ją. Wiza po przylocie: miej przy sobie USD 30 gotówką; w Kairze zapłać USD 36 kartą w automatach albo gotówką w okienkach banków.",
+        "pt": "Visto eletrónico: faça o pedido pelo menos 7 dias antes de voar e imprima-o. Visto à chegada: leve USD 30 em numerário; no Cairo, pague USD 36 com cartão nas máquinas ou em numerário nos balcões dos bancos.",
+        "cs": "E-vízum: požádejte nejméně 7 dní před odletem a vytiskněte si ho. Vízum po příletu: vezměte si 30 USD v hotovosti; v Káhiře zaplaťte 36 USD kartou u automatů nebo v hotovosti u bankovních přepážek.",
+        "ro": "Viză electronică: depuneți cererea cu cel puțin 7 zile înainte de zbor și tipăriți viza. Viză la sosire: aduceți USD 30 în numerar; la Cairo, plătiți USD 36 cu cardul la automate sau în numerar la ghișeele băncilor.",
+        "hu": "E-vízum: legalább 7 nappal a repülés előtt igényelje, és nyomtassa ki. Érkezési vízum: legyen Önnél USD 30 készpénzben; Kairóban USD 36 fizetendő, kártyával az automatáknál vagy készpénzzel a bankpultoknál."
+      },
+      "passport": {
+        "en": "Valid at least six months beyond the day you leave Egypt, with at least one blank page. Irish passport cards are not accepted.",
+        "de": "Mindestens sechs Monate über den Tag hinaus gültig, an dem Sie Ägypten verlassen, mit mindestens einer leeren Seite. Irische Passkarten werden nicht akzeptiert.",
+        "fr": "Valable au moins six mois au-delà du jour où vous quittez l’Égypte, avec au moins une page vierge. Les cartes-passeports irlandaises ne sont pas acceptées.",
+        "it": "Valido per almeno sei mesi oltre il giorno in cui lasciate l'Egitto, con almeno una pagina libera. Le passport card irlandesi non sono accettate.",
+        "es": "Válido al menos seis meses después del día en que salgas de Egipto, con al menos una página en blanco. Las tarjetas de pasaporte irlandesas no se aceptan.",
+        "sv": "Giltigt i minst sex månader efter den dag du lämnar Egypten, med minst en tom sida. Irländska passkort godtas inte.",
+        "nl": "Nog minstens zes maanden geldig na de dag waarop je Egypte verlaat, met minstens één lege pagina. Ierse paspoortkaarten worden niet geaccepteerd.",
+        "da": "Gyldigt i mindst seks måneder efter den dag, du forlader Egypten, og med mindst én blank side. Irske paskort accepteres ikke.",
+        "no": "Gyldig i minst seks måneder etter dagen du forlater Egypt, med minst én blank side. Irske passkort godtas ikke.",
+        "fi": "Voimassa vähintään kuusi kuukautta sen päivän jälkeen, jona lähdet Egyptistä, ja siinä on oltava vähintään yksi tyhjä sivu. Irlannin passikortteja ei hyväksytä.",
+        "pl": "Ważny co najmniej sześć miesięcy po dniu wyjazdu z Egiptu, z co najmniej jedną pustą stroną. Irlandzkie karty paszportowe nie są akceptowane.",
+        "pt": "Válido por pelo menos seis meses para além do dia em que sai do Egito, com pelo menos uma página em branco. Os cartões de passaporte irlandeses não são aceites.",
+        "cs": "Platný ještě nejméně šest měsíců po dni, kdy z Egypta odjedete, s alespoň jednou prázdnou stránkou. Irské pasové karty se nepřijímají.",
+        "ro": "Valabil cel puțin șase luni după ziua în care părăsiți Egiptul, cu cel puțin o pagină liberă. Cărțile de pașaport irlandeze (passport cards) nu sunt acceptate.",
+        "hu": "Legalább hat hónappal túl érvényes azon a napon, amikor elhagyja Egyiptomot, legalább egy üres oldallal. Az ír útlevélkártyát nem fogadják el."
+      },
+      "official": "https://www.visa2egypt.gov.eg/eVisa/Home",
+      "yours": {
+        "de": {
+          "text": "Mit einem deutschen oder österreichischen Reisepass brauchen Sie für Ägypten ein Visum: Kaufen Sie das E-Visum auf visa2egypt.gov.eg mindestens 7 Tage vor dem Abflug (USD 30 für die einmalige Einreise, USD 65 für die mehrfache Einreise, Zahlung mit Karte), oder kaufen Sie das Visum bei Ankunft vor den Schaltern der Passkontrolle für USD 30 in bar, bis zu 30 Tage gültig; am Flughafen Kairo ist es ein digitales Visum für USD 36. Wenn Sie nach Scharm El-Scheich fliegen und weniger als 15 Tage ausschließlich in Scharm El-Scheich, Dahab, Nuweiba oder Taba bleiben, ersetzt ein kostenloser Einreisestempel das Visum. Schweizer Pässe stehen auf der E-Visum-Liste, aber die Schweiz gehört nicht zu den Ländern, die das ägyptische Konsulat in London für das Visum bei Ankunft oder den kostenlosen Sinai-Stempel nennt: Nehmen Sie das E-Visum oder fragen Sie vor dem Abflug bei der ägyptischen Botschaft nach. Deutsche Staatsangehörige dürfen auch mit einem Personalausweis und zwei biometrischen Passfotos einreisen, doch Deutschland empfiehlt, mit einem Reisepass zu reisen.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+            "https://egyptconsulate.co.uk/visas/",
+            "https://www.auswaertiges-amt.de/de/service/laender/aegypten-node/aegyptensicherheit-212622"
+          ]
+        },
+        "fr": {
+          "text": "Avec un passeport français, belge ou luxembourgeois, il vous faut un visa pour l’Égypte : achetez l’e-visa sur visa2egypt.gov.eg au moins 7 jours avant le vol (USD 30 pour une entrée unique, USD 65 pour des entrées multiples, payé par carte), ou achetez le visa à l’arrivée, avant les guichets de l’immigration, pour USD 30 en espèces, valable jusqu’à 30 jours ; à l’aéroport du Caire, c’est un visa numérique à USD 36. Si vous arrivez en avion à Charm el-Cheikh et restez moins de 15 jours uniquement à Charm el-Cheikh, Dahab, Nuweiba ou Taba, un tampon d’entrée gratuit remplace le visa. Les passeports suisses figurent sur la liste de l’e-visa, mais la Suisse ne fait pas partie des pays que le consulat d’Égypte à Londres cite pour le visa à l’arrivée ou pour le tampon gratuit du Sinaï : prenez l’e-visa, ou interrogez l’ambassade d’Égypte avant le vol.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+            "https://egyptconsulate.co.uk/visas/"
+          ]
+        },
+        "it": {
+          "text": "Con un passaporto italiano vi serve un visto per l'Egitto: acquistate il visto elettronico su visa2egypt.gov.eg almeno 7 giorni prima del volo (USD 30 per un ingresso singolo, USD 65 per ingressi multipli, con pagamento con carta), oppure acquistate il visto all'arrivo prima dei banchi dell'immigrazione per USD 30 in contanti, valido fino a 30 giorni; all'aeroporto del Cairo è un visto digitale da USD 36. Se arrivate in aereo a Sharm el-Sheikh e restate meno di 15 giorni soltanto a Sharm el-Sheikh, Dahab, Nuweiba o Taba, un timbro d'ingresso gratuito sostituisce il visto.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+            "https://egyptconsulate.co.uk/visas/"
+          ]
+        },
+        "es": {
+          "text": "Con pasaporte español necesitas visado para Egipto: compra el visado electrónico en visa2egypt.gov.eg al menos 7 días antes de volar (USD 30 una sola entrada, USD 65 entradas múltiples, pagado con tarjeta), o compra el visado a la llegada antes de los mostradores de inmigración por USD 30 en efectivo, válido hasta 30 días; en el aeropuerto de El Cairo es un visado digital por USD 36. Si vuelas a Sharm el-Sheij y te quedas menos de 15 días solo en Sharm el-Sheij, Dahab, Nuweiba o Taba, un sello de entrada gratuito sustituye al visado.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+            "https://egyptconsulate.co.uk/visas/"
+          ]
+        },
+        "sv": {
+          "text": "Med svenskt pass behöver du visum till Egypten: köp e-visumet på visa2egypt.gov.eg minst 7 dagar innan du flyger (USD 30 för en inresa, USD 65 för flera inresor, betalas med kort), eller köp visumet vid ankomst före passkontrollen för USD 30 kontant, giltigt i upp till 30 dagar; på Kairos flygplats är det ett digitalt visum för USD 36. Om du flyger till Sharm el-Sheikh och stannar kortare tid än 15 dagar och bara i Sharm el-Sheikh, Dahab, Nuweiba eller Taba ersätter en kostnadsfri inresestämpel visumet.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+            "https://egyptconsulate.co.uk/visas/"
+          ]
+        },
+        "nl": {
+          "text": "Met een Nederlands of Belgisch paspoort heb je een visum nodig voor Egypte: koop het e-visum minstens 7 dagen voordat je vliegt op visa2egypt.gov.eg (USD 30 voor één binnenkomst, USD 65 voor meerdere binnenkomsten, te betalen met een kaart), of koop het visum bij aankomst vóór de immigratiebalies voor USD 30 contant, maximaal 30 dagen geldig; op de luchthaven van Caïro is het een digitaal visum voor USD 36. Als je naar Sharm-el-Sheikh vliegt en korter dan 15 dagen uitsluitend in Sharm-el-Sheikh, Dahab, Nuweiba of Taba verblijft, vervangt een gratis inreisstempel het visum.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+            "https://egyptconsulate.co.uk/visas/"
+          ]
+        },
+        "da": {
+          "text": "Med dansk pas skal du have visum til Egypten: køb e-visummet på visa2egypt.gov.eg mindst 7 dage, før du flyver (USD 30 for én indrejse, USD 65 for flere indrejser, betalt med kort), eller køb visummet ved ankomst før paskontrollen for USD 30 kontant, gyldigt i op til 30 dage; i Kairos lufthavn er det et digitalt visum til USD 36. Hvis du flyver til Sharm el-Sheikh og bliver under 15 dage og kun i Sharm el-Sheikh, Dahab, Nuweiba eller Taba, erstatter et gratis indrejsestempel visummet.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+            "https://egyptconsulate.co.uk/visas/"
+          ]
+        },
+        "no": {
+          "text": "Med norsk pass trenger du visum til Egypt: kjøp e-visumet på visa2egypt.gov.eg minst 7 dager før du flyr (USD 30 for én innreise, USD 65 for flere innreiser, betalt med kort), eller kjøp visum ved ankomst før passkontrollen for USD 30 kontant, gyldig i opptil 30 dager; på flyplassen i Kairo er det et digitalt visum til USD 36. Egypts konsulat i London nevner bare britiske borgere, EU-borgere og amerikanske borgere for det gratis 15-dagersstempelet for Sør-Sinai, så regn ikke med det med norsk pass.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+            "https://egyptconsulate.co.uk/visas/"
+          ]
+        },
+        "fi": {
+          "text": "Suomen passilla tarvitset Egyptiin viisumin: osta e-viisumi osoitteesta visa2egypt.gov.eg vähintään 7 päivää ennen lentoa (USD 30 kertamaahantulolla, USD 65 monikertaisella maahantulolla, maksu kortilla) tai osta saapumisviisumi ennen maahantulotarkastuksen tiskejä hintaan USD 30 käteisenä, voimassa enintään 30 päivää; Kairon lentoasemalla se on digitaalinen viisumi, joka maksaa USD 36. Jos lennät Sharm el-Sheikhiin ja oleskelet alle 15 päivää ainoastaan Sharm el-Sheikhissä, Dahabissa, Nuweibassa tai Tabassa, viisumin korvaa ilmainen maahantuloleima.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+            "https://egyptconsulate.co.uk/visas/"
+          ]
+        },
+        "pl": {
+          "text": "Z polskim paszportem potrzebujesz wizy do Egiptu: kup e-wizę na visa2egypt.gov.eg co najmniej 7 dni przed wylotem (USD 30 za jednokrotny wjazd, USD 65 za wielokrotny wjazd, płatność kartą) albo kup wizę po przylocie przed stanowiskami kontroli granicznej za USD 30 gotówką, ważną do 30 dni; na lotnisku w Kairze jest to wiza cyfrowa za USD 36. Jeśli przylatujesz do Szarm el-Szejk i zostajesz krócej niż 15 dni wyłącznie w Szarm el-Szejk, Dahabie, Nuweibie lub Tabie, wizę zastępuje bezpłatna pieczątka wjazdowa.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+            "https://egyptconsulate.co.uk/visas/"
+          ]
+        },
+        "pt": {
+          "text": "Com passaporte português, precisa de visto para o Egito: compre o visto eletrónico em visa2egypt.gov.eg pelo menos 7 dias antes de voar (USD 30 para uma entrada única, USD 65 para entradas múltiplas, pago com cartão), ou compre o visto à chegada antes dos balcões de imigração por USD 30 em numerário, válido por até 30 dias; no aeroporto do Cairo é um visto digital por USD 36. Se voar para Sharm el-Sheikh e ficar menos de 15 dias apenas em Sharm el-Sheikh, Dahab, Nuweiba ou Taba, um carimbo de entrada gratuito substitui o visto.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+            "https://egyptconsulate.co.uk/visas/"
+          ]
+        },
+        "cs": {
+          "text": "S českým pasem potřebujete do Egypta vízum: kupte si e-vízum na visa2egypt.gov.eg nejméně 7 dní před odletem (30 USD pro jeden vstup, 65 USD pro více vstupů, platí se kartou), nebo si kupte vízum po příletu před pasovou kontrolou za 30 USD v hotovosti, platné až 30 dní; na letišti v Káhiře je to digitální vízum za 36 USD. Pokud přiletíte do Šarm aš-Šajchu a zůstanete méně než 15 dní jen v Šarm aš-Šajchu, Dahabu, Nuvajbě nebo Tabě, nahradí vízum bezplatné vstupní razítko.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+            "https://egyptconsulate.co.uk/visas/"
+          ]
+        },
+        "ro": {
+          "text": "Cu pașaport românesc aveți nevoie de viză pentru Egipt: cumpărați viza electronică pe visa2egypt.gov.eg cu cel puțin 7 zile înainte de zbor (USD 30 pentru o singură intrare, USD 65 pentru intrări multiple, cu plata cu cardul) sau cumpărați viza la sosire, înainte de ghișeele de control al pașapoartelor, pentru USD 30 în numerar, valabilă până la 30 de zile; pe aeroportul din Cairo este o viză digitală de USD 36. Dacă zburați la Sharm el-Sheikh și stați mai puțin de 15 zile doar în Sharm el-Sheikh, Dahab, Nuweiba sau Taba, o ștampilă de intrare gratuită înlocuiește viza.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+            "https://egyptconsulate.co.uk/visas/"
+          ]
+        },
+        "hu": {
+          "text": "Magyar útlevéllel Egyiptomba vízum kell: az e-vízumot a visa2egypt.gov.eg oldalon legalább 7 nappal a repülés előtt vegye meg (USD 30 egyszeri belépésre, USD 65 többszöri belépésre, kártyás fizetéssel), vagy az érkezési vízumot az útlevél-ellenőrzés előtt vegye meg USD 30-ért készpénzben, amely legfeljebb 30 napig érvényes; a kairói repülőtéren ez digitális vízum USD 36-ért. Ha Sarm es-Sejkbe repül, és 15 napnál rövidebb ideig kizárólag Sarm es-Sejkben, Dahabban, Nuweibában vagy Tabában tartózkodik, egy ingyenes belépési bélyegző helyettesíti a vízumot.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+            "https://egyptconsulate.co.uk/visas/"
+          ]
+        }
+      }
+    },
+    {
+      "country": "morocco",
+      "guide": "entry-morocco",
+      "kind": "free",
+      "checkedOn": "2026-11-28",
+      "visa": {
+        "en": "No visa for a tourist stay of up to 90 days: the UK, every EU country, Switzerland and Norway are on the foreign ministry's visa-exempt list. A longer stay needs an extension from the police. Other passports: check the e-visa portal, acces-maroc.ma, before you book.",
+        "de": "Kein Visum für einen touristischen Aufenthalt von bis zu 90 Tagen: Das Vereinigte Königreich, alle EU-Länder, die Schweiz und Norwegen stehen auf der Liste der visumbefreiten Länder des Außenministeriums. Für einen längeren Aufenthalt brauchen Sie eine Verlängerung von der Polizei. Andere Pässe: Prüfen Sie vor der Buchung das E-Visum-Portal acces-maroc.ma.",
+        "fr": "Pas de visa pour un séjour touristique de 90 jours au maximum : le Royaume-Uni, tous les pays de l’UE, la Suisse et la Norvège figurent sur la liste des pays exemptés de visa du ministère des Affaires étrangères. Un séjour plus long nécessite une prolongation délivrée par la police. Autres passeports : consultez le portail du visa électronique, acces-maroc.ma, avant de réserver.",
+        "it": "Nessun visto per un soggiorno turistico fino a 90 giorni: il Regno Unito, tutti i paesi dell'UE, la Svizzera e la Norvegia sono nell'elenco dei paesi esenti dal visto del Ministero degli Esteri. Per un soggiorno più lungo serve una proroga rilasciata dalla polizia. Altri passaporti: controllate il portale del visto elettronico, acces-maroc.ma, prima di prenotare.",
+        "es": "Sin visado para una estancia turística de hasta 90 días: el Reino Unido, todos los países de la UE, Suiza y Noruega están en la lista de exención de visado del Ministerio de Asuntos Exteriores. Una estancia más larga necesita una prórroga de la policía. Otros pasaportes: consulta el portal de visado electrónico, acces-maroc.ma, antes de reservar.",
+        "sv": "Inget visum för en turistvistelse på upp till 90 dagar: Storbritannien, alla EU-länder, Schweiz och Norge finns på utrikesministeriets lista över visumbefriade länder. En längre vistelse kräver en förlängning från polisen. Andra pass: kontrollera e-visumportalen, acces-maroc.ma, innan du bokar.",
+        "nl": "Geen visum voor een toeristisch verblijf van maximaal 90 dagen: het VK, alle EU-landen, Zwitserland en Noorwegen staan op de lijst van visumvrije landen van het ministerie van Buitenlandse Zaken. Voor een langer verblijf heb je een verlenging van de politie nodig. Andere paspoorten: controleer het e-visumportaal, acces-maroc.ma, voordat je boekt.",
+        "da": "Intet visum til et turistophold på op til 90 dage: Storbritannien, alle EU-lande, Schweiz og Norge står på udenrigsministeriets liste over visumfrie lande. Et længere ophold kræver en forlængelse fra politiet. Andre pas: tjek e-visumportalen, acces-maroc.ma, før du booker.",
+        "no": "Ikke visum for et turistopphold på opptil 90 dager: Storbritannia, alle EU-land, Sveits og Norge står på utenriksdepartementets liste over visumfrie land. Et lengre opphold krever en forlengelse fra politiet. Andre pass: sjekk e-visumportalen, acces-maroc.ma, før du bestiller.",
+        "fi": "Ei viisumia enintään 90 päivän turistimatkalle: Britannia, kaikki EU-maat, Sveitsi ja Norja ovat ulkoministeriön viisumivapaiden luettelossa. Pidempi oleskelu vaatii poliisilta haettavan pidennyksen. Muut passit: tarkista sähköisen viisumin portaali acces-maroc.ma ennen kuin varaat.",
+        "pl": "Bez wizy na pobyt turystyczny do 90 dni: Wielka Brytania, wszystkie kraje UE, Szwajcaria i Norwegia są na liście państw zwolnionych z obowiązku wizowego prowadzonej przez ministerstwo spraw zagranicznych. Dłuższy pobyt wymaga przedłużenia na policji. Inne paszporty: przed rezerwacją sprawdź portal e-wiz acces-maroc.ma.",
+        "pt": "Sem visto para uma estadia turística de até 90 dias: o Reino Unido, todos os países da UE, a Suíça e a Noruega constam da lista de isenção de visto do Ministério dos Negócios Estrangeiros. Uma estadia mais longa precisa de uma prorrogação concedida pela polícia. Outros passaportes: consulte o portal de vistos eletrónicos, acces-maroc.ma, antes de reservar.",
+        "cs": "Bez víza na turistický pobyt až 90 dní: Spojené království, všechny země EU, Švýcarsko a Norsko jsou na seznamu zemí osvobozených od víza, který vede ministerstvo zahraničí. Delší pobyt vyžaduje prodloužení od policie. Ostatní pasy: před rezervací zkontrolujte portál e-víz acces-maroc.ma.",
+        "ro": "Fără viză pentru un sejur turistic de cel mult 90 de zile: Regatul Unit, toate țările UE, Elveția și Norvegia se află pe lista Ministerului de Externe a țărilor scutite de viză. O ședere mai lungă necesită o prelungire de la poliție. Alte pașapoarte: verificați portalul de viză electronică, acces-maroc.ma, înainte de a rezerva.",
+        "hu": "Legfeljebb 90 napos turisztikai tartózkodáshoz nem kell vízum: az Egyesült Királyság, minden uniós ország, Svájc és Norvégia szerepel a külügyminisztérium vízummentességi listáján. Hosszabb tartózkodáshoz a rendőrségtől kell hosszabbítást kérni. Más útlevelek: foglalás előtt nézze meg az e-vízum portált, az acces-maroc.ma oldalt."
+      },
+      "before": {
+        "en": "Travel on a passport, not an identity card, and leave the drone at home: import is banned without a licence. Carry at most MAD 2,000 in dirham banknotes in or out; declare foreign currency worth MAD 100,000 or more on arrival if you will take any of it out again.",
+        "de": "Reisen Sie mit einem Reisepass, nicht mit einem Personalausweis, und lassen Sie die Drohne zu Hause: Die Einfuhr ist ohne Lizenz verboten. Führen Sie höchstens MAD 2.000 in Dirham-Banknoten ein oder aus; melden Sie Devisen im Wert von MAD 100.000 oder mehr bei der Ankunft an, wenn Sie einen Teil davon wieder ausführen wollen.",
+        "fr": "Voyagez avec un passeport, pas avec une carte d’identité, et laissez le drone à la maison : l’importation est interdite sans licence. Vous pouvez faire entrer ou sortir au maximum MAD 2 000 en billets de dirhams ; déclarez à l’arrivée les devises d’une valeur de MAD 100 000 ou plus si vous comptez en ressortir une partie.",
+        "it": "Viaggiate con il passaporto, non con la carta d'identità, e lasciate il drone a casa: l'importazione è vietata senza licenza. Portate con voi in entrata o in uscita al massimo MAD 2.000 in banconote in dirham; dichiarate all'arrivo la valuta estera di valore pari o superiore a MAD 100.000 se intendete riportarne fuori una parte.",
+        "es": "Viaja con pasaporte, no con documento de identidad, y deja el dron en casa: su importación está prohibida sin licencia. Lleva como máximo MAD 2.000 en billetes de dírham a la entrada o a la salida; declara a la llegada las divisas por valor de MAD 100.000 o más si vas a volver a sacar alguna parte.",
+        "sv": "Res med pass, inte med id-kort, och lämna drönaren hemma: import är förbjuden utan licens. Ta med högst 2 000 MAD i dirhamsedlar in i eller ut ur landet; deklarera utländsk valuta värd 100 000 MAD eller mer vid ankomsten om du kommer att ta med något av den ut igen.",
+        "nl": "Reis met een paspoort, niet met een identiteitskaart, en laat de drone thuis: invoer is verboden zonder vergunning. Neem hooguit MAD 2.000 aan dirhambiljetten mee het land in of uit; geef bij aankomst buitenlandse valuta ter waarde van MAD 100.000 of meer aan als je er iets van weer mee het land uit neemt.",
+        "da": "Rejs på et pas, ikke et identitetskort, og lad dronen blive hjemme: indførsel er forbudt uden licens. Medbring højst MAD 2.000 i dirhamsedler ind eller ud; angiv udenlandsk valuta til en værdi af MAD 100.000 eller mere ved ankomsten, hvis du vil tage noget af den med ud igen.",
+        "no": "Reis med pass, ikke ID-kort, og la dronen bli igjen hjemme: innførsel er forbudt uten tillatelse. Ta med høyst MAD 2 000 i dirhamsedler inn eller ut; deklarer utenlandsk valuta til en verdi av MAD 100 000 eller mer ved ankomst hvis du skal ta noe av den med ut igjen.",
+        "fi": "Matkusta passilla, älä henkilökortilla, ja jätä drooni kotiin: sen maahantuonti on kielletty ilman lupaa. Tuo maahan tai vie maasta enintään MAD 2 000 dirhamiseteleinä; ilmoita saapuessasi ulkomainen valuutta, jonka arvo on MAD 100 000 tai enemmän, jos aiot viedä siitä osankin takaisin pois maasta.",
+        "pl": "Podróżuj z paszportem, nie z dowodem osobistym, a drona zostaw w domu: przywóz bez licencji jest zakazany. Wwieź lub wywieź najwyżej MAD 2 000 w banknotach dirhamowych; walutę obcą o wartości MAD 100 000 lub więcej zadeklaruj po przyjeździe, jeśli jakąkolwiek jej część zamierzasz wywieźć z powrotem.",
+        "pt": "Viaje com passaporte, não com cartão de identidade, e deixe o drone em casa: a importação é proibida sem licença. Leve no máximo MAD 2000 em notas de dirham à entrada ou à saída; declare à chegada moeda estrangeira no valor de MAD 100 000 ou mais se for voltar a levar alguma parte dela para fora do país.",
+        "cs": "Cestujte s pasem, ne s občanským průkazem, a dron nechte doma: dovoz je bez licence zakázán. Při vstupu i výstupu mějte u sebe nejvýše MAD 2 000 v dirhamových bankovkách; cizí měnu v hodnotě MAD 100 000 nebo více přiznejte při příjezdu, pokud budete část z ní zase vyvážet.",
+        "ro": "Călătoriți cu pașaportul, nu cu cartea de identitate, și lăsați drona acasă: importul este interzis fără licență. Puteți intra sau ieși cu cel mult MAD 2.000 în bancnote de dirham; declarați la sosire valuta străină în valoare de MAD 100.000 sau mai mult dacă urmează să scoateți din țară o parte din ea.",
+        "hu": "Útlevéllel utazzon, ne személyi igazolvánnyal, a drónt pedig hagyja otthon: engedély nélkül tilos behozni. Legfeljebb MAD 2000 értékű dirhambankjegyet vihet be vagy ki; a MAD 100 000 vagy annál nagyobb értékű külföldi valutát érkezéskor jelentse be, ha bármennyit is ki akar vinni belőle."
+      },
+      "passport": {
+        "en": "Rules differ: expiry at least three months after arrival (UK), six months' validity at entry (Germany); six months after the day you leave Morocco meets them all. Damaged passports have been refused. Make sure yours is stamped at entry.",
+        "de": "Die Regeln unterscheiden sich: Ablauf frühestens drei Monate nach der Ankunft (Vereinigtes Königreich), sechs Monate Gültigkeit bei der Einreise (Deutschland); sechs Monate nach dem Tag, an dem Sie Marokko verlassen, erfüllen alle. Beschädigte Reisepässe wurden schon zurückgewiesen. Achten Sie darauf, dass Ihrer bei der Einreise gestempelt wird.",
+        "fr": "Les règles diffèrent : expiration au moins trois mois après l’arrivée (Royaume-Uni), six mois de validité à l’entrée (Allemagne) ; six mois après le jour où vous quittez le Maroc satisfont à toutes. Des passeports abîmés ont été refusés. Veillez à ce que le vôtre soit tamponné à l’entrée.",
+        "it": "Le regole variano: scadenza almeno tre mesi dopo l'arrivo (Regno Unito), sei mesi di validità all'ingresso (Germania); sei mesi dopo il giorno in cui lasciate il Marocco le soddisfano tutte. Passaporti danneggiati sono stati respinti. Assicuratevi che il vostro venga timbrato all'ingresso.",
+        "es": "Las normas difieren: caducidad al menos tres meses después de la llegada (Reino Unido), seis meses de validez a la entrada (Alemania); seis meses después del día en que salgas de Marruecos las cumplen todas. Se han rechazado pasaportes dañados. Asegúrate de que te sellen el tuyo a la entrada.",
+        "sv": "Reglerna skiljer sig åt: passet ska gå ut tidigast tre månader efter ankomsten (Storbritannien), sex månaders giltighet vid inresan (Tyskland); sex månader efter den dag du lämnar Marocko uppfyller alla. Skadade pass har nekats. Se till att ditt pass stämplas vid inresan.",
+        "nl": "De regels verschillen: verloopdatum minstens drie maanden na aankomst (VK), zes maanden geldig bij binnenkomst (Duitsland); met zes maanden na de dag waarop je Marokko verlaat voldoe je aan alle regels. Beschadigde paspoorten zijn geweigerd. Zorg dat het jouwe bij binnenkomst wordt gestempeld.",
+        "da": "Reglerne er forskellige: udløb mindst tre måneder efter ankomsten (Storbritannien), seks måneders gyldighed ved indrejsen (Tyskland); seks måneder efter den dag, du forlader Marokko, opfylder dem alle. Beskadigede pas er blevet afvist. Sørg for, at dit bliver stemplet ved indrejsen.",
+        "no": "Reglene varierer: utløp minst tre måneder etter ankomst (Storbritannia), seks måneders gyldighet ved innreise (Tyskland); seks måneder etter dagen du forlater Marokko oppfyller alle. Skadede pass har blitt avvist. Pass på at passet ditt blir stemplet ved innreise.",
+        "fi": "Säännöt vaihtelevat: voimassa vähintään kolme kuukautta saapumisen jälkeen (Britannia), kuuden kuukauden voimassaolo maahan saavuttaessa (Saksa); kuusi kuukautta sen päivän jälkeen, jona lähdet Marokosta, täyttää ne kaikki. Vahingoittuneita passeja on hylätty. Varmista, että passisi leimataan maahan saapuessasi.",
+        "pl": "Zasady się różnią: ważność co najmniej trzy miesiące po przyjeździe (Wielka Brytania), sześć miesięcy ważności w chwili wjazdu (Niemcy); sześć miesięcy po dniu wyjazdu z Maroka spełnia je wszystkie. Zdarzały się odmowy wjazdu z uszkodzonym paszportem. Dopilnuj, by przy wjeździe podbito ci paszport.",
+        "pt": "As regras diferem: caducidade pelo menos três meses depois da chegada (Reino Unido), seis meses de validade à entrada (Alemanha); seis meses depois do dia em que sai de Marrocos cumprem todas. Já foram recusados passaportes danificados. Certifique-se de que o seu é carimbado à entrada.",
+        "cs": "Pravidla se liší: konec platnosti nejméně tři měsíce po příjezdu (Spojené království), platnost šest měsíců při vstupu (Německo); šest měsíců po dni, kdy Maroko opustíte, splní všechna. Poškozené pasy byly odmítnuty. Dbejte na to, abyste při vstupu dostali do pasu razítko.",
+        "ro": "Regulile diferă: expirare la cel puțin trei luni după sosire (Regatul Unit), valabilitate de șase luni la intrare (Germania); șase luni după ziua în care părăsiți Marocul le îndeplinesc pe toate. Pașapoartele deteriorate au fost refuzate. Asigurați-vă că al dumneavoastră este ștampilat la intrare.",
+        "hu": "A szabályok eltérnek: lejárat legalább három hónappal az érkezés után (Egyesült Királyság), belépéskor hat hónapos érvényesség (Németország); a Marokkóból való távozás napja után hat hónapig érvényes útlevél mindegyiknek megfelel. Sérült útleveleket már utasítottak el. Ügyeljen arra, hogy belépéskor lebélyegezzék az útlevelét."
+      },
+      "official": "https://consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+      "yours": {
+        "de": {
+          "text": "Mit einem Reisepass aus Deutschland, Österreich oder der Schweiz brauchen Sie für einen touristischen Aufenthalt von bis zu 90 Tagen kein Visum. Deutschland verlangt einen Reisepass, der bei der Einreise noch sechs Monate gültig ist, und Deutsche können nicht mit einem Personalausweis einreisen, auch nicht bei einem Charterflug oder einer Gruppenreise; ein Reisepass, der nach dem Tag Ihrer Ausreise aus Marokko noch sechs Monate gültig ist, erfüllt jede Regel. Eine Überschreitung der 90 Tage ist eine Straftat. Achten Sie darauf, dass der Beamte Ihren Reisepass bei der Einreise stempelt.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+            "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080"
+          ]
+        },
+        "fr": {
+          "text": "Avec un passeport français, belge, suisse ou luxembourgeois, vous n’avez pas besoin de visa pour un séjour touristique de 90 jours au maximum : le ministère marocain des Affaires étrangères classe tous les pays de l’UE, la Suisse et la Norvège parmi les pays exemptés de visa. Voyagez avec un passeport valable au moins six mois après le jour où vous quittez le Maroc, et non avec une carte d’identité : l’Allemagne indique que les voyageurs munis uniquement d’une carte d’identité sont refoulés. Vérifiez que l’agent tamponne votre passeport à l’entrée.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+            "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080"
+          ]
+        },
+        "it": {
+          "text": "Con un passaporto italiano non vi serve un visto per un soggiorno turistico fino a 90 giorni: il Ministero degli Esteri del Marocco indica tutti i paesi dell'UE, la Svizzera e la Norvegia come esenti dal visto. Viaggiate con un passaporto valido per almeno sei mesi dopo il giorno in cui lasciate il Marocco, non con la carta d'identità: la Germania segnala che i viaggiatori con la sola carta d'identità vengono respinti. Controllate che l'agente timbri il vostro passaporto all'ingresso.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+            "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080"
+          ]
+        },
+        "es": {
+          "text": "Con pasaporte de España no necesitas visado para una estancia turística de hasta 90 días: el Ministerio de Asuntos Exteriores de Marruecos incluye a todos los países de la UE, Suiza y Noruega entre los exentos de visado. Viaja con un pasaporte válido al menos seis meses después del día en que salgas de Marruecos, no con documento de identidad: Alemania indica que a los viajeros que solo llevan documento de identidad se les devuelve. Comprueba que el agente te selle el pasaporte al entrar.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+            "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080"
+          ]
+        },
+        "sv": {
+          "text": "Med pass från Sverige behöver du inget visum för en turistvistelse på upp till 90 dagar: Marockos utrikesministerium listar alla EU-länder, Schweiz och Norge som visumbefriade. Res med ett pass som är giltigt i minst sex månader efter den dag du lämnar Marocko, inte med id-kort: Tyskland uppger att resenärer som bara har ett id-kort skickas tillbaka. Kontrollera att tjänstemannen stämplar ditt pass när du reser in.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+            "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080"
+          ]
+        },
+        "nl": {
+          "text": "Met een paspoort uit Nederland of België heb je geen visum nodig voor een toeristisch verblijf van maximaal 90 dagen: het Marokkaanse ministerie van Buitenlandse Zaken vermeldt alle EU-landen, Zwitserland en Noorwegen als visumvrij. Reis met een paspoort dat nog minstens zes maanden geldig is na de dag waarop je Marokko verlaat, niet met een identiteitskaart: volgens Duitsland worden reizigers met alleen een identiteitskaart teruggestuurd. Controleer of de beambte je paspoort bij binnenkomst stempelt.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+            "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080"
+          ]
+        },
+        "da": {
+          "text": "Med et pas fra Danmark behøver du intet visum til et turistophold på op til 90 dage: Marokkos udenrigsministerium angiver alle EU-lande, Schweiz og Norge som visumfrie. Rejs på et pas, der er gyldigt i mindst seks måneder efter den dag, du forlader Marokko, ikke på et identitetskort: Tyskland oplyser, at rejsende med kun et identitetskort bliver afvist. Tjek, at betjenten stempler dit pas, når du rejser ind.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+            "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080"
+          ]
+        },
+        "no": {
+          "text": "Med pass fra Norge trenger du ikke visum for et turistopphold på opptil 90 dager: Marokkos utenriksdepartement fører opp alle EU-land, Sveits og Norge som visumfrie. Reis med et pass som er gyldig i minst seks måneder etter dagen du forlater Marokko, ikke med ID-kort: Tyskland melder at reisende med bare ID-kort blir avvist. Sjekk at grensebetjenten stempler passet ditt når du reiser inn.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+            "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080"
+          ]
+        },
+        "fi": {
+          "text": "Suomen passilla et tarvitse viisumia enintään 90 päivän turistimatkalle: Marokon ulkoministeriö luettelee kaikki EU-maat, Sveitsin ja Norjan viisumivapaiksi. Matkusta passilla, joka on voimassa vähintään kuusi kuukautta sen päivän jälkeen, jona lähdet Marokosta, älä henkilökortilla: Saksan mukaan pelkällä henkilökortilla matkustavat käännytetään. Tarkista, että virkailija leimaa passisi maahan saapuessasi.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+            "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080"
+          ]
+        },
+        "pl": {
+          "text": "Z paszportem polskim nie potrzebujesz wizy na pobyt turystyczny do 90 dni: marokańskie ministerstwo spraw zagranicznych wymienia wszystkie kraje UE, Szwajcarię i Norwegię jako zwolnione z obowiązku wizowego. Podróżuj z paszportem ważnym co najmniej sześć miesięcy po dniu wyjazdu z Maroka, a nie z dowodem osobistym: Niemcy podają, że podróżni mający tylko dowód osobisty są zawracani. Sprawdź, czy funkcjonariusz podbija ci paszport przy wjeździe.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+            "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080"
+          ]
+        },
+        "pt": {
+          "text": "Com um passaporte de Portugal, não precisa de visto para uma estadia turística de até 90 dias: o Ministério dos Negócios Estrangeiros de Marrocos indica todos os países da UE, a Suíça e a Noruega como isentos de visto. Viaje com um passaporte válido por pelo menos seis meses depois do dia em que sai de Marrocos, não com um cartão de identidade: a Alemanha diz que os viajantes que levam apenas um cartão de identidade são mandados para trás. Confirme que o agente carimba o seu passaporte quando entra.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+            "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080"
+          ]
+        },
+        "cs": {
+          "text": "S pasem České republiky nepotřebujete na turistický pobyt až 90 dní žádné vízum: marocké ministerstvo zahraničí uvádí všechny země EU, Švýcarsko a Norsko jako osvobozené od víza. Cestujte s pasem platným nejméně šest měsíců po dni, kdy Maroko opustíte, ne s občanským průkazem: Německo uvádí, že cestující jen s občanským průkazem jsou vraceni. Zkontrolujte, že vám úředník při vstupu dá do pasu razítko.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+            "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080"
+          ]
+        },
+        "ro": {
+          "text": "Cu pașaport românesc nu aveți nevoie de viză pentru un sejur turistic de cel mult 90 de zile: Ministerul de Externe al Marocului enumeră toate țările UE, Elveția și Norvegia drept scutite de viză. Călătoriți cu un pașaport valabil cel puțin șase luni după ziua în care părăsiți Marocul, nu cu cartea de identitate: Germania precizează că acei călători care au doar carte de identitate sunt trimiși înapoi. Verificați ca ofițerul să vă ștampileze pașaportul la intrare.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+            "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080"
+          ]
+        },
+        "hu": {
+          "text": "Magyar útlevéllel legfeljebb 90 napos turisztikai tartózkodáshoz nem kell vízum: a marokkói külügyminisztérium minden uniós országot, Svájcot és Norvégiát vízummentesként sorol fel. Olyan útlevéllel utazzon, amely a Marokkóból való távozása napja után még legalább hat hónapig érvényes, ne személyi igazolvánnyal: Németország szerint a csak személyi igazolvánnyal érkező utazókat visszafordítják. Ellenőrizze, hogy a határőr belépéskor lebélyegzi-e az útlevelét.",
+          "checkedOn": "2026-11-28",
+          "sources": [
+            "https://consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+            "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080"
+          ]
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "guide": "entry-turkey",
+      "kind": "mixed",
+      "checkedOn": "2026-11-29",
+      "visa": {
+        "en": "No visa for a tourist stay of up to 90 days: the UK (British citizen passports), Norway, Switzerland and every EU country except Cyprus. For the UK, Norway and most EU countries the ministry counts the 90 days within a 180-day period. Cypriot passports need a visa, from evisa.gov.tr or a Turkish mission.",
+        "de": "Kein Visum für einen touristischen Aufenthalt von bis zu 90 Tagen: das Vereinigte Königreich (reguläre Pässe für britische Staatsbürger), Norwegen, die Schweiz und alle EU-Länder außer Zypern. Für das Vereinigte Königreich, Norwegen und die meisten EU-Länder zählt das Ministerium die 90 Tage innerhalb eines Zeitraums von 180 Tagen. Zyprische Pässe brauchen ein Visum, über evisa.gov.tr oder von einer türkischen Auslandsvertretung.",
+        "fr": "Pas de visa pour un séjour touristique de 90 jours au maximum : le Royaume-Uni (passeports de citoyen britannique à part entière, British citizen), la Norvège, la Suisse et tous les pays de l’UE sauf Chypre. Pour le Royaume-Uni, la Norvège et la plupart des pays de l’UE, le ministère compte les 90 jours sur une période de 180 jours. Les passeports chypriotes nécessitent un visa, sur evisa.gov.tr ou auprès d’une représentation turque.",
+        "it": "Nessun visto per un soggiorno turistico fino a 90 giorni: Regno Unito (passaporti di cittadino britannico a pieno titolo), Norvegia, Svizzera e tutti i paesi dell'UE tranne Cipro. Per il Regno Unito, la Norvegia e la maggior parte dei paesi dell'UE il ministero conta i 90 giorni in un periodo di 180 giorni. I passaporti ciprioti hanno bisogno di un visto, da richiedere su evisa.gov.tr o presso una rappresentanza turca.",
+        "es": "Sin visado para una estancia turística de hasta 90 días: el Reino Unido (pasaportes de ciudadano británico de pleno derecho), Noruega, Suiza y todos los países de la UE salvo Chipre. Para el Reino Unido, Noruega y la mayoría de los países de la UE, el ministerio cuenta los 90 días dentro de un periodo de 180 días. Los pasaportes chipriotas necesitan visado, de evisa.gov.tr o de una representación turca.",
+        "sv": "Inget visum för en turistvistelse på upp till 90 dagar: Storbritannien (fullständiga pass för brittiska medborgare), Norge, Schweiz och alla EU-länder utom Cypern. För Storbritannien, Norge och de flesta EU-länder räknar ministeriet de 90 dagarna under en period av 180 dagar. Cypriotiska pass behöver visum, från evisa.gov.tr eller en turkisk beskickning.",
+        "nl": "Geen visum voor een toeristisch verblijf van maximaal 90 dagen: het VK (paspoorten van Britse staatsburgers, British citizen), Noorwegen, Zwitserland en alle EU-landen behalve Cyprus. Voor het VK, Noorwegen en de meeste EU-landen telt het ministerie de 90 dagen binnen een periode van 180 dagen. Met een Cypriotisch paspoort heb je een visum nodig, via evisa.gov.tr of van een Turkse vertegenwoordiging.",
+        "da": "Intet visum til et turistophold på op til 90 dage: Storbritannien (almindelige pas for britiske statsborgere, British citizen), Norge, Schweiz og alle EU-lande undtagen Cypern. For Storbritannien, Norge og de fleste EU-lande tæller ministeriet de 90 dage inden for en periode på 180 dage. Cypriotiske pas kræver visum, fra evisa.gov.tr eller en tyrkisk repræsentation.",
+        "no": "Ikke visum for et turistopphold på opptil 90 dager: Storbritannia (det vanlige passet for britiske statsborgere, British citizen), Norge, Sveits og alle EU-land unntatt Kypros. For Storbritannia, Norge og de fleste EU-land regner departementet de 90 dagene i løpet av en periode på 180 dager. Kypriotiske pass krever visum, fra evisa.gov.tr eller en tyrkisk utenriksstasjon.",
+        "fi": "Ei viisumia enintään 90 päivän turistimatkalle: Britannia (täydet British citizen -passit), Norja, Sveitsi ja kaikki EU-maat Kyprosta lukuun ottamatta. Britannian, Norjan ja useimpien EU-maiden osalta ministeriö laskee 90 päivää 180 päivän jakson aikana. Kyproksen passit tarvitsevat viisumin, joko osoitteesta evisa.gov.tr tai Turkin edustustosta.",
+        "pl": "Bez wizy na pobyt turystyczny do 90 dni: Wielka Brytania (zwykłe paszporty obywateli brytyjskich, British citizen), Norwegia, Szwajcaria i wszystkie kraje UE z wyjątkiem Cypru. W przypadku Wielkiej Brytanii, Norwegii i większości krajów UE ministerstwo liczy te 90 dni w okresie 180 dni. Paszporty cypryjskie wymagają wizy, z evisa.gov.tr lub z tureckiej placówki.",
+        "pt": "Sem visto para uma estadia turística de até 90 dias: o Reino Unido (passaportes de cidadão britânico de pleno direito), a Noruega, a Suíça e todos os países da UE exceto Chipre. Para o Reino Unido, a Noruega e a maioria dos países da UE, o ministério conta os 90 dias num período de 180 dias. Os passaportes cipriotas precisam de visto, obtido em evisa.gov.tr ou numa representação turca.",
+        "cs": "Bez víza na turistický pobyt až 90 dní: Spojené království (plnohodnotné pasy britského občana, British citizen), Norsko, Švýcarsko a všechny země EU kromě Kypru. U Spojeného království, Norska a většiny zemí EU počítá ministerstvo 90 dní v rámci období 180 dní. Kyperské pasy potřebují vízum, z evisa.gov.tr nebo od turecké mise.",
+        "ro": "Fără viză pentru un sejur turistic de până la 90 de zile: Regatul Unit (pașapoarte obișnuite de cetățean britanic, British citizen), Norvegia, Elveția și toate țările UE cu excepția Ciprului. Pentru Regatul Unit, Norvegia și majoritatea țărilor UE, ministerul socotește cele 90 de zile într-o perioadă de 180 de zile. Pașapoartele cipriote au nevoie de viză, de pe evisa.gov.tr sau de la o misiune turcă.",
+        "hu": "Legfeljebb 90 napos turisztikai tartózkodáshoz nem kell vízum: az Egyesült Királyság (szokásos brit állampolgári útlevél), Norvégia, Svájc és Ciprus kivételével minden uniós ország. Az Egyesült Királyság, Norvégia és a legtöbb uniós ország esetében a minisztérium a 90 napot egy 180 napos időszakon belül számítja. A ciprusi útlevélhez vízum kell, az evisa.gov.tr oldalról vagy egy török külképviselettől."
+      },
+      "before": {
+        "en": "Visa-free passports: the foreign ministry's visa page and the UK's advice mention no arrival card or online form. Cypriot passport holders apply for the e-Visa at evisa.gov.tr, the ministry's own site, before they fly.",
+        "de": "Visumfreie Pässe: Die Visaseite des Außenministeriums und die Reisehinweise des Vereinigten Königreichs erwähnen keine Einreisekarte und kein Online-Formular. Inhaber zyprischer Pässe beantragen vor dem Abflug das e-Visum auf evisa.gov.tr, der eigenen Website des Ministeriums.",
+        "fr": "Passeports exemptés de visa : la page sur les visas du ministère des Affaires étrangères et les conseils britanniques ne mentionnent ni carte d’arrivée ni formulaire en ligne. Les titulaires d’un passeport chypriote demandent l’e-Visa sur evisa.gov.tr, le site du ministère lui-même, avant le vol.",
+        "it": "Passaporti esenti dal visto: la pagina sui visti del Ministero degli Esteri e le indicazioni del Regno Unito non menzionano alcuna carta di sbarco né modulo online. I titolari di passaporto cipriota richiedono l'e-Visa su evisa.gov.tr, il sito del ministero stesso, prima del volo.",
+        "es": "Pasaportes exentos de visado: la página de visados del Ministerio de Asuntos Exteriores y las recomendaciones del Reino Unido no mencionan ninguna tarjeta de llegada ni formulario en línea. Los titulares de pasaporte chipriota solicitan el e-Visa en evisa.gov.tr, la web del propio ministerio, antes de volar.",
+        "sv": "Visumfria pass: utrikesministeriets visumsida och de brittiska råden nämner inget ankomstkort eller onlineformulär. Innehavare av cypriotiska pass ansöker om e-visum på evisa.gov.tr, ministeriets egen webbplats, innan de flyger.",
+        "nl": "Visumvrije paspoorten: de visumpagina van het ministerie van Buitenlandse Zaken en het Britse advies noemen geen aankomstkaart of onlineformulier. Houders van een Cypriotisch paspoort vragen het e-visum aan op evisa.gov.tr, de eigen site van het ministerie, voordat ze vliegen.",
+        "da": "Visumfrie pas: udenrigsministeriets visumside og den britiske rejsevejledning nævner intet indrejsekort og ingen onlineformular. Indehavere af cypriotiske pas søger om e-visummet på evisa.gov.tr, ministeriets eget system, før de flyver.",
+        "no": "Visumfrie pass: utenriksdepartementets visumside og Storbritannias reiseråd nevner ikke noe ankomstkort eller nettskjema. Innehavere av kypriotisk pass søker om e-Visa på evisa.gov.tr, departementets eget nettsted, før de flyr.",
+        "fi": "Viisumivapaat passit: ulkoministeriön viisumisivu ja Britannian matkustustiedote eivät mainitse saapumiskorttia eivätkä verkkolomaketta. Kyproksen passin haltijat hakevat e-viisumia osoitteessa evisa.gov.tr, ministeriön omalla sivustolla, ennen lentoa.",
+        "pl": "Paszporty zwolnione z wizy: strona wizowa ministerstwa spraw zagranicznych i zalecenia brytyjskie nie wspominają o karcie przyjazdu ani formularzu online. Posiadacze paszportów cypryjskich składają przed wylotem wniosek o e-wizę na evisa.gov.tr, własnej stronie ministerstwa.",
+        "pt": "Passaportes isentos de visto: a página de vistos do Ministério dos Negócios Estrangeiros e os conselhos do Reino Unido não mencionam nenhum cartão de chegada nem formulário online. Os titulares de passaporte cipriota pedem o visto eletrónico em evisa.gov.tr, o site do próprio ministério, antes de voar.",
+        "cs": "Bezvízové pasy: vízová stránka ministerstva zahraničí ani britská doporučení nezmiňují žádnou příjezdovou kartu ani online formulář. Držitelé kyperských pasů žádají před odletem o e-Visa na evisa.gov.tr, vlastním webu ministerstva.",
+        "ro": "Pașapoarte scutite de viză: pagina de vize a ministerului de externe și recomandările Regatului Unit nu menționează niciun card de sosire și niciun formular online. Titularii de pașapoarte cipriote solicită e-Visa pe evisa.gov.tr, site-ul propriu al ministerului, înainte de zbor.",
+        "hu": "Vízummentes útlevelek: a külügyminisztérium vízumoldala és a brit tanácsok nem említenek érkezési kártyát vagy online űrlapot. A ciprusi útlevéllel rendelkezők a repülés előtt az evisa.gov.tr oldalon, a minisztérium saját oldalán igénylik az e-vízumot."
+      },
+      "passport": {
+        "en": "Valid at least 60 days beyond the end of your permitted stay: 150 days from arrival for a 90-day visa-free stay. The ministry exempts citizens of the countries on its national identity card list, among them Germany, France, Italy, Spain, the Netherlands and Poland, and advises everyone to carry a passport valid for six months; the UK asks for one blank page.",
+        "de": "Mindestens 60 Tage über das Ende Ihres erlaubten Aufenthalts hinaus gültig: 150 Tage ab der Ankunft für einen visumfreien Aufenthalt von 90 Tagen. Das Ministerium nimmt Staatsangehörige der Länder auf seiner Personalausweis-Liste davon aus, darunter Deutschland, Frankreich, Italien, Spanien, die Niederlande und Polen, und rät allen, einen sechs Monate gültigen Reisepass mitzuführen; das Vereinigte Königreich verlangt eine leere Seite.",
+        "fr": "Valable au moins 60 jours au-delà de la fin de votre séjour autorisé : 150 jours à compter de l’arrivée pour un séjour sans visa de 90 jours. Le ministère en dispense les citoyens des pays qui figurent sur sa liste relative à la carte d’identité nationale, parmi lesquels l’Allemagne, la France, l’Italie, l’Espagne, les Pays-Bas et la Pologne, et conseille à tous de voyager avec un passeport valable six mois ; le Royaume-Uni demande une page vierge.",
+        "it": "Valido per almeno 60 giorni oltre la fine del soggiorno consentito: 150 giorni dall'arrivo per un soggiorno senza visto di 90 giorni. Il ministero esenta i cittadini dei paesi presenti nel suo elenco delle carte d'identità nazionali, tra cui Germania, Francia, Italia, Spagna, Paesi Bassi e Polonia, e consiglia a tutti di portare un passaporto valido per sei mesi; il Regno Unito chiede una pagina libera.",
+        "es": "Válido al menos 60 días más allá del final de tu estancia permitida: 150 días desde la llegada para una estancia sin visado de 90 días. El ministerio exime a los ciudadanos de los países de su lista de documentos nacionales de identidad, entre ellos Alemania, Francia, Italia, España, los Países Bajos y Polonia, y recomienda a todos llevar un pasaporte válido durante seis meses; el Reino Unido pide una página en blanco.",
+        "sv": "Giltigt i minst 60 dagar efter slutet på din tillåtna vistelse: 150 dagar från ankomsten för en visumfri vistelse på 90 dagar. Ministeriet undantar medborgare i länderna på dess lista över nationella id-kort, bland dem Tyskland, Frankrike, Italien, Spanien, Nederländerna och Polen, och råder alla att ha med sig ett pass som är giltigt i sex månader; Storbritannien kräver en tom sida.",
+        "nl": "Nog minstens 60 dagen geldig na het einde van je toegestane verblijf: 150 dagen vanaf aankomst bij een visumvrij verblijf van 90 dagen. Het ministerie stelt burgers van de landen op zijn lijst voor nationale identiteitskaarten vrij, waaronder Duitsland, Frankrijk, Italië, Spanje, Nederland en Polen, en raadt iedereen aan een paspoort mee te nemen dat zes maanden geldig is; het VK vraagt om één lege pagina.",
+        "da": "Gyldigt i mindst 60 dage efter udløbet af dit tilladte ophold: 150 dage fra ankomsten til et visumfrit ophold på 90 dage. Ministeriet fritager statsborgere i landene på sin liste over nationale identitetskort, blandt dem Tyskland, Frankrig, Italien, Spanien, Nederlandene og Polen, og råder alle til at medbringe et pas, der er gyldigt i seks måneder; Storbritannien beder om én blank side.",
+        "no": "Gyldig i minst 60 dager etter utløpet av det tillatte oppholdet ditt: 150 dager fra ankomst for et visumfritt opphold på 90 dager. Departementet unntar borgere av landene på listen over nasjonale ID-kort, blant dem Tyskland, Frankrike, Italia, Spania, Nederland og Polen, og råder alle til å ha med et pass som er gyldig i seks måneder; Storbritannia krever én blank side.",
+        "fi": "Voimassa vähintään 60 päivää sallitun oleskelusi päättymisen jälkeen: 150 päivää saapumisesta, kun viisumivapaa oleskelu on 90 päivää. Ministeriö vapauttaa tästä kansallisen henkilökortin luettelossaan olevien maiden kansalaiset, muun muassa Saksan, Ranskan, Italian, Espanjan, Alankomaiden ja Puolan, ja neuvoo kaikkia pitämään mukana passia, joka on voimassa kuusi kuukautta; Britannia edellyttää yhtä tyhjää sivua.",
+        "pl": "Ważny co najmniej 60 dni po zakończeniu dozwolonego pobytu: 150 dni od przyjazdu przy 90-dniowym pobycie bez wizy. Ministerstwo zwalnia z tego obywateli krajów ze swojej listy państw, których obywatele wjeżdżają na dowód osobisty, wśród nich Niemiec, Francji, Włoch, Hiszpanii, Holandii i Polski, i zaleca wszystkim paszport ważny sześć miesięcy; Wielka Brytania wymaga jednej pustej strony.",
+        "pt": "Válido por pelo menos 60 dias para além do fim da estadia autorizada: 150 dias a contar da chegada para uma estadia sem visto de 90 dias. O ministério isenta os cidadãos dos países da sua lista do cartão de identidade nacional, entre eles a Alemanha, a França, a Itália, a Espanha, os Países Baixos e a Polónia, e aconselha todos a levar um passaporte válido por seis meses; o Reino Unido pede uma página em branco.",
+        "cs": "Platný nejméně 60 dní po skončení povoleného pobytu: 150 dní od příjezdu u 90denního bezvízového pobytu. Ministerstvo z toho vyjímá občany zemí na svém seznamu národních občanských průkazů, mezi nimi Německa, Francie, Itálie, Španělska, Nizozemska a Polska, a všem doporučuje mít pas platný šest měsíců; Spojené království požaduje jednu prázdnou stránku.",
+        "ro": "Valabil cel puțin 60 de zile după încheierea șederii permise: 150 de zile de la sosire pentru un sejur fără viză de 90 de zile. Ministerul îi scutește pe cetățenii țărilor de pe lista sa privind cartea de identitate națională, printre care Germania, Franța, Italia, Spania, Țările de Jos și Polonia, și le recomandă tuturor să aibă un pașaport valabil șase luni; Regatul Unit cere o pagină liberă.",
+        "hu": "Az engedélyezett tartózkodás végén túl legalább 60 napig érvényes: 90 napos vízummentes tartózkodásnál az érkezéstől számítva 150 napig. A minisztérium mentesíti a nemzeti személyazonosító igazolványokról szóló listáján szereplő országok állampolgárait, köztük Németországét, Franciaországét, Olaszországét, Spanyolországét, Hollandiáét és Lengyelországét, és mindenkinek azt tanácsolja, hogy hat hónapig érvényes útlevelet vigyen magával; az Egyesült Királyság egy üres oldalt kér."
+      },
+      "official": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+      "yours": {
+        "de": {
+          "text": "Mit einem deutschen oder Schweizer Pass brauchen Sie für einen Aufenthalt von bis zu 90 Tagen kein Visum; die Liste des Außenministeriums nennt für diese beiden Pässe keinen Zeitraum, in dem die Tage gezählt werden. Mit einem österreichischen Pass brauchen Sie für bis zu 90 Tage innerhalb eines beliebigen Zeitraums von 180 Tagen kein Visum, und der Pass muss ab dem Tag Ihrer Ankunft noch mindestens 150 Tage gültig sein. Das Ministerium nimmt deutsche und Schweizer Staatsangehörige von seiner Regel aus, dass ein Pass ab der Ankunft 150 Tage gültig sein muss, weil sie auf seiner Personalausweis-Liste stehen, und es empfiehlt einen sechs Monate gültigen Reisepass.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+            "https://www.mfa.gov.tr/countries-whose-citizens-are-allowed-to-enter-T%C3%BCrkiye-with-their-national-id_s.en.mfa"
+          ]
+        },
+        "fr": {
+          "text": "Avec un passeport français, suisse ou luxembourgeois, vous n’avez pas besoin de visa pour un séjour de 90 jours au maximum ; la liste du ministère des Affaires étrangères n’indique aucune période de décompte pour ces trois passeports. Avec un passeport belge, vous n’avez pas besoin de visa pour 90 jours au maximum sur toute période de 180 jours. Le ministère dispense les citoyens de ces quatre pays de sa règle selon laquelle le passeport doit être valable 150 jours à compter de l’arrivée, car ils figurent sur sa liste relative à la carte d’identité nationale, et il conseille un passeport valable six mois.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+            "https://www.mfa.gov.tr/countries-whose-citizens-are-allowed-to-enter-T%C3%BCrkiye-with-their-national-id_s.en.mfa"
+          ]
+        },
+        "it": {
+          "text": "Con un passaporto italiano non vi serve un visto per un soggiorno fino a 90 giorni; l'elenco del Ministero degli Esteri non indica alcun periodo di riferimento per il conteggio per i passaporti italiani. Il ministero esenta i cittadini italiani dalla sua regola secondo cui il passaporto deve essere valido per 150 giorni dall'arrivo, perché sono nel suo elenco delle carte d'identità nazionali, e consiglia un passaporto valido per sei mesi.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+            "https://www.mfa.gov.tr/countries-whose-citizens-are-allowed-to-enter-T%C3%BCrkiye-with-their-national-id_s.en.mfa"
+          ]
+        },
+        "es": {
+          "text": "Con pasaporte español no necesitas visado para un máximo de 90 días en cualquier periodo de 180 días. El ministerio exime a los ciudadanos españoles de su norma de que el pasaporte debe tener una validez de 150 días desde la llegada, porque están en su lista de documentos nacionales de identidad, y recomienda un pasaporte válido durante seis meses.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+            "https://www.mfa.gov.tr/countries-whose-citizens-are-allowed-to-enter-T%C3%BCrkiye-with-their-national-id_s.en.mfa"
+          ]
+        },
+        "sv": {
+          "text": "Med svenskt pass behöver du inget visum för upp till 90 dagar inom 180 dagar, räknat från datumet för din första inresa. Ditt pass måste vara giltigt i minst 150 dagar från den dag du anländer.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+          ]
+        },
+        "nl": {
+          "text": "Met een Nederlands of Belgisch paspoort heb je geen visum nodig voor maximaal 90 dagen binnen elke periode van 180 dagen. Het ministerie stelt Nederlandse en Belgische burgers vrij van zijn regel dat een paspoort 150 dagen vanaf aankomst geldig moet zijn, omdat ze op zijn lijst voor nationale identiteitskaarten staan, en het raadt een paspoort aan dat zes maanden geldig is.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+            "https://www.mfa.gov.tr/countries-whose-citizens-are-allowed-to-enter-T%C3%BCrkiye-with-their-national-id_s.en.mfa"
+          ]
+        },
+        "da": {
+          "text": "Med dansk pas behøver du intet visum til et ophold på op til 90 dage; udenrigsministeriets liste angiver ingen tælleperiode for danske pas. Dit pas skal være gyldigt i mindst 150 dage fra den dag, du ankommer.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+          ]
+        },
+        "no": {
+          "text": "Med norsk pass trenger du ikke visum for opptil 90 dager i løpet av en hvilken som helst periode på 180 dager. Passet ditt må være gyldig i minst 150 dager fra dagen du ankommer.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+          ]
+        },
+        "fi": {
+          "text": "Suomen passilla et tarvitse viisumia enintään 90 päivän oleskeluun 180 päivän aikana, ensimmäisen maahantulosi päivästä laskettuna. Passisi on oltava voimassa vähintään 150 päivää saapumispäivästäsi.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+          ]
+        },
+        "pl": {
+          "text": "Z polskim paszportem nie potrzebujesz wizy na pobyt do 90 dni w dowolnym okresie 180 dni. Ministerstwo zwalnia obywateli Polski ze swojej zasady, że paszport musi być ważny 150 dni od przyjazdu, bo są na jego liście państw, których obywatele wjeżdżają na dowód osobisty, i zaleca paszport ważny sześć miesięcy.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+            "https://www.mfa.gov.tr/countries-whose-citizens-are-allowed-to-enter-T%C3%BCrkiye-with-their-national-id_s.en.mfa"
+          ]
+        },
+        "pt": {
+          "text": "Com passaporte português, não precisa de visto para ficar até 90 dias em qualquer período de 180 dias. O ministério isenta os cidadãos portugueses da sua regra de que o passaporte tem de ser válido por 150 dias a contar da chegada, porque constam da sua lista do cartão de identidade nacional, e aconselha um passaporte válido por seis meses.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+            "https://www.mfa.gov.tr/countries-whose-citizens-are-allowed-to-enter-T%C3%BCrkiye-with-their-national-id_s.en.mfa"
+          ]
+        },
+        "cs": {
+          "text": "S českým pasem nepotřebujete vízum na pobyt až 90 dní; seznam ministerstva zahraničí u českých pasů neuvádí žádné období, v němž se tyto dny počítají. Váš pas musí být platný alespoň 150 dní ode dne příjezdu.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+          ]
+        },
+        "ro": {
+          "text": "Cu pașaport sau carte de identitate românească nu aveți nevoie de viză pentru un sejur turistic de până la 90 de zile în orice perioadă de 180 de zile. Ministerul îi scutește pe cetățenii români de regula potrivit căreia pașaportul trebuie să fie valabil 150 de zile de la sosire, deoarece se află pe lista sa privind cartea de identitate națională, și recomandă un pașaport valabil șase luni.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+            "https://www.mfa.gov.tr/countries-whose-citizens-are-allowed-to-enter-T%C3%BCrkiye-with-their-national-id_s.en.mfa"
+          ]
+        },
+        "hu": {
+          "text": "Magyar útlevéllel 180 napon belül legfeljebb 90 napig nem kell vízum, az első belépés napjától számítva. A minisztérium a magyar állampolgárokat mentesíti az alól a szabálya alól, hogy az útlevélnek az érkezéstől számítva 150 napig érvényesnek kell lennie, mert szerepelnek a nemzeti személyazonosító igazolványokról szóló listáján, és hat hónapig érvényes útlevelet tanácsol.",
+          "checkedOn": "2026-11-29",
+          "sources": [
+            "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+            "https://www.mfa.gov.tr/countries-whose-citizens-are-allowed-to-enter-T%C3%BCrkiye-with-their-national-id_s.en.mfa"
+          ]
+        }
+      }
+    }
+  ]
 }
