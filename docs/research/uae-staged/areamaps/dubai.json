@@ -1,0 +1,23 @@
+{
+  "city": "dubai", "bbox": [55.12, 25.06, 55.345, 25.29], "afterSection": 0, "legend": "se",
+  "areas": [
+    {"id": "bur-dubai", "name": "Bur Dubai", "color": "a", "shape": [[55.31479, 25.25047], [55.30808, 25.24485], [55.29894, 25.24517], [55.29419, 25.24875], [55.29002, 25.25789], [55.29656, 25.26561], [55.30497, 25.26507], [55.31578, 25.25464]], "labelAt": [55.29894, 25.24565]},
+    {"id": "deira", "name": "Deira", "color": "b", "shape": [[55.30613, 25.27805], [55.31001, 25.27064], [55.29452, 25.26543], [55.29224, 25.2663], [55.29542, 25.27224], [55.29457, 25.27607], [55.30234, 25.28007]], "labelAt": [55.30249, 25.27951]},
+    {"id": "downtown", "name": "Downtown", "color": "c", "shape": [[55.2783, 25.18985], [55.27381, 25.18893], [55.2694, 25.19014], [55.26165, 25.19762], [55.2606, 25.20173], [55.27429, 25.22347], [55.2777, 25.22633], [55.28223, 25.22725], [55.28847, 25.22463], [55.29082, 25.21879], [55.28267, 25.19458]], "labelAt": [55.26874, 25.21104]},
+    {"id": "marina", "name": "Dubai Marina and JBR", "color": "d", "names": {"de": "Dubai Marina und JBR", "fr": "Dubai Marina et JBR", "it": "Dubai Marina e JBR", "es": "Dubai Marina y JBR", "sv": "Dubai Marina och JBR", "nl": "Dubai Marina en JBR", "da": "Dubai Marina og JBR", "no": "Dubai Marina og JBR", "fi": "Dubai Marina ja JBR", "pl": "Dubai Marina i JBR", "pt": "Dubai Marina e JBR", "cs": "Dubai Marina a JBR", "hu": "Dubai Marina és JBR", "ro": "Dubai Marina și JBR"}, "shape": [[55.12166, 25.06295], [55.12348, 25.07146], [55.12166, 25.07737], [55.12457, 25.08129], [55.12489, 25.0722], [55.12677, 25.071], [55.13133, 25.06931], [55.13977, 25.07894], [55.14411, 25.08123], [55.145, 25.08255], [55.13894, 25.07902], [55.132, 25.07059], [55.12654, 25.07117], [55.12545, 25.07546], [55.12713, 25.07497], [55.13193, 25.07904], [55.13631, 25.08809], [55.14824, 25.08983], [55.15346, 25.08828], [55.15718, 25.08463], [55.1581, 25.07733], [55.15538, 25.07302], [55.13504, 25.0615], [55.12366, 25.0615]], "labelAt": [55.14268, 25.08874]}
+  ],
+  "points": [
+    {"id": "al-fahidi", "name": "Al Fahidi", "at": [55.30017, 25.26423], "kind": "sight", "area": "bur-dubai", "osm": "way/542042595", "label": "e"},
+    {"id": "burjuman", "name": "BurJuman", "at": [55.30394, 25.25499], "kind": "station", "area": "bur-dubai", "osm": "node/6584833632", "label": "e"},
+    {"id": "gold-souk", "name": "Gold Souk", "at": [55.29809, 25.27006], "kind": "sight", "area": "deira", "names": {"de": "Goldsouk", "fr": "Souk de l’or", "it": "Suq dell’oro", "es": "Zoco del oro", "sv": "Guldsouken", "nl": "Goudsouk", "da": "Guldsouken", "no": "Gullsouken", "fi": "Kultasouk", "pl": "Złoty suk", "pt": "Souk do ouro", "cs": "Zlatý súk", "hu": "Aranysouk", "ro": "Souk-ul de aur"}, "osm": "relation/16842105", "label": "e"},
+    {"id": "al-ras", "name": "Al Ras", "at": [55.29362, 25.26877], "kind": "station", "area": "deira", "osm": "node/6584833628", "label": "w"},
+    {"id": "burj-khalifa", "name": "Burj Khalifa", "at": [55.27413, 25.19703], "kind": "sight", "area": "downtown", "osm": "way/446646206", "label": "e"},
+    {"id": "bk-station", "name": "Burj Khalifa/Dubai Mall", "at": [55.26955, 25.20144], "kind": "station", "area": "downtown", "osm": "node/604304348", "label": "w"},
+    {"id": "museum-future", "name": "Museum of the Future", "at": [55.28187, 25.21915], "kind": "sight", "area": "downtown", "names": {"de": "Museum der Zukunft", "fr": "Musée du Futur", "it": "Museo del Futuro", "es": "Museo del Futuro", "sv": "Framtidsmuseet", "nl": "Museum van de Toekomst", "da": "Fremtidsmuseet", "no": "Framtidsmuseet", "fi": "Tulevaisuuden museo", "pl": "Muzeum Przyszłości", "pt": "Museu do Futuro", "cs": "Muzeum budoucnosti", "hu": "A Jövő Múzeuma", "ro": "Muzeul Viitorului"}, "osm": "way/1054289435", "label": "e"},
+    {"id": "marina-walk", "name": "Marina Walk", "at": [55.12934, 25.06996], "kind": "sight", "area": "marina", "osm": "way/200912052", "label": "s"},
+    {"id": "jbr", "name": "JBR", "at": [55.13518, 25.0778], "kind": "sight", "area": "marina", "osm": "way/1011430642", "label": "w"},
+    {"id": "marina-mall", "name": "Marina Mall", "at": [55.14008, 25.07784], "kind": "port", "area": "marina", "osm": "node/4836563560", "label": "se"},
+    {"id": "sobha-realty", "name": "Sobha Realty", "at": [55.14754, 25.07994], "kind": "station", "area": "marina", "osm": "node/6588516083", "label": "e"},
+    {"id": "burj-al-arab", "name": "Burj Al Arab", "at": [55.1854, 25.14133], "kind": "sight", "osm": "way/12700546", "label": "e"}
+  ]
+}
