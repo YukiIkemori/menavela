@@ -182,3 +182,71 @@
 - Blocked or unreadable, never worked around: rj.com route pages (Page Not Found), egyptair.com destinations (File
   Not Found), flightsfrom.com (bot wall), info.flightmapper.net (500/503), viator.com, travel.state.gov; cbj.gov.jo
   shows no rates to scripts (rates carried from the reviewed guides).
+
+## Cross-country and theme guides (English reviewed) (2026-11-28)
+
+- Stage for this guide only: **english-reviewed** (`review.status: published`, registry `published`,
+  `factCheckedOn`, `photosApprovedOn`, `offersCheckedOn` 2026-11-28). Not translated. Jordan stays `hidden`.
+  Branch `x32-jordan`. Checked by an agent that did not write it (precheck + review skills, this guide only);
+  no worker could be started, so the reviewer did every step itself.
+- Slug: `jordan-and-egypt-14-days`. Verdict: **pass, 8.5/10** on the reviewer's own read against
+  `briefs/editor.md` (not a second blind worker).
+- Claims ledger (`docs/precheck/jordan/english-claims.json`): 210 sentences: ok 121 (each with a quote from the
+  page read that day), general 84 (day headers, "sleep in" lines, at-a-glance bullets, cross-references),
+  unverifiable 5; before that 11 sentences were fixed (10) or softened (1); none removed. `claims.py check` passes
+  (the general share is above 25%, as in the other two Jordan itineraries, because of the day lines).
+- Fixes that change a booking or a number:
+  - The budget counted three Cairo airport rides; the route makes four (days 1, 3, 7, 8). Egypt part
+    EGP 89,900 (was 89,600); whole trip about USD 3,700 for two (was 3,690), still about USD 1,850 each.
+  - The text said the 10% buffer pays for taxis and boats in Luxor and Aswan. EGP 2,900 for two cannot, and
+    egypt-7-days puts them on top. They are now stated as extra in the answer, the budget and the FAQ.
+  - Germany's Jordan advice made exact: strongly against the Syrian border area, the north-east and the Iraqi
+    border region, against non-essential travel to the rest of Jordan. One government per sentence.
+  - "Luxor and Aswan" 41°C became "Luxor" (the source is Luxor's WMO file). KAYAK's London-Cairo figure is
+    "recent deals", not a typical range. FAQ: "the direct road from Nuweiba to Cairo".
+  - Added from the reviewed guides: day 5 train about three hours; day 14 about 65 km to the airport; a source
+    for "Mount Nebo is not in the Jordan Pass" (Jordan Pass, Biblical Trail page).
+- The writer's open items, settled:
+  1. **Ferry**: AB Maritime's passenger page states, in the price and timetable tabs it embeds as JSON, Aqaba to
+     Nuweiba daily at 11:30 pm, due 02:30 am, USD 85 one way (read 2026-11-28; `readpage.py` strips that JSON, so
+     `claims.py verify` reports "quote not found" for this claim; the note says how it was read). The text stays
+     "nightly 23:30 / USD 85", as in `aqaba`. The operator's FAQ says "a regular weekly schedule", which
+     `entry-jordan` and `egypt/entry-egypt` repeat; that is a timetable set by the week, not one sailing a week.
+     Those two guides were not changed (reviewed and translated); wording them "every night at 23:30" at their
+     next edit would remove the doubt.
+  2. **Visa at Nuweiba**: GOV.UK USD 30, AB Maritime USD 25 (single entry). Both official, both read that day,
+     both stated with who says which.
+  3. **Cairo-Amman flight**: KAYAK's route page re-read (1 h 20 to 1 h 35 nonstop; Royal Jordanian 28 and
+     EgyptAir 24 flights a week; one-way deals USD 130 and USD 145). rj.com and egyptair.com are not readable
+     from scripts and were not worked around. The text names KAYAK and gives no departure time.
+  4. **Buffer rule**: 10% of everything except rooms, flights and visas, one rule for both countries, stated in
+     the text. egypt-7-days uses 10% of everything; the two guides do not quote each other's totals.
+  5. **Sources**: 78 (76 + 2 added). Every one backs a sentence (two countries' itineraries and eight advisory
+     pages), so none was cut. Above the guideline of about 40; Yuki may prefer a shorter public list.
+  6. **Links to the guide**: the generator already lists it on the Jordan hub and on `amman`, `petra`,
+     `wadi-rum`, `dead-sea`, `first-trip-jordan` and `jordan-trip-cost` (English build). `related` in
+     jordan-7-days / jordan-10-days and any link from the Egypt edition were left for the translation stage,
+     because those guides are translated and the new one is not.
+- Advisories (read 2026-11-28: GOV.UK, Auswärtiges Amt, France Diplomatie, travel.gc.ca, for Egypt and Jordan):
+  the route does not enter Sinai, the Western Desert, Aqaba or any border zone. Germany advises against
+  non-essential travel to all of Jordan outside the areas it warns against strongly, and France's "Aqaba and its
+  surroundings" and "border zone with the Palestinian territories" are undefined for Wadi Rum and the Dead Sea.
+  The text says so once each, as the Jordan edition decided for jordan-7-days.
+- Photos: six Commons files opened; licence and SHA-1 confirmed through the Commons API (CC BY 4.0, CC BY-SA 4.0,
+  CC0); not used elsewhere in the Jordan or Egypt editions; no freedom-of-panorama flag. Offers: the five Viator
+  products were tied to their product codes by search results with viator.com titles (viator.com itself is 403).
+  Route map rendered in English and looked at (flights Cairo-Luxor, Aswan-Cairo, Cairo-Amman; train Luxor-Aswan;
+  car in Jordan; nothing across Sinai).
+- Not readable in the review, never worked around: uber.com ("Not Acceptable": EGP 293 and 35 minutes rest on
+  the Egypt ledger's quote of the same day), ihg.com ("Access Denied": the Holiday Inn private beach rests on the
+  Jordan ledger), viator.com, rj.com, egyptair.com.
+- Gate: `article_check` OK; `edition_lint jordan` 0 errors (3 old "WhatsApp" warnings); generate + validate pass
+  (1982 pages, 126 published articles); 320 unit tests pass.
+- Sentences rewritten for translation: the four-government Jordan sentence (now four sentences), the Nuweiba
+  visa sentence (three sentences), "The UK government words the condition as at least three nights. This route
+  spends six nights in Jordan." Kept and worth a cross-language check: "so a delay in Upper Egypt costs you an
+  afternoon in Cairo and not the flight to Jordan"; "stays inside the UK's coastal exception but not inside
+  Germany's advice".
+- Open for Yuki or the next stage: the open-jaw flight from home is a modelled GBP 500, not a quoted fare; food
+  is the editions' estimate (EGP 800 and JOD 25 a day each); no Egyptian SIM price is in the total; the editor
+  score is the reviewer's own.
