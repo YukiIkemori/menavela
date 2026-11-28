@@ -1,0 +1,301 @@
+{
+ "stops": [
+  {
+   "id": "istanbul",
+   "at": [
+    28.977,
+    41.014
+   ],
+   "guide": "istanbul",
+   "name": "Istanbul",
+   "label": "n",
+   "nights": 3
+  },
+  {
+   "id": "goreme",
+   "at": [
+    34.83,
+    38.642
+   ],
+   "guide": "cappadocia",
+   "name": "Göreme",
+   "label": "s",
+   "nights": 2
+  },
+  {
+   "id": "selcuk",
+   "at": [
+    27.369,
+    37.948
+   ],
+   "guide": "ephesus-and-selcuk",
+   "name": "Selçuk",
+   "label": "s",
+   "nights": 2
+  },
+  {
+   "id": "pamukkale",
+   "at": [
+    29.122,
+    37.92
+   ],
+   "guide": "pamukkale",
+   "name": "Pamukkale",
+   "label": "ne",
+   "nights": 1
+  },
+  {
+   "id": "fethiye",
+   "at": [
+    29.115,
+    36.622
+   ],
+   "guide": "fethiye",
+   "name": "Fethiye",
+   "label": "w",
+   "nights": 2
+  },
+  {
+   "id": "kas",
+   "at": [
+    29.641,
+    36.199
+   ],
+   "guide": "kas",
+   "name": "Kaş",
+   "label": "s",
+   "nights": 2
+  },
+  {
+   "id": "antalya",
+   "at": [
+    30.705,
+    36.884
+   ],
+   "guide": "antalya",
+   "name": "Antalya",
+   "label": "n",
+   "nights": 1
+  }
+ ],
+ "via": [
+  {
+   "id": "saw",
+   "at": [
+    29.312,
+    40.894
+   ],
+   "name": "Sabiha Gökçen",
+   "label": "se",
+   "indexGuide": false
+  },
+  {
+   "id": "asr",
+   "at": [
+    35.495,
+    38.773
+   ],
+   "name": "Kayseri airport",
+   "label": "n"
+  },
+  {
+   "id": "adb",
+   "at": [
+    27.159,
+    38.29
+   ],
+   "name": "Izmir airport",
+   "label": "w"
+  },
+  {
+   "id": "denizli",
+   "at": [
+    29.091,
+    37.787
+   ],
+   "name": "Denizli",
+   "label": "e"
+  },
+  {
+   "id": "ephesus",
+   "at": [
+    27.341,
+    37.939
+   ],
+   "guide": "ephesus-and-selcuk",
+   "name": "Ephesus",
+   "label": "w",
+   "indexGuide": false
+  },
+  {
+   "id": "kekova",
+   "at": [
+    29.848,
+    36.198
+   ],
+   "guide": "kas",
+   "name": "Kekova",
+   "label": "se",
+   "indexGuide": false
+  },
+  {
+   "id": "ayt",
+   "at": [
+    30.798,
+    36.9
+   ],
+   "name": "Antalya airport",
+   "label": "e"
+  }
+ ],
+ "legs": [
+  {
+   "mode": "road",
+   "path": [
+    "istanbul",
+    "saw"
+   ]
+  },
+  {
+   "mode": "flight",
+   "path": [
+    "saw",
+    "asr"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "asr",
+    "goreme"
+   ]
+  },
+  {
+   "mode": "flight",
+   "path": [
+    "asr",
+    "adb"
+   ]
+  },
+  {
+   "mode": "train",
+   "path": [
+    "adb",
+    [
+     27.3615,
+     38.147
+    ],
+    "selcuk"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "selcuk",
+    "ephesus"
+   ],
+   "daytrip": true
+  },
+  {
+   "mode": "train",
+   "path": [
+    "selcuk",
+    [
+     27.84,
+     37.85
+    ],
+    [
+     28.36,
+     37.86
+    ],
+    [
+     28.85,
+     37.9
+    ],
+    "denizli"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "denizli",
+    "pamukkale"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "denizli",
+    [
+     29.06,
+     37.45
+    ],
+    [
+     29.2,
+     37.05
+    ],
+    "fethiye"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "fethiye",
+    [
+     29.32,
+     36.42
+    ],
+    [
+     29.42,
+     36.26
+    ],
+    "kas"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "kas",
+    "kekova"
+   ],
+   "daytrip": true
+  },
+  {
+   "mode": "road",
+   "path": [
+    "kas",
+    [
+     29.99,
+     36.24
+    ],
+    [
+     30.15,
+     36.3
+    ],
+    [
+     30.47,
+     36.4
+    ],
+    [
+     30.57,
+     36.6
+    ],
+    "antalya"
+   ]
+  },
+  {
+   "mode": "train",
+   "path": [
+    "antalya",
+    "ayt"
+   ]
+  }
+ ],
+ "bbox": [
+  26.3,
+  35.9,
+  36.3,
+  41.6
+ ],
+ "legend": "ne"
+}
