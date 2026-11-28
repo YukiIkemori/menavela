@@ -6,9 +6,9 @@
  "province": "Dubaj, Abú Dhabí, Šardžá a Ras al-Chajma",
  "title": "Doprava v SAE: Dubai Metro, Etihad Rail, autobusy, taxi a půjčená auta",
  "description": "Dubajské metro a karty nol, nové vlaky Etihad Rail, autobusy za AED 25 mezi Dubají a Abú Dhabí, taxi z letiště a co vědět před pronájmem auta v SAE.",
- "searchIntent": "jak se pohybovat po SAE: jízdné v dubajském metru s kartou nol, autobus E101 a E100 z Dubaje do Abú Dhabí, osobní vlak Etihad Rail Dubaj – Abú Dhabí – Fudžajra a jízdenky, autobus z Dubaje do Šardžá, autobus z Dubaje do Ras al-Chajmy, autobus z Abú Dhabí do Al Ajn, autobus H02 do Hatty, metro a taxi z letiště v Dubaji, taxi z letiště v Abú Dhabí, pronájem auta v SAE, mýtné Salik a Darb",
- "intro": "SAE jsou tak malé, že se každá klasická cesta vejde na jednu silnici: Dubaj a Šardžá leží vedle sebe u Perského zálivu, Abú Dhabí dál po pobřeží, Al Ajn a Hatta ve vnitrozemí, Ras al-Chajma a Fudžajra na severu a východě. Uvnitř Dubaje odvede většinu práce metro a mezi emiráty si vybíráte mezi veřejnými autobusy za AED 12 až AED 50, osobními vlaky Etihad Rail, které začaly jezdit v roce 2026, taxi a půjčeným autem. Tento průvodce probírá jednu možnost po druhé a končí pořadím rezervací pro sedmi- a desetidenní trasu.",
- "answer": "V Dubaji si kupte stříbrnou kartu nol (Silver) a jezděte metrem. Karta stojí AED 25 včetně kreditu AED 19 a jedna jízda stojí podle vzdálenosti AED 3, AED 5 nebo AED 7.50. Mezi Dubají a Abú Dhabí jeďte meziměstským autobusem E101 ze stanice Ibn Battuta na hlavní autobusové nádraží v Abú Dhabí (Abu Dhabi Main Bus Station) za AED 25 za jednu cestu, zhruba za 1 hodinu a 45 minut, nebo 57minutovým vlakem Etihad Rail s jízdným od AED 39 v Comfort Class. Do Šardžá vás z dubajského autobusového nádraží Stadium doveze autobus za AED 12. Do Ras al-Chajmy jede autobus RAKTA z dubajského autobusového nádraží Union za AED 30 (zpět do Dubaje AED 27) a do Al Ajn jezdí z Abú Dhabí každou hodinu autobus za AED 30. Auto si půjčte jen do hor, na východní pobřeží nebo do pouště Liwa. Jako první si zarezervujte místa ve vlaku Etihad Rail: jeho aplikace a web prodávají jízdenky až čtyři týdny předem.",
+ "searchIntent": "jak se pohybovat po SAE: jízdné v dubajském metru s kartou nol, autobus E101 a E100 z Dubaje do Abú Dhabí, osobní vlak Etihad Rail Dubaj – Abú Dhabí – Fudžajra a jízdenky, autobus z Dubaje do Šardžá, autobus z Dubaje do Ras al-Chajmy, autobus z Abú Dhabí do Al Ajnu, autobus H02 do Hatty, metro a taxi z letiště v Dubaji, taxi z letiště v Abú Dhabí, pronájem auta v SAE, mýtné Salik a Darb",
+ "intro": "SAE jsou tak malé, že se každá klasická cesta vejde na jednu silnici: Dubaj a Šardžá leží vedle sebe u Zálivu, Abú Dhabí dál po pobřeží, Al Ajn a Hatta ve vnitrozemí, Ras al-Chajma a Fudžajra na severu a východě. Uvnitř Dubaje odvede většinu práce metro a mezi emiráty si vybíráte mezi veřejnými autobusy za AED 12 až AED 50, osobními vlaky Etihad Rail, které začaly jezdit v roce 2026, taxi a půjčeným autem. Tento průvodce probírá jednu možnost po druhé a končí pořadím rezervací pro sedmi- a desetidenní trasu.",
+ "answer": "V Dubaji si kupte stříbrnou kartu nol (Silver) a jezděte metrem. Karta stojí AED 25 včetně kreditu AED 19 a jedna jízda stojí podle vzdálenosti AED 3, AED 5 nebo AED 7,50. Mezi Dubají a Abú Dhabí jeďte meziměstským autobusem E101 ze stanice Ibn Battuta na hlavní autobusové nádraží v Abú Dhabí (Abu Dhabi Main Bus Station) za AED 25 za jednu cestu, zhruba za 1 hodinu a 45 minut, nebo 57minutovým vlakem Etihad Rail s jízdným od AED 39 v Comfort Class. Do Šardžá vás z dubajského autobusového nádraží Stadium doveze autobus za AED 12. Do Ras al-Chajmy jede autobus RAKTA z dubajského autobusového nádraží Union za AED 30 (zpět do Dubaje AED 27) a do Al Ajnu jezdí z Abú Dhabí každou hodinu autobus za AED 30. Auto si půjčte jen do hor, na východní pobřeží nebo do pouště Liwa. Jako první si zarezervujte místa ve vlaku Etihad Rail: jeho aplikace a web prodávají jízdenky až čtyři týdny předem.",
  "duration": "Metro, autobusy, vlaky a taxi pro 7 až 10denní trasu Dubaj–Šardžá–Abú Dhabí–Al Ajn–Ras al-Chajma",
  "base": "Dubaj pro přílet a metro; Abú Dhabí, Al Ajn a Ras al-Chajma autobusem nebo vlakem",
  "season": "Spoje jezdí celý rok; o státních svátcích a celoměstských oslavách jezdí metro déle.",
@@ -26,7 +26,7 @@
    "title": "Čím jet na kterém úseku",
    "paragraphs": [
     "Většina cest tu kombinuje čtyři druhy dopravy: metro v Dubaji, veřejné autobusy nebo vlak mezi emiráty, taxi na poslední úsek a půjčené auto jen tam, kam autobusy nejezdí. Tabulka uvádí pro každý úsek klasické trasy veřejnou možnost, dobu jízdy a jízdné za jednu cestu na osobu.",
-    "| Úsek | Veřejná doprava | Jízdné za jednu cestu | Jízdenky |\n| --- | --- | --- | --- |\n| Po Dubaji | Červená a zelená linka metra, tramvaj, autobusy | AED 3–7.50 s kartou nol | Pokladny a automaty v metru |\n| Dubaj – Abú Dhabí | Autobus E101 (Ibn Battuta, asi 1 h 45 min) nebo E100 (Al Ghubaiba, asi 2 h 10 min) na hlavní autobusové nádraží v Abú Dhabí | AED 25 v E101, AED 30 v E100 | E-jízdenka RTA nebo na nádraží |\n| Dubaj – Abú Dhabí, Al Dhaid, Fudžajra | Etihad Rail ze stanice Dubai Station (Jumeirah Golf Estates): 57 min do Abú Dhabí, 69 min do Fudžajry | Od AED 39 (Comfort Class) | Aplikace Etihad Rail, web, automaty ve stanici |\n| Dubaj – Šardžá | Autobus E308 (Stadium, 23–29 min) a další linky E300 na autobusové nádraží Al Jubail | AED 12 v E308 | Karta nol |\n| Dubaj – Hatta | Autobus H02 (Hatta Express) od Dubai Mall, asi 1,5 h | AED 25 | Karta nol |\n| Dubaj – Fudžajra | Autobus E700 z autobusového nádraží e& (Etisalat), asi 2 h | AED 30 | Karta nol |\n| Dubaj – Ras al-Chajma | Autobus RAKTA z autobusového nádraží Union, asi 2–2,5 h (směrem do Dubaje asi 2 h) | AED 30 (směrem do Dubaje AED 27) | Aplikace Sayr |\n| Abú Dhabí – Al Ajn | Capital Express CX90, každou hodinu, asi 160 km | AED 30 běžný, AED 40 prémiový | Na autobusovém nádraží |",
+    "| Úsek | Veřejná doprava | Jízdné za jednu cestu | Jízdenky |\n| --- | --- | --- | --- |\n| Po Dubaji | Červená a zelená linka metra, tramvaj, autobusy | AED 3–7,50 s kartou nol | Pokladny a automaty v metru |\n| Dubaj – Abú Dhabí | Autobus E101 (Ibn Battuta, asi 1 h 45 min) nebo E100 (Al Ghubaiba, asi 2 h 10 min) na hlavní autobusové nádraží v Abú Dhabí | AED 25 v E101, AED 30 v E100 | E-jízdenka RTA nebo na nádraží |\n| Dubaj – Abú Dhabí, Al Dhaid, Fudžajra | Etihad Rail ze stanice Dubai Station (Jumeirah Golf Estates): 57 min do Abú Dhabí, 69 min do Fudžajry | Od AED 39 (Comfort Class) | Aplikace Etihad Rail, web, automaty ve stanici |\n| Dubaj – Šardžá | Autobus E308 (Stadium, 23–29 min) a další linky E300 na autobusové nádraží Al Jubail | AED 12 v E308 | Karta nol |\n| Dubaj – Hatta | Autobus H02 (Hatta Express) od Dubai Mall, asi 1,5 h | AED 25 | Karta nol |\n| Dubaj – Fudžajra | Autobus E700 z autobusového nádraží e& (Etisalat), asi 2 h | AED 30 | Karta nol |\n| Dubaj – Ras al-Chajma | Autobus RAKTA z autobusového nádraží Union, asi 2–2,5 h (směrem do Dubaje asi 2 h) | AED 30 (směrem do Dubaje AED 27) | Aplikace Sayr |\n| Abú Dhabí – Al Ajn | Capital Express CX90, každou hodinu, asi 160 km | AED 30 běžný, AED 40 prémiový | Na autobusovém nádraží |",
     "Síť Etihad Rail se stále rozrůstá. Stanice Liwa a Madinat Zayed se pro cestující otevírají 30. listopadu 2026 a cesta z Abú Dhabí do Liwy trvá asi hodinu a 20 minut. Od 9. prosince 2026 do 3. ledna 2027 jezdí na lince do Liwy čtyři vlaky denně v každém směru; pro ostatní termíny se podívejte na aktuální jízdní řád na webu Etihad Rail. Ostatní stanice v regionu Al Dhafra mají být otevřeny začátkem ledna 2027 a stanice Šardžá 30. března 2027. Dokud se stanice Šardžá neotevře, jezděte mezi Dubají a Šardžá autobusem."
    ]
   },
@@ -35,15 +35,15 @@
    "paragraphs": [
     "Dubajské metro má dvě linky. Červená linka (Red Line) vede od stanice Centrepoint přes terminály 1 a 3 mezinárodního letiště Dubaj (DXB) a pak souběžně se Sheikh Zayed Road ke stanici Expo 2020; zelená linka (Green Line) vede přes Deiru a Bur Dubai zhruba souběžně se zátokou Creek a obě linky se potkávají ve stanicích Union a BurJuman. Vlaky jezdí od pondělí do čtvrtka a v sobotu od 05:00 do půlnoci, v pátek od 05:00 do 01:00 následujícího dne a v neděli od 08:00 do půlnoci, o státních svátcích a celoměstských oslavách déle. Náš [průvodce po Dubaji](uae/dubai) přiřazuje stanice k pamětihodnostem.",
     "Každý vlak má vůz Gold Class s širšími koženými sedadly pro držitele karty Gold a jízdenky Gold, oddíly jen pro ženy a děti a běžné vozy. Můžete si vzít dva kufry, jeden velký (do 81 × 58 × 30 cm) a jeden malý (do 55 × 38 × 20 cm), uložené v prostoru pro zavazadla ve voze. Za jídlo a pití ve vlaku hrozí pokuta AED 100. Stejná pokuta platí za sezení v oddílu určeném pro jiné cestující. Za převážení alkoholu je pokuta AED 500.",
-    "Při vstupu i výstupu přikládáte kartu nebo jízdenku nol ke čtečce. Jízdné závisí na počtu projetých zón a přestup mezi metrem, tramvají a autobusem do 30 minut se počítá jako jedna jízda. Stříbrná karta (Silver) vyhovuje téměř každému návštěvníkovi. Stojí AED 25 včetně kreditu AED 19, platí pět let a funguje i v autobusech a ve vodních autobusech RTA; pro vstup potřebujete zůstatek alespoň AED 7.50. Papírová červená jízdenka (Red ticket) stojí AED 2, dobíjí se na každou jízdu zvlášť a platí 90 dní. Červená jízdenka existuje i jako jednodenní jízdenka za AED 20 (AED 40 v Gold Class). Děti do 5 let nebo menší než 90 cm jezdí metrem a tramvají zdarma.",
-    "| Jízdenka | Jedna zóna, nebo méně než 3 km přes dvě zóny (T1) | Do sousední zóny (T2) | Tři a více zón (T3) |\n| --- | --- | --- | --- |\n| Stříbrná karta, běžná třída | AED 3 | AED 5 | AED 7.50 |\n| Zlatá karta, Gold Class | AED 6 | AED 10 | AED 15 |\n| Červená jízdenka, běžná třída | AED 4 | AED 6 | AED 8.50 |",
+    "Při vstupu i výstupu přikládáte kartu nebo jízdenku nol ke čtečce. Jízdné závisí na počtu projetých zón a přestup mezi metrem, tramvají a autobusem do 30 minut se počítá jako jedna jízda. Stříbrná karta (Silver) vyhovuje téměř každému návštěvníkovi. Stojí AED 25 včetně kreditu AED 19, platí pět let a funguje i v autobusech a ve vodních autobusech RTA; pro vstup potřebujete zůstatek alespoň AED 7,50. Papírová červená jízdenka (Red ticket) stojí AED 2, dobíjí se na každou jízdu zvlášť a platí 90 dní. Červená jízdenka existuje i jako jednodenní jízdenka za AED 20 (AED 40 v Gold Class). Děti do 5 let nebo menší než 90 cm jezdí metrem a tramvají zdarma.",
+    "| Jízdenka | Jedna zóna, nebo méně než 3 km přes dvě zóny (T1) | Do sousední zóny (T2) | Tři a více zón (T3) |\n| --- | --- | --- | --- |\n| Stříbrná karta, běžná třída | AED 3 | AED 5 | AED 7,50 |\n| Zlatá karta, Gold Class | AED 6 | AED 10 | AED 15 |\n| Červená jízdenka, běžná třída | AED 4 | AED 6 | AED 8,50 |",
     "Kartu si kupte po přistání v pokladnách nebo automatech metra v terminálech 1 a 3 a nechte si ji na celou cestu. Dubajské autobusy hotovost neberou, takže autobus H02 do Hatty i linky do Šardžá platíte stejnou kartou. Tramvaj jezdí podél Marina a JBR a navazuje na červenou linku. Na zátoce Creek stojí tradiční abra mezi Bur Dubai a Deira Old Souq AED 1 v hotovosti a historické abry AED 2."
    ]
   },
   {
    "title": "Taxi a aplikace pro objednání jízdy",
    "paragraphs": [
-    "Dubajská taxi s taxametrem jsou krémová s barevnými střechami; ta s růžovou střechou řídí ženy. Minimální jízdné je AED 12 za taxi zastavené na ulici a AED 13 za taxi objednané přes aplikaci. Taxametr začíná na AED 5 při nástupu na ulici (AED 5.50 od 22:00 do 06:00) a na AED 9 až AED 13 při objednání přes aplikaci, podle denní doby. K tomu taxametr připočítá vzdálenost, čekání a případné mýtné Salik. Jízda, která vede přes Šardžá, stojí o AED 20 navíc. Taxi RTA si můžete objednat v aplikaci S'hail nebo přes Careem (Hala Taxi), Bolt, Zed a Yango; Uber a Careem posílají i soukromá auta.",
+    "Dubajská taxi s taxametrem jsou krémová s barevnými střechami; ta s růžovou střechou řídí ženy. Minimální jízdné je AED 12 za taxi zastavené na ulici a AED 13 za taxi objednané přes aplikaci. Taxametr začíná na AED 5 při nástupu na ulici (AED 5,50 od 22:00 do 06:00) a na AED 9 až AED 13 při objednání přes aplikaci, podle denní doby. K tomu taxametr připočítá vzdálenost, čekání a případné mýtné Salik. Jízda, která vede přes Šardžá, stojí o AED 20 navíc. Taxi RTA si můžete objednat v aplikaci S'hail nebo přes Careem (Hala Taxi), Bolt, Zed a Yango; Uber a Careem posílají i soukromá auta.",
     "Taxi v Abú Dhabí jsou stříbrná se žlutým označením na střeše. Zastavte si ho na ulici, objednejte na lince TransAD (600 535 353) nebo v aplikaci Abu Dhabi Taxi, případně použijte Uber nebo Careem; objednat lze i rodinná taxi pro ženy a děti do deseti let. Mezi emiráty se taxi účtuje podle taxametru jako každá jiná jízda, takže na trase Dubaj–Abú Dhabí vyjde autobus nebo vlak mnohem levněji. Náš [průvodce pro ženy cestující samy](uae/solo-female-travel-uae) podrobněji popisuje taxi a oddíly pro ženy."
    ]
   },
@@ -58,11 +58,11 @@
   {
    "title": "Meziměstské autobusy mezi emiráty",
    "paragraphs": [
-    "Dubaj s Abú Dhabí a Al Ajn spojují čtyři linky RTA: E101 z autobusového nádraží Ibn Battuta a E100 z autobusového nádraží Al Ghubaiba, obě na hlavní autobusové nádraží v Abú Dhabí, E102 z Al Jafiliya do Musaffah a na letiště Abú Dhabí a E201 z Al Ghubaiba do Al Ajn. Plánovač cest RTA uvádí pro E101 AED 25 a asi 1 hodinu 45 minut, pro E100 AED 30 a asi 2 hodiny 10 minut a pro E201 AED 30 a asi 2 hodiny 15 minut. Pro cestu zpět do Dubaje uvádějí pokladny Abu Dhabi Mobility na jejích autobusových nádražích AED 25 na všech čtyřech linkách. E-jízdenka z webu RTA vám zarezervuje místo a dává vám samostatný pruh pro nástup; jízdenku můžete koupit i na nádraží.",
+    "Dubaj s Abú Dhabí a Al Ajnem spojují čtyři linky RTA: E101 z autobusového nádraží Ibn Battuta a E100 z autobusového nádraží Al Ghubaiba, obě na hlavní autobusové nádraží v Abú Dhabí, E102 z Al Jafiliya do Musaffah a na letiště Abú Dhabí a E201 z Al Ghubaiba do Al Ajnu. Plánovač cest RTA uvádí pro E101 AED 25 a asi 1 hodinu 45 minut, pro E100 AED 30 a asi 2 hodiny 10 minut a pro E201 AED 30 a asi 2 hodiny 15 minut. Pro cestu zpět do Dubaje uvádějí pokladny Abu Dhabi Mobility na jejích autobusových nádražích AED 25 na všech čtyřech linkách. E-jízdenka z webu RTA vám zarezervuje místo a dává vám samostatný pruh pro nástup; jízdenku můžete koupit i na nádraží.",
     "Do Šardžá jezdí autobusy z několika dubajských nádraží: E303 z Union, E306 z Al Ghubaiba, E307 z Deira City Centre a E308 ze Stadium, všechny na autobusové nádraží Al Jubail v Šardžá, a navíc E307A z Abu Hail do Al Qasba. E308 stojí AED 12 za jednu cestu a jede 23 až 29 minut. Náš [průvodce po Šardžá](uae/sharjah) radí, která zastávka se hodí k muzeím a k historické čtvrti.",
     "Autobus H02 Hatta Express odjíždí do Hatty z autobusového nádraží u Dubai Mall každé dvě hodiny od 07:00 do 19:00. Luxusní autobusy stojí AED 25 za jízdu a jedou asi 1,5 hodiny. V Hattě objíždí okružní linka H04 typu hop-on hop-off zastávky Hatta Wadi Hub, Hatta Hill Park, přehradu a Heritage Village každých 30 minut od 07:00 do 21:00 za AED 2 za zastávku. Z Union jezdí do Hatty také linka E16. Podrobnosti najdete v [průvodci po Hattě](uae/hatta).",
-    "RAKTA, dopravní úřad Ras al-Chajmy, provozuje 19 spojů denně v každém směru mezi autobusovým nádražím RAKTA v Al Dhait a autobusovým nádražím Union v Dubaji. Autobusy do Dubaje odjíždějí každý den od 05:00 do 21:00 za AED 27; některé jedou přímo, většina přes Šardžá. Autobusy zpět z Union jezdí od 07:30 do 23:30 za AED 30. Visit Ras Al Khaimah uvádí asi dvě až dvě a půl hodiny z Dubaje a asi dvě hodiny směrem do Dubaje. Rezervujte si je v aplikaci Sayr od RAKTA. RAKTA provozuje také tři autobusy denně do Abú Dhabí (v 09:00, 13:00 a 17:00, AED 50) a od pátku do neděle autobus ve 14:00 do Al Ajn (AED 47). Do Fudžajry jezdí kromě vlaku také linka E700 z autobusového nádraží e& (Etisalat) v Dubaji, za AED 30 asi za dvě hodiny.",
-    "Autobusy Capital Express z Abú Dhabí do Al Ajn, linka CX90, odjíždějí z hlavního autobusového nádraží v Abú Dhabí každou hodinu za AED 30, nebo za AED 40 v prémiové službě; Al Ajn je po silnici vzdálené asi 160 km. Do Liwy stojí jízdenka AED 35 a do Ruwais AED 37. Městské autobusy v Abú Dhabí a Al Ajn účtují AED 2 za nástup plus 5 filsů za kilometr, nejvýše AED 5 za jízdu. Platíte kartou Hafilat (AED 10), kterou prodávají zákaznická centra na autobusových nádražích a na letišti, hypermarkety Lulu a automaty na karty. Náš [průvodce po Al Ajn](uae/al-ain) popisuje autobusy k oázám."
+    "RAKTA, dopravní úřad Ras al-Chajmy, provozuje 19 spojů denně v každém směru mezi autobusovým nádražím RAKTA v Al Dhait a autobusovým nádražím Union v Dubaji. Autobusy do Dubaje odjíždějí každý den od 05:00 do 21:00 za AED 27; některé jedou přímo, většina přes Šardžá. Autobusy zpět z Union jezdí od 07:30 do 23:30 za AED 30. Visit Ras Al Khaimah uvádí asi dvě až dvě a půl hodiny z Dubaje a asi dvě hodiny směrem do Dubaje. Rezervujte si je v aplikaci Sayr od RAKTA. RAKTA provozuje také tři autobusy denně do Abú Dhabí (v 09:00, 13:00 a 17:00, AED 50) a od pátku do neděle autobus ve 14:00 do Al Ajnu (AED 47). Do Fudžajry jezdí kromě vlaku také linka E700 z autobusového nádraží e& (Etisalat) v Dubaji, za AED 30 asi za dvě hodiny.",
+    "Autobusy Capital Express z Abú Dhabí do Al Ajnu, linka CX90, odjíždějí z hlavního autobusového nádraží v Abú Dhabí každou hodinu za AED 30, nebo za AED 40 v prémiové službě; Al Ajn je po silnici vzdálené asi 160 km. Do Liwy stojí jízdenka AED 35 a do Ruwais AED 37. Městské autobusy v Abú Dhabí a Al Ajnu účtují AED 2 za nástup plus 5 filsů za kilometr, nejvýše AED 5 za jízdu. Platíte kartou Hafilat (AED 10), kterou prodávají zákaznická centra na autobusových nádražích a na letišti, hypermarkety Lulu a automaty na karty. Náš [průvodce po Al Ajnu](uae/al-ain) popisuje autobusy k oázám."
    ]
   },
   {
@@ -76,7 +76,7 @@
    "title": "Řízení půjčeného auta",
    "paragraphs": [
     "Auto se vyplatí na Jebel Jais, na východní pobřeží, na horské silnice u Hatty a do dun Liwy, kam jezdí málo autobusů. Britská vláda uvádí, že britský řidičský průkaz s fotografií (photocard) platí pro řízení v SAE. Německo uvádí, že řidičské průkazy z EU se při krátkém pobytu pro pronájem auta obecně uznávají. Kanada uvádí, že Kanaďané potřebují mezinárodní řidičský průkaz všude v SAE kromě Dubaje. Půjčovny obvykle chtějí kreditní kartu, ne debetní.",
-    "Silnice jsou výborné, ale navzdory hustě rozmístěným rychlostním radarům se často jezdí rychle. Policie může zabavit auto za přestupky, které by jinde byly drobné, například za jízdu na červenou v Abú Dhabí nebo v Dubaji. Vrácení auta stojí AED 50,000 plus pokuta. Limit alkoholu je nulový. Po nehodě zastavte a zavolejte policii. Odjet dřív, než policie přijede, je nezákonné, a pravidla pro přemístění auta z místa nehody se liší emirát od emirátu.",
+    "Silnice jsou výborné, ale navzdory hustě rozmístěným rychlostním radarům se často jezdí rychle. Policie může zabavit auto za přestupky, které by jinde byly drobné, například za jízdu na červenou v Abú Dhabí nebo v Dubaji. Vrácení auta stojí AED 50 000 plus pokuta. Limit alkoholu je nulový. Po nehodě zastavte a zavolejte policii. Odjet dřív, než policie přijede, je nezákonné, a pravidla pro přemístění auta z místa nehody se liší emirát od emirátu.",
     "Na dubajských silnicích jsou mýtné brány Salik a na silnicích v Abú Dhabí brány Darb. U Darb stojí každý průjezd AED 4 od 07:00 do 09:00 a od 15:00 do 19:00, kromě nedělí a státních svátků. Písečné bouře a zimní mlhy mohou snížit viditelnost. Mimo silnice jezděte jen v konvoji vozů s pohonem všech kol; náš [průvodce zdravím a bezpečností](uae/health-and-safety-uae) popisuje poušť i pravidla silničního provozu."
    ]
   },
@@ -91,7 +91,7 @@
     "**Z Dubaje do Ras al-Chajmy (desetidenní trasa):** autobusem RAKTA z autobusového nádraží Union, AED 30, s rezervací v aplikaci Sayr.",
     "**Z Ras al-Chajmy do Abú Dhabí (desetidenní trasa):** autobusem RAKTA v 09:00, 13:00 nebo 17:00, AED 50.",
     "**Z Dubaje do Abú Dhabí (sedmidenní trasa):** E101 z Ibn Battuta, AED 25 za jednu cestu, nebo Etihad Rail ze stanice Dubai Station od AED 39 a pak taxíkem z Mohammed Bin Zayed City.",
-    "**Z Abú Dhabí do Al Ajn (desetidenní trasa):** Capital Express CX90, každou hodinu, AED 30.",
+    "**Z Abú Dhabí do Al Ajnu (desetidenní trasa):** Capital Express CX90, každou hodinu, AED 30.",
     "**Odlet domů:** z mezinárodního letiště Zayed, z města taxíkem asi za AED 70–80, nebo zpět na DXB autobusem či vlakem."
    ]
   }
@@ -103,7 +103,7 @@
   },
   {
    "q": "Jakou kartu nol si mám v Dubaji koupit?",
-   "a": "Stříbrnou kartu (Silver): stojí AED 25 včetně kreditu AED 19 a platí v metru, tramvaji, autobusech a ve vodních autobusech RTA. Jízdy stojí podle vzdálenosti AED 3, AED 5 nebo AED 7.50."
+   "a": "Stříbrnou kartu (Silver): stojí AED 25 včetně kreditu AED 19 a platí v metru, tramvaji, autobusech a ve vodních autobusech RTA. Jízdy stojí podle vzdálenosti AED 3, AED 5 nebo AED 7,50."
   },
   {
    "q": "Kdy jezdí dubajské metro?",
@@ -144,11 +144,11 @@
   },
   {
    "label": "RTA: jízdné, pokuty a pravidla chování v dubajském metru a tramvaji (brožura, PDF)",
-   "supports": "Stříbrná a zlatá karta za AED 25 s kreditem AED 19, platnost 5 let; ceny jízd T1/T2/T3: stříbrná AED 3/5/7.5, zlatá AED 6/10/15, červená jízdenka AED 4/6/8.5 plus AED 2 za vydání; červená jízdenka platí 90 dní; 1denní jízdenka AED 20 v běžné třídě, AED 40 v Gold Class; definice tarifních pásem; minimální zůstatek AED 7.5; přestupy do 30 minut; děti do 5 let nebo menší než 90 cm zdarma."
+   "supports": "Stříbrná a zlatá karta za AED 25 s kreditem AED 19, platnost 5 let; ceny jízd T1/T2/T3: stříbrná AED 3/5/7,5, zlatá AED 6/10/15, červená jízdenka AED 4/6/8,5 plus AED 2 za vydání; červená jízdenka platí 90 dní; 1denní jízdenka AED 20 v běžné třídě, AED 40 v Gold Class; definice tarifních pásem; minimální zůstatek AED 7,5; přestupy do 30 minut; děti do 5 let nebo menší než 90 cm zdarma."
   },
   {
    "label": "RTA: jízdné nol",
-   "supports": "Jízdné podle počtu projetých zón; přestup mezi metrem a autobusem do 30 minut se účtuje jako jedna jízda; karta nol platí ve vodním autobusu; červená jízdenka nejvýše AED 8.50."
+   "supports": "Jízdné podle počtu projetých zón; přestup mezi metrem a autobusem do 30 minut se účtuje jako jedna jízda; karta nol platí ve vodním autobusu; červená jízdenka nejvýše AED 8,50."
   },
   {
    "label": "RTA: taxi v Dubaji",
@@ -156,7 +156,7 @@
   },
   {
    "label": "RTA: ceny taxi",
-   "supports": "Nástupní sazba při nástupu na ulici AED 5 (06:00–22:00) a AED 5.5 (22:00–06:00); nástupní sazby při objednání přes aplikaci AED 9, 10 nebo 13 podle denní doby; nástupní sazba na dubajských letištích AED 20 za běžné auto a AED 25 za minivan; jízdné = základní sazba + km + čekání + poplatek za Šardžá + poplatek za Port Rashid + Salik + Darb."
+   "supports": "Nástupní sazba při nástupu na ulici AED 5 (06:00–22:00) a AED 5,5 (22:00–06:00); nástupní sazby při objednání přes aplikaci AED 9, 10 nebo 13 podle denní doby; nástupní sazba na dubajských letištích AED 20 za běžné auto a AED 25 za minivan; jízdné = základní sazba + km + čekání + poplatek za Šardžá + poplatek za Port Rashid + Salik + Darb."
   },
   {
    "label": "RTA: seznam autobusových linek (PDF, listopad 2026)",
@@ -184,7 +184,7 @@
   },
   {
    "label": "Abu Dhabi Mobility: spoje mezi emiráty",
-   "supports": "Do Dubaje AED 25 linkami E100, E101 a E102 z hlavního autobusového nádraží v Abú Dhabí a linkou E201 z hlavního autobusového nádraží v Al Ajn; do Šardžá AED 30; do Adžmánu a Ras al-Chajmy AED 35; jízdenky v zákaznických centrech na nádražích."
+   "supports": "Do Dubaje AED 25 linkami E100, E101 a E102 z hlavního autobusového nádraží v Abú Dhabí a linkou E201 z hlavního autobusového nádraží v Al Ajnu; do Šardžá AED 30; do Adžmánu a Ras al-Chajmy AED 35; jízdenky v zákaznických centrech na nádražích."
   },
   {
    "label": "Abu Dhabi Mobility: meziměstské spoje",
@@ -232,15 +232,15 @@
   },
   {
    "label": "RAK Transport Authority: veřejná doprava",
-   "supports": "Z Ras al-Chajmy na autobusové nádraží Union v Dubaji denně od 05:00 do 21:00, AED 27, přímo nebo přes Šardžá; z Union v Dubaji do Ras al-Chajmy od 07:30 do 23:30, AED 30; z Ras al-Chajmy do Abú Dhabí v 09:00, 13:00 a 17:00, AED 50; z Ras al-Chajmy do Al Ajn od pátku do neděle ve 14:00, AED 47; rezervace v aplikaci Sayr."
+   "supports": "Z Ras al-Chajmy na autobusové nádraží Union v Dubaji denně od 05:00 do 21:00, AED 27, přímo nebo přes Šardžá; z Union v Dubaji do Ras al-Chajmy od 07:30 do 23:30, AED 30; z Ras al-Chajmy do Abú Dhabí v 09:00, 13:00 a 17:00, AED 50; z Ras al-Chajmy do Al Ajnu od pátku do neděle ve 14:00, AED 47; rezervace v aplikaci Sayr."
   },
   {
    "label": "GOV.UK: cestovní doporučení pro Spojené arabské emiráty",
-   "supports": "Britský řidičský průkaz s fotografií platí pro řízení; navzdory radarům se často jezdí rychle; nulový limit alkoholu; zabavené auto se vrací za poplatek AED 50,000 plus pokutu; po nehodě zastavit a zavolat policii; pravidla pro přemístění auta po nehodě podle emirátu; dubajská taxi krémová s barevnými střechami, růžové střechy pro řidičky; taxi v Abú Dhabí stříbrná; výlety do pouště jen ve voze 4x4."
+   "supports": "Britský řidičský průkaz s fotografií platí pro řízení; navzdory radarům se často jezdí rychle; nulový limit alkoholu; zabavené auto se vrací za poplatek AED 50 000 plus pokutu; po nehodě zastavit a zavolat policii; pravidla pro přemístění auta po nehodě podle emirátu; dubajská taxi krémová s barevnými střechami, růžové střechy pro řidičky; taxi v Abú Dhabí stříbrná; výlety do pouště jen ve voze 4x4."
   },
   {
    "label": "Auswärtiges Amt: Vereinigte Arabische Emirate, Reise- und Sicherheitshinweise (německé ministerstvo zahraničí: cestovní a bezpečnostní informace pro SAE)",
-   "supports": "Silnice ve velmi dobrém stavu; auto zabaveno po jízdě na červenou v Abú Dhabí a v Dubaji, vráceno za AED 50,000; nulový limit alkoholu; řidičský průkaz z EU se při krátkém pobytu pro pronájem auta obecně uznává; pro pronájem je obvykle potřeba kreditní karta (ne debetní)."
+   "supports": "Silnice ve velmi dobrém stavu; auto zabaveno po jízdě na červenou v Abú Dhabí a v Dubaji, vráceno za AED 50 000; nulový limit alkoholu; řidičský průkaz z EU se při krátkém pobytu pro pronájem auta obecně uznává; pro pronájem je obvykle potřeba kreditní karta (ne debetní)."
   },
   {
    "label": "Vláda Kanady: cestovní doporučení pro Spojené arabské emiráty",
@@ -260,14 +260,14 @@
   },
   {
    "label": "RTA Wojhati: plánovač cest (meziměstské autobusy)",
-   "supports": "Plánovač cest RTA, dotazy v poledne: E101 Ibn Battuta–hlavní autobusové nádraží v Abú Dhabí 1 h 45 min, AED 25, oběma směry; E100 Al Ghubaiba–Abú Dhabí 2 h 10 min, AED 30, oběma směry; E201 Al Ghubaiba–hlavní autobusové nádraží v Al Ajn 2 h 15 min, AED 30; E308 Stadium–Al Jubail 23–29 min, AED 12; E700 e& (Etisalat)–Fudžajra asi 2 h, AED 30."
+   "supports": "Plánovač cest RTA, dotazy v poledne: E101 Ibn Battuta–hlavní autobusové nádraží v Abú Dhabí 1 h 45 min, AED 25, oběma směry; E100 Al Ghubaiba–Abú Dhabí 2 h 10 min, AED 30, oběma směry; E201 Al Ghubaiba–hlavní autobusové nádraží v Al Ajnu 2 h 15 min, AED 30; E308 Stadium–Al Jubail 23–29 min, AED 12; E700 e& (Etisalat)–Fudžajra asi 2 h, AED 30."
   },
   {
    "label": "Abu Dhabi Mobility: jízdní řád Capital Express (PDF)",
-   "supports": "Linka CX90 mezi hlavním autobusovým nádražím v Abú Dhabí a autobusovým nádražím v Al Ajn."
+   "supports": "Linka CX90 mezi hlavním autobusovým nádražím v Abú Dhabí a autobusovým nádražím v Al Ajnu."
   },
   {
-   "label": "Experience Abu Dhabi: starobylý svět Al Ajn",
+   "label": "Experience Abu Dhabi: starobylý svět Al Ajnu",
    "supports": "Al Ajn leží asi 160 km od města Abú Dhabí."
   },
   {

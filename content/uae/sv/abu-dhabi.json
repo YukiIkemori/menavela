@@ -8,7 +8,7 @@
  "description": "Planera två nätter i Abu Dhabi: Sheikh Zayed-moskén, Louvre Abu Dhabi, Qasr Al Watan, Qasr Al Hosn och Saadiyat eller Yas, med avgifter, öppettider och bussar från Dubai.",
  "searchIntent": "Planera två nätter i Abu Dhabi med Sheikh Zayed-moskén, Louvre Abu Dhabi, Qasr Al Watan, Saadiyat eller Yas, avgifter, öppettider och bussen från Dubai",
  "intro": "Abu Dhabi är Förenade Arabemiratens huvudstad, en östad som är förbunden med fastlandet genom broar, med sina museer och stränder på öarna intill. Stadens tre stora sevärdheter ligger en kort bilresa från varandra: Sheikh Zayed-moskén, vit marmor under 82 kupoler; Qasr Al Watan, presidentpalatset, som är öppet för besökare; och Louvre Abu Dhabi under sin silverkupol på Saadiyat Island. I den gamla stadskärnan ligger Qasr Al Hosn, fortet som staden växte fram ur. Två nätter ger var och en av dem den tid den behöver, med moskén i solnedgången, och lämnar en förmiddag över för en strand på Saadiyat eller nöjesparkerna på Yas Island.",
- "answer": "Boka två nätter: i stadskärnan nära Corniche för moskén, palatset och Qasr Al Hosn, eller på Saadiyat Island om Louvren och stranden betyder mer. Förboka Sheikh Zayed-moskén online och besök den sent på eftermiddagen; besökare från länder utanför Förenade Arabemiraten betalar AED 10. Qasr Al Watan kostar AED 65 för vuxna, och Louvre Abu Dhabi har stängt på måndagar. Den regionala bussen E101 går från Ibn Battuta i Dubai till Abu Dhabi Main Bus Station för AED 25 per enkelresa på ungefär 1 timme och 45 minuter. Etihad Rails tåg från Dubai kommer fram till stationen Mohamed bin Zayed City på fastlandet.",
+ "answer": "Boka två nätter: i stadskärnan nära Corniche för moskén, palatset och Qasr Al Hosn, eller på Saadiyat Island om Louvren och stranden betyder mer. Förboka Sheikh Zayed-moskén online och besök den sent på eftermiddagen; besökare från länder utanför Förenade Arabemiraten betalar AED 10. Qasr Al Watan kostar AED 65 för vuxna, och Louvre Abu Dhabi har stängt på måndagar. Långfärdsbussen E101 går från Ibn Battuta i Dubai till Abu Dhabi Main Bus Station för AED 25 per enkelresa på ungefär 1 timme och 45 minuter. Etihad Rails tåg från Dubai kommer fram till stationen Mohamed bin Zayed City på fastlandet.",
  "duration": "2 nätter i Abu Dhabi",
  "base": "Al Zahiyah eller Corniche i staden, eller Saadiyat Island för Louvren och stranden",
  "season": "November till mars är de bästa månaderna; oktober och april är redan varma, och maj till september är sommar, så spara mitt på dagen till palatset och museerna.",
@@ -41,7 +41,7 @@
    "title": "Qasr Al Watan och Qasr Al Hosn",
    "paragraphs": [
     "**Qasr Al Watan** är ett presidentpalats i bruk som är öppet för besökare. Inne finns den stora salen, presidentens gåvor, biblioteket och salar om Förenade Arabemiratens styrelsetraditioner och arabiska bidrag till kunskapen. Biljetter kostar AED 65 för vuxna och AED 30 för barn; en lågtrafikbiljett gäller bara för inträde mellan 13:00 och 16:00. Palatsets öppettider ändras, så kontrollera dagens öppettider på qasralwatan.ae och jämför priserna för hög- och lågtrafik där innan du bokar. Biljetten inkluderar ljusshowen **Palace in Motion**, som visas varje kväll från 20:00 i ungefär 15 minuter; enbart showen kostar från AED 25 för vuxna och AED 12 för barn. Du går in vid besökscentret, där parkeringen är gratis, och en kostnadsfri skyttelbuss tar dig till palatset. Knän och axlar måste vara täckta. En ljudguide på fem språk räcker till ett besök på upp till två timmar.",
-    "**Qasr Al Hosn**, i stadskärnan, är platsen där Abu Dhabi började. Ett vakttorn byggt 1790 var Abu Dhabis första permanenta byggnad; det växte till det inre fortet 1795, och det yttre palatset tillkom mellan 1939 och 1945. Fortet öppnade som museum 2018 efter mer än 11 års konservering. I House of Artisans på samma område visas al-sadu-vävning, som Unesco erkände 2011, khoos av palmblad och talli-broderi med guldtråd. Bait Al Gahwa, också inom området, visar varje steg i tillagningen av arabiskt kaffe, från rostning och malning till bryggning och servering med dadlar. Området är öppet lördag till torsdag från 09:00 till 20:00 och på fredagar från 14:00 till 20:00. House of Artisans och området runt omkring är gratis; själva fortet kräver biljett, AED 31,5 för vuxna och gratis för personer under 18 år, som säljs online och vid biljettluckan, och samma biljett gäller även för Bait Al Gahwa."
+    "**Qasr Al Hosn**, i stadskärnan, är platsen där Abu Dhabi började. Ett vakttorn byggt 1790 var Abu Dhabis första permanenta byggnad; det växte till det inre fortet 1795, och det yttre palatset tillkom mellan 1939 och 1945. Fortet öppnade som museum 2018 efter mer än 11 års konservering. I House of Artisans på samma område visas al-sadu-vävning, som Unesco erkände 2011, khoos av palmblad och talli-broderi med guldtråd. Bait Al Gahwa, också inom området, visar varje steg i tillagningen av arabiskt kaffe, från rostning och malning till bryggning och servering med dadlar. Området är öppet lördag till torsdag från 09:00 till 20:00 och på fredagar från 14:00 till 20:00. House of Artisans och området runt omkring är gratis; själva fortet kräver en biljett, AED 31,5 för vuxna och gratis för personer under 18 år; biljetten säljs online och vid biljettluckan, och samma biljett gäller även för Bait Al Gahwa."
    ]
   },
   {
@@ -73,7 +73,7 @@
   {
    "title": "Från Dubai, från flygplatsen och runt i staden",
    "paragraphs": [
-    "Dubais väg- och transportmyndighet (RTA) och Abu Dhabi Mobility kör regionala bussar mellan de två städerna: **E100** från busstationen Al Ghubaiba i gamla Dubai och **E101** från busstationen Ibn Battuta, båda till Abu Dhabi Main Bus Station, och **E102** från Al Jafiliya till Musaffah och Abu Dhabis flygplats. RTA:s reseplanerare anger E101 till AED 25 per enkelresa och ungefär 1 timme och 45 minuter, och E100 till AED 30 och ungefär 2 timmar och 10 minuter. Avgångstiderna för båda linjerna finns i RTA:s app S'hail; kontrollera den sista bussen tillbaka innan du ger dig av. I Abu Dhabi säljs biljetter på kundkontoren i busstationen, och RTA säljer e-biljetter för linjerna från Dubai. Vår [transportguide](uae/transport-uae) tar upp nol-kortet och de andra linjerna.",
+    "Dubais väg- och transportmyndighet (RTA) och Abu Dhabi Mobility kör långfärdsbussar mellan de två städerna: **E100** från busstationen Al Ghubaiba i gamla Dubai och **E101** från busstationen Ibn Battuta, båda till Abu Dhabi Main Bus Station, och **E102** från Al Jafiliya till Musaffah och Abu Dhabis flygplats. RTA:s reseplanerare anger E101 till AED 25 per enkelresa och ungefär 1 timme och 45 minuter, och E100 till AED 30 och ungefär 2 timmar och 10 minuter. Avgångstiderna för båda linjerna finns i RTA:s app S'hail; kontrollera den sista bussen tillbaka innan du ger dig av. I Abu Dhabi säljs biljetter på kundkontoren i busstationen, och RTA säljer e-biljetter för linjerna från Dubai. Vår [transportguide](uae/transport-uae) tar upp nol-kortet och de andra linjerna.",
     "**Med tåg**: Etihad Rails persontåg har gått mellan Abu Dhabi och Fujairah sedan den 30 juni 2026 och till Dubai sedan den 30 september 2026. I Abu Dhabi använder tågen stationen Mohamed bin Zayed City på fastlandet, mittemot Dalma Mall och bredvid busstationen i Musaffah, så du behöver fortfarande en taxi eller buss ut till ön; i Dubai är stationen förbunden med en gångbro till tunnelbanestationen Jumeirah Golf Estates. Abu Dhabi till Dubai tar 57 minuter. Biljetter säljs i Etihad Rails app och på webbplatsen upp till fyra veckor i förväg, och i biljettautomaterna på stationerna; i hela nätet börjar priserna på AED 39 i Comfort Class och AED 109 i Premium Class, och mellan Abu Dhabi och Fujairah på AED 55 och AED 120.",
     "Från **Zayed International Airport (AUH)** kostar en taxi in till stan omkring AED 70–80, och till Saadiyat omkring AED 60–80 för en resa på 25 till 30 minuter. Den kostnadsfria skyttelbussen Experience Abu Dhabi kör åtta linjer som förbinder Yas Island, Jubail Island, Saadiyat, stadskärnan och området kring Grand Canal, och förbinder flygplatsen med Saadiyat.",
     "I stan är taxibilarna silverfärgade med en gul taklykta; vinka in en eller boka genom TransAD på numret 600 535 353 eller i appen Abu Dhabi Taxi, och Uber och Careem fungerar också. Stadsbussarna tar en påstigningsavgift på AED 2 plus 5 fils per kilometer, högst AED 5 per resa, med ett Hafilat-kort; barn som är 10 år eller yngre åker gratis."
@@ -269,7 +269,7 @@
    "supports": "E100 busstationen Al Ghubaiba - Abu Dhabi CBS; E101 busstationen Ibn Battuta - Abu Dhabi CBS."
   },
   {
-   "label": "RTA: biljetter för regionalbussar",
+   "label": "RTA: biljetter för långfärdsbussar",
    "supports": "E-biljetter för E101 Ibn Battuta - Abu Dhabi Main Bus Station, E102 Jafliya - Musaffah / Abu Dhabis flygplats, E100 Ghubaiba - Abu Dhabi Main Bus Station, E201 Ghubaiba - Al Ain."
   },
   {
@@ -330,7 +330,7 @@
   "onward": "Från Zayed International Airport (AUH) tar du en taxi in till stan (omkring AED 70–80) eller till Saadiyat (omkring AED 60–80), eller den kostnadsfria skyttelbussen Experience Abu Dhabi. Kommer du i stället från Dubai tar du buss E100 eller E101 till Abu Dhabi Main Bus Station.",
   "alternative": {
    "name": "Dubai International Airport",
-   "note": "De flesta resor börjar i Dubai: ta regionalbussen E100 från Al Ghubaiba eller E101 från Ibn Battuta till Abu Dhabi Main Bus Station."
+   "note": "De flesta resor börjar i Dubai: ta långfärdsbussen E100 från Al Ghubaiba eller E101 från Ibn Battuta till Abu Dhabi Main Bus Station."
   }
  },
  "photos": {
@@ -347,8 +347,8 @@
    "caption": "Ingången till Qasr Al Watan, presidentpalatset"
   },
   "abu-dhabi-4": {
-   "alt": "Det vita vakttornet och de valvförsedda murarna på Qasr Al Hosn med glastorn bakom i centrala Abu Dhabi",
-   "caption": "Qasr Al Hosn, Abu Dhabis äldsta byggnad, bland stadskärnans torn"
+   "alt": "Det vita vakttornet och de valvförsedda murarna på Qasr Al Hosn med glasklädda höghus bakom i centrala Abu Dhabi",
+   "caption": "Qasr Al Hosn, Abu Dhabis äldsta byggnad, bland höghusen i stadskärnan"
   },
   "abu-dhabi-5": {
    "alt": "En bred, ljus sandstrand och lugnt turkost hav på Saadiyat Island i Abu Dhabi",

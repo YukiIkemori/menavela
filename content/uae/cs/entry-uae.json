@@ -5,12 +5,12 @@
  "name": "Vstup do SAE",
  "province": "Dubaj",
  "title": "Vstup do SAE: vízum při příletu, pravidla pro pas, clo a léky",
- "description": "Které pasy dostanou v SAE zdarma vízum při příletu a na jak dlouho, pravidlo šesti měsíců pro pas, hotovostní limit AED 60,000, bezcelní limity a povolení pro léky.",
- "searchIntent": "Podmínky vstupu do SAE pro držitele britských, unijních, amerických, kanadských a australských pasů: vízum při příletu na 30 nebo 90 dní, 90 dní během 180, platnost pasu šest měsíců, celní limity v Dubaji pro alkohol a cigarety, ohlášení hotovosti nad AED 60,000 přes Afseh, povolení pro léky od ministerstva zdravotnictví, žlutá zimnice, cestovní doporučení 2026",
+ "description": "Které pasy dostanou v SAE zdarma vízum při příletu a na jak dlouho, pravidlo šesti měsíců pro pas, hotovostní limit AED 60 000, bezcelní limity a povolení pro léky.",
+ "searchIntent": "Podmínky vstupu do SAE pro držitele britských, unijních, amerických, kanadských a australských pasů: vízum při příletu na 30 nebo 90 dní, 90 dní během 180, platnost pasu šest měsíců, celní limity v Dubaji pro alkohol a cigarety, ohlášení hotovosti nad AED 60 000 přes Afseh, povolení pro léky od ministerstva zdravotnictví, žlutá zimnice, cestovní doporučení 2026",
  "intro": "U většiny západních pasů nevyžaduje vstup do SAE před odletem žádné papírování: vízum dostanete razítkem na letišti. Plánování ale vyžaduje datum konce platnosti pasu, případné léky na předpis, které vezete, a celní limity pro hotovost, alkohol a tabák. Tento průvodce je probírá v pořadí, v jakém na ně narazíte, a pak se věnuje zdravotním požadavkům a cestovním doporučením vlád, která mohou ovlivnit rezervaci.",
- "answer": "Držitelé britských, kanadských, amerických, německých, francouzských, španělských a nizozemských pasů nepotřebují před odletem nic a mohou zůstat až 90 dní během jakéhokoli 180denního období. Irští občané dostanou při příletu zdarma vízum na 30 dní a Australané mají nárok na turistické vízum při příletu; jeho délku pro váš pas si ověřte na stránce vlády SAE o vízech při příletu. SAE řadí ostatní oprávněné státní příslušnosti do skupiny na 30 dní a skupiny na 90 dní a všichni ostatní potřebují vstupní povolení, které se před cestou vyřizuje přes sponzora. Váš pas musí být platný alespoň šest měsíců ode dne příjezdu. Hotovost, šeky, zlato nebo drahokamy v hodnotě přes AED 60,000 ohlaste přes systém Afseh. Přes dubajská letiště smějí dospělí bez cla dovézt až 4 litry alkoholu a 200 cigaret, ale v Šardžá je alkohol nezákonný. Kontrolované léky vyžadují před odletem povolení ministerstva zdravotnictví. Cestovní doporučení vlád se liší, od německého doporučení necestovat, pokud to není nezbytné, po britské varování před útoky, které mohou přijít na poslední chvíli, proto si před rezervací přečtěte doporučení své vlády.",
+ "answer": "Držitelé britských, kanadských, amerických, německých, francouzských, španělských a nizozemských pasů nepotřebují před odletem nic a mohou zůstat až 90 dní během jakéhokoli 180denního období. Irští občané dostanou při příletu zdarma vízum na 30 dní a Australané mají nárok na turistické vízum při příletu; jeho délku pro váš pas si ověřte na stránce vlády SAE o vízech při příletu. SAE řadí ostatní oprávněné státní příslušnosti do skupiny na 30 dní a skupiny na 90 dní a všichni ostatní potřebují vstupní povolení, které se před cestou vyřizuje přes sponzora. Váš pas musí být platný alespoň šest měsíců ode dne příjezdu. Hotovost, šeky, zlato nebo drahokamy v hodnotě přes AED 60 000 ohlaste přes systém Afseh. Přes dubajská letiště smějí dospělí bez cla dovézt až 4 litry alkoholu a 200 cigaret, ale v Šardžá je alkohol nezákonný. Kontrolované léky vyžadují před odletem povolení ministerstva zdravotnictví. Cestovní doporučení vlád se liší, od německého doporučení necestovat, pokud to není nezbytné, po britské varování před útoky, které mohou přijít na poslední chvíli, proto si před rezervací přečtěte doporučení své vlády.",
  "duration": "Vstup si naplánujte před rezervací; délku pobytu si vyberte v průvodci první cestou",
- "base": "Přiletíte na Mezinárodní letiště Dubaj (DXB) nebo na Zayed International (AUH) v Abú Dhabí; vízum při příletu dostanete razítkem na pasové kontrole",
+ "base": "Přiletíte na Mezinárodní letiště Dubaj (DXB) nebo na Mezinárodní letiště Zayed (AUH) v Abú Dhabí; vízum při příletu dostanete razítkem na pasové kontrole",
  "season": "Pravidla platí celý rok; platnost pasu a případné povolení pro léky si ověřte dřív, než si vyberete termín",
  "cta": "Ověřte si datum konce platnosti pasu a svou státní příslušnost na vízovém seznamu SAE, o případné povolení pro léky požádejte alespoň týden před odletem a pak si naplánujte trasu s naším [průvodcem první cestou do SAE](uae/first-trip-uae).",
  "keywords": [
@@ -42,8 +42,8 @@
   {
    "title": "Clo: hotovost, alkohol, tabák a zakázané zboží",
    "paragraphs": [
-    "Každý cestující od 18 let může bez ohlášení převážet hotovost, šeky a další převoditelné cenné papíry, drahé kovy a kameny v hodnotě až AED 60,000 nebo ekvivalent v jiných měnách. Limit platí při vstupu i při odjezdu. Nad tuto částku ohlaste, co vezete, přes Afseh, online systém a aplikaci ICP, před cestou nebo během ní. Ohlášení je zdarma. Co vezou děti do 18 let, se započítává do limitu dospělého, který s nimi cestuje.",
-    "Přes dubajská letiště smějí cestující bez cla dovézt dárky v hodnotě až AED 3,000. Dospělí smějí dovézt také 200 cigaret, nebo 50 doutníků, nebo 500 gramů tabáku nebo melasy do vodní dýmky. Jejich limit pro alkohol je až 4 litry, nebo dva kartony po 24 plechovkách piva o objemu nejvýše 355 ml. Z tabáku nad limit se platí clo a alkohol nad limit se zabavuje. Cestující do 18 let nesmějí dovézt žádný tabák ani alkohol. Toto jsou limity Dubai Customs. Pití i držení alkoholu je v emirátu Šardžá nezákonné, proto na letiště Šardžá (SHJ) přileťte bez něj.",
+    "Každý cestující od 18 let může bez ohlášení převážet hotovost, šeky a další převoditelné cenné papíry, drahé kovy a kameny v hodnotě až AED 60 000 nebo ekvivalent v jiných měnách. Limit platí při vstupu i při odjezdu. Nad tuto částku ohlaste, co vezete, přes Afseh, online systém a aplikaci ICP, před cestou nebo během ní. Ohlášení je zdarma. Co vezou děti do 18 let, se započítává do limitu dospělého, který s nimi cestuje.",
+    "Přes dubajská letiště smějí cestující bez cla dovézt dárky v hodnotě až AED 3 000. Dospělí smějí dovézt také 200 cigaret, nebo 50 doutníků, nebo 500 gramů tabáku nebo melasy do vodní dýmky. Jejich limit pro alkohol je až 4 litry, nebo dva kartony po 24 plechovkách piva o objemu nejvýše 355 ml. Z tabáku nad limit se platí clo a alkohol nad limit se zabavuje. Cestující do 18 let nesmějí dovézt žádný tabák ani alkohol. Toto jsou limity Dubai Customs. Pití i držení alkoholu je v emirátu Šardžá nezákonné, proto na letiště Šardžá (SHJ) přileťte bez něj.",
     "Doma nechte vše, co obsahuje vepřové, a pornografii jakéhokoli druhu: Německo varuje, že se za ni může považovat i odvážná obálka časopisu. Zakázané jsou také narkotika, olej CBD a potraviny s konopnou příchutí, betelové listy (paan) a naswar, hazardní vybavení a padělané zboží. Celníci mohou kontrolovat knihy, filmy, telefony, tablety a USB disky. Některé zboží vyžaduje povolení od příslušného úřadu, mimo jiné drony, rostliny, léky a natáčecí technika pro zpravodajství, filmy nebo oficiální akce. Zbraně a související předměty, jako je střelivo a neprůstřelné vesty, vyžadují povolení celní správy a ministerstva obrany, a to i při tranzitu."
    ]
   },
@@ -85,7 +85,7 @@
   },
   {
    "q": "Kolik hotovosti mohu do SAE přivézt?",
-   "a": "Až AED 60,000 nebo ekvivalent na cestujícího od 18 let bez ohlášení. Nad tuto částku ji ohlaste přes systém Afseh před cestou nebo během ní; ohlášení je zdarma."
+   "a": "Až AED 60 000 nebo ekvivalent na cestujícího od 18 let bez ohlášení. Nad tuto částku ji ohlaste přes systém Afseh před cestou nebo během ní; ohlášení je zdarma."
   },
   {
    "q": "Kolik alkoholu mohu přivézt do Dubaje?",
@@ -134,19 +134,19 @@
   },
   {
    "label": "Německé ministerstvo zahraničí (Auswärtiges Amt): cestovní a bezpečnostní doporučení pro Spojené arabské emiráty (v němčině)",
-   "supports": "Doporučení necestovat do SAE, pokud to není nezbytné; regionální bezpečnostní situace a omezení letů; pro německé občany žádné vízum pro turistické, obchodní nebo návštěvní pobyty do 90 dní během 180 dní s biometrickým pasem; platnost pasu šest měsíců při vstupu; prozatímní pasy se pro vstup nepřijímají; jen údaje o pohlaví M nebo F; pasy bez jména nebo s neúplným datem narození mohou být odmítnuty; sken duhovky při vstupu a výstupu; nezletilí do 18 let jen s rodičem nebo zákonným zástupcem; osoby s dvojím občanstvím vycestují na vstupní pas; ohlášení nad AED 60,000 přes AFSEH; nosiče dat mohou být kontrolovány; odvážné obálky časopisů se mohou považovat za pornografii; olej CBD a potraviny s konopnou příchutí se považují za drogy; žlutá zimnice od devíti měsíců a po tranzitu delším než 12 hodin; lékařská zpráva v angličtině pro léky; hepatitida A doporučena, hepatitida B podle indikace; zákazy fotografování včetně škod po úderech, ne vždy označené (stav k 28. listopadu 2026)"
+   "supports": "Doporučení necestovat do SAE, pokud to není nezbytné; regionální bezpečnostní situace a omezení letů; pro německé občany žádné vízum pro turistické, obchodní nebo návštěvní pobyty do 90 dní během 180 dní s biometrickým pasem; platnost pasu šest měsíců při vstupu; prozatímní pasy se pro vstup nepřijímají; jen údaje o pohlaví M nebo F; pasy bez jména nebo s neúplným datem narození mohou být odmítnuty; sken duhovky při vstupu a výstupu; nezletilí do 18 let jen s rodičem nebo zákonným zástupcem; osoby s dvojím občanstvím vycestují na vstupní pas; ohlášení nad AED 60 000 přes AFSEH; nosiče dat mohou být kontrolovány; odvážné obálky časopisů se mohou považovat za pornografii; olej CBD a potraviny s konopnou příchutí se považují za drogy; žlutá zimnice od devíti měsíců a po tranzitu delším než 12 hodin; lékařská zpráva v angličtině pro léky; hepatitida A doporučena, hepatitida B podle indikace; zákazy fotografování včetně škod po úderech, ne vždy označené (stav k 28. listopadu 2026)"
   },
   {
    "label": "Smartraveller (australská vláda): Spojené arabské emiráty",
-   "supports": "Zvažte, zda musíte cestovat, kvůli nepředvídatelné bezpečnostní situaci v SAE a v regionu; držitelé australských pasů mají nárok na turistické vízum při příletu; ohlaste hotovost nad AED 60,000; zásoba léků až na 3 měsíce; mějte s sebou recept a lékařskou zprávu"
+   "supports": "Zvažte, zda musíte cestovat, kvůli nepředvídatelné bezpečnostní situaci v SAE a v regionu; držitelé australských pasů mají nárok na turistické vízum při příletu; ohlaste hotovost nad AED 60 000; zásoba léků až na 3 měsíce; mějte s sebou recept a lékařskou zprávu"
   },
   {
    "label": "ICP: cestující musí ohlašovat částky v hotovosti",
-   "supports": "Cestující do SAE a ze SAE ohlašují hotovost, převoditelné cenné papíry, drahé kovy a kameny nad AED 60,000 nebo ekvivalent; každý člen rodiny starší 18 let může převážet až tuto částku; částky, které vezou osoby do 18 let, se připočítávají doprovázejícímu dospělému; ohlášení přes systém Afseh na webu nebo v aplikaci před cestou nebo během ní; bez poplatku (zpráva ze 7. února 2023)"
+   "supports": "Cestující do SAE a ze SAE ohlašují hotovost, převoditelné cenné papíry, drahé kovy a kameny nad AED 60 000 nebo ekvivalent; každý člen rodiny starší 18 let může převážet až tuto částku; částky, které vezou osoby do 18 let, se připočítávají doprovázejícímu dospělému; ohlášení přes systém Afseh na webu nebo v aplikaci před cestou nebo během ní; bez poplatku (zpráva ze 7. února 2023)"
   },
   {
    "label": "Dubai Customs: Passenger Customs Guide (verze 6, 2025, PDF)",
-   "supports": "Celní zóna začíná za pasovou kontrolou ICP; průchod zeleným nebo červeným koridorem se počítá jako prohlášení; cestující od 18 let ohlašují hotovost a cennosti nad AED 60,000; dárky bez cla až do AED 3,000, 200 cigaret nebo 50 doutníků nebo 500 g tabáku nebo melasy do vodní dýmky, 4 litry alkoholu nebo dva kartony po 24 plechovkách do 355 ml; z tabáku nad limit se platí clo, alkohol nad limit se zabavuje; žádný tabák ani alkohol pro osoby do 18 let; zboží vyžadující povolení (léky, drony, natáčecí technika, rostliny a další); nepovolené předměty (obscénní materiály, hazardní pomůcky, narkotika, naswar a betelové listy, padělané zboží a peníze)"
+   "supports": "Celní zóna začíná za pasovou kontrolou ICP; průchod zeleným nebo červeným koridorem se počítá jako prohlášení; cestující od 18 let ohlašují hotovost a cennosti nad AED 60 000; dárky bez cla až do AED 3 000, 200 cigaret nebo 50 doutníků nebo 500 g tabáku nebo melasy do vodní dýmky, 4 litry alkoholu nebo dva kartony po 24 plechovkách do 355 ml; z tabáku nad limit se platí clo, alkohol nad limit se zabavuje; žádný tabák ani alkohol pro osoby do 18 let; zboží vyžadující povolení (léky, drony, natáčecí technika, rostliny a další); nepovolené předměty (obscénní materiály, hazardní pomůcky, narkotika, naswar a betelové listy, padělané zboží a peníze)"
   },
   {
    "label": "France Diplomatie: Émirats arabes unis, entrée et séjour (ve francouzštině)",
@@ -171,7 +171,7 @@
  ],
  "airport": {
   "name": "Mezinárodní letiště Dubaj",
-  "onward": "Vízum při příletu dostanete razítkem na pasové kontrole, pak projdete zeleným nebo červeným celním koridorem. Mezinárodní lety přijímají také Zayed International (AUH) v Abú Dhabí a letiště Šardžá (SHJ); průvodce dopravou popisuje metro, autobusy a taxíky do města."
+  "onward": "Vízum při příletu dostanete razítkem na pasové kontrole, pak projdete zeleným nebo červeným celním koridorem. Mezinárodní lety přijímají také Mezinárodní letiště Zayed (AUH) v Abú Dhabí a letiště Šardžá (SHJ); průvodce dopravou popisuje metro, autobusy a taxíky do města."
  },
  "photos": {
   "entry-uae-2": {
@@ -183,8 +183,8 @@
    "caption": "Terminál 3 na Mezinárodním letišti Dubaj"
   },
   "entry-uae-3": {
-   "alt": "Zakřivené bílé střešní podpěry a obchody v terminálu A na letišti Zayed International v Abú Dhabí",
-   "caption": "Terminál A letiště Zayed International v Abú Dhabí"
+   "alt": "Zakřivené bílé střešní podpěry a obchody v terminálu A na Mezinárodním letišti Zayed v Abú Dhabí",
+   "caption": "Terminál A Mezinárodního letiště Zayed v Abú Dhabí"
   },
   "entry-uae-4": {
    "alt": "Krémové dubajské taxíky s červenými střechami ve frontě u chodníku před terminálem 2 na Mezinárodním letišti Dubaj",
