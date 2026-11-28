@@ -500,8 +500,8 @@ def check_areamaps(published):
             err(f'{f.relative_to(CONTENT)}: {msg}')
 
 
-def calendar_source_errors(row):
-    """Each event needs dated source pages with labels in all site languages."""
+def calendar_source_errors(row, langs=LANGS):
+    """Each event needs dated source pages with labels in all site languages (`langs`: English only before launch)."""
     from datetime import date
     source = row.get('source')
     sources = [source] if isinstance(source, dict) else source if isinstance(source, list) else []
@@ -530,8 +530,8 @@ def calendar_source_errors(row):
             problems.append(f'{where}: bad checkedOn')
         labels = item.get('label')
         if not isinstance(labels, dict) or any(
-                not isinstance(labels.get(lang), str) or not labels[lang].strip() for lang in LANGS):
-            problems.append(f'{where}: labels must be written in all {len(LANGS)} languages')
+                not isinstance(labels.get(lang), str) or not labels[lang].strip() for lang in langs):
+            problems.append(f'{where}: labels must be written in all {len(langs)} languages')
     return problems
 
 
@@ -540,11 +540,15 @@ def check_calendar(published):
     from datetime import date
     ids = [r['id'] for r in CAL['rows']]
     if len(ids) != len(set(ids)): err('calendar: duplicate row ids')
+    # Rows of hidden countries are prepared before launch (MenaVela, 2026-11-29): the generator builds the calendar and
+    # the entry table only from public countries' rows. While no country is public no page exists, so the 14 translations
+    # may still be on their way; from the first public country on, every row needs every language.
+    prelaunch = not PUBLIC_COUNTRIES
     for r in CAL['rows']:
         where = f'calendar {r["id"]}'
-        for problem in calendar_source_errors(r):
+        for problem in calendar_source_errors(r, ('en',) if prelaunch else LANGS):
             err(f'{where}: {problem}')
-        if r['country'] not in PUBLIC_COUNTRIES: err(f'{where}: country {r["country"]} is not public')
+        if r['country'] not in PAGE_COUNTRIES: err(f'{where}: country {r["country"]} is not public or hidden')
         if f'{r["country"]}/festivals-and-events-{r["country"]}' not in published: err(f'{where}: no published country calendar')
         if r['status'] not in ('confirmed', 'provisional', 'expected'): err(f'{where}: status {r["status"]}')
         if len(r['start']) != len(r['end']) or r['start'] > r['end']: err(f'{where}: dates {r["start"]}..{r["end"]}')
@@ -567,13 +571,15 @@ def check_calendar(published):
     for lang, copy in CAL['langs'].items():
         missing = [k for k in en if not copy.get(k)] + [r['id'] for r in CAL['rows'] if not r['name'].get(lang)]
         if not missing: complete.append(lang)
-        elif len(missing) < len(CAL['rows']): err(f'calendar {lang}: incomplete ({missing[:5]})')
+        elif lang == 'en' or len(missing) < len(CAL['rows']): err(f'calendar {lang}: incomplete ({missing[:5]})')
     return complete, entry_complete
 
 
 def check_entry(published):
     """site/entry-table.json: one row per public country, pointing at its published entry guide; returns complete languages."""
-    if sorted(r['country'] for r in ENTRY['rows']) != sorted(PUBLIC_COUNTRIES): err('entry table: rows must cover every public country once')
+    countries = [r['country'] for r in ENTRY['rows']]
+    if len(countries) != len(set(countries)) or not set(PUBLIC_COUNTRIES) <= set(countries) <= set(PAGE_COUNTRIES):
+        err('entry table: rows must cover every public country once (rows of hidden countries may be prepared)')
     for r in ENTRY['rows']:
         if f'{r["country"]}/{r["guide"]}' not in published: err(f'entry table {r["country"]}: guide {r["guide"]} not published')
         if r['kind'] not in ('free', 'mixed', 'visa'): err(f'entry table {r["country"]}: kind {r["kind"]}')
@@ -581,8 +587,9 @@ def check_entry(published):
     complete = []
     for lang, copy in ENTRY['langs'].items():
         missing = [k for k in en if not copy.get(k)] + [f'{r["country"]}.{k}' for r in ENTRY['rows'] for k in ('visa', 'before', 'passport') if r[k] and not r[k].get(lang)]
+        cells = sum(1 for r in ENTRY['rows'] for k in ('visa', 'before', 'passport') if r[k])
         if not missing: complete.append(lang)
-        else: err(f'entry table {lang}: incomplete ({missing[:5]})')
+        elif PUBLIC_COUNTRIES or lang == 'en' or len(missing) < cells: err(f'entry table {lang}: incomplete ({missing[:5]})')
     return complete
 
 
@@ -688,6 +695,8 @@ def check_dist(origin, published, live, retired_urls, cal_langs=(), entry_langs=
             expected_hero = '/assets/' + FRONT_IMAGES[HOME_HERO]['file'] if HOME_HERO in FRONT_IMAGES else None
             if expected_hero and (not hero or expected_hero not in hero.group()): err(f'{where}: home hero is not {HOME_HERO}')
             for country in NON_PUBLIC_COUNTRIES:
+                if not PUBLIC_COUNTRIES and country == HOME_HERO:
+                    continue   # before launch every country is hidden: the noindex home page previews the launch hero
                 hidden_image = FRONT_IMAGES.get(country, {}).get('file')
                 if hero and hidden_image and f'/assets/{hidden_image}' in hero.group(): err(f'{where}: home hero uses non-public country {country}')
         if 'letmeallez.js' in html or 'scripts.stay22.com' in html: err(f'{where}: Stay22 page script (removed 2026-10-24; links only)')

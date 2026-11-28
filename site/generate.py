@@ -179,7 +179,7 @@ STAY22_AID = PARTNERS['stay22Aid']
 # unlabelled Sparklinks (2026-10-24 audit, Yuki chose removal). The labelled allez links carry aid= on their own.
 VIATOR = PARTNERS['viator']
 TWELVEGO_ID = PARTNERS['twelveGoId']   # 12Go affiliate ID: the z parameter
-TWELVEGO_PLACES = {}   # English place -> 12Go route slug (add only places 12Go really serves; site/twelvego.json)
+TWELVEGO_PLACES = {"Cairo": "cairo", "Luxor": "luxor", "Aswan": "aswan", "Alexandria": "alexandria", "Hurghada": "hurghada", "Casablanca": "casablanca", "Marrakech": "marrakesh", "Fes": "fes", "Chefchaouen": "chefchaouen", "Amman": "amman", "Petra": "petra", "Aqaba": "aqaba", "Wadi Rum": "wadi-rum", "Dubai": "dubai", "Abu Dhabi": "abu-dhabi"}   # English place -> 12Go route slug (add only places 12Go really serves; site/twelvego.json)
 KLOOK_AID = PARTNERS['klookAid']   # Klook affiliate ID
 GYG_PARTNER = PARTNERS['getYourGuidePartnerId']   # GetYourGuide affiliate partner ID
 GA_ID = PARTNERS['ga4MeasurementId']   # Google Analytics 4 (empty: no GA tag)
@@ -940,7 +940,7 @@ def landing(lang, root, indexable):
     # The root is the x-default language gate: its own title and description, so it does not duplicate /en/.
     title, desc = (('MenaVela | Choose your language', ROOT_INTRO)
                    if root else (f'{d["homeTitle"]} | MenaVela', d['intro']))   # subject words first (2026-11-12 SEO audit O-2)
-    shell(lang, '/' if root else f'/{lang}/', title, desc, body, indexable=indexable, og_image=front_og(HOME_HERO, lang), footer_credits=front_credits(lang, [HOME_HERO] if root else PUBLIC_SLUGS), jsonld=ld, alternates=UI_LANGS)   # the root shows one photo
+    shell(lang, '/' if root else f'/{lang}/', title, desc, body, indexable=indexable, og_image=front_og(HOME_HERO, lang), footer_credits=front_credits(lang, [HOME_HERO] if root or not PUBLIC_SLUGS else PUBLIC_SLUGS), jsonld=ld, alternates=UI_LANGS)   # the root shows one photo; so does a pre-launch home page (hidden hero, no cards)
 
 
 CARD_SIZES = '(max-width: 700px) 100vw, (max-width: 1050px) 50vw, 420px'
@@ -2233,6 +2233,8 @@ def event_jsonld(lang, r, url):
     end dates and has not ended (Google shows event results only for real, dated, attendable events)."""
     if r['id'] not in EVENT_ROWS or r['status'] != 'confirmed' or len(r['start']) != 10 or len(r['end']) != 10 or r['end'] < date.today().isoformat():
         return None
+    if not r['name'].get(lang):   # the row is not translated into this language yet
+        return None
     w, country, geo = r['where'][0], r['country'], None
     if '/' in w:
         cd, gs = COUNTRIES.get(w.split('/')[0]), w.split('/')[1]
@@ -2370,7 +2372,7 @@ def calendar_csv():
     buf = io.StringIO()
     w = csv.writer(buf)
     w.writerow(['country', 'event', 'start', 'end', 'status', 'book_early', 'where', 'country_calendar', 'source_url'])
-    for r in sorted(CAL['rows'], key=lambda r: (cal_span(r)[0], SLUGS.index(r['country']))):
+    for r in sorted((r for r in CAL['rows'] if r['country'] in PUBLIC_SLUGS), key=lambda r: (cal_span(r)[0], SLUGS.index(r['country']))):
         where = '; '.join('nationwide' if x == '*' else cal_place_name(x) if '/' in x else x for x in r['where'])
         w.writerow([LANGS['en']['countries'][SLUGS.index(r['country'])], r['name']['en'], r['start'], r['end'], r['status'], 'yes' if r['busy'] else '', where,
                     f'{ORIGIN}/en/{r["country"]}/festivals-and-events-{r["country"]}/',
@@ -2381,7 +2383,8 @@ def calendar_csv():
 def calendar_page(lang):
     c, d = CAL['langs'][lang], LANGS[lang]
     path = f'/{lang}/{CAL["path"]}/'
-    rows = sorted(CAL['rows'], key=lambda r: (cal_span(r)[0], SLUGS.index(r['country']), r['id']))
+    # Rows of hidden countries are prepared ahead of their launch and stay off the page (as in entry_page).
+    rows = sorted((r for r in CAL['rows'] if r['country'] in PUBLIC_SLUGS), key=lambda r: (cal_span(r)[0], SLUGS.index(r['country']), r['id']))
     countries = [s for s in PUBLIC_SLUGS if any(r['country'] == s for r in rows)]
     cname = lambda s: d['countries'][SLUGS.index(s)]
 
