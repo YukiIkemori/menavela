@@ -8,7 +8,7 @@
  "description": "Jedna noc v kempu ve Wadi Rum po Petře: výlet džípem, Lawrenceův pramen, kaňon Khazali a Burdah, se vstupným, cenami výletů a jízdou za světla.",
  "searchIntent": "Naplánujte noc ve Wadi Rum po Petře s cenami kempů a výletů džípem, vstupným, tím, co výlet ukáže, a jízdou z Petry",
  "intro": "Wadi Rum je poušť rudého písku a pískovcových hor na samém jihu Jordánska, s údolími tak širokými a tichými, že ve filmech hrála Mars. Žijí tu beduínské rodiny kmenů Zawaideh a Zalabieh a jejich členové vedou výlety, výstupy i jízdy na velbloudech. Chráněná oblast je na seznamu světového dědictví UNESCO, zapsaná v roce 2011 jak pro krajinu, tak pro skalní nápisy, které sahají od pravěkých petroglyfů po značky nabatejských karavan. Obvykle se tu zůstává jednu noc: odpolední výlet džípem ke kaňonům, dunám a skalním mostům, západ slunce nad pískem, večeře z jámy v zemi a obloha plná hvězd.",
- "answer": "Rezervujte jednu noc v kempu uvnitř chráněné oblasti Wadi Rum, s výletem džípem a večeří v jedné rezervaci, a dopoledne přijeďte z Petry, asi 107 km a 1,5 až 2 hodiny, abyste byli na místě do poledne. Vstup do chráněné oblasti stojí JOD 5 v návštěvnickém centru, nebo je zahrnut v Jordan Passu. Čtyřhodinový výlet džípem s nocí ve standardním stanu, večeří vařenou v jámě a snídaní stojí v Bedouin Lifestyle Camp JOD 50 za dospělého při dvou až čtyřech osobách; celodenní výlet džípem s nocí v kempu a veškerým jídlem od Wadi Rum Nomads stojí JOD 70 na osobu při dvou osobách. Přidejte druhou noc kvůli výstupu ke skalnímu mostu Burdah nebo letu balonem za úsvitu.",
+ "answer": "Rezervujte jednu noc v kempu uvnitř chráněné oblasti Wadi Rum, s výletem džípem a večeří v jedné rezervaci, a dopoledne přijeďte z Petry, asi 107 km a 1,5 až 2 hodiny, abyste byli na místě nejpozději v poledne. Vstup do chráněné oblasti stojí JOD 5 v návštěvnickém centru, nebo je zahrnut v Jordan Passu. Čtyřhodinový výlet džípem s nocí ve standardním stanu, večeří vařenou v jámě a snídaní stojí v Bedouin Lifestyle Camp JOD 50 za dospělého při dvou až čtyřech osobách; celodenní výlet džípem s nocí v kempu a veškerým jídlem od Wadi Rum Nomads stojí JOD 70 na osobu při dvou osobách. Přidejte druhou noc kvůli výstupu ke skalnímu mostu Burdah nebo letu balonem za úsvitu.",
  "duration": "1 noc v kempu ve Wadi Rum",
  "base": "Kemp uvnitř chráněné oblasti Wadi Rum, se srazem ve vesnici Wadi Rum",
  "season": "Nejlepší je jaro a podzim; letní maxima dosahují asi 34 °C a zimní noci klesají asi na 0 °C.",
@@ -41,7 +41,7 @@
   {
    "title": "Vstup, návštěvnické centrum a ceny výletů",
    "paragraphs": [
-    "Každá návštěva začíná v **návštěvnickém centru Wadi Rum** na příjezdové silnici, kde zahraniční návštěvníci platí za vstup do chráněné oblasti JOD 5; Jordánci platí JOD 1. Poplatek je zahrnut ve všech třech úrovních Jordan Passu, takže místo placení předložte pas. Jordan Pass uvádí Wadi Rum jako otevřené od 08:00 do 17:00, proto plánujte příjezd v této době. [Průvodce vstupem](jordan/entry-jordan) vysvětluje, který pas koupit.",
+    "Každá návštěva začíná v **návštěvnickém centru Wadi Rum** na příjezdové silnici, kde zahraniční návštěvníci platí za vstup do chráněné oblasti JOD 5; Jordánci platí JOD 1. Poplatek je zahrnut ve všech třech úrovních Jordan Passu, takže místo placení předložte Jordan Pass. Jordan Pass uvádí Wadi Rum jako otevřené od 08:00 do 17:00, proto plánujte příjezd v této době. [Průvodce vstupem](jordan/entry-jordan) vysvětluje, kterou variantu Jordan Passu koupit.",
     "Výlety džípem se rezervují u kempu nebo v návštěvnickém centru. V Bedouin Lifestyle Camp stojí tříhodinový výlet JOD 25 na osobu a čtyřhodinový JOD 35 na osobu při dvou až čtyřech osobách, oba s vodou, čajem a sandboardingem; jedna osoba sama platí JOD 45 a JOD 65 a soukromý výlet stojí o JOD 10 na osobu víc. Jízda na velbloudu tam stojí JOD 15 za velblouda na hodinu a JOD 40 za velblouda při západu nebo východu slunce. Děti do 12 let platí polovinu ceny výletu. Po rezervaci vám kemp pošle e-mailem místo srazu a čas začátku.",
     "Letní maxima dosahují asi 34 °C a zimní noci mohou klesnout pod bod mrazu. I na jaře a na podzim si vezměte teplou vrstvu, pevné boty do kaňonů a opalovací krém. Ve vesnici respektujte místní zvyky a před fotografováním lidí se zeptejte."
    ]
@@ -94,7 +94,7 @@
    "name": "Zarb",
    "description": "Jehněčí nebo kuře se zeleninou, hodiny pomalu vařené v jámě se žhavými uhlíky asi metr pod pískem a k večeři vytažené ven.",
    "whereToLook": "Ve vašem kempu: většina pouštních kempů ho pro hosty připravuje.",
-   "mealPlan": "Večeře o noci v poušti."
+   "mealPlan": "Večeře v noci strávené v poušti."
   },
   {
    "name": "Beduínský čaj",
@@ -195,7 +195,7 @@
    "supports": "Bleskové povodně ve vádí v období dešťů od listopadu do března; Civilní obrana na čísle 911."
   },
   {
-   "label": "Německý spolkový úřad zahraničí: Jordánsko, cestovní a bezpečnostní informace (německy)",
+   "label": "Německé spolkové ministerstvo zahraničí: Jordánsko, cestovní a bezpečnostní informace (německy)",
    "supports": "Důrazně nedoporučuje cesty do syrsko-jordánského pohraničí, na severovýchod a do pohraniční oblasti s Irákem; nedoporučuje cesty, které nejsou nezbytné, do zbytku Jordánska."
   },
   {
