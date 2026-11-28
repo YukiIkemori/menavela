@@ -186,3 +186,56 @@ The reviewer must draw new seeds (not the ones above).
 - Blocked or unreadable pages (not got around): mwasalat.om (empty response), srta.gov.ae (client error), RTA Wojhati
   (empty), emirates.com, omanair.com, flydubai.com, sixt, viator.com (403), travel.state.gov (403), kayak.ae for Danat.
 - Scratch (not committed): `.work/build/`, `.work/photos/oman/`, `.work/maps/`, `.work/score/`.
+
+## Cross-country and theme guides (English reviewed) (Claude, 2026-11-28)
+
+- Stage for `dubai-to-muscat-overland` and `oman-14-days`: **english-reviewed** (`review.status: "published"`,
+  `factCheckedOn`, `photosApprovedOn`, `offersCheckedOn` 2026-11-28, registry `published`). Checked by an agent that did
+  not write them, precheck and review in one pass. Not translated. The country stays **hidden**.
+- Claims ledger (`docs/precheck/oman/english-claims.json`, now 1661 claims, `claims.py check` 0 problems):
+  - overland: 141 claims (ok 105, general 35, unverifiable 1); earlier sentences resolved: fixed 2, softened 23, removed 4.
+  - 14 days: 202 claims (ok 97, general 104, unverifiable 1); resolved: fixed 4, softened 1, removed 2. The general
+    share is over 25% (warning, as for `oman-10-days` and `oman-7-days`): day-plan advice with nothing to check.
+- Main fixes, overland:
+  - Bus times and fares are no longer printed as current operator facts. mwasalat.om and srta.gov.ae could not be read,
+    so fares are attributed ("In June 2026 Gulf News listed ... AED 80.75 from Al Ain and AED 95 from Sharjah") and
+    route 203's three departures are attributed to SRTA's June 2026 timetable, each with the step to check Mwasalat's
+    site for the travel date. The 2023 launch timetable of route 202 is quoted once, dated, with "times may have changed".
+    Derived arrival times, the OMR 12 taxi and the taxi distances from the writer's map were removed. The wording agrees
+    with `uae/uae-and-oman-10-days` (same times, same AED 95, "by way of Al Buraimi").
+  - Border posts corrected: Khatmat Milaha is at Kalba on the Fujairah coast road; Al Ain has Khatm Al Shikla and
+    Mezyad. Which post the buses use is not stated anywhere readable, and the guide does not say.
+  - Hire cars: only what the read terms support (a firm that allows crossing charges for insurance that covers the
+    other country); the no-objection letter and its lead time had no source and were removed.
+  - Not found on the pages today and removed: 24-hour car-rental desks at Muscat airport; KAYAK return-fare ranges.
+  - Advisories read 28 November 2026 (UK, Germany, France, Canada, for both countries). Canada's "avoid non-essential
+    travel" zone around Al Minhad Air Base is now named: the E66 Dubai-Al Ain road is its north-eastern edge.
+  - Exit fee AED 35 and Orange Card keep the decision and wording of the reviewed `entry-oman`.
+- Main fixes, 14 days:
+  - Driving total reconciled with `oman-10-days`: Experience Oman's distances for the driving days add up to about
+    1,030 km plus the Jebel Akhdar climb; fuel is OMR 24 (was 25) by the ten-day method. The text explains why the
+    ten-day route counts a few kilometres more.
+  - Jebel Shams Resort: "from USD 121 (KAYAK showed rates from USD 121 to USD 192)". Car paragraph uses the ten-day
+    wording: the budget prices an SUV that need not be four-wheel drive, so the car line and totals are minimums.
+  - Removed: an unsupported "2,000 metres" and a Salalah flight time. Four sources dropped, one added, one URL fixed.
+- Photos: 9 Commons files re-opened (CC BY / CC BY-SA, no NoFoP template, description matches the place); not used by
+  another Oman or UAE guide. Two captions corrected (Sohar Fort, Mezyad Fort watchtower). Route maps rendered and
+  looked at; nights add up to 2 and 13. Viator offers are the two already verified in `oman-10-days` (search evidence
+  only; viator.com returns 403).
+- Gate: `article_check.py` OK for both; `edition_lint.py oman` 0 errors, 2 old warnings (`transport-oman`);
+  generate + validate pass (1983 pages, 0 indexable); unit tests pass (320).
+- Blind editor score by the checker (`briefs/editor.md`): overland 8.5, 14 days 8.6.
+- Open items:
+  - No operator page for routes 202/203 was readable. Before publishing, re-read mwasalat.om and srta.gov.ae for times,
+    fares, stops and the border post, and replace the attributed figures.
+  - The reviewed `entry-oman` and `transport-oman` still say Muscat airport has 24-hour car-rental offices; the airport
+    page read today did not show it. `uae/uae-and-oman-10-days` still has the no-objection-letter sentence.
+  - Germany advises against non-essential travel to the UAE and Canada asks travellers to avoid non-essential travel
+    to Oman; both are stated in the guides. Re-read all eight advisory pages before translation.
+  - No 4x4 day rate is readable on Discover Cars; the 14-day budget is a minimum. Bahla and Nizwa fort fees rest on
+    the sources of the reviewed guides.
+  - Source lists are 59 and 83 (guideline about 40; reviewed Oman itineraries have 48 to 59). Each entry supports a
+    sentence in the ledger, so they were pruned only where a source was unused.
+  - Links from existing guides (`related`, inline) to the two new guides are still to be added.
+- Blocked (not got around): mwasalat.om, srta.gov.ae, viator.com (403), emirates.com, omanair.com, flydubai.com.
+- Scratch (not committed): `.work/verify/` (page texts, verdict specs, contact sheet, map PNGs).
