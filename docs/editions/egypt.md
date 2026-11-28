@@ -263,3 +263,9 @@ English fixes from the region-data checks (plan `.work/region/guide-fixes-plan.m
 - **Translations (2026-11-29).** The changed strings were carried into the 14 overlays of these guides (de fr it es sv nl da no fi pl pt cs hu ro) by one agent per language and checked against the English by a different agent per language, which then marked them `reviewed`; `translation_check.py egypt` shows 0 ERROR and every overlay of the country is `reviewed`. Strings the checkers fixed: pt `aswan` agreement; cs `entry-egypt` currency format; fi "klo" before clock times (`aswan`, `egypt-7-days`, `entry-egypt`, `festivals-and-events-egypt`).
 - Tool problem found in this round: `translation_batch.py apply` rebuilt each overlay without its top-level `experience` block (Yuki's travel note), so the translated note was lost in six overlays per language; they were restored from HEAD. Fixed in `tools/content_paths.py` (`scalar_entries` and `translated_skeleton` now carry `experience.text` and `experience.alt`; test `tools/test_experience_translation.py`); `claims.py` skips the note. `apply` still leaves out `review` on purpose, so run `--stamp` and, after the independent check, `--mark reviewed`.
 - `entry-egypt` (English only): the AB Maritime source note read "USD 150 return over two years"; it now reads "USD 150 return for passengers over two years old", as the Aqaba guide. All 14 overlays already gave it as an age; none changed.
+
+### Region maps (2026-11-29)
+
+- `first-trip-egypt`: built and staged in `docs/research/egypt-staged/areamaps/`; spec `docs/research/area-maps/regions-egypt.json`.
+- `best-time-egypt`: built and staged in `docs/research/egypt-staged/areamaps/`; spec `docs/research/area-maps/regions-egypt.json`.
+- `where-to-stay-egypt`: built and staged in `docs/research/egypt-staged/areamaps/`; spec `docs/research/area-maps/regions-egypt.json`.

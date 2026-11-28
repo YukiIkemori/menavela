@@ -1,0 +1,304 @@
+{
+  "country": "oman",
+  "scale": "country",
+  "cc": "om",
+  "bbox": [
+    51.3,
+    16.5,
+    60.3,
+    26.7
+  ],
+  "legend": "ne",
+  "pages": {
+    "first-trip-oman": 1,
+    "best-time-oman": 0,
+    "where-to-stay-oman": 0
+  },
+  "areas": [
+    {
+      "id": "muscat",
+      "name": "Muscat",
+      "color": "a",
+      "provinces": [
+        "OM-MA"
+      ],
+      "names": {
+        "en": "Muscat",
+        "de": "Muscat",
+        "fr": "Muscat",
+        "it": "Muscat",
+        "es": "Muscat",
+        "sv": "Muscat",
+        "nl": "Muscat",
+        "da": "Muscat",
+        "no": "Muscat",
+        "fi": "Muscat",
+        "pl": "Muscat",
+        "pt": "Muscat",
+        "cs": "Muscat",
+        "hu": "Muscat",
+        "ro": "Muscat"
+      },
+      "labelAt": [
+        59.05476,
+        23.12202
+      ],
+      "fixed": true
+    },
+    {
+      "id": "nizwa",
+      "name": "Nizwa",
+      "color": "b",
+      "provinces": [
+        "OM-DA"
+      ],
+      "names": {
+        "en": "Nizwa",
+        "de": "Nizwa",
+        "fr": "Nizwa",
+        "it": "Nizwa",
+        "es": "Nizwa",
+        "sv": "Nizwa",
+        "nl": "Nizwa",
+        "da": "Nizwa",
+        "no": "Nizwa",
+        "fi": "Nizwa",
+        "pl": "Nizwa",
+        "pt": "Nizwa",
+        "cs": "Nizwa",
+        "hu": "Nizwa",
+        "ro": "Nizwa"
+      },
+      "labelAt": [
+        56.4126,
+        22.11454
+      ],
+      "fixed": true
+    },
+    {
+      "id": "sharqiyah",
+      "name": "Sharqiyah",
+      "color": "c",
+      "provinces": [
+        "OM-SH",
+        "OM-SS"
+      ],
+      "labelAt": [
+        58.06972,
+        21.883
+      ],
+      "fixed": true
+    },
+    {
+      "id": "salalah",
+      "name": "Salalah",
+      "color": "d",
+      "provinces": [
+        "OM-ZU"
+      ],
+      "names": {
+        "en": "Salalah",
+        "de": "Salalah",
+        "fr": "Salalah",
+        "it": "Salalah",
+        "es": "Salalah",
+        "sv": "Salalah",
+        "nl": "Salalah",
+        "da": "Salalah",
+        "no": "Salalah",
+        "fi": "Salalah",
+        "pl": "Salalah",
+        "pt": "Salalah",
+        "cs": "Salalah",
+        "hu": "Salalah",
+        "ro": "Salalah"
+      },
+      "labelAt": [
+        52.16972,
+        18.52238
+      ],
+      "fixed": true
+    },
+    {
+      "id": "musandam",
+      "name": "Musandam",
+      "color": "e",
+      "provinces": [
+        "OM-MU"
+      ],
+      "names": {
+        "en": "Musandam",
+        "de": "Musandam",
+        "fr": "Musandam",
+        "it": "Musandam",
+        "es": "Musandam",
+        "sv": "Musandam",
+        "nl": "Musandam",
+        "da": "Musandam",
+        "no": "Musandam",
+        "fi": "Musandam",
+        "pl": "Musandam",
+        "pt": "Musandam",
+        "cs": "Musandam",
+        "hu": "Musandam",
+        "ro": "Musandam"
+      },
+      "labelAt": [
+        56.18334,
+        25.62135
+      ],
+      "fixed": true
+    }
+  ],
+  "points": [
+    {
+      "id": "muscat-city",
+      "name": "Muscat",
+      "q": "Muscat, oman",
+      "kind": "gateway",
+      "guide": "oman/muscat",
+      "names": {
+        "en": "Muscat",
+        "de": "Muscat",
+        "fr": "Muscat",
+        "it": "Muscat",
+        "es": "Muscat",
+        "sv": "Muscat",
+        "nl": "Muscat",
+        "da": "Muscat",
+        "no": "Muscat",
+        "fi": "Muscat",
+        "pl": "Muscat",
+        "pt": "Muscat",
+        "cs": "Muscat",
+        "hu": "Muscat",
+        "ro": "Muscat"
+      },
+      "at": [
+        58.59381,
+        23.61236
+      ],
+      "osm": "relation/19168058",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "nizwa-city",
+      "name": "Nizwa",
+      "q": "Nizwa, oman",
+      "kind": "city",
+      "guide": "oman/nizwa",
+      "names": {
+        "en": "Nizwa",
+        "de": "Nizwa",
+        "fr": "Nizwa",
+        "it": "Nizwa",
+        "es": "Nizwa",
+        "sv": "Nizwa",
+        "nl": "Nizwa",
+        "da": "Nizwa",
+        "no": "Nizwa",
+        "fi": "Nizwa",
+        "pl": "Nizwa",
+        "pt": "Nizwa",
+        "cs": "Nizwa",
+        "hu": "Nizwa",
+        "ro": "Nizwa"
+      },
+      "at": [
+        57.5311,
+        22.93239
+      ],
+      "osm": "relation/19563318",
+      "label": "w",
+      "fixed": true
+    },
+    {
+      "id": "sur",
+      "name": "Sur",
+      "q": "Sur, oman",
+      "kind": "city",
+      "guide": "oman/sur-and-ras-al-jinz",
+      "at": [
+        59.52955,
+        22.56931
+      ],
+      "osm": "node/1716933902",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "ibra",
+      "name": "Ibra",
+      "q": "Ibra, oman",
+      "kind": "city",
+      "at": [
+        58.54099,
+        22.70818
+      ],
+      "osm": "relation/19570211",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "salalah-city",
+      "name": "Salalah",
+      "q": "Salalah, oman",
+      "kind": "gateway",
+      "guide": "oman/salalah",
+      "names": {
+        "en": "Salalah",
+        "de": "Salalah",
+        "fr": "Salalah",
+        "it": "Salalah",
+        "es": "Salalah",
+        "sv": "Salalah",
+        "nl": "Salalah",
+        "da": "Salalah",
+        "no": "Salalah",
+        "fi": "Salalah",
+        "pl": "Salalah",
+        "pt": "Salalah",
+        "cs": "Salalah",
+        "hu": "Salalah",
+        "ro": "Salalah"
+      },
+      "at": [
+        54.10109,
+        17.01749
+      ],
+      "osm": "relation/19582270",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "khasab",
+      "name": "Khasab",
+      "q": "Khasab, oman",
+      "kind": "city",
+      "guide": "oman/musandam",
+      "at": [
+        56.24698,
+        26.18413
+      ],
+      "osm": "relation/19556469",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "saiq",
+      "name": "Saiq",
+      "q": "Saiq, oman",
+      "kind": "city",
+      "guide": "oman/jebel-akhdar",
+      "at": [
+        57.64252,
+        23.06832
+      ],
+      "osm": "node/1721771916",
+      "label": "e",
+      "fixed": true
+    }
+  ],
+  "width": 730
+}

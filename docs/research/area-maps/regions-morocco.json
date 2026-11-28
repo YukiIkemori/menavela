@@ -1,0 +1,386 @@
+{
+  "country": "morocco",
+  "scale": "country",
+  "cc": "ma",
+  "bbox": [
+    -10.3,
+    28.2,
+    -1.0,
+    36.05
+  ],
+  "legend": "ne",
+  "pages": {
+    "first-trip-morocco": 1,
+    "best-time-morocco": 0,
+    "where-to-stay-morocco": 0
+  },
+  "areas": [
+    {
+      "id": "marrakech-and-the-high-atlas",
+      "name": "Marrakech and the High Atlas",
+      "color": "a",
+      "provinces": [
+        "MA-11",
+        "MA-12"
+      ],
+      "names": {
+        "en": "Marrakech and the High Atlas",
+        "de": "Marrakesch und der Hohe Atlas",
+        "fr": "Marrakech et le Haut Atlas",
+        "it": "Marrakech e l’Alto Atlante",
+        "es": "Marrakech y el Alto Atlas",
+        "sv": "Marrakech och Höga Atlas",
+        "nl": "Marrakech en de Hoge Atlas",
+        "da": "Marrakech og Høje Atlas",
+        "no": "Marrakech og Høye Atlas",
+        "fi": "Marrakech ja Korkea Atlas",
+        "pl": "Marrakesz i Atlas Wysoki",
+        "pt": "Marraquexe e o Alto Atlas",
+        "cs": "Marrákeš a Vysoký Atlas",
+        "hu": "Marrákes és a Magas-Atlasz",
+        "ro": "Marrakech și Atlasul Înalt"
+      },
+      "labelAt": [
+        -8.79079,
+        31.10275
+      ],
+      "fixed": true
+    },
+    {
+      "id": "fes-and-meknes",
+      "name": "Fes and Meknes",
+      "color": "b",
+      "provinces": [
+        "MA-05",
+        "MA-03"
+      ],
+      "names": {
+        "en": "Fes and Meknes",
+        "de": "Fès und Meknès",
+        "fr": "Fès et Meknès",
+        "it": "Fès e Meknès",
+        "es": "Fez y Meknés",
+        "sv": "Fès och Meknès",
+        "nl": "Fez en Meknes",
+        "da": "Fes og Meknes",
+        "no": "Fes og Meknes",
+        "fi": "Fes ja Meknes",
+        "pl": "Fez i Meknes",
+        "pt": "Fez e Meknès",
+        "cs": "Fes a Meknes",
+        "hu": "Fez és Meknes",
+        "ro": "Fes și Meknes"
+      },
+      "labelAt": [
+        -4.80023,
+        33.13226
+      ],
+      "fixed": true
+    },
+    {
+      "id": "the-north",
+      "name": "The north",
+      "color": "c",
+      "provinces": [
+        "MA-01"
+      ],
+      "names": {
+        "en": "The north",
+        "de": "Der Norden",
+        "fr": "Le nord",
+        "it": "Il nord",
+        "es": "El norte",
+        "sv": "Norr",
+        "nl": "Het noorden",
+        "da": "Nord",
+        "no": "Nord",
+        "fi": "Pohjoinen",
+        "pl": "Północ",
+        "pt": "O norte",
+        "cs": "Sever",
+        "hu": "Észak",
+        "ro": "Nordul"
+      },
+      "labelAt": [
+        -5.37215,
+        34.76409
+      ],
+      "fixed": true
+    },
+    {
+      "id": "the-sahara",
+      "name": "The Sahara",
+      "color": "d",
+      "provinces": [
+        "MA-06",
+        "MA-13"
+      ],
+      "names": {
+        "en": "The Sahara",
+        "de": "Sahara",
+        "fr": "Le Sahara",
+        "it": "Il Sahara",
+        "es": "El Sáhara",
+        "sv": "Sahara",
+        "nl": "De Sahara",
+        "da": "Sahara",
+        "no": "Sahara",
+        "fi": "Sahara",
+        "pl": "Sahara",
+        "pt": "O Saara",
+        "cs": "Sahara",
+        "hu": "Szahara",
+        "ro": "Sahara"
+      },
+      "labelAt": [
+        -9.46402,
+        29.6791
+      ],
+      "fixed": true
+    },
+    {
+      "id": "atlantic-coast",
+      "name": "Atlantic coast",
+      "color": "e",
+      "provinces": [
+        "MA-07",
+        "MA-08",
+        "MA-10"
+      ],
+      "names": {
+        "en": "Atlantic coast",
+        "de": "Atlantikküste",
+        "fr": "Côte atlantique",
+        "it": "Costa atlantica",
+        "es": "Costa atlántica",
+        "sv": "Atlantkusten",
+        "nl": "Atlantische kust",
+        "da": "Atlanterhavskysten",
+        "no": "Atlanterhavskysten",
+        "fi": "Atlantin rannikko",
+        "pl": "Wybrzeże Atlantyku",
+        "pt": "Costa atlântica",
+        "cs": "Atlantské pobřeží",
+        "hu": "Atlanti-óceáni part",
+        "ro": "Coasta atlantică"
+      },
+      "labelAt": [
+        -9.30965,
+        32.34804
+      ],
+      "fixed": true
+    }
+  ],
+  "points": [
+    {
+      "id": "marrakech",
+      "name": "Marrakech",
+      "q": "Marrakech, morocco",
+      "kind": "gateway",
+      "guide": "morocco/marrakech",
+      "names": {
+        "en": "Marrakech",
+        "de": "Marrakesch",
+        "fr": "Marrakech",
+        "it": "Marrakech",
+        "es": "Marrakech",
+        "sv": "Marrakech",
+        "nl": "Marrakech",
+        "da": "Marrakech",
+        "no": "Marrakech",
+        "fi": "Marrakech",
+        "pl": "Marrakesz",
+        "pt": "Marraquexe",
+        "cs": "Marrákeš",
+        "hu": "Marrákes",
+        "ro": "Marrakech"
+      },
+      "at": [
+        -7.98916,
+        31.62583
+      ],
+      "osm": "relation/2799538",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "fes",
+      "name": "Fes",
+      "q": "Fes, morocco",
+      "kind": "gateway",
+      "guide": "morocco/fes",
+      "names": {
+        "en": "Fes",
+        "de": "Fès",
+        "fr": "Fès",
+        "it": "Fès",
+        "es": "Fez",
+        "sv": "Fès",
+        "nl": "Fez",
+        "da": "Fès",
+        "no": "Fès",
+        "fi": "Fès",
+        "pl": "Fez",
+        "pt": "Fez",
+        "cs": "Fès",
+        "hu": "Fez",
+        "ro": "Fes"
+      },
+      "at": [
+        -5.02318,
+        34.0262
+      ],
+      "osm": "relation/6053085",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "meknes",
+      "name": "Meknes",
+      "q": "Meknes, morocco",
+      "kind": "city",
+      "at": [
+        -5.53216,
+        33.89841
+      ],
+      "osm": "relation/2561177",
+      "label": "n",
+      "fixed": true
+    },
+    {
+      "id": "merzouga",
+      "name": "Merzouga",
+      "q": "Merzouga, morocco",
+      "kind": "city",
+      "guide": "morocco/merzouga-and-the-sahara",
+      "at": [
+        -4.01409,
+        31.09992
+      ],
+      "osm": "node/3901504169",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "ouarzazate",
+      "name": "Ouarzazate",
+      "q": "Ouarzazate, morocco",
+      "kind": "gateway",
+      "guide": "morocco/ouarzazate-and-ait-ben-haddou",
+      "at": [
+        -6.91092,
+        30.92019
+      ],
+      "osm": "relation/2887639",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "chefchaouen",
+      "name": "Chefchaouen",
+      "q": "Chefchaouen, morocco",
+      "kind": "city",
+      "guide": "morocco/chefchaouen",
+      "names": {
+        "en": "Chefchaouen",
+        "de": "Chefchaouen",
+        "fr": "Chefchaouen",
+        "it": "Chefchaouen",
+        "es": "Chefchaouen",
+        "sv": "Chefchaouen",
+        "nl": "Chefchaouen",
+        "da": "Chefchaouen",
+        "no": "Chefchaouen",
+        "fi": "Chefchaouen",
+        "pl": "Szafszawan",
+        "pt": "Chefchaouen",
+        "cs": "Šafšáwan",
+        "hu": "Chefchaouen",
+        "ro": "Chefchaouen"
+      },
+      "at": [
+        -5.26835,
+        35.16877
+      ],
+      "osm": "relation/6053065",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "tangier",
+      "name": "Tangier",
+      "q": "Tangier, morocco",
+      "kind": "gateway",
+      "at": [
+        -5.80447,
+        35.76949
+      ],
+      "osm": "relation/2758781",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "rabat",
+      "name": "Rabat",
+      "q": "Rabat, morocco",
+      "kind": "gateway",
+      "guide": "morocco/rabat",
+      "names": {
+        "en": "Rabat",
+        "de": "Rabat",
+        "fr": "Rabat",
+        "it": "Rabat",
+        "es": "Rabat",
+        "sv": "Rabat",
+        "nl": "Rabat",
+        "da": "Rabat",
+        "no": "Rabat",
+        "fi": "Rabat",
+        "pl": "Rabat",
+        "pt": "Rabat",
+        "cs": "Rabat",
+        "hu": "Rabat",
+        "ro": "Rabat"
+      },
+      "at": [
+        -6.84089,
+        34.02185
+      ],
+      "osm": "relation/2799215",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "essaouira",
+      "name": "Essaouira",
+      "q": "Essaouira, morocco",
+      "kind": "gateway",
+      "guide": "morocco/essaouira",
+      "names": {
+        "en": "Essaouira",
+        "de": "Essaouira",
+        "fr": "Essaouira",
+        "it": "Essaouira",
+        "es": "Essaouira",
+        "sv": "Essaouira",
+        "nl": "Essaouira",
+        "da": "Essaouira",
+        "no": "Essaouira",
+        "fi": "Essaouira",
+        "pl": "Essaouira",
+        "pt": "Essaouira",
+        "cs": "Essaouira",
+        "hu": "Essaouira",
+        "ro": "Essaouira"
+      },
+      "at": [
+        -9.76209,
+        31.51183
+      ],
+      "osm": "relation/2821038",
+      "label": "e",
+      "fixed": true
+    }
+  ],
+  "width": 730
+}

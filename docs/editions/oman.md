@@ -197,3 +197,9 @@ English fixes from the region-data checks (plan `.work/region/guide-fixes-plan.m
 - `oman-trip-cost`: `costSummary` added (7 days, OMR 275 mid-range, `eurRate` 0.4214). The rate is derived (ECB EUR 1 = USD 1.0957 divided by Experience Oman's OMR 1 = about USD 2.60) and accepted as "about" by the coordinator. No text changed.
 - **Translations (2026-11-29).** The changed strings were carried into the 14 overlays of these guides (de fr it es sv nl da no fi pl pt cs hu ro) by one agent per language and checked against the English by a different agent per language, which then marked them `reviewed`; `translation_check.py oman` shows 0 ERROR and every overlay of the country is `reviewed`. Strings the checkers fixed: fi "klo" before clock times (`sur-and-ras-al-jinz`).
 - Tool problem found in this round: `translation_batch.py apply` rebuilt each overlay without its top-level `experience` block (Yuki's travel note), so the translated note was lost in six overlays per language; they were restored from HEAD. Fixed in `tools/content_paths.py` (`scalar_entries` and `translated_skeleton` now carry `experience.text` and `experience.alt`; test `tools/test_experience_translation.py`); `claims.py` skips the note. `apply` still leaves out `review` on purpose, so run `--stamp` and, after the independent check, `--mark reviewed`.
+
+### Region maps (2026-11-29)
+
+- `first-trip-oman`: built and staged in `docs/research/oman-staged/areamaps/`; spec `docs/research/area-maps/regions-oman.json`.
+- `best-time-oman`: built and staged in `docs/research/oman-staged/areamaps/`; spec `docs/research/area-maps/regions-oman.json`.
+- `where-to-stay-oman`: built and staged in `docs/research/oman-staged/areamaps/`; spec `docs/research/area-maps/regions-oman.json`.

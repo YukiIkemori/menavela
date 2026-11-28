@@ -344,3 +344,9 @@ English fixes from the region-data checks (plan `.work/region/guide-fixes-plan.m
 - **Translations (2026-11-29).** The changed strings were carried into the 14 overlays of these guides (de fr it es sv nl da no fi pl pt cs hu ro) by one agent per language and checked against the English by a different agent per language, which then marked them `reviewed`; `translation_check.py turkey` shows 0 ERROR and every overlay of the country is `reviewed`. Strings the checkers fixed: `entry-turkey` wording of the identity-card list in de fr sv nl no pl cs hu ro.
 - Tool problem found in this round: `translation_batch.py apply` rebuilt each overlay without its top-level `experience` block (Yuki's travel note), so the translated note was lost in six overlays per language; they were restored from HEAD. Fixed in `tools/content_paths.py` (`scalar_entries` and `translated_skeleton` now carry `experience.text` and `experience.alt`; test `tools/test_experience_translation.py`); `claims.py` skips the note. `apply` still leaves out `review` on purpose, so run `--stamp` and, after the independent check, `--mark reviewed`.
 - `entry-turkey`: section 3 calls the passport rule "the 60-day rule" where the answer and FAQ 3 say 150 days. Left as it is: the paragraph before it states the rule as "at least 60 days beyond the end of the stay" (150 days from arrival for a 90-day stay, 90 days for a 30-day e-Visa), so "60-day" is the rule's own number there and "150-day" would be wrong for an e-Visa.
+
+### Region maps (2026-11-29)
+
+- `first-trip-turkey`: built and staged in `docs/research/turkey-staged/areamaps/`; spec `docs/research/area-maps/regions-turkey.json`.
+- `best-time-turkey`: built and staged in `docs/research/turkey-staged/areamaps/`; spec `docs/research/area-maps/regions-turkey.json`.
+- `where-to-stay-turkey`: built and staged in `docs/research/turkey-staged/areamaps/`; spec `docs/research/area-maps/regions-turkey.json`.
