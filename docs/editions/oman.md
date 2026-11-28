@@ -145,3 +145,14 @@ The reviewer must draw new seeds (not the ones above).
 | cs | 31128212 | 0 / 0 | PASS | 5 |
 | hu | 31128213 | 3 / 1 | PASS | 10 |
 | ro | 31128214 | 0 / 0 | PASS | 3 |
+
+## Corrections 2026-11-29
+
+English fixes from the region-data checks (plan `.work/region/guide-fixes-plan.md`), applied by Claude on the branch `local-guide-fixes`. Guides changed (6): `best-time-oman`, `festivals-and-events-oman`, `oman-10-days`, `oman-food`, `oman-trip-cost`, `sur-and-ras-al-jinz`. Each has `modifiedAt` 2026-11-29 and a `review.notes` line; the claims ledger was re-extracted and `claims.py check oman` passes.
+
+- **Ramadan 2027.** Every guide now says "expected to begin on or around 8 February 2027" (coordinator's decision, 2026-11-29), in step with the site calendar (Diyanet calculation, 1 Ramadan 1448 = 8 February 2027). This replaces the edition decision of 2026-11-28 for 7 February; Canada's page still says "on or around February 7", and the source notes that quote it are unchanged. Guides: `best-time-oman`, `festivals-and-events-oman`, `oman-food`.
+- The Diyanet source entry of the festivals guide was copied into `best-time-oman`, `oman-food`, which had Canada as their only source for the date.
+- `oman-10-days`: the day 3 checkpoint sentence now says only four-wheel-drive and electric cars, as the rest of the guide.
+- `best-time-oman`: the rose FAQ links the Jebel Akhdar guide for the harvest weeks. `sur-and-ras-al-jinz`: the drive back from the 21:00 walk is named as a drive in the dark.
+- `oman-trip-cost`: `costSummary` added (7 days, OMR 275 mid-range, `eurRate` 0.4214). The rate is derived (ECB EUR 1 = USD 1.0957 divided by Experience Oman's OMR 1 = about USD 2.60) and accepted as "about" by the coordinator. No text changed.
+- Translations: the 14 overlays of these guides are stale until the changed strings are carried over (`.work/translations/README-fixes.md`); after `apply` they are `translated` again and need an independent check of the changed strings before `--mark reviewed`.

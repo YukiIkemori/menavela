@@ -981,15 +981,15 @@
    "note": "Cross-reference; nothing to check."
   },
   {
-   "id": "best-time-oman:124b4953555d",
+   "id": "best-time-oman:5eadb0a39bbc",
    "slug": "best-time-oman",
    "path": "sections[5].paragraphs[0]",
-   "sentence": "Canada's travel advice expects it to begin on or around 7 February in 2027, so a February trip falls in Ramadan, inside the best months for the loop.",
+   "sentence": "It is expected to begin on or around 8 February in 2027, so a February trip falls in Ramadan, inside the best months for the loop.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/oman",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7",
-   "note": ""
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI",
+   "note": "2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
   },
   {
    "id": "best-time-oman:ef160223df83",
@@ -1201,15 +1201,15 @@
    "note": "Question."
   },
   {
-   "id": "best-time-oman:eea22fdb4ae0",
+   "id": "best-time-oman:56690305c1b8",
    "slug": "best-time-oman",
    "path": "faqs[4].a",
-   "sentence": "From March to May, the rose-water distillation season, when you can walk through the rose fields and visit the old distilleries.",
+   "sentence": "From March to May, the rose-water distillation season, when you can walk through the rose fields and visit the old distilleries; the Jebel Akhdar guide gives the weeks of the harvest itself.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://experienceoman.om/weather",
    "evidence": "participating in the rosewater distillation season from March to May. ... In Jabal Akhdar, spring is rose season ... Visitors can trek through the rose fields and visit old rose distilleries to learn about rose water production",
-   "note": ""
+   "note": "Second clause is a cross-reference to oman/jebel-akhdar."
   },
   {
    "id": "entry-oman:4b2e92d62ecc",
@@ -2092,15 +2092,15 @@
    "note": "2026 edition dates; no 2027 dates on the official pages read 28 Nov 2026 (municipality sought proposals Sept 2026, Observer 1196485)."
   },
   {
-   "id": "festivals-and-events-oman:bc56c091524d",
+   "id": "festivals-and-events-oman:3c404e168808",
    "slug": "festivals-and-events-oman",
    "path": "answer",
-   "sentence": "**Ramadan** is expected to begin on or around 7 February 2027 and **Eid al-Fitr** to start on about 9 March; **Eid al-Adha** falls on about 16 May, and Oman's moon-sighting committee announces each date after the new moon is sighted.",
+   "sentence": "**Ramadan** is expected to begin on or around 8 February 2027 and **Eid al-Fitr** to start on about 9 March; **Eid al-Adha** falls on about 16 May, and Oman's moon-sighting committee announces each date after the new moon is sighted.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/oman",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. || Diyanet: 01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün) ... 10 ZİLHİCCE 1448 16 MAYIS -2027 PAZAR KURBAN BAYRAMI (1. Gün)",
-   "note": "Eid dates Diyanet calculation (worded 'about'); committee: Observer 1181777"
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI | Diyanet: 01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün) ... 10 ZİLHİCCE 1448 16 MAYIS -2027 PAZAR KURBAN BAYRAMI (1. Gün)",
+   "note": "Eid dates Diyanet calculation (worded 'about'); committee: Observer 1181777 2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
   },
   {
    "id": "festivals-and-events-oman:22de80ebae98",
@@ -2356,15 +2356,15 @@
    "note": "Heading; Eid al-Fitr about 9 March and Eid al-Adha about 16 May from the Diyanet calculated table; audit pattern 3."
   },
   {
-   "id": "festivals-and-events-oman:a2279162503e",
+   "id": "festivals-and-events-oman:b6a183341510",
    "slug": "festivals-and-events-oman",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "**Ramadan** is expected to begin on or around 7 February 2027 and to last 29 or 30 days.",
+   "sentence": "**Ramadan** is expected to begin on or around 8 February 2027 and to last 29 or 30 days.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/oman",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
-   "note": "29 or 30 days: Hijri months (Khaleej Times); 1 Ramadan 8 Feb to 29 Ramadan 8 Mar on Diyanet"
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI",
+   "note": "29 or 30 days: Hijri months (Khaleej Times); 1 Ramadan 8 Feb to 29 Ramadan 8 Mar on Diyanet 2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
   },
   {
    "id": "festivals-and-events-oman:17080819d991",
@@ -2631,15 +2631,15 @@
    "note": "title, question, cross-reference or summary of facts verified elsewhere in the guide"
   },
   {
-   "id": "festivals-and-events-oman:857599defd1a",
+   "id": "festivals-and-events-oman:a564f179da68",
    "slug": "festivals-and-events-oman",
    "path": "faqs[0].a",
-   "sentence": "It is expected to begin on or around 7 February 2027 and to end with Eid al-Fitr on about 9 March.",
+   "sentence": "It is expected to begin on or around 8 February 2027 and to end with Eid al-Fitr on about 9 March.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/oman",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. || Diyanet: 01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün) ... 10 ZİLHİCCE 1448 16 MAYIS -2027 PAZAR KURBAN BAYRAMI (1. Gün)",
-   "note": ""
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI | Diyanet: 01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün) ... 10 ZİLHİCCE 1448 16 MAYIS -2027 PAZAR KURBAN BAYRAMI (1. Gün)",
+   "note": "2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
   },
   {
    "id": "festivals-and-events-oman:0b644be53f27",
@@ -6448,6 +6448,17 @@
    "note": "Structure, day number or cross-reference; nothing to check."
   },
   {
+   "id": "oman-10-days:cfeb8b81bb69",
+   "slug": "oman-10-days",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Leave after breakfast on the Nizwa road and turn off at Birkat Al Mouz, where the checkpoint lets only four-wheel-drive and electric cars through.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.omanobserver.om/article/1197725/oman/can-you-drive-an-ev-up-jabal-akhdhar-without-a-4wd",
+   "evidence": "Previously, access to Jabal Akhdhar through the checkpoint at Birkat Al Mouz was restricted to 4WD vehicles under safety regulations designed for the mountain’s steep, winding roads. ... He said electric vehicles are now legally permitted to travel up the mountain",
+   "note": "Aligned on 2026-11-29 with sections[0].paragraphs[1] of the same guide."
+  },
+  {
    "id": "oman-7-days:250d0f3bd2dc",
    "slug": "oman-7-days",
    "path": "title",
@@ -7768,15 +7779,15 @@
    "note": "OMR 15 on the menu."
   },
   {
-   "id": "oman-food:0b5027ba74c3",
+   "id": "oman-food:0b36bef3cd88",
    "slug": "oman-food",
    "path": "season",
-   "sentence": "In 2027 it is expected to begin on or around 7 February.",
+   "sentence": "In 2027 it is expected to begin on or around 8 February.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/oman",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
-   "note": "Replaces the Khaleej Times projection (8 February to 9 March) per edition-wide wording."
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI",
+   "note": "Replaces the Khaleej Times projection (8 February to 9 March) per edition-wide wording. 2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
   },
   {
    "id": "oman-food:3f8c18b95223",
@@ -14005,15 +14016,15 @@
    "note": "The guide's advice on choosing a base."
   },
   {
-   "id": "sur-and-ras-al-jinz:3c34217ffb4d",
+   "id": "sur-and-ras-al-jinz:4bae030feaf9",
    "slug": "sur-and-ras-al-jinz",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "From Sur you drive out past Ras al Hadd, about 35 km from the town centre, for the 21:00 walk and back after it; few readers will want to repeat the drive for the 05:00 walk as well.",
+   "sentence": "From Sur you drive out past Ras al Hadd, about 35 km from the town centre, for the 21:00 walk and back after it, in the dark, so drive slowly; few readers will want to repeat the drive for the 05:00 walk as well.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://experienceoman.om/destinations/al-sharqiyah-south/ras-al-hadd-castle",
    "evidence": "It is located in the Ras Al Hadd district, about 35 kilometers from the town center. | turtle-viewing: Night turtle viewing is from 9:00 pm ... Dawn turtle viewing is from 5:00 am",
-   "note": "Second clause is the guide's opinion."
+   "note": "Second clause is the guide's opinion. 'in the dark, so drive slowly' is advice (the walk is at 21:00; oman-7-days and health-and-safety-oman say the same)."
   },
   {
    "id": "sur-and-ras-al-jinz:c86322b8ddf6",
@@ -20297,6 +20308,83 @@
    "source": "https://www.omanobserver.om/article/1197725/oman/can-you-drive-an-ev-up-jabal-akhdhar-without-a-4wd",
    "evidence": "The update was announced by Shabib al Maamari, Managing Director of Visit Oman, in an interview with the Oman Observer. He said electric vehicles are now legally permitted to travel up the mountain, adding that visitors who do not own one can rent an EV for the trip. Previously, access to Jabal Akhdhar through the checkpoint at Birkat Al Mouz was restricted to 4WD vehicles",
    "note": "review sync 2026-11-28: aligned to the owner guide (budget/car rates from oman-trip-cost, checkpoint wording from jebel-akhdar, turtle season from sur-and-ras-al-jinz, Jebel Shams timing from jebel-shams, Jabrin own fee from nizwa)"
+  },
+  {
+   "id": "best-time-oman:124b4953555d",
+   "slug": "best-time-oman",
+   "path": "sections[5].paragraphs[0]",
+   "sentence": "Canada's travel advice expects it to begin on or around 7 February in 2027, so a February trip falls in Ramadan, inside the best months for the loop.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/oman",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7",
+   "note": ""
+  },
+  {
+   "id": "best-time-oman:eea22fdb4ae0",
+   "slug": "best-time-oman",
+   "path": "faqs[4].a",
+   "sentence": "From March to May, the rose-water distillation season, when you can walk through the rose fields and visit the old distilleries.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://experienceoman.om/weather",
+   "evidence": "participating in the rosewater distillation season from March to May. ... In Jabal Akhdar, spring is rose season ... Visitors can trek through the rose fields and visit old rose distilleries to learn about rose water production",
+   "note": ""
+  },
+  {
+   "id": "festivals-and-events-oman:bc56c091524d",
+   "slug": "festivals-and-events-oman",
+   "path": "answer",
+   "sentence": "**Ramadan** is expected to begin on or around 7 February 2027 and **Eid al-Fitr** to start on about 9 March; **Eid al-Adha** falls on about 16 May, and Oman's moon-sighting committee announces each date after the new moon is sighted.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/oman",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. || Diyanet: 01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün) ... 10 ZİLHİCCE 1448 16 MAYIS -2027 PAZAR KURBAN BAYRAMI (1. Gün)",
+   "note": "Eid dates Diyanet calculation (worded 'about'); committee: Observer 1181777"
+  },
+  {
+   "id": "festivals-and-events-oman:a2279162503e",
+   "slug": "festivals-and-events-oman",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "**Ramadan** is expected to begin on or around 7 February 2027 and to last 29 or 30 days.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/oman",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
+   "note": "29 or 30 days: Hijri months (Khaleej Times); 1 Ramadan 8 Feb to 29 Ramadan 8 Mar on Diyanet"
+  },
+  {
+   "id": "festivals-and-events-oman:857599defd1a",
+   "slug": "festivals-and-events-oman",
+   "path": "faqs[0].a",
+   "sentence": "It is expected to begin on or around 7 February 2027 and to end with Eid al-Fitr on about 9 March.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/oman",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. || Diyanet: 01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün) ... 10 ZİLHİCCE 1448 16 MAYIS -2027 PAZAR KURBAN BAYRAMI (1. Gün)",
+   "note": ""
+  },
+  {
+   "id": "oman-food:0b5027ba74c3",
+   "slug": "oman-food",
+   "path": "season",
+   "sentence": "In 2027 it is expected to begin on or around 7 February.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/oman",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
+   "note": "Replaces the Khaleej Times projection (8 February to 9 March) per edition-wide wording."
+  },
+  {
+   "id": "sur-and-ras-al-jinz:3c34217ffb4d",
+   "slug": "sur-and-ras-al-jinz",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "From Sur you drive out past Ras al Hadd, about 35 km from the town centre, for the 21:00 walk and back after it; few readers will want to repeat the drive for the 05:00 walk as well.",
+   "kind": "time",
+   "verdict": "fixed",
+   "source": "https://experienceoman.om/destinations/al-sharqiyah-south/ras-al-hadd-castle",
+   "evidence": "It is located in the Ras Al Hadd district, about 35 kilometers from the town center. | turtle-viewing: Night turtle viewing is from 9:00 pm ... Dawn turtle viewing is from 5:00 am",
+   "note": "Second clause is the guide's opinion."
   }
  ],
  "updated": "2026-11-28"

@@ -54,7 +54,7 @@
       "title": "Choose the season",
       "paragraphs": [
         "The cool season decides most trips. Go between November and March, when Dubai's average highs run from 24°C in January to 30.5°C in November; Abu Dhabi's tourism department names December the best month, and most of the year's rain falls between January and March. October and April are already hot at midday, with average highs of 35.1°C and 32.4°C. Summers are extremely hot and humid: Dubai's average highs reach 38.8°C to 40.6°C from June to September, and nights stay at about 29°C in July and August. From 15 June to 15 September, outdoor work stops by law between 12:30 and 15:00, which shows how hard the middle of the day is. In summer plan sights for the early morning and the evening, and spend the afternoon in museums, malls or the sea.",
-        "Ramadan follows the lunar calendar and starts earlier each year. In 2027 it is expected to begin on or around 7 February, and Eid al-Fitr is expected around 9 March. Eating, drinking or chewing gum in public in daytime may cause offence during the month, and opening hours change. The [best-time guide](uae/best-time-uae) goes month by month, and the [festivals guide](uae/festivals-and-events-uae) lists the holidays and events that move prices."
+        "Ramadan follows the lunar calendar and starts earlier each year. In 2027 it is expected to begin on or around 8 February, and Eid al-Fitr is expected around 9 March. Eating, drinking or chewing gum in public in daytime may cause offence during the month, and opening hours change. The [best-time guide](uae/best-time-uae) goes month by month, and the [festivals guide](uae/festivals-and-events-uae) lists the holidays and events that move prices."
       ],
       "asOf": "2026-11-28"
     },
@@ -159,7 +159,7 @@
     "first-trip-uae-5"
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "sources": [
     {
       "label": "UK FCDO: UAE entry requirements",
@@ -419,7 +419,8 @@
       "Prechecked by Claude (Opus) on 2026-11-28: 66 claims (ok 55, general 11; fixed 13, softened 0, removed 0, unverifiable 0); voice rewritten; open: abaya loan and AED 45 price rest on The National only (attributed in the text); no Louvre adult price (louvreabudhabi.ae unreadable); Abu Dhabi-Al Ain bus leg not priced here; region map not made and route map not rendered.",
       "Consistency sweep (Claude, 2026-11-28): Grand Mosque hours aligned with abu-dhabi (szgmc FAQ and mosque-opening-hours: Saturday-Thursday 09:00-20:30, last entry 20:00; Friday 09:00-11:30 and 14:30-20:30); szgmc's worshippers/en-to-visiting-hours page still gives 21:00 (conflict left to the reviewer).",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/uae.md. Blocked or unreadable, never got around: louvreabudhabi.ae and zayednationalmuseum.ae (403), visitdubai.com (403), salik.ae (Cloudflare), zayedinternationalairport.ae (Cloudflare), qasralwatan.ae and etihadrail.ae (JavaScript only), u.ae (connection reset; saved copies used).",
-      "Review follow-up 2026-11-28: per-day range aligned with uae-trip-cost after Qasr Al Hosn was added to its tickets: AED 260 / 420 / 870 (was 260 / 410 / 860; 1,840 / 2,910 / 6,060 over 7 days) (PR #6 review)."
+      "Review follow-up 2026-11-28: per-day range aligned with uae-trip-cost after Qasr Al Hosn was added to its tickets: AED 260 / 420 / 870 (was 260 / 410 / 860; 1,840 / 2,910 / 6,060 over 7 days) (PR #6 review).",
+      "2026-11-29 corrections: Ramadan 2027 start aligned with the site calendar, 'on or around 8 February' (Diyanet calculation, 1 Ramadan 1448 = 8 February 2027); Canada's page says on or around 7 February. This replaces the edition decision of 2026-11-28 for 7 February."
     ],
     "factCheckedOn": "2026-11-28",
     "photosApprovedOn": "2026-11-28",

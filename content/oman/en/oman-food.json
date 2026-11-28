@@ -9,7 +9,7 @@
   "answer": "Eat in two places: **Muscat** for shuwa, fish and mishkak, and **Nizwa's souq** for coffee, dates and halwa. In Muscat, book a dinner at Bait Al Luban on Mutrah Corniche for shuwa and harees, and look for mishkak grills along the beaches. At local restaurants and cafés, a day's meals come to about **OMR 8** per person, the budget level of our [Oman trip cost guide](oman/oman-trip-cost). In Nizwa, be at the Friday livestock market by about 07:00; the souq's date shop and halwa stalls offer tastings on other mornings too. At the top of the range, a shuwa lamb shank costs **OMR 15** at the Grand Hyatt Muscat's Mokha Cafe, a hotel restaurant.",
   "duration": "Two nights in Muscat and two in Nizwa cover every dish below.",
   "base": "Muscat (Mutrah and Qurum) for shuwa, fish and mishkak; Nizwa souq for kahwa, dates and halwa",
-  "season": "Ramadan changes when and where you can eat in the daytime. In 2027 it is expected to begin on or around 7 February.",
+  "season": "Ramadan changes when and where you can eat in the daytime. In 2027 it is expected to begin on or around 8 February.",
   "searchIntent": "What to eat in Oman: shuwa, majboos, qabuli, paplo, mishkak, harees, halwa, kahwa and dates, where to try them and what dishes cost",
   "keywords": [
     "Oman food",
@@ -164,7 +164,7 @@
     "oman-food-5"
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "review": {
     "status": "published",
     "notes": [
@@ -175,7 +175,8 @@
       "Ramadan 2027 follows travel.gc.ca (expected to begin on or around 7 February); the Khaleej Times projection and its end date were removed. The guide gives no Eid dates.",
       "Food box keeps six distinct dishes (shuwa, paplo, mishkak, harees, kahwa and dates, halwa), one more than the voice brief's 4-5; none is a single shop's product line. The intro no longer mentions Sur: no Sur restaurant or dish location is given.",
       "Prechecked by Claude (Opus) on 2026-11-28: 17 claims (ok 14, fixed 3, softened 0, removed 0, unverifiable 0); voice rewritten; open: no budget-level menu with prices published (cheap-eats cost is one plain sentence, no figure); Nizwa souq description rests on an Oman Observer feature of October 2022, not an official page; links to unwritten guides nizwa and oman-trip-cost.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/oman.md. Unreachable from here, never got around: mwasalat.om (connection reset), nfc.om (proxy 502), rohmuscat.org.om (TLS), visitdubai/Cloudflare-walled pages."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/oman.md. Unreachable from here, never got around: mwasalat.om (connection reset), nfc.om (proxy 502), rohmuscat.org.om (TLS), visitdubai/Cloudflare-walled pages.",
+      "2026-11-29 corrections: Ramadan 2027 start aligned with the site calendar, 'on or around 8 February' (Diyanet calculation, 1 Ramadan 1448 = 8 February 2027); Canada's page says on or around 7 February. This replaces the edition decision of 2026-11-28 for 7 February."
     ],
     "factCheckedOn": "2026-11-28",
     "photosApprovedOn": "2026-11-28",
@@ -270,6 +271,12 @@
       "label": "KAYAK: Sand Delight Camp",
       "url": "https://www.kayak.com/Bidiyah-Hotels-Sand-Delight-Camp.2024188.ksp",
       "supports": "Deals from USD 106 a night, nightly with fees, 2 guests, 1 room; Bedouin tents; traditional Bedouin cuisine; free tea and coffee; breakfast and dinner buffets every day; camel riding and desert safaris at an additional cost; free parking; a 10-minute drive from Al Wasil and 180 km from Muscat International Airport.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Turkish Diyanet: religious days of 2027 (calculated)",
+      "url": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+      "supports": "Calculated dates: 26 Rajab 1448 (eve of Mi'raj) on 4 January 2027, 1 Ramadan 1448 on 8 February 2027, 29 Ramadan 8 March, 1 Shawwal (Eid al-Fitr) 9 March, 10 Dhu al-Hijja (Eid al-Adha) 16 May, 1 Muharram 1449 (Hijri New Year) 6 June, 11 Rabi al-Awwal 13 August 2027; not an Omani announcement.",
       "checkedOn": "2026-11-28"
     }
   ]

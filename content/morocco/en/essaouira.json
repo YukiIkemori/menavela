@@ -39,7 +39,7 @@
     {
       "title": "Getting there from Marrakech, and why a day trip is short",
       "paragraphs": [
-        "Essaouira has no railway. CTM runs about five coaches a day from Marrakech over the 191 km to the coast, with one-way fares from MAD 205. Buy tickets on ctm.ma or at a CTM station; they can be changed up to 12 hours before departure but are not refunded. The coach is slower than a car, which takes about two and a half hours, and CTM's search on ctm.ma shows each departure's arrival time. Supratours also runs coaches: search its timetable on supratours.ma/recherche-horaires for departures and fares. Our [transport guide](morocco/transport-morocco) covers the coaches, grands taxis and drivers across the country.",
+        "Essaouira has no railway. CTM runs about five coaches a day from Marrakech over the 191 km to the coast, with one-way fares from MAD 205. Buy tickets on ctm.ma or at a CTM station; they can be changed up to 12 hours before departure but are not refunded. By car the road takes about two and a half hours, and CTM's search on ctm.ma shows each coach's arrival time. Supratours also runs coaches: search its timetable on supratours.ma/recherche-horaires for departures and fares. Our [transport guide](morocco/transport-morocco) covers the coaches, grands taxis and drivers across the country.",
         "A day trip therefore means about five hours on the road for a few hours in town. You arrive after the morning catch at the port and leave before sunset on the ramparts. Many tours from Marrakech offer Essaouira as a long day out; book one if you have only a day, but two nights let you see the town at its best. If you are driving the coast, Safi is about 2 hours 5 minutes north by road and Agadir about two and a half hours south.",
         "Inside the walls you walk everywhere; the port and the beach are a few minutes on foot from any medina riad."
       ],
@@ -180,7 +180,7 @@
   "stayProfile": "heritage",
   "stayText": "Compare stays in {places}. Keep one riad inside the medina for both nights.",
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "review": {
     "status": "published",
     "notes": [
@@ -193,7 +193,8 @@
       "2026-11-28 precheck: CTM's Marrakech–Essaouira page shows MAD 225 in its fare panel and 'from 205 Dhs' in its text, with an implausible 8-hour journey and 09:00 first and last departure: the guide gives 'from MAD 205' with the panel's MAD 225, and the 2.5-hour journey time from Visit Morocco. The Skala du Port fee comes from the Ministry of Culture ticket site.",
       "Prechecked by Claude (Opus) on 2026-11-28: 60 claims (ok 24, fixed 8, softened 1, removed 18, unverifiable 0, general 9); voice rewritten; open: CTM route page contradicts itself (from MAD 205 in text, MAD 225 in panel, 8-hour journey, 09:00 first and last departure), so no CTM times are given and the 2.5 h comes from Visit Morocco; 'There is no train' (FAQ) rests on the ONCF network, no ONCF page quoted; Supratours and Essaouira-Mogador airport not covered (supratours.ma TLS failure, onda.ma 403); museum hours and fee not published; 'Cars stop at the medina gates' and the luggage advice are the guide's own, unsourced.",
       "Consistency sweep 2026-11-28 (Claude): FAQ now labels the 2.5 hours as Visit Morocco's road time, not a coach time.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/morocco.md. Unreachable from here, never got around: oncf.ma and oncf-voyages.ma (connection reset), supratours.ma, onda.ma (403), whc.unesco.org (403), viator.com (403), balearia (403)."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/morocco.md. Unreachable from here, never got around: oncf.ma and oncf-voyages.ma (connection reset), supratours.ma, onda.ma (403), whc.unesco.org (403), viator.com (403), balearia (403).",
+      "2026-11-29 corrections: unsourced 'the coach is slower than a car' cut; the car time stays."
     ],
     "factCheckedOn": "2026-11-28",
     "photosApprovedOn": "2026-11-28",

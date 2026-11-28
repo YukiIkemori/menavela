@@ -191,7 +191,7 @@
     "morocco-trip-cost-5"
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "sources": [
     {
       "label": "Bank Al-Maghrib: transfer exchange rate",
@@ -432,7 +432,8 @@
       "Precheck claims 2026-11-28: totals rebuilt. Desert tours priced at TourRadar's regular 'from' prices (USD 274 shared, USD 532 private); the writer's USD 244 / 373 were Black Friday prices of a sale ending that day, now given as such (pages saved in .work/precheck/morocco/pages/tourradar-*.txt). Jardin Majorelle (MAD 170, official site) added to sights; Marrakech meals now a Le Jardin menu day (budget 360, mid 550 as in the marrakech and morocco-food guides, comfort 700 with a Nomad dinner as in morocco-food) including breakfast. Arithmetic (MAD, for two): rooms 4,671 / 5,467 / 11,460; tours 5,497 / 5,497 / 10,673; CTM 270; sights 1,020; food 1,955 / 2,683 / 3,390; subtotal 13,413 / 14,937 / 26,814; +10% = 14,754 / 16,430 / 29,495. Hotel locations given only from the hotels' or Visit Rabat's pages (Dar Chefchaouen's Bab Souk and Riad of The Light's medina location rested on KAYAK only and were dropped). Still extra, with no readable official or venue price: ONCF airport train, Chefchaouen–Fes coach (no CTM route page in its sitemap), taxis and the RAK transfer, meals in Chefchaouen and Fes (Café Clock's menu is images), shared-tour lunches, non-Marrakech breakfasts at KAYAK-priced hotels, Fes guide, SIM, flights.",
       "Prechecked by Claude (Opus) on 2026-11-28: 82 claims (ok 67, fixed 48, softened 0, removed 1, unverifiable 0; 15 general); voice rewritten (19 strings: long sentences split for translation, facts before advice in the food lines, the expired Black Friday prices kept only in the desert-tour FAQ, repeated 'comes on top' lines cut from the level bullets, 'from MAD 135' restored on the CTM lines, research phrasing 'could not price' / 'no local listed price could be read' replaced); all KAYAK, TourRadar, menu and ticket pages re-read on 2026-11-28 with unchanged figures; totals unchanged (MAD 7,400 / 8,200 / 14,700 per person; 14,800 / 16,400 / 29,500 for two). Open: still extra with no published local price (searched again: no CTM Chefchaouen–Fes route page, no Fes or Chefchaouen restaurant menu with prices on a venue's own site): ONCF airport train, Chefchaouen–Fes coach, taxis and the RAK transfer, meals in Chefchaouen and Fes, shared-tour lunches, non-Marrakech breakfasts, Fes guide, SIM, flights (no fare with an origin); Le Jardin serves its Moroccan breakfast 10:00–12:00, after the 08:00 Majorelle opening on day 9; TourRadar is a booking site used only for the named tours' prices; private-tour 'per person' price assumes two travellers.",
       "Consistency sweep 2026-11-28 (Claude): day 9 now puts the Le Jardin breakfast (served 10:00-12:00) after the 08:00 Majorelle opening (open item in the precheck line closed); MAD 2,000 \"in dirham banknotes\". Totals unchanged.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/morocco.md. Unreachable from here, never got around: oncf.ma and oncf-voyages.ma (connection reset), supratours.ma, onda.ma (403), whc.unesco.org (403), viator.com (403), balearia (403)."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/morocco.md. Unreachable from here, never got around: oncf.ma and oncf-voyages.ma (connection reset), supratours.ma, onda.ma (403), whc.unesco.org (403), viator.com (403), balearia (403).",
+      "2026-11-29 corrections: costSummary added for the budget table and the reader-currency line (numbers from the answer and the guide's own rate sources; no text changed)."
     ],
     "factCheckedOn": "2026-11-28",
     "photosApprovedOn": "2026-11-28",
@@ -443,5 +444,14 @@
     "name": "Casablanca Mohammed V International Airport",
     "address": "Mohammed V International Airport, Nouaceur, Casablanca, Morocco",
     "onward": "Go north to Rabat by train with a change in Casablanca, or by car. The route ends at Marrakech Menara (RAK) on day 10."
+  },
+  "costSummary": {
+    "days": 10,
+    "months": [],
+    "currency": "MAD",
+    "midPerPerson": 11200,
+    "eurRate": 10.9949,
+    "rateSource": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate",
+    "rateCheckedOn": "2026-11-28"
   }
 }

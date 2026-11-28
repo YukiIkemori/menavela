@@ -166,3 +166,15 @@ was thin the note is short. Old prices are left out unless the price is the poin
 Translated into the 14 languages by one set of workers and checked sentence by sentence by workers that did not
 translate them (fixes applied; `translation_check.py` shows no error for `experience`). Overlay statuses and
 `sourceModifiedAt` were not changed.
+
+## Corrections 2026-11-29
+
+English fixes from the region-data checks (plan `.work/region/guide-fixes-plan.md`), applied by Claude on the branch `local-guide-fixes`. Guides changed (8): `abu-simbel`, `aswan`, `best-time-egypt`, `egypt-7-days`, `egypt-trip-cost`, `entry-egypt`, `festivals-and-events-egypt`, `transport-egypt`. Each has `modifiedAt` 2026-11-29 and a `review.notes` line; the claims ledger was re-extracted and `claims.py check egypt` passes.
+
+- **Ramadan 2027.** Every guide now says "expected to begin on or around 8 February 2027" (coordinator's decision, 2026-11-29), in step with the site calendar (Diyanet calculation, 1 Ramadan 1448 = 8 February 2027). This replaces the edition decision of 2026-11-28 for 7 February; Canada's page still says "on or around February 7", and the source notes that quote it are unchanged. Guides: `best-time-egypt`, `festivals-and-events-egypt`.
+- `entry-egypt`: the Aqaba-Nuweiba ferry sails every day (AB Maritime home page, as in jordan/aqaba; source added); the reader is still told to check the sailing 24 hours before.
+- `best-time-egypt`: "sightsee through the whole day" limited to November.
+- **Night road to Abu Simbel** (reported by the region verifier; confirmed against the sources already in `health-and-safety-egypt` and `abu-simbel`: UK "do not drive outside main cities and resorts at night", France against night travel outside towns even by agency bus; no page re-read). The UK and French advice now stands beside the pre-dawn road trip in `abu-simbel` (answer, FAQ 1), `aswan`, `egypt-7-days`, `egypt-trip-cost` and `transport-egypt`, with the flight (or a daylight drive and a night there, or the daily bus) as the alternative. `best-time-egypt` already said it. UK, France and road-trip sources copied from `abu-simbel` into `aswan`, `egypt-7-days` and `egypt-trip-cost` (UK and France only).
+- **Felucca**: Luxor and Aswan Travel's product is a two-hour trip with about one hour on the boat (page re-read 2026-11-29: "Duration: 2 hours", "Felucca ride for about 01 hour"). "Two-hour sail" corrected in `aswan` (three strings and the source note) and `egypt-7-days` (one string and the source note); `checkedOn` and `factCheckedOn` moved to 2026-11-29 in both.
+- Claims ledger: one sentence of `festivals-and-events-egypt` ("... Eid al-Adha on or around 16 May 2027") had been edited without `extract`; it now carries the verdict of its earlier wording.
+- Translations: the 14 overlays of these guides are stale until the changed strings are carried over (`.work/translations/README-fixes.md`); after `apply` they are `translated` again and need an independent check of the changed strings before `--mark reviewed`.

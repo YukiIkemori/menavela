@@ -190,3 +190,12 @@ Fix counts include name unifications found in the same read; unify passes and sw
 | cs | 31128312 | 0 / 0 | PASS | 2 |
 | hu | 31128313 | 3 / 0 | PASS | 6 |
 | ro | 31128314 | 0 / 0 | PASS | 3 |
+
+## Corrections 2026-11-29
+
+English fixes from the region-data checks (plan `.work/region/guide-fixes-plan.md`), applied by Claude on the branch `local-guide-fixes`. Guides changed (3): `best-time-uae`, `festivals-and-events-uae`, `first-trip-uae`. Each has `modifiedAt` 2026-11-29 and a `review.notes` line; the claims ledger was re-extracted and `claims.py check uae` passes.
+
+- **Ramadan 2027.** Every guide now says "expected to begin on or around 8 February 2027" (coordinator's decision, 2026-11-29), in step with the site calendar (Diyanet calculation, 1 Ramadan 1448 = 8 February 2027). This replaces the edition decision of 2026-11-28 for 7 February; Canada's page still says "on or around February 7", and the source notes that quote it are unchanged. Guides: `best-time-uae`, `festivals-and-events-uae`, `first-trip-uae`.
+- `festivals-and-events-uae`: Eid al-Fitr holiday corrected to 9 to 11 March after a 29-day Ramadan (9 to 12 March if the month has 30 days; was "8 to 11 March"); Al Dhafra stage at Madinat Zayed given as 3 to 10 December; "this winter" replaced by the year in three strings.
+- `best-time-uae`: Grand Prix "early December" changed to "December" (two strings).
+- Translations: the 14 overlays of these guides are stale until the changed strings are carried over (`.work/translations/README-fixes.md`); after `apply` they are `translated` again and need an independent check of the changed strings before `--mark reviewed`.

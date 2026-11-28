@@ -177,3 +177,11 @@ was thin the note is short. Old prices are left out unless the price is the poin
 Translated into the 14 languages by one set of workers and checked sentence by sentence by workers that did not
 translate them (fixes applied; `translation_check.py` shows no error for `experience`). Overlay statuses and
 `sourceModifiedAt` were not changed.
+
+## Corrections 2026-11-29
+
+English fixes from the region-data checks (plan `.work/region/guide-fixes-plan.md`), applied by Claude on the branch `local-guide-fixes`. Guides changed (2): `antalya`, `entry-turkey`. Each has `modifiedAt` 2026-11-29 and a `review.notes` line; the claims ledger was re-extracted and `claims.py check turkey` passes.
+
+- `entry-turkey`: "90 days in any 180-day period" changed to "within a 180-day period", naming the seven EU countries for which the ministry's list gives no period; the 150-day passport rule now carries the exemption for the 21 countries on the ministry's national identity card list (page read 2026-11-29; it no longer redirects), in the answer, section 3 and FAQ 3; source added.
+- `antalya`: Aspendos festival "each September" (was "every summer"); source copied from `festivals-and-events-turkey`.
+- Translations: the 14 overlays of these guides are stale until the changed strings are carried over (`.work/translations/README-fixes.md`); after `apply` they are `translated` again and need an independent check of the changed strings before `--mark reviewed`.

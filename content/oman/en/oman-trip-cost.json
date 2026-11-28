@@ -174,7 +174,7 @@
     23.615
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "sources": [
     {
       "label": "Experience Oman (Ministry of Heritage and Tourism): Sultan Qaboos Grand Mosque",
@@ -398,10 +398,23 @@
       "Precheck 2026-11-28 (claims worker): totals recomputed (OMR 215 / 285 / 420 pp). Fuel taken out of the total: its litres rested on the OSRM loop distance, which is not an official figure; fuel is now named as extra with the M91 price (Khaleej Times, 29 Oct 2026). Sur Grand Hotel replaced by where-to-stay-oman's upper Sur pick, Ras Al Jinz Turtle Reserve (KAYAK from USD 84); its room rate includes the turtle viewing, so comfort sights drop to OMR 21 each. Comfort SUV now USD 56 (DiscoverCars full-size from $55.80, transport-oman's figure). Conversion now Experience Oman's 'approximately equal to 2.6 USD'. Germany clause: auswaertiges-amt.de served an Enodia bot wall to this worker; it rests on the health-and-safety writer's read. Etihad GBP 442 still rests on a search-result title (etihad.com returned no response). Food per day remains a labelled estimate.",
       "Prechecked by Claude (Opus) on 2026-11-28: 88 claims (ok 65, fixed 35 in round 1 plus 5 sentences in round 2, softened 0, removed 0, unverifiable 7, general 16); voice rewritten (19 strings: fuel caution cut from the car bullets and day costs, food labelled as an estimate once, advisory and route split into one-idea sentences). Round 2: the Etihad 'from GBP 442' search-result figure replaced by KAYAK's London-Muscat route page (return GBP 458-667, average GBP 547, January GBP 478; read 28 Nov 2026); car rows named (MG ZS standard SUV $41.89, Equinox/Sportage intermediate $49.92/$50.21, Pajero full-size $55.80); the unsourced 'no bus reaches the camps' FAQ clause and 'more in the school holidays' dropped; Germany clause reuses health-and-safety-oman:1eeb5420cc31. Open: food OMR 8/12/20 a day is a labelled estimate with no dated menu (7 unverifiable lines); fuel price rests on Khaleej Times (29 Oct 2026), no ministry page; Nizwa Fort OMR 5 is the 2017 fee (Oman Observer); Discover Cars SUV rows do not say four-wheel drive, while the text cites the UK 4WD warning; Discover Cars header 'SUVs from $34' is lower than any listed SUV deal; KAYAK hotel figures are 'deals from' rates, not set dates.",
       "Consistency sweep 2026-11-28 (Claude): advisory paragraph replaced by the shared sentence; ‘Crowne Plaza Muscat in Qurum’ -> ‘Crowne Plaza Muscat’.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/oman.md. Unreachable from here, never got around: mwasalat.om (connection reset), nfc.om (proxy 502), rohmuscat.org.om (TLS), visitdubai/Cloudflare-walled pages."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/oman.md. Unreachable from here, never got around: mwasalat.om (connection reset), nfc.om (proxy 502), rohmuscat.org.om (TLS), visitdubai/Cloudflare-walled pages.",
+      "2026-11-29 corrections: costSummary added for the budget table and the reader-currency line (numbers from the answer and the guide's own rate sources; no text changed); eurRate 0.4214 is derived: ECB EUR 1 = USD 1.0957 divided by Experience Oman's OMR 1 = about USD 2.60, accepted as 'about' by the coordinator.)"
     ],
     "factCheckedOn": "2026-11-28",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
+  },
+  "costSummary": {
+    "days": 7,
+    "months": [],
+    "currency": "OMR",
+    "midPerPerson": 275,
+    "eurRate": 0.4214,
+    "rateSource": [
+      "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "https://experienceoman.om/about-oman/oman-at-a-glance"
+    ],
+    "rateCheckedOn": "2026-11-28"
   }
 }

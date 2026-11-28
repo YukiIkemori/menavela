@@ -160,3 +160,13 @@ was thin the note is short. Old prices are left out unless the price is the poin
 Translated into the 14 languages by one set of workers and checked sentence by sentence by workers that did not
 translate them (fixes applied; `translation_check.py` shows no error for `experience`). Overlay statuses and
 `sourceModifiedAt` were not changed.
+
+## Corrections 2026-11-29
+
+English fixes from the region-data checks (plan `.work/region/guide-fixes-plan.md`), applied by Claude on the branch `local-guide-fixes`. Guides changed (6): `best-time-jordan`, `entry-jordan`, `festivals-and-events-jordan`, `first-trip-jordan`, `health-and-safety-jordan`, `jordan-food`. Each has `modifiedAt` 2026-11-29 and a `review.notes` line; the claims ledger was re-extracted and `claims.py check jordan` passes.
+
+- **Ramadan 2027.** Every guide now says "expected to begin on or around 8 February 2027" (coordinator's decision, 2026-11-29), in step with the site calendar (Diyanet calculation, 1 Ramadan 1448 = 8 February 2027). This replaces the edition decision of 2026-11-28 for 7 February; Canada's page still says "on or around February 7", and the source notes that quote it are unchanged. Guides: `best-time-jordan`, `festivals-and-events-jordan`, `first-trip-jordan`, `health-and-safety-jordan`, `jordan-food`.
+- The Diyanet source entry of the festivals guide was copied into `first-trip-jordan`, `health-and-safety-jordan`, `jordan-food`, which had Canada as their only source for the date.
+- `festivals-and-events-jordan`: Dead Sea Ultra Marathon given as listed by AIMS for Friday 2 April 2027 (page read 2026-11-29: "Fri 2 April 2027"), with "confirm the date with Run Jordan"; AIMS source added.
+- `entry-jordan`: the Nuweiba ferry is daily and the Taba ferry weekly, with a link to the Aqaba guide; AB Maritime's home page added as a source (read 2026-11-29: regular daily passenger trips). The operator's FAQ page still says "regular weekly schedule".
+- Translations: the 14 overlays of these guides are stale until the changed strings are carried over (`.work/translations/README-fixes.md`); after `apply` they are `translated` again and need an independent check of the changed strings before `--mark reviewed`.
