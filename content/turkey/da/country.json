@@ -1,0 +1,48 @@
+{
+ "title": "Rejseguider til Tyrkiet: Istanbul, Kappadokien, Efesos og Turkiskysten | MenaVela",
+ "description": "Guider til Tyrkiet om Istanbul, Kappadokien, Efesos, Pamukkale, Antalya, Fethiye, Kaş og Troja, med indrejse og e-visum, fly, busser og tog, priser, årstider, mad og rejseplaner på syv og ti dage.",
+ "heading": "Tyrkiet",
+ "intro": "Tyrkiet er så stort, at de fleste første rejser kombinerer nogle få lange stræk: Istanbul ved Bosporus, Kappadokiens huledale i midten, den romerske by Efesos og Pamukkales hvide terrasser i det ægæiske vest og strandene og de lykiske ruiner på Turkiskysten fra Fethiye til Antalya. Disse guider dækker indrejse og e-visum, hvordan indenrigsfly, fjernbusser og lyntog forbinder seværdighederne, hvad en rejse koster alt i alt, de bedste måneder, ramadanen og helligdagene, hvad man skal spise, sikkerhed og rejseplaner på syv og ti dage.",
+ "regions": [
+  {
+   "slug": "istanbul-and-marmara",
+   "name": "Istanbul og Marmara",
+   "intro": "Istanbul på begge bredder af Bosporus og Çanakkale med Troja og slagmarkerne ved Gallipoli ved Dardanellerne."
+  },
+  {
+   "slug": "aegean",
+   "name": "Det Ægæiske Hav",
+   "intro": "Den romerske by Efesos fra Selçuk og travertinterrasserne og ruinerne i Pamukkale og Hierapolis inde i landet."
+  },
+  {
+   "slug": "turquoise-coast",
+   "name": "Turkiskysten",
+   "intro": "Antalyas gamle by, lagunen og bådturene i Fethiye og Ölüdeniz og den lille havn i Kaş."
+  },
+  {
+   "slug": "central-anatolia",
+   "name": "Centralanatolien",
+   "intro": "Kappadokiens dale, hulehoteller, klippekirker og underjordiske byer."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinationer",
+   "title": "Hvor du skal tage hen i Tyrkiet",
+   "description": "Vælg dine steder, de nætter hvert sted kræver, og de fly, busser og tog, der forbinder dem."
+  },
+  {
+   "slug": "planning",
+   "name": "Planlæg din rejse",
+   "title": "Tag de vigtige beslutninger først",
+   "description": "Indrejse og e-visum, årstider, transport, priser, ramadan og helligdage, mad og sikkerhed."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Rejseplaner",
+   "title": "Ruter med tid til at blive",
+   "description": "Planer på syv og ti dage med deres nætter og transferdage."
+  }
+ ]
+}
