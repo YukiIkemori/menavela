@@ -114,6 +114,11 @@ def place_name(lang, slug):
     return LANGS[lang]['countries'][SLUGS.index(slug)]
 
 
+def n_countries(n):
+    """English count for code-built copy (llms.txt, root intro): a first launch may have one public country."""
+    return f'{n} country' if n == 1 else f'{n} countries'
+
+
 def fill_counts(data, counts):
     """Put the live counts into the {countries}/{events}/{others} slots of a data page's copy, so they follow the public countries."""
     for lang, copy in data['langs'].items():
@@ -646,7 +651,7 @@ def llms_txt():
 
     others = [l for l in LANGS if l != 'en']
     out = ['# MenaVela', '',
-           f'> Independent travel guides to {len(PUBLIC_SLUGS)} countries in the Middle East and North Africa: entry and visa rules, trip costs, where to stay, '
+           f'> Independent travel guides to {n_countries(len(PUBLIC_SLUGS))} in the Middle East and North Africa: entry and visa rules, trip costs, where to stay, '
            'day-by-day itineraries, festivals and destination guides. English is the source edition; most guides are also '
            f'published in up to {len(others)} other European languages at the same path under the language prefix.', '',
            'Each guide shows an "Updated" date (last change to the text) and a "Facts checked" date (last check of prices, '
@@ -902,7 +907,7 @@ def cards(lang, skip=None, home=False):
 
 def landing(lang, root, indexable):
     global ROOT_INTRO
-    ROOT_INTRO = f'Source-checked travel guides to {len(PUBLIC_SLUGS)} countries in the Middle East and North Africa in {len(LANGS)} languages. Choose your language to start.'
+    ROOT_INTRO = f'Source-checked travel guides to {n_countries(len(PUBLIC_SLUGS))} in the Middle East and North Africa in {len(LANGS)} languages. Choose your language to start.'
     d = LANGS[lang]
     gate = ''
     if root:
