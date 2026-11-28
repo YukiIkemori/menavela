@@ -8,9 +8,9 @@
  "description": "Tíz nap és kilenc éjszaka Rabattól Chefchaouenen és Fezen át a merzougai dűnékig, Ait Ben Haddouig és Marrákesig, konkrét szállásokkal és a sivatagi napokkal.",
  "searchIntent": "Tíz nap és kilenc éjszaka megtervezése Marokkóban Rabattól Chefchaouenen és Fezen át a Szaharáig és Marrákesig",
  "intro": "Tíz nap alatt egyszer, visszafordulás nélkül szelheti át Marokkót, az atlanti-óceáni fővárostól a Szaharáig, majd vissza Marrákesig. Casablancába repüljön, és Marrákesből induljon haza. Az útvonal egy éjszakát tölt Rabatban, kettőt a kék városban, Chefchaouenben és kettőt Fezben, majd kettőt egy háromnapos, Fezből induló sivatagi túrán, az elsőt egy táborban a merzougai dűnéknél, végül kettőt Marrákesben. A 6–8. nap a hosszú út az Atlaszon át: fezi sivatagi túrával, sofőrrel vagy bérelt autóval.",
- "answer": "Kilenc éjszakát foglaljon: Rabatban egyet, Chefchaouenben kettőt, Fezben kettőt, kettőt egy háromnapos, Fezből Marrákesbe tartó sivatagi túrán és Marrákesben kettőt. A túra a 6. és a 7. éjszakát fedi le: egy tábor az Erg Chebbi dűnéi között Merzougánál, majd egy éjszaka nyugat felé úton, azon a megállóhelyen, amelyet a szervező kijelöl. Casablancába (CMN) érkezzen, és a 10. napon Marrákesből (RAK) repüljön haza. Először a túrát foglalja le; a csoportos túra a TourRadaron fejenként körülbelül USD 274-től szerepel. A CTM távolsági busza Rabatból Chefchaouenbe MAD 135-től indul, a Jardin Majorelle pedig csak online árul jegyet (normál belépő MAD 170). Két fő esetén, közös szobában az utazás repülőjegyek nélkül körülbelül MAD 22 400, fejenként körülbelül MAD 11 200, középkategóriás szobákkal, a csoportos túrával, a távolsági busszal és a marrákesi repülőtérre vivő taxival, a belépőkkel, minden napi étkezéssel, fejenként egy SIM-kártyával és 10% tartalékkal; ehhez adja hozzá a repülőtéri vonat jegyárát az oncf-voyages.ma oldalról, valamint a Chefchaouen–Fez szakaszt az Ön dátumára.",
+ "answer": "Kilenc éjszakát foglaljon: Rabatban egyet, Chefchaouenben kettőt, Fezben kettőt, kettőt egy háromnapos, Fezből Marrákesbe tartó sivatagi túrán és Marrákesben kettőt. A túra a 6. és a 7. éjszakát fedi le: egy tábor az Erg Chebbi dűnéi között Merzougánál, majd egy éjszaka nyugat felé úton, azon a szálláshelyen, amelyet a szervező kijelöl. Casablancába (CMN) érkezzen, és a 10. napon Marrákesből (RAK) repüljön haza. Először a túrát foglalja le; a csoportos túra a TourRadaron fejenként körülbelül USD 274-től szerepel. A CTM távolsági busza Rabatból Chefchaouenbe MAD 135-től indul, a Jardin Majorelle pedig csak online árul jegyet (normál belépő MAD 170). Két fő esetén, közös szobában az utazás repülőjegyek nélkül körülbelül MAD 22 400, fejenként körülbelül MAD 11 200, középkategóriás szobákkal, a csoportos túrával, a távolsági busszal és a marrákesi repülőtérre vivő taxival, a belépőkkel, minden napi étkezéssel, fejenként egy SIM-kártyával és 10% tartalékkal; ehhez adja hozzá a repülőtéri vonat jegyárát az oncf-voyages.ma oldalról, valamint a Chefchaouen–Fez szakaszt az Ön dátumára.",
  "duration": "10 nap / 9 éjszaka: Rabat 1, Chefchaouen 2, Fez 2, sivatagi túra 2 (merzougai tábor, majd egy éjszaka úton), Marrákes 2",
- "base": "Rabat: 1. éjszaka; Chefchaouen: 2–3. éjszaka; Fez: 4–5. éjszaka; sivatagi túra: 6–7. éjszaka (egy tábor Merzougánál, majd egy éjszaka úton, azon a megállóhelyen, amelyet a szervező kijelöl); Marrákes: 8–9. éjszaka.",
+ "base": "Rabat: 1. éjszaka; Chefchaouen: 2–3. éjszaka; Fez: 4–5. éjszaka; sivatagi túra: 6–7. éjszaka (egy tábor Merzougánál, majd egy éjszaka úton, azon a szálláshelyen, amelyet a szervező kijelöl); Marrákes: 8–9. éjszaka.",
  "season": "A tavasz és az ősz az egész útvonalra alkalmas: a nemzeti turisztikai hivatal, a Visit Morocco Rabathoz és Chefchaouenhez áprilistól júniusig, valamint szeptembertől októberig, Marrákeshez pedig márciustól májusig, valamint szeptembertől novemberig ajánlja az utazást. Nyáron Marrákesben és a sivatagban nagyon meleg van, télen pedig északon esős lehet az idő.",
  "cta": "Először a 6–8. napot foglalja le, fezi sivatagi túraként vagy sofőrrel, utána a szobákat Fezben, Marrákesben, Chefchaouenben és Rabatban.",
  "stayText": "Hasonlítsa össze a szállásokat itt: {places}. Rabatban egy éjszakára foglaljon, Chefchaouenben kettőre, Fezben kettőre és Marrákesben kettőre; a 6. és a 7. éjszakát a sivatagi túra tartalmazza.",
@@ -25,7 +25,7 @@
    "title": "A kilenc éjszaka lefoglalása sorrendben",
    "paragraphs": [
     "Az útvonal egy irányba halad: az Atlanti-óceántól a Rif-hegységbe, a szárazföld belsejébe Fezig, a Közép-Atlaszon át a Szaharáig, majd vissza a Magas-Atlaszon át Marrákesig. Ez kilenc éjszakára négy szállásfoglalást és egy túrát jelent: Rabat egy éjszakára (1. nap), Chefchaouen kettőre (2–3. nap), Fez kettőre (4–5. nap), a sivatagi túra kettőre (6–7. nap) és Marrákes kettőre (8–9. nap). Casablancába repüljön, és Marrákesből induljon haza, így soha nem kell olyan szakaszon visszautaznia, amelyet már bejárt.",
-    "Először a sivatagot foglalja le. A 6–8. napot a legnehezebb egyedül megszervezni: az utat délre Merzougáig, a tevegelést és egy éjszakát egy táborban a dűnék között, a Todra-szurdokot és az utat a Magas-Atlaszon át. Egy háromnapos, Fezből Marrákesbe tartó túra mindezt lefedi. A szervező határozza meg mindkét éjszakai megállót, az útközbeni látnivalókat és azt, hogy mit tartalmaz az ár, ezért foglalás előtt olvassa el ezeket. A sofőrrel bérelt autó a magánút alternatívája.",
+    "Először a sivatagot foglalja le. A 6–8. napot a legnehezebb egyedül megszervezni: az utat délre Merzougáig, a tevegelést és egy éjszakát egy táborban a dűnék között, a Todra-szurdokot és az utat a Magas-Atlaszon át. Egy háromnapos, Fezből Marrákesbe tartó túra mindezt lefedi. A szervező határozza meg mindkét éjszakai szálláshelyet, az útközbeni látnivalókat és azt, hogy mit tartalmaz az ár, ezért foglalás előtt olvassa el ezeket. A sofőrrel bérelt autó a magánút alternatívája.",
     "A példaként szereplő szállások: a Riad Dar Soufa a rabati medinában, a Dar Chefchaouen Chefchaouenben, az Algilà Fes Medina Charme Hotel a fezi medina szélén és a Riad of The Light Marrákesben. A foglalási oldalakon a legalacsonyabb áraik körülbelül USD 57 és 100 között mozognak éjszakánként két főre; az alábbi szálláshelyeknél mindegyik saját árat kap. [Szálláskalauzunk](morocco/where-to-stay-morocco) városonként hasonlítja össze a riadokat és a szállodákat."
    ]
   },
@@ -48,7 +48,7 @@
    "title": "6–8. nap: a Közép-Atlaszon át a Szaharáig, majd vissza a Magas-Atlaszon át",
    "paragraphs": [
     "**6. nap – Fezből a dűnékig:** A túra reggel indul Fezből, és délre halad a Közép-Atlaszon át, elhaladva Ifrane és cédruserdeje mellett. Az út átkel a Talghemt-hágón, és a Tafilalet oázisain át ereszkedik le Merzougáig. A Visit Morocco közúton 341,8 km-t és körülbelül 5 óra 21 percet ad meg Fez és az Errachidia–Midelt–Merzouga régió között, így ez az utazás leghosszabb napja. Az Erg Chebbi szélén a járművet tevére cseréli, és naplementére belovagol a dűnék közé. A 6. éjszakát a túra sivatagi táborában tölti.",
-    "**7. nap – a Todra-szurdok és a kasbák útja:** Napfelkeltére másszon fel egy dűnére, lovagoljon vissza, majd induljon nyugat felé. A Todra-szurdok Tinghir pálmaligete fölött vág bele a Magas-Atlaszba, és egy rövid séta a szurdokban a délelőtt megállója. Az út ezután nyugat felé a Kasbák útját követi pálmaligetek, rózsakertek és erődített falvak mellett. A Visit Morocco a Todrát Errachidia–Merzougától körülbelül 2 órás egynapos kirándulásként tünteti fel, így a további nyugati úttal együtt ez egy teljes nap az úton; foglaláskor kérdezze meg a szervezőtől a nap megállóit és a menetidőt. A 7. éjszaka a túra második éjszakája, úton, azon a megállóhelyen, amelyet a szervező kijelöl.",
+    "**7. nap – a Todra-szurdok és a kasbák útja:** Napfelkeltére másszon fel egy dűnére, lovagoljon vissza, majd induljon nyugat felé. A Todra-szurdok Tinghir pálmaligete fölött vág bele a Magas-Atlaszba, és egy rövid séta a szurdokban a délelőtt megállója. Az út ezután nyugat felé a Kasbák útját követi pálmaligetek, rózsakertek és erődített falvak mellett. A Visit Morocco a Todrát Errachidia–Merzougától körülbelül 2 órás egynapos kirándulásként tünteti fel, így a további nyugati úttal együtt ez egy teljes nap az úton; foglaláskor kérdezze meg a szervezőtől a nap megállóit és a menetidőt. A 7. éjszaka a túra második éjszakája, úton, azon a szálláshelyen, amelyet a szervező kijelöl.",
     "**8. nap – Ait Ben Haddou és át a Magas-Atlaszon:** Az utolsó nap nyugat felé vezet Ouarzazate mellett, majd a Tizi n'Tichka-hágón át Marrákesig, amely Ouarzazate-tól közúton 194 km-re és körülbelül 3 óra 45 percre van. Az Ouarzazate-tól körülbelül 30 percre fekvő Ait Ben Haddou egy ksar: vályogházakból és magtárakból álló erődített falu védőfal mögött, és Dél-Marokkó hagyományos építészetének kiemelkedő példája az UNESCO világörökségi listáján. Ha a túrája megáll ott, sétáljon fel a sikátorain a legfelső teraszig a kilátásért. Ezen a hegyi úton nappal vezessen. Az Egyesült Királyság külügyminisztériuma (FCDO) arra figyelmeztet, hogy a gyenge közvilágítás miatt az éjszakai vezetés veszélyes, és hogy a hegyi utak rossz időben különösen veszélyesek. Éjszaka: Marrákes.",
     "**Túra nélkül:** béreljen autót Fezben, és vezessen ugyanezen az útvonalon, vagy fogadjon sofőrt, és a 6. és a 7. éjszakára saját maga foglaljon szobát. Merzougáról és a Szaharáról szóló kalauzunk bemutatja a táborokat, a tevegelést és a Merzougáig közlekedő buszokat, az Ouarzazate-ról és Ait Ben Haddouról szóló kalauzunk pedig egy éjszakát a ksar mellett."
    ]
@@ -79,7 +79,7 @@
     "**4. nap – délre, Fezbe:** a Bab Boujloud alkonyatkor. Éjszaka: Fez.",
     "**5. nap – Fez el-Bali:** az al-Karaouine, a medreszék és a bőrcserzők egy engedéllyel rendelkező idegenvezetővel. Éjszaka: Fez.",
     "**6. nap – a Szaharába:** a Közép-Atlasz, majd tevegelés az Erg Chebbi dűnéi közé. Éjszaka: a túra sivatagi tábora Merzougánál.",
-    "**7. nap – Todra-szurdok:** a szurdok és a kasbák útja. Éjszaka: úton, azon a megállóhelyen, amelyet a szervező kijelöl.",
+    "**7. nap – Todra-szurdok:** a szurdok és a kasbák útja. Éjszaka: úton, azon a szálláshelyen, amelyet a szervező kijelöl.",
     "**8. nap – át a Magas-Atlaszon:** Ait Ben Haddou, majd a Tizi n'Tichka. Éjszaka: Marrákes.",
     "**9. nap – Marrákes:** a Majorelle-kert, a paloták és a Jemaa el-Fnaa. Éjszaka: Marrákes.",
     "**10. nap – hazarepülés:** a Marrákes-Menara repülőtérről."
@@ -89,7 +89,7 @@
  "faqs": [
   {
    "q": "Hány éjszaka jut az egyes helyekre?",
-   "a": "Rabatra egy, Chefchaouenre kettő, Fezre kettő, a sivatagi túrára kettő (egy tábor Merzougánál, majd egy éjszaka úton, azon a megállóhelyen, amelyet a szervező kijelöl) és Marrákesre kettő: összesen kilenc éjszaka, a hazarepüléssel a 10. napon."
+   "a": "Rabatra egy, Chefchaouenre kettő, Fezre kettő, a sivatagi túrára kettő (egy tábor Merzougánál, majd egy éjszaka úton, azon a szálláshelyen, amelyet a szervező kijelöl) és Marrákesre kettő: összesen kilenc éjszaka, a hazarepüléssel a 10. napon."
   },
   {
    "q": "Érdemes túrával menni a sivatagba?",
@@ -166,12 +166,12 @@
   {
    "title": "Fezből Marrákesbe: 3 napos merzougai sivatagi túra sátorozással",
    "location": "Fez",
-   "fit": "6–8. nap: háromnapos túra, amely Fezben indul és Marrákesben ér véget, egy éjszakával egy merzougai sivatagi táborban; a második éjszaka megállóhelyét a szervező jelöli ki."
+   "fit": "6–8. nap: háromnapos túra, amely Fezben indul és Marrákesben ér véget, egy éjszakával egy merzougai sivatagi táborban; a második éjszaka szálláshelyét a szervező jelöli ki."
   },
   {
    "title": "Marrákes és Merzouga: 3 napos luxus sivatagi túra Fezből",
    "location": "Fez",
-   "fit": "6–8. nap: ugyanez a Fez–Marrákes átkelés magasabb kényelmi szinten, Marrákesben végződve; a második éjszaka megállóhelyét a szervező jelöli ki."
+   "fit": "6–8. nap: ugyanez a Fez–Marrákes átkelés magasabb kényelmi szinten, Marrákesben végződve; a második éjszaka szálláshelyét a szervező jelöli ki."
   },
   {
    "title": "Vezetett túra a fezi medinában",
@@ -211,11 +211,11 @@
    "supports": "Az egyetlen hivatalos jegyértékesítő weboldal; a marrákesi Musée Yves Saint Laurent szerdánként zárva, egyébként 10:00-tól 18:00-ig tart nyitva, az utolsó belépés 17:30-kor; állandó kiállítása 2026. november 29. és december 18. között zárva"
   },
   {
-   "label": "Egyesült Királyság, FCDO: Marokkó – biztonság",
+   "label": "Brit külügyminisztérium (FCDO): biztonság Marokkóban",
    "supports": "Magukat hivatalos idegenvezetőnek kiadó emberek; a medinában hivatalos igazolvánnyal rendelkező idegenvezetőt kell fogadni; a gyenge közvilágítás miatt az éjszakai vezetés veszélyes, a hegyi utak rossz időben különösen veszélyesek; a taxi viteldíjában előre meg kell állapodni, vagy ellenőrizni kell az órát"
   },
   {
-   "label": "Egyesült Királyság, FCDO: Marokkó – beutazási feltételek",
+   "label": "Brit külügyminisztérium (FCDO): marokkói beutazási feltételek",
    "supports": "A dirham zárt valuta; a MAD 100 000 vagy annál nagyobb értékű külföldi valutát be- és kilépéskor be kell jelenteni"
   },
   {
@@ -243,7 +243,7 @@
    "supports": "Tádzsin; a kuszkuszt hagyományosan pénteken eszik; halas, csirkés, galambos vagy mandulás töltelékű pastilla, a csirkés pastilla Fez legnépszerűbb étele; a Marrákes környéki tanjiát terrakottaedényben főzik lassan; zaalouk padlizsánpüré; csiga és grillezett húsok a Jemaa el-Fnaa téren"
   },
   {
-   "label": "CTM: Rabatból Chefchaouenbe távolsági busszal",
+   "label": "CTM: Rabat–Chefchaouen busszal",
    "supports": "Naponta közlekedő CTM távolsági buszok Rabat és Chefchaouen között, 254 km, körülbelül 6 óra, naponta 11 indulás, jegyek 135 Dhs-tól; az autón kívül az egyetlen átszállás nélküli lehetőség Chefchaouenbe"
   },
   {

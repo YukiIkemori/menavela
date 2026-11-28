@@ -8,7 +8,7 @@
  "description": "Så tar du dig runt i Marocko: Al Boraq och ONCF-tåg, CTM-bussar till Chefchaouen och södra Marocko, grands taxis, chaufförer, hyrbil, flyg och spårvagnar.",
  "searchIntent": "hur du tar dig runt i Marocko: höghastighetståget Al Boraq Tanger Rabat Casablanca, ONCF-tåg till Marrakech och Fès, CTM-buss till Chefchaouen, grand taxi, chaufför till Merzouga, regler för hyrbil, inrikesflyg",
  "intro": "Marockos tåg klarar de raka linjerna bra: Al Boraq kör i hög hastighet från Tanger till Casablanca, och ONCF:s konventionella tåg når Marrakech, Fès och Meknès. De platser som gör en första resa minnesvärd ligger dock vid sidan av rälsen: Chefchaouen i Rifbergen, Essaouira vid Atlanten och söderns kasbor och sanddyner. Den här guiden reder ut vilka sträckor du ska ta med tåg, vilka med buss och när en bil med chaufför eller ett flyg är värt pengarna.",
- "answer": "Ta tåget mellan de stora städerna: Al Boraq klarar Tanger–Casablanca på 2 h 10 min och Tanger–Rabat på 1 h 20 min, och ONCF:s Al Atlas-tåg går vidare till Marrakech och Fès; sök tider och priser för ditt datum på oncf-voyages.ma. Använd CTM-bussar till Chefchaouen (Rabat–Chefchaouen från MAD 135, 11 avgångar om dagen, omkring 6 timmar) och Essaouira (Marrakech–Essaouira, omkring fem om dagen, från MAD 205 enkel resa). Till Sahara tar du en bil med chaufför eller en tur: delade tredagarsturer mellan Fès och Marrakech listas på TourRadar för USD 274 per person. Ouarzazate ligger 194,1 km och omkring 3 h 45 min på väg från Marrakech, och Royal Air Maroc flyger Casablanca–Ouarzazate med tur och retur i ekonomiklass från MAD 840.",
+ "answer": "Ta tåget mellan de stora städerna: Al Boraq klarar Tanger–Casablanca på 2 h 10 min och Tanger–Rabat på 1 h 20 min, och ONCF:s Al Atlas-tåg går vidare till Marrakech och Fès; sök tider och priser för ditt datum på oncf-voyages.ma. Använd CTM-bussar till Chefchaouen (Rabat–Chefchaouen från MAD 135, 11 avgångar om dagen, omkring 6 timmar) och Essaouira (Marrakech–Essaouira, omkring fem om dagen, från MAD 205 enkel resa). Till Sahara tar du en bil med chaufför eller en tur: delade tredagarsturer mellan Fès och Marrakech listas på TourRadar för USD 274 per person. Ouarzazate ligger 194,1 km och omkring 3 h 45 min landvägen från Marrakech, och Royal Air Maroc flyger Casablanca–Ouarzazate med tur och retur i ekonomiklass från MAD 840.",
  "duration": "Tåg, bussar, taxi och chaufförer för en rutt på 7 till 10 dagar från Tanger eller Casablanca till Fès, Marrakech och Sahara",
  "base": "Casablanca eller Tanger för ankomsten; Fès och Marrakech som järnvägens ändpunkter för norr och söder",
  "season": "Tåg och bussar går året runt; ONCF ändrar sina tidtabeller under ramadan och medan höghastighetslinjen Kenitra–Marrakech byggs.",
@@ -54,7 +54,7 @@
    ]
   },
   {
-   "title": "På väg: grands taxis, chaufförer och vägen till öknen",
+   "title": "Landvägen: grands taxis, chaufförer och vägen till öknen",
    "paragraphs": [
     "Visit Morocco, det nationella turistrådet, anger följande avstånd och körtider mellan platserna på en klassisk rutt; de två raderna för Merzouga är Merzouga Luxury Desert Camps egna siffror för körningen till dess läger. Räkna med extra tid för stopp, bergsvägar och stadstrafik.",
     "| Väg | Avstånd | Körtid |\n| --- | --- | --- |\n| Casablanca–Rabat | 86,9 km | 1 h 00 min |\n| Rabat–Fès | 207,1 km | 2 h 16 min |\n| Fès–Chefchaouen | 194 km | 3 h 24 min |\n| Tanger–Chefchaouen | 112,4 km | 2 h 11 min |\n| Marrakech–Ouarzazate | 194,1 km | 3 h 45 min |\n| Fès till ett läger vid Merzouga | Omkring 470 km | Omkring 8 h |\n| Marrakech till ett läger vid Merzouga | Omkring 565 km | Omkring 9 h |",
@@ -83,7 +83,7 @@
    "bullets": [
     "**Ankomst till Casablanca (CMN):** flygplatsens pendeltåg till Casablanca, sedan Al Boraq norrut eller ett Al Atlas-tåg till Marrakech eller Fès.",
     "**Rabat eller Tanger → Chefchaouen:** en CTM-buss, bokad på ctm.ma.",
-    "**Chefchaouen → Fès:** 194 km och omkring 3 h 24 min på väg, med buss eller privat bil.",
+    "**Chefchaouen → Fès:** 194 km och omkring 3 h 24 min landvägen, med buss eller privat bil.",
     "**Fès → Merzouga → Marrakech:** en privat chaufför eller en tre dagar lång ökentur, med en natt i ett läger vid sanddynerna.",
     "**Marrakech → Casablanca eller Tanger:** ett Al Atlas-tåg, med byte till Al Boraq mot norr."
    ]
@@ -100,7 +100,7 @@
   },
   {
    "q": "Hur tar jag mig från Fès eller Marrakech till Merzouga?",
-   "a": "Res med en privat chaufför eller på en ökentur. Merzouga Luxury Desert Camps anger att dess läger vid sanddynerna ligger omkring 470 km och 8 timmar på väg från Fès, och omkring 565 km och 9 timmar från Marrakech. Från Marrakech korsar rutten Höga Atlas till Ouarzazate (194,1 km, omkring 3 h 45 min), och turerna tar tre dagar med två nätter under vägen."
+   "a": "Res med en privat chaufför eller på en ökentur. Merzouga Luxury Desert Camps anger att dess läger vid sanddynerna ligger omkring 470 km och 8 timmar landvägen från Fès, och omkring 565 km och 9 timmar från Marrakech. Från Marrakech korsar rutten Höga Atlas till Ouarzazate (194,1 km, omkring 3 h 45 min), och turerna tar tre dagar med två nätter under vägen."
   },
   {
    "q": "Kan jag få pengarna tillbaka för en CTM-bussbiljett?",
@@ -124,23 +124,23 @@
    "supports": "Al Boraq trafikerar Tanger, Kenitra, Rabat och Casablanca; Tanger–Casablanca 2 h 10 min, Rabat–Tanger 1 h 20 min, Kenitra–Tanger 50 minuter; biljetter på plats eller på ONCF:s webbplats; ONCF:s nät förbinder Marrakech med Oujda och trafikerar de större städerna utom Agadir, Nador och småstäder; spårvagnar i Rabat–Salé (två linjer) och Casablanca; färger på petits taxis: röda i Casablanca och Agadir, blå i Rabat, Tanger och Asilah, orange i Marrakech."
   },
   {
-   "label": "Visit Morocco: Chefchaouen (restider på väg)",
+   "label": "Visit Morocco: Chefchaouen (restider landvägen)",
    "supports": "Fès–Chefchaouen 194 km, 3 h 24 min; Tanger–Chefchaouen 112,4 km, 2 h 11 min."
   },
   {
-   "label": "Visit Morocco: Ouarzazate-Zagora-Tinghir (restider på väg)",
+   "label": "Visit Morocco: Ouarzazate-Zagora-Tinghir (restider landvägen)",
    "supports": "Marrakech–Ouarzazate 194,1 km, 3 h 45 min."
   },
   {
-   "label": "Visit Morocco: Errachidia-Midelt-Merzouga (restider på väg)",
+   "label": "Visit Morocco: Errachidia-Midelt-Merzouga (restider landvägen)",
    "supports": "Fès till regionen Errachidia-Midelt-Merzouga (turistrådets destinationsområde, ingen enskild slutpunkt anges) 341,8 km, 5 h 21 min; dagsutflykter från Errachidia-Merzouga omfattar Merzouga, omkring 2 tim 30 min."
   },
   {
-   "label": "Visit Morocco: Fès (restider på väg)",
+   "label": "Visit Morocco: Fès (restider landvägen)",
    "supports": "Rabat–Fès 207,1 km, 2 h 16 min."
   },
   {
-   "label": "Visit Morocco: Casablanca (restider på väg)",
+   "label": "Visit Morocco: Casablanca (restider landvägen)",
    "supports": "Rabat–Casablanca 86,9 km, 1 h 00 min."
   },
   {
