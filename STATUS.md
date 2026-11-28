@@ -16,7 +16,7 @@ project's dots thread.
 
 - [x] Copy the generator, tools, skills, rules, runbooks and workflows from AsiaVela; rename to MenaVela.
 - [x] Country lists, region names, ISO codes, map bounds and route-map land (`site/geo/land.json`) for the six countries.
-- [x] Every account ID moved to `site/partners.json`, empty until registered; AsiaVela's IDs removed.
+- [x] Every account ID moved to `site/partners.json` (affiliate IDs filled with AsiaVela's on 2026-11-29, see B).
 - [x] Data files emptied (calendar rows, entry table rows, official sources, ministry pages, affiliate items, redirects, image licences).
 - [x] Front page, theme hubs, calendar and entry-table copy rewritten for the region in 15 languages. These
       strings were translated by the same agent that wrote the English. Independent language check done 2026-11-28
@@ -44,8 +44,8 @@ project's dots thread.
 - [x] GA4 property 566099608, measurement ID in `site/partners.json` (dots, 2026-11-28).
 - [ ] [Yuki] decide consent: one banner for GA4 and Clarity, or no Clarity (AsiaVela's
       separate Clarity button collected almost nothing).
-- [ ] [Yuki] Affiliate IDs for MenaVela (Stay22, Viator, GetYourGuide, Klook; 12Go only if it serves the
-      routes) into `site/partners.json`.
+- [x] Affiliate IDs in `site/partners.json`: AsiaVela's IDs reused for Stay22, Viator, GetYourGuide, Klook and
+      12Go (Yuki, 2026-11-29). The per-link campaign (language, country, article) tells MenaVela sales apart.
 - [ ] Terms, privacy, contact and editorial policy: copied from AsiaVela (same operator); confirm the public
       contact address and that FormSubmit accepts menavela.com before launch.
 
