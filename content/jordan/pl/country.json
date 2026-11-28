@@ -1,0 +1,43 @@
+{
+ "title": "Przewodniki po Jordanii: Petra, Wadi Rum, Morze Martwe i Amman | MenaVela",
+ "description": "Przewodniki po Ammanie, Petrze, Wadi Rum, Morzu Martwym, Akabie, Dżerasz i Madabie: wjazd, Jordan Pass, autobusy, auta, koszty, pory roku, jedzenie i trasy.",
+ "heading": "Jordania",
+ "intro": "Jordania to niewielki kraj, który przejedziesz z północy na południe w jeden dzień: Amman i rzymskie miasto Dżerasz na północy, Morze Martwe i mozaiki Madaby poniżej, a na południu wykute w skale miasto Petra, pustynia Wadi Rum i Morze Czerwone w Akabie. Te przewodniki opisują wjazd i Jordan Pass, to, jak autobusy, taksówki i wynajęte samochody łączą atrakcje, ile kosztuje cała podróż, najlepsze miesiące, ramadan i święta, co jeść, bezpieczeństwo oraz trasy na siedem i dziesięć dni.",
+ "regions": [
+  {
+   "slug": "amman-and-north",
+   "name": "Amman i północ",
+   "intro": "Stolica z cytadelą i teatrem rzymskim oraz rzymskie miasto Dżerasz godzinę jazdy na północ."
+  },
+  {
+   "slug": "dead-sea-and-kings-highway",
+   "name": "Morze Martwe i Droga Królewska",
+   "intro": "Najniżej położony brzeg na ziemi, miasto mozaik Madaba i góra Nebo nad Doliną Jordanu."
+  },
+  {
+   "slug": "petra-and-the-south",
+   "name": "Petra, Wadi Rum i Akaba",
+   "intro": "Nabatejskie miasto Petra, czerwona pustynia Wadi Rum i port Akaba nad Morzem Czerwonym."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Kierunki",
+   "title": "Dokąd pojechać w Jordanii",
+   "description": "Wybierz miejsca, liczbę nocy w każdym z nich oraz drogi i autobusy, które je łączą."
+  },
+  {
+   "slug": "planning",
+   "name": "Zaplanuj podróż",
+   "title": "Najpierw podejmij ważne decyzje",
+   "description": "Wjazd i Jordan Pass, pory roku, transport, koszty, ramadan i święta, jedzenie i bezpieczeństwo."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Trasy",
+   "title": "Trasy z czasem na pobyt",
+   "description": "Plany na siedem i dziesięć dni z noclegami i dniami przejazdów."
+  }
+ ]
+}
