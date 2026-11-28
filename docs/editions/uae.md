@@ -232,3 +232,69 @@ Fix counts include name unifications found in the same read; unify passes and sw
   pages; subjects are boats, a metro train, market goods and landscapes.
 - Offers: reused products already verified in this edition (Viator by search only): Red Dune safari, old-town tour,
   Hatta dam tour, Fujairah snorkelling, and the Half Day Muscat City Tour verified for oman-7-days. No new product.
+
+## Cross-country and theme guides (English reviewed) (2026-11-28)
+
+- Stage: **English reviewed** (skills `menavela-precheck-english` and `menavela-review-english`, brief
+  `.work/verify-brief.md`), by an agent that did not write the guides. All three pass and are marked
+  `review.status: "published"` with `factCheckedOn`, `photosApprovedOn`, `offersCheckedOn` 2026-11-28 and registry
+  status `published`. The UAE stays **hidden**. Not translated, not published.
+- Blind editor scores (`briefs/editor.md`): `uae-and-oman-10-days` 8.8, `day-trips-from-dubai` 8.7,
+  `dubai-stopover` 8.5.
+  - Must cover, itinerary: nights per base and N days = N-1 nights (10 days, 9 nights: 3 + 2 + 2 + 2); the border
+    leg with every option, price and who it suits; both entry rules; closing days against the weekday you land;
+    a dated budget for two that follows the plan; advisories once, with no leg in a named area. All present.
+  - Must cover, stopover: who may leave the airport; hours you really have; left luggage with fees by terminal;
+    metro hours and taxi fare; a plan and a cost for each length of stop. Present, except minutes from DXB to the city
+    (no operator figure could be read; the reader is sent to the S'hail app).
+  - Must cover, day trips: a ranked table with operator, station, time and fare; opening days; which trips need a
+    night; return fares added up. All present.
+- Claims ledger `docs/precheck/uae/english-claims.json` (extended): 353 claims for the three guides, 249 `ok` with a
+  quote from the page, 104 `general` (headings, night arithmetic, budget sums, advice); `claims.py check uae` 0 problems.
+  Changed during the check: **8 fixed, 11 softened, 1 removed**. `claims.py verify uae 40 2811`: 32 of 40 quotes found
+  by the script; the 8 others are joined quotes from two pages or PDFs (each part was matched on its page when the
+  verdict was built).
+- Important fixes:
+  - Itinerary: cross-border bus now attributed (SRTA's June 2026 timetable as carried by Sharjah24; AED 95 "as Gulf
+    News listed it in June 2026"), no journey time, mwasalat.om as the reader step; "none starts in Dubai". Return-fare
+    range per route (Abu Dhabi USD 154-275, Dubai USD 184-273). London fares as the pages give them. No-objection
+    letter sentence without "days ahead, charged extra". Balcony Walk without the "abandoned stone village". Car hire:
+    four 24-hour periods, with a sentence on the fifth day (about OMR 16) if the car comes back later than the pickup
+    hour. Per-person table figures AED 3,645 and OMR 183.
+  - Stopover: terminals and gates as Dubai Airports' transfers page gives them; Terminal 1 left-luggage location;
+    advisory sentence (Germany advises against non-essential travel, the UK does not); section 1 reordered so the list
+    follows its lead-in. Transit visas kept: the UAE government portal page was read again (48 hours free, 96 hours
+    AED 50, UAE-based airlines only, passport 3 / 6 months, onward ticket, not extendable).
+  - Day trips: Hatta season in the answer; Muscat paragraph (flight about 1 h 10 min, no road time); long sentences
+    split. Every bus fare and time re-read on RTA's journey planner at midday.
+  - All three: one idea per sentence in the passages that carried two or three; offer title of the Red Dune safari
+    as the product is named.
+- Advisories read today: UK (UAE, Oman: 18 Nov 2026), Germany (UAE, Oman: 28 Nov 2026), France (UAE, Oman: 29 Oct
+  2026), Canada (UAE 14 Oct 2026; Oman 6 Aug 2026, avoid non-essential travel). Whole-country advice (Germany on the
+  UAE, Canada on Oman) is stated once in each guide. No leg enters Musandam, Salalah, Duqm or the Yemen border.
+  Canada's Al Minhad area is bounded by the E611, E66, D63 and E77; the day-trips guide says the Al Ain highway runs
+  along its edge.
+- Photos: all 13 opened; captions match; licences and authors match Wikimedia Commons (one API request); no NoFoP
+  template; none reused in the UAE or Oman editions. Route map opened as PNG with English, German and Polish labels
+  (German and Polish rendered from the English article, because no overlay exists yet).
+- Offers: five Viator products confirmed by search results only (viator.com returns 403 to scripts and was not
+  opened): 168050P3, 91421P55, 106816P10, 45715P1 by product code and title; 323355P1 by code on a reseller listing.
+- Consistency: figures agree with the reviewed UAE guides (taxi flag fall AED 20 / AED 25 van as in `transport-uae`;
+  Qasr Al Watan AED 65; E101 AED 25) and with Oman's reviewed guides (14 days visa-free, AED 35 exit fee and AED 106
+  Orange Card as in `oman/entry-oman`; Grand Mosque 08:30-11:00 Saturday to Thursday, OMR 8; Nizwa 160 km). The bus
+  wording does not contradict the draft `oman/dubai-to-muscat-overland` (same three departures, AED 95).
+- Hard to translate (for the translator): "open-jaw ticket"; "priced as a multi-city ticket"; "the city starts at its
+  fence"; "a thread of green at the bottom"; "no-objection letter"; "day pack"; "flag fall" is not used (the text
+  says "the meter starts at").
+- Blocked or unreadable, never got around: mwasalat.om; u.ae Tourism Dirham page (did not load today); emirates.com;
+  louvreabudhabi.ae (403); viator.com (403); centralbank.ae HTML page (the bank's rates endpoint was read instead).
+  beta.government.ae and alshindagha.dubaiculture.gov.ae cannot be reached by `readpage.py` (no HTTP answer) and were
+  read with the session fetch tool; the ledger notes say so.
+- Open items:
+  - For a reader: the stopover gives no minutes from DXB to Downtown or the creek; Emirates' Dubai Connect is not
+    mentioned; the Dubai airport hotel's hourly rate is not published.
+  - For Yuki: the cross-border bus fare (AED 95) rests on Gulf News, the times on SRTA's announcement; replace both
+    from mwasalat.om when it can be read. Airport taxi flag fall: RTA says AED 20, Dubai Airports says AED 25 (the
+    edition follows RTA). The itinerary has 83 sources, above the usual 40, because it carries two countries.
+    `day-trips-from-dubai` can link `oman/dubai-to-muscat-overland` once that guide is merged. The two planning
+    guides list each other in `related`; both are now reviewed.
