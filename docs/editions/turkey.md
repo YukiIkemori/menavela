@@ -1,0 +1,135 @@
+# Turkey edition log
+
+## Stage: english-drafted (2026-11-28)
+
+- Branch: `claude/project-thread-7c8n5d`. Country policy: `hidden`; site noindex.
+- Plan: `docs/turkey-plan.md`. Writer brief (shared facts, advisories, night splits): `docs/turkey-writing-brief.md`.
+- 21 English guides in `content/turkey/en/`, all `review.status: drafted`, no `factCheckedOn`:
+  - planning (11): first-trip-turkey, entry-turkey, transport-turkey, best-time-turkey, turkey-trip-cost,
+    where-to-stay-turkey, festivals-and-events-turkey, turkey-food, money-turkey, health-and-safety-turkey,
+    solo-female-travel-turkey
+  - destinations (8): istanbul, canakkale-and-troy, ephesus-and-selcuk, pamukkale, antalya, fethiye, kas, cappadocia
+  - itineraries (2): turkey-7-days (Istanbul 3, Cappadocia 2, Selçuk 1), turkey-10-days (+ Selçuk 2, Pamukkale 1,
+    Fethiye 1); route maps in `content/turkey/routemaps/`.
+- Each guide: written by one worker, blind-scored by a worker that did not edit it (editor brief; first scores
+  5.5–7), then one fix round. Not re-scored after the fix round.
+- Advisories (read 2026-11-28): UK, US, Germany, Canada — no guide routes into the south-east, the US Level 3
+  provinces or the Syrian/Iraqi border zones; no routing via Adana or Mersin airports. Canonical wording: the
+  health-and-safety-turkey paragraph.
+- Ramadan 2027: 8 February–8 March on Diyanet's official calendar.
+- `routes.json` ("Where to go next") is drafted in `docs/turkey-routes-draft.json`; validate.py refuses it while the
+  guides are unpublished. Move it to `content/turkey/routes.json` at publish.
+
+## Precheck (in progress)
+
+- Claude thread "Verify English articles for 4 countries", skill menavela-precheck-english, on its own branch
+  `claude/project-thread-gcvzqk` (`docs/precheck/turkey/`). Fixes come back as `fix-<slug>.json`
+  (`tools/patch_strings.py`). The writer does not edit handed-over guides.
+- Recurring open items: TCDD timetables are script-only (Selçuk–Denizli times from a third-party copy); airline
+  sites blocked (fares from obilet); hotel rates from KAYAK hotel pages (rate only); several fares from news reports
+  of council decisions (Istanbul transport, taxis); Hagia Sophia €25 rests on a news report of the ministry
+  statement; Viator URLs found by search only.
+
+## English precheck (Claude, 2026-11-28)
+
+- Stage: **english-prechecked**. Branch `claude/project-thread-gcvzqk`, precheck commit on top of the writer head
+  d9a7269 of `claude/project-thread-7c8n5d`. Next: the independent review, then merge.
+- Guides checked: all 21. Ledger `docs/precheck/turkey/english-claims.json`: 1,535 live claims (ok 1,204, general 316,
+  unverifiable 15) plus 592 resolved (fixed 522, softened 37, removed 33). `claims.py check turkey`: 0 problems.
+  edition_lint 0/0/0.
+- Two rounds per guide (claims against official pages with quotes; reader-voice rewrite and a second verdict pass),
+  then a consistency sweep over all 21. Each guide's review.notes has a "Prechecked by Claude" line with its open items.
+- Sweep decisions: one advisory form (short: the warned areas lie in the far south-east along the Syrian and Iraqi
+  borders, away from the routes; detailed form in entry, first-trip and the itineraries); Istanbul fares from the
+  council decision as reported (named outlet and date); KAYAK rates = median of "nightly with fees" offers; daily food
+  levels are trip-cost's labelled estimates; ministry museum and site tickets in euros (ages 8+), Topkapı (National
+  Palaces) in lira; Ephesus summer hours per EFS01; Selçuk–Ephesus about 3 km; Kayseri–Izmir: SunExpress flies it and
+  Pegasus sells two a week connecting at Sabiha Gökçen (its own route page); İZBAN gaps 60–95 min by day, 120 min late
+  evening; Pamukkale Antique Pool separate ticket, no swimming claim; balloon prices depend on the date.
+- Sample: seed 3391 failed (37/40: Antique Pool swimming, İZBAN late gap, "tickets in euros"); patterns fixed across
+  the edition. New sample seed 3392: 38 agree, 2 miss (Pegasus "non-stop" — its page says flights connect at Sabiha
+  Gökçen; Hagia Sophia's own ticket had no official page), both fixed everywhere.
+- Open for the reviewer / Yuki: balloon €65 still quoted as the price in first-trip-turkey and turkey-trip-cost (Skyway's
+  /flights page starts at €100; date-dependent); TCDD Selçuk–Denizli times rest on a republished copy (TCDD site is
+  script-only); Hagia Sophia fee, e-Visa fee and Grand Bazaar hours have no readable official page; Kayseri–Izmir
+  wording in cappadocia vs transport now aligned; the writer thread's research note
+  (/mnt/project-files/menavela/turkey-gap-research.md: İBB 2027 fare PDF, Istanbulkart limits) to use in the review;
+  Viator offers not opened.
+
+## English review (Claude, 2026-11-28)
+
+- Stage: **english-reviewed**. All 21 guides marked reviewed (`review.factCheckedOn`, `photosApprovedOn`,
+  `offersCheckedOn` 2026-11-28; `review.status` and registry `published`). Turkey stays **hidden** (noindex, not in
+  the sitemap); the next-stops table stays in `docs/turkey-routes-draft.json` until publish. Translations start from
+  the commit that merges this review into `main`.
+- Process (skill `menavela-review-english`): independent audit and sample (37/40; misses sent to the packets); offer
+  check (one replaced, two removed, four retitled, Şişli-only transfer removed); two photo checks; five blind editors
+  writing a numbered contract per guide; fix packets (decisions D1-D12); a consistency sync; photo fixes (11
+  replaced, the banknote specimen composite removed); fresh checklist checkers; a second and last fix round; a final
+  consistency pass. `claims.py check turkey`: 0 problems.
+- Key figures: trip-cost TRY 44,300 / 69,400 / 101,000 per person (comfort lowered when the unsourced EUR 40-50
+  Selçuk taxi was dropped); 7 days TRY 138,800 for two; 10 days TRY 184,000 for two with Venus Hotel for the
+  Pamukkale night; Hagia Sophia: foreign visitors pay EUR 25 for the upper gallery, 09:00-19:30 outside prayer times,
+  closed Friday 12:30-14:30; Grand Bazaar 08:30-19:00, closed Sundays and religious holidays; Denizli-Fethiye
+  Pamukkale Turizm about 2 h 45, TRY 550; Dalaman taxi cooperative TRY 3,000 to Fethiye; Havabus Kadıköy TRY 300,
+  Taksim TRY 485; Australian passports visa-free since 17 April 2026.
+- Ephesus hours: the ministry's own pages disagree (EFS01 page 08:00-18:00; brochure 08:00-19:30 summer, 08:30-17:00
+  winter). Every guide now says to plan on 08:30-17:00 in winter and 08:00-18:00 otherwise and to check muze.gov.tr.
+- OPEN-OK: AntRay fare (contactless card or Antalyakart), Kaş minibuses and Patara (ask at the bus station), Antique
+  Pool price and closing time (ask at its desk), TCDD regional trains from İzmir airport (search TCDD), Troy minibus
+  fare, House of the Virgin Mary fee, Gallipoli tour price (ask when booking), mixed-cash customs rule (declare it all).
+- Open polish items: antalya meals, Düden lines and fee; canakkale flight time; cappadocia Ihlara and underground-city
+  distances, Uçhisar fee; entry IST time and e-Visa fee; festivals ticket prices, Republic Day openings, marathon
+  closures; fethiye meals, Lycian Way stages, Butterfly Valley; istanbul Bosphorus tour fare (sehirhatlari 403),
+  Havaist time, Blue Mosque entry; kas paragliding price, shared Kekova boat, named food places; money Istanbulkart
+  for two, tipping; pamukkale airport shuttle, local dishes; transport fast-train stations and fares, Havaş Dalaman;
+  turkey-food fish-market ordering, kahvaltı price, an Istanbul food-tour offer.
+- Out of scope by edition decision (travel advice): the south-east (US level 3 provinces such as Adana, Mersin,
+  Gaziantep, Hatay) and within 10 km of the Syrian and Iraqi borders; no routes via Adana or Mersin airports.
+- For Yuki: Viator offers were confirmed by search snippets only; hotel and car rates are dated KAYAK snapshots.
+- Scratch (not committed): `.work/review/turkey/`.
+
+## Translation precheck (Claude, 2026-11-28)
+
+- Stage: **translation-prechecked**. 14 languages (de fr it es sv nl da no fi pl pt cs hu ro), 21 overlays each,
+  translated from the English review merged as ef76a32 (PR #10). Statuses stay `translated`; Turkey stays hidden.
+- Translation: two translators per language by stable ID (`translation_batch.py`), no translation service; numbers
+  converted with `translation_numbers.py` (negative decimals in best-time-turkey fixed by hand);
+  `translation_check.py turkey <lang>`: 0 errors in every language. Build and validate: 525 pages, 0 indexable.
+- Full fidelity review: four fresh workers per language (G1-G4 below) read every string against the English.
+  Patterns each worker found went into a shared list that later workers checked; the seven languages reviewed
+  before that list was long (sv no da nl pl es de) got a separate pattern sweep. fr and it had a second full review
+  (fr's first review was weak; it failed its first sample).
+- Groups: G1 where-to-stay, cappadocia, first-trip, antalya, money, solo-female; G2 health-and-safety, ephesus,
+  transport, festivals, pamukkale; G3 istanbul, 7-days, canakkale, trip-cost, entry; G4 10-days, fethiye, kas,
+  best-time, turkey-food, country.json.
+- Sample: 150 of 832 long strings per language, pass = at most 5 real errors and at most 1 booking-critical.
+
+| Lang | Full review fixes G1 / G2 / G3 / G4 (real/booking) | Sweep | Sample (seed: errors/booking) | Result |
+| --- | --- | --- | --- | --- |
+| de | 30/10, 27/4, 40/4, 21/1 | 9/1 | 6919: 2/0 | PASS |
+| fr | 1st 3, 3, 7, 9/1; 2nd 25/8, 14/1, 19/2, 19/3 | - | 5074: 5 (1st); 8452: 0/0 (after 2nd) | PASS |
+| it | 1st 9, 7/1, 8/2, 7; 2nd 12/1, 10, 30/1, 15/1 | - | 6249: FAIL (1st); 1221: 2/1 (after 2nd) | PASS |
+| es | 17/1, 14/2, 30/4, 12/2 | 30/15 | 2891: 2/0; 8830: 0/0 (after sweep) | PASS |
+| sv | 7, 9, 12/1, 7 | 33/9 | 3249: 1; 6602: 4/0 (after sweep) | PASS |
+| nl | 16/2, 14/3, 13/1, 21/1 | 27/11 | 4042: 3/0; 7714: 2/0 (after sweep) | PASS |
+| da | 13/2, 24/3, 12/2, 26/4 | 48/1 | 3784: 3/1; 9126: 4/1 (after sweep) | PASS |
+| no | 23/1, 13, 9/1, 11 | 28/4 | 1508: 3/1 | PASS |
+| fi | 24/5, 27/6, 27/4, 32/5 | - | 7316: 4/1 | PASS |
+| pl | 12/1, 15/2, 16/1, 34/1 | 18/1 | 1248: 1/0 | PASS |
+| pt | 20/1, 26/7, 44/7, 58/7 | - | 5583: 1/0 | PASS |
+| cs | 28/2, 26/4, 40/1, 47/2 | - | 2647: 2/0 | PASS |
+| hu | 46/2, 27/6, 34/1, 41/4 | - | 4478: 3/0 | PASS |
+| ro | 33/2, 28/8, 36/3, 32/11 | - | 3911: 3/0 | PASS |
+
+- Hard sentences (checked in every language): the German advisory "On the Syrian side, Germany names the provinces
+  of Şanlıurfa and Mardin" (the provinces are Turkish); Pegasus Kayseri-İzmir flights that "connect at Sabiha
+  Gökçen" (passengers change planes); the balloon "cancellation can move" (the flight moves); M11 "full fare" (the
+  maximum fare); "TRY 100 minibus to and from Ephesus" (each way); "around the prayer times" (avoid them); "the
+  Kayseri shuttles" (airport shuttles); "gateway" (the airport you fly into); "from 13:00 on the eve" (the day
+  before); German "Stand 28.11.2026" (local numeric date).
+- For the reviewer: some sweeps found many booking-critical errors after a first sample had passed, so es, sv, nl
+  and da were sampled again after their sweeps. Source titles keep official names (GoTürkiye, "Türkiye" in the
+  Canadian advice title). The fi kas "hammasahven (mercan)" is kept (Sparidae); a sample worker's "meriahven"
+  (redfish) was reverted.
+- Scratch (not committed): `.work/translations/turkey/`, `.work/qa/turkey/` (fix lists, samples, QUEUE.txt).

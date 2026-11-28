@@ -1,0 +1,48 @@
+{
+ "title": "Reiseguider til Tyrkia: Istanbul, Kappadokia, Efesos og Turkiskysten | MenaVela",
+ "description": "Tyrkia-guider til Istanbul, Kappadokia, Efesos, Pamukkale, Antalya, Fethiye, Kaş og Troja, med innreise og e-Visa, fly, busser og tog, kostnader, sesonger, mat og reiseruter på sju og ti dager.",
+ "heading": "Tyrkia",
+ "intro": "Tyrkia er så stort at de fleste førstegangsturer kombinerer noen få lange etapper: Istanbul ved Bosporos, huledalene i Kappadokia midt i landet, romerbyen Efesos og de hvite terrassene i Pamukkale i vest ved Egeerhavet, og strendene og de lykiske ruinene på Turkiskysten fra Fethiye til Antalya. Disse guidene tar for seg innreise og e-Visa, hvordan innenlandsfly, langdistansebusser og hurtigtog knytter severdighetene sammen, hva en tur koster alt i alt, de beste månedene, ramadan og helligdagene, hva du bør spise, sikkerhet og reiseruter på sju og ti dager.",
+ "regions": [
+  {
+   "slug": "istanbul-and-marmara",
+   "name": "Istanbul og Marmara",
+   "intro": "Istanbul på begge sider av Bosporos, og Çanakkale med Troja og slagmarkene på Gallipoli ved Dardanellene."
+  },
+  {
+   "slug": "aegean",
+   "name": "Egeerhavet",
+   "intro": "Romerbyen Efesos med Selçuk som base, og travertinterrassene og ruinene i Pamukkale og Hierapolis lenger inn i landet."
+  },
+  {
+   "slug": "turquoise-coast",
+   "name": "Turkiskysten",
+   "intro": "Gamlebyen i Antalya, lagunen og båtturene i Fethiye og Ölüdeniz, og den lille havnen i Kaş."
+  },
+  {
+   "slug": "central-anatolia",
+   "name": "Sentral-Anatolia",
+   "intro": "Kappadokias daler, hulehoteller, klippekirker og underjordiske byer."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Reisemål",
+   "title": "Hvor du bør reise i Tyrkia",
+   "description": "Velg stedene dine, hvor mange netter hvert sted trenger, og flyene, bussene og togene som knytter dem sammen."
+  },
+  {
+   "slug": "planning",
+   "name": "Planlegg reisen",
+   "title": "Ta de viktige valgene først",
+   "description": "Innreise og e-Visa, sesonger, transport, kostnader, ramadan og helligdager, mat og sikkerhet."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reiseruter",
+   "title": "Ruter med tid til å bli",
+   "description": "Planer på sju og ti dager med netter og reisedager."
+  }
+ ]
+}

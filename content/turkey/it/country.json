@@ -1,0 +1,48 @@
+{
+ "title": "Guide di viaggio sulla Turchia: Istanbul, Cappadocia, Efeso e Costa Turchese | MenaVela",
+ "description": "Guide sulla Turchia per Istanbul, Cappadocia, Efeso, Pamukkale, Antalya, Fethiye, Kaş e Troia, con ingresso ed e-Visa, voli, pullman e treni, costi, stagioni, cucina e itinerari di sette e dieci giorni.",
+ "heading": "Turchia",
+ "intro": "La Turchia è così grande che la maggior parte dei primi viaggi combina alcune lunghe tratte: Istanbul sul Bosforo, le valli rupestri della Cappadocia al centro, la città romana di Efeso e le terrazze bianche di Pamukkale nell'ovest egeo, e le spiagge e le rovine licie della Costa Turchese da Fethiye ad Antalya. Queste guide spiegano l'ingresso e l'e-Visa, come voli interni, pullman a lunga percorrenza e treni veloci collegano i luoghi da visitare, quanto costa un viaggio tutto compreso, i mesi migliori, il Ramadan e le festività, cosa mangiare, la sicurezza e itinerari di sette e dieci giorni.",
+ "regions": [
+  {
+   "slug": "istanbul-and-marmara",
+   "name": "Istanbul e il Marmara",
+   "intro": "Istanbul sulle due sponde del Bosforo, e Çanakkale con Troia e i campi di battaglia di Gallipoli sui Dardanelli."
+  },
+  {
+   "slug": "aegean",
+   "name": "L'Egeo",
+   "intro": "La città romana di Efeso da Selçuk, e nell'entroterra le terrazze di travertino e le rovine di Pamukkale e Hierapolis."
+  },
+  {
+   "slug": "turquoise-coast",
+   "name": "La Costa Turchese",
+   "intro": "La città vecchia di Antalya, la laguna e le gite in barca di Fethiye e Ölüdeniz, e il piccolo porto di Kaş."
+  },
+  {
+   "slug": "central-anatolia",
+   "name": "Anatolia centrale",
+   "intro": "Le valli della Cappadocia, gli hotel-grotta, le chiese rupestri e le città sotterranee."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinazioni",
+   "title": "Dove andare in Turchia",
+   "description": "Scegliete i luoghi, le notti che ciascuno richiede e i voli, i pullman e i treni che li collegano."
+  },
+  {
+   "slug": "planning",
+   "name": "Organizzare il viaggio",
+   "title": "Fate prima le scelte importanti",
+   "description": "Ingresso ed e-Visa, stagioni, trasporti, costi, Ramadan e festività, cucina e sicurezza."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerari",
+   "title": "Percorsi con il tempo per fermarsi",
+   "description": "Programmi di sette e dieci giorni con le loro notti e i giorni di trasferimento."
+  }
+ ]
+}

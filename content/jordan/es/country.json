@@ -1,0 +1,43 @@
+{
+ "title": "Guías de viaje de Jordania: Petra, Wadi Rum, el mar Muerto y Amán | MenaVela",
+ "description": "Guías de Jordania sobre Amán, Petra, Wadi Rum, el mar Muerto, Áqaba, Jerash y Madaba, con la entrada y el Jordan Pass, autobuses y alquiler de coches, costes, temporadas, comida e itinerarios de siete y diez días.",
+ "heading": "Jordania",
+ "intro": "Jordania es un país compacto que puedes cruzar de norte a sur en un día de coche: Amán y la ciudad romana de Jerash en el norte, el mar Muerto y los mosaicos de Madaba por debajo, y la ciudad tallada en la roca de Petra, el desierto de Wadi Rum y el mar Rojo en Áqaba en el sur. Estas guías tratan la entrada y el Jordan Pass, cómo unen los lugares de interés los autobuses, los taxis y los coches de alquiler, lo que cuesta un viaje con todo incluido, los mejores meses, el Ramadán y los festivos, qué comer, la seguridad e itinerarios de siete y diez días.",
+ "regions": [
+  {
+   "slug": "amman-and-north",
+   "name": "Amán y el norte",
+   "intro": "La capital, su ciudadela y su teatro romano, y la ciudad romana de Jerash, a una hora al norte."
+  },
+  {
+   "slug": "dead-sea-and-kings-highway",
+   "name": "El mar Muerto y la Carretera del Rey",
+   "intro": "La orilla más baja de la Tierra, la ciudad de los mosaicos de Madaba y el monte Nebo sobre el valle del Jordán."
+  },
+  {
+   "slug": "petra-and-the-south",
+   "name": "Petra, Wadi Rum y Áqaba",
+   "intro": "La ciudad nabatea de Petra, el desierto rojo de Wadi Rum y el puerto de Áqaba en el mar Rojo."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinos",
+   "title": "Adónde ir en Jordania",
+   "description": "Elige tus destinos, las noches que necesita cada uno y las carreteras y autobuses que los unen."
+  },
+  {
+   "slug": "planning",
+   "name": "Planifica tu viaje",
+   "title": "Toma primero las decisiones importantes",
+   "description": "La entrada y el Jordan Pass, las temporadas, el transporte, los costes, el Ramadán y los festivos, la comida y la seguridad."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerarios",
+   "title": "Rutas con tiempo para quedarse",
+   "description": "Planes de siete y diez días con sus noches y sus días de traslado."
+  }
+ ]
+}

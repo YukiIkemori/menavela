@@ -1,0 +1,48 @@
+{
+ "title": "Przewodniki po Turcji: Stambuł, Kapadocja, Efez i Turkusowe Wybrzeże | MenaVela",
+ "description": "Przewodniki po Turcji: Stambuł, Kapadocja, Efez, Pamukkale, Antalya, Fethiye, Kaş i Troja, a także wjazd i e-wizy, loty, autobusy i pociągi, koszty, pory roku, jedzenie i plany na siedem i dziesięć dni.",
+ "heading": "Turcja",
+ "intro": "Turcja jest na tyle duża, że większość pierwszych podróży łączy kilka długich odcinków: Stambuł nad Bosforem, doliny z jaskiniami w Kapadocji w centrum kraju, rzymskie miasto Efez i białe tarasy Pamukkale na egejskim zachodzie oraz plaże i licyjskie ruiny Turkusowego Wybrzeża od Fethiye do Antalyi. Te przewodniki omawiają wjazd i e-wizy, to, jak loty krajowe, autobusy dalekobieżne i szybkie pociągi łączą atrakcje, ile kosztuje cała podróż ze wszystkimi wydatkami, najlepsze miesiące, ramadan i święta, co jeść, bezpieczeństwo oraz plany na siedem i dziesięć dni.",
+ "regions": [
+  {
+   "slug": "istanbul-and-marmara",
+   "name": "Stambuł i region Marmara",
+   "intro": "Stambuł na obu brzegach Bosforu oraz Çanakkale z Troją i polami bitew Gallipoli nad Dardanelami."
+  },
+  {
+   "slug": "aegean",
+   "name": "Wybrzeże egejskie",
+   "intro": "Rzymskie miasto Efez z bazą w Selçuku oraz trawertynowe tarasy i ruiny Pamukkale i Hierapolis w głębi lądu."
+  },
+  {
+   "slug": "turquoise-coast",
+   "name": "Turkusowe Wybrzeże",
+   "intro": "Stare miasto w Antalyi, laguna i rejsy łodzią w Fethiye i Ölüdeniz oraz mały port w Kaşu."
+  },
+  {
+   "slug": "central-anatolia",
+   "name": "Anatolia Środkowa",
+   "intro": "Doliny Kapadocji, hotele w jaskiniach, kościoły skalne i podziemne miasta."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Kierunki",
+   "title": "Dokąd pojechać w Turcji",
+   "description": "Wybierz miejsca, liczbę nocy potrzebną w każdym z nich oraz loty, autobusy i pociągi, które je łączą."
+  },
+  {
+   "slug": "planning",
+   "name": "Zaplanuj podróż",
+   "title": "Najpierw podejmij ważne decyzje",
+   "description": "Wjazd i e-wizy, pory roku, transport, koszty, ramadan i święta, jedzenie i bezpieczeństwo."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Plany podróży",
+   "title": "Trasy z czasem na pobyt",
+   "description": "Plany na siedem i dziesięć dni z noclegami i dniami przejazdów."
+  }
+ ]
+}

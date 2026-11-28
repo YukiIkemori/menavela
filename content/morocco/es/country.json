@@ -1,0 +1,43 @@
+{
+ "title": "Guías de viaje de Marruecos: Marrakech, Fez, Chefchaouen y el Sáhara | MenaVela",
+ "description": "Guías de Marruecos sobre Marrakech, Fez, Chefchaouen, Rabat, Essaouira, el Alto Atlas y el Sáhara en Merzouga, con la entrada, trenes y autobuses, costes, temporadas, el Ramadán, la comida e itinerarios de siete y diez días.",
+ "heading": "Marruecos",
+ "intro": "Marruecos reúne viajes muy distintos a pocos días de distancia unos de otros: las medinas amuralladas de Fez y Marrakech, la ciudad azul de Chefchaouen en el Rif, la capital, Rabat, en el Atlántico, el ventoso puerto de Essaouira, los pueblos al pie del Toubkal en el Alto Atlas, y las kasbahs y dunas del sur en Ait Ben Haddou y Merzouga. Estas guías explican la entrada, cómo los trenes, los autobuses y los conductores conectan las ciudades, lo que cuesta un viaje con todo incluido, los mejores meses, el Ramadán y las fiestas, qué comer, la seguridad e itinerarios de siete y diez días.",
+ "regions": [
+  {
+   "slug": "north-and-imperial-cities",
+   "name": "Rabat, Fez y el norte",
+   "intro": "La capital en el Atlántico, la antigua medina de Fez y la ciudad azul de Chefchaouen, en el Rif."
+  },
+  {
+   "slug": "marrakech-atlas-and-coast",
+   "name": "Marrakech, el Alto Atlas y Essaouira",
+   "intro": "La ciudad roja, los pueblos bereberes al pie del Toubkal y el puerto atlántico de Essaouira."
+  },
+  {
+   "slug": "south-and-sahara",
+   "name": "El sur y el Sáhara",
+   "intro": "Ouarzazate, el pueblo fortificado de Ait Ben Haddou y las dunas del Erg Chebbi en Merzouga."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinos",
+   "title": "Adónde ir en Marruecos",
+   "description": "Elige tus ciudades, las noches que necesita cada una y los trenes, autobuses y carreteras que las conectan."
+  },
+  {
+   "slug": "planning",
+   "name": "Planifica tu viaje",
+   "title": "Toma primero las decisiones importantes",
+   "description": "Entrada, temporadas, transporte, costes, Ramadán y fiestas, comida, dinero y seguridad."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerarios",
+   "title": "Rutas con tiempo para quedarse",
+   "description": "Planes de siete y diez días con sus noches y sus días de traslado."
+  }
+ ]
+}

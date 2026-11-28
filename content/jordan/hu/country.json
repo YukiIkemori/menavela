@@ -1,0 +1,43 @@
+{
+ "title": "Jordániai útikalauzok: Petra, Wadi Rum, a Holt-tenger és Amman | MenaVela",
+ "description": "Jordániai útikalauzok Ammanhoz, Petrához, Wadi Rumhoz, a Holt-tengerhez, Akabához, Dzserashoz és Madabához: beutazás és Jordan Pass, buszok és bérautó, költségek, évszakok, ételek, valamint hét- és tíznapos útitervek.",
+ "heading": "Jordánia",
+ "intro": "Jordánia kompakt ország, amelyet egynapos autóúttal át lehet szelni északról délre: északon Amman és Dzseras római városa, alattuk a Holt-tenger és Madaba mozaikjai, délen pedig a sziklába vájt Petra, Wadi Rum sivataga és Akabánál a Vörös-tenger. Ezek az útmutatók bemutatják a beutazást és a Jordan Passt, azt, hogyan kötik össze a buszok, a taxik és a bérautók a látnivalókat, mennyibe kerül egy utazás mindennel együtt, a legjobb hónapokat, a ramadánt és az ünnepeket, hogy mit érdemes enni, a biztonságot, valamint hét- és tíznapos útiterveket.",
+ "regions": [
+  {
+   "slug": "amman-and-north",
+   "name": "Amman és az észak",
+   "intro": "A főváros a fellegvárával és római színházával, valamint egyórányira északra Dzseras római városa."
+  },
+  {
+   "slug": "dead-sea-and-kings-highway",
+   "name": "A Holt-tenger és a Királyok útja",
+   "intro": "A Föld legmélyebben fekvő partja, a mozaikjairól híres Madaba és a Jordán-völgy fölé magasodó Nebó-hegy."
+  },
+  {
+   "slug": "petra-and-the-south",
+   "name": "Petra, Wadi Rum és Akaba",
+   "intro": "A nabateusok városa, Petra, Wadi Rum vörös sivataga és Akaba vörös-tengeri kikötője."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Úti célok",
+   "title": "Hová menjen Jordániában",
+   "description": "Válassza ki az úti céljait, azt, hogy mindegyikhez hány éjszaka kell, és az őket összekötő utakat és buszokat."
+  },
+  {
+   "slug": "planning",
+   "name": "Az utazás tervezése",
+   "title": "Először a fontos döntéseket hozza meg",
+   "description": "Beutazás és Jordan Pass, évszakok, közlekedés, költségek, ramadán és ünnepek, ételek és biztonság."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Útitervek",
+   "title": "Útvonalak, amelyekben van idő megállni",
+   "description": "Hét- és tíznapos tervek az éjszakáikkal és a transzfernapjaikkal."
+  }
+ ]
+}

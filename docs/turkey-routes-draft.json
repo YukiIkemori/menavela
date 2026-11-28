@@ -1,0 +1,10 @@
+{
+ "istanbul": ["cappadocia", "ephesus-and-selcuk", "canakkale-and-troy"],
+ "canakkale-and-troy": ["istanbul", "ephesus-and-selcuk"],
+ "cappadocia": ["istanbul", "ephesus-and-selcuk", "pamukkale"],
+ "ephesus-and-selcuk": ["pamukkale", "cappadocia", "canakkale-and-troy", "istanbul"],
+ "pamukkale": ["ephesus-and-selcuk", "fethiye", "antalya"],
+ "fethiye": ["kas", "pamukkale", "antalya"],
+ "kas": ["fethiye", "antalya"],
+ "antalya": ["kas", "fethiye", "pamukkale", "cappadocia"]
+}

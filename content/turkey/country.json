@@ -1,0 +1,48 @@
+{
+ "title": "Turkey travel guides: Istanbul, Cappadocia, Ephesus and the Turquoise Coast | MenaVela",
+ "description": "Turkey guides to Istanbul, Cappadocia, Ephesus, Pamukkale, Antalya, Fethiye, Kaş and Troy, with entry and e-Visas, flights, buses and trains, costs, seasons, food and itineraries of seven and ten days.",
+ "heading": "Turkey",
+ "intro": "Turkey is large enough that most first trips combine a few long hops: Istanbul on the Bosphorus, the cave valleys of Cappadocia in the centre, the Roman city of Ephesus and the white terraces of Pamukkale in the Aegean west, and the beaches and Lycian ruins of the Turquoise Coast from Fethiye to Antalya. These guides cover entry and e-Visas, how domestic flights, long-distance buses and fast trains connect the sights, what a trip costs all in, the best months, Ramadan and the holidays, what to eat, safety, and itineraries of seven and ten days.",
+ "regions": [
+  {
+   "slug": "istanbul-and-marmara",
+   "name": "Istanbul and the Marmara",
+   "intro": "Istanbul on both shores of the Bosphorus, and Çanakkale with Troy and the Gallipoli battlefields on the Dardanelles."
+  },
+  {
+   "slug": "aegean",
+   "name": "The Aegean",
+   "intro": "The Roman city of Ephesus from Selçuk, and the travertine terraces and ruins of Pamukkale and Hierapolis inland."
+  },
+  {
+   "slug": "turquoise-coast",
+   "name": "The Turquoise Coast",
+   "intro": "Antalya's old town, the lagoon and boat trips of Fethiye and Ölüdeniz, and the small harbour of Kaş."
+  },
+  {
+   "slug": "central-anatolia",
+   "name": "Central Anatolia",
+   "intro": "Cappadocia's valleys, cave hotels, rock churches and underground cities."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinations",
+   "title": "Where to go in Turkey",
+   "description": "Choose your places, the nights each needs and the flights, buses and trains that connect them."
+  },
+  {
+   "slug": "planning",
+   "name": "Plan your trip",
+   "title": "Make the important choices first",
+   "description": "Entry and e-Visas, seasons, transport, costs, Ramadan and holidays, food and safety."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itineraries",
+   "title": "Routes with time to stay",
+   "description": "Seven- and ten-day plans with their nights and transfer days."
+  }
+ ]
+}

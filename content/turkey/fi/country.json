@@ -1,0 +1,48 @@
+{
+ "title": "Turkin matkaoppaat: Istanbul, Kappadokia, Efesos ja Turkoosi rannikko | MenaVela",
+ "description": "Turkin oppaat Istanbuliin, Kappadokiaan, Efesokseen, Pamukkaleen, Antalyaan, Fethiyeen, Kaşiin ja Troijaan sekä tietoa maahantulosta ja e-viisumeista, lennoista, busseista ja junista, kuluista, vuodenajoista, ruoasta sekä 7 ja 10 päivän reiteistä.",
+ "heading": "Turkki",
+ "intro": "Turkki on niin suuri, että useimmat ensimmäiset matkat yhdistävät muutaman pitkän siirtymän: Istanbul Bosporinsalmen rannalla, Kappadokian luolalaaksot maan keskiosassa, roomalainen Efesoksen kaupunki ja Pamukkalen valkoiset terassit Egeanmeren puoleisessa lännessä sekä Turkoosin rannikon rannat ja lyykialaiset rauniot Fethiyestä Antalyaan. Nämä oppaat käsittelevät maahantulon ja e-viisumit, sen, miten kotimaan lennot, kaukoliikenteen bussit ja pikajunat yhdistävät nähtävyydet, mitä matka maksaa kaikkineen, parhaat kuukaudet, ramadanin ja juhlapyhät, mitä syödä, turvallisuuden sekä seitsemän ja kymmenen päivän reittiehdotukset.",
+ "regions": [
+  {
+   "slug": "istanbul-and-marmara",
+   "name": "Istanbul ja Marmaranmeren alue",
+   "intro": "Istanbul Bosporinsalmen molemmin puolin sekä Çanakkale, Troija ja Gallipolin taistelukentät Dardanelleilla."
+  },
+  {
+   "slug": "aegean",
+   "name": "Egeanmeren rannikko",
+   "intro": "Roomalainen Efesoksen kaupunki Selçukista käsin sekä sisämaassa Pamukkalen travertiiniterassit ja Hierapoliksen rauniot."
+  },
+  {
+   "slug": "turquoise-coast",
+   "name": "Turkoosi rannikko",
+   "intro": "Antalyan vanhakaupunki, Fethiyen ja Ölüdenizin laguuni ja veneretket sekä Kaşin pieni satama."
+  },
+  {
+   "slug": "central-anatolia",
+   "name": "Keski-Anatolia",
+   "intro": "Kappadokian laaksot, luolahotellit, kalliokirkot ja maanalaiset kaupungit."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Kohteet",
+   "title": "Minne Turkissa kannattaa matkustaa",
+   "description": "Valitse kohteesi, kunkin tarvitsemat yöt sekä lennot, bussit ja junat, jotka yhdistävät ne."
+  },
+  {
+   "slug": "planning",
+   "name": "Suunnittele matkasi",
+   "title": "Tee tärkeät valinnat ensin",
+   "description": "Maahantulo ja e-viisumit, vuodenajat, liikenne, kulut, ramadan ja juhlapyhät, ruoka ja turvallisuus."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reittiehdotukset",
+   "title": "Reitit, joilla ehtii viipyä",
+   "description": "Seitsemän ja kymmenen päivän suunnitelmat öineen ja siirtopäivineen."
+  }
+ ]
+}

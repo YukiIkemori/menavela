@@ -1,0 +1,48 @@
+{
+ "title": "Průvodci po Turecku: Istanbul, Kappadokie, Efez a Tyrkysové pobřeží | MenaVela",
+ "description": "Průvodci po Turecku: Istanbul, Kappadokie, Efez, Pamukkale, Antalya, Fethiye, Kaş a Trója, se vstupem a e-vízy, lety, autobusy a vlaky, náklady, obdobími, jídlem a itineráři na sedm a deset dní.",
+ "heading": "Turecko",
+ "intro": "Turecko je tak velké, že většina prvních cest spojuje několik dlouhých přesunů: Istanbul na Bosporu, jeskynní údolí Kappadokie ve vnitrozemí, římské město Efez a bílé terasy Pamukkale na egejském západě a pláže a lykijské ruiny Tyrkysového pobřeží od Fethiye po Antalyu. Tito průvodci popisují vstup a e-víza, jak vnitrostátní lety, dálkové autobusy a rychlovlaky propojují památky, kolik cesta stojí se vším všudy, nejlepší měsíce, ramadán a svátky, co jíst, bezpečnost a itineráře na sedm a deset dní.",
+ "regions": [
+  {
+   "slug": "istanbul-and-marmara",
+   "name": "Istanbul a Marmarský region",
+   "intro": "Istanbul na obou březích Bosporu a Çanakkale s Trójou a bojišti Gallipoli u Dardanel."
+  },
+  {
+   "slug": "aegean",
+   "name": "Egejský region",
+   "intro": "Římské město Efez se základnou v Selçuku a ve vnitrozemí travertinové terasy a ruiny Pamukkale a Hierapole."
+  },
+  {
+   "slug": "turquoise-coast",
+   "name": "Tyrkysové pobřeží",
+   "intro": "Staré město Antalye, laguna a výlety lodí ve Fethiye a Ölüdeniz a malý přístav Kaş."
+  },
+  {
+   "slug": "central-anatolia",
+   "name": "Střední Anatolie",
+   "intro": "Údolí Kappadokie, jeskynní hotely, skalní kostely a podzemní města."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinace",
+   "title": "Kam jet v Turecku",
+   "description": "Vyberte si místa, počet nocí, který každé potřebuje, a lety, autobusy a vlaky, které je propojují."
+  },
+  {
+   "slug": "planning",
+   "name": "Plánování cesty",
+   "title": "Nejdřív udělejte důležitá rozhodnutí",
+   "description": "Vstup a e-víza, roční období, doprava, náklady, ramadán a svátky, jídlo a bezpečnost."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itineráře",
+   "title": "Trasy s časem na pobyt",
+   "description": "Plány na sedm a deset dní s nocemi a dny přesunů."
+  }
+ ]
+}

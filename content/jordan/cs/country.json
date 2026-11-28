@@ -1,0 +1,43 @@
+{
+ "title": "Průvodce Jordánskem: Petra, Wadi Rum, Mrtvé moře a Ammán | MenaVela",
+ "description": "Průvodci po Ammánu, Petře, Wadi Rum, Mrtvém moři, Akabě, Džeraši a Madabě: vstup a Jordan Pass, autobusy, půjčená auta, náklady, sezóny, jídlo a trasy na 7 a 10 dní.",
+ "heading": "Jordánsko",
+ "intro": "Jordánsko je kompaktní země, kterou autem projedete od severu k jihu za den: na severu Ammán a římské město Džeraš, pod nimi Mrtvé moře a mozaiky Madaby a na jihu do skály vytesané město Petra, poušť Wadi Rum a Rudé moře u Akaby. Tito průvodci se věnují vstupu a Jordan Passu, tomu, jak autobusy, taxi a půjčená auta propojují pamětihodnosti, kolik cesta stojí celkem, nejlepším měsícům, ramadánu a svátkům, jídlu, bezpečnosti a itinerářům na sedm a deset dní.",
+ "regions": [
+  {
+   "slug": "amman-and-north",
+   "name": "Ammán a sever",
+   "intro": "Hlavní město s citadelou a Římským divadlem a římské město Džeraš hodinu cesty na sever."
+  },
+  {
+   "slug": "dead-sea-and-kings-highway",
+   "name": "Mrtvé moře a Královská cesta",
+   "intro": "Nejníže položené pobřeží na Zemi, město mozaik Madaba a hora Nebo nad údolím Jordánu."
+  },
+  {
+   "slug": "petra-and-the-south",
+   "name": "Petra, Wadi Rum a Akaba",
+   "intro": "Nabatejské město Petra, rudá poušť Wadi Rum a přístav Akaba u Rudého moře."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinace",
+   "title": "Kam v Jordánsku vyrazit",
+   "description": "Vyberte si místa, počet nocí, který každé potřebuje, a silnice a autobusy, které je spojují."
+  },
+  {
+   "slug": "planning",
+   "name": "Plánujte cestu",
+   "title": "Nejdřív udělejte důležitá rozhodnutí",
+   "description": "Vstup a Jordan Pass, roční období, doprava, náklady, ramadán a svátky, jídlo a bezpečnost."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itineráře",
+   "title": "Trasy s časem na pobyt",
+   "description": "Plány na sedm a deset dní s nocemi a dny přesunů."
+  }
+ ]
+}

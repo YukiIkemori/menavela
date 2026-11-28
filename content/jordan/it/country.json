@@ -1,0 +1,43 @@
+{
+ "title": "Guide di viaggio della Giordania: Petra, Wadi Rum, Mar Morto e Amman | MenaVela",
+ "description": "Guide della Giordania su Amman, Petra, Wadi Rum, Mar Morto, Aqaba, Jerash e Madaba, con ingresso e Jordan Pass, autobus e noleggio auto, costi, stagioni, cucina e itinerari di sette e dieci giorni.",
+ "heading": "Giordania",
+ "intro": "La Giordania è un paese compatto che si attraversa da nord a sud in una giornata di guida: Amman e la città romana di Jerash al nord, il Mar Morto e i mosaici di Madaba più in basso, e la città scavata nella roccia di Petra, il deserto del Wadi Rum e il Mar Rosso ad Aqaba al sud. Queste guide trattano l'ingresso e il Jordan Pass, come autobus, taxi e auto a noleggio collegano le attrazioni, quanto costa un viaggio tutto compreso, i mesi migliori, il Ramadan e le festività, cosa mangiare, la sicurezza e itinerari di sette e dieci giorni.",
+ "regions": [
+  {
+   "slug": "amman-and-north",
+   "name": "Amman e il nord",
+   "intro": "La capitale, la sua cittadella e il teatro romano, e la città romana di Jerash a un'ora verso nord."
+  },
+  {
+   "slug": "dead-sea-and-kings-highway",
+   "name": "Il Mar Morto e la Strada dei Re",
+   "intro": "La riva più bassa della terra, la città dei mosaici di Madaba e il Monte Nebo sopra la valle del Giordano."
+  },
+  {
+   "slug": "petra-and-the-south",
+   "name": "Petra, il Wadi Rum e Aqaba",
+   "intro": "La città nabatea di Petra, il deserto rosso del Wadi Rum e il porto di Aqaba sul Mar Rosso."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinazioni",
+   "title": "Dove andare in Giordania",
+   "description": "Scegliete i luoghi, le notti che ciascuno richiede e le strade e gli autobus che li collegano."
+  },
+  {
+   "slug": "planning",
+   "name": "Organizzare il viaggio",
+   "title": "Fate prima le scelte importanti",
+   "description": "Ingresso e Jordan Pass, stagioni, trasporti, costi, Ramadan e festività, cucina e sicurezza."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerari",
+   "title": "Itinerari con il tempo per fermarsi",
+   "description": "Programmi di sette e dieci giorni con le loro notti e le giornate di trasferimento."
+  }
+ ]
+}
