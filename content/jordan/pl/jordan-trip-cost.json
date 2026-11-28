@@ -8,7 +8,7 @@
  "description": "Tydzień samochodem z Ammanu do Petry, Wadi Rum i nad Morze Martwe, z pięcioma nocami w hotelach: około JOD 440 na osobę tanio, JOD 630 średnio lub JOD 1070 komfortowo.",
  "searchIntent": "Ile kosztuje tydzień w Jordanii: pełny budżet na Amman, Petrę, Wadi Rum i Morze Martwe na poziomie oszczędnym, średnim i komfortowym, z hotelami, jedzeniem, wynajmem samochodu, Jordan Passem, wycieczką po Wadi Rum, kartą SIM i lotem z Londynu.",
  "intro": "Pierwszy tydzień w Jordanii zwykle przebiega jedną pętlą: dwie noce w Ammanie z Dżeraszem, Drogą Królewską do Petry na dwie noce, noc w obozie w Wadi Rum i ostatnia noc nad Morzem Martwym, wszystko wynajętym samochodem z lotniska Queen Alia. Ten przewodnik wycenia tę pętlę, naszą [siedmiodniową trasę](jordan/jordan-7-days), na trzech poziomach. Uwzględnione są wszystkie posiłki, samochód i paliwo, Jordan Pass, wycieczka po Wadi Rum z noclegiem w obozie i karty SIM, a lot z Londynu dodajemy na końcu. Pięć nocy w hotelach jest wliczonych w sumy, według cen konkretnych hoteli ze stron serwisów rezerwacyjnych lub ich własnych stron. Jordan Pass i noc w Wadi Rum kosztują tyle samo na każdym poziomie.",
- "answer": "Siedem dni w Jordanii kosztuje około **JOD 440 na osobę przy oszczędnym budżecie**, **JOD 630 na średnim poziomie** lub **JOD 1070 komfortowo**, dla dwóch osób dzielących pokój, bez lotu. Obejmuje to pięć nocy w hotelach, wszystkie posiłki, wynajęty samochód i paliwo, Jordan Pass, górę Nebo, wycieczkę jeepem po Wadi Rum z noclegiem w obozie, dwie karty SIM i 10% rezerwy. Bez noclegów to około JOD 360, 440 lub 720 na osobę. Karta Jordan Wanderer kosztuje JOD 70; obejmuje dzień w Petrze i zwalnia z opłaty wizowej w wysokości JOD 40, jeśli kupisz ją przed przyjazdem i zostaniesz co najmniej dwie pełne noce (trzy dni). Wycieczka po Wadi Rum z obozem i posiłkami kosztuje JOD 70 za osobę przy dwóch osobach. Najpierw zarezerwuj pokoje w Petrze i nad Morzem Martwym, samochód i noc w Wadi Rum. Lot powrotny z Londynu dodaje około GBP 350–650 na osobę, czyli typowy przedział KAYAK.",
+ "answer": "Siedem dni w Jordanii kosztuje około **JOD 440 na osobę przy oszczędnym budżecie**, **JOD 630 na średnim poziomie** lub **JOD 1070 komfortowo**, dla dwóch osób dzielących pokój, bez lotu. Obejmuje to pięć nocy w hotelach, wszystkie posiłki, wynajęty samochód i paliwo, Jordan Pass, górę Nebo, wycieczkę jeepem po Wadi Rum z noclegiem w obozie, dwie karty SIM i 10% rezerwy. Bez noclegów to około JOD 360, 440 lub 720 na osobę. Karta Jordan Wanderer kosztuje JOD 70; obejmuje dzień w Petrze i zwalnia z opłaty wizowej w wysokości JOD 40, jeśli kupisz ją przed przyjazdem i zostaniesz co najmniej dwie pełne noce (trzy dni). Wycieczka po Wadi Rum z obozem i posiłkami kosztuje JOD 70 za osobę przy dwóch osobach. Najpierw zarezerwuj pokoje w Petrze i nad Morzem Martwym, samochód i noc w Wadi Rum. Lot z Londynu w obie strony dodaje około GBP 350–650 na osobę, czyli typowy przedział KAYAK.",
  "duration": "7 dni, 6 nocy: 2 w Ammanie, 2 w Wadi Musie przy Petrze, 1 w Wadi Rum i 1 nad Morzem Martwym.",
  "base": "Amman, Wadi Musa (Petra), Wadi Rum i Morze Martwe, z Dżeraszem, Madabą, górą Nebo i Karakiem jako przystankami po drodze.",
  "season": "Ceny dla zwykłych tygodni poza feriami szkolnymi i świętami państwowymi.",
@@ -108,7 +108,7 @@
  "faqs": [
   {
    "q": "Ile kosztuje tydzień w Jordanii?",
-   "a": "Dla dwóch osób dzielących pokój około JOD 440 na osobę przy oszczędnym budżecie (GBP 470), JOD 630 na średnim poziomie (GBP 680) lub JOD 1070 komfortowo (GBP 1150), z pięcioma nocami w hotelach, wszystkimi posiłkami, wynajętym samochodem, Jordan Passem i wycieczką po Wadi Rum z noclegiem w obozie. Lot powrotny z Londynu dodaje około GBP 350–650 na osobę."
+   "a": "Dla dwóch osób dzielących pokój około JOD 440 na osobę przy oszczędnym budżecie (GBP 470), JOD 630 na średnim poziomie (GBP 680) lub JOD 1070 komfortowo (GBP 1150), z pięcioma nocami w hotelach, wszystkimi posiłkami, wynajętym samochodem, Jordan Passem i wycieczką po Wadi Rum z noclegiem w obozie. Lot z Londynu w obie strony dodaje około GBP 350–650 na osobę."
   },
   {
    "q": "Czy noclegi w hotelach są wliczone w sumy?",
@@ -200,7 +200,7 @@
   },
   {
    "label": "Jordan Pass: ceny",
-   "supports": "Jordan Wanderer JOD 70 (1 dzień w Petrze), Explorer JOD 75 (2 kolejne dni), Expert JOD 80 (3 kolejne dni); wstęp do ponad 40 atrakcji; opłata za wizę turystyczną zniesiona, jeśli karta zostanie kupiona przed przyjazdem, a pobyt trwa co najmniej dwie noce (3 dni)."
+   "supports": "Jordan Wanderer JOD 70 (1 dzień w Petrze), Explorer JOD 75 (2 kolejne dni), Expert JOD 80 (3 kolejne dni); wstęp do ponad 40 atrakcji; zwolnienie z opłaty za wizę turystyczną, jeśli karta zostanie kupiona przed przyjazdem, a pobyt trwa co najmniej dwie noce (3 dni)."
   },
   {
    "label": "Jordan Pass: objęte atrakcje",
@@ -308,7 +308,7 @@
   },
   {
    "label": "Jordan Pass: FAQ",
-   "supports": "Opłata wizowa 40 JD zniesiona tylko wtedy, gdy zostajesz dwie kolejne noce i kupisz kartę przed przyjazdem."
+   "supports": "Zwolnienie z opłaty wizowej 40 JD tylko wtedy, gdy zostajesz dwie kolejne noce i kupisz kartę przed przyjazdem."
   },
   {
    "label": "France Diplomatie: Jordanie, sécurité",

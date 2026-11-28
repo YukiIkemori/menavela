@@ -65,7 +65,7 @@
     "**Wadi Rumin retki, leiri ja ateriat, JOD 140.** Sama retki ja leiri.",
     "**Ruoka, noin JOD 300.** Noin JOD 25 päivässä henkeä kohden falafelaamiaiseen, yksinkertaiseen lounaaseen ja ravintolaillalliseen, jossa on mezeä tai mansafia. Wadi Musassa Lorans Kitchen tarjoaa taboun-leivänpaiston jälkeen illallisen hintaan JOD 15 hengeltä.",
     "**Liikkuminen, noin JOD 180.** Keskikokoinen auto kuudeksi päiväksi hintaan USD 22 päivältä, mikä on korkein KAYAKin luokalle ilmoittama hinta (yhteensä JOD 94), ja noin 76 litraa polttoainetta (JOD 82). KAYAKin keskikokoiset autot maksoivat siellä USD 12–22 päivältä.",
-    "**Nähtävyydet, noin JOD 150.** Sama passi ja Nebovuori.",
+    "**Nähtävyydet, noin JOD 150.** Sama Jordan Pass ja Nebovuori.",
     "**SIM-kortit, noin JOD 40.**",
     "**Puskuri, noin JOD 80.**"
    ]
@@ -80,7 +80,7 @@
     "**Wadi Rumin retki, leiri ja ateriat, JOD 140.** Sama retki ja leiri: tälläkin tasolla pysytään Wadi Rum Nomadsissa, koska sen hintaan sisältyvät jeeppipäivä, kyyti leiriin ja kaikki kolme ateriaa.",
     "**Ruoka, noin JOD 540.** Noin JOD 45 päivässä henkeä kohden, mikä on arviomme hotelliaamiaisista sekä ravintolalounaista ja -illallisista. Vertailun vuoksi Beit Sittin iltapäivän kokkikurssi Ammanissa neljän ruokalajin aterioineen maksaa JOD 50 hengeltä kahden hengen varauksessa.",
     "**Liikkuminen, noin JOD 270.** Katumaasturi kuudeksi päiväksi hintaan USD 41 päivältä, mikä on KAYAKin keskihinta tavalliselle katumaasturille, lentoaseman suosituimmalle luokalle (yhteensä JOD 174), ja noin 90 litraa polttoainetta (JOD 97).",
-    "**Nähtävyydet, noin JOD 310.** Passi ja Nebovuori kuten edellä, lisensoidun oppaan lippu Petran pääreitille ja Luostarille (JOD 100 oppaasta, jaettuna teidän kahden kesken) ja Petra by Night (JOD 30 kummaltakin).",
+    "**Nähtävyydet, noin JOD 310.** Jordan Pass ja Nebovuori kuten edellä, lisensoidun oppaan lippu Petran pääreitille ja Luostarille (JOD 100 oppaasta, jaettuna teidän kahden kesken) ja Petra by Night (JOD 30 kummaltakin).",
     "**SIM-kortit, noin JOD 40.**",
     "**Puskuri, noin JOD 130.**"
    ]
@@ -124,7 +124,7 @@
   },
   {
    "q": "Paljonko Petra maksaa?",
-   "a": "Jordaniassa yöpyville kävijöille JOD 50 yhdestä päivästä, 55 kahdesta ja 60 kolmesta, ja JOD 90 päiväkäynnistä ilman yötä maassa. Jordan Pass sisältää sisäänpääsyn Petraan. Petra by Night maksaa lisäksi JOD 30, eikä se sisälly passiin."
+   "a": "Jordaniassa yöpyville kävijöille JOD 50 yhdestä päivästä, 55 kahdesta ja 60 kolmesta, ja JOD 90 päiväkäynnistä ilman yötä maassa. Jordan Pass sisältää sisäänpääsyn Petraan. Petra by Night maksaa lisäksi JOD 30, eikä se sisälly Jordan Passiin."
   },
   {
    "q": "Paljonko yö Wadi Rumissa maksaa?",
@@ -200,7 +200,7 @@
   },
   {
    "label": "Jordan Pass: hinnat",
-   "supports": "Jordan Wanderer JOD 70 (1 päivä Petrassa), Explorer JOD 75 (2 peräkkäistä päivää), Expert JOD 80 (3 peräkkäistä päivää); sisäänpääsy yli 40 nähtävyyteen; turistiviisumin maksu jää pois, jos passi ostetaan ennen saapumista ja oleskelet vähintään kaksi yötä (3 päivää)."
+   "supports": "Jordan Wanderer JOD 70 (1 päivä Petrassa), Explorer JOD 75 (2 peräkkäistä päivää), Expert JOD 80 (3 peräkkäistä päivää); sisäänpääsy yli 40 nähtävyyteen; turistiviisumin maksu jää pois, jos Jordan Pass ostetaan ennen saapumista ja oleskelet vähintään kaksi yötä (3 päivää)."
   },
   {
    "label": "Jordan Pass: sisältyvät nähtävyydet",
@@ -308,7 +308,7 @@
   },
   {
    "label": "Jordan Pass: usein kysytyt kysymykset",
-   "supports": "40 JD:n viisumimaksu jää pois vain, jos oleskelet kaksi peräkkäistä yötä ja ostat passin ennen saapumista."
+   "supports": "40 JD:n viisumimaksu jää pois vain, jos oleskelet kaksi peräkkäistä yötä ja ostat Jordan Passin ennen saapumista."
   },
   {
    "label": "France Diplomatie: Jordanie, sécurité",
