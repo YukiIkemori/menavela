@@ -270,3 +270,58 @@
   the low season"; "these are a booking site's figures, not a coach company's"; "which is our own estimate";
   "ask your airline what the connection itself requires".
 - Scratch (not committed): `.work/verify/`, `.work/precheck/turkey/pages/`.
+
+## Cross-country and theme guides (translation prechecked) (2026-11-28)
+
+### de nl sv da no fi pl
+
+- Slugs turkey-14-days, istanbul-stopover, day-trips-from-istanbul. Checkers did not translate them. Statuses stay `translated`.
+- English fix: turkey-14-days sections[9].paragraphs[0] "ask at Kaş bus station on day 11 for the morning buses on day 13"
+  (modifiedAt unchanged, same day; overlays stay current; string updated in all languages).
+- Mechanical: translation_check 0 errors in 14 languages; qa short none; translation_numbers 0 conversions.
+- Fidelity read in two passes: a first checker read all new strings of turkey-14-days and istanbul-stopover and the first
+  half of day-trips-from-istanbul; two further checkers read the rest of day-trips and the `sources` strings (see below).
+- First pass fixes: de 4, nl 6, sv 4, da 6, no 4, fi 6, pl 7 (37 strings; 4 booking-critical: Ephesus minibus TRY 100 is each way, de nl sv da).
+- Patterns: each-way fare lost in a new string although the reviewed ten-day string had it; "sea bus" literal in de nl sv da
+  (kept, glossed as fast ferry at first use); "Khans Area" as the ruler's title in fi (and ambiguous in pl) -> han;
+  bare "utenriksdepartementet" for the Turkish ministry in no; duplicate stopover/layover keywords in no fi pl;
+  "left luggage" dropped from descriptions in da no pl (restored).
+- Kept: e-Visa forms as in entry-turkey; no "Red Island / Dockyard Island" as in the reviewed fethiye overlay;
+  nl/da "airside/landside" with a gloss.
+- Route-map stop labels render in English until overlays are published (English fallback).
+
+### fr it es pt ro cs hu
+
+- Mechanical: translation_check.py 0 errors, no stale warnings; translation_qa.py short: none;
+  translation_numbers.py: 0 to change; lang hits (it 1, ro 4) are false positives; hu register hits (39)
+  are regex false positives, all forms are Ön.
+- Full read of every new string (turkey-14-days 95, istanbul-stopover 106, day-trips-from-istanbul 104);
+  strings reused verbatim from reviewed guides were glanced at only.
+- Fixed 44 strings in 17 overlay files (approx. fr 2, it 5, es 4, pt 13, ro 7, cs 11, hu 4).
+- Error patterns: relative day reference ("next morning") where English names day 13 for the Kaş buses
+  (pt ro cs hu, booking-critical, fixed in all seven); hu intro meaning reversed; calqued airport jargon in
+  pt ("lado ar / lado terra" -> "zona de trânsito / zona pública"); "Khan" kept for han in it es pt cs
+  (-> caravanserai word); cs strings retranslated instead of reusing the reviewed wording (6 restored);
+  French source title translated in pt ro hu (restored); pt and ro stopover descriptions had dropped
+  "left luggage"; cs duplicate keywords.
+- Sample: 25 of 132 long strings per language, seeds fr 41128621, it 41128622, es 41128623, pt 41128624,
+  ro 41128625, cs 41128626, hu 41128627. 0 errors found. fr and it read fully side by side; es 10 rows side by side;
+  for the rest of es and for pt ro cs hu only the reused rows were re-read, the new-string rows having been covered
+  in the full read.
+- Kept on purpose: "sea bus" as fr "bus de mer", it "autobus del mare", es "autobús marítimo", pt "barco
+  rápido", ro "feribot rapid", cs "rychlá loď", hu "gyorshajó"; fr "quartier des khans", ro "Zona
+  Hanurilor", hu "Hánok negyede"; hu names Szinán, I. Bajazid, II. Szelim, Justinianus.
+- Open for the reviewer: it/es "sea bus" wording; currency position differs by language as in the reviewed
+  overlays; it/pt one word for "sightseeing tour" and "panoramic tour"; hu "Isztambuli átszállás" for
+  "stopover"; hu "megállók száma" for metro stations.
+- English notes (not edited): "Orhan Ghazi" / "Orhan Gazi Park" spelled two ways in
+  day-trips-from-istanbul; "Khans Area" and "sea bus" unglossed; "one bus goes there" is ambiguous.
+
+### Second pass, no fi pl
+
+Read the part of `day-trips-from-istanbul` the first checker had not (name, title, searchIntent, keywords, sections[3] to end, FAQs, offers, photos) and the 98 new `sources` strings of the three guides; 159 source strings reused verbatim from reviewed overlays were not re-read. 9 strings fixed (no 5, fi 0, pl 4), 0 booking-critical. Patterns: name spelling drift (no Mehmet/Mehmed), term drift between a source note and the body (no gallerinivået/gallerietasjen), masculine past forms addressed to the reader in pl (2, made neutral as in the reviewed overlays), an over-literal table cell in pl. Residual sample restricted to the three slugs, first 20 rows each: no seed 71128105 0/20, fi seed 71128106 0/20, pl seed 71128107 0/20, 0 booking-critical.
+English notes (not edited): "Orhan Ghazi" / "Orhan Gazi Park"; "built between 1396 and 1400 by Orhan Gazi Park" can be misread; "outside holidays" in the cost model is ambiguous; "sorts the Princes' Islands and the Bosphorus shore" is an unclear verb.
+
+### Second pass, de nl sv da
+
+Remaining scope of the three new guides (day-trips-from-istanbul from name to keywords and sections[3] to the end, FAQs, offer, airport, photos; new sources strings of the three guides): 123 new rows per language read against the English by an independent checker; 7 strings fixed (de 0, nl 1, sv 4, da 1 string with 2 edits), none booking-critical. Patterns: sv Mehmet/Mehmed spelling, sv passive 'avråds' with a place as subject, da superlative for a comparative, nl 'per enkele reis' for a flight each way. Residual sample restricted to the three slugs, 20 rows each, seeds 71128101 (de), 71128102 (nl), 71128103 (sv), 71128104 (da): 0 errors, 0 booking-critical in all four.
