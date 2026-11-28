@@ -1,0 +1,135 @@
+{
+ "stops": [
+  {
+   "id": "istanbul",
+   "at": [
+    28.977,
+    41.014
+   ],
+   "guide": "istanbul",
+   "name": "Istanbul",
+   "label": "n",
+   "nights": 3
+  },
+  {
+   "id": "goreme",
+   "at": [
+    34.83,
+    38.642
+   ],
+   "guide": "cappadocia",
+   "name": "Göreme",
+   "label": "s",
+   "nights": 2
+  },
+  {
+   "id": "selcuk",
+   "at": [
+    27.369,
+    37.948
+   ],
+   "guide": "ephesus-and-selcuk",
+   "name": "Selçuk",
+   "label": "s",
+   "nights": 1
+  }
+ ],
+ "via": [
+  {
+   "id": "saw",
+   "at": [
+    29.312,
+    40.894
+   ],
+   "name": "Sabiha Gökçen",
+   "label": "se",
+   "indexGuide": false
+  },
+  {
+   "id": "asr",
+   "at": [
+    35.495,
+    38.773
+   ],
+   "name": "Kayseri airport",
+   "label": "n"
+  },
+  {
+   "id": "adb",
+   "at": [
+    27.159,
+    38.29
+   ],
+   "name": "Izmir airport",
+   "label": "w"
+  },
+  {
+   "id": "ephesus",
+   "at": [
+    27.341,
+    37.939
+   ],
+   "guide": "ephesus-and-selcuk",
+   "name": "Ephesus",
+   "label": "w",
+   "indexGuide": false
+  }
+ ],
+ "legs": [
+  {
+   "mode": "road",
+   "path": [
+    "istanbul",
+    "saw"
+   ]
+  },
+  {
+   "mode": "flight",
+   "path": [
+    "saw",
+    "asr"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "asr",
+    "goreme"
+   ]
+  },
+  {
+   "mode": "flight",
+   "path": [
+    "asr",
+    "adb"
+   ],
+   "bend": -1
+  },
+  {
+   "mode": "train",
+   "path": [
+    "adb",
+    [
+     27.3615,
+     38.147
+    ],
+    "selcuk"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "selcuk",
+    "ephesus"
+   ],
+   "daytrip": true
+  }
+ ],
+ "bbox": [
+  26.3,
+  37.4,
+  36.3,
+  41.6
+ ],
+ "legend": "se"
+}
