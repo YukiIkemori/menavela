@@ -5,7 +5,7 @@
  "name": "Pénz és fizetés Ománban",
  "province": "Omán",
  "title": "Készpénz vagy kártya Ománban? Rial, baisa, ATM-ek és áfa",
- "description": "Fizetés Ománban: mennyit ér a rial, hol működnek a kártyák és ATM-ek, pénzváltás a reptéren, áfa és üzemanyag, indulás előtt rendezendő bírságok, régi bankjegyek.",
+ "description": "Fizetés Ománban: mennyit ér a rial, hol működnek a kártyák és ATM-ek, pénzváltás a reptéren, áfa, üzemanyag, bírságok és az otthon hagyandó régi bankjegyek.",
  "searchIntent": "lehet kártyával fizetni Ománban, ománi rial amerikai dollár árfolyam, OMR baisa, ATM muscati repülőtér, pénzváltás muscati repülőtér, készpénz vagy kártya Ománban, bankkártya Omán, áfa Omán 5% szállodák, turista áfa-visszatérítés Omán, benzinár Omán, bevont régi ománi bankjegyek, borravaló Ománban, ki nem fizetett közlekedési bírságok Omán elhagyása előtt, mennyi készpénzt vigyek Ománba",
  "intro": "Ománban könnyű fizetni: a hitelkártyákat széles körben elfogadják, a repülőtéri és városi ATM-ek pedig rialt adnak. Néhány dolog azonban meglepi a látogatókat. Az árakat három tizedesjegyre írják ki, a régebbi bankjegyek már nem törvényes fizetőeszközök, a német girocard bankkártyákat nem fogadják el, a ki nem fizetett közlekedési bírságok pedig megakadályozhatják az ország elhagyását. Ez az útmutató a pénznemről, a kártyákról és a bankautomatákról, a pénzváltás helyeiről, néhány hétköznapi dolog áráról, az áfáról és arról szól, mit kell rendeznie, mielőtt hazarepül.",
  "answer": "Vigyen magával egy Visa vagy Mastercard hitelkártyát és tartaléknak egy második kártyát. Rialt a Muscati nemzetközi repülőtér érkezési csarnokában lévő ATM-ből vegyen fel: a Bank Muscat, a Bank Dhofar, az NBO és a Bank Suhar automatái ott vannak, a pénzváltó pultok pedig éjjel-nappal nyitva tartanak. Az ománi rial (OMR) 1000 baisára oszlik, és körülbelül USD 2,60-et ér, így az OMR 0,229 229 baisát jelent. Két ár a tájékozódáshoz: az M91-es benzin literenként OMR 0,229, ezt az árat a kormány 2021 októbere óta tartja, a muscati Nemzeti Múzeum pedig a külföldi látogatóktól OMR 5-öt kér, amely Visa vagy Mastercard kártyával is fizethető. Falusi boltokhoz, szúkokhoz és kis kávézókhoz tartson magánál némi készpénzt. Az áfa 5%, és a szállodai tartózkodásra is vonatkozik. A bérautóra kiszabott közlekedési bírságokat az ország elhagyása előtt fizesse ki.",
@@ -25,15 +25,15 @@
   {
    "title": "A rial, a baisa és az árak olvasása",
    "paragraphs": [
-    "Omán pénzneme az ománi rial (OMR, RO-nak is írják), egy rial pedig 1000 baisára oszlik. Az árak ezért három tizedesjegyet tartalmaznak: az OMR 1,100 egy rial és 100 baisa, az OMR 0,229 pedig 229 baisa. Egy rial körülbelül USD 2,60-et ér, ami a valószínűleg valaha a zsebében tartott egyik legerősebb pénznemmé teszi, így egy kicsinek tűnő ár gyorsan összeadódik.",
-    "Az Ománi Központi Bank a 2020 előtt (a hatodik kibocsátás előtt) kibocsátott bankjegyek egy listáját kivonta a törvényes fizetőeszközök közül. A bankoknál való becserélésük utolsó napja 2024. december 31. volt. A lista tartalmazza az 1995-ös 100 és 200 baisás, fél rialos és egyrialos bankjegyeket, a 2000-es 5, 10, 20 és 50 rialos bankjegyeket, a 2011-es és 2012-es 5, 10 és 50 rialos bankjegyeket, a 2019-es 50 rialos bankjegyet, valamint a 2005-ös, 2010-es és 2015-ös emlékbankjegyeket. Ha egy korábbi utazásról maradt rialja, becsomagolás előtt nézze meg minden bankjegyen az évszámot, és visszajáróként ne fogadjon el régi bankjegyet."
+    "Omán pénzneme az ománi rial (OMR, RO-nak is írják), egy rial pedig 1000 baisára oszlik. Az árak ezért három tizedesjegyet tartalmaznak: az OMR 1,100 egy rial és 100 baisa, az OMR 0,229 pedig 229 baisa. Egy rial körülbelül USD 2,60-et ér, így valószínűleg ez lesz az egyik legerősebb pénznem, amelyet valaha a zsebében hord, ezért egy kicsinek tűnő ár is gyorsan összeadódik.",
+    "Az Ománi Központi Bank egy listán felsorolt, 2020 előtt (a hatodik kibocsátás előtt) kibocsátott bankjegyeket kivont a törvényes fizetőeszközök közül. A bankoknál való becserélésük utolsó napja 2024. december 31. volt. A lista tartalmazza az 1995-ös 100 és 200 baisás, fél rialos és egyrialos bankjegyeket, a 2000-es 5, 10, 20 és 50 rialos bankjegyeket, a 2011-es és 2012-es 5, 10 és 50 rialos bankjegyeket, a 2019-es 50 rialos bankjegyet, valamint a 2005-ös, 2010-es és 2015-ös emlékbankjegyeket. Ha egy korábbi utazásról maradt rialja, becsomagolás előtt nézze meg minden bankjegyen az évszámot, és visszajáróként ne fogadjon el régi bankjegyet."
    ]
   },
   {
    "title": "Kártyák: mi működik és mi nem",
    "paragraphs": [
     "A hitelkártyákat széles körben elfogadják, és sok helyen fizethet kártyával vagy vehet fel készpénzt ATM-ből; általában a PIN-kódját is kérik. A hitelkártya a biztonságosabb választás. A Német Szövetségi Külügyminisztérium figyelmeztet, hogy a német girocard bankkártyákat nem fogadják el. Vigyen magával egy Visa vagy Mastercard hitelkártyát, és egy második kártyát arra az esetre, ha az egyiket letiltanák.",
-    "A látnivalóknál is elfogadják a kártyát. A muscati Nemzeti Múzeum a külföldi látogatóktól OMR 5-öt, a helyi lakosoktól OMR 2-t, az ománi és GCC-állampolgároktól OMR 1-et kér, és elfogadja a Visa és a Mastercard kártyát. Tartson készpénzt a szúkok standjaihoz, a falusi boltokhoz, a kis kávézókhoz és mindenhez a hegyekben vagy a sivatagban, ahol kevésbé valószínű, hogy van kártyaterminál.",
+    "A látnivalóknál is elfogadják a kártyát. A muscati Nemzeti Múzeum a külföldi látogatóktól OMR 5-öt, az Ománban élő külföldiektől OMR 2-t, az ománi és GCC-állampolgároktól OMR 1-et kér, és elfogadja a Visa és a Mastercard kártyát. Tartson készpénzt a szúkok standjaihoz, a falusi boltokhoz, a kis kávézókhoz és mindenhez a hegyekben vagy a sivatagban, ahol kevésbé valószínű, hogy van kártyaterminál.",
     "Ha egy kártyaterminál vagy ATM felajánlja, hogy a saját pénznemében terheli meg, utasítsa el, és rialban fizessen. Így az átváltást a saját kártyakibocsátója végzi."
    ]
   },
@@ -49,7 +49,7 @@
    "title": "Üzemanyag, étkezés és más hétköznapi árak",
    "paragraphs": [
     "A legtöbb látogató autót vezet, így az üzemanyag mindennapos kiadás. Az M91-es benzin literenként OMR 0,229, az M95 OMR 0,239, az Ultimax 98 ára OMR 0,399, a dízel pedig OMR 0,258; a kormány az M91, az M95 és a dízel árát 2021 októbere óta tartja. 2026 októbere óta a határátkelőktől 50 km-en belüli benzinkutak ideiglenes intézkedésként tankolásonként 30 literre korlátozzák a mennyiséget. A [közlekedési útmutató](oman/transport-oman) a bérautókról, a taxikról és a buszokról szól.",
-    "A szállodai éttermek közzéteszik az étlapjukat: a Grand Hyatt Muscat Mokha Cafe-jában a csirkés harees OMR 8-ba, egy shuwa báránycsülök OMR 15-be kerül. A kávézók, a mishkak-standok és a kis ománi éttermek sokkal olcsóbbak; ezekhez vigyen készpénzt. Az [utazási költségek útmutatónk](oman/oman-trip-cost) középkategóriában fejenként napi körülbelül OMR 12-vel számol az étkezésre. Az engedéllyel rendelkező OTaxi vagy Oman Taxi alkalmazáson keresztül foglalt repülőtéri taxi OMR 1,5 plusz kilométerenként 250 baisa, Ruwiig körülbelül OMR 9,5. Az Ooredoo Tourist 5 csomagja, 8 GB adat 10 napra, OMR 5 plusz 5% áfa. A Kábúsz szultán nagymecset OMR 8 belépődíjat kér. A muscati repülőtéri parkolás az első 30 percre OMR 0,600, egy és két óra között OMR 2,100, ami akkor számít, ha valaki eléje jön. A vízumdíjakat és az egyes állampolgárságokra vonatkozó szabályokat a [beutazási útmutató](oman/entry-oman) tartalmazza."
+    "A szállodai éttermek közzéteszik az étlapjukat: a Grand Hyatt Muscat Mokha Cafe-jában a csirkés harees OMR 8-ba, egy shuwa báránycsülök OMR 15-be kerül. A kávézók, a mishkak-standok és a kis ománi éttermek sokkal olcsóbbak; ezekhez vigyen készpénzt. Az [utazási költségek útmutatónk](oman/oman-trip-cost) középkategóriában fejenként napi körülbelül OMR 12-vel számol az étkezésre. Az engedéllyel rendelkező OTaxi vagy Oman Taxi alkalmazáson keresztül foglalt repülőtéri taxi OMR 1,5 plusz kilométerenként 250 baisa, Ruwiig körülbelül OMR 9,5. Az Ooredoo Tourist 5 csomagja, 8 GB adat 10 napra, OMR 5 plusz 5% áfa. A Sultan Qaboos-nagymecset OMR 8 belépődíjat kér. A muscati repülőtéri parkolás az első 30 percre OMR 0,600, egy és két óra között OMR 2,100, ami akkor számít, ha valaki eléje jön. A vízumdíjakat és az egyes állampolgárságokra vonatkozó szabályokat a [beutazási útmutató](oman/entry-oman) tartalmazza."
    ]
   },
   {
@@ -83,7 +83,7 @@
   },
   {
    "q": "Érvényesek még a régi ománi bankjegyeim?",
-   "a": "A 2020 előtt kibocsátott bankjegyek egy listáját kivonták a törvényes fizetőeszközök közül, és a bankoknál való becserélésük utolsó napja 2024. december 31. volt. Nézze meg az évszámot minden olyan rialon, amely egy korábbi utazásról maradt."
+   "a": "Egy listán felsorolt, 2020 előtt kibocsátott bankjegyeket kivontak a törvényes fizetőeszközök közül, és a bankoknál való becserélésük utolsó napja 2024. december 31. volt. Nézze meg az évszámot minden olyan rialon, amely egy korábbi utazásról maradt."
   },
   {
    "q": "Mennyi az áfa Ománban, és visszaigényelhetik-e a turisták?",
@@ -116,7 +116,7 @@
   },
   {
    "label": "Experience Oman (Örökségvédelmi és Turisztikai Minisztérium): Nemzeti Múzeum",
-   "supports": "Belépődíj ománi és GCC-állampolgároknak OMR 1, helyi lakosoknak OMR 2 és külföldieknek OMR 5; fizetés Visa és Mastercard kártyával"
+   "supports": "Belépődíj ománi és GCC-állampolgároknak OMR 1, Ománban élő külföldieknek OMR 2 és külföldieknek OMR 5; fizetés Visa és Mastercard kártyával"
   },
   {
    "label": "Muscati nemzetközi repülőtér: pénzváltás",
@@ -159,19 +159,19 @@
    "supports": "Az e-vízum díja legfeljebb 30 napos tartózkodásra 20 rial; a túltartózkodás bírsága napi 10 rial."
   },
   {
-   "label": "UK FCDO: Omán, biztonság",
+   "label": "Brit Külügyminisztérium (FCDO): Omán, biztonság",
    "supports": "A külföldi állampolgároknak távozás előtt minden tartozásukat és közlekedési bírságukat ki kell fizetniük, ezt a ROP alkalmazáson vagy az online közlekedési szabálysértési befizetésen keresztül ellenőrizhetik; a szállodai vagy autóbérlési számlák meg nem fizetése pénzügyi bűncselekmény, amely bírsággal, szabadságvesztéssel vagy az ország elhagyásának megtiltásával büntethető"
   },
   {
-   "label": "UK FCDO: Omán, beutazási feltételek",
+   "label": "Brit Külügyminisztérium (FCDO): Omán, beutazási feltételek",
    "supports": "A brit látogatók vízum nélkül legfeljebb 14 napig tartózkodhatnak; hosszabb tartózkodáshoz vízum kell."
   },
   {
-   "label": "UK FCDO: Omán, egészség",
+   "label": "Brit Külügyminisztérium (FCDO): Omán, egészség",
    "supports": "A biztosítással vagy az orvosi költségek kifizetéséhez szükséges anyagi eszközökkel nem rendelkező látogatókat a tartozás kifizetéséig visszatarthatják az ország elhagyásától"
   },
   {
-   "label": "Királyi Ománi Rendőrség, Vámfőigazgatóság: utasoknak szóló szolgáltatások",
+   "label": "Királyi Ománi Rendőrség, Vámügyi Főigazgatóság: utasoknak szóló szolgáltatások",
    "supports": "A 6000 rialt meghaladó értékű pénznemek, nemesfémek vagy drágakövek bejelentése érkezéskor és távozáskor"
   },
   {
@@ -183,7 +183,7 @@
    "supports": "Hagyományos ománi csirkés harees OMR 8,00; ománi shuwa, párolt báránycsülök OMR 15."
   },
   {
-   "label": "Experience Oman (Örökségvédelmi és Turisztikai Minisztérium): Kábúsz szultán nagymecset",
+   "label": "Experience Oman (Örökségvédelmi és Turisztikai Minisztérium): Sultan Qaboos-nagymecset",
    "supports": "8 ománi rial belépődíjat kell fizetni."
   },
   {
@@ -218,7 +218,7 @@
   },
   "money-oman-4": {
    "alt": "Különböző évekből származó ománi bankjegyek egy vitrinben",
-   "caption": "Különböző kibocsátású ománi bankjegyek kiállítva; a 2020 előtt kibocsátott bankjegyek egy listája már nem törvényes fizetőeszköz"
+   "caption": "Különböző kibocsátású ománi bankjegyek kiállítva; egy listán szereplő, 2020 előtt kibocsátott bankjegyek már nem törvényes fizetőeszközök"
   }
  },
  "review": {
