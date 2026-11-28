@@ -56,7 +56,7 @@
    "title": "Cum alegeți un riad, un ghid și o tabără în deșert",
    "paragraphs": [
     "Un riad, o casă tradițională construită în jurul unei curți interioare, i se potrivește bine unei femei singure: ușa este de obicei încuiată și supravegheată de personal, iar gazda cunoaște ulițele și vă poate da sfaturi la micul dejun. La rezervare, căutați o recepție sau o gazdă prezentă non-stop, o locație la câțiva pași de o poartă a medinei sau de o stație de taxi și o cameră cu încuietoare proprie și seif. Un riad care vă poate rezerva un ghid autorizat pentru prima dimineață vă scutește de bărbații care își oferă serviciile pe stradă: Regatul Unit precizează că un ghid de medină ar trebui să aibă un ecuson oficial și permisiunea autorității locale.",
-    "Pentru deșert și munți, Germania recomandă ca drumețiile montane și circuitele off-road în zonele deșertice din jurul Zagorei și Merzougăi să se facă doar în grup, cu ghizi locali înregistrați. Germania recomandă, de asemenea, să nu călătoriți singură și departe de drumuri. Un circuit în comun din Marrakech sau Fes ori o tabără rezervată printr-un operator de încredere respectă acest sfat; un circuit în comun de trei zile de la Fes la Marrakech este listat pe TourRadar de la USD 274 de persoană. Un cort privat într-o tabără comună vă oferă propriul spațiu fără să vă lase singură în dune. [Ghidul nostru despre Merzouga și Sahara](morocco/merzouga-and-the-sahara) compară taberele și modul de a ajunge acolo.",
+    "Pentru deșert și munți, Germania recomandă ca drumețiile montane și circuitele off-road în zonele deșertice din jurul Zagorei și Merzougăi să se facă doar în grup, cu ghizi locali înregistrați. Germania recomandă, de asemenea, să nu călătoriți singură și departe de drumuri. Un circuit în comun din Marrakech sau Fes ori o tabără rezervată printr-un operator de încredere respectă acest sfat; un circuit în comun de trei zile de la Fes la Marrakech este listat pe TourRadar de la USD 274 de persoană. Un cort privat într-o tabără comună vă oferă propriul spațiu fără să vă lase singură în dune. Merzouga și taberele sale din deșert se află în fâșia de 20 km de-a lungul frontierei cu Algeria în care Canada recomandă evitarea oricărei călătorii; alte guverne își trasează propriile limite, așa că verificați recomandările propriului guvern și asigurarea de călătorie înainte de a rezerva. [Ghidul nostru despre Merzouga și Sahara](morocco/merzouga-and-the-sahara) compară taberele și modul de a ajunge acolo.",
     "Fiți precaută cu oricine vă propune repede o idilă, în persoană sau printr-o aplicație. Cunoștințele făcute prin aplicații de întâlniri implică în Maroc riscuri juridice, de siguranță și pentru viața privată. Frauda prin căsătorie și tentativele de extorcare au afectat cetățeni britanici, așa că păstrați în siguranță biletul de întoarcere, pașaportul și lucrurile dumneavoastră."
    ]
   },
@@ -178,6 +178,10 @@
   {
    "label": "ONCF: ghidul pasagerului Al Atlas",
    "supports": "Site-ul de rezervări online al ONCF pentru orare, tarife și bilete de tren este www.oncf-voyages.ma (p. 9)"
+  },
+  {
+   "label": "Guvernul Canadei (travel.gc.ca): recomandări de călătorie pentru Maroc",
+   "supports": "Canada recomandă evitarea oricărei călătorii pe o rază de 20 km de frontiera algeriană."
   }
  ],
  "airport": {
@@ -203,9 +207,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude"
  }
 }

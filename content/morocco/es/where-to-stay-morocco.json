@@ -59,7 +59,7 @@
   {
    "title": "Merzouga: un hotel al pie del Erg Chebbi y una noche en un campamento",
    "paragraphs": [
-    "Merzouga es el pueblo situado al pie del Erg Chebbi, el gran campo de dunas del sureste. La gente viene por la caravana en camello hasta una noche en un vivac, un campamento en el desierto. Un circuito por el desierto desde Marrakech o Fez que incluya la noche en el campamento no necesita hotel aquí. Si viajas por tu cuenta, pasa una noche en un hotel de Merzouga o del pueblo vecino de Hassilabied, al pie de las dunas, y reserva la noche en el campamento a través del hotel o de un circuito. Nuestra [guía de Merzouga y el Sáhara](morocco/merzouga-and-the-sahara) compara los campamentos y las formas de llegar.",
+    "Merzouga es el pueblo situado al pie del Erg Chebbi, el gran campo de dunas del sureste. La gente viene por la caravana en camello hasta una noche en un vivac, un campamento en el desierto. Un circuito por el desierto desde Marrakech o Fez que incluya la noche en el campamento no necesita hotel aquí. Si viajas por tu cuenta, pasa una noche en un hotel de Merzouga o del pueblo vecino de Hassilabied, al pie de las dunas, y reserva la noche en el campamento a través del hotel o de un circuito. Nuestra [guía de Merzouga y el Sáhara](morocco/merzouga-and-the-sahara) compara los campamentos y las formas de llegar. Merzouga y sus campamentos en el desierto están dentro de la franja de 20 km a lo largo de la frontera argelina donde Canadá desaconseja todo viaje; otros gobiernos trazan sus propias líneas, así que consulta las recomendaciones de tu propio gobierno y tu seguro de viaje antes de reservar.",
     "La opción económica, el **Hotel Ksar Merzouga**, es un hotel con piscina cubierta cerca del lago de Dayet Srij, fuera del pueblo. La opción de gama media, **Auberge Les Roches**, es un hotel en el pueblo de Merzouga, cerca del lago de Dayet Srij, para una noche con el pueblo y las dunas a pie. La opción de alta gama, **Riad Madu**, es un hotel kasbah en Hassilabied regentado por la familia Madu, que también gestiona sus propios campamentos en el desierto. En los portales de reserva, las habitaciones para dos cuestan desde unos USD 62 la noche en el Hotel Ksar Merzouga, USD 104 en Auberge Les Roches y USD 151 en Riad Madu.",
     "De octubre a abril es la temporada del desierto. El verano es extremadamente caluroso y las noches de invierno son frías, algo que se nota sobre todo en una tienda."
    ]
@@ -290,6 +290,10 @@
   {
    "label": "Visit Rabat: Riad Dar Soufa",
    "supports": "Riad Dar Soufa, en el corazón de la medina de Rabat"
+  },
+  {
+   "label": "Gobierno de Canadá (travel.gc.ca): recomendaciones de viaje para Marruecos",
+   "supports": "Canadá desaconseja todo viaje a menos de 20 km de la frontera con Argelia."
   }
  ],
  "airport": {
@@ -319,9 +323,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude"
  }
 }

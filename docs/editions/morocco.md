@@ -420,3 +420,51 @@ Independent checkers who translated none of the strings; statuses stay `translat
 - pt cs hu ro (precheck, x-pc2-c 396aac84): precheck of northern-morocco-7-days, pt cs hu ro: every string read (194 paths/lang). Fixes: hu 1 (sources[0].supports apposition); 0 booking-critical. Advisory strengths (Canada 20 km "all travel", France Rif caution, Germany "alone") checked. Sample seed 1128240 (39 long strings): 0/39 each.
 - nl da no fi pl (precheck, x-pc2-b 2104fce5): precheck of northern-morocco-7-days, nl da no fi pl: full read plus complete long-string sample (seed 4817, 39/lang). 6 fixes (da 2, fi 2, pl 2), none booking-critical: calques, fi "slowly" in food[3], pl RBA sentence, pl ONMT label. Hard sentences correct.
 - de fr it es sv (precheck, x-pc2-a 93a9e1a3): precheck of northern-morocco-7-days, de fr it es sv: full read, samples 20 rows/lang (seeds 91128211–91128215). 2 fixes (sv grammar). it sources[3] keeps "12 a 18:" ("da 12 a 18:" breaks the currency check).
+
+## Merzouga decision: Merzouga stays, with a clear border warning (Yuki, 2026-11-28)
+
+Branch `x-merzouga` (from main 3d5fbd35). Merzouga and Erg Chebbi stay in the Morocco routes and guides; the
+English now says plainly that Merzouga village and the Erg Chebbi camps lie inside the 20 km band along the Algerian
+border where Canada advises against all travel (travel.gc.ca, last updated 26 May 2026), gives Germany's wording
+(Erg Chebbi tours with a local operator, preferably in a group; do not leave the main roads towards Algeria), says
+other governments differ and sends the reader to their own government's advice and their travel insurance. The
+distances (village about 17 km, high dunes about 12-15 km) are our own measurement on Natural Earth 1:10m, given
+as "in a straight line on a map"; the method is in the review notes of merzouga-and-the-sahara and
+health-and-safety-morocco. Changed: merzouga-and-the-sahara (answer, border paragraph sections[2].paragraphs[3], FAQ
+"Is it safe to go near the Algerian border?"), health-and-safety-morocco (intro, answer, sections[0].paragraphs[2],
+faqs[1].a: the "far from the usual route" contradiction removed), morocco-14-days (sections[6].paragraphs[3]: the
+"does not go to the Algerian border" contradiction removed), and one warning sentence in morocco-7-days,
+morocco-10-days, first-trip-morocco, best-time-morocco, where-to-stay-morocco, morocco-trip-cost and
+solo-female-travel-morocco. Passing mentions left as they were (transport, day-trips-from-marrakech, riad-stays, fes,
+ouarzazate, festivals, marrakech). Sources: the existing Canada and German entries reused (added to the guides that
+lacked them; best-time sources[15] supports now names the 20 km line). Claims ledger updated (old sentences
+`fixed`, new ones `ok` with the travel.gc.ca / auswaertiges-amt.de quotes); `claims.py check morocco`: 0 problems.
+Overlays refreshed in all 14 languages by stable IDs (translation_batch, written directly, wording matched to each
+language's health-and-safety overlay); statuses left as they were, so the changed strings in `reviewed` overlays
+have not had a translation review yet: the next translation review should read them (the IDs are the English paths
+above, plus the new sources[].label/supports).
+
+**Precheck of the Merzouga change (independent checker, branch `x-merzouga`, on edc4d58a).** English: travel.gc.ca
+Morocco (last updated 26 May 2026: "Avoid all travel to the area within 20 km of the border with Algeria") and the
+Auswärtiges Amt Morocco page (read 2026-11-29: "Von Reisen in die unmittelbare Grenzregion mit Algerien wird dringend
+abgeraten", Erg Chebbi tours "mit einem ortskundigen Reiseveranstalter und vorzugsweise als Gruppe", "Von einem
+Verlassen der Hauptstraßen in Richtung Algerien wird jedoch dringend abgeraten") opened; every changed sentence and
+sources[].supports matches them, neither stronger nor weaker. The figures re-checked roughly on the
+simplified `site/geo/land.json` outline (Natural Earth 1:10m): about 17.6 km from the village and 15-17 km at the
+dune points tried, all inside 20 km, so "inside the band" holds. No
+contradiction left (grep Merzouga, Erg Chebbi, Algeria, "far from", "advice map", "does not go"); no English change.
+`claims.py check morocco`: 0 problems. Translations: every changed string read against the English in all 14
+languages. Fixes: sv, nl, no, pl "other governments differ" had become "draw their borders differently" (sv "drar
+sina gränser annorlunda", nl "trekken hun grenzen anders", no "trekker sine egne grenser", pl "wyznaczają własne
+granice"), ambiguous next to the Algerian border: now "give other advice" (19 strings each, plus first-trip
+sections[10].paragraphs[0] "each government's lines"); hu "máshol húzzák meg a határt" ("draw the border elsewhere")
+-> "mást tanácsolnak" (22 strings), hu health-and-safety faqs[1].a "Kanada algériai határ menti sávja" reworded,
+hu merzouga-and-the-sahara faqs[4].a and sections[2].paragraphs[3] subject "Németország" added; nl and fi the same
+two strings: the pronoun after "Volgens Duitsland" / "Saksan mukaan" replaced by "Duitsland" / "Saksa". Advisory
+strength matches each language's health-and-safety overlay. translation_numbers: 0 patches;
+translation_check morocco: 0 ERROR in all 14 languages. **Statuses:** every overlay changed by edc4d58a that was
+`reviewed` is back to `translated` (review block reduced to status, translatedAt, translator): best-time-morocco,
+first-trip-morocco, health-and-safety-morocco, merzouga-and-the-sahara, morocco-7-days, morocco-10-days,
+morocco-trip-cost, solo-female-travel-morocco and where-to-stay-morocco, in all 14 languages (126 overlays;
+morocco-14-days was already `translated`). The translation review must re-read these strings before they are marked
+reviewed again.

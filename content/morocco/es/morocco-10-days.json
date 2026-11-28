@@ -47,7 +47,7 @@
   {
    "title": "Días 6–8: a través del Medio Atlas hasta el Sáhara y de vuelta por el Alto Atlas",
    "paragraphs": [
-    "**Día 6 — de Fez a las dunas:** El circuito sale de Fez por la mañana y va hacia el sur por el Medio Atlas, pasando por Ifrane y su bosque de cedros. La carretera cruza el puerto de Talghemt y baja por los oasis del Tafilalet hasta Merzouga. Visit Morocco da 341,8 km y unas 5 h 21 por carretera entre Fez y la región que denomina Errachidia-Midelt-Merzouga, así que este es el día más largo del viaje. En el borde del Erg Chebbi cambias el vehículo por un camello y te adentras en las dunas para ver la puesta de sol. La noche 6 es en el campamento del desierto del circuito.",
+    "**Día 6 — de Fez a las dunas:** El circuito sale de Fez por la mañana y va hacia el sur por el Medio Atlas, pasando por Ifrane y su bosque de cedros. La carretera cruza el puerto de Talghemt y baja por los oasis del Tafilalet hasta Merzouga. Visit Morocco da 341,8 km y unas 5 h 21 por carretera entre Fez y la región que denomina Errachidia-Midelt-Merzouga, así que este es el día más largo del viaje. En el borde del Erg Chebbi cambias el vehículo por un camello y te adentras en las dunas para ver la puesta de sol. La noche 6 es en el campamento del desierto del circuito. Merzouga y sus campamentos en el desierto están dentro de la franja de 20 km a lo largo de la frontera argelina donde Canadá desaconseja todo viaje; otros gobiernos trazan sus propias líneas, así que consulta las recomendaciones de tu propio gobierno y tu seguro de viaje antes de reservar. Nuestra [guía de Merzouga y el Sáhara](morocco/merzouga-and-the-sahara) explica estas recomendaciones.",
     "**Día 7 — la garganta del Todra y la ruta de las kasbahs:** Sube a una duna para ver el amanecer, vuelve en camello y sigue hacia el oeste. La garganta del Todra corta el Alto Atlas por encima del palmeral de Tinghir, y un paseo corto por su interior es la parada de la mañana. Después, la carretera sigue la Ruta de las Kasbahs hacia el oeste, entre palmerales, jardines de rosas y pueblos fortificados. Visit Morocco presenta el Todra como una excursión de un día a unas 2 horas de Errachidia-Merzouga, así que, con el trayecto que sigue hacia el oeste, es un día entero en la carretera; cuando reserves, pregunta al operador por las paradas del día y el tiempo de conducción. La noche 7 es la segunda noche del circuito, en ruta, en la parada que fije el operador.",
     "**Día 8 — Ait Ben Haddou y el paso del Alto Atlas:** El último día va hacia el oeste pasando por Ouarzazate y cruza el puerto de Tizi n'Tichka hasta Marrakech, a 194 km y unas 3 h 45 por carretera desde Ouarzazate. Ait Ben Haddou, a unos 30 minutos de Ouarzazate, es un ksar: un pueblo fortificado de casas y graneros de adobe dentro de una muralla defensiva, y un ejemplo excepcional de la arquitectura tradicional del sur de Marruecos inscrito en la Lista del Patrimonio Mundial de la UNESCO. Si tu circuito para allí, sube por sus callejuelas hasta la terraza de lo alto para disfrutar de la vista. Haz esta carretera de montaña de día. El FCDO del Reino Unido advierte que la mala iluminación hace peligroso conducir de noche y que las carreteras de montaña son especialmente peligrosas con mal tiempo. Duerme en Marrakech.",
     "**Sin circuito:** alquila un coche en Fez y haz la misma ruta, o contrata a un conductor, y reserva tú mismo las habitaciones de las noches 6 y 7. Nuestra guía de Merzouga y el Sáhara trata los campamentos, los paseos en camello y los autobuses que llegan a Merzouga, y nuestra guía de Ouarzazate y Ait Ben Haddou trata una noche junto al ksar."
@@ -357,6 +357,10 @@
   {
    "label": "ONCF: guía del pasajero de Al Atlas",
    "supports": "La web de reservas en línea de ONCF para horarios, tarifas y billetes de tren es www.oncf-voyages.ma (p. 9)"
+  },
+  {
+   "label": "Gobierno de Canadá (travel.gc.ca): recomendaciones de viaje para Marruecos",
+   "supports": "Canadá desaconseja todo viaje a menos de 20 km de la frontera con Argelia."
   }
  ],
  "airport": {
@@ -390,9 +394,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude"
  }
 }

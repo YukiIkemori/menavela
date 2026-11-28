@@ -56,7 +56,7 @@
    "title": "Riadin, oppaan ja aavikkoleirin valinta",
    "paragraphs": [
     "Riad, sisäpihan ympärille rakennettu perinteinen talo, sopii hyvin yksin matkustavalle naiselle: ovi on yleensä lukittu ja siellä on henkilökuntaa, ja isäntä tuntee kujat ja voi neuvoa sinua aamiaisella. Kiinnitä varatessasi huomiota siihen, että vastaanotto tai isäntä on paikalla ympäri vuorokauden, että sijainti on lyhyen kävelymatkan päässä medinan portilta tai taksitolpalta ja että huoneessa on oma lukko ja tallelokero. Riad, joka voi varata ensimmäiseksi aamuksesi lisensoidun oppaan, säästää sinut kadulla palveluksiaan tarjoavilta miehiltä: Britannia neuvoo, että medinan oppaalla pitää olla virallinen opasmerkki ja paikallisviranomaisen lupa.",
-    "Aavikolla ja vuorilla Saksa suosittelee tekemään vuoristovaellukset sekä Zagoran ja Merzougan aavikkoalueiden maastoretket vain ryhmässä rekisteröityjen paikallisten oppaiden kanssa. Saksa neuvoo myös välttämään matkustamista yksin ja teiden ulkopuolella. Yhteinen retki Marrakechista tai Fèsistä tai luotettavan järjestäjän kautta varattu leiri noudattaa tätä ohjetta; yhteisen kolmen päivän retken Fèsistä Marrakechiin hinta alkaa TourRadarissa USD 274:stä per henkilö. Yksityinen teltta yhteisessä leirissä antaa sinulle oman tilan jättämättä sinua yksin dyyneille. [Merzouga- ja Sahara-oppaamme](morocco/merzouga-and-the-sahara) vertailee leirejä ja kertoo, miten niihin pääsee.",
+    "Aavikolla ja vuorilla Saksa suosittelee tekemään vuoristovaellukset sekä Zagoran ja Merzougan aavikkoalueiden maastoretket vain ryhmässä rekisteröityjen paikallisten oppaiden kanssa. Saksa neuvoo myös välttämään matkustamista yksin ja teiden ulkopuolella. Yhteinen retki Marrakechista tai Fèsistä tai luotettavan järjestäjän kautta varattu leiri noudattaa tätä ohjetta; yhteisen kolmen päivän retken Fèsistä Marrakechiin hinta alkaa TourRadarissa USD 274:stä per henkilö. Yksityinen teltta yhteisessä leirissä antaa sinulle oman tilan jättämättä sinua yksin dyyneille. Merzouga ja sen aavikkoleirit sijaitsevat Algerian rajan 20 km:n vyöhykkeellä, jolle Kanada kehottaa välttämään kaikkea matkustamista; muut hallitukset linjaavat asian eri tavoin, joten tarkista oman hallituksesi matkustustiedote ja matkavakuutuksesi ennen kuin varaat. [Merzouga- ja Sahara-oppaamme](morocco/merzouga-and-the-sahara) vertailee leirejä ja kertoo, miten niihin pääsee.",
     "Suhtaudu varauksella keneen tahansa, joka ehdottaa nopeasti romanssia, kasvotusten tai sovelluksen kautta. Ihmisten tapaamiseen deittisovellusten kautta liittyy Marokossa oikeudellisia, turvallisuus- ja yksityisyysriskejä. Avioliittohuijaukset ja kiristysyritykset ovat koskeneet Britannian kansalaisia, joten pidä paluulippusi, passisi ja tavarasi turvassa."
    ]
   },
@@ -178,6 +178,10 @@
   {
    "label": "ONCF: Al Atlas -matkustajaopas",
    "supports": "ONCF:n verkkovaraussivusto junien aikatauluille, hinnoille ja lipuille on www.oncf-voyages.ma (s. 9)"
+  },
+  {
+   "label": "Kanadan hallitus (travel.gc.ca): Marokon matkustustiedote",
+   "supports": "Kanada kehottaa välttämään kaikkea matkustamista 20 km:n säteelle Algerian rajasta."
   }
  ],
  "airport": {
@@ -203,9 +207,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude"
  }
 }

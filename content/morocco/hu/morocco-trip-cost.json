@@ -33,7 +33,7 @@
   {
    "title": "Az utazás, amelyre ez a költségkeret vonatkozik",
    "paragraphs": [
-    "Két felnőtt egy franciaágyas szobán osztozik 10 napon és 9 éjszakán át, [10 napos marokkói](morocco/morocco-10-days) útvonalunkat követve. Casablancába repülnek, és egyenesen Rabatba mennek egy éjszakára. A CTM buszával északra, Chefchaouenbe utaznak két éjszakára, majd délre, Fezbe két éjszakára. Fezből egy háromnapos sivatagi túra egy éjszakát egy merzougai táborban tölt, a második éjszakát pedig nyugat felé, útközben, azon a szálláshelyen, amelyet az utazásszervező kijelöl, így a túra éjszakái helyettesítik az útiterv sivatagi éjszakáit. A túra a 8. napon ér Marrákesbe, ahol két éjszakát töltenek, és a 10. napon Marrákesből repülnek haza.",
+    "Két felnőtt egy franciaágyas szobán osztozik 10 napon és 9 éjszakán át, [10 napos marokkói](morocco/morocco-10-days) útvonalunkat követve. Casablancába repülnek, és egyenesen Rabatba mennek egy éjszakára. A CTM buszával északra, Chefchaouenbe utaznak két éjszakára, majd délre, Fezbe két éjszakára. Fezből egy háromnapos sivatagi túra egy éjszakát egy merzougai táborban tölt, a második éjszakát pedig nyugat felé, útközben, azon a szálláshelyen, amelyet az utazásszervező kijelöl, így a túra éjszakái helyettesítik az útiterv sivatagi éjszakáit. A túra a 8. napon ér Marrákesbe, ahol két éjszakát töltenek, és a 10. napon Marrákesből repülnek haza. Merzouga és sivatagi táborai az algériai határ menti 20 km-es sávban fekszenek, ahol Kanada minden utazást ellenez; más kormányok mást tanácsolnak, ezért foglalás előtt nézze meg saját kormánya utazási tanácsait és utasbiztosítását. [Merzougáról és a Szaharáról szóló útmutatónk](morocco/merzouga-and-the-sahara) elmagyarázza ezeket a tanácsokat.",
     "A túra tartalmazza a saját táborát és a saját második éjszakáját, így csak hét éjszakát kell maguknak lefoglalniuk. Minden szobaár a szálloda saját meghirdetett ára, ahol közzétesz ilyet. Egyébként az a legalacsonyabb, díjakkal együtt számolt éjszakánkénti ár, amelyet a KAYAK foglalási oldal 2026. november 28-án az adott szállodára mutatott. Az árak az időponttal és az évszakkal változnak, ezért tekintse őket alsó határnak.",
     "Vízumdíjat nem számoltunk: sok állampolgárság, köztük a brit, az amerikai és az uniós útlevéllel rendelkezők, vízum nélkül léphet be, a szabályokat pedig [beutazási útmutatónk](morocco/entry-morocco) tartalmazza. Dirhamot érkezés után szerezzen be, mivel a dirham zárt valuta, és legfeljebb MAD 2000 értékű dirhambankjegyet hozhat be."
    ]
@@ -304,6 +304,10 @@
   {
    "label": "Orange Maroc: feltöltőkártyás SIM-kártya",
    "supports": "Csak az Orange SIM-kártya MAD 20, MAD 20 egyenleggel; fizikai SIM vagy eSIM"
+  },
+  {
+   "label": "Kanada kormánya (travel.gc.ca): utazási tanácsok – Marokkó",
+   "supports": "Kanada minden utazást ellenez az algériai határ 20 km-es körzetében."
   }
  ],
  "airport": {
@@ -333,9 +337,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude"
  }
 }

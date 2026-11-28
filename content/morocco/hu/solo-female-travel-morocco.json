@@ -56,7 +56,7 @@
    "title": "Riad, idegenvezető és sivatagi tábor választása",
    "paragraphs": [
     "A riad, az udvar köré épült hagyományos ház, jól illik egy egyedül utazó nőhöz: az ajtó általában zárva van, és mindig van ott személyzet, a házigazda pedig ismeri a sikátorokat, és reggelinél tanácsot adhat. Foglaláskor olyan helyet keressen, ahol a recepció vagy a házigazda éjjel-nappal elérhető, amely rövid sétára van egy medinakaputól vagy taxiállomástól, és ahol a szobának saját zárja és széfje van. Egy olyan riad, amely az első délelőttre engedéllyel rendelkező idegenvezetőt tud foglalni, megkíméli az utcán szolgálataikat kínáló férfiaktól: az Egyesült Királyság azt tanácsolja, hogy a medinai idegenvezetőnek legyen hivatalos igazolványa és a helyi hatóság engedélye.",
-    "A sivatagra és a hegyekre vonatkozóan Németország azt tanácsolja, hogy hegyi túrára, valamint a Zagora és Merzouga környéki sivatagi területeken terepjárós túrára csak csoportban, regisztrált helyi idegenvezetőkkel induljon. Németország azt is tanácsolja, hogy ne utazzon egyedül és az utaktól távol. Egy Marrákesből vagy Fezből induló csoportos túra, illetve egy megbízható szervezőn keresztül foglalt tábor megfelel ennek a tanácsnak; egy háromnapos csoportos túra Fezből Marrákesbe a TourRadaron fejenként USD 274-től szerepel. Egy saját sátor egy közös táboron belül saját teret ad Önnek, anélkül hogy egyedül maradna a dűnék között. [Merzougáról és a Szaharáról szóló kalauzunk](morocco/merzouga-and-the-sahara) összehasonlítja a táborokat és azt, hogyan juthat el oda.",
+    "A sivatagra és a hegyekre vonatkozóan Németország azt tanácsolja, hogy hegyi túrára, valamint a Zagora és Merzouga környéki sivatagi területeken terepjárós túrára csak csoportban, regisztrált helyi idegenvezetőkkel induljon. Németország azt is tanácsolja, hogy ne utazzon egyedül és az utaktól távol. Egy Marrákesből vagy Fezből induló csoportos túra, illetve egy megbízható szervezőn keresztül foglalt tábor megfelel ennek a tanácsnak; egy háromnapos csoportos túra Fezből Marrákesbe a TourRadaron fejenként USD 274-től szerepel. Egy saját sátor egy közös táboron belül saját teret ad Önnek, anélkül hogy egyedül maradna a dűnék között. Merzouga és sivatagi táborai az algériai határ menti 20 km-es sávban fekszenek, ahol Kanada minden utazást ellenez; más kormányok mást tanácsolnak, ezért foglalás előtt nézze meg saját kormánya utazási tanácsait és utasbiztosítását. [Merzougáról és a Szaharáról szóló kalauzunk](morocco/merzouga-and-the-sahara) összehasonlítja a táborokat és azt, hogyan juthat el oda.",
     "Legyen óvatos mindenkivel, aki gyorsan romantikus kapcsolatot ajánl, akár személyesen, akár egy alkalmazáson keresztül. A társkereső alkalmazásokon keresztüli ismerkedés Marokkóban jogi, biztonsági és adatvédelmi kockázatokkal jár. Házassági csalások és zsarolási kísérletek is érintettek már brit állampolgárokat, ezért tartsa biztonságban a visszautazási jegyét, az útlevelét és a holmiját."
    ]
   },
@@ -178,6 +178,10 @@
   {
    "label": "ONCF: Al Atlas utastájékoztató",
    "supports": "Az ONCF online foglalási oldala a vonatok menetrendjéhez, jegyáraihoz és jegyeihez a www.oncf-voyages.ma (9. o.)"
+  },
+  {
+   "label": "Kanada kormánya (travel.gc.ca): utazási tanácsok – Marokkó",
+   "supports": "Kanada minden utazást ellenez az algériai határ 20 km-es körzetében."
   }
  ],
  "airport": {
@@ -203,9 +207,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude"
  }
 }

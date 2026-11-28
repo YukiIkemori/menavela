@@ -59,7 +59,7 @@
   {
    "title": "Merzouga: et hotel ved foden af Erg Chebbi og en nat i lejr",
    "paragraphs": [
-    "Merzouga er landsbyen ved foden af Erg Chebbi, det store klitområde i sydøst. Folk kommer for kamelkaravanen til en nat i en bivuak, en ørkenlejr. En ørkentur fra Marrakech eller Fès, der omfatter natten i lejr, kræver intet hotel her. Rejser du på egen hånd, så tilbring én nat på et hotel i Merzouga eller i nabolandsbyen Hassilabied ved foden af klitterne, og book natten i lejr gennem hotellet eller en tur. Vores [guide til Merzouga og Sahara](morocco/merzouga-and-the-sahara) sammenligner lejrene og måderne at komme dertil på.",
+    "Merzouga er landsbyen ved foden af Erg Chebbi, det store klitområde i sydøst. Folk kommer for kamelkaravanen til en nat i en bivuak, en ørkenlejr. En ørkentur fra Marrakech eller Fès, der omfatter natten i lejr, kræver intet hotel her. Rejser du på egen hånd, så tilbring én nat på et hotel i Merzouga eller i nabolandsbyen Hassilabied ved foden af klitterne, og book natten i lejr gennem hotellet eller en tur. Vores [guide til Merzouga og Sahara](morocco/merzouga-and-the-sahara) sammenligner lejrene og måderne at komme dertil på. Merzouga og dens ørkenlejre ligger inden for bæltet på 20 km langs grænsen til Algeriet, hvor Canada fraråder alle rejser; andre regeringer trækker deres egne linjer, så tjek din egen regerings rejsevejledning og din rejseforsikring, før du bestiller.",
     "Budgetvalget, **Hotel Ksar Merzouga**, er et hotel med indendørs pool nær søen Dayet Srij uden for landsbyen. Valget i mellemklassen, **Auberge Les Roches**, er et hotel i landsbyen Merzouga nær søen Dayet Srij til en nat, hvor både landsbyen og klitterne ligger i gåafstand. Valget i den øvre klasse, **Riad Madu**, er et kasbahhotel i Hassilabied, som drives af familien Madu, der også driver deres egne ørkenlejre. Værelser til to koster fra omkring USD 62 pr. nat på Hotel Ksar Merzouga, USD 104 på Auberge Les Roches og USD 151 på Riad Madu på bookingsider.",
     "Oktober til april er sæsonen for ørkenen. Sommeren er ekstremt varm, og vinternætterne er kolde, hvilket betyder mest, når du sover i telt."
    ]
@@ -290,6 +290,10 @@
   {
    "label": "Visit Rabat: Riad Dar Soufa",
    "supports": "Riad Dar Soufa i hjertet af Rabats medina"
+  },
+  {
+   "label": "Canadas regering (travel.gc.ca): rejsevejledning for Marokko",
+   "supports": "Canada fraråder alle rejser inden for 20 km fra den algeriske grænse."
   }
  ],
  "airport": {
@@ -319,9 +323,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude"
  }
 }

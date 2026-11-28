@@ -47,7 +47,7 @@
   {
    "title": "6–8. nap: a Közép-Atlaszon át a Szaharáig, majd vissza a Magas-Atlaszon át",
    "paragraphs": [
-    "**6. nap – Fezből a dűnékig:** A túra reggel indul Fezből, és délre halad a Közép-Atlaszon át, elhaladva Ifrane és cédruserdeje mellett. Az út átkel a Talghemt-hágón, és a Tafilalet oázisain át ereszkedik le Merzougáig. A Visit Morocco közúton 341,8 km-t és körülbelül 5 óra 21 percet ad meg Fez és az Errachidia–Midelt–Merzouga régió között, így ez az utazás leghosszabb napja. Az Erg Chebbi szélén a járművet tevére cseréli, és naplementére belovagol a dűnék közé. A 6. éjszakát a túra sivatagi táborában tölti.",
+    "**6. nap – Fezből a dűnékig:** A túra reggel indul Fezből, és délre halad a Közép-Atlaszon át, elhaladva Ifrane és cédruserdeje mellett. Az út átkel a Talghemt-hágón, és a Tafilalet oázisain át ereszkedik le Merzougáig. A Visit Morocco közúton 341,8 km-t és körülbelül 5 óra 21 percet ad meg Fez és az Errachidia–Midelt–Merzouga régió között, így ez az utazás leghosszabb napja. Az Erg Chebbi szélén a járművet tevére cseréli, és naplementére belovagol a dűnék közé. A 6. éjszakát a túra sivatagi táborában tölti. Merzouga és sivatagi táborai az algériai határ menti 20 km-es sávban fekszenek, ahol Kanada minden utazást ellenez; más kormányok mást tanácsolnak, ezért foglalás előtt nézze meg saját kormánya utazási tanácsait és utasbiztosítását. [Merzougáról és a Szaharáról szóló útmutatónk](morocco/merzouga-and-the-sahara) elmagyarázza ezeket a tanácsokat.",
     "**7. nap – a Todra-szurdok és a kasbák útja:** Napfelkeltére másszon fel egy dűnére, lovagoljon vissza, majd induljon nyugat felé. A Todra-szurdok Tinghir pálmaligete fölött vág bele a Magas-Atlaszba, és egy rövid séta a szurdokban a délelőtt megállója. Az út ezután nyugat felé a Kasbák útját követi pálmaligetek, rózsakertek és erődített falvak mellett. A Visit Morocco a Todrát Errachidia–Merzougától körülbelül 2 órás egynapos kirándulásként tünteti fel, így a további nyugati úttal együtt ez egy teljes nap az úton; foglaláskor kérdezze meg a szervezőtől a nap megállóit és a menetidőt. A 7. éjszaka a túra második éjszakája, úton, azon a szálláshelyen, amelyet a szervező kijelöl.",
     "**8. nap – Ait Ben Haddou és át a Magas-Atlaszon:** Az utolsó nap nyugat felé vezet Ouarzazate mellett, majd a Tizi n'Tichka-hágón át Marrákesig, amely Ouarzazate-tól közúton 194 km-re és körülbelül 3 óra 45 percre van. Az Ouarzazate-tól körülbelül 30 percre fekvő Ait Ben Haddou egy ksar: vályogházakból és magtárakból álló erődített falu védőfal mögött, és Dél-Marokkó hagyományos építészetének kiemelkedő példája az UNESCO világörökségi listáján. Ha a túrája megáll ott, sétáljon fel a sikátorain a legfelső teraszig a kilátásért. Ezen a hegyi úton nappal vezessen. Az Egyesült Királyság külügyminisztériuma (FCDO) arra figyelmeztet, hogy a gyenge közvilágítás miatt az éjszakai vezetés veszélyes, és hogy a hegyi utak rossz időben különösen veszélyesek. Éjszaka: Marrákes.",
     "**Túra nélkül:** béreljen autót Fezben, és vezessen ugyanezen az útvonalon, vagy fogadjon sofőrt, és a 6. és a 7. éjszakára saját maga foglaljon szobát. Merzougáról és a Szaharáról szóló kalauzunk bemutatja a táborokat, a tevegelést és a Merzougáig közlekedő buszokat, az Ouarzazate-ról és Ait Ben Haddouról szóló kalauzunk pedig egy éjszakát a ksar mellett."
@@ -357,6 +357,10 @@
   {
    "label": "ONCF: Al Atlas utastájékoztató",
    "supports": "Az ONCF online foglalási oldala a vonatok menetrendjéhez, jegyáraihoz és jegyeihez a www.oncf-voyages.ma (9. o.)"
+  },
+  {
+   "label": "Kanada kormánya (travel.gc.ca): utazási tanácsok – Marokkó",
+   "supports": "Kanada minden utazást ellenez az algériai határ 20 km-es körzetében."
   }
  ],
  "airport": {
@@ -390,9 +394,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude"
  }
 }

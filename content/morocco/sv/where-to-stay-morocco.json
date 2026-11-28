@@ -59,7 +59,7 @@
   {
    "title": "Merzouga: ett hotell nedanför Erg Chebbi och en natt i läger",
    "paragraphs": [
-    "Merzouga är byn vid foten av Erg Chebbi, det stora sanddynsfältet i sydost. Folk kommer hit för kamelkaravanen till en natt i en bivack, ett ökenläger. En ökentur från Marrakech eller Fès som inkluderar natten i läger behöver inget hotell här. Om du reser på egen hand tillbringar du en natt på ett hotell i Merzouga eller i grannbyn Hassilabied, vid foten av sanddynerna, och bokar natten i läger genom hotellet eller via en tur. Vår [guide till Merzouga och Sahara](morocco/merzouga-and-the-sahara) jämför lägren och sätten att ta sig dit.",
+    "Merzouga är byn vid foten av Erg Chebbi, det stora sanddynsfältet i sydost. Folk kommer hit för kamelkaravanen till en natt i en bivack, ett ökenläger. En ökentur från Marrakech eller Fès som inkluderar natten i läger behöver inget hotell här. Om du reser på egen hand tillbringar du en natt på ett hotell i Merzouga eller i grannbyn Hassilabied, vid foten av sanddynerna, och bokar natten i läger genom hotellet eller via en tur. Vår [guide till Merzouga och Sahara](morocco/merzouga-and-the-sahara) jämför lägren och sätten att ta sig dit. Merzouga och dess ökenläger ligger inom den 20 km breda zonen längs gränsen mot Algeriet där Kanada avråder från alla resor; andra regeringar ger andra råd, så kontrollera din egen regerings reseråd och din reseförsäkring innan du bokar.",
     "Budgetvalet, **Hotel Ksar Merzouga**, är ett hotell med inomhuspool nära sjön Dayet Srij, utanför byn. Mellanklassvalet, **Auberge Les Roches**, är ett hotell i Merzouga by, nära sjön Dayet Srij, för en natt med byn och sanddynerna på gångavstånd. Valet i övre klassen, **Riad Madu**, är ett kasbahotell i Hassilabied som drivs av familjen Madu, som också driver egna ökenläger. Rum för två kostar från omkring USD 62 per natt på Hotel Ksar Merzouga, USD 104 på Auberge Les Roches och USD 151 på Riad Madu på bokningssajter.",
     "Oktober till april är säsongen för öknen. Sommaren är extremt varm, och vinternätterna är kalla, vilket märks mest i ett tält."
    ]
@@ -290,6 +290,10 @@
   {
    "label": "Visit Rabat: Riad Dar Soufa",
    "supports": "Riad Dar Soufa i hjärtat av Rabats medina"
+  },
+  {
+   "label": "Kanadas regering (travel.gc.ca): reseråd för Marocko",
+   "supports": "Kanada avråder från alla resor inom 20 km från den algeriska gränsen."
   }
  ],
  "airport": {
@@ -319,9 +323,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude"
  }
 }

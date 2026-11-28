@@ -47,7 +47,7 @@
   {
    "title": "Giorni 6–8: attraverso il Medio Atlante fino al Sahara e ritorno oltre l'Alto Atlante",
    "paragraphs": [
-    "**Giorno 6 — da Fès alle dune:** il tour parte da Fès al mattino e va verso sud attraverso il Medio Atlante, passando per Ifrane e la sua foresta di cedri. La strada supera il passo di Talghemt e scende attraverso le oasi del Tafilalet fino a Merzouga. Visit Morocco indica 341,8 km e circa 5 h 21 su strada tra Fès e quella che chiama regione di Errachidia-Midelt-Merzouga, per cui questa è la giornata più lunga del viaggio. Al margine dell'Erg Chebbi lasciate il veicolo per un cammello e vi addentrate tra le dune per il tramonto. La notte 6 si trascorre nel campo tendato del tour nel deserto.",
+    "**Giorno 6 — da Fès alle dune:** il tour parte da Fès al mattino e va verso sud attraverso il Medio Atlante, passando per Ifrane e la sua foresta di cedri. La strada supera il passo di Talghemt e scende attraverso le oasi del Tafilalet fino a Merzouga. Visit Morocco indica 341,8 km e circa 5 h 21 su strada tra Fès e quella che chiama regione di Errachidia-Midelt-Merzouga, per cui questa è la giornata più lunga del viaggio. Al margine dell'Erg Chebbi lasciate il veicolo per un cammello e vi addentrate tra le dune per il tramonto. La notte 6 si trascorre nel campo tendato del tour nel deserto. Merzouga e i suoi campi nel deserto si trovano nella fascia di 20 km lungo il confine algerino in cui il Canada sconsiglia qualsiasi viaggio; gli altri governi tracciano limiti diversi, quindi prima di prenotare controllate gli avvisi del vostro governo e la vostra assicurazione di viaggio. La nostra [guida a Merzouga e al Sahara](morocco/merzouga-and-the-sahara) spiega questi avvisi.",
     "**Giorno 7 — le gole del Todra e la strada delle kasbah:** salite su una duna per l'alba, tornate in cammello e ripartite verso ovest. Le gole del Todra incidono l'Alto Atlante sopra il palmeto di Tinghir, e una breve passeggiata al loro interno è la sosta della mattina. La strada segue poi la Strada delle Kasbah verso ovest, tra palmeti, giardini di rose e villaggi fortificati. Visit Morocco indica il Todra come un'escursione in giornata di circa 2 ore da Errachidia-Merzouga, quindi, con il viaggio che prosegue verso ovest, questa è un'intera giornata in strada; al momento della prenotazione chiedete all'operatore le soste della giornata e il tempo di guida. La notte 7 è la seconda notte del tour, lungo la strada, nella tappa decisa dall'operatore.",
     "**Giorno 8 — Ait Ben Haddou e la traversata dell'Alto Atlante:** l'ultimo giorno si va verso ovest, oltre Ouarzazate e attraverso il passo del Tizi n'Tichka fino a Marrakech, che dista 194 km e circa 3 h 45 su strada da Ouarzazate. Ait Ben Haddou, a circa 30 minuti da Ouarzazate, è uno ksar: un villaggio fortificato di case e granai in mattoni crudi racchiuso da una cinta difensiva, ed è un esempio eccezionale dell'architettura tradizionale del Marocco meridionale iscritto nella Lista del Patrimonio Mondiale dell'UNESCO. Se il vostro tour vi fa sosta, salite a piedi per i suoi vicoli fino alla terrazza in cima per la vista. Percorrete questa strada di montagna di giorno. Il Foreign Office britannico avverte che la scarsa illuminazione rende pericolosa la guida notturna e che le strade di montagna sono particolarmente rischiose con il maltempo. Pernottamento a Marrakech.",
     "**Senza un tour:** noleggiate un'auto a Fès e percorrete lo stesso itinerario, oppure prendete un autista, e prenotate voi stessi le camere per le notti 6 e 7. La nostra guida di Merzouga e del Sahara tratta i campi, le cavalcate in cammello e gli autobus che arrivano a Merzouga, e la nostra guida di Ouarzazate e Ait Ben Haddou tratta il pernottamento vicino allo ksar."
@@ -357,6 +357,10 @@
   {
    "label": "ONCF: guida per i passeggeri Al Atlas",
    "supports": "Il sito di prenotazione online dell'ONCF per orari, tariffe e biglietti dei treni è www.oncf-voyages.ma (p. 9)"
+  },
+  {
+   "label": "Governo del Canada (travel.gc.ca): consigli di viaggio per il Marocco",
+   "supports": "Il Canada sconsiglia tutti i viaggi entro 20 km dal confine algerino."
   }
  ],
  "airport": {
@@ -390,9 +394,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude"
  }
 }

@@ -33,7 +33,7 @@
   {
    "title": "Il viaggio coperto da questo budget",
    "paragraphs": [
-    "Due adulti condividono una camera doppia per 10 giorni e 9 notti, seguendo il nostro percorso [Marocco in 10 giorni](morocco/morocco-10-days). Arrivate in aereo a Casablanca e proseguite subito per Rabat per una notte. Prendete il pullman CTM verso nord fino a Chefchaouen per due notti, poi scendete a sud fino a Fès per due notti. Da Fès, un tour di tre giorni nel deserto trascorre una notte in un campo a Merzouga e una seconda notte lungo la strada verso ovest, nella tappa stabilita dall'operatore, quindi le notti del tour sostituiscono le notti nel deserto dell'itinerario. Arriva a Marrakech il giorno 8 per due notti, e il giorno 10 ripartite in aereo da Marrakech.",
+    "Due adulti condividono una camera doppia per 10 giorni e 9 notti, seguendo il nostro percorso [Marocco in 10 giorni](morocco/morocco-10-days). Arrivate in aereo a Casablanca e proseguite subito per Rabat per una notte. Prendete il pullman CTM verso nord fino a Chefchaouen per due notti, poi scendete a sud fino a Fès per due notti. Da Fès, un tour di tre giorni nel deserto trascorre una notte in un campo a Merzouga e una seconda notte lungo la strada verso ovest, nella tappa stabilita dall'operatore, quindi le notti del tour sostituiscono le notti nel deserto dell'itinerario. Arriva a Marrakech il giorno 8 per due notti, e il giorno 10 ripartite in aereo da Marrakech. Merzouga e i suoi campi nel deserto si trovano nella fascia di 20 km lungo il confine algerino in cui il Canada sconsiglia qualsiasi viaggio; gli altri governi tracciano limiti diversi, quindi prima di prenotare controllate gli avvisi del vostro governo e la vostra assicurazione di viaggio. La nostra [guida a Merzouga e al Sahara](morocco/merzouga-and-the-sahara) spiega questi avvisi.",
     "Il tour comprende il suo campo e la sua seconda notte, quindi prenotate voi stessi solo sette notti. Ogni tariffa delle camere è quella pubblicata dall'hotel stesso, quando ne pubblica una. Altrimenti è la tariffa per notte più bassa, tasse e costi aggiuntivi compresi, che KAYAK, un sito di prenotazione, mostrava per quell'hotel il 28 novembre 2026. Le tariffe cambiano con la data e la stagione, quindi consideratele un minimo.",
     "Non è incluso alcun costo del visto: molte nazionalità, tra cui i titolari di passaporto britannico, statunitense e dell'UE, entrano senza visto, e la nostra [guida all'ingresso](morocco/entry-morocco) riporta le regole. Procuratevi i dirham dopo l'atterraggio, perché il dirham è una valuta non convertibile e potete introdurre al massimo MAD 2.000 in banconote in dirham."
    ]
@@ -304,6 +304,10 @@
   {
    "label": "Orange Maroc: SIM prepagata",
    "supports": "SIM Orange da sola MAD 20, con MAD 20 di credito; SIM fisica o eSIM"
+  },
+  {
+   "label": "Governo del Canada (travel.gc.ca): consigli di viaggio per il Marocco",
+   "supports": "Il Canada sconsiglia tutti i viaggi entro 20 km dal confine algerino."
   }
  ],
  "airport": {
@@ -333,9 +337,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude"
  }
 }
