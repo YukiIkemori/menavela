@@ -293,3 +293,44 @@ English fixes from the region-data checks (plan `.work/region/guide-fixes-plan.m
    and Master Liveaboards (30 logged dives, USD 200 park and port fees on board). padi.com returned 403.
 6. No official source names Elphinstone, the Brothers or Daedalus, and no Hurghada–Marsa Alam journey time.
 7. No independent blind editor score was possible in the writing session (writer's own read about 8/10).
+
+## red-sea-diving-egypt (English verified and reviewed, 2026-11-28)
+
+- Stage: **english-reviewed** for this guide only. Verifier: Claude (Opus), not the writer. Branch `x-egypt-diving`
+  (writer head 1efa80e1, merged with `origin/main`). `review.status: published` with `factCheckedOn`,
+  `photosApprovedOn`, `offersCheckedOn` 2026-11-28, registry row `published`; Egypt stays `hidden`. Not translated:
+  next is `menavela-translate` for this guide (it then needs the translation precheck and review before it goes live).
+- Claims ledger: 76 claims (ok 67, general 9, unverifiable 0); `claims.py check egypt` 0 problems. Every source
+  re-read on 2026-11-28 (WMO through its JSON; decree 204/2019 read page by page from the scan).
+- Fixes (wrong or unsourced fact 9, attribution to the business page 5, missing condition 2, description 2, offer 2):
+  Elphinstone no longer "beyond the reach of any day boat"; "one long reef", "yacht marina where the dive boats tie
+  up", "low" Giftun islands, "Wadi El Gemal starts on this coast", "long transfer from Hurghada", "Prices are low by
+  European standards", "Hurghada has no railway", "is typical", "usually" (liveaboard fees) and "one-day" Discover
+  Scuba removed or softened; equipment price now states that the centre gives no period (the €280 total says
+  "charged daily"); Sinai entry stamp limited to arrival by air at Sharm el-Sheikh; Dolphin House and Giftun
+  described from the pages; Master Liveaboards' 2027 price (USD 1,743 a place before discounts, from Hurghada or
+  Port Ghalib) added; France's Jordan page added as the Aqaba source.
+- **Marsa Alam: kept.** UK (updated 27 October 2026), Germany (Stand 28.11.2026), France (21 September 2026) and
+  Canada (26 May 2026) re-read on 2026-11-28: none advises against travel to Marsa Alam or the mainland Red Sea
+  coast. Their nearest lines are the Hala'ib Triangle and Bir Tawil (UK) and the Sudan border zone (France,
+  Germany); Canada names Marsa Alam among the Red Sea resorts at its country-wide "high degree of caution". The
+  plan's earlier exclusion ("advisories and reach") is therefore lifted for this guide on the advisory side; reach is
+  handled by sending readers to Marsa Alam International Airport rather than by road.
+- Sinai stays advice only (each government quoted as on its page); Aqaba is linked only with France's advice.
+- Fees: decree 204/2019 amounts confirmed on the scan, and item 12 confirmed: visits continuing after sunset (camping,
+  sea and land safaris) pay double the visit fee for all categories. Decree 360/2025 postponement: Egypt Telegraph
+  report of 11 June 2026, to about mid-December 2026 — **recheck before publishing** (same as hurghada). The 2020
+  50% cut is not used.
+- Business pages attributed in the text: Diving Around Hurghada (prices, inclusions, course length, Dolphin House
+  inflatables), Master Liveaboards (requirements, inclusions, USD 200 fees, 2027 price). Nothing from padi.com (403).
+- Offers (search only): d800-108808P14 removed (no result ties the code to the title); Abu Dabbab d25556-36809P115
+  kept and retitled after a reseller listing of the code; Giftun is the reviewed hurghada product.
+- Photos: five files viewed; licences and templates read through the Commons API; no NoFoP; no reuse across the seven
+  photos.json ledgers.
+- Blind editor read (by the verifier, no worker): 7.5/10 before fixes, 8.5/10 checked against its list after. Open
+  polish: no Marsa Alam dive-centre price or airport transfer time; Abu Dabbab only in the offer and a caption;
+  Safaga's reefs not named.
+- Hard-to-translate sentences rewritten: the equipment bullet ("does not say whether that is per day; charged daily
+  it comes to €50") and the overnight-fee bullet. Translators keep "charged daily" as a condition.
+- Checks: article_check OK; edition_lint egypt 0 errors; generate + validate pass (2162 pages, 0 indexable); unit
+  tests 337 OK.
