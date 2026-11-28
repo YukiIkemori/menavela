@@ -298,3 +298,30 @@ Fix counts include name unifications found in the same read; unify passes and sw
     edition follows RTA). The itinerary has 83 sources, above the usual 40, because it carries two countries.
     `day-trips-from-dubai` can link `oman/dubai-to-muscat-overland` once that guide is merged. The two planning
     guides list each other in `related`; both are now reviewed.
+
+## Cross-country and theme guides (translation prechecked) (2026-11-28)
+
+### fr, it, es
+- Guides: uae-and-oman-10-days, dubai-stopover, day-trips-from-dubai. Checker did not translate them.
+- Mechanical: translation_check 0 errors (fr, it, es); qa short/register/dup clean; qa lang flags 2 it source strings
+  (sources[38] false positive, sources[65] reused from a reviewed overlay); translation_numbers 0 changes.
+- Full read of every new string against the English (reused strings for fit only).
+  fr: 5 strings fixed, 0 booking-critical. it: 0. es: 7 strings fixed, 0 booking-critical.
+- Patterns: fr "at short notice" as "sans préavis" (now "à bref délai", 3 strings); fr "a short drive" as
+  "quelques minutes de route"; es "open-jaw" as "billete abierto" (now "billete open jaw (multidestino)", 4 strings);
+  es "take none with you" as "no lleves nada"; es day labels mixed ":" and "—" in one list.
+- Residual sample (self-measured, restricted to the three guides, 20 rows each): fr seed 91128121 0/20,
+  it seed 91128122 0/20, es seed 91128123 0/20; 0 booking-critical.
+- Protected facts verified: transit visas (48 h free, 96 h AED 50, UAE-based airlines only), attributed bus times
+  (SRTA June 2026 via Sharjah24) and fare (AED 95 per Gulf News), advisory strengths, mosque names,
+  "at the latest" deadlines, 9 nights.
+
+### pt, ro, hu
+Full read of every new string (328 strings per language reused verbatim from reviewed overlays, verified by script to have identical English). Fixes: hu 6 strings (1 booking-critical: Germany's Musandam/Yemen-border advice had inherited France's "except for an imperative reason" through an ellipsis; France's wording aligned to the reviewed Oman overlays, "kivéve, ha arra halaszthatatlan ok van"), pt 4 (evening rendered "noite" where it read as an overnight stay; "para o meio dia"), ro 1 (description "bagaje de la AED 35"). `translation_numbers.py`: 0 changes. Register: hu hits are regex noise, all forms Ön. Samples restricted to the three slugs, 20 rows each: pt seed 91128131 0/20, ro seed 91128132 0/20, hu seed 91128133 0/20, 0 booking-critical. Pattern to watch in other languages: an elliptical second clause in the advisory sentence ("France advises against … except for an imperative reason, and Germany against …") passing France's exception on to Germany.
+
+### no, fi, pl, cs
+Every new string of the three guides read against the English; reused reviewed strings checked for fit. Fixes: no 3, fi 4, pl 5, cs 5 (17 strings; booking-relevant: cs/pl 'before the early hours' read as 'before morning/dawn'; pl 'Australasian' widened to Oceania; pl description had lost 'east'). Negation warnings read one by one: none real. Sample seeds 91128111 (no), 91128112 (fi), 91128113 (pl), 91128114 (cs), 20 rows each from the three slugs: 0 errors, measured by the checker who made the fixes. Patterns: an ambiguous English time phrase misread in two languages; advisory 'The UK does not' rendered elliptically (cs ungrammatical, fi ambiguous); 4-digit numbers without a space in no; 'for the minimum five days' read as 'at least five days' (no, cs).
+
+### de, nl, sv, da
+translation_check 0 errors; translation_numbers 0 strings; every new string read against the English (sources: all new ones; verbatim reuse from reviewed overlays not re-read). 28 strings fixed (de 9, nl 9, sv 5, da 5), 0 booking-critical. Patterns: bare "Pass / pas / pass" for the mosque access pass (reads as passport) -> Zugangspass / toegangspas / inträdespass / adgangskort; nl "in de nacht van vrijdag" without "op zaterdag"; de "Stopp am Tag" for a day stop; nl/da "take nothing with you" for "take none (alcohol)"; da "den gamle Dubai Creek"; doubled words (schnelle Schnellstraße, snelle snelweg). Sample seeds 91128101 (de), 91128102 (nl), 91128103 (sv), 91128104 (da), 20 rows each of 151: 0 real errors, 0 booking-critical (read by the same checker; not independent). Route map of uae-and-oman-10-days opened in de and sv. The guide exists only under content/uae/.
+Open for the reviewer: sv "linbana" for zipline follows the reviewed overlays; da/no/fi/cs keep the literal "Australasian".
