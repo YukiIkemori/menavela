@@ -1,4 +1,4 @@
-"""Area maps for city guides: a city split into 3-6 coloured areas, with the main sights and stations.
+"""Area maps for city guides: a city split into 2-6 coloured areas, with the main sights and stations.
 
 Data lives in content/<country>/areamaps/<slug>.json (one file per guide; two maps in one guide go in
 "maps": [...]):
@@ -6,7 +6,7 @@ Data lives in content/<country>/areamaps/<slug>.json (one file per guide; two ma
     {
       "city": "tokyo",                                  # background from site/geo/cities/tokyo.json (tools/city_geo.py)
       "bbox": [lon_min, lat_min, lon_max, lat_max],
-      "areas": [   # 3-6; drawn in order, so a small area goes after the large one it touches
+      "areas": [   # 2-6; drawn in order, so a small area goes after the large one it touches
         {"id": "east", "name": "East: Asakusa and Ueno", "color": "a", "shape": [[lon, lat], ...],
          "label": "n", "names": {"de": "Osten: Asakusa und Ueno"}}
       ],
@@ -40,7 +40,7 @@ order, with straight segments, not an exact track or road. Modes and strokes com
 route maps. Modes appear in the compact map legend; every option has its own name (translated through
 "names") in a key below the SVG, so long service names do not cover stops on a small screen.
 The points retain their OSM ids; line names repeat the guide's comparison table without new fares or
-times. A city map with lines may have no coloured areas. Existing area maps still require 3-6 areas.
+times. A city map with lines may have no coloured areas. Area maps without lines require 2-6 areas.
 
 A region map is the same file at country scale, for the country-wide planning guides (best time, first
 trip, where to stay): "scale": "country" instead of "city", the land from site/geo/land.json as in route
@@ -375,9 +375,8 @@ def check(data, sections=None):
             bad('lines must be a list'); lines = []
         if region and lines:
             bad('lines are only supported on city maps')
-        minimum = 2 if region else 3
-        if not (not region and lines and m.get('areas') == []) and not minimum <= len(m.get('areas', [])) <= 6:
-            bad('needs 2-6 regions' if region else 'needs 3-6 areas (or no areas with transport lines)')
+        if not (not region and lines and m.get('areas') == []) and not 2 <= len(m.get('areas', [])) <= 6:
+            bad('needs 2-6 regions' if region else 'needs 2-6 areas (or no areas with transport lines)')
         for ar in m.get('areas', []):
             aid = ar.get('id')
             if not aid or aid in ids: bad(f'area id {aid!r} is missing or repeated')

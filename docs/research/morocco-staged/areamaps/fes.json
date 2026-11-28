@@ -1,0 +1,15 @@
+{
+  "city": "fes", "bbox": [-5.015, 34.023, -4.965, 34.075], "afterSection": 0, "legend": "ne", "width": 680,
+  "areas": [
+    {"id": "fes-el-bali", "name": "Fes el-Bali", "color": "a", "shape": [[-4.98619, 34.05787], [-4.9882, 34.05926], [-4.98911, 34.06129], [-4.98868, 34.06343], [-4.98704, 34.06512], [-4.9715, 34.07013], [-4.9688, 34.06974], [-4.96681, 34.06833], [-4.96681, 34.06355], [-4.96844, 34.06225], [-4.98233, 34.05771]], "labelAt": [-4.98482, 34.06583]},
+    {"id": "fes-el-jdid", "name": "Fes el-Jdid", "color": "b", "shape": [[-4.98791, 34.04953], [-4.99152, 34.04829], [-4.99513, 34.04953], [-4.99663, 34.05252], [-4.99513, 34.05551], [-4.99152, 34.05675], [-4.98791, 34.05551], [-4.98641, 34.05252]], "labelAt": [-4.99231, 34.04862]},
+    {"id": "ville-nouvelle", "name": "Ville Nouvelle", "color": "c", "shape": [[-5.00167, 34.04426], [-5.00528, 34.04302], [-5.00889, 34.04426], [-5.01039, 34.04725], [-5.00889, 34.05024], [-5.00528, 34.05148], [-5.00167, 34.05024], [-5.00017, 34.04725]], "labelAt": [-5.00607, 34.04335]}
+  ],
+  "points": [
+    {"id": "bab-boujloud", "name": "Bab Boujloud", "at": [-4.98402, 34.0617], "kind": "sight", "area": "fes-el-bali", "osm": "way/574667510", "label": "e"},
+    {"id": "al-qarawiyyin-mosque", "name": "Al-Qarawiyyin Mosque", "at": [-4.9733, 34.06482], "kind": "sight", "area": "fes-el-bali", "osm": "way/574668246", "label": "w"},
+    {"id": "chouara-tannery", "name": "Chouara Tannery", "at": [-4.97099, 34.06592], "kind": "sight", "area": "fes-el-bali", "osm": "way/123115443", "label": "n"},
+    {"id": "ibn-danan-synagogue", "name": "Ibn Danan Synagogue", "at": [-4.99152, 34.05252], "kind": "sight", "area": "fes-el-jdid", "osm": "way/606168861", "label": "e"},
+    {"id": "fes-railway-station", "name": "Fes Railway Station", "at": [-5.00528, 34.04725], "kind": "station", "area": "ville-nouvelle", "names": {"en": "Fes Railway Station", "de": "Bahnhof Fès", "fr": "Gare de Fès", "it": "Stazione di Fès", "es": "Estación de Fez", "sv": "Järnvägsstationen i Fès", "nl": "Station Fez", "da": "Fes Station", "no": "Fès stasjon", "fi": "Fèsin rautatieasema", "pl": "Dworzec w Fezie", "pt": "Estação de Fez", "cs": "Nádraží ve Fesu", "hu": "Fez vasútállomása", "ro": "Gara din Fes"}, "osm": "way/535025035", "label": "e"}
+  ]
+}

@@ -165,7 +165,6 @@ if not spec['areas'] and spec.get('lines'):
     sys.exit()
 geo = json.loads((ROOT / 'site' / 'geo' / 'cities' / f'{spec["city"]}.json').read_text())
 land = unary_union([Polygon(r).buffer(0) for r in geo['land']])
-water = unary_union([Polygon(r).buffer(0) for r in geo['water']]) if geo['water'] else None
 bb = spec['bbox']
 lat0 = (bb[1] + bb[3]) / 2
 kx = math.cos(math.radians(lat0))
@@ -174,6 +173,10 @@ def to_ll(q): return (q[0] / kx, q[1])
 frame = Polygon([to_xy(q) for q in [(bb[0], bb[1]), (bb[2], bb[1]), (bb[2], bb[3]), (bb[0], bb[3])]]).buffer(-0.0015)
 import shapely
 landxy = shapely.transform(land, lambda c: c * [kx, 1])
+# Match the SVG's even-odd fill: a ring inside a river is an island.
+waterxy = Polygon()
+for ring in geo['water']:
+    waterxy = waterxy.symmetric_difference(Polygon([to_xy(q) for q in ring]).buffer(0))
 taken = None
 areas = []
 byid = {p['id']: p for p in pts}
@@ -192,7 +195,9 @@ for a in spec['areas']:
     r = a.get('radius', spec.get('radius', 700)) / 111000
     shp = MultiPoint(members).convex_hull.buffer(r, quad_segs=6)
     shp = shp.intersection(frame)
-    if spec.get('clipLand', True): shp = shp.intersection(landxy.buffer(r * spec.get('landPad', 0.03)))
+    if spec.get('clipLand', True):
+        landmask = landxy.buffer(r * spec.get('landPad', 0.03)).difference(waterxy)
+        shp = shp.intersection(landmask)
     shp = shp.intersection(cells[a['id']].buffer(-0.0003))
     if shp.geom_type != 'Polygon':
         parts = sorted(getattr(shp, 'geoms', [shp]), key=lambda g: -sum(g.contains(Point(m)) for m in members) * 1e6 - g.area)

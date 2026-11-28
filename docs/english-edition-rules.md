@@ -125,7 +125,7 @@ City guides and stay guides may carry an **area map** and **comparison tables** 
 choice easier (which area to sleep in, how to get in from the airport, which city to base yourself in).
 The first set and its open items are listed in `docs/city-visuals-plan.md`.
 
-- **Area map.** One city split into 3-6 areas, each with its main sight and its station (or airport, pier,
+- **Area map.** One city split into 2-6 areas from the guide, each with its main sight and its station (or airport, pier,
   bus terminal) as a marker. Data: `content/<country>/areamaps/<slug>.json` (one file per guide; two maps in
   `"maps": [...]`), format in `site/areamap.py`; the figure follows section `afterSection`. Who an area
   suits goes in the text or the table under the map, never in the map.
@@ -136,7 +136,7 @@ The first set and its open items are listed in `docs/city-visuals-plan.md`.
   not the exact track or road; reuse the route-map modes and strokes. The compact SVG legend explains
   the modes, and a translated service key below the SVG names every option. Use the table's service
   names; introduce no new fares or times in labels. Such a map may use `"areas": []`; other city maps
-  still need 3-6 areas. Keep an existing city map with `"maps": [...]`, and use a separate wide OSM
+  need 2-6 areas. Keep an existing city map with `"maps": [...]`, and use a separate wide OSM
   background (for example `tokyo-airports`) rather than changing one used by another map. When city
   stops cluster at airport scale, split the airports into separate figures where useful; an optional
   point `labelAt: [lon, lat]` places the text anchor with a subtle leader to its marker. It is a layout

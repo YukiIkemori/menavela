@@ -1,0 +1,249 @@
+{
+  "country": "uae",
+  "slug": "abu-dhabi",
+  "city": "abu-dhabi",
+  "cc": "ae",
+  "bbox": [
+    54.29,
+    24.38,
+    54.63,
+    24.58
+  ],
+  "afterSection": 0,
+  "radius": 2800,
+  "legend": "ne",
+  "areas": [
+    {
+      "id": "city-centre",
+      "name": "City centre",
+      "color": "a",
+      "members": [
+        "qasr-al-hosn",
+        "abu-dhabi-central-bus-station",
+        "corniche-beach"
+      ],
+      "radius": 2400,
+      "names": {
+        "en": "City centre",
+        "de": "Stadtzentrum",
+        "fr": "Centre-ville",
+        "it": "Centro",
+        "es": "Centro",
+        "sv": "Centrum",
+        "nl": "Centrum",
+        "da": "Centrum",
+        "no": "Sentrum",
+        "fi": "Keskusta",
+        "pl": "Centrum",
+        "pt": "Centro",
+        "cs": "Centrum",
+        "hu": "Városközpont",
+        "ro": "Centrul orașului"
+      },
+      "labelAt": [
+        54.35816,
+        24.45123
+      ],
+      "fixed": true
+    },
+    {
+      "id": "saadiyat-island",
+      "name": "Saadiyat Island",
+      "color": "b",
+      "members": [
+        "louvre-abu-dhabi"
+      ],
+      "names": {
+        "en": "Saadiyat Island",
+        "de": "Saadiyat-Insel",
+        "fr": "Saadiyat (île)",
+        "it": "Saadiyat (isola)",
+        "es": "Saadiyat (isla)",
+        "sv": "Saadiyat (ö)",
+        "nl": "Saadiyat (eiland)",
+        "da": "Saadiyat (ø)",
+        "no": "Saadiyat (øy)",
+        "fi": "Saadiyat-saari",
+        "pl": "Saadiyat (wyspa)",
+        "pt": "Saadiyat (ilha)",
+        "cs": "Saadiyat (ostrov)",
+        "hu": "Saadiyat-sziget",
+        "ro": "Saadiyat (insulă)"
+      },
+      "labelAt": [
+        54.39489,
+        24.50992
+      ],
+      "fixed": true
+    },
+    {
+      "id": "yas-island",
+      "name": "Yas Island",
+      "color": "c",
+      "members": [
+        "ferrari-world-abu-dhabi"
+      ],
+      "names": {
+        "en": "Yas Island",
+        "de": "Yas-Insel",
+        "fr": "Yas (île)",
+        "it": "Yas (isola)",
+        "es": "Yas (isla)",
+        "sv": "Yas (ö)",
+        "nl": "Yas (eiland)",
+        "da": "Yas (ø)",
+        "no": "Yas (øy)",
+        "fi": "Yas-saari",
+        "pl": "Yas (wyspa)",
+        "pt": "Yas (ilha)",
+        "cs": "Yas (ostrov)",
+        "hu": "Yas-sziget",
+        "ro": "Yas (insulă)"
+      },
+      "labelAt": [
+        54.60526,
+        24.46078
+      ],
+      "fixed": true
+    },
+    {
+      "id": "grand-mosque",
+      "name": "Grand Mosque",
+      "color": "d",
+      "members": [
+        "sheikh-zayed-grand-mosque"
+      ],
+      "names": {
+        "en": "Grand Mosque",
+        "de": "Große Moschee",
+        "fr": "Grande Mosquée",
+        "it": "Grande Moschea",
+        "es": "Gran Mezquita",
+        "sv": "Stora moskén",
+        "nl": "Grote moskee",
+        "da": "Den store moské",
+        "no": "Den store moskeen",
+        "fi": "Suuri moskeija",
+        "pl": "Wielki Meczet",
+        "pt": "Grande Mesquita",
+        "cs": "Velká mešita",
+        "hu": "Nagymecset",
+        "ro": "Marea Moschee"
+      },
+      "labelAt": [
+        54.47853,
+        24.38916
+      ],
+      "fixed": true
+    }
+  ],
+  "points": [
+    {
+      "id": "qasr-al-hosn",
+      "name": "Qasr Al Hosn",
+      "kind": "sight",
+      "q": "Qasr Al Hosn, Abu Dhabi",
+      "osm": "relation/2307153",
+      "at": [
+        54.35528,
+        24.48234
+      ],
+      "label": "e"
+    },
+    {
+      "id": "abu-dhabi-central-bus-station",
+      "name": "Abu Dhabi Central Bus Station",
+      "kind": "bus",
+      "q": "Abu Dhabi Central Bus Station, Abu Dhabi",
+      "osm": "way/67145713",
+      "at": [
+        54.37668,
+        24.47062
+      ],
+      "names": {
+        "en": "Abu Dhabi Central Bus Station",
+        "de": "Abu Dhabi Central (Busbahnhof)",
+        "fr": "Abu Dhabi Central (gare routière)",
+        "it": "Abu Dhabi Central (autostazione)",
+        "es": "Abu Dhabi Central (autobuses)",
+        "sv": "Abu Dhabi Central (busstation)",
+        "nl": "Abu Dhabi Central (busstation)",
+        "da": "Abu Dhabi Central (busstation)",
+        "no": "Abu Dhabi Central (busstasjon)",
+        "fi": "Abu Dhabi Central (linja-autoasema)",
+        "pl": "Abu Dhabi Central (dworzec autobusowy)",
+        "pt": "Abu Dhabi Central (rodoviária)",
+        "cs": "Abu Dhabi Central (autobusové nádraží)",
+        "hu": "Abu Dhabi Central (buszpályaudvar)",
+        "ro": "Abu Dhabi Central (autogară)"
+      },
+      "label": "e"
+    },
+    {
+      "id": "louvre-abu-dhabi",
+      "name": "Louvre Abu Dhabi",
+      "kind": "sight",
+      "q": "Louvre Abu Dhabi, Saadiyat Island",
+      "osm": "way/498046180",
+      "at": [
+        54.39861,
+        24.53368
+      ],
+      "label": "e"
+    },
+    {
+      "id": "ferrari-world-abu-dhabi",
+      "name": "Ferrari World Abu Dhabi",
+      "kind": "sight",
+      "q": "Ferrari World Abu Dhabi, Yas Island",
+      "osm": "way/855448338",
+      "at": [
+        54.60989,
+        24.48407
+      ],
+      "label": "w"
+    },
+    {
+      "id": "sheikh-zayed-grand-mosque",
+      "name": "Sheikh Zayed Grand Mosque",
+      "kind": "sight",
+      "q": "Sheikh Zayed Grand Mosque, Abu Dhabi",
+      "osm": "relation/1635169",
+      "at": [
+        54.47427,
+        24.41245
+      ],
+      "names": {
+        "en": "Sheikh Zayed Grand Mosque",
+        "de": "Sheikh-Zayed-Moschee",
+        "fr": "Grande Mosquée Cheikh Zayed",
+        "it": "Grande Moschea dello Sceicco Zayed",
+        "es": "Gran Mezquita Sheikh Zayed",
+        "sv": "Sheikh Zayed-moskén",
+        "nl": "Sjeik Zayed-moskee",
+        "da": "Sheikh Zayed-moskéen",
+        "no": "Sjeik Zayed-moskeen",
+        "fi": "Sheikh Zayedin suurmoskeija",
+        "pl": "Wielki Meczet Szejka Zajida",
+        "pt": "Grande Mesquita Sheikh Zayed",
+        "cs": "Velká mešita šejka Zájida",
+        "hu": "Zájed sejk nagymecsete",
+        "ro": "Marea Moschee Sheikh Zayed"
+      },
+      "label": "e"
+    },
+    {
+      "id": "corniche-beach",
+      "name": "Corniche Beach",
+      "kind": "sight",
+      "osm": "way/1276780607",
+      "at": [
+        54.34019,
+        24.47419
+      ],
+      "label": "w"
+    }
+  ],
+  "width": 680,
+  "landPad": 0.18
+}
