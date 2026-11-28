@@ -278,6 +278,13 @@ class CurrencyChecks(unittest.TestCase):
     def test_shared_currency_ranges_allow_explicit_repeated_codes(self):
         self.assertEqual(currency_issues('de', 'USD 100 or 200', '100 USD oder 200 USD'), [])
 
+    def test_list_of_price_ranges_is_not_one_grouped_amount(self):
+        source = 'restaurants mostly TRY 200–400, 400–600 and 400–1,000; pide places TRY 200–400.'
+        target = 'Restaurants meist TRY 200–400, 400–600 und 400–1.000; Pide-Lokale TRY 200–400.'
+        self.assertEqual(text_checks('de', source, target), ([], []))
+        self.assertEqual(currency_issues('de', source, target), [])
+        self.assertTrue(currency_issues('de', source, target.replace('400–600', '500–600')))
+
     def test_identical_prices_retain_multiplicity(self):
         self.assertTrue(currency_issues('de', 'USD 10 plus USD 10', 'USD 10'))
 
