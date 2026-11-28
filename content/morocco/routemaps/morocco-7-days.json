@@ -1,0 +1,132 @@
+{
+ "stops": [
+  {
+   "id": "marrakech",
+   "at": [
+    -7.989,
+    31.629
+   ],
+   "guide": "marrakech",
+   "name": "Marrakech",
+   "label": "w",
+   "nights": 2
+  },
+  {
+   "id": "dades",
+   "at": [
+    -5.987,
+    31.373
+   ],
+   "name": "Dades gorges",
+   "label": "s",
+   "nights": 1
+  },
+  {
+   "id": "merzouga",
+   "at": [
+    -4.014,
+    31.1
+   ],
+   "guide": "merzouga-and-the-sahara",
+   "name": "Merzouga",
+   "label": "s",
+   "nights": 1
+  },
+  {
+   "id": "fes",
+   "at": [
+    -4.978,
+    34.063
+   ],
+   "guide": "fes",
+   "name": "Fes",
+   "label": "n",
+   "nights": 2
+  }
+ ],
+ "via": [
+  {
+   "id": "aitbenhaddou",
+   "at": [
+    -7.131,
+    31.045
+   ],
+   "name": "Ait Ben Haddou",
+   "label": "s"
+  },
+  {
+   "id": "todra",
+   "at": [
+    -5.531,
+    31.521
+   ],
+   "name": "Todra Gorge",
+   "label": "n"
+  },
+  {
+   "id": "midelt",
+   "at": [
+    -4.74,
+    32.68
+   ],
+   "name": "Midelt",
+   "label": "w"
+  }
+ ],
+ "legs": [
+  {
+   "mode": "road",
+   "path": [
+    "marrakech",
+    [
+     -7.381,
+     31.287
+    ],
+    "aitbenhaddou",
+    [
+     -6.906,
+     30.919
+    ],
+    "dades"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "dades",
+    "todra",
+    [
+     -4.233,
+     31.435
+    ],
+    "merzouga"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "merzouga",
+    [
+     -4.233,
+     31.435
+    ],
+    [
+     -4.425,
+     31.931
+    ],
+    "midelt",
+    [
+     -5.11,
+     33.527
+    ],
+    "fes"
+   ]
+  }
+ ],
+ "bbox": [
+  -8.6,
+  30.6,
+  -3.4,
+  34.4
+ ]
+}

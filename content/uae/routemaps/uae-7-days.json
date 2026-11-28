@@ -1,0 +1,74 @@
+{
+ "stops": [
+  {
+   "id": "dubai",
+   "at": [
+    55.2985,
+    25.2634
+   ],
+   "guide": "dubai",
+   "name": "Dubai",
+   "nights": 4,
+   "label": "s"
+  },
+  {
+   "id": "abu-dhabi",
+   "at": [
+    54.356,
+    24.487
+   ],
+   "guide": "abu-dhabi",
+   "name": "Abu Dhabi",
+   "nights": 2,
+   "label": "s"
+  }
+ ],
+ "via": [
+  {
+   "id": "sharjah",
+   "at": [
+    55.387,
+    25.3585
+   ],
+   "guide": "sharjah",
+   "name": "Sharjah",
+   "label": "ne"
+  }
+ ],
+ "legs": [
+  {
+   "mode": "road",
+   "path": [
+    "dubai",
+    "sharjah"
+   ],
+   "daytrip": true
+  },
+  {
+   "mode": "road",
+   "path": [
+    "dubai",
+    [
+     55.13,
+     25.07
+    ],
+    [
+     54.85,
+     24.85
+    ],
+    [
+     54.6,
+     24.6
+    ],
+    "abu-dhabi"
+   ]
+  }
+ ],
+ "bbox": [
+  53.9,
+  24.1,
+  55.9,
+  25.65
+ ],
+ "legend": "se"
+}
