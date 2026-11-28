@@ -1,244 +1,269 @@
 {
- "slug": "salalah",
- "region": "dhofar-and-musandam",
- "name": "Salalah",
- "kind": "destination",
- "title": "Salalah: the khareef coast, frankincense sites and the travel advice",
- "description": "France advises against travel to the Salalah region. If you must go: khareef or winter, Al Baleed, Wadi Darbat, Mughsail and where to stay.",
- "intro": "France advises against travel to the Salalah region except for an imperative reason, so Salalah is not part of our Oman routes. This guide is for readers who travel there all the same, for family, work or another reason of their own. Salalah is the capital of Dhofar, the southernmost governorate of Oman, a long way from Muscat by air: a coastal city of coconut palms and white beaches below green mountains, the old frankincense port of Al Baleed at its edge, and, from June to September, the khareef, when mist and light rain turn the hills green.",
- "answer": "France advises against travel to the Salalah region except for an imperative reason, and Canada against non-essential travel to all of Oman; read your own government's advice first. If you still go, fly in from Muscat to Salalah International Airport (SLL) and book three nights on the beach side of Salalah: one day for the town and Al Baleed, one east to Taqah, Wadi Darbat and Mirbat, one west to the blowholes at Mughsail. In the khareef, from June to September, book the room and the hire car first: it is the busiest and dearest time of the year.",
- "duration": "3 days / 3 nights in Salalah, flying in and out from Muscat",
- "base": "Salalah, by the beach between the city centre and Al Baleed",
- "season": "The khareef, Dhofar's monsoon season, runs from June to September; in 2026 it lasted from 21 June to 21 September. It brings mist, light rain, green hills, full waterfalls and the year's busiest and dearest weeks. The cool, dry months from about October to April bring clear skies and beach weather.",
- "province": "Dhofar",
- "coordinates": [
-  54.0924,
-  17.0151
- ],
- "searchIntent": "whether to visit Salalah under the travel advice, the khareef or winter, Al Baleed and the frankincense sites, Wadi Darbat, Mughsail and where to stay",
- "keywords": [
-  "Salalah travel advice",
-  "Salalah khareef",
-  "Al Baleed Archaeological Park",
-  "Wadi Darbat",
-  "Mughsail blowholes",
-  "where to stay in Salalah"
- ],
- "stayProfile": "city",
- "stayText": "Compare stays in {places}. Keep all three nights in one beach base between the centre and Al Baleed.",
- "staySection": 5,
- "sections": [
-  {
-   "title": "The travel advice for the Salalah region",
-   "paragraphs": [
-    "The advice covers this whole guide, which is why Salalah is not a stop in our seven- and ten-day routes. Governments differ: Canada advises against non-essential travel to Oman as a whole; France advises against the Salalah region, Duqm, Musandam and the Yemen border except for an imperative reason; Germany advises against travel to Musandam and the immediate Yemen border region; the UK warns of regional tensions that can close airspace at short notice. Read [health and safety](oman/health-and-safety-oman) and your own government's advice before you book.",
-    "If you go, stay in Salalah and on the coast and mountain roads close to it described below. Do not drive west towards the Yemen border, which Canada also tells travellers not to approach, and keep your flights flexible, because the UK warns that airspace across the region can close at short notice."
-   ]
+  "slug": "salalah",
+  "region": "dhofar-and-musandam",
+  "name": "Salalah",
+  "kind": "destination",
+  "title": "Salalah: the khareef coast, frankincense sites and the travel advice",
+  "description": "France advises against travel to the Salalah region. If you must go: khareef or winter, Al Baleed, Wadi Darbat, Mughsail and where to stay.",
+  "intro": "France advises against travel to the Salalah region except for an imperative reason, so Salalah is not part of our Oman routes. This guide is for readers who travel there all the same, for family, work or another reason of their own. Salalah lies in Dhofar, the southernmost region of Oman, a long way from Muscat by air: a coastal city of sandy beaches below green mountains, with the ancient frankincense city of Al Baleed at its edge and, from June to September, the khareef, when mist and light showers cover the plains and mountains.",
+  "answer": "France advises against travel to the Salalah region except for an imperative reason, and Canada against non-essential travel to all of Oman; read your own government's advice first. If you still go, fly in from Muscat to Salalah International Airport (SLL) and book three nights on the coast near Al Baleed: one day for the town and Al Baleed, one east to Taqah, Wadi Darbat and Mirbat, one west to the blowholes at Mughsail. In the khareef, from June to September, book the room and the hire car first: it is Dhofar's busiest season.",
+  "duration": "3 nights in Salalah, flying in and out from Muscat",
+  "base": "Salalah, on the coastal strip near Al Baleed",
+  "season": "The khareef, Dhofar's monsoon season, runs from June to September and brings mist, light showers, green hills, full waterfalls and the year's busiest weeks. The Dhofar Municipality's 2026 events season ran from 21 June to 21 September. From October to April Salalah is dry, with average highs of 28–32°C and fewer than two rain days a month.",
+  "province": "Dhofar",
+  "coordinates": [
+    54.0924,
+    17.0151
+  ],
+  "searchIntent": "whether to visit Salalah under the travel advice, the khareef or winter, Al Baleed and the frankincense sites, Wadi Darbat, Mughsail and where to stay",
+  "keywords": [
+    "Salalah travel advice",
+    "Salalah khareef",
+    "Al Baleed Archaeological Park",
+    "Wadi Darbat",
+    "Mughsail blowholes",
+    "where to stay in Salalah"
+  ],
+  "stayProfile": "city",
+  "stayText": "Compare stays in {places}. Keep all three nights in one base on the coast near Al Baleed.",
+  "staySection": 5,
+  "sections": [
+    {
+      "title": "The travel advice for the Salalah region",
+      "paragraphs": [
+        "France's advice covers the whole Salalah region, so Salalah is not a stop in our seven- and ten-day routes. Governments differ: Canada advises against non-essential travel to Oman as a whole; France advises against the Salalah region, Duqm, Musandam and the Yemen border except for an imperative reason; Germany advises against travel to Musandam and the immediate Yemen border region; the UK warns of regional tensions that can close airspace at short notice. Read [health and safety](oman/health-and-safety-oman) and your own government's advice before you book.",
+        "If you go, stay in Salalah and on the coast and mountain roads close to it described below. Do not drive west towards the Yemen border, which Canada also tells travellers not to approach, and keep your flights flexible, because the UK warns that airspace across the region can close at short notice."
+      ]
+    },
+    {
+      "title": "Khareef or the cool months",
+      "paragraphs": [
+        "Dhofar has two seasons for visitors, and they are very different trips. The khareef, from June to September, is the summer monsoon: mist and light showers cover the plains and mountains, the hills turn green, and Wadi Darbat's waterfalls run. Visitors from Oman and abroad come for the mist, the rain and the green hills. Khareef Dhofar received 1,070,738 visitors in 2025, according to the National Centre for Statistics and Information. The Dhofar Municipality ran its 2026 khareef events season from 21 June to 21 September, with 125 cultural, artistic, sporting and entertainment events.",
+        "From October to April Salalah is dry, with average highs of 28–32°C and fewer than two rain days a month. These are good months for the beaches and the frankincense sites, with fewer visitors than in the khareef. The [festivals and events guide](oman/festivals-and-events-oman) has the khareef festival, and the [best-time guide](oman/best-time-oman) compares the months across Oman."
+      ]
+    },
+    {
+      "title": "Salalah town and the frankincense port of Al Baleed",
+      "paragraphs": [
+        "Dhofar calls itself the Land of Frankincense, and the trade in the resin built its old cities. Two of them, Al Baleed and Sumhuram, are UNESCO World Heritage sites. Al Baleed lies on the coastal strip of Salalah, about 5 km from the city centre, where the excavated ruins of the ancient city stand in an archaeological park by the sea.",
+        "The Frankincense Land Museum inside the park is the place to start. Its History Hall walks through Oman's geography, its ancient past, the Land of Frankincense, the coming of Islam and the country's modern history; its Maritime Hall tells of Oman's seafaring, trade by sea and the building of ships. Give the museum and the ruins a morning, then spend the afternoon on the beach and in the town's markets.",
+        "Ain Sahalnoot, a perennial spring near central Salalah, is an easy short trip if you have a car."
+      ]
+    },
+    {
+      "title": "East of Salalah: Wadi Darbat, Sumhuram and Mirbat",
+      "paragraphs": [
+        "The day east follows the coast through Taqah. Just beyond Taqah, Wadi Darbat lies hidden in the mountains above the archaeological site of Khor Rori. The valley holds a ribbon of small freshwater lakes, deep caves and, in the khareef, waterfalls that drop more than 100 metres over the cliffs. The khareef rains refill the lakes, and some of them may last through the year. Ghadya Heights gives a view down over the whole valley, and at its northern edge the spring of Ain Aan flows all year.",
+        "Below Darbat lie the ruins of Sumhuram, a town built in the area of Khor Rori and lived in from the 3rd century BC to the 5th century AD. It was the most important pre-Islamic settlement in Dhofar and a frankincense port. Excavations have uncovered streets of houses, storerooms for frankincense, temples, a market square with a door to the port, and a well 25 metres deep. With Al Baleed, Sumhuram is one of Dhofar's two UNESCO-listed ancient cities. Further east, Mirbat Castle overlooks the old seaport and the traditional market of Mirbat, the end of the day's drive before you turn back to Salalah."
+      ]
+    },
+    {
+      "title": "West of Salalah: the blowholes at Mughsail",
+      "paragraphs": [
+        "Mughsail, west of Salalah, is the coast's best-known sight. Small holes in the rock just above the sea send fountains of seawater high into the air when the sea is a little rough, with a roar like something rising from below. Al Marnif Cave, above the blowholes, gives shade and a view of the sea.",
+        "Mughsail Beach runs for six kilometres of white sand, with shelters along it for a picnic. The Mughsail area also has some of the most accessible frankincense trees in Dhofar, and when they flower, bees make frankincense honey. Mughsail is the end of the day west: turn back to Salalah here, because the road beyond it leads towards the Yemen border."
+      ]
+    },
+    {
+      "title": "Flights from Muscat and where to sleep in Salalah",
+      "paragraphs": [
+        "Salalah is reached by air through Salalah International Airport (SLL), or by road from Muscat, a drive of about 1,000 km, much of it through empty desert. Fly from Muscat and hire a car at the airport for the two day trips; the [transport guide](oman/transport-oman) covers the flights and the hire cars.",
+        "Stay all three nights in one place on the coast near Al Baleed, so both day trips start on the coast road. The khareef is the commercial season for Dhofar's hotels, so book early for June to September. The [where-to-stay guide](oman/where-to-stay-oman) explains why Salalah sits outside our northern routes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is it safe to travel to Salalah?",
+      "a": "France advises against travel to the Salalah region except for an imperative reason, and Canada against non-essential travel to all of Oman. Read your own government's advice before you book; if you go, stay away from the Yemen border."
+    },
+    {
+      "q": "When is the khareef in Salalah?",
+      "a": "From June to September. The Dhofar Municipality's 2026 events season ran from 21 June to 21 September. The khareef brings mist, light showers, green hills and Dhofar's busiest weeks."
+    },
+    {
+      "q": "How many nights do I need in Salalah?",
+      "a": "Three: one day for the town and Al Baleed, one east to Wadi Darbat, Sumhuram and Mirbat, and one west to Mughsail."
+    },
+    {
+      "q": "What is at Al Baleed?",
+      "a": "The ruins of an ancient frankincense city, a UNESCO World Heritage site, and the Frankincense Land Museum with its History Hall and Maritime Hall, about 5 km from the city centre."
+    },
+    {
+      "q": "Is Salalah on your Oman itineraries?",
+      "a": "No. Because of France's advice, our seven- and ten-day routes stay in northern Oman, starting and ending in Muscat."
+    }
+  ],
+  "hotelBases": [
+    {
+      "name": "Salalah coast near Al Baleed",
+      "address": "Al Baleed, Salalah, Oman",
+      "note": "On the coastal strip about 5 km from the city centre, for all three nights."
+    },
+    {
+      "name": "Salalah city centre",
+      "address": "Salalah, Dhofar, Oman",
+      "note": "The alternative if you would rather sleep in the town itself."
+    }
+  ],
+  "airport": {
+    "iata": "SLL",
+    "name": "Salalah International Airport",
+    "address": "Salalah International Airport, Salalah, Oman",
+    "onward": "Hire a car at the airport for the days east and west; the [transport guide](oman/transport-oman) covers the flights from Muscat."
   },
-  {
-   "title": "Khareef or the cool months",
-   "paragraphs": [
-    "Dhofar has two seasons for visitors, and they are very different trips. The khareef, from June to September, is the south-west monsoon: mist and light showers cover the plains and mountains, the hills turn green, and Wadi Darbat's waterfalls run. Visitors from across the Gulf come for the cool and the rain; Dhofar counted 1,070,738 khareef visitors in 2025, and hotel rates rise with them. In 2026 the season ran from 21 June to 21 September, with the Khareef Dhofar Tourism Festival in the same months.",
-    "From about October to April the mist lifts, the hills dry to brown and the beaches and the desert come into their own. This is the quieter season for the frankincense sites and the coast. The [festivals and events guide](oman/festivals-and-events-oman) has the khareef festival, and the [best-time guide](oman/best-time-oman) compares the months across Oman."
-   ]
+  "offers": [],
+  "cta": "Read your government's advice first. If you go, book the flights from Muscat, then three nights on the coast near Al Baleed and a hire car for the two day trips.",
+  "related": [
+    "first-trip-oman",
+    "health-and-safety-oman",
+    "transport-oman",
+    "best-time-oman",
+    "festivals-and-events-oman",
+    "musandam"
+  ],
+  "sources": [
+    {
+      "label": "France Diplomatie: Oman, Dernières minutes et alertes",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/oman/",
+      "supports": "Updated 29 October 2026: travel to the regions of Salalah, Duqm and Musandam and to the Yemen border advised against except for an imperative reason",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Government of Canada: Travel advice for Oman",
+      "url": "https://travel.gc.ca/destinations/oman",
+      "supports": "Avoid non-essential travel to Oman due to the volatile security situation in the region; avoid approaching the Yemeni border; last updated 6 August 2026",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "UK FCDO: Oman travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice/oman",
+      "supports": "Regional tensions: possible flight cancellations, airspace closures and travel disruption; airports and airspace could close at short notice",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Auswärtiges Amt: Oman, Reise- und Sicherheitshinweise",
+      "url": "https://www.auswaertiges-amt.de/de/service/laender/oman-node/omansicherheit-204160",
+      "supports": "As of 28 November 2026: travel to the Musandam exclave on the Strait of Hormuz and to the immediate border region with Yemen is advised against; the Muscat-Salalah road is 1,000 km long",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Experience Oman (Ministry of Heritage and Tourism): Dhofar",
+      "url": "https://experienceoman.om/destinations/dhofar",
+      "supports": "Land of Frankincense; Sumhuram and Al Baleed UNESCO World Heritage sites; Khareef season June to September with mist and light showers; Khareef Dhofar Tourism Festival; Salalah International Airport; Wadi Darbat in the mountains over Khor Rori just after Taqah; Mirbat Castle overlooking the old seaport and market; Ain Sahalnoot, a perennial spring near central Salalah",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Experience Oman (Ministry of Heritage and Tourism): Al Mughsail Beach",
+      "url": "https://experienceoman.om/destinations/dhofar/al-mughsail-beach",
+      "supports": "Blowholes west of Salalah; Al Marnif Cave overlooking them; six kilometres of white sand with shelters; accessible frankincense trees and frankincense honey",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Oman Observer: As Khareef begins today, Dhofar gears up for visitors",
+      "url": "https://www.omanobserver.om/article/1191554/oman/as-khareef-begins-today-dhofar-gears-up-for-visitors",
+      "supports": "2026 khareef season until 21 September; National Centre for Statistics and Information: 1,070,738 Khareef Dhofar visitors in 2025; visitors from Oman and abroad; khareef is the commercial season for hotels",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Oman Observer: Frankincense Land Museum, a prominent cultural landmark in Dhofar",
+      "url": "https://www.omanobserver.om/ampArticle/70994",
+      "supports": "Frankincense Land Museum at Al Baleed Archaeological Park, about 5 km from the city centre on the coastal strip; History Hall with six sections and Maritime Hall",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Oman Observer: Darbat, Salalah's must-see gem",
+      "url": "https://www.omanobserver.om/article/1195264/oman/tourism/darbat-salalahs-must-see-gem",
+      "supports": "Wadi Darbat in the Wilayat of Taqah: freshwater lakes, waterfalls of more than 100 metres, caves; green in the khareef; Ghadya Heights viewpoint; Ain Aan at the northern edge of the valley flows year-round",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Oman Observer: Dhofar's real attraction is on the plate",
+      "url": "https://www.omanobserver.om/article/1193840/features/food/dhofars-real-attraction-is-on-the-plate",
+      "supports": "Roadside fresh coconuts in the khareef; madhbi (lamb or camel cooked on heated stones); Dhofari mishkak with cloves, cardamom, cinnamon and pepper; camel milk; regag, lahooh and kak breads baked in clay ovens or on griddles",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Times of Oman: Over 125 cultural and artistic events scheduled for Khareef Dhofar Season 2026",
+      "url": "https://timesofoman.com/article/173046-over-125-cultural-and-artistic-events-scheduled-for-khareef-dhofar-season-2026",
+      "supports": "Dhofar Municipality: Khareef Dhofar Season 2026 events from 21 June to 21 September, 125 cultural, artistic, sporting and entertainment events",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "World Meteorological Organization, World Weather Information Service: Salalah",
+      "url": "https://worldweather.wmo.int/en/json/113_en.json",
+      "supports": "Salalah monthly climate 1986–2009 (Directorate General of Meteorology): October to April mean maximum 27.5–31.8°C, 0.1–1.5 rain days a month",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Experience Oman (Ministry of Heritage and Tourism): Wadi Darbat",
+      "url": "https://experienceoman.om/destinations/dhofar/wadi-darbat",
+      "supports": "Wadi Darbat in the mountains overlooking the site of Khor Rori, just after Taqah; a ribbon of small lakes, replenished in the khareef, some of which may remain throughout the year",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Oman Observer (18 August 2019): Sumhuram, frankincense port of yesteryear",
+      "url": "https://www.omanobserver.om/ampArticle/26396",
+      "supports": "Sumhuram, also known as Khor Rori, 3rd century BC to 5th century AD, the most important pre-Islamic settlement in Dhofar, on the World Heritage List; houses, frankincense storerooms, temples, market place linked to the port, a well 25 m deep",
+      "checkedOn": "2026-11-28"
+    }
+  ],
+  "photos": [
+    "salalah-1",
+    "salalah-2",
+    "salalah-3",
+    "salalah-4",
+    "salalah-5"
+  ],
+  "publishedAt": "2026-11-28",
+  "modifiedAt": "2026-11-28",
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Writer draft, 2026-11-28 (salalah). Opens with France's advice (29 October 2026) as the brief asks; the shared advisory wording appears once, in section 0. No route towards the Yemen border or Duqm; Mughsail is the western limit.",
+      "UNESCO's page (whc.unesco.org/en/list/1010) showed a bot check ('Just a moment...'); not opened and not cited. Heritage facts rest on experienceoman.om (Ministry) and the Oman Observer (Ministry of Information daily).",
+      "Outside the khareef: the lakes 'may remain throughout the year' (Experience Oman Wadi Darbat page); Sumhuram rests on an Oman Observer feature of 18 August 2019 (UNESCO page behind a bot check). 'Above the lagoon of Khor Rori' was cut (no page places the ruins above the lagoon).",
+      "Hotels: per the precheck rule, hotelBases are areas only (no named hotels or rates in a destination guide); the Kayak sources were removed. 'Al Haffa' (unsourced) replaced by 'Al Baleed' (coastal strip, about 5 km from the centre, Observer 70994); no rate comparison between seasons is made.",
+      "Gaps left: no all-in budget section, offers empty (we do not sell tours into an area France advises against; the coordinator may decide otherwise). Flight fares and frequencies Muscat-Salalah are left to transport-oman. Festival dates are owned by festivals-and-events-oman; the 2026 khareef dates are given in the past tense.",
+      "Food box: five items from the Oman Observer food feature; 'whereToLook' names kinds of places, not businesses (no own-site source for a named restaurant).",
+      "2026-11-28: shared advisory sentence updated with Germany's advice (Auswärtiges Amt, Stand 28.11.2026: Musandam exclave and the immediate Yemen border region), read with readpage.py.",
+      "Answer box has no two key prices: no official ticket price for the Frankincense Land Museum or Al Baleed could be found in the time, and hotel rates are excluded by the precheck rule. Open item.",
+      "Photos: five approved (Wadi Darbat green in the khareef as hero, overcast as the khareef is; Al Baleed ruins; Darbat cascades; Mughsail blowhole; Mughsail cliffs); contact sheets and -800 files viewed.",
+      "Checks 2026-11-28: article_check shows only the missing factCheckedOn (left unset per the brief) and link targets of sibling guides not yet written; edition_lint: no findings for this guide.",
+      "Prechecked by Claude (Opus) on 2026-11-28: 43 claims (ok 25, fixed 12, softened 2, removed 0, unverifiable 0, general 4); voice rewritten; open: answer box still lacks two key prices (no official Al Baleed or Frankincense Land Museum fee page found; the 2023 Ministry fee decision, Times of Oman 15 Jan 2023, may not cover parks run by the Office of the Adviser for Cultural Affairs), SLL code not on an official page read, Sumhuram rests on a 2019 Oman Observer feature (UNESCO page behind a bot check)."
+    ]
   },
-  {
-   "title": "Salalah town and the frankincense port of Al Baleed",
-   "paragraphs": [
-    "Dhofar calls itself the Land of Frankincense, and the trade in the resin built its old cities. Two of them, Al Baleed and Sumhuram, are UNESCO World Heritage sites. Al Baleed lies on the coastal strip of Salalah, about 5 km from the city centre, where the excavated ruins of the medieval port stand in an archaeological park by the sea.",
-    "The Frankincense Land Museum inside the park is the place to start. Its History Hall walks through Oman's geography, its ancient past, the Land of Frankincense, the coming of Islam and the country's modern history; its Maritime Hall tells of Oman's seafaring, trade by sea and the building of ships. Give the museum and the ruins a morning, then spend the afternoon on the beach and in the town's markets.",
-    "Ain Sahalnoot, a perennial spring near central Salalah, is an easy short trip if you have a car."
-   ]
-  },
-  {
-   "title": "East of Salalah: Wadi Darbat, Sumhuram and Mirbat",
-   "paragraphs": [
-    "The day east follows the coast through Taqah. Just beyond it, Wadi Darbat lies hidden in the mountains above the old harbour of Khor Rori: freshwater lakes, caves and, in the khareef, waterfalls that drop more than 100 metres over the cliffs. Ghadya Heights gives a view down over the whole valley. Outside the khareef the falls usually stop and the lakes shrink, but the valley stays green longer than the coast.",
-    "Below Darbat, the ruins of Sumhuram stand above the lagoon of Khor Rori. It was one of the frankincense ports, and with Al Baleed it is one of Dhofar's two UNESCO-listed ancient cities. Further east, Mirbat Castle overlooks the old seaport and the traditional market of Mirbat, the end of the day's drive before you turn back to Salalah."
-   ]
-  },
-  {
-   "title": "West of Salalah: the blowholes at Mughsail",
-   "paragraphs": [
-    "Mughsail, west of Salalah, is the coast's best-known sight. Small holes in the rock just above the sea send fountains of seawater high into the air when the sea is a little rough, with a roar like something rising from below. Al Marnif Cave, above the blowholes, gives shade and a view of the sea.",
-    "Mughsail Beach runs for six kilometres of white sand, with shelters along it for a picnic. The Mughsail area also has some of the most accessible frankincense trees in Dhofar, and when they flower, bees make frankincense honey. Turn back here: the road west continues towards the Yemen border, which this guide does not cover."
-   ]
-  },
-  {
-   "title": "Flights from Muscat and where to sleep in Salalah",
-   "paragraphs": [
-    "Salalah is reached by air through Salalah International Airport (SLL), or by road from Muscat, a drive of about 1,000 km, much of it through empty desert. Fly from Muscat and hire a car at the airport for the two day trips; the [transport guide](oman/transport-oman) covers the flights and the hire cars.",
-    "Stay all three nights in one place on the beach side of the city, between the centre and Al Baleed, so both day trips start on the coast road. Rates follow the khareef, when Gulf visitors fill the hotels, so book early for June to September; outside it, rooms are far cheaper. The [where-to-stay guide](oman/where-to-stay-oman) explains why Salalah sits outside our northern routes."
-   ]
-  }
- ],
- "faqs": [
-  {
-   "q": "Is it safe to travel to Salalah?",
-   "a": "France advises against travel to the Salalah region except for an imperative reason, and Canada against non-essential travel to all of Oman. Read your own government's advice before you book; if you go, stay away from the Yemen border."
-  },
-  {
-   "q": "When is the khareef in Salalah?",
-   "a": "From June to September. In 2026 it ran from 21 June to 21 September, bringing mist, light rain, green hills and the busiest hotel weeks of the year."
-  },
-  {
-   "q": "How many nights do I need in Salalah?",
-   "a": "Three: one day for the town and Al Baleed, one east to Wadi Darbat, Sumhuram and Mirbat, and one west to Mughsail."
-  },
-  {
-   "q": "What is at Al Baleed?",
-   "a": "The ruins of a medieval frankincense port, a UNESCO World Heritage site, and the Frankincense Land Museum with its History Hall and Maritime Hall, about 5 km from the city centre."
-  },
-  {
-   "q": "Is Salalah on your Oman itineraries?",
-   "a": "No. Because of France's advice, our seven- and ten-day routes stay in northern Oman, starting and ending in Muscat."
-  }
- ],
- "hotelBases": [
-  {
-   "name": "Salalah beach side",
-   "address": "Al Haffa, Salalah, Oman",
-   "note": "Between the city centre and Al Baleed, for all three nights."
-  },
-  {
-   "name": "Salalah city centre",
-   "address": "Salalah, Dhofar, Oman",
-   "note": "The alternative for a cheaper room near the markets."
-  }
- ],
- "airport": {
-  "iata": "SLL",
-  "name": "Salalah International Airport",
-  "address": "Salalah International Airport, Salalah, Oman",
-  "onward": "Hire a car at the airport for the days east and west; the [transport guide](oman/transport-oman) covers the flights from Muscat."
- },
- "offers": [],
- "cta": "Read your government's advice first; if you go, book the flights from Muscat, then three nights on the beach side of Salalah and a hire car for the two day trips.",
- "related": [
-  "first-trip-oman",
-  "health-and-safety-oman",
-  "transport-oman",
-  "best-time-oman",
-  "festivals-and-events-oman",
-  "musandam"
- ],
- "sources": [
-  {
-   "label": "France Diplomatie: Oman, Dernières minutes et alertes",
-   "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/oman/",
-   "supports": "Updated 29 October 2026: travel to the regions of Salalah, Duqm and Musandam and to the Yemen border advised against except for an imperative reason",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Government of Canada: Travel advice for Oman",
-   "url": "https://travel.gc.ca/destinations/oman",
-   "supports": "Avoid non-essential travel to Oman due to the volatile security situation in the region; avoid approaching the Yemeni border; last updated 6 August 2026",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "UK FCDO: Oman travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/oman",
-   "supports": "Regional tensions: possible flight cancellations, airspace closures and travel disruption; airports and airspace could close at short notice",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Auswärtiges Amt: Oman, Reise- und Sicherheitshinweise",
-   "url": "https://www.auswaertiges-amt.de/de/service/laender/oman-node/omansicherheit-204160",
-   "supports": "As of 28 November 2026: travel to the Musandam exclave on the Strait of Hormuz and to the immediate border region with Yemen is advised against; the Muscat-Salalah road is 1,000 km long",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Experience Oman (Ministry of Heritage and Tourism): Dhofar",
-   "url": "https://experienceoman.om/destinations/dhofar",
-   "supports": "Land of Frankincense; Sumhuram and Al Baleed UNESCO World Heritage sites; Khareef season June to September with mist and light showers; Khareef Dhofar Tourism Festival; Salalah International Airport; Wadi Darbat in the mountains over Khor Rori just after Taqah; Mirbat Castle overlooking the old seaport and market; Ain Sahalnoot, a perennial spring near central Salalah",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Experience Oman (Ministry of Heritage and Tourism): Al Mughsail Beach",
-   "url": "https://experienceoman.om/destinations/dhofar/al-mughsail-beach",
-   "supports": "Blowholes west of Salalah; Al Marnif Cave overlooking them; six kilometres of white sand with shelters; accessible frankincense trees and frankincense honey",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Oman Observer: As Khareef begins today, Dhofar gears up for visitors",
-   "url": "https://www.omanobserver.om/article/1191554/oman/as-khareef-begins-today-dhofar-gears-up-for-visitors",
-   "supports": "2026 khareef season from 21 June to 21 September; 1,070,738 Khareef Dhofar visitors in 2025",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Oman Observer: Frankincense Land Museum, a prominent cultural landmark in Dhofar",
-   "url": "https://www.omanobserver.om/ampArticle/70994",
-   "supports": "Frankincense Land Museum at Al Baleed Archaeological Park, about 5 km from the city centre on the coastal strip; History Hall with six sections and Maritime Hall",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Oman Observer: Darbat, Salalah's must-see gem",
-   "url": "https://www.omanobserver.om/article/1195264/oman/tourism/darbat-salalahs-must-see-gem",
-   "supports": "Wadi Darbat in the Wilayat of Taqah: freshwater lakes, waterfalls of more than 100 metres, caves; green in the khareef; Ghadya Heights viewpoint",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Oman Observer: Dhofar's real attraction is on the plate",
-   "url": "https://www.omanobserver.om/article/1193840/features/food/dhofars-real-attraction-is-on-the-plate",
-   "supports": "Roadside fresh coconuts in the khareef; madhbi (lamb or camel cooked on heated stones); Dhofari mishkak with cloves, cardamom, cinnamon and pepper; camel milk; regag, lahooh and kak breads baked in clay ovens or on griddles",
-   "checkedOn": "2026-11-28"
-  }
- ],
- "photos": [
-  "salalah-1",
-  "salalah-2",
-  "salalah-3",
-  "salalah-4",
-  "salalah-5"
- ],
- "publishedAt": "2026-11-28",
- "modifiedAt": "2026-11-28",
- "review": {
-  "status": "drafted",
-  "notes": [
-   "Writer draft, 2026-11-28 (salalah). Opens with France's advice (29 October 2026) as the brief asks; the shared advisory wording appears once, in section 0. No route towards the Yemen border or Duqm; Mughsail is the western limit.",
-   "UNESCO's page (whc.unesco.org/en/list/1010) showed a bot check ('Just a moment...'); not opened and not cited. Heritage facts rest on experienceoman.om (Ministry) and the Oman Observer (Ministry of Information daily).",
-   "Not sourced from an official page and worded generally: 'outside the khareef the falls usually stop and the lakes shrink' and 'the cool, dry months from about October to April' (general climate knowledge; best-time-oman owns the months). The description of Sumhuram as a frankincense port above the Khor Rori lagoon rests on the Dhofar page naming Sumhuram among the frankincense monuments plus general knowledge.",
-   "Hotels: per the precheck rule, hotelBases are areas only (no named hotels or rates in a destination guide); the Kayak sources were removed. 'Rooms are far cheaper outside the khareef' rests on the khareef visitor numbers, not a rate page.",
-   "Gaps left: no all-in budget section, offers empty (we do not sell tours into an area France advises against; the coordinator may decide otherwise). Flight fares and frequencies Muscat-Salalah are left to transport-oman. Festival dates are owned by festivals-and-events-oman; the 2026 khareef dates are given in the past tense.",
-   "Food box: five items from the Oman Observer food feature; 'whereToLook' names kinds of places, not businesses (no own-site source for a named restaurant).",
-   "2026-11-28: shared advisory sentence updated with Germany's advice (Auswärtiges Amt, Stand 28.11.2026: Musandam exclave and the immediate Yemen border region), read with readpage.py.",
-   "Answer box has no two key prices: no official ticket price for the Frankincense Land Museum or Al Baleed could be found in the time, and hotel rates are excluded by the precheck rule. Open item.",
-   "Photos: five approved (Wadi Darbat green in the khareef as hero, overcast as the khareef is; Al Baleed ruins; Darbat cascades; Mughsail blowhole; Mughsail cliffs); contact sheets and -800 files viewed.",
-   "Checks 2026-11-28: article_check shows only the missing factCheckedOn (left unset per the brief) and link targets of sibling guides not yet written; edition_lint: no findings for this guide."
-  ]
- },
- "food": [
-  {
-   "name": "Fresh coconut",
-   "description": "In the khareef, roadside vendors open fresh coconuts to drink on the spot, a seasonal ritual for visitors and a sign of how tropical Dhofar's coast is.",
-   "whereToLook": "Coconut and fruit stalls along the roads around Salalah.",
-   "mealPlan": "A stop on the drive east or west."
-  },
-  {
-   "name": "Madhbi",
-   "description": "A Bedouin way of cooking: lamb or camel meat laid directly on heated stones, which seal in the juices and give it a smoky crust.",
-   "whereToLook": "Restaurants and grills in Salalah that serve Dhofari meat.",
-   "mealPlan": "Dinner after the day at Mughsail."
-  },
-  {
-   "name": "Mishkak",
-   "description": "Charcoal-grilled skewers seasoned in Dhofar with cloves, cardamom, cinnamon and pepper, a reminder of the old trade with India and East Africa.",
-   "whereToLook": "Roadside grills in Salalah in the evening.",
-   "mealPlan": "An evening snack in town."
-  },
-  {
-   "name": "Camel milk",
-   "description": "Slightly salty and earthy, camel milk sustained Bedouin travellers for generations and is still offered as a taste of Omani hospitality.",
-   "whereToLook": "Stalls and shops in Salalah that sell local dairy.",
-   "mealPlan": "With breakfast or on the road east."
-  },
-  {
-   "name": "Lahooh and regag breads",
-   "description": "Traditional flatbreads baked in clay ovens or on hot griddles, still made the old way and served with almost every meal.",
-   "whereToLook": "Traditional Omani restaurants in Salalah.",
-   "mealPlan": "With lunch on the town day."
-  }
- ],
- "foodSection": 5
+  "food": [
+    {
+      "name": "Fresh coconut",
+      "description": "In the khareef, roadside vendors open fresh coconuts to drink on the spot, a seasonal ritual for visitors and a sign of how tropical Dhofar's coast is.",
+      "whereToLook": "Coconut and fruit stalls along the roads around Salalah.",
+      "mealPlan": "A stop on the drive east or west."
+    },
+    {
+      "name": "Madhbi",
+      "description": "A Bedouin way of cooking: lamb or camel meat laid directly on heated stones, which seal in the juices and give it a smoky crust.",
+      "whereToLook": "Restaurants and grills in Salalah that serve Dhofari meat.",
+      "mealPlan": "Dinner after the day at Mughsail."
+    },
+    {
+      "name": "Mishkak",
+      "description": "Charcoal-grilled skewers seasoned in Dhofar with cloves, cardamom, cinnamon and pepper, a reminder of the old trade with India and East Africa.",
+      "whereToLook": "Roadside grills in Salalah in the evening.",
+      "mealPlan": "An evening snack in town."
+    },
+    {
+      "name": "Camel milk",
+      "description": "Slightly salty and earthy, camel milk sustained Bedouin travellers for generations and is still offered as a taste of Omani hospitality.",
+      "whereToLook": "Stalls and shops in Salalah that sell local dairy.",
+      "mealPlan": "With breakfast or on the road east."
+    },
+    {
+      "name": "Lahooh and regag breads",
+      "description": "Traditional flatbreads baked in clay ovens or on hot griddles, still made the old way and served with almost every meal.",
+      "whereToLook": "Traditional Omani restaurants in Salalah.",
+      "mealPlan": "With lunch on the town day."
+    }
+  ],
+  "foodSection": 5
 }

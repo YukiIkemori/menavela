@@ -1,199 +1,237 @@
 {
- "slug": "musandam",
- "region": "dhofar-and-musandam",
- "name": "Musandam",
- "kind": "destination",
- "title": "Musandam: Khasab, the dhow cruise to Khor Ash Sham and the travel advice",
- "description": "France and Germany advise against travel to Musandam. If you must go: Khasab, the dhow cruise, Telegraph Island, how to get there and where to stay.",
- "intro": "France advises against travel to Musandam except for an imperative reason, and Germany advises against travel to the Musandam exclave, so Musandam is not part of our Oman routes. This guide is for readers who travel there all the same. Musandam is the Omani peninsula on the Strait of Hormuz, cut off from the rest of the country by the United Arab Emirates: steep bare mountains dropping into calm inlets of the sea, small fishing villages reachable only by boat, and the town of Khasab with its fort above the harbour.",
- "answer": "France advises against travel to Musandam except for an imperative reason, Germany against travel to the Musandam exclave, and Canada against non-essential travel to all of Oman; read your own government's advice first. If you still go, book two nights in Khasab: one day on a dhow cruise to Khor Ash Sham, 17 km from Khasab harbour, with Telegraph Island and the dolphins, and one for Khasab Fort and the town. Book the flight or ferry first, then the room and the dhow day.",
- "duration": "3 days / 2 nights in Khasab",
- "base": "Khasab, near the harbour",
- "season": "Musandam is a winter destination: the cooler months, roughly October to April, are the season for dhow cruises and walks, and hotel rates are highest in midwinter. Summer is very hot and humid on the water.",
- "province": "Musandam",
- "coordinates": [
-  56.2444,
-  26.1797
- ],
- "searchIntent": "whether to visit Musandam under the travel advice, Khasab, the dhow cruise to Khor Ash Sham, Telegraph Island, how to get there and where to stay",
- "keywords": [
-  "Musandam travel advice",
-  "Khasab dhow cruise",
-  "Khor Ash Sham",
-  "Telegraph Island Musandam",
-  "Khasab Fort",
-  "where to stay in Khasab"
- ],
- "stayProfile": "city",
- "stayText": "Compare stays in {places}. Keep both nights in Khasab, near the harbour where the dhows leave.",
- "staySection": 3,
- "foodSection": 3,
- "sections": [
-  {
-   "title": "France and Germany advise against Musandam",
-   "paragraphs": [
-    "France advises its citizens against travel to Musandam except for an imperative reason, and Germany advises against travel to the Musandam exclave on the Strait of Hormuz. That advice covers this whole guide, which is why Musandam is not part of our seven- and ten-day routes. Governments differ: Canada advises against non-essential travel to Oman as a whole; France advises against the Salalah region, Duqm, Musandam and the Yemen border except for an imperative reason; Germany advises against travel to Musandam and the immediate Yemen border region; the UK warns of regional tensions that can close airspace at short notice. Read [health and safety](oman/health-and-safety-oman) and your own government's advice before you book.",
-    "If you go, keep your plans flexible: the UK warns that flights in the region can be cancelled and airspace closed at short notice, and Musandam's land links pass through the United Arab Emirates."
-   ]
+  "slug": "musandam",
+  "region": "dhofar-and-musandam",
+  "name": "Musandam",
+  "kind": "destination",
+  "title": "Musandam: Khasab, the dhow cruise to Khor Ash Sham and the travel advice",
+  "description": "France and Germany advise against travel to Musandam. If you must go: Khasab, the dhow cruise, Telegraph Island, how to get there and where to stay.",
+  "intro": "France advises against travel to Musandam except for an imperative reason, and Germany advises against travel to the Musandam exclave. For that reason Musandam is not part of our Oman routes, and this guide is for readers who travel there all the same. Musandam is the Omani exclave on the Strait of Hormuz, separated from the rest of the country by the United Arab Emirates. Steep mountains fall into calm water, small fishing villages such as Nadafi and Qanaha line the inlets, and the town of Khasab has a castle overlooking the strait.",
+  "answer": "France advises against travel to Musandam except for an imperative reason. Germany advises against travel to the Musandam exclave, and Canada against non-essential travel to all of Oman. Read your own government's advice first. If you still go, book two nights in Khasab. Spend one day on a dhow cruise to Khor Ash Sham, 17 km from Khasab harbour, with Telegraph Island and the dolphins, and the other at Khasab Fort and in the town. Khasab Tours lists a full-day dhow cruise on a shared boat at OMR 20 per person. At the UAE road border posts, the AED 30 fee is paid by card only. Book the flight or ferry first, then the room and the dhow day.",
+  "duration": "3 days / 2 nights in Khasab",
+  "base": "Khasab, near the harbour",
+  "season": "Musandam is a winter destination: Oman's winter runs from November to early March, and the National Ferries Company's busiest months in Musandam are November to February. Summer, June to August, brings 35-45°C in lowland areas.",
+  "province": "Musandam",
+  "coordinates": [
+    56.2444,
+    26.1797
+  ],
+  "searchIntent": "whether to visit Musandam under the travel advice, Khasab, the dhow cruise to Khor Ash Sham, Telegraph Island, how to get there and where to stay",
+  "keywords": [
+    "Musandam travel advice",
+    "Khasab dhow cruise",
+    "Khor Ash Sham",
+    "Telegraph Island Musandam",
+    "Khasab Fort",
+    "where to stay in Khasab"
+  ],
+  "stayProfile": "city",
+  "stayText": "Compare stays in {places}. Keep both nights in Khasab, near the harbour where the dhows leave.",
+  "staySection": 3,
+  "foodSection": 3,
+  "sections": [
+    {
+      "title": "France and Germany advise against Musandam",
+      "paragraphs": [
+        "Because France and Germany advise against travel there, Musandam is not part of our seven- and ten-day routes. Governments differ: Canada advises against non-essential travel to Oman as a whole; France advises against the Salalah region, Duqm, Musandam and the Yemen border except for an imperative reason; Germany advises against travel to Musandam and the immediate Yemen border region; the UK warns of regional tensions that can close airspace at short notice. Read [health and safety](oman/health-and-safety-oman) and your own government's advice before you book.",
+        "If you go, keep your plans flexible, because Musandam's land links pass through the United Arab Emirates."
+      ]
+    },
+    {
+      "title": "Khasab and the fjords of the Strait of Hormuz",
+      "paragraphs": [
+        "Musandam faces three seas at once, the Sea of Oman, the Arabian Gulf and the Strait of Hormuz, and its scenery is steep mountains falling straight into calm water. The governorate has four wilayats: Khasab, known for its forts; Bukha, for its sandy beaches; Dibba, for its mountain and coastal scenery; and Madha, an enclave known for its freshwater springs and valleys, with a small museum of archaeological and heritage finds.",
+        "Khasab is the base. Its fort, Khasab Castle, overlooks the Strait of Hormuz from its defensive towers, and Khasab harbour is where the dhow cruises start. Two nights give you one full day on the water and one for the fort, the town and a drive into the mountains."
+      ]
+    },
+    {
+      "title": "A dhow day to Khor Ash Sham and Telegraph Island",
+      "paragraphs": [
+        "A cruise on a traditional dhow is the way to see Musandam. A day tour goes to Khor Ash Sham, the inlet 17 km from Khasab harbour, past small fishing villages such as Nadafi and Qanaha. The Public Authority for Electricity and Water provides these villages with fresh-water tanks free of charge. The water in the inlet is calm, so the day includes swimming and snorkelling, and sometimes kayaking or fishing. Dolphins often leap around the boats, and watching them is what brings most visitors.",
+        "Telegraph Island, Jazirat al Maqlab, is the other landmark of the cruise: the British laid the first telegraph cable here in 1864, on its route from India to Iraq, and the island was manned for ten years. Remnants of the station building still stand.",
+        "Khasab Tours, an operator in Musandam since 1992, lists a full-day dhow cruise on a shared boat at OMR 20 per person, with dolphin watching and snorkelling."
+      ],
+      "asOf": "2026-11-28"
+    },
+    {
+      "title": "Getting to Khasab and where to sleep",
+      "paragraphs": [
+        "Khasab can be reached by air, by sea and by land. Oman Air flies Muscat–Khasab up to four times a week in winter 2026/27, to Khasab Airport (KHS). The National Ferries Company runs high-speed catamarans between Shinas and Musandam. From the UAE, the road crosses at Al Darah, coming from Ras Al Khaimah, or at Wam, near Dibba. Hire cars are no longer allowed into Musandam through these crossings, and the AED 30 fee is paid by card only. Read the [transport guide](oman/transport-oman) for the flights and ferries and the [entry guide](oman/entry-oman) before you cross a land border.",
+        "Stay both nights in Khasab, close to the harbour where the dhows leave in the morning. The [where-to-stay guide](oman/where-to-stay-oman) explains why Musandam sits outside our northern routes."
+      ],
+      "asOf": "2026-11-28"
+    }
+  ],
+  "food": [
+    {
+      "name": "Fish with rice",
+      "description": "Traditional Omani cooking keeps to local ingredients such as fish, rice and dates. Khasab is a fishing harbour, so look for fish with rice.",
+      "whereToLook": "Small restaurants around Khasab harbour and in the town centre.",
+      "mealPlan": "Dinner after the dhow day."
+    },
+    {
+      "name": "Harees",
+      "description": "A savoury porridge of cracked wheat and meat, simmered for hours until smooth and flavoured with ghee, cinnamon and cardamom, often served with dates.",
+      "whereToLook": "Omani restaurants in Khasab, especially in Ramadan and on feast days.",
+      "mealPlan": "Lunch on the town day."
+    },
+    {
+      "name": "Omani halwa",
+      "description": "A sticky sweet of sugar, saffron and rose water, a favourite among Omanis and often served as a dessert after the evening meal.",
+      "whereToLook": "Sweet shops in Khasab.",
+      "mealPlan": "After dinner."
+    },
+    {
+      "name": "Luqaimat",
+      "description": "Small balls of fried dough drizzled with syrup, a favourite sweet across Oman.",
+      "whereToLook": "Cafes and sweet stalls in Khasab.",
+      "mealPlan": "An evening snack in town."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is it safe to travel to Musandam?",
+      "a": "France advises against travel to Musandam except for an imperative reason, and Germany advises against travel to the Musandam exclave. Read your own government's advice before you book."
+    },
+    {
+      "q": "How many nights do I need in Khasab?",
+      "a": "Two: one full day on a dhow cruise to Khor Ash Sham and Telegraph Island, and one for Khasab Fort and the town."
+    },
+    {
+      "q": "How far is Khor Ash Sham from Khasab?",
+      "a": "Khor Ash Sham is 17 km from Khasab harbour. A day tour on a dhow goes there."
+    },
+    {
+      "q": "How do I get to Musandam?",
+      "a": "You can fly to Khasab Airport (KHS) from Muscat: Oman Air flies up to four times a week in winter 2026/27. The National Ferries Company runs high-speed catamarans from Shinas. By road you cross the UAE, and hire cars are no longer allowed across the border. The transport and entry guides cover each route."
+    },
+    {
+      "q": "Is Musandam on your Oman itineraries?",
+      "a": "No. Because of the French and German advice, our seven- and ten-day routes stay in northern Oman, starting and ending in Muscat."
+    }
+  ],
+  "hotelBases": [
+    {
+      "name": "Khasab",
+      "address": "Khasab, Musandam, Oman",
+      "note": "Both nights, near the harbour where the dhows leave."
+    }
+  ],
+  "airport": {
+    "iata": "KHS",
+    "name": "Khasab Airport",
+    "address": "Khasab Airport, Khasab, Musandam, Oman",
+    "onward": "Take a taxi from the airport into Khasab town and its harbour; the [transport guide](oman/transport-oman) covers the flights from Muscat."
   },
-  {
-   "title": "Khasab and the fjords of the Strait of Hormuz",
-   "paragraphs": [
-    "Musandam faces three seas at once, the Sea of Oman, the Arabian Gulf and the Strait of Hormuz, and its scenery is steep mountains falling straight into calm water. The governorate has four wilayats: Khasab, known for its forts; Bukha, for its sandy beaches; Dibba, for its mountain and coastal scenery; and Madha, an enclave known for its freshwater springs and valleys, with a small museum of archaeological and heritage finds.",
-    "Khasab is the base. Its fort, Khasab Castle, overlooks the Strait of Hormuz from its defensive towers, and the harbour below it is where the dhows leave for the inlets. Two nights give you one full day on the water and one for the fort, the town and a drive into the mountains."
-   ]
-  },
-  {
-   "title": "A dhow day to Khor Ash Sham and Telegraph Island",
-   "paragraphs": [
-    "A cruise on a traditional dhow is the way to see Musandam. The usual day goes to Khor Ash Sham, the long inlet 17 km from Khasab harbour, past villages where the only links are by boat and the fresh-water tanks are supplied by the state. The water inside is calm, so the day includes swimming, snorkelling and sometimes kayaking or fishing, and dolphins often leap around the boats; watching them is what brings most visitors.",
-    "Telegraph Island, Jazirat al Maqlab, sits in the inlet: the British laid a telegraph cable here in 1864 on its route from India to Iraq, and the ruins of the station still stand on the rock. Most dhow days stop beside it and moor for lunch in a quiet bay.",
-    "Book the cruise through your hotel or a Khasab operator. Full-day trips with lunch and half-day trips with dolphin watching both leave from the harbour in the morning."
-   ]
-  },
-  {
-   "title": "Getting to Khasab and where to sleep",
-   "paragraphs": [
-    "Khasab can be reached by air, by sea and by land. Khasab Airport (KHS) has flights from Muscat, the National Ferries Company sails along the coast, and the road from the north of the UAE crosses the border into Musandam; each route has its own rules, so read the [transport guide](oman/transport-oman) for the flights and ferries and the [entry guide](oman/entry-oman) before you cross a land border.",
-    "Stay both nights in Khasab, close to the harbour where the dhows leave in the morning. The [where-to-stay guide](oman/where-to-stay-oman) explains why Musandam sits outside our northern routes."
-   ]
+  "offers": [],
+  "cta": "Read your government's advice first; if you go, book the flight or ferry to Khasab, then two nights in town and the dhow day.",
+  "related": [
+    "first-trip-oman",
+    "health-and-safety-oman",
+    "transport-oman",
+    "entry-oman",
+    "best-time-oman",
+    "salalah"
+  ],
+  "sources": [
+    {
+      "label": "France Diplomatie: Oman, Dernières minutes et alertes",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/oman/",
+      "supports": "Updated 29 October 2026: travel to the regions of Salalah, Duqm and Musandam and to the Yemen border advised against except for an imperative reason",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Auswärtiges Amt: Oman, Reise- und Sicherheitshinweise",
+      "url": "https://www.auswaertiges-amt.de/de/service/laender/oman-node/omansicherheit-204160",
+      "supports": "As of 28 November 2026: travel to the Musandam exclave on the Strait of Hormuz and to the immediate border region with Yemen is advised against",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Government of Canada: Travel advice for Oman",
+      "url": "https://travel.gc.ca/destinations/oman",
+      "supports": "Avoid non-essential travel to Oman due to the volatile security situation in the region; last updated 6 August 2026",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "UK FCDO: Oman travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice/oman",
+      "supports": "Regional tensions: possible flight cancellations, airspace closures and travel disruption; airports and airspace could close at short notice",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Experience Oman (Ministry of Heritage and Tourism): Musandam",
+      "url": "https://experienceoman.om/destinations/musandam",
+      "supports": "Steep mountains and calm seas facing the Sea of Oman, the Arabian Gulf and the Strait of Hormuz; four wilayats Khasab (forts), Bukha (beaches), Dibba (mountain and coast), Madha (springs and valleys); mountain treks, boat tours and diving; reachable by land, sea and air; Madha Museum; Khasab Castle overlooking the Strait of Hormuz",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Oman Observer: Musandam, dream destination for winter (24 December 2016)",
+      "url": "https://www.omanobserver.om/ampArticle/91442",
+      "supports": "Musandam as a winter destination; dhow day tours to Khawr Shim, 17 km from Khasab harbour, with snorkelling, diving, kayaking and fishing; dolphin watching as the main draw; fishing villages such as Nadafi and Qanaha with fresh-water tanks provided free by the Public Authority for Electricity and Water; Telegraph Island (Jazirat al Maqlab), where the British laid the first telegraph cable in 1864, from India to Iraq; the island manned for 10 years; remnants of the building",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Oman Observer: Diverse cuisine reflects Oman's rich history and heritage (11 April 2023)",
+      "url": "https://www.omanobserver.om/article/1135512/features/food/diverse-cuisine-reflects-omans-rich-history-and-heritage",
+      "supports": "Traditional Omani cuisine uses local ingredients such as fish, rice and dates; harees of cracked wheat and meat simmered for several hours, flavoured with ghee, cinnamon and cardamom, served with dates; halwa of sugar, saffron and rose water, a favourite often served after the evening meal; luqaimat, fried dough balls drizzled with syrup",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "url": "https://www.khasabtours.com/",
+      "label": "Khasab Tours: tours in Musandam",
+      "supports": "Operator in Musandam since 1992; full-day dhow cruise on a shared boat with dolphin watching and snorkelling listed at OMR 20 for one person",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "url": "https://www.omanobserver.om/article/1197785/oman/transport/oman-air-launches-winter-schedule-with-new-codeshare-destinations",
+      "label": "Oman Observer: Oman Air launches winter schedule (14 October 2026)",
+      "supports": "Up to four weekly Muscat–Khasab flights in the winter 2026/27 season",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "url": "https://experienceoman.om/about-oman/ways-to-reach",
+      "label": "Experience Oman (Ministry of Heritage and Tourism): Ways to reach",
+      "supports": "High-speed catamarans between Shinas and Musandam; ships dock in Khasab",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "url": "https://www.omanobserver.om/article/1191020/oman/transport/oman-ferries-carry-over-250000-passengers-in-2025",
+      "label": "Oman Observer: Oman ferries carry over 250,000 passengers in 2025 (10 June 2026)",
+      "supports": "Peak ferry demand in the winter tourism period in Musandam from November to February",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/oman/conseils-aux-voyageurs-entree-sejour",
+      "label": "France Diplomatie: Oman, entrée et séjour",
+      "supports": "Musandam border posts at Wam (10 minutes from Dibba port) and Al Dara (from Ras Al Khaimah); hire cars no longer allowed into Musandam; AED 30 fee by bank card only",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "url": "https://experienceoman.om/weather",
+      "label": "Experience Oman (Ministry of Heritage and Tourism): Weather",
+      "supports": "Summer June to August, 35–45°C in lowland areas; winter November to early March",
+      "checkedOn": "2026-11-28"
+    }
+  ],
+  "photos": [
+    "musandam-1",
+    "musandam-2",
+    "musandam-3",
+    "musandam-4",
+    "musandam-5"
+  ],
+  "publishedAt": "2026-11-28",
+  "modifiedAt": "2026-11-28",
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Writer draft, 2026-11-28 (musandam). Opens with France's (29 October 2026) and Germany's (28 November 2026) advice, as the coordinator asked; the shared advisory sentence appears once, in section 0.",
+      "Access: flights to KHS, the National Ferries Company and the UAE land border are stated only as existing, with links to transport-oman and entry-oman (owners). nfc.om returned no readable text. Bukha, Dibba and Madha are described from the Ministry page only; no route is given through the UAE.",
+      "Food: national Omani dishes from an Oman Observer feature (not Musandam-specific); 'fish with rice ... the everyday meal' in Khasab is an inference from 'fish, rice and dates' plus Khasab being a fishing harbour. A reviewer may prefer a Musandam-specific food source.",
+      "Hotels: per the precheck rule, hotelBases is the Khasab area only (no named hotels or rates); Kayak sources removed. Offers empty: we do not sell tours into an area France and Germany advise against; the coordinator may decide otherwise. No all-in budget section.",
+      "Photos: five approved (Khor Ash Sham hero, Khasab Fort, dolphins in Khor Ash Sham, Telegraph Island, a dhow); contact sheets and -800 files viewed.",
+      "Checks 2026-11-28: article_check shows only the missing factCheckedOn (left unset per the brief) and link targets of sibling guides not yet written; edition_lint: no findings for this guide.",
+      "Precheck claims 2026-11-28: unsourced details cut (villages 'reachable only by boat', 'bare' mountains, 'harbour below' the fort, Telegraph Island lunch stop, half-day trips leaving in the morning, 'short taxi ride', halwa with coffee as a welcome, 'roughly October to April' and midwinter hotel rates); season from Experience Oman weather and the Observer ferry report; access facts from Oman Air via the Observer, Experience Oman and France Diplomatie (entry page); answer box now gives Khasab Tours' shared full-day dhow price (OMR 20 per person, listed as sold out on the day read; page text saved in .work/precheck/oman/pages/khasabtours-home-2026-11-28.txt) and the AED 30 border fee. The Musandam Observer feature is from 24 December 2016 (edited 28 November 2026).",
+      "Prechecked by Claude (Opus) on 2026-11-28: 26 claims (ok 19, fixed 6 in round 1, softened 0, removed 0, unverifiable 0; general 7); voice rewritten (advisory said once in section 0 plus answer/intro/FAQ, UK clause no longer repeated, long sentences split for translation, 'operator in Musandam since 1992' per khasabtours.com); open: Khasab Tours' OMR 20 shared full-day dhow was shown Sold Out on 28 Nov 2026; Experience Oman names the ferry operator 'Oman National ships Company' (guide uses National Ferries Company, per Observer 10 Jun 2026); food items are national Omani dishes, not Musandam-specific; airport taxi onward line unsourced; offers empty by design; factCheckedOn unset."
+    ]
   }
- ],
- "food": [
-  {
-   "name": "Fish with rice",
-   "description": "Omani cooking keeps to local fish, rice and dates, and in a fishing town like Khasab the day's catch, grilled or cooked in a spiced sauce with rice, is the everyday meal.",
-   "whereToLook": "Small restaurants around Khasab harbour and in the town centre.",
-   "mealPlan": "Dinner after the dhow day."
-  },
-  {
-   "name": "Harees",
-   "description": "A savoury porridge of cracked wheat and meat, simmered for hours until smooth and flavoured with ghee, cinnamon and cardamom, often served with dates.",
-   "whereToLook": "Omani restaurants in Khasab, especially in Ramadan and on feast days.",
-   "mealPlan": "Lunch on the town day."
-  },
-  {
-   "name": "Omani halwa",
-   "description": "A sticky sweet of sugar, saffron and rose water, served in small portions with coffee as the sign of a welcome.",
-   "whereToLook": "Sweet shops in Khasab, or with coffee at your hotel.",
-   "mealPlan": "After dinner."
-  },
-  {
-   "name": "Luqaimat",
-   "description": "Small balls of fried dough drizzled with syrup, a favourite sweet across Oman.",
-   "whereToLook": "Cafes and sweet stalls in Khasab.",
-   "mealPlan": "An evening snack in town."
-  }
- ],
- "faqs": [
-  {
-   "q": "Is it safe to travel to Musandam?",
-   "a": "France advises against travel to Musandam except for an imperative reason, and Germany against travel to the Musandam exclave. Read your own government's advice before you book."
-  },
-  {
-   "q": "How many nights do I need in Khasab?",
-   "a": "Two: one full day on a dhow cruise to Khor Ash Sham and Telegraph Island, and one for Khasab Fort and the town."
-  },
-  {
-   "q": "How far is Khor Ash Sham from Khasab?",
-   "a": "About 17 km from Khasab harbour, which a dhow covers as part of a half-day or full-day cruise."
-  },
-  {
-   "q": "How do I get to Musandam?",
-   "a": "By air to Khasab Airport (KHS) from Muscat, by the National Ferries Company's boats, or by road through the UAE; the transport and entry guides cover each."
-  },
-  {
-   "q": "Is Musandam on your Oman itineraries?",
-   "a": "No. Because of the French and German advice, our seven- and ten-day routes stay in northern Oman, starting and ending in Muscat."
-  }
- ],
- "hotelBases": [
-  {
-   "name": "Khasab",
-   "address": "Khasab, Musandam, Oman",
-   "note": "Both nights, near the harbour where the dhows leave."
-  }
- ],
- "airport": {
-  "iata": "KHS",
-  "name": "Khasab Airport",
-  "address": "Khasab Airport, Khasab, Musandam, Oman",
-  "onward": "Khasab town and its harbour are a short taxi ride from the airport; the [transport guide](oman/transport-oman) covers the flights from Muscat."
- },
- "offers": [],
- "cta": "Read your government's advice first; if you go, book the flight or ferry to Khasab, then two nights in town and the dhow day.",
- "related": [
-  "first-trip-oman",
-  "health-and-safety-oman",
-  "transport-oman",
-  "entry-oman",
-  "best-time-oman",
-  "salalah"
- ],
- "sources": [
-  {
-   "label": "France Diplomatie: Oman, Dernières minutes et alertes",
-   "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/oman/",
-   "supports": "Updated 29 October 2026: travel to the regions of Salalah, Duqm and Musandam and to the Yemen border advised against except for an imperative reason",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Auswärtiges Amt: Oman, Reise- und Sicherheitshinweise",
-   "url": "https://www.auswaertiges-amt.de/de/service/laender/oman-node/omansicherheit-204160",
-   "supports": "As of 28 November 2026: travel to the Musandam exclave on the Strait of Hormuz and to the immediate border region with Yemen is advised against",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Government of Canada: Travel advice for Oman",
-   "url": "https://travel.gc.ca/destinations/oman",
-   "supports": "Avoid non-essential travel to Oman due to the volatile security situation in the region; last updated 6 August 2026",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "UK FCDO: Oman travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/oman",
-   "supports": "Regional tensions: possible flight cancellations, airspace closures and travel disruption; airports and airspace could close at short notice",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Experience Oman (Ministry of Heritage and Tourism): Musandam",
-   "url": "https://experienceoman.om/destinations/musandam",
-   "supports": "Steep mountains and calm seas facing the Sea of Oman, the Arabian Gulf and the Strait of Hormuz; four wilayats Khasab (forts), Bukha (beaches), Dibba (mountain and coast), Madha (springs and valleys); mountain treks, boat tours and diving; reachable by land, sea and air; Madha Museum; Khasab Castle overlooking the Strait of Hormuz",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Oman Observer: Musandam, dream destination for winter",
-   "url": "https://www.omanobserver.om/ampArticle/91442",
-   "supports": "Musandam as a winter destination; dhow cruises; Khawr Shim 17 km from Khasab harbour with snorkelling, diving, kayaking and fishing; dolphin watching; fresh-water tanks in the villages supplied by the Public Authority for Electricity and Water; Telegraph Island (Jazirat al Maqlab), where the British laid a telegraph cable from India to Iraq in 1864",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Oman Observer: Diverse cuisine reflects Oman's rich history and heritage",
-   "url": "https://www.omanobserver.om/article/1135512/features/food/diverse-cuisine-reflects-omans-rich-history-and-heritage",
-   "supports": "Omani cuisine based on fish, rice and dates; harees of cracked wheat and meat with ghee, cinnamon and cardamom, served with dates; halwa of sugar, saffron and rose water; luqaimat, fried dough balls with syrup",
-   "checkedOn": "2026-11-28"
-  }
- ],
- "photos": [
-  "musandam-1",
-  "musandam-2",
-  "musandam-3",
-  "musandam-4",
-  "musandam-5"
- ],
- "publishedAt": "2026-11-28",
- "modifiedAt": "2026-11-28",
- "review": {
-  "status": "drafted",
-  "notes": [
-   "Writer draft, 2026-11-28 (musandam). Opens with France's (29 October 2026) and Germany's (28 November 2026) advice, as the coordinator asked; the shared advisory sentence appears once, in section 0.",
-   "Not tied to an official page, worded generally: the season line ('roughly October to April', 'summer is very hot and humid'; the Observer article only calls Musandam a winter destination), 'the ruins of the station still stand', 'most dhow days stop beside it and moor for lunch in a quiet bay', 'full-day trips with lunch and half-day trips with dolphin watching ... leave in the morning' (seen in tour listings in search results, not an operator page), and 'a short taxi ride from the airport'. Rough Guides and tour listings were seen in search results only and are not cited.",
-   "Access: flights to KHS, the National Ferries Company and the UAE land border are stated only as existing, with links to transport-oman and entry-oman (owners). nfc.om returned no readable text. Bukha, Dibba and Madha are described from the Ministry page only; no route is given through the UAE.",
-   "Food: national Omani dishes from an Oman Observer feature (not Musandam-specific); 'fish with rice ... the everyday meal' in Khasab is an inference from 'fish, rice and dates' plus Khasab being a fishing harbour. A reviewer may prefer a Musandam-specific food source.",
-   "Hotels: per the precheck rule, hotelBases is the Khasab area only (no named hotels or rates); Kayak sources removed. Offers empty: we do not sell tours into an area France and Germany advise against; the coordinator may decide otherwise. No all-in budget section.",
-   "Answer box has no two key prices: no operator page with a dhow-cruise price was opened (operator sites not found in the time), and hotel rates are excluded by the precheck rule. Open item.",
-   "Photos: five approved (Khor Ash Sham hero, Khasab Fort, dolphins in Khor Ash Sham, Telegraph Island, a dhow); contact sheets and -800 files viewed.",
-   "Checks 2026-11-28: article_check shows only the missing factCheckedOn (left unset per the brief) and link targets of sibling guides not yet written; edition_lint: no findings for this guide."
-  ]
- }
 }

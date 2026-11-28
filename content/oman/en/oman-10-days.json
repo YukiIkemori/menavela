@@ -1,428 +1,538 @@
 {
- "slug": "oman-10-days",
- "region": "",
- "name": "Oman in ten days",
- "kind": "itineraries",
- "title": "Oman in 10 days: Muscat, the mountains, the desert and the coast",
- "description": "Ten days by hire car: Muscat, a night on Jebel Akhdar, Nizwa with Bahla and Jebel Shams, a desert camp, Sur's turtles and two last nights in Muscat.",
- "intro": "Ten days lets northern Oman breathe. The route is the classic loop of the [seven-day plan](oman/oman-7-days) with three things added: a night high on the plateau of [Jebel Akhdar](oman/jebel-akhdar) before Nizwa, a Nizwa day for the forts of Bahla and Jabrin as well as the canyon of Jebel Shams, and two last nights in Muscat with a boat day to the Daymaniyat Islands. You drive one hire car from the airport throughout, and it has to be a four-wheel drive for the plateau road.",
- "answer": "Book nine nights: two in Muscat, one on Jebel Akhdar, two in Nizwa, one in a Wahiba Sands camp, one in Sur and two more in Muscat, with a four-wheel-drive hire car from Muscat airport for the whole trip. Book the 4x4, the desert camp and the Ras al Jinz turtle visit first. Foreign visitors pay OMR 8 at the Sultan Qaboos Grand Mosque and OMR 12 per adult for the evening turtle viewing. The all-in cost for two adults sharing mid-range rooms is about **OMR 425 per person, OMR 850 for two**, before flights and the Daymaniyat boat day.",
- "duration": "10 days / 9 nights: Muscat 2, Jebel Akhdar 1, Nizwa 2, Wahiba Sands 1, Sur 1, Muscat 2",
- "base": "Nights 1–2 in Muscat (Qurum); night 3 on Jebel Akhdar; nights 4–5 in Nizwa; night 6 in a Wahiba Sands camp; night 7 in Sur; nights 8–9 in Muscat (Shatti al Qurum)",
- "season": "Plan it between November and April: the Daymaniyat Islands are closed to visits from May to October, and the desert and wadis are hard going in the summer heat. Wadis can flood after heavy rain between October and March, so watch the forecast before the Wadi Bani Khalid and Wadi Shab days. Jebel Akhdar is much cooler than the coast, so pack a warm layer for the plateau night.",
- "searchIntent": "Ten days in Oman itinerary, Oman 10 day road trip, Muscat Jebel Akhdar Nizwa Bahla Jabrin Jebel Shams Wahiba Sands Sur Ras al Jinz Wadi Shab Daymaniyat Islands, nine nights, 4x4 hire car, all-in budget for two",
- "keywords": [
-  "Oman 10 days",
-  "Oman itinerary 10 days",
-  "Oman road trip 10 days",
-  "Jebel Akhdar Nizwa Wahiba Sur itinerary",
-  "Daymaniyat Islands day trip",
-  "Oman 4x4 itinerary"
- ],
- "sections": [
-  {
-   "title": "Book the nine nights in order",
-   "asOf": "2026-11-28",
-   "paragraphs": [
-    "Use one hotel per stop: **Muscat for nights 1–2**, **Jebel Akhdar for night 3**, **Nizwa for nights 4–5**, **a desert camp for night 6**, **Sur for night 7** and **Muscat again for nights 8–9**. Days 3, 4, 6, 7 and 8 are driving days; day 10 is departure from Muscat International Airport (MCT), not another night.",
-    "Hire the car at the airport for all nine days and make it a four-wheel drive: the Royal Oman Police checkpoint at Birkat al Mouz, at the foot of the Jebel Akhdar road, lets only four-wheel-drive vehicles (and now electric cars) up the climb of about 39 km to Saiq, and the same car takes you onto the sand to the camp. The [Oman transport guide](oman/transport-oman) covers hire, licences and the drive times. Outside Muscat, watch for camels and goats on the road; any alcohol in your blood counts as drink-driving.",
-    "The hotels below are a mid-range set: Crowne Plaza Muscat in Qurum, Jabal Akhdar Hotel near Saiq, Golden Tulip Nizwa, Arabian Oryx Camp in the sands, Best Western Sur, and InterContinental Muscat on the beach at Shatti al Qurum for the last two nights. Room rates in the budget are the lowest nightly rates KAYAK listed for each hotel when we priced the trip; your dates will differ.",
-    "Governments differ: Canada advises against non-essential travel to Oman as a whole; France advises against the Salalah region, Duqm, Musandam and the Yemen border except for an imperative reason; Germany advises against travel to Musandam and the immediate Yemen border region; the UK warns of regional tensions that can close airspace at short notice. Read [health and safety](oman/health-and-safety-oman) and your own government's advice before you book."
-   ]
+  "slug": "oman-10-days",
+  "region": "",
+  "name": "Oman in ten days",
+  "kind": "itineraries",
+  "title": "Oman in 10 days: Muscat, the mountains, the desert and the coast",
+  "description": "Ten days by hire car: Muscat, a night on Jebel Akhdar, Nizwa with Bahla and Jebel Shams, a desert camp, Sur's turtles and two last nights in Muscat.",
+  "intro": "Ten days lets northern Oman breathe. The route is the classic loop of the [seven-day plan](oman/oman-7-days) with three things added: a night high on the plateau of [Jebel Akhdar](oman/jebel-akhdar) before Nizwa, a Nizwa day for the forts of Bahla and Jabrin as well as the canyon of Jebel Shams, and two last nights in Muscat with a boat day to the Daymaniyat Islands. You drive one hire car from the airport throughout, and it has to be a four-wheel drive for the plateau road.",
+  "answer": "Book nine nights: two in Muscat, one on Jebel Akhdar, two in Nizwa, one in a Wahiba Sands camp, one in Sur and two more in Muscat, with a four-wheel-drive hire car from Muscat airport for the whole trip. Book the 4x4, the desert camp and the Ras al Jinz turtle visit first. The Sultan Qaboos Grand Mosque charges an admission fee of OMR 8, and tourist adults (12 and over) pay OMR 12 for the evening turtle viewing at Ras al Jinz. The all-in cost for two adults sharing mid-range rooms is about **OMR 415 per person, OMR 830 for two**, before fuel, flights and the Daymaniyat boat day.",
+  "duration": "10 days / 9 nights: Muscat 2, Jebel Akhdar 1, Nizwa 2, Wahiba Sands 1, Sur 1, Muscat 2",
+  "base": "Nights 1–2 in Muscat; night 3 on Jebel Akhdar; nights 4–5 in Nizwa; night 6 in a Wahiba Sands camp; night 7 in Sur; nights 8–9 in Muscat (Shatti al Qurum)",
+  "season": "Plan it between November and April: the Daymaniyat Islands are closed to visits from May to October, and the desert and wadis are hard going in the summer heat. Wadis can flood after heavy rain between October and March, so watch the forecast before the Wadi Bani Khalid and Wadi Shab days. Jebel Akhdar is much cooler than the coast, so pack a warm layer for the plateau night.",
+  "searchIntent": "Ten days in Oman itinerary, Oman 10 day road trip, Muscat Jebel Akhdar Nizwa Bahla Jabrin Jebel Shams Wahiba Sands Sur Ras al Jinz Wadi Shab Daymaniyat Islands, nine nights, 4x4 hire car, all-in budget for two",
+  "keywords": [
+    "Oman 10 days",
+    "Oman itinerary 10 days",
+    "Oman road trip 10 days",
+    "Jebel Akhdar Nizwa Wahiba Sur itinerary",
+    "Daymaniyat Islands day trip",
+    "Oman 4x4 itinerary"
+  ],
+  "sections": [
+    {
+      "title": "Book the nine nights in order",
+      "asOf": "2026-11-28",
+      "paragraphs": [
+        "Use one hotel per stop: **Muscat for nights 1–2**, **Jebel Akhdar for night 3**, **Nizwa for nights 4–5**, **a desert camp for night 6**, **Sur for night 7** and **Muscat again for nights 8–9**. Days 3, 4, 6, 7 and 8 are driving days; day 10 is departure from Muscat International Airport (MCT), not another night.",
+        "Hire the car at the airport for all nine days and make it a four-wheel drive. The checkpoint at Birkat Al Mouz lets only four-wheel-drive vehicles up to Jebel Akhdar; in October 2026 Visit Oman said electric cars are now allowed too. The same car takes you onto the sand to the camp. The [Oman transport guide](oman/transport-oman) covers hire and licences. Outside Muscat, watch for camels and goats on the road. Any alcohol in your system counts as drink-driving.",
+        "One hotel for each stop: Crowne Plaza Muscat, Jabal Akhdar Hotel near Saiq, Golden Tulip Nizwa, Arabian Oryx Camp in the sands, Best Western Sur, and InterContinental Muscat at Shatti al Qurum for the last two nights. The budget below uses the lowest nightly rate with fees that KAYAK listed for each of them.",
+        "Governments differ: Canada advises against non-essential travel to Oman as a whole; France advises against the Salalah region, Duqm, Musandam and the Yemen border except for an imperative reason; Germany advises against travel to Musandam and the immediate Yemen border region; the UK warns of regional tensions that can close airspace at short notice. Read [health and safety](oman/health-and-safety-oman) and your own government's advice before you book."
+      ]
+    },
+    {
+      "title": "The ten days at a glance",
+      "paragraphs": [
+        "One line per day, with where you sleep each night. Times, prices and bookings are in the day sections below."
+      ],
+      "bullets": [
+        "**Day 1 — Arrive at Muscat airport,** pick up the 4x4, evening on the Mutrah Corniche. Night: Muscat.",
+        "**Day 2 — Muscat:** the Grand Mosque, Old Muscat, the National Museum and Bait Al Zubair. Night: Muscat.",
+        "**Day 3 — Up to Jebel Akhdar:** the checkpoint, the plateau and the terraced villages. Night: Jebel Akhdar.",
+        "**Day 4 — Down to Nizwa:** the fort and the souq. Night: Nizwa.",
+        "**Day 5 — Bahla, Jabrin and Jebel Shams:** two forts in the morning, the canyon rim in the afternoon. Night: Nizwa.",
+        "**Day 6 — Wadi Bani Khalid and the Wahiba Sands.** Night: desert camp.",
+        "**Day 7 — Sur, and the turtles at Ras al Jinz in the evening.** Night: Sur.",
+        "**Day 8 — Coast road to Muscat:** Wadi Shab and Bimmah Sinkhole. Night: Muscat.",
+        "**Day 9 — Daymaniyat Islands boat day** (November to April), or Qurum and the Royal Opera House. Night: Muscat.",
+        "**Day 10 — Fly home from MCT.**"
+      ]
+    },
+    {
+      "title": "Days 1–2: Muscat, Mutrah and the Grand Mosque",
+      "asOf": "2026-11-28",
+      "paragraphs": [
+        "**Day 1 — arrive at MCT.** Collect the car and drive to your hotel in Muscat. In the late afternoon go on to Mutrah, where the corniche curves around the harbour below the hills and the covered souq sells frankincense, silver, textiles and halwa. Sleep in Muscat, night 1.",
+        "**Day 2 — the Grand Mosque and Old Muscat.** Start at the **Sultan Qaboos Grand Mosque**, opened in 2001, with a 50-metre dome, five minarets and the world's second-largest hand-woven Persian carpet. Non-Muslim visitors are welcome from Saturday to Thursday between 08:30 and 11:00, and the admission fee is OMR 8. Cover shoulders and knees; women also cover their hair, and abayas and headscarves are available at the entrance. Then drive to Old Muscat. The **National Museum** holds more than 7,000 objects. The museum is open daily from 10:00 to 18:00, tickets are sold until 17:30, and tourists pay OMR 5 by card. **Bait Al Zubair** shows Omani weapons, jewellery and dress; this museum is open Saturday to Thursday from 09:30 to 18:00, and foreign visitors pay OMR 3. The [Muscat guide](oman/muscat) has the rest of the city. Sleep in Muscat, night 2."
+      ]
+    },
+    {
+      "title": "Day 3: Up to Jebel Akhdar",
+      "asOf": "2026-11-28",
+      "paragraphs": [
+        "Leave Muscat after breakfast on the Nizwa road and turn off at Birkat Al Mouz, where the checkpoint lets four-wheel-drive vehicles through. The steep, winding road climbs to **Saiq** on the plateau, where temperatures are moderate and terraced farms grow pomegranates, figs, almonds and the roses of Jabal rosewater. Walk the path that links the terraced villages along the canyon edge in the late afternoon, and watch the sunset from the rim near your hotel.",
+        "Jabal Akhdar Hotel, near Saiq, is the stop for night 3. The rose harvest runs from the end of March to mid-April, and during the harvest you can watch rose water being distilled. The [Jebel Akhdar guide](oman/jebel-akhdar) has the season, the walks and the other hotels. Sleep on Jebel Akhdar, night 3."
+      ]
+    },
+    {
+      "title": "Days 4–5: Nizwa, Bahla, Jabrin and Jebel Shams",
+      "asOf": "2026-11-28",
+      "paragraphs": [
+        "**Day 4 — down to Nizwa.** Drive back down past the checkpoint and on to Nizwa. Spend the afternoon at **Nizwa Fort**, built in the mid-17th century under Imam Sultan bin Saif al-Ya'rubi. Its round tower is 34 metres high and 45 metres across, and a narrow staircase through seven defended doors leads up to the top. The fort is open Saturday to Thursday from 08:00 to 20:00, and on Fridays from 08:00 to 11:30 and from 13:30 to 20:00. Tickets are sold at the reception desk; in the operator's 2017 fee list, foreign adults pay OMR 5. The souq beside the fort sells pottery, silver, dates and halwa. The [Nizwa guide](oman/nizwa) covers the souq and the Friday market. Sleep in Nizwa, night 4.",
+        "**Day 5 — two forts and a canyon.** Drive west to **Bahla Fort**, the first site in Oman on the UNESCO World Heritage List (1987). The mud-brick fort covers about 9,822 square metres on a high hill amid a palm oasis. Bahla was the capital of the Nabhani rulers for five centuries, and its oasis wall runs for more than 12 km around the town and its potters. Bahla Fort is open daily from 08:00 to 19:00. Eight kilometres from Bahla stands **Jabrin Castle**, built in 1675 as a palace of learning as much as a fort. Its great gate is carved with floral motifs and studs. Inside are decorated halls and the Sun and Moon Room, used for important consultations, and the roof has wide views of the Hajar Mountains. Jabrin Castle is open daily from 07:30 to 21:00.",
+        "In the afternoon continue through Al Hamra to [Jebel Shams](oman/jebel-shams) and drive up to the rim of its canyon, more than a kilometre deep, for the late light; save the Balcony Walk along the canyon edge for a longer stay. Much of the road climbs, so leave Bahla by early afternoon. Sleep in Nizwa, night 5."
+      ]
+    },
+    {
+      "title": "Days 6–7: Wadi Bani Khalid, the sands and Sur",
+      "asOf": "2026-11-28",
+      "paragraphs": [
+        "**Day 6.** **Wadi Bani Khalid**, in the Eastern Hajar Mountains, is one of the most fertile valleys in Oman: waterfalls form natural pools, and a path leads on to Muqal and its cave. It is a long drive east from Nizwa, so leave early to have time for a swim in the main pools, dressed modestly. Then drive on to Al Wasil, at the edge of the **Wahiba Sands**, and to Arabian Oryx Camp nearby. The dunes run over about 10,000 square kilometres and turn from pale yellow to red and orange as the day goes on. The [Wahiba Sands guide](oman/wahiba-sands) compares the camps. Night 6 is in the camp.",
+        "**Day 7.** After the sunrise, drive to **Sur**, long one of the great shipbuilding ports of Arabia. The Fath Al Khair maritime museum keeps the last traditional ghanjah ship in Oman, and the watchtower in Al Ayjah looks over the marina and the dhow factory. In the evening drive on to **Ras al Jinz Turtle Reserve**, the only legal place to watch turtles in Oman. The night viewing starts at 21:00, and visitors who are not staying at the reserve must arrive by 20:30. On the reserve's price list (January 2026), tourist adults (12 and over) pay OMR 12, tourist children aged 6 to 12 pay OMR 6, and children under 6 go free. The reserve says timings may change with the season. The reserve's restaurant serves a set dinner, and its visitor centre is open until 20:30. The [Sur and Ras al Jinz guide](oman/sur-and-ras-al-jinz) covers the reserve's own rooms. Sleep in Sur, night 7."
+      ]
+    },
+    {
+      "title": "Days 8–10: Wadi Shab, the Daymaniyat Islands and home",
+      "asOf": "2026-11-28",
+      "paragraphs": [
+        "**Day 8 — the coast road.** Drive north to **Wadi Shab**. A small boat crosses the river at the mouth, and a trail leads between the mountains past natural pools to a cave with a waterfall inside. You reach the waterfall by swimming through a narrow gap, so you need basic swimming skills and shoes you can walk and swim in. Wadi Shab is about 170 km from Muscat International Airport. Stop for a swim at **Bimmah Sinkhole**, then continue to Muscat; with the two stops this is a full day. Check in at InterContinental Muscat. Sleep in Muscat, night 8.",
+        "**Day 9 — the Daymaniyat Islands.** The **Daymaniyat Islands Nature Reserve** is a group of nine islands 16–18 km off the coast between Seeb and Barka, protected since 1996. Hawksbill turtles nest on the beaches, green turtles feed in the shallows, and the coral reefs draw divers. Visits are banned from May to October, the birds' nesting season. This day therefore works only from November to April, and the islands can be reached only by boat. Out of season, spend the day on Qurum Beach and at the Royal Opera House instead. Sleep in Muscat, night 9.",
+        "**Day 10 — fly home.** Shatti al Qurum is on the airport side of the city, so a morning or midday flight is easy; return the car at MCT."
+      ]
+    },
+    {
+      "title": "What ten days in Oman cost, all in",
+      "asOf": "2026-11-28",
+      "paragraphs": [
+        "**About OMR 415 per person, OMR 830 for two**, for ten days and nine nights at mid-range, before fuel and the international flight. That covers the nine nights, three meals a day, the hire car, the admissions named in the plan and a 10% buffer for snacks, tips, the Wadi Shab boat and a SIM card. Fuel and the Daymaniyat boat day are extra; M91 petrol costs OMR 0.229 a litre.",
+        "The model is two adults sharing a double or twin room. Room rates are the lowest nightly rate with fees that KAYAK listed for each hotel on 28 November 2026, so your dates will differ. The car is priced from Discover Cars' listings at Muscat Airport the same day. Dollar prices are converted at about USD 2.60 to the rial, the value Experience Oman gives.",
+        "**For two:** rooms OMR 260; food OMR 240; car hire OMR 170; sights OMR 80; 10% buffer OMR 80.",
+        "Rooms: Crowne Plaza Muscat from USD 58 a night, Jabal Akhdar Hotel from USD 55, Golden Tulip Nizwa from USD 61, Arabian Oryx Camp from USD 144, Best Western Sur from USD 61 and InterContinental Muscat from USD 90, about USD 678 for the nine nights. Food is about OMR 12 a day each, our estimate for a café breakfast, a local lunch and a sit-down dinner. The car is an intermediate SUV at about USD 50 a day for nine days (about USD 450), in the middle of the USD 42–66 a day that Discover Cars listed for intermediate SUVs at the airport. December is its dearest month, when economy cars start at about USD 50 a day. Sights per person are the Grand Mosque (OMR 8), the National Museum (OMR 5), Bait Al Zubair (OMR 3), Nizwa Fort (OMR 5 for foreign adults in its operator's 2017 fee list), Bahla Fort and Jabrin Castle (OMR 3 each, the fee the ministry's 2023 decision set for non-residents over 12) and the Ras al Jinz turtle viewing (OMR 12 for tourist adults), OMR 39 each. The [Oman trip cost guide](oman/oman-trip-cost) prices the seven-day loop at three levels."
+      ]
+    }
+  ],
+  "staySection": 0,
+  "foodSection": 7,
+  "food": [
+    {
+      "name": "Shuwa",
+      "description": "Marinated meat slow-roasted in an underground firepit and served with qabuli rice, Oman's festive dish; Bait Al Luban on the Mutrah Corniche keeps it on its menu.",
+      "whereToLook": "Bait Al Luban, Mutrah Corniche, Muscat.",
+      "mealPlan": "Dinner on day 2 or day 8."
+    },
+    {
+      "name": "Mishkak",
+      "description": "Skewers of marinated grilled meat, sold by vendors along the beaches and in parks with bread and a hot sauce, and as small plates in Omani restaurants.",
+      "whereToLook": "Bait Al Luban on the Mutrah Corniche, which lists mini mishkaks on its menu.",
+      "mealPlan": "Dinner in Muscat on day 2 or day 8."
+    },
+    {
+      "name": "Omani halwa",
+      "description": "A dense sweet of starch, sugar, ghee and rose water with saffron, cardamom and nuts, in flavours from date to frankincense.",
+      "whereToLook": "The halwa shops of Nizwa souq beside the fort.",
+      "mealPlan": "Day 4, after the fort."
+    },
+    {
+      "name": "Kahwa and dates",
+      "description": "Omani coffee served with dates, the country's sign of hospitality; in Nizwa souq men sit on rugs in front of the meat market drinking kahwa.",
+      "whereToLook": "Nizwa souq in the morning, and cafés and hotels across the route.",
+      "mealPlan": "Morning of day 5 in Nizwa."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does ten days in Oman mean nine nights?",
+      "a": "Yes: two in Muscat, one on Jebel Akhdar, two in Nizwa, one in a desert camp, one in Sur and two more in Muscat. You fly home on day 10."
+    },
+    {
+      "q": "Do I really need a four-wheel drive?",
+      "a": "Yes for this route. The checkpoint at Birkat Al Mouz lets only four-wheel-drive vehicles up to Jebel Akhdar; in October 2026 Visit Oman said electric cars are now allowed too. The same car gets you onto the sand to the camp."
+    },
+    {
+      "q": "Can I do the Daymaniyat Islands in summer?",
+      "a": "No. Visits are banned from May to October, the birds' nesting season. Outside November to April, spend day 9 on Qurum Beach and at the Royal Opera House instead."
+    },
+    {
+      "q": "How is this different from the seven-day route?",
+      "a": "It adds a night on Jebel Akhdar, a day for Bahla and Jabrin, and two last nights in Muscat with a boat day. The [seven-day route](oman/oman-7-days) keeps the same loop with a single mountain day from Nizwa."
+    },
+    {
+      "q": "Can I add Salalah or Musandam?",
+      "a": "Only as a separate trip, by air or by a long transfer. France also advises against travel to the Salalah region and Musandam except for an imperative reason. Read [health and safety](oman/health-and-safety-oman) and your own government's advice first."
+    },
+    {
+      "q": "Do I need a visa for Oman?",
+      "a": "Citizens of the more than 100 countries and regions that Oman lists can stay up to 14 days without a visa. Others apply for the e-visa at evisa.rop.gov.om before travel; France lists the fee as OMR 20 for a stay of up to 30 days. Check the [Oman entry guide](oman/entry-oman) before you book the flight."
+    }
+  ],
+  "hotelBases": [
+    {
+      "hotel": true,
+      "name": "Crowne Plaza Muscat",
+      "address": "Crowne Plaza Muscat, Muscat, Oman",
+      "nights": 2,
+      "note": "Nights 1–2; the Muscat base for the Grand Mosque, Mutrah and Old Muscat. KAYAK listed it from USD 58 a night with fees."
+    },
+    {
+      "hotel": true,
+      "name": "Jabal Akhdar Hotel",
+      "address": "Jabal Akhdar Hotel, Saiq, Oman",
+      "nights": 1,
+      "note": "Night 3; on the plateau near Saiq, above the checkpoint, so you need the 4x4. KAYAK listed it from USD 55 a night with fees."
+    },
+    {
+      "hotel": true,
+      "name": "Golden Tulip Nizwa",
+      "address": "Golden Tulip Nizwa Hotel, Nizwa, Oman",
+      "nights": 2,
+      "note": "Nights 4–5; in Nizwa, handy for Bahla and the Jebel Shams road. KAYAK listed it from USD 61 a night with fees."
+    },
+    {
+      "hotel": true,
+      "name": "Arabian Oryx Camp",
+      "address": "Arabian Oryx Camp, Al Wasil, Oman",
+      "nights": 1,
+      "note": "Night 6; a camp near Al Wasil, at the edge of the sands. KAYAK listed it from USD 144 a night with fees."
+    },
+    {
+      "hotel": true,
+      "name": "Best Western Sur",
+      "address": "Best Western Sur, Sur, Oman",
+      "nights": 1,
+      "note": "Night 7; in town, the base for the evening drive to the Ras al Jinz turtle beach. KAYAK listed it from USD 61 a night with fees."
+    },
+    {
+      "hotel": true,
+      "name": "InterContinental Muscat",
+      "address": "InterContinental Muscat, Shatti Al Qurum, Muscat, Oman",
+      "nights": 2,
+      "note": "Nights 8–9; at Shatti al Qurum, on the airport side of the city for day 10. KAYAK listed it from USD 90 a night with fees."
+    }
+  ],
+  "airport": {
+    "iata": "MCT",
+    "name": "Muscat International Airport",
+    "address": "Muscat International Airport, Seeb, Muscat, Oman",
+    "onward": "Arrive at MCT on day 1 and pick up the 4x4 there. Nine nights; day 10 is the flight home from MCT."
   },
-  {
-   "title": "The ten days at a glance",
-   "paragraphs": [
-    "One line per day, with where you sleep each night. Times, prices and bookings are in the day sections below."
-   ],
-   "bullets": [
-    "**Day 1 — Arrive at Muscat airport,** pick up the 4x4, evening on the Mutrah Corniche. Night: Muscat.",
-    "**Day 2 — Muscat:** the Grand Mosque, Old Muscat, the National Museum and Bait Al Zubair. Night: Muscat.",
-    "**Day 3 — Up to Jebel Akhdar:** the checkpoint, the plateau and the terraced villages. Night: Jebel Akhdar.",
-    "**Day 4 — Down to Nizwa:** the fort and the souq. Night: Nizwa.",
-    "**Day 5 — Bahla, Jabrin and Jebel Shams:** two forts in the morning, the canyon rim in the afternoon. Night: Nizwa.",
-    "**Day 6 — Wadi Bani Khalid and the Wahiba Sands.** Night: desert camp.",
-    "**Day 7 — Sur, and the turtles at Ras al Jinz in the evening.** Night: Sur.",
-    "**Day 8 — Coast road to Muscat:** Wadi Shab and Bimmah Sinkhole. Night: Muscat.",
-    "**Day 9 — Daymaniyat Islands boat day** (November to April), or Qurum and the Royal Opera House. Night: Muscat.",
-    "**Day 10 — Fly home from MCT.**"
-   ]
-  },
-  {
-   "title": "Days 1–2: Muscat, Mutrah and the Grand Mosque",
-   "asOf": "2026-11-28",
-   "paragraphs": [
-    "**Day 1 — arrive at MCT.** Collect the car and drive east along the coast to Qurum. In the late afternoon go on to Mutrah, where the corniche curves around the harbour below the hills and the covered souq sells frankincense, silver, textiles and halwa. Sleep in Muscat, night 1.",
-    "**Day 2 — the Grand Mosque and Old Muscat.** Start at the **Sultan Qaboos Grand Mosque**, opened in 2001, with a 50-metre dome, five minarets and one of the largest hand-woven Persian carpets in the world. Non-Muslim visitors are welcome from Saturday to Thursday between 08:00 and 11:00, and the admission fee is OMR 8; cover shoulders and knees, and women also cover their hair (abayas and scarves are lent at the entrance). Then drive to Old Muscat: the **National Museum** (open daily from 10:00 to 18:00, tickets until 17:30; tourists pay OMR 5 by card) holds more than 7,000 objects, and **Bait Al Zubair** (Saturday to Thursday, 09:30 to 18:00; OMR 3) shows Omani weapons, jewellery and dress. The [Muscat guide](oman/muscat) has the rest of the city. Sleep in Muscat, night 2."
-   ]
-  },
-  {
-   "title": "Day 3: Up to Jebel Akhdar",
-   "asOf": "2026-11-28",
-   "paragraphs": [
-    "Leave Muscat after breakfast on the Nizwa road and turn off at Birkat al Mouz, where the police checkpoint waves four-wheel-drive vehicles through. The road climbs steep, winding tarmac to **Saiq** on the plateau, about 2,000 metres above the sea, where the air is cool and the villages hang over the gorge on terraces of pomegranates, walnuts and roses. Walk the path that links the terraced villages along the canyon edge in the late afternoon, and watch the sunset from the rim near your hotel.",
-    "Jabal Akhdar Hotel, near Saiq, is the stop for night 3. Rose water is distilled on the plateau in spring, when the roses flower; the [Jebel Akhdar guide](oman/jebel-akhdar) has the season, the walks and the other hotels. Sleep on Jebel Akhdar, night 3."
-   ]
-  },
-  {
-   "title": "Days 4–5: Nizwa, Bahla, Jabrin and Jebel Shams",
-   "asOf": "2026-11-28",
-   "paragraphs": [
-    "**Day 4 — down to Nizwa.** Drive back down past the checkpoint and on to Nizwa, about 61 km from Saiq, most of it the steep descent. Spend the afternoon at **Nizwa Fort**, built in the mid-17th century under Imam Sultan bin Saif al-Ya'rubi: its round tower is 34 metres high and 45 metres across, and a narrow staircase through seven defended doors leads up to the view over the palm oasis. It is open Saturday to Thursday from 08:00 to 20:00, and on Fridays from 08:00 to 11:30 and from 13:30 to 20:00; foreign adults pay OMR 5 at the desk. The souq beside it sells pottery, silver, dates and halwa. The [Nizwa guide](oman/nizwa) covers the souq and the Friday market. Sleep in Nizwa, night 4.",
-    "**Day 5 — two forts and a canyon.** Drive west to **Bahla Fort**, the first site in Oman on the UNESCO World Heritage List (1987): a mud-brick citadel of about 9,800 square metres on a rise in a palm oasis, the capital of the Nabhani rulers for five centuries, with the oasis wall running for more than 12 km around the town and its potters. Eight kilometres on, **Jabrin Castle**, built in 1675 as a palace of learning as much as a fort, has a great gate carved with floral motifs and studs, decorated halls and the Sun and Moon Room, where the imam held his councils; it is open daily, with wide views of the Hajar Mountains from the roof.",
-    "In the afternoon continue through Al Hamra to [Jebel Shams](oman/jebel-shams) and drive up to the rim of its canyon, the deepest drop in the Hajar, for the late light; the Balcony Walk along the cliff ledge needs about half a day, so save it for a longer stay. Nizwa to the rim is about 87 km, much of it climbing, so leave Bahla by early afternoon. Sleep in Nizwa, night 5."
-   ]
-  },
-  {
-   "title": "Days 6–7: Wadi Bani Khalid, the sands and Sur",
-   "asOf": "2026-11-28",
-   "paragraphs": [
-    "**Day 6.** Leave Nizwa by 08:00 for **Wadi Bani Khalid**, about 226 km east, so leave room for a swim: palm groves and green spring-fed pools in the Eastern Hajar, with waterfalls further up towards Muqal. Swim in the main pools, dressed modestly. Al Wasil, at the edge of the **Wahiba Sands**, is another 54 km; from there drive the sand track to Arabian Oryx Camp. The dunes run over about 10,000 square kilometres and turn from yellow to orange as the sun drops. The [Wahiba Sands guide](oman/wahiba-sands) compares the camps. Night 6 is in the camp.",
-    "**Day 7.** After the sunrise, drive to **Sur**, about 116 km from Al Wasil: the old dhow-building port, with boatyards on the shore and white houses around the lagoon at Ayjah. In the evening drive about 45 km to **Ras al Jinz Turtle Reserve**, the only legal place to watch turtles in Oman. The night viewing starts at 21:00 and visitors who are not staying at the reserve must arrive by 20:30; foreign adults pay OMR 12, children aged 6 to 12 OMR 6, and under-6s go free. The reserve's restaurant serves a set dinner, and its visitor centre is open until 20:30. The [Sur and Ras al Jinz guide](oman/sur-and-ras-al-jinz) covers the reserve's own rooms. Sleep in Sur, night 7."
-   ]
-  },
-  {
-   "title": "Days 8–10: Wadi Shab, the Daymaniyat Islands and home",
-   "asOf": "2026-11-28",
-   "paragraphs": [
-    "**Day 8 — the coast road.** Drive north to **Wadi Shab**, where a small boat crosses the river at the mouth and a path leads between limestone cliffs past turquoise pools to a cave with a waterfall, reached by swimming through a narrow gap; wear proper shoes and carry water. Stop for a swim at **Bimmah Sinkhole**, then continue to Muscat: Sur to Mutrah by this road is about 208 km, a full day with the two stops. Check in at InterContinental Muscat by the beach. Sleep in Muscat, night 8.",
-    "**Day 9 — the Daymaniyat Islands.** The **Daymaniyat Islands Nature Reserve** is a group of nine islands 16–18 km off the coast between Seeb and Barka, protected since 1996: hawksbill turtles nest on the beaches, green turtles feed in the shallows, and boat trips go out to snorkel over the reefs. Visits are banned from May to October, the nesting season, so this day works only from November to April; book a boat trip from the Muscat marinas. Out of season, spend the day on Qurum Beach and at the Royal Opera House instead. Sleep in Muscat, night 9.",
-    "**Day 10 — fly home.** Shatti al Qurum is on the airport side of the city, so a morning or midday flight is easy; return the car at MCT."
-   ]
-  },
-  {
-   "title": "What ten days in Oman cost, all in",
-   "asOf": "2026-11-28",
-   "paragraphs": [
-    "**About OMR 425 per person, OMR 850 for two**, for ten days and nine nights at mid-range, before the international flight. That covers the nine nights, three meals a day, a four-wheel-drive car and its fuel, the admissions named in the plan and a 10% buffer. The Daymaniyat boat day and the entry fees at Bahla and Jabrin come on top.",
-    "The model is two adults sharing a double or twin room between November and April outside public holidays. Room rates are the lowest nightly rate KAYAK listed for each hotel when we priced the trip; car prices are Discover Cars' listings for Muscat airport; dollar prices are converted at about OMR 0.385 to the dollar, the rial's fixed rate.",
-    "**For two:** rooms OMR 260; food OMR 240; car hire OMR 175; fuel OMR 30; sights OMR 65; 10% buffer OMR 80.",
-    "Rooms: Crowne Plaza Muscat from USD 58 a night, Jabal Akhdar Hotel from USD 55, Golden Tulip Nizwa from USD 61, Arabian Oryx Camp from USD 144, Best Western Sur from USD 61 and InterContinental Muscat from USD 90. Food is about OMR 12 a day each, our estimate for a café breakfast, a local lunch and a sit-down dinner. The car is a four-wheel-drive SUV at about USD 50 a day for nine days; fuel is about 1,300 km at the capped price of 229 baisa a litre for M91. Sights are the Grand Mosque (OMR 8), the National Museum (OMR 5), Bait Al Zubair (OMR 3), Nizwa Fort (OMR 5) and the Ras al Jinz turtle viewing (OMR 12) per person. The [Oman trip cost guide](oman/oman-trip-cost) prices the seven-day loop at three levels."
-   ]
+  "offers": [
+    {
+      "id": "affiliate-muscat-half-day",
+      "title": "Half Day Muscat City Tour",
+      "url": "https://www.viator.com/tours/Muscat/Muscat-City-Tour-HALF-DAY/d4389-45715P1",
+      "location": "Muscat",
+      "fit": "A half-day guided tour of Muscat's main sights, an option for day 2 in place of driving yourself. It is not included in the budget.",
+      "type": "tour",
+      "section": 2
+    },
+    {
+      "id": "affiliate-daymaniyat-snorkel",
+      "title": "Small-Group Dimaniyat Islands Snorkeling Cruise from Muscat",
+      "url": "https://www.viator.com/tours/Muscat/Cruises-to-Daymaniyat-and-Snorkeling/d4389-116646P1",
+      "location": "Muscat",
+      "fit": "Day 9: a small-group boat and snorkelling trip to the Daymaniyat reserve from the Muscat area, only from November to April, when the islands are open to visits. It is not included in the budget.",
+      "type": "tour",
+      "section": 6
+    }
+  ],
+  "cta": "Reserve the 4x4, the desert camp and the Ras al Jinz turtle viewing first, then the six hotels in order.",
+  "related": [
+    "oman-7-days",
+    "oman-trip-cost",
+    "transport-oman",
+    "entry-oman",
+    "muscat",
+    "jebel-akhdar",
+    "nizwa",
+    "wahiba-sands",
+    "sur-and-ras-al-jinz"
+  ],
+  "province": "Muscat, Ad Dakhiliyah, Ash Sharqiyah North and Ash Sharqiyah South",
+  "coordinates": [
+    58.488,
+    23.615
+  ],
+  "stayProfile": "route",
+  "stayText": "Book {places} in the order of the route, and give the camp and the plateau hotel your arrival time. Room rates in the budget are the lowest nightly rates with fees that KAYAK listed for each hotel.",
+  "publishedAt": "2026-11-28",
+  "modifiedAt": "2026-11-28",
+  "sources": [
+    {
+      "label": "Experience Oman (Ministry of Heritage and Tourism): Sultan Qaboos Grand Mosque",
+      "url": "https://experienceoman.om/destinations/muscat/sultan-qaboos-grand-mosque",
+      "supports": "Opened 2001, about 300,000 tons of Indian sandstone, 50-metre dome, five minarets, the world's second-largest hand-woven Persian carpet; non-Muslim visitors Saturday to Thursday 08:00–11:00 with modest dress; admission fee OMR 8; abayas and headscarves at the entrance.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Experience Oman: National Museum",
+      "url": "https://experienceoman.om/destinations/muscat/national-museum",
+      "supports": "Opened 2016 in Old Muscat; over 7,000 objects including maritime instruments and Islamic manuscripts.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "The National Museum: ticket fees",
+      "url": "https://www.nm.gov.om/en/ticket-fees",
+      "supports": "Tourists OMR 5; payment by Visa or Mastercard.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Experience Oman: Bait Al Zubair Museum",
+      "url": "https://experienceoman.om/destinations/muscat/bait-al-zubair-museum",
+      "supports": "Founded in 1998 by the Zubair family in historic Muscat; weapons, jewellery, clothing and household items; open Saturday to Thursday 09:30–18:00; OMR 3 for foreign visitors.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Experience Oman: Nizwa Fort",
+      "url": "https://experienceoman.om/destinations/al-dakhiliyah/nizwa-fort",
+      "supports": "Built under Imam Sultan bin Saif bin Malik Al-Ya'rubi (1649–1679); round tower 34 m high, 45 m diameter; staircase through seven doors; souq beside it; opening hours Saturday–Thursday 08:00–20:00, Friday 08:00–11:30 and 13:30–20:00; tickets at the reception desk.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Oman Observer: Now pay and enjoy Omani heritage at Nizwa Fort",
+      "url": "https://www.omanobserver.om/ampArticle/67100",
+      "supports": "Entrance fees at Nizwa Fort: RO 5 for non-Omani adults and RO 3 for children; RO 2 for Omanis.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Experience Oman: Wadi Bani Khalid",
+      "url": "https://experienceoman.om/destinations/ash-sharqiyah-north/wadi-bani-khalid",
+      "supports": "Wadi Bani Khalid in the Eastern Hajar, one of the most fertile valleys, green pools and waterfalls, the path to Muqal and its cave.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Experience Oman: A'Sharqiyah Sands",
+      "url": "https://experienceoman.om/destinations/ash-sharqiyah-north/asharqiyah-sands",
+      "supports": "About 10,000 square kilometres of dunes whose colour changes from pale yellow to red and orange; dune driving, camel trekking, desert camping; best September to April.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Experience Oman: Wadi Shab",
+      "url": "https://experienceoman.om/destinations/al-sharqiyah-south/wadi-shab",
+      "supports": "About 170 km from Muscat International Airport; short boat crossing at the entrance; pools and a cave with a waterfall reached by swimming; basic swimming needed, life jackets optional; no shops; no flip-flops; best September to May.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ras Al Jinz Turtle Reserve: Turtle Viewing",
+      "url": "https://www.rasaljinz-turtlereserve.com/en/turtle-viewing/",
+      "supports": "Fees for tourist guests OMR 12 per adult (12 and over), OMR 6 per child aged 6–12, under 6 free; night viewing from 21:00 with arrival by 20:30 for visitors not staying at the reserve; timings may change depending on the season; the only legal place to watch turtles in Oman.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ras Al Jinz Turtle Reserve: Facilities",
+      "url": "https://www.rasaljinz-turtlereserve.com/en/facilities/",
+      "supports": "Turtle Visitor Centre open daily 09:00–20:30; restaurant with a set three-course dinner menu.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "KAYAK: Crowne Plaza Muscat",
+      "url": "https://www.kayak.com/Muscat-Hotels-Crowne-Plaza-Muscat.59346.ksp",
+      "supports": "Lowest listed nightly rate (deals from USD 58).",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "KAYAK: Golden Tulip Nizwa Hotel",
+      "url": "https://www.kayak.com/Nizwa-Hotels-Golden-Tulip-Nizwa-Hotel.119107.ksp",
+      "supports": "Latest starting price USD 61 per night.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "KAYAK: Arabian Oryx Camp",
+      "url": "https://www.kayak.com/Al-Wasil-Hotels-Arabian-Oryx-Camp.458697.ksp",
+      "supports": "Latest starting price USD 144 per night.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "KAYAK: Best Western Sur",
+      "url": "https://www.kayak.com/Sur-Hotels-Sur-Plaza-Hotel.257780.ksp",
+      "supports": "Lowest listed nightly rate, from USD 60–61 per night.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Discover Cars: car hire at Muscat Airport",
+      "url": "https://www.discovercars.com/oman/muscat/mct",
+      "supports": "Muscat Airport listings on 28 November 2026: intermediate SUVs from about USD 42 to USD 66 a day (about USD 50 in the middle); economy cars start at about USD 50 a day in December, the most expensive month.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Bait Al Luban: menu",
+      "url": "https://baitalluban.com/",
+      "supports": "Omani restaurant on the Mutrah Corniche; its menu lists shuwa (meat roasted in an underground firepit, with qabuli rice) and mini mishkaks.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "GOV.UK (FCDO): Oman travel advice, safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/oman/safety-and-security",
+      "supports": "Wandering camels and goats on roads outside Muscat; flash floods in wadis after heavy rain from October to March; zero tolerance for drink-driving; regional tensions.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "France Diplomatie: Oman, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/oman/",
+      "supports": "Travel to the Salalah region, Duqm, Musandam and the Yemen border advised against except for an imperative reason.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Government of Canada: Oman travel advice",
+      "url": "https://travel.gc.ca/destinations/oman",
+      "supports": "Avoid non-essential travel to Oman due to the volatile security situation in the region.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Experience Oman: Bahla Fort",
+      "url": "https://experienceoman.om/destinations/al-dakhiliyah/bahla-fort",
+      "supports": "First Omani site on the UNESCO World Heritage List (1987); on a hill in a palm oasis; Nabhani capital for five centuries; about 9,822 square metres; Al-Qasbah, Bait Al-Jabal and Al-Bait Al-Hadith; oasis walls over 12 km long; pottery craft; aflaj. Open daily 08:00–19:00.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Experience Oman: Jabreen Castle",
+      "url": "https://experienceoman.om/destinations/al-dakhiliyah/jabreen-castle",
+      "supports": "About 20 km from Nizwa and 8 km from Bahla; built 1675 under Imam Bil'arab bin Sultan Al-Ya'rubi as fort and palace of learning; painted rooms, Sun and Moon Room; open daily 07:30–21:00.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Oman Observer: Delights of Daymaniyat",
+      "url": "https://www.omanobserver.om/article/1113047/oman/tourism/delights-of-daymaniyat",
+      "supports": "Nine islands between Seeb and Barka, 16–18 km offshore, reached by boat; reserve since 1996; hawksbill turtles nest, green turtles feed; coral reefs for divers; visits banned May to October for the nesting season of migratory birds.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "KAYAK: Jabal Akhdar Hotel",
+      "url": "https://www.kayak.com/Sayq-Hotels-Jabal-Akhdar-Hotel.741868.ksp",
+      "supports": "Latest starting price USD 55 per night.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "KAYAK: InterContinental Muscat",
+      "url": "https://www.kayak.com/Muscat-Hotels-Intercontinental-Hotels-Muscat.168982.ksp",
+      "supports": "Deals from USD 90 per night.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Khaleej Times: Oman temporarily caps fuel top-up near border crossings (29 October 2026)",
+      "url": "https://www.khaleejtimes.com/gulf/oman-temporary-cap-fuel-refill-border-crossing-stations",
+      "supports": "Current fuel prices M91 OMR 0.229, M95 OMR 0.239, Ultimax 98 OMR 0.399, diesel OMR 0.258 a litre; a temporary 30-litre limit at stations within 50 km of border crossings.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Oman Observer: Can you drive an EV up Jabal Akhdhar, without a 4WD? (13 October 2026)",
+      "url": "https://www.omanobserver.om/article/1197725/oman/can-you-drive-an-ev-up-jabal-akhdhar-without-a-4wd",
+      "supports": "Access through the checkpoint at Birkat Al Mouz was restricted to 4WD vehicles; Visit Oman's managing director says electric vehicles are now permitted and can be rented for the trip.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Experience Oman: Oman at a glance",
+      "url": "https://experienceoman.om/about-oman/oman-at-a-glance",
+      "supports": "The Omani rial is approximately equal to USD 2.6.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "The National Museum: working hours",
+      "url": "https://www.nm.gov.om/en/working-hours",
+      "supports": "Open Saturday to Friday 10:00–18:00; ticket desk closes at 17:30.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Experience Oman: Ad Dakhiliyah",
+      "url": "https://experienceoman.om/destinations/al-dakhiliyah",
+      "supports": "Jebel Akhdar, the Green Mountain, with moderate temperatures and terraced farms that grow a variety of unusual fruits.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Oman Observer: 6 things you didn't know you could do in Jabal Akhdar (2017)",
+      "url": "https://www.omanobserver.om/article/69456/Local front/6-things-you-didnt-know-you-could-do-in-jabal-akhdar",
+      "supports": "Fruits grown on the mountain such as pomegranate, figs and almonds; roses from which Jabal rosewater is made.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Oman Observer: Rose harvest season begins in Al Jabal Al Akhdhar (2025)",
+      "url": "https://www.omanobserver.om/article/1168499/oman/rose-harvest-season-begins-in-al-jabal-al-akhdhar",
+      "supports": "A ministry spokesperson: the rose harvest runs from the end of March to mid-April each year, with traditional and modern rose-water distilling to see.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Oman Observer: Jabal Shams",
+      "url": "https://www.omanobserver.om/article/1156162/features/travel/jabal-shams-is-perfect-destination-to-beat-the-heat",
+      "supports": "Jebel Shams canyon depth exceeding one kilometre.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Experience Oman: Fath Al Khair Center",
+      "url": "https://experienceoman.om/destinations/al-sharqiyah-south/fath-al-khair-center",
+      "supports": "Sur one of the preeminent shipbuilding centres of the Arabian Peninsula; the Fath Al Khair, the last traditional ghanjah ship in Oman.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Oman Observer: Sweet spell of Sur (2024)",
+      "url": "https://www.omanobserver.om/article/1160823/oman/tourism/sweet-spell-of-sur",
+      "supports": "The watchtower in Al Ayjah with views of the marina, the suspension bridge and the dhow factory.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Times of Oman: entry fees for heritage sites (2023 decision)",
+      "url": "https://timesofoman.com/article/125544-entry-fees-for-archaeological-site-visits-announced",
+      "supports": "Ministerial decision of January 2023: non-residents pay OMR 3 over 12 and OMR 1 aged 6–12 at castles, forts and heritage sites; privately invested forts excluded.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "France Diplomatie: Oman, entrée et séjour",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/oman/conseils-aux-voyageurs-entree-sejour",
+      "supports": "E-visa through evisa.rop.gov.om; fee OMR 20 for stays of up to 30 days.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ministry of Foreign Affairs of Oman: entry visas",
+      "url": "https://www.fm.gov.om/en/visitors/entry-visas/",
+      "supports": "Visitors from more than 100 countries and regions are exempt from entry visas for stays of up to 14 days.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Auswärtiges Amt: Oman, Reise- und Sicherheitshinweise",
+      "url": "https://www.auswaertiges-amt.de/de/service/laender/oman-node/omansicherheit-204160",
+      "supports": "Advises against travel to the Musandam exclave and the immediate border region with Yemen (German-language page).",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Experience Oman: About Oman",
+      "url": "https://experienceoman.om/about-oman",
+      "supports": "Coffee and dates as the symbol of Omani hospitality.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Oman Observer: Omani halwa most sought after during Eid (2024)",
+      "url": "https://www.omanobserver.om/article/1152105/oman/community/omani-halwa-most-sought-after-during-eid",
+      "supports": "Halwa of starch, sugar, ghee, rose water, saffron, cardamom and nuts; date and frankincense varieties.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Oman Observer: Discovering Oman's gems at Nizwa Souq (2022)",
+      "url": "https://www.omanobserver.om/article/1127310/features/travel/discovering-omans-gems-at-nizwa-souq",
+      "supports": "Men drinking kahwa in front of Nizwa's meat market; halwa sold at the souq.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Oman Observer: Omani street food (2018)",
+      "url": "https://www.omanobserver.om/ampArticle/40790",
+      "supports": "Mishkak sold by vendors along beaches and in parks, with bread and hot sauce.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Diwan of Royal Court: Sultan Qaboos Grand Mosque",
+      "url": "https://sultanqaboosgrandmosque.com/",
+      "supports": "Non-Muslims may visit every day except Friday, from 08:30 to 11:00; modest dress; women cover their hair.",
+      "checkedOn": "2026-11-28"
+    }
+  ],
+  "photos": [
+    "oman-10-days-1",
+    "oman-10-days-2",
+    "oman-10-days-3",
+    "oman-10-days-4",
+    "oman-10-days-5",
+    "oman-10-days-6"
+  ],
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Advisory sentence (Canada, France, Germany, UK) is the edition's shared wording; the Germany clause rests on the Auswärtiges Amt page (source listed). The 14-day visa-free statement in the FAQ is entry-oman's fact (fm.gov.om).",
+      "Written 2026-11-28 (writer worker). Night split per the brief: Muscat 2, Jebel Akhdar 1, Nizwa 2 (Bahla, Jabrin, Jebel Shams), Wahiba 1, Sur 1, Muscat 2 (Wadi Shab on the way; Daymaniyat day).",
+      "Shares sources and caveats with oman-7-days and oman-trip-cost: KAYAK lowest listed rates read 2026-11-28 (no dated stays), addresses are name + town (no booking-site addresses), food OMR 12 a day is a labelled estimate, conversion is Experience Oman's 'about USD 2.6', no OSRM distances or drive times, Nizwa Fort fee from the operator's 2017 list (Oman Observer 10 Dec 2017).",
+      "Jebel Akhdar: checkpoint and the 4x4/EV rule in the edition's shared wording (Oman Observer, 13 October 2026); plateau details follow the jebel-akhdar guide. Jabal Akhdar Hotel rate from KAYAK.",
+      "Bahla and Jabrin: OMR 3 each from the 2023 ministerial decision (Times of Oman), included in the total; Experience Oman lists no fee. Jebel Shams: canyon 'more than a kilometre deep' from Oman Observer; Balcony Walk mentioned without a duration. No Jebel Akhdar reserve or checkpoint fee added (no current official page).",
+      "Daymaniyat: facts from the Oman Observer article that the muscat guide cites; this writer did not open it. Boat day not priced (no operator price page readable); stated as extra. Viator offers come from web search results; viator.com blocks scripts.",
+      "InterContinental Muscat rate (USD 90) from where-to-stay-oman's KAYAK read; Jabal Akhdar Hotel USD 55 read by this writer the same day.",
+      "2026-11-28 claims precheck round 1: OSRM distances removed (39, 61, 87, 226, 54, 116, 45, 208 km and the fuel km basis); Wadi Shab 170 km from MCT (Experience Oman) kept; Bahla and Jabrin added at OMR 3 each; Daymaniyat facts rest on an Oman Observer article (2022), no official reserve page found. Auswärtiges Amt was behind a rate-limit wall; Germany's clause matches the edition's other reads that day.",
+      "Prechecked by Claude (Opus) on 2026-11-28: 120 claims (ok 56, fixed 37, softened 2, removed 3, unverifiable 2; 62 general, mostly 'Sleep in X, night N'); voice rewritten (15 strings, long sentences split for translation); budget round 2: car now the intermediate SUV at about USD 50 a day (Discover Cars intermediate SUVs USD 42.31-66.30 on 28 Nov 2026), as in oman-7-days and oman-trip-cost, car OMR 170; fuel made extra like oman-trip-cost (the 130-litre estimate had no distance basis); total OMR 830 for two, OMR 415 pp. Crowne Plaza Muscat now 'Muscat' only (Qurum dropped: no readable hotel page, as oman-7-days); KAYAK rates written as 'nightly with fees', as the KAYAK pages show. Open: Discover Cars' intermediate SUVs (Nissan Kicks, Kia Sportage, RAV4) are not all four-wheel drive, while the Jebel Akhdar checkpoint admits only 4WD (or EV): reviewer to decide whether night 3 needs a 4WD rate; food per day is an estimate (unverifiable); advisory sentence's Germany clause unverifiable (bot wall); Daymaniyat facts from a 2022 newspaper; Nizwa Fort fee dated 2017.",
+      "Consistency sweep 2026-11-28 (Claude): checkpoint in the shared wording; ‘Birkat Al Mouz’ spelling; no ‘police checkpoint’; Grand Mosque 08:30 (mosque site, source added); Ras al Jinz fee dated to the reserve price list (January 2026)."
+    ]
   }
- ],
- "staySection": 0,
- "foodSection": 7,
- "food": [
-  {
-   "name": "Shuwa",
-   "description": "Marinated meat slow-roasted in an underground firepit and served with qabuli rice, Oman's festive dish; Bait Al Luban on the Mutrah Corniche keeps it on its menu.",
-   "whereToLook": "Bait Al Luban, Mutrah Corniche, Muscat.",
-   "mealPlan": "Dinner on day 2 or day 8."
-  },
-  {
-   "name": "Mishkak",
-   "description": "Skewers of marinated grilled meat, served from evening grills and as small plates in Omani restaurants.",
-   "whereToLook": "Bait Al Luban, Mutrah Corniche, or the grills near Nizwa's souq in the evening.",
-   "mealPlan": "Evening on day 4."
-  },
-  {
-   "name": "Omani halwa",
-   "description": "A dense, glossy sweet of sugar, ghee, starch and rosewater, cooked for hours and sold by weight.",
-   "whereToLook": "The halwa shops of Nizwa souq beside the fort.",
-   "mealPlan": "Day 4, after the fort."
-  },
-  {
-   "name": "Kahwa and dates",
-   "description": "Light Omani coffee scented with cardamom, poured in small cups with dates, the welcome offered at camps and guesthouses.",
-   "whereToLook": "Your desert camp on arrival, and the plateau hotels on Jebel Akhdar.",
-   "mealPlan": "Day 6 at the camp."
-  }
- ],
- "faqs": [
-  {
-   "q": "Does ten days in Oman mean nine nights?",
-   "a": "Yes: two in Muscat, one on Jebel Akhdar, two in Nizwa, one in a desert camp, one in Sur and two more in Muscat. You fly home on day 10."
-  },
-  {
-   "q": "Do I really need a four-wheel drive?",
-   "a": "Yes for this route. The police checkpoint at Birkat al Mouz lets only four-wheel-drive vehicles (and electric cars) up to Jebel Akhdar, and the same car gets you onto the sand to the camp."
-  },
-  {
-   "q": "Can I do the Daymaniyat Islands in summer?",
-   "a": "No. Visits are banned from May to October, the nesting season, so outside November to April spend day 9 on Qurum Beach and at the Royal Opera House instead."
-  },
-  {
-   "q": "How is this different from the seven-day route?",
-   "a": "It adds a night on Jebel Akhdar, a day for Bahla and Jabrin, and two last nights in Muscat with a boat day. The [seven-day route](oman/oman-7-days) keeps the same loop with a single mountain day from Nizwa."
-  },
-  {
-   "q": "Can I add Salalah or Musandam?",
-   "a": "Only as a separate trip by air or a long transfer, and France advises against travel to the Salalah region and Musandam except for an imperative reason. Read [health and safety](oman/health-and-safety-oman) and your own government's advice first."
-  },
-  {
-   "q": "Do I need a visa for Oman?",
-   "a": "Citizens of the nationalities Oman lists can stay 14 days without a visa; others apply for the e-visa before travel. Check the [Oman entry guide](oman/entry-oman) before you book the flight."
-  }
- ],
- "hotelBases": [
-  {
-   "hotel": true,
-   "name": "Crowne Plaza Muscat",
-   "address": "Crowne Plaza Muscat, Qurum, Muscat, Oman",
-   "nights": 2,
-   "note": "Nights 1–2; on the Qurum headland, a short drive from Mutrah and the Grand Mosque. KAYAK listed it from USD 58 a night."
-  },
-  {
-   "hotel": true,
-   "name": "Jabal Akhdar Hotel",
-   "address": "Jabal Akhdar Hotel, Saiq, Oman",
-   "nights": 1,
-   "note": "Night 3; on the plateau near Saiq, above the police checkpoint, so you need the 4x4. KAYAK listed it from USD 55 a night."
-  },
-  {
-   "hotel": true,
-   "name": "Golden Tulip Nizwa",
-   "address": "Golden Tulip Nizwa Hotel, Nizwa, Oman",
-   "nights": 2,
-   "note": "Nights 4–5; a hotel with a pool on the edge of Nizwa, handy for Bahla and the Jebel Shams road. KAYAK listed it from USD 61 a night."
-  },
-  {
-   "hotel": true,
-   "name": "Arabian Oryx Camp",
-   "address": "Arabian Oryx Camp, Al Wasil, Oman",
-   "nights": 1,
-   "note": "Night 6; a camp in the dunes off the Al Wasil road, reached by sand track. KAYAK listed it from USD 144 a night."
-  },
-  {
-   "hotel": true,
-   "name": "Best Western Sur",
-   "address": "Best Western Sur, Sur, Oman",
-   "nights": 1,
-   "note": "Night 7; in town, 45 km from the Ras al Jinz turtle beach. KAYAK listed it from USD 61 a night."
-  },
-  {
-   "hotel": true,
-   "name": "InterContinental Muscat",
-   "address": "InterContinental Muscat, Shatti Al Qurum, Muscat, Oman",
-   "nights": 2,
-   "note": "Nights 8–9; by the beach at Shatti al Qurum, on the airport side of the city for day 10. KAYAK listed it from USD 90 a night."
-  }
- ],
- "airport": {
-  "iata": "MCT",
-  "name": "Muscat International Airport",
-  "address": "Muscat International Airport, Seeb, Muscat, Oman",
-  "onward": "Arrive at MCT on day 1 and pick up the 4x4 there. Nine nights; day 10 is the flight home from MCT."
- },
- "offers": [
-  {
-   "id": "affiliate-muscat-half-day",
-   "title": "Half Day Muscat City Tour",
-   "url": "https://www.viator.com/tours/Muscat/Muscat-City-Tour-HALF-DAY/d4389-45715P1",
-   "location": "Muscat",
-   "fit": "A half-day guided tour of Muscat's main sights, an option for day 2 in place of driving yourself. It is not included in the budget.",
-   "type": "tour",
-   "section": 2
-  },
-  {
-   "id": "affiliate-daymaniyat-snorkel",
-   "title": "Small-Group Dimaniyat Islands Snorkeling Cruise from Muscat",
-   "url": "https://www.viator.com/tours/Muscat/Cruises-to-Daymaniyat-and-Snorkeling/d4389-116646P1",
-   "location": "Muscat",
-   "fit": "Day 9: a small-group boat and snorkelling trip to the Daymaniyat reserve from the Muscat area, only from November to April, when the islands are open to visits. It is not included in the budget.",
-   "type": "tour",
-   "section": 6
-  }
- ],
- "cta": "Reserve the 4x4, the desert camp and the Ras al Jinz turtle viewing first, then the six hotels in order.",
- "related": [
-  "oman-7-days",
-  "oman-trip-cost",
-  "transport-oman",
-  "entry-oman",
-  "muscat",
-  "jebel-akhdar",
-  "nizwa",
-  "wahiba-sands",
-  "sur-and-ras-al-jinz"
- ],
- "province": "Muscat, Ad Dakhiliyah, Ash Sharqiyah North and Ash Sharqiyah South",
- "coordinates": [
-  58.488,
-  23.615
- ],
- "stayProfile": "route",
- "stayText": "Book {places} in the order of the route, and give the camp and the plateau hotel your arrival time. Room rates in the budget are the lowest rates KAYAK listed for each hotel.",
- "publishedAt": "2026-11-28",
- "modifiedAt": "2026-11-28",
- "sources": [
-  {
-   "label": "Experience Oman (Ministry of Heritage and Tourism): Sultan Qaboos Grand Mosque",
-   "url": "https://experienceoman.om/destinations/muscat/sultan-qaboos-grand-mosque",
-   "supports": "Opened 2001, about 300,000 tons of Indian sandstone, 50-metre dome, five minarets, second-largest hand-woven Persian carpet; non-Muslim visitors Saturday to Thursday 08:00–11:00 with modest dress; admission fee OMR 8; abayas and headscarves at the entrance.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Experience Oman: National Museum",
-   "url": "https://experienceoman.om/destinations/muscat/national-museum",
-   "supports": "Opened 2016 in Old Muscat; over 7,000 objects including maritime instruments and Islamic manuscripts.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "The National Museum: ticket fees",
-   "url": "https://www.nm.gov.om/en/ticket-fees",
-   "supports": "Tourists OMR 5; payment by Visa or Mastercard.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Experience Oman: Bait Al Zubair Museum",
-   "url": "https://experienceoman.om/destinations/muscat/bait-al-zubair-museum",
-   "supports": "Founded in 1998 by the Zubair family in historic Muscat; weapons, jewellery, clothing and household items; open Saturday to Thursday 09:30–18:00; OMR 3 for foreign visitors.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Experience Oman: Nizwa Fort",
-   "url": "https://experienceoman.om/destinations/al-dakhiliyah/nizwa-fort",
-   "supports": "Built under Imam Sultan bin Saif bin Malik Al-Ya'rubi (1649–1679); round tower 34 m high, 45 m diameter; staircase through seven doors; souq beside it; opening hours Saturday–Thursday 08:00–20:00, Friday 08:00–11:30 and 13:30–20:00; tickets at the reception desk.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Oman Observer: Now pay and enjoy Omani heritage at Nizwa Fort",
-   "url": "https://www.omanobserver.om/ampArticle/67100",
-   "supports": "Entrance fees at Nizwa Fort: RO 5 for non-Omani adults and RO 3 for children; RO 2 for Omanis.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Experience Oman: Wadi Bani Khalid",
-   "url": "https://experienceoman.om/destinations/ash-sharqiyah-north/wadi-bani-khalid",
-   "supports": "Wadi Bani Khalid in the Eastern Hajar, one of the most fertile valleys, green pools and waterfalls, the path to Muqal and its cave.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Experience Oman: A'Sharqiyah Sands",
-   "url": "https://experienceoman.om/destinations/ash-sharqiyah-north/asharqiyah-sands",
-   "supports": "About 10,000 square kilometres of dunes whose colour changes from pale yellow to red and orange; dune driving, camel trekking, desert camping; best September to April.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Experience Oman: Wadi Shab",
-   "url": "https://experienceoman.om/destinations/al-sharqiyah-south/wadi-shab",
-   "supports": "About 170 km from Muscat International Airport; short boat crossing at the entrance; pools and a cave with a waterfall reached by swimming; basic swimming needed, life jackets optional; no shops; no flip-flops; best September to May.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Ras Al Jinz Turtle Reserve: Turtle Viewing",
-   "url": "https://www.rasaljinz-turtlereserve.com/en/turtle-viewing/",
-   "supports": "Fees for non-resident tourists OMR 12 per adult, OMR 6 per child aged 6–12, under 6 free; night viewing from 21:00 with arrival by 20:30; dawn viewing from 05:00 with arrival by 04:45; best time for hatchlings May to September; the only legal place to watch turtles in Oman.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Ras Al Jinz Turtle Reserve: Facilities",
-   "url": "https://www.rasaljinz-turtlereserve.com/en/facilities/",
-   "supports": "Turtle Visitor Centre open daily 09:00–20:30; restaurant with a set three-course dinner menu.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "KAYAK: Crowne Plaza Muscat",
-   "url": "https://www.kayak.com/Muscat-Hotels-Crowne-Plaza-Muscat.59346.ksp",
-   "supports": "Lowest listed nightly rate (deals from USD 58).",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "KAYAK: Golden Tulip Nizwa Hotel",
-   "url": "https://www.kayak.com/Nizwa-Hotels-Golden-Tulip-Nizwa-Hotel.119107.ksp",
-   "supports": "Latest starting price USD 61 per night.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "KAYAK: Arabian Oryx Camp",
-   "url": "https://www.kayak.com/Al-Wasil-Hotels-Arabian-Oryx-Camp.458697.ksp",
-   "supports": "Latest starting price USD 144 per night.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "KAYAK: Best Western Sur",
-   "url": "https://www.kayak.com/Sur-Hotels-Sur-Plaza-Hotel.257780.ksp",
-   "supports": "Lowest listed nightly rate, from USD 60–61 per night.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Discover Cars: car hire at Muscat Airport",
-   "url": "https://www.discovercars.com/oman/muscat/mct",
-   "supports": "Daily rates listed for Muscat Airport, from about USD 19 a day for economy cars to about USD 42–64 a day for compact, intermediate and full-size SUVs.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Oman Observer: Fuel prices in Oman set to continue at October 2021 rates",
-   "url": "https://www.omanobserver.om/article/1147608/business/energy/fuel-prices-in-oman-set-to-continue-at-october-2021-rates",
-   "supports": "Fuel prices capped at M91 229 baisa, M95 239 baisa and diesel 258 baisa a litre.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Bait Al Luban: menu",
-   "url": "https://baitalluban.com/",
-   "supports": "Omani restaurant on the Mutrah Corniche; its menu lists shuwa (meat roasted in an underground firepit, with qabuli rice) and mishkak.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "GOV.UK (FCDO): Oman travel advice, safety and security",
-   "url": "https://www.gov.uk/foreign-travel-advice/oman/safety-and-security",
-   "supports": "Wandering camels and goats on roads outside Muscat; flash floods in wadis after heavy rain from October to March; zero tolerance for drink-driving; regional tensions.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "France Diplomatie: Oman, conseils aux voyageurs",
-   "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/oman/",
-   "supports": "Travel to the Salalah region, Duqm, Musandam and the Yemen border advised against except for an imperative reason.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Government of Canada: Oman travel advice",
-   "url": "https://travel.gc.ca/destinations/oman",
-   "supports": "Avoid non-essential travel to Oman due to the volatile security situation in the region.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Experience Oman: Bahla Fort",
-   "url": "https://experienceoman.om/destinations/al-dakhiliyah/bahla-fort",
-   "supports": "First Omani site on the UNESCO World Heritage List (1987); on a hill in a palm oasis; Nabhani capital for five centuries; about 9,822 square metres; Al-Qasbah, Bait Al-Jabal and Al-Bait Al-Hadith; oasis walls over 12 km long; pottery craft; aflaj.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Experience Oman: Jabreen Castle",
-   "url": "https://experienceoman.om/destinations/al-dakhiliyah/jabreen-castle",
-   "supports": "About 20 km from Nizwa and 8 km from Bahla; built 1675 under Imam Bil'arab bin Sultan Al-Ya'rubi as fort and palace of learning; painted rooms, Sun and Moon Room; open daily.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Oman Observer: Delights of Daymaniyat",
-   "url": "https://www.omanobserver.om/article/1113047/oman/tourism/delights-of-daymaniyat",
-   "supports": "Nine islands between Seeb and Barka, 16–18 km offshore, reached by boat; reserve since 1996; hawksbill turtles nest, green turtles feed; visits banned May to October for the nesting season.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "KAYAK: Jabal Akhdar Hotel",
-   "url": "https://www.kayak.com/Sayq-Hotels-Jabal-Akhdar-Hotel.741868.ksp",
-   "supports": "Latest starting price USD 55 per night.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "KAYAK: InterContinental Muscat",
-   "url": "https://www.kayak.com/Muscat-Hotels-Intercontinental-Hotels-Muscat.168982.ksp",
-   "supports": "Deals from USD 90 per night.",
-   "checkedOn": "2026-11-28"
-  }
- ],
- "photos": [
-  "oman-10-days-1",
-  "oman-10-days-2",
-  "oman-10-days-3",
-  "oman-10-days-4",
-  "oman-10-days-5",
-  "oman-10-days-6"
- ],
- "review": {
-  "status": "drafted",
-  "notes": [
-   "Advisory sentence (Canada, France, Germany, UK) is the coordinator's shared wording of 2026-11-28; Germany's position (Musandam and the immediate Yemen border region) was read by the health-and-safety writer, not by this writer, and has no source entry here. The 14-day visa-free statement in the FAQ is entry-oman's fact (fm.gov.om), not read here.",
-   "Written 2026-11-28 (writer worker). Night split per the brief: Muscat 2, Jebel Akhdar 1, Nizwa 2 (Bahla, Jabrin, Jebel Shams), Wahiba 1, Sur 1, Muscat 2 (Wadi Shab on the way; Daymaniyat day).",
-   "Shares sources and caveats with oman-7-days: KAYAK starting prices only (no dated stays), addresses are name + town (no booking-site addresses), food OMR 12 a day is an unsourced estimate, exchange rate 0.385 is the peg without a page read, drive distances from transport-oman's OpenStreetMap figures (not official; drive times dropped), Nizwa Fort fee from an undated Oman Observer article.",
-   "Jebel Akhdar: checkpoint at Birkat al Mouz, 4x4/EV rule and the 39 km climb are from transport-oman (Oman Observer, October 2026) and where-to-stay-oman; not re-read here. Saiq altitude about 2,000 m, terraces, pomegranates/walnuts/roses, rose-water season and the village path are unsourced (no Experience Oman page found); align with the jebel-akhdar guide. Jabal Akhdar Hotel rate from KAYAK.",
-   "Bahla and Jabrin: no official fee found (Experience Oman lists none); fees not in the total; 'where the imam held his councils' paraphrases Experience Oman's 'used for important consultations'. Jebel Shams descriptions (deepest drop, Balcony Walk half a day) unsourced; align with jebel-shams.",
-   "Daymaniyat: facts from the Oman Observer article that the muscat guide cites; this writer did not open it. Boat day not priced (no operator price page readable); stated as extra. Viator offers come from web search results; viator.com blocks scripts.",
-   "InterContinental Muscat rate (USD 90) from where-to-stay-oman's KAYAK read; Jabal Akhdar Hotel USD 55 read by this writer the same day.",
-   "Fuel distance about 1,300 km is our estimate (transport-oman gives about 1,100 km for the seven-day loop)."
-  ]
- }
 }
