@@ -1,7 +1,7 @@
 {
  "lang": "es",
  "source": "entry-morocco",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Entrada en Marruecos",
  "province": "Marruecos",
  "title": "Entrada en Marruecos: sin visado, pasaporte, límites de efectivo y aduana",
@@ -11,7 +11,7 @@
  "answer": "Los titulares de pasaportes del Reino Unido, Estados Unidos, Canadá, Australia y la UE pueden visitar Marruecos como turistas sin visado durante un máximo de 90 días. Viaja con un pasaporte válido al menos seis meses después del día en que salgas de Marruecos: así cumples las normas del Reino Unido, Estados Unidos, Alemania y Canadá. Alemania indica que a los viajeros que solo llevan documento de identidad se les devuelve, así que viaja con tu pasaporte. Solo puedes entrar o salir de Marruecos con un máximo de MAD 2.000 en billetes de dírham. Declara en la aduana a tu llegada las divisas por valor de MAD 100.000 o más si vas a volver a sacar una parte de ellas, y guarda el impreso para la salida. Deja el dron en casa. Si tu pasaporte no figura en la lista marroquí de exención de visado, consulta el portal de visado electrónico antes de reservar cualquier otra cosa.",
  "duration": "Planifica la entrada antes de reservar; elige la duración de la estancia en la guía para el primer viaje",
  "base": "Llega en avión a Marrakech, Casablanca, Fez o Tánger, o a Tánger en ferri desde España",
- "season": "Las normas se aplican todo el año. Se espera que el ramadán empiece el 7 de febrero de 2027 o en torno a esa fecha; fuera de los centros turísticos, algunos restaurantes cierran durante el día.",
+ "season": "Las normas se aplican todo el año. Se espera que el ramadán empiece el 8 de febrero de 2027 o en torno a esa fecha; fuera de los centros turísticos, algunos restaurantes cierran durante el día.",
  "cta": "Comprueba la fecha de caducidad de tu pasaporte con la regla de los seis meses, reserva las primeras noches en la ciudad a la que vuelas y después planifica la ruta con las guías para el primer viaje y de transporte.",
  "keywords": [
   "visado Marruecos",
@@ -186,6 +186,10 @@
   {
    "label": "DFDS: ferri Tarifa–Tanger Ville",
    "supports": "DFDS ya no opera la línea Tarifa–Tanger Ville; la última salida fue el domingo 4 de mayo de 2025; continúan las líneas Algeciras–Tanger Med y Algeciras–Ceuta."
+  },
+  {
+   "label": "Diyanet (Turquía): días religiosos de 2027",
+   "supports": "Fechas calculadas: 1 de ramadán de 1448 el 8 de febrero de 2027, 29 de ramadán el 8 de marzo de 2027, Eid al-Fitr el 9 de marzo de 2027, Eid al-Adha el 16 de mayo de 2027, Año Nuevo de la Hégira el 6 de junio de 2027, 1 de rabi al-awal de 1449 el 3 de agosto de 2027 y 11 de rabi al-awal (Mevlid Kandili) el 13 de agosto de 2027, por lo que el 12 de rabi al-awal cae hacia el 14 de agosto de 2027; no es un anuncio marroquí."
   }
  ],
  "airport": {

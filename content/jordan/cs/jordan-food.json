@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "jordan-food",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Jordánská kuchyně",
  "province": "Jordánsko",
  "title": "Jordánská kuchyně: mansaf, falafel a hummus, maklúba, zarb a knafeh",
@@ -11,7 +11,7 @@
  "answer": "Strávte dvě noci v Ammánu kvůli pouličnímu jídlu a mansafu a beduínskou kuchyni ochutnejte na jihu. V centru Ammánu si dejte falafel a hummus v Hashem a knafeh v nedaleké Habibah a k obědu mansaf v Jabri na Wasfi Al Tal Street. Zarezervujte si odpolední kurz v **Beit Sitti** ve čtvrti Jabal al-Weibdeh, kde uvaříte maklúbu nebo musachan: stojí **JOD 35 až 50** na osobu podle velikosti skupiny a končí čtyřchodovým jídlem. Ve Wadi Musa stojí večerní kurz v **Petra Kitchen** **JOD 35** s večeří. Noc v kempu ve Wadi Rum zahrnuje beduínskou večeři, někdy zarb z podzemní pece.",
  "duration": "Dvě noci v Ammánu, potom večery ve Wadi Musa a ve Wadi Rum cestou na jih",
  "base": "Centrum Ammánu a čtvrť Jabal al-Weibdeh kvůli pouličnímu jídlu a kurzu vaření; Wadi Musa a Wadi Rum kvůli večeřím",
- "season": "Ramadán má v roce 2027 podle očekávání začít 7. února nebo kolem tohoto data. Během ramadánu na veřejnosti mezi východem a západem slunce nejezte, nepijte a nekuřte. Iftar, večerní jídlo, kterým se přerušuje půst, následuje po západu slunce.",
+ "season": "Ramadán má v roce 2027 podle očekávání začít 8. února nebo kolem tohoto data. Během ramadánu na veřejnosti mezi východem a západem slunce nejezte, nepijte a nekuřte. Iftar, večerní jídlo, kterým se přerušuje půst, následuje po západu slunce.",
  "cta": "Zarezervujte si odpolední kurz v Beit Sitti na druhý den v Ammánu a Petra Kitchen na jeden večer ve Wadi Musa.",
  "keywords": [
   "jordánská kuchyně",
@@ -197,6 +197,10 @@
   {
    "label": "France Diplomatie: Jordanie, conseils aux voyageurs (úplná doporučení, PDF, francouzsky)",
    "supports": "Nedoporučuje cesty, pokud k nim není naléhavý důvod, do města Ma'án, do pásu vedle červené zóny, do pohraničního pásma s palestinskými územími, na severovýchod a do města Akaba s okolím (raketové a dronové útoky od 17. července); noční jízdu nedoporučuje kromě naléhavých důvodů, zejména na Pouštní dálnici, silnici podél Mrtvého moře a silnici z Ammánu do Trebilu."
+  },
+  {
+   "label": "Turecký Diyanet: náboženské dny roku 2027 (vypočtené)",
+   "supports": "Vypočtená data: 1. ramadán 8. února 2027, první den svátku Íd al-Fitr 9. března, Den Arafátu 15. května a první den svátku Íd al-Adhá 16. května, 1. muharram 1449 dne 6. června a 1. rabí al-awwal 3. srpna 2027; nejde o jordánské oznámení."
   }
  ],
  "airport": {
@@ -228,7 +232,7 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
  },
  "experience": {

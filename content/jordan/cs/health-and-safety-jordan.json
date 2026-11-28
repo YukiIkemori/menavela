@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "health-and-safety-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Zdraví a bezpečnost v Jordánsku",
  "province": "Jordánsko",
  "title": "Je Jordánsko bezpečné? Varování, nemocnice, očkování, silnice a zákony",
@@ -79,7 +79,7 @@
     "Kriminalita je na poměry regionu nízká, ale kapesní krádeže, vytrhávání tašek, krádeže z aut a vloupání do aut se stávají, zejména na rušných turistických místech; Německo výslovně jmenuje oblast Mrtvého moře a Wadi Mujib. Německo také varuje před slovním i fyzickým obtěžováním ze strany jednotlivců nebo skupin mladých mužů. V zaparkovaném autě nenechávejte nic na očích, pas a peníze mějte dobře uschované a nebavte se s agresivními žebráky. Oslavná střelba je nezákonná, ale stále se vyskytuje a občas i zabíjí.",
     "Alkohol je legální v barech, klubech, hotelech a soukromých domech, ale pití na ulici je nezákonné a veřejná opilost je trestný čin. V červnu 2025 v Jordánsku zemřelo několik lidí poté, co vypili alkohol s příměsí metanolu, který nelze rozpoznat chutí ani čichem. Pijte známé značky na místech s licencí, nikdy nekupujte alkohol od jednotlivců a pokud se vám po pití udělá špatně, okamžitě vyhledejte lékařskou pomoc. Drogové trestné činy, i s nejmenším množstvím, se trestají dlouhým odnětím svobody, až doživotním, a jordánské trestní právo zahrnuje trest smrti.",
     "Noste u sebe pas nebo jiný doklad totožnosti, protože policie provádí namátkové kontroly. Nefotografujte vojenské objekty, kontrolní stanoviště, vládní budovy ani hraniční přechody. Urážka krále nebo královské rodiny, náboženské obracení na víru, mimomanželský sex a držení pornografie jsou nezákonné. Vztahy osob stejného pohlaví nejsou nezákonné, ale homosexualita není společensky tolerována a lidé byli zatčeni podle jiných zákonů, například o nemravnosti. Vyhýbejte se veřejným projevům náklonnosti. Společné bydlení nesezdaných zahraničních párů je společensky nepřijatelné. Dron nechte doma: Velká Británie uvádí, že o povolení musíte požádat nejméně 10 pracovních dní před cestou, a Francie uvádí, že drony jsou při příletu zabavovány. Francie také varuje, že dalekohledy jsou bez zvláštního povolení zabavovány. Vývoz starožitností ze země je zakázán. V Petře striktně dodržujte otevírací dobu: návštěvníkům, kteří jsou v areálu nalezeni po zavírací době, hrozí zatčení a turisté už v něm byli zamčeni přes noc (otevírací dobu uvádí [náš průvodce Petrou](jordan/petra)).",
-    "Během ramadánu, který má v roce 2027 podle očekávání začít 7. února nebo kolem tohoto data, na veřejnosti mezi východem a západem slunce nejezte, nepijte a nekuřte. Obecně se oblékejte skromně, a zvlášť v mešitách, kde si ženy zahalují hlavu a paže. Vstup do uprchlických táborů vyžaduje souhlas vlády a některé tábory poblíž měst nejsou zřetelně označené."
+    "Během ramadánu, který má v roce 2027 podle očekávání začít 8. února nebo kolem tohoto data, na veřejnosti mezi východem a západem slunce nejezte, nepijte a nekuřte. Obecně se oblékejte skromně, a zvlášť v mešitách, kde si ženy zahalují hlavu a paže. Vstup do uprchlických táborů vyžaduje souhlas vlády a některé tábory poblíž měst nejsou zřetelně označené."
    ]
   }
  ],
@@ -188,6 +188,10 @@
   {
    "label": "RSCN: stezky a pravidla rezervace biosféry Mujib 2025",
    "supports": "Stezka Siq obvykle otevřena od 1. dubna do 31. října, podle počasí; účastníkům mokrých stezek musí být nejméně 18 let."
+  },
+  {
+   "label": "Turecký Diyanet: náboženské dny roku 2027 (vypočtené)",
+   "supports": "Vypočtená data: 1. ramadán 8. února 2027, první den svátku Íd al-Fitr 9. března, Den Arafátu 15. května a první den svátku Íd al-Adhá 16. května, 1. muharram 1449 dne 6. června a 1. rabí al-awwal 3. srpna 2027; nejde o jordánské oznámení."
   }
  ],
  "airport": {
@@ -219,7 +223,7 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
  }
 }

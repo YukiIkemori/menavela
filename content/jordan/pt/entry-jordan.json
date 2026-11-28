@@ -1,7 +1,7 @@
 {
  "lang": "pt",
  "source": "entry-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Entrar na Jordânia",
  "province": "Amã",
  "title": "Entrada na Jordânia: visto à chegada, o Jordan Pass e as fronteiras terrestres",
@@ -64,7 +64,7 @@
     "**Sheikh Hussein (fronteira norte):** a cerca de 90 km de Amã, aberta de domingo a quinta-feira das 08:30 às 19:30 e à sexta-feira e ao sábado das 10:00 às 18:00; são emitidos vistos à chegada para nacionalidades não restritas.",
     "**Wadi Araba (Yitzhak Rabin), entre Eilat e Aqaba:** aberta de domingo a quinta-feira das 07:30 às 21:00 e à sexta-feira e ao sábado das 09:00 às 21:00, encerrada no Ano Novo Islâmico e no Yom Kippur. Trate de um Jordan Pass ou de um visto antes de atravessar aqui, porque as fontes oficiais não coincidem quanto aos vistos nesta fronteira. O site do Jordan Pass diz que os titulares do passe de nacionalidades não restritas obtêm aqui um visto à chegada. Diz também que entrar e sair por aqui com uma estadia de pelo menos duas noites dispensa a taxa de visto, com ou sem passe, e que um titular do passe que saia por aqui antes de duas noites paga JOD 60. O Jordan Tourism Board diz que aqui não se emitem vistos desde 1 de janeiro de 2016, exceto a grupos turísticos israelitas e a viajantes com documentos de entrada tratados com antecedência. O visto gratuito da zona de Aqaba não se aplica nesta passagem.",
     "As três passagens com Israel e a Cisjordânia mudam de horário e podem fechar sem aviso prévio, também ao fim de semana. O Reino Unido refere ataques nestas passagens em 2024 e 2025. Não é permitido fotografar nas passagens. Os agentes jordanos carimbam o passaporte, a menos que, antes de o entregar, lhes peça que não o façam. O Canadá observa que alguns países recusaram a entrada a viajantes cujo passaporte tinha um carimbo jordano de uma passagem com Israel.",
-    "**Arábia Saudita:** as passagens de Umari (155 km de Amã), Mudawara e Durra estão abertas 24 horas por dia. **Egito:** a AB Maritime tem ferries do Aqaba Passenger Terminal Port para Nuweiba, uma travessia de duas horas e meia a três horas e meia, e um ferry rápido da Marina Tala Bay para Taba Heights, que demora de 45 minutos a uma hora. Ambos navegam segundo um horário semanal. Chegue três horas antes de uma partida para Nuweiba e uma hora antes de uma partida para Taba, e pague a taxa de saída de JOD 10 em dinheiro. As tarifas dependem da idade e do tipo de bilhete e estão indicadas no site de reservas da AB Maritime. Guarde os carimbos de entrada e de saída do Egito, que, segundo o Canadá, os agentes jordanos verificam. **Síria e Iraque:** o Reino Unido desaconselha todas as viagens à Síria e ao Iraque e a menos de 3 km da fronteira com a Síria, por isso este guia não trata dessas passagens."
+    "**Arábia Saudita:** as passagens de Umari (155 km de Amã), Mudawara e Durra estão abertas 24 horas por dia. **Egito:** a AB Maritime tem ferries do Aqaba Passenger Terminal Port para Nuweiba, uma travessia de duas horas e meia a três horas e meia, e um ferry rápido da Marina Tala Bay para Taba Heights, que demora de 45 minutos a uma hora. O ferry de Nuweiba parte todos os dias e o de Taba segundo um horário semanal; o nosso [guia de Aqaba](jordan/aqaba) tem a hora da partida e as tarifas. Chegue três horas antes de uma partida para Nuweiba e uma hora antes de uma partida para Taba, e pague a taxa de saída de JOD 10 em dinheiro. As tarifas dependem da idade e do tipo de bilhete e estão indicadas no site de reservas da AB Maritime. Guarde os carimbos de entrada e de saída do Egito, que, segundo o Canadá, os agentes jordanos verificam. **Síria e Iraque:** o Reino Unido desaconselha todas as viagens à Síria e ao Iraque e a menos de 3 km da fronteira com a Síria, por isso este guia não trata dessas passagens."
    ]
   },
   {
@@ -213,6 +213,10 @@
   {
    "label": "AB Maritime: ferry rápido Aqaba–Taba",
    "supports": "Ferry rápido da Marina Tala Bay, em Aqaba, para a Taba Heights Marina segundo um horário semanal regular; 45 minutos a 1 hora; chegar pelo menos 1 hora antes; taxa de saída de JOD 10 em dinheiro (apenas JOD); tarifas por faixa etária na lista oficial de tarifas."
+  },
+  {
+   "label": "AB Maritime (Arab Bridge Maritime): página inicial (em árabe)",
+   "supports": "Viagens regulares diárias de passageiros entre o porto de Aqaba e o porto de Nuweiba, no Egito; passageiros no porto três horas antes da partida; taxas extra para reservas no próprio dia; a taxa de saída jordana não está incluída no bilhete; Aqaba-Nuweiba parte às 23:30 e chega às 02:30, todos os dias; USD 85 só ida e USD 150 ida e volta acima dos dois anos."
   }
  ],
  "airport": {
@@ -244,7 +248,7 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
  }
 }

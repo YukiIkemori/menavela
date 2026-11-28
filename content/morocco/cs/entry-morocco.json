@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "entry-morocco",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Vstup do Maroka",
  "province": "Maroko",
  "title": "Vstup do Maroka: pobyt bez víza, pravidla pro pas, limity hotovosti a clo",
@@ -11,7 +11,7 @@
  "answer": "Držitelé pasů Spojeného království, USA, Kanady, Austrálie a EU mohou Maroko navštívit za účelem turistiky bez víza až na 90 dní. Cestujte s pasem platným nejméně šest měsíců po dni, kdy Maroko opustíte: tím splníte pravidla Spojeného království, USA, Německa i Kanady. Německo uvádí, že cestovatelé jen s občanským průkazem jsou vráceni, proto cestujte s pasem. Do Maroka ani z Maroka nesmíte převézt víc než MAD 2 000 v dirhamových bankovkách. Cizí měnu v hodnotě MAD 100 000 a více přiznejte při příjezdu celníkům, pokud z ní budete jakoukoli část zase vyvážet, a formulář si schovejte na odjezd. Dron nechte doma. Pokud váš pas není na marockém seznamu zemí bez vízové povinnosti, zkontrolujte portál e-víz dřív, než zarezervujete cokoli jiného.",
  "duration": "Vstup plánujte před rezervací; délku pobytu si zvolte v průvodci první cestou",
  "base": "Přílet letecky do Marrákeše, Casablanky, Fèsu nebo Tangeru, nebo trajektem ze Španělska do Tangeru",
- "season": "Pravidla platí celý rok. Ramadán by měl začít 7. února 2027 nebo v jeho okolí; mimo turistická centra mají některé restaurace přes den zavřeno.",
+ "season": "Pravidla platí celý rok. Ramadán by měl začít 8. února 2027 nebo v jeho okolí; mimo turistická centra mají některé restaurace přes den zavřeno.",
  "cta": "Porovnejte datum konce platnosti svého pasu s pravidlem šesti měsíců, rezervujte první noci ve městě, kam přiletíte, a potom si naplánujte trasu s průvodcem první cestou a průvodcem dopravou.",
  "keywords": [
   "Maroko vízum",
@@ -186,6 +186,10 @@
   {
    "label": "DFDS: trajekt Tarifa–Tanger Ville",
    "supports": "DFDS už linku Tarifa–Tanger Ville neprovozuje; poslední odjezd byl v neděli 4. května 2025; linky Algeciras–Tanger Med a Algeciras–Ceuta pokračují."
+  },
+  {
+   "label": "Diyanet (Turecko): náboženské svátky 2027",
+   "supports": "Vypočtená data: 1. ramadánu 1448 připadá na 8. února 2027, 29. ramadánu na 8. března 2027, íd al-fitr 9. března 2027, íd al-adhá 16. května 2027, hidžrový Nový rok 6. června 2027, 1. rabí al-awwal 1449 na 3. srpna 2027 a 11. rabí al-awwal (Mevlid Kandili) na 13. srpna 2027, takže 12. rabí al-awwal zhruba 14. srpna 2027; nejde o marocké oznámení."
   }
  ],
  "airport": {

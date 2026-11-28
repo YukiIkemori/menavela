@@ -1,7 +1,7 @@
 {
  "lang": "de",
  "source": "entry-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Einreise nach Jordanien",
  "province": "Amman",
  "title": "Einreise nach Jordanien: Visum bei Ankunft, Jordan Pass und Landgrenzen",
@@ -64,7 +64,7 @@
     "**Sheikh Hussein (Nordgrenze):** etwa 90 km von Amman, von Sonntag bis Donnerstag von 08:30 bis 19:30 Uhr und Freitag und Samstag von 10:00 bis 18:00 Uhr geöffnet; nicht eingeschränkte Staatsangehörigkeiten erhalten das Visum bei Ankunft.",
     "**Wadi Araba (Yitzhak Rabin), zwischen Eilat und Aqaba:** von Sonntag bis Donnerstag von 07:30 bis 21:00 Uhr und Freitag und Samstag von 09:00 bis 21:00 Uhr geöffnet, am islamischen Neujahr und an Jom Kippur geschlossen. Besorgen Sie sich vor dem Grenzübertritt hier einen Jordan Pass oder ein Visum, denn die offiziellen Quellen widersprechen sich zu Visa an dieser Grenze. Laut der Website des Jordan Pass erhalten Inhaber des Jordan Pass mit nicht eingeschränkter Staatsangehörigkeit hier ein Visum bei Ankunft. Dort heißt es auch, dass bei Ein- und Ausreise hier und einem Aufenthalt von mindestens zwei Nächten die Visumgebühr erlassen wird, mit oder ohne Jordan Pass, und dass ein Inhaber des Jordan Pass, der hier innerhalb von zwei Nächten ausreist, JOD 60 zahlt. Laut dem Jordan Tourism Board werden hier seit dem 1. Januar 2016 keine Visa mehr ausgestellt, außer an israelische Reisegruppen und an Reisende mit vorab beschafften Einreisedokumenten. Das kostenlose Visum der Zone Aqaba gilt an diesem Übergang nicht.",
     "Alle drei Übergänge zu Israel und zum Westjordanland ändern ihre Öffnungszeiten und können ohne Vorankündigung schließen, auch am Wochenende. Das britische Außenministerium nennt Angriffe an diesen Übergängen in den Jahren 2024 und 2025. An den Übergängen ist Fotografieren verboten. Jordanische Beamte stempeln Ihren Pass, wenn Sie sie nicht vor der Übergabe bitten, darauf zu verzichten. Die kanadische Regierung weist darauf hin, dass manche Länder Reisenden die Einreise verweigert haben, deren Pass einen jordanischen Stempel von einem Übergang zu Israel trug.",
-    "**Saudi-Arabien:** Die Übergänge Umari (155 km von Amman), Mudawara und Durra sind rund um die Uhr (24 Stunden) geöffnet. **Ägypten:** AB Maritime betreibt Fähren vom Passagierterminal im Hafen von Aqaba nach Nuweiba, eine Überfahrt von zweieinhalb bis dreieinhalb Stunden, und eine Schnellfähre von der Marina Tala Bay nach Taba Heights, die 45 Minuten bis eine Stunde dauert. Beide fahren nach einem Wochenfahrplan. Seien Sie drei Stunden vor einer Abfahrt nach Nuweiba und eine Stunde vor einer Abfahrt nach Taba da, und zahlen Sie die Ausreisesteuer von JOD 10 in bar. Die Fahrpreise hängen von Alter und Ticketart ab und stehen auf der Buchungsseite von AB Maritime. Bewahren Sie Ihre ägyptischen Ein- und Ausreisestempel auf, die laut der kanadischen Regierung von jordanischen Beamten kontrolliert werden. **Syrien und Irak:** Das britische Außenministerium rät von allen Reisen nach Syrien und in den Irak sowie in einen Streifen von 3 km entlang der syrischen Grenze ab, deshalb behandelt dieser Ratgeber diese Übergänge nicht."
+    "**Saudi-Arabien:** Die Übergänge Umari (155 km von Amman), Mudawara und Durra sind rund um die Uhr (24 Stunden) geöffnet. **Ägypten:** AB Maritime betreibt Fähren vom Passagierterminal im Hafen von Aqaba nach Nuweiba, eine Überfahrt von zweieinhalb bis dreieinhalb Stunden, und eine Schnellfähre von der Marina Tala Bay nach Taba Heights, die 45 Minuten bis eine Stunde dauert. Die Fähre nach Nuweiba fährt täglich und die Fähre nach Taba nach einem Wochenfahrplan; unser [Ratgeber zu Aqaba](jordan/aqaba) nennt die Abfahrtszeit und die Fahrpreise. Seien Sie drei Stunden vor einer Abfahrt nach Nuweiba und eine Stunde vor einer Abfahrt nach Taba da, und zahlen Sie die Ausreisesteuer von JOD 10 in bar. Die Fahrpreise hängen von Alter und Ticketart ab und stehen auf der Buchungsseite von AB Maritime. Bewahren Sie Ihre ägyptischen Ein- und Ausreisestempel auf, die laut der kanadischen Regierung von jordanischen Beamten kontrolliert werden. **Syrien und Irak:** Das britische Außenministerium rät von allen Reisen nach Syrien und in den Irak sowie in einen Streifen von 3 km entlang der syrischen Grenze ab, deshalb behandelt dieser Ratgeber diese Übergänge nicht."
    ]
   },
   {
@@ -213,6 +213,10 @@
   {
    "label": "AB Maritime: Schnellfähre Aqaba–Taba",
    "supports": "Schnellfähre von der Marina Tala Bay, Aqaba, zur Marina Taba Heights nach regelmäßigem Wochenfahrplan; 45 Minuten bis 1 Stunde; mindestens 1 Stunde vorher da sein; Ausreisesteuer JOD 10 in bar (nur JOD); Fahrpreise nach Altersgruppe in der offiziellen Preisliste."
+  },
+  {
+   "label": "AB Maritime (Arab Bridge Maritime): Startseite (Arabisch)",
+   "supports": "Regelmäßige tägliche Passagierfahrten zwischen dem Hafen Aqaba und dem Hafen Nuweiba in Ägypten; Passagiere drei Stunden vor der Abfahrt am Hafen; Aufpreise für Buchungen am selben Tag; die jordanische Ausreisesteuer ist nicht im Ticket enthalten; Aqaba–Nuweiba Abfahrt 23:30, Ankunft 02:30, täglich; USD 85 einfache Fahrt und USD 150 hin und zurück für Personen über zwei Jahre."
   }
  ],
  "airport": {
@@ -244,7 +248,7 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
  }
 }

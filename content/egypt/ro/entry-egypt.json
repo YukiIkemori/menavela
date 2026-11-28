@@ -1,7 +1,7 @@
 {
  "lang": "ro",
  "source": "entry-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Intrarea în Egipt",
  "province": "Cairo",
  "title": "Intrarea în Egipt: viza electronică, viza la sosire și ștampila Sinai",
@@ -63,7 +63,7 @@
    "title": "Pe uscat sau pe mare: Israel, Iordania, Sudan și Libia",
    "paragraphs": [
     "**Dinspre Israel, la Taba.** Taxa de frontieră la trecerea dinspre Eilat depinde de cât de departe mergeți. Dacă rămâneți în Taba, plătiți o taxă de frontieră de USD 20 pentru o ștampilă de până la 15 zile. Dacă mergeți mai departe în Sinai, inclusiv la Sharm el-Sheikh, plătiți o taxă de frontieră de USD 120 pentru aceeași ștampilă de 15 zile. Pentru a călători dincolo de Sinai, inclusiv pentru a zbura mai departe din Cairo sau Hurghada, aveți nevoie de taxa de USD 120, de o viză de USD 30 și de o scrisoare de garanție de la o agenție de turism, pentru aproximativ USD 20 până la 25; toate trei se vând la punctul de trecere. O mașină adaugă aproximativ USD 100 plus parcarea. Taxele de la Taba au crescut cu preaviz scurt din martie 2026, așa că Regatul Unit sugerează să aveți la dumneavoastră cel puțin USD 170 în numerar de persoană, plus o rezervă pentru alte costuri. Toate plățile se fac în numerar, iar bancomatele de la punctul de trecere nu sunt de încredere și eliberează doar lire egiptene. Punctul de trecere se poate închide cu preaviz scurt din cauza conflictului din Israel și Palestina.",
-    "**Dinspre Iordania, cu feribotul.** Arab Bridge Maritime navighează între Aqaba Passenger Terminal și portul Nuweiba după un program săptămânal regulat; traversarea durează între 2,5 și 3,5 ore, în funcție de starea mării, iar operatorul le cere pasagerilor să fie în port cu trei ore înainte de plecare. Tarifele depind de categoria pasagerului și de tipul biletului: verificați-le, împreună cu cursa, pe site-ul operatorului cu 24 de ore înainte de călătorie și luați în calcul taxa de plecare a Iordaniei de JOD 10 la Aqaba. Feriboturi leagă Aqaba și de Taba Heights, cu un bilet separat. La sosire primiți fie ștampila gratuită de 15 zile pentru Sinaiul de Sud, fie o viză completă pentru restul Egiptului, vândută în terminalul portului: USD 30 la Nuweiba și USD 35 la Taba Heights, adesea plătibilă doar în numerar.",
+    "**Dinspre Iordania, cu feribotul.** Arab Bridge Maritime navighează zilnic între Aqaba Passenger Terminal și portul Nuweiba; traversarea durează între 2,5 și 3,5 ore, în funcție de starea mării, iar operatorul le cere pasagerilor să fie în port cu trei ore înainte de plecare. Tarifele depind de categoria pasagerului și de tipul biletului: verificați-le, împreună cu cursa, pe site-ul operatorului cu 24 de ore înainte de călătorie și luați în calcul taxa de plecare a Iordaniei de JOD 10 la Aqaba. Feriboturi leagă Aqaba și de Taba Heights, cu un bilet separat. La sosire primiți fie ștampila gratuită de 15 zile pentru Sinaiul de Sud, fie o viză completă pentru restul Egiptului, vândută în terminalul portului: USD 30 la Nuweiba și USD 35 la Taba Heights, adesea plătibilă doar în numerar.",
     "**Dinspre Sudan.** Cele două puncte de trecere terestre, Qustul și Argeen, nu au aproape nicio facilitate și nu mai vând vize la sosire. Vizele se obțin de la consulatul Egiptului din Wadi Halfa, iar aprobarea poate dura șase luni sau mai mult.",
     "**Dinspre Libia și Gaza.** Regatul Unit recomandă evitarea oricărei călătorii pe o rază de 20 km de granița cu Libia, cu excepția orașului El Salloum, unde recomandă evitarea tuturor călătoriilor, cu excepția celor esențiale. Punctul de trecere Rafah dinspre Gaza este închis.",
     "O ștampilă de la Taba, Nuweiba sau de la un alt punct de trecere de la granița cu Israelul poate arăta că ați venit din Israel. Unele țări arabe au refuzat intrarea călătorilor cu astfel de ștampile. Dacă vă continuați călătoria în alte țări din regiune, planificați ordinea granițelor ținând cont de acest lucru."
@@ -172,6 +172,10 @@
   {
    "label": "Experience Egypt (Autoritatea Egipteană pentru Turism): informații utile",
    "supports": "Aplicațiile de transport cu șofer sunt folosite pe scară largă în Cairo Mare și Alexandria; taxiurile sunt obligate prin lege să aibă un aparat de taxat funcțional; lista aeroporturilor internaționale (Cairo, Sphinx, Hurghada, Marsa Alam, Sharm el-Sheikh, Taba, Luxor, Assuan, Borg al-Arab și altele); linia telefonică a Cairo Airport Shuttle Bus, 19970."
+  },
+  {
+   "label": "AB Maritime (Arab Bridge Maritime): pagina principală (în arabă)",
+   "supports": "Curse zilnice regulate de pasageri între portul Aqaba și portul Nuweiba din Egipt; pasagerii trebuie să fie în port cu trei ore înainte de plecare; taxe suplimentare pentru rezervările din ziua plecării; taxa iordaniană de ieșire nu este inclusă în bilet; Aqaba-Nuweiba pleacă la 23:30, sosește la 02:30, zilnic; USD 85 dus și USD 150 dus-întors pentru persoanele de peste doi ani."
   }
  ],
  "airport": {

@@ -1,7 +1,7 @@
 {
  "lang": "da",
  "source": "entry-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Indrejse i Egypten",
  "province": "Kairo",
  "title": "Indrejse i Egypten: e-visum, visum ved ankomst og Sinai-stemplet",
@@ -63,7 +63,7 @@
    "title": "Over land eller til søs: Israel, Jordan, Sudan og Libyen",
    "paragraphs": [
     "**Fra Israel ved Taba.** Grænseafgiften ved overgangen fra Eilat afhænger af, hvor langt du skal. Bliver du i Taba, koster det en grænseafgift på USD 20 for et stempel på op til 15 dage. Skal du længere ind i Sinai, Sharm el-Sheikh medregnet, koster det en grænseafgift på USD 120 for det samme 15-dages stempel. Rejser du videre end Sinai, også hvis du flyver videre fra Kairo eller Hurghada, skal du have afgiften på USD 120, et visum til USD 30 og et garantibrev fra et rejsebureau til omkring USD 20 til 25; alle tre sælges ved overgangen. En bil lægger omkring USD 100 plus parkering oveni. Gebyrerne i Taba er steget med kort varsel siden marts 2026, så Storbritannien foreslår, at du har mindst USD 170 i kontanter med pr. person og ekstra til andre udgifter. Alle betalinger foregår kontant, og hæveautomaterne ved overgangen er upålidelige og udbetaler kun egyptiske pund. Overgangen kan lukke med kort varsel på grund af konflikten i Israel og Palæstina.",
-    "**Fra Jordan med færge.** Arab Bridge Maritime sejler mellem Aqaba Passenger Terminal og havnen i Nuweiba efter en fast ugentlig sejlplan; overfarten tager 2,5 til 3,5 timer afhængigt af havet, og rederiet beder passagererne være i havnen tre timer før afgang. Priserne afhænger af passager- og billettype: tjek dem og afgangen på rederiets side 24 timer før du rejser, og regn med Jordans udrejseafgift på JOD 10 i Aqaba. Der sejler også færger mellem Aqaba og Taba Heights på en separat billet. Ved ankomsten får du enten det gratis 15-dages stempel til Sydsinai eller et fuldt visum til resten af Egypten, som sælges i havneterminalen: USD 30 i Nuweiba og USD 35 i Taba Heights, ofte kun mod kontant betaling.",
+    "**Fra Jordan med færge.** Arab Bridge Maritime sejler hver dag mellem Aqaba Passenger Terminal og havnen i Nuweiba; overfarten tager 2,5 til 3,5 timer afhængigt af havet, og rederiet beder passagererne være i havnen tre timer før afgang. Priserne afhænger af passager- og billettype: tjek dem og afgangen på rederiets side 24 timer før du rejser, og regn med Jordans udrejseafgift på JOD 10 i Aqaba. Der sejler også færger mellem Aqaba og Taba Heights på en separat billet. Ved ankomsten får du enten det gratis 15-dages stempel til Sydsinai eller et fuldt visum til resten af Egypten, som sælges i havneterminalen: USD 30 i Nuweiba og USD 35 i Taba Heights, ofte kun mod kontant betaling.",
     "**Fra Sudan.** De to landovergange, Qustul og Argeen, har næsten ingen faciliteter og sælger ikke længere visum ved ankomst. Visum fås på Egyptens konsulat i Wadi Halfa, og godkendelsen kan tage seks måneder eller mere.",
     "**Fra Libyen og Gaza.** Storbritannien fraråder alle rejser inden for 20 km fra den libyske grænse, undtagen byen El Salloum, hvor det fraråder alle ikke-nødvendige rejser. Overgangen ved Rafah fra Gaza er lukket.",
     "Et stempel fra Taba, Nuweiba eller en anden overgang, der grænser op til Israel, kan vise, at du kom fra Israel. Nogle arabiske lande har nægtet rejsende med sådanne stempler indrejse. Hvis din rejse fortsætter til andre lande i regionen, så planlæg rækkefølgen af grænserne med det i tankerne."
@@ -172,6 +172,10 @@
   {
    "label": "Experience Egypt (Egyptens turistmyndighed): nyttige oplysninger",
    "supports": "Kørselsapps er meget brugt i Storkairo og Alexandria; taxaer skal ifølge loven have et taxameter, der virker; liste over internationale lufthavne (Kairo, Sphinx, Hurghada, Marsa Alam, Sharm el-Sheikh, Taba, Luxor, Aswan, Borg al-Arab og andre); hotline til Cairo Airport Shuttle Bus 19970."
+  },
+  {
+   "label": "AB Maritime (Arab Bridge Maritime): forside (på arabisk)",
+   "supports": "Faste daglige passagerafgange mellem Aqabas havn og havnen i Nuweiba i Egypten; passagerer skal være på havnen tre timer før afgang; ekstra gebyrer for booking samme dag; den jordanske udrejseafgift er ikke inkluderet i billetten; Aqaba-Nuweiba afgår kl. 23:30, ankommer kl. 02:30, dagligt; USD 85 enkeltbillet og USD 150 tur-retur for personer over to år."
   }
  ],
  "airport": {

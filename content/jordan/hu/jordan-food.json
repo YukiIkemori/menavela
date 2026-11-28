@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "source": "jordan-food",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Jordániai ételek",
  "province": "Jordánia",
  "title": "Jordániai ételek: manszaf, falafel és hummusz, maklúba, zarb és knáfe",
@@ -11,7 +11,7 @@
  "answer": "Töltsön két éjszakát Ammanban az utcai ételek és a manszaf miatt, majd délen egye a beduin ételeket. Amman belvárosában egyen falafelt és hummuszt a Hashemben, knáfét a közeli Habibahban, ebédre pedig manszafot a Wasfi Al Tal Streeten lévő Jabriban. Foglaljon egy délutáni kurzust a Jabal al-Weibdeh-i **Beit Sittiben**, hogy maklúbát vagy muszahant főzzön: a csoport méretétől függően fejenként **JOD 35–50**, és egy négyfogásos étkezéssel zárul. Wadi Musában a **Petra Kitchen** esti kurzusa vacsorával **JOD 35**. Egy Wadi Rum-i tábori éjszaka beduin vacsorát is tartalmaz, olykor a földbe ásott sütőben készült zarbot.",
  "duration": "Két éjszaka Ammanban, majd a déli úton az esték Wadi Musában és Wadi Rumban",
  "base": "Amman belvárosa és Jabal al-Weibdeh az utcai ételekhez és egy főzőkurzushoz; Wadi Musa és Wadi Rum az esti étkezésekhez",
- "season": "A ramadán 2027-ben várhatóan február 7-én vagy annak környékén kezdődik. A ramadán idején napkeltétől napnyugtáig ne egyen, ne igyon és ne dohányozzon nyilvánosan. Az iftár, a böjtöt megtörő esti étkezés, napnyugta után következik.",
+ "season": "A ramadán 2027-ben várhatóan február 8-án vagy annak környékén kezdődik. A ramadán idején napkeltétől napnyugtáig ne egyen, ne igyon és ne dohányozzon nyilvánosan. Az iftár, a böjtöt megtörő esti étkezés, napnyugta után következik.",
  "cta": "A Beit Sitti délutáni kurzusát a második ammani napjára, a Petra Kitchent pedig egy Wadi Musa-i estére foglalja.",
  "keywords": [
   "jordániai ételek",
@@ -197,6 +197,10 @@
   {
    "label": "France Diplomatie: Jordanie, conseils aux voyageurs (teljes tanács, PDF, francia nyelven)",
    "supports": "Nyomós ok hiányában nem javasolt az utazás Ma'an városába, a vörös zóna melletti sávba, a palesztin területekkel közös határzónába, az északkeletre, valamint Akaba városába és környékére (rakéta- és dróntámadások július 17. óta); az éjszakai vezetés nyomós ok hiányában nem javasolt, különösen a Sivatagi országúton, a holt-tengeri úton és az Amman–Trebil úton."
+  },
+  {
+   "label": "Török Vallásügyi Hivatal (Diyanet): 2027 vallási napjai (számított)",
+   "supports": "Számított dátumok: ramadán 1. napja 2027. február 8., az íd al-fitr első napja március 9., az Arafát napja május 15., az íd al-adha első napja május 16., 1449. muharram 1. június 6., rabí al-avval 1. pedig 2027. augusztus 3.; nem jordániai bejelentés."
   }
  ],
  "airport": {
@@ -228,7 +232,7 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
  },
  "experience": {

@@ -1,7 +1,7 @@
 {
  "lang": "pl",
  "source": "health-and-safety-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Zdrowie i bezpieczeństwo w Jordanii",
  "province": "Jordania",
  "title": "Czy Jordania jest bezpieczna? Ostrzeżenia, szpitale, szczepienia, drogi i prawo",
@@ -79,7 +79,7 @@
     "Przestępczość jest niska jak na standardy regionu, ale zdarzają się kradzieże kieszonkowe, wyrywanie torebek, kradzieże z samochodów i włamania do aut, zwłaszcza w zatłoczonych miejscach turystycznych; Niemcy wymieniają w szczególności okolice Morza Martwego i Wadi Mujib. Niemcy ostrzegają też przed słownym i fizycznym nękaniem ze strony pojedynczych młodych mężczyzn lub ich grup. Nie zostawiaj niczego na widoku w zaparkowanym samochodzie, dobrze zabezpiecz paszport i pieniądze i nie wdawaj się w rozmowy z natarczywymi żebrakami. Świętowanie strzałami w powietrze jest nielegalne, ale wciąż się zdarza i czasem kończy się śmiercią.",
     "Alkohol jest legalny w barach, klubach, hotelach i domach prywatnych, ale picie na ulicy jest nielegalne, a publiczne pijaństwo jest przestępstwem. W czerwcu 2025 roku w Jordanii zmarło kilka osób po wypiciu alkoholu skażonego metanolem, którego nie da się wyczuć smakiem ani zapachem. Pij znane marki w miejscach z licencją, nigdy nie kupuj alkoholu od osób prywatnych i natychmiast szukaj pomocy medycznej, jeśli po wypiciu źle się poczujesz. Przestępstwa narkotykowe, nawet dotyczące najmniejszych ilości, grożą długimi wyrokami więzienia, aż do dożywocia, a jordańskie prawo karne przewiduje karę śmierci.",
     "Noś przy sobie paszport lub inny dokument tożsamości, bo policja prowadzi wyrywkowe punkty kontrolne. Nie fotografuj obiektów wojskowych, punktów kontrolnych, budynków rządowych ani przejść granicznych. Obrażanie króla lub rodziny królewskiej, nawracanie na inną religię, seks pozamałżeński i posiadanie pornografii są nielegalne. Związki osób tej samej płci nie są nielegalne, ale homoseksualność nie jest społecznie tolerowana, a ludzie byli aresztowani na podstawie innych przepisów, na przykład dotyczących nieprzyzwoitości. Unikaj publicznego okazywania czułości. Wspólne mieszkanie par z zagranicy bez ślubu jest społecznie nieakceptowane. Zostaw drona w domu: Wielka Brytania podaje, że o zgodę trzeba wystąpić co najmniej 10 dni roboczych przed podróżą, a Francja – że drony są konfiskowane przy przylocie. Francja ostrzega też, że lornetki bez specjalnego zezwolenia są konfiskowane. Wywożenie zabytków z kraju jest zakazane. W Petrze ściśle przestrzegaj godzin otwarcia: odwiedzającym, których zastanie się w parku po zamknięciu, grozi aresztowanie, a turyści zostawali już zamknięci na noc ([nasz przewodnik po Petrze](jordan/petra) podaje godziny otwarcia).",
-    "W czasie ramadanu, który w 2027 roku ma się rozpocząć 7 lutego lub w okolicach tej daty, nie jedz, nie pij i nie pal publicznie od wschodu do zachodu słońca. Ubieraj się skromnie na co dzień i w meczetach, gdzie kobiety zakrywają głowę i ramiona. Wstęp do obozów dla uchodźców wymaga zgody rządu, a niektóre obozy w pobliżu miast nie są wyraźnie oznakowane."
+    "W czasie ramadanu, który w 2027 roku ma się rozpocząć 8 lutego lub w okolicach tej daty, nie jedz, nie pij i nie pal publicznie od wschodu do zachodu słońca. Ubieraj się skromnie na co dzień i w meczetach, gdzie kobiety zakrywają głowę i ramiona. Wstęp do obozów dla uchodźców wymaga zgody rządu, a niektóre obozy w pobliżu miast nie są wyraźnie oznakowane."
    ]
   }
  ],
@@ -188,6 +188,10 @@
   {
    "label": "RSCN: szlaki i zasady Rezerwatu Biosfery Mujib 2025",
    "supports": "Szlak Siq zwykle otwarty od 1 kwietnia do 31 października, zależnie od pogody; uczestnicy szlaków wodnych muszą mieć co najmniej 18 lat."
+  },
+  {
+   "label": "Turecki Diyanet: dni religijne 2027 (obliczone)",
+   "supports": "Obliczone daty: 1 ramadanu 8 lutego 2027, pierwszy dzień Id al-Fitr 9 marca, Dzień Arafat 15 maja i pierwszy dzień Id al-Adha 16 maja, 1 muharramu 1449 6 czerwca i 1 rabi al-awwal 3 sierpnia 2027; nie jest to ogłoszenie jordańskie."
   }
  ],
  "airport": {
@@ -219,7 +223,7 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
  }
 }

@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "source": "first-trip-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Első utazás Jordániába",
  "province": "Amman",
  "title": "Első utazás Jordániába: hét vagy tíz nap, a Jordan Pass és az útvonal",
@@ -55,7 +55,7 @@
    "title": "Válassza meg az évszakot",
    "paragraphs": [
     "A tavasz és az ősz a legjobb évszak: az Akabai Különleges Gazdasági Övezet Hatósága ezeket nevezi Wadi Rum ideális évszakainak, meleg, napos napokkal és vadvirágokkal. Nyáron Wadi Rumban a csúcshőmérséklet 34°C körül van. Novembertől márciusig az esős évszak villámárvíz veszélyét hozza a vádikban, és a jordániai kormány időnként árvízriasztást ad ki a Jordán-völgyre. Erős havazáskor autók rekedhetnek el, és hegyi utak zárulhatnak le, Petra környékén is. A téli nyitvatartás idején, 2027. március 1-ig Petra 06:30-kor nyit és 17:00-kor zár. Petra még nem tette közzé 2027-es nyári nyitvatartását; 2026 nyarán a helyszín 06:00-kor nyitott és 18:00-kor zárt, ezért nyáron induljon korán.",
-    "A ramadán idején nappal tilos nyilvánosan enni, inni és dohányozni, és a látogatókat is arra kérik, hogy tartózkodjanak ettől. Alkoholt ilyenkor csak a nagyobb szállodákban árusítanak. Kanada szerint a 2027-es ramadán várhatóan február 7-én vagy annak környékén kezdődik. A [legjobb időszakról szóló útmutató](jordan/best-time-jordan) hónapról hónapra halad, a [fesztiválokról szóló útmutató](jordan/festivals-and-events-jordan) pedig felsorolja az ünnepeket."
+    "A ramadán idején nappal tilos nyilvánosan enni, inni és dohányozni, és a látogatókat is arra kérik, hogy tartózkodjanak ettől. Alkoholt ilyenkor csak a nagyobb szállodákban árusítanak. A 2027-es ramadán várhatóan február 8-án vagy annak környékén kezdődik. A [legjobb időszakról szóló útmutató](jordan/best-time-jordan) hónapról hónapra halad, a [fesztiválokról szóló útmutató](jordan/festivals-and-events-jordan) pedig felsorolja az ünnepeket."
    ]
   },
   {
@@ -257,6 +257,10 @@
   {
    "label": "Jordániai Turisztikai Hivatal: repülőterek",
    "supports": "Az Alia Királyné nemzetközi repülőtér Ammantól 35 km-re délre; taxi Amman belvárosába nagyjából 30-45 perc és nagyjából JOD 15; transzferbuszok félóránként a belvárosi buszpályaudvarra."
+  },
+  {
+   "label": "Török Vallásügyi Hivatal (Diyanet): 2027 vallási napjai (számított)",
+   "supports": "Számított dátumok: ramadán 1. napja 2027. február 8., az íd al-fitr első napja március 9., az Arafát napja május 15., az íd al-adha első napja május 16., 1449. muharram 1. június 6., rabí al-avval 1. pedig 2027. augusztus 3.; nem jordániai bejelentés."
   }
  ],
  "airport": {
@@ -288,7 +292,7 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
  }
 }

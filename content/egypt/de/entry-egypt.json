@@ -1,7 +1,7 @@
 {
  "lang": "de",
  "source": "entry-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Einreise nach Ägypten",
  "province": "Kairo",
  "title": "Einreise nach Ägypten: E-Visum, Visum bei Ankunft und Sinai-Stempel",
@@ -63,7 +63,7 @@
    "title": "Auf dem Land- oder Seeweg: Israel, Jordanien, Sudan und Libyen",
    "paragraphs": [
     "**Aus Israel über Taba.** Die Grenzsteuer am Übergang von Eilat hängt davon ab, wie weit Sie reisen. Wenn Sie in Taba bleiben, kostet ein Stempel für bis zu 15 Tage eine Grenzsteuer von USD 20. Wenn Sie weiter in den Sinai reisen, Scharm El-Scheich eingeschlossen, kostet derselbe 15-Tage-Stempel eine Grenzsteuer von USD 120. Für Reisen über den Sinai hinaus, auch für einen Weiterflug ab Kairo oder Hurghada, brauchen Sie die Steuer von USD 120, ein Visum für USD 30 und ein Garantieschreiben eines Reisebüros für etwa USD 20 bis 25; alle drei werden am Übergang verkauft. Ein Auto kostet zusätzlich etwa USD 100 plus Parkgebühren. Die Gebühren in Taba sind seit März 2026 kurzfristig gestiegen, daher empfiehlt das Vereinigte Königreich, mindestens USD 170 in bar pro Person mitzunehmen, und zusätzlich Geld für andere Kosten. Alle Zahlungen erfolgen in bar, und die Geldautomaten am Übergang sind unzuverlässig und geben nur ägyptische Pfund aus. Der Übergang kann wegen des Konflikts in Israel und Palästina kurzfristig geschlossen werden.",
-    "**Aus Jordanien mit der Fähre.** Arab Bridge Maritime fährt nach einem regelmäßigen Wochenfahrplan zwischen dem Passagierterminal von Akaba und dem Hafen von Nuweiba; die Überfahrt dauert je nach Seegang 2,5 bis 3,5 Stunden, und die Reederei bittet die Fahrgäste, drei Stunden vor der Abfahrt am Hafen zu sein. Die Preise hängen von der Fahrgastkategorie und der Ticketart ab: Prüfen Sie sie und die Abfahrt 24 Stunden vor der Reise auf der Website der Reederei, und rechnen Sie mit der jordanischen Ausreisegebühr von JOD 10 in Akaba. Fähren verbinden Akaba auch mit Taba Heights, mit einem separaten Ticket. Bei der Ankunft bekommen Sie entweder den kostenlosen 15-Tage-Stempel für den Südsinai oder ein vollständiges Visum für das übrige Ägypten, das im Hafenterminal verkauft wird: USD 30 in Nuweiba und USD 35 in Taba Heights, oft nur in bar zahlbar.",
+    "**Aus Jordanien mit der Fähre.** Arab Bridge Maritime fährt täglich zwischen dem Passagierterminal von Akaba und dem Hafen von Nuweiba; die Überfahrt dauert je nach Seegang 2,5 bis 3,5 Stunden, und die Reederei bittet die Fahrgäste, drei Stunden vor der Abfahrt am Hafen zu sein. Die Preise hängen von der Fahrgastkategorie und der Ticketart ab: Prüfen Sie sie und die Abfahrt 24 Stunden vor der Reise auf der Website der Reederei, und rechnen Sie mit der jordanischen Ausreisegebühr von JOD 10 in Akaba. Fähren verbinden Akaba auch mit Taba Heights, mit einem separaten Ticket. Bei der Ankunft bekommen Sie entweder den kostenlosen 15-Tage-Stempel für den Südsinai oder ein vollständiges Visum für das übrige Ägypten, das im Hafenterminal verkauft wird: USD 30 in Nuweiba und USD 35 in Taba Heights, oft nur in bar zahlbar.",
     "**Aus dem Sudan.** Die beiden Landübergänge Qustul und Argeen haben fast keine Einrichtungen und verkaufen keine Visa bei Ankunft mehr. Visa gibt es beim ägyptischen Konsulat in Wadi Halfa, und die Genehmigung kann sechs Monate oder länger dauern.",
     "**Aus Libyen und dem Gazastreifen.** Das Vereinigte Königreich rät von allen Reisen in einem Umkreis von 20 km zur libyschen Grenze ab, ausgenommen die Stadt El Salloum, für die es von allen nicht unbedingt notwendigen Reisen abrät. Der Grenzübergang Rafah aus dem Gazastreifen ist geschlossen.",
     "Ein Stempel aus Taba, Nuweiba oder einem anderen Übergang an der Grenze zu Israel kann zeigen, dass Sie aus Israel gekommen sind. Einige arabische Länder haben Reisenden mit solchen Stempeln die Einreise verweigert. Wenn Ihre Reise in weitere Länder der Region führt, planen Sie die Reihenfolge der Grenzübertritte mit Blick darauf."
@@ -172,6 +172,10 @@
   {
    "label": "Experience Egypt (Ägyptische Tourismusbehörde): nützliche Informationen",
    "supports": "Fahrdienst-Apps im Großraum Kairo und in Alexandria weit verbreitet; Taxis gesetzlich zu einem funktionierenden Taxameter verpflichtet; Liste der internationalen Flughäfen (Kairo, Sphinx, Hurghada, Marsa Alam, Scharm El-Scheich, Taba, Luxor, Assuan, Borg al-Arab und weitere); Hotline des Cairo Airport Shuttle Bus 19970."
+  },
+  {
+   "label": "AB Maritime (Arab Bridge Maritime): Startseite (Arabisch)",
+   "supports": "Regelmäßige tägliche Passagierfahrten zwischen dem Hafen Aqaba und dem Hafen Nuweiba in Ägypten; Passagiere drei Stunden vor der Abfahrt am Hafen; Aufpreise für Buchungen am selben Tag; die jordanische Ausreisesteuer ist nicht im Ticket enthalten; Aqaba–Nuweiba Abfahrt 23:30, Ankunft 02:30, täglich; USD 85 einfache Fahrt und USD 150 hin und zurück für Personen über zwei Jahre."
   }
  ],
  "airport": {

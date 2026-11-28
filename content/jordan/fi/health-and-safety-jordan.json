@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "health-and-safety-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Terveys ja turvallisuus Jordaniassa",
  "province": "Jordania",
  "title": "Onko Jordania turvallinen? Tiedotteet, sairaalat, rokotteet, tiet ja lait",
@@ -79,7 +79,7 @@
     "Rikollisuus on alueen mittapuulla vähäistä, mutta taskuvarkauksia, laukkujen sieppauksia, varkauksia autoista ja automurtoja tapahtuu etenkin vilkkaissa matkailukohteissa; Saksa mainitsee erityisesti Kuolleenmeren ja Wadi Mujibin alueen. Saksa varoittaa myös yksittäisten nuorten miesten tai heidän ryhmiensä sanallisesta ja fyysisestä häirinnästä. Älä jätä mitään näkyville pysäköityyn autoon, pidä passisi ja rahasi turvassa äläkä ryhdy tekemisiin aggressiivisten kerjäläisten kanssa. Juhlaammuskelu on laitonta, mutta sitä esiintyy yhä, ja se johtaa toisinaan kuolemaan.",
     "Alkoholi on laillista baareissa, klubeilla, hotelleissa ja yksityiskodeissa, mutta kadulla juominen on laitonta ja julkinen päihtymys on rikos. Kesäkuussa 2025 Jordaniassa kuoli useita ihmisiä metanolilla väärennetyn alkoholin juomisen jälkeen, eikä metanolia voi tunnistaa maun tai hajun perusteella. Juo tunnettuja merkkejä luvan saaneissa paikoissa, älä koskaan osta alkoholia yksityishenkilöiltä ja hakeudu kiireesti hoitoon, jos voit pahoin juomisen jälkeen. Huumausainerikoksista, pienimmistäkin määristä, seuraa pitkiä vankeusrangaistuksia, jopa elinkautinen, ja Jordanian rikoslaissa on kuolemanrangaistus.",
     "Pidä mukanasi passi tai muu henkilöllisyystodistus, sillä poliisilla on satunnaisia tarkastuspisteitä. Älä valokuvaa sotilaskohteita, tarkastuspisteitä, hallintorakennuksia tai rajanylityspaikkoja. Kuninkaan tai kuninkaallisen perheen loukkaaminen, uskonnollinen käännytystyö, avioliiton ulkopuolinen seksi ja pornografian hallussapito ovat laittomia. Samaa sukupuolta olevien suhteet eivät ole laittomia, mutta homoseksuaalisuutta ei hyväksytä yhteiskunnassa, ja ihmisiä on pidätetty muiden lakien, kuten säädyllisyyttä koskevien lakien, nojalla. Vältä julkista hellyydenosoitusta. Naimattomien ulkomaalaisten parien yhdessä asuminen ei ole sosiaalisesti hyväksyttävää. Jätä drooni kotiin: Iso-Britannian mukaan lupaa on haettava vähintään 10 arkipäivää ennen matkaa, ja Ranskan mukaan droonit takavarikoidaan maahan saapuessa. Ranska varoittaa myös, että kiikarit takavarikoidaan ilman erityislupaa. Muinaisesineiden vieminen maasta on kielletty. Noudata Petrassa tarkasti aukioloaikoja: sulkemisajan jälkeen alueelta tavattuja kävijöitä uhkaa pidätys, ja turisteja on jäänyt lukkojen taakse yöksi ([Petra-oppaamme](jordan/petra) kertoo aukioloajat).",
-    "Ramadanin aikana, jonka odotetaan vuonna 2027 alkavan 7. helmikuuta tai sen tienoilla, älä syö, juo tai tupakoi julkisesti auringonnousun ja auringonlaskun välillä. Pukeudu yleisesti siveellisesti ja erityisesti moskeijoissa, joissa naiset peittävät päänsä ja käsivartensa. Pakolaisleireille pääsy edellyttää hallituksen lupaa, eikä joitakin kaupunkien lähellä olevia leirejä ole merkitty selvästi."
+    "Ramadanin aikana, jonka odotetaan vuonna 2027 alkavan 8. helmikuuta tai sen tienoilla, älä syö, juo tai tupakoi julkisesti auringonnousun ja auringonlaskun välillä. Pukeudu yleisesti siveellisesti ja erityisesti moskeijoissa, joissa naiset peittävät päänsä ja käsivartensa. Pakolaisleireille pääsy edellyttää hallituksen lupaa, eikä joitakin kaupunkien lähellä olevia leirejä ole merkitty selvästi."
    ]
   }
  ],
@@ -188,6 +188,10 @@
   {
    "label": "RSCN: Mujibin biosfäärialueen reitit ja säännöt 2025",
    "supports": "Siq-reitti avoinna yleensä 1. huhtikuuta – 31. lokakuuta sään mukaan; märille reiteille osallistuvien on oltava vähintään 18-vuotiaita."
+  },
+  {
+   "label": "Turkin uskonasioiden virasto (Diyanet): vuoden 2027 uskonnolliset päivät (laskettu)",
+   "supports": "Lasketut päivämäärät: 1. ramadan 8. helmikuuta 2027, eid al-fitrin ensimmäinen päivä 9. maaliskuuta, arafapäivä 15. toukokuuta ja eid al-adhan ensimmäinen päivä 16. toukokuuta, 1. muharram 1449 6. kesäkuuta ja 1. rabi al-awwal 3. elokuuta 2027; ei Jordanian ilmoitus."
   }
  ],
  "airport": {
@@ -219,7 +223,7 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
  }
 }

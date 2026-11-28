@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "source": "health-and-safety-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Egészség és biztonság Jordániában",
  "province": "Jordánia",
  "title": "Biztonságos-e Jordánia? Utazási tanácsok, kórházak, oltások, utak és törvények",
@@ -79,7 +79,7 @@
     "A bűnözés a térség viszonyaihoz képest alacsony, de előfordul zsebtolvajlás, táskarántás, autókból való lopás és autófeltörés, különösen a forgalmas turisztikai helyszíneken; Németország külön megnevezi a Holt-tenger és a Wadi Mujib környékét. Németország arra is figyelmeztet, hogy egyének vagy fiatal férfiakból álló csoportok szóban és tettlegesen is zaklathatnak. Parkoló autóban ne hagyjon semmit látható helyen, tartsa biztonságban az útlevelét és a pénzét, és ne álljon szóba az agresszív koldusokkal. Az ünnepi lövöldözés illegális, de még mindig előfordul, és időnként halálos áldozatot követel.",
     "Az alkohol bárokban, klubokban, szállodákban és magánházakban legális, de az utcán inni tilos, a nyilvános részegség pedig bűncselekmény. 2025 júniusában Jordániában többen meghaltak, miután metanollal hamisított alkoholt ittak, amely sem ízéről, sem szagáról nem ismerhető fel. Ismert márkákat igyon engedéllyel rendelkező helyeken, soha ne vegyen alkoholt magánszemélyektől, és ha ivás után rosszul érzi magát, azonnal kérjen orvosi segítséget. A kábítószerrel kapcsolatos bűncselekmények már a legkisebb mennyiség esetén is hosszú, akár életfogytig tartó börtönbüntetést vonnak maguk után, és a jordániai büntetőjog ismeri a halálbüntetést.",
     "Tartsa magánál az útlevelét vagy más személyazonosító okmányát, mert a rendőrség szúrópróbaszerű ellenőrzőpontokat állít fel. Ne fényképezzen katonai létesítményeket, ellenőrzőpontokat, kormányzati épületeket vagy határátkelőket. A király vagy a királyi család megsértése, a vallási térítés, a házasságon kívüli szexuális kapcsolat és a pornográf anyagok birtoklása illegális. Az azonos neműek közötti kapcsolat nem illegális, de a homoszexualitást a társadalom nem tűri, és embereket más törvények, például a szeméremsértésre vonatkozók alapján tartóztattak le. Kerülje a nyilvános szeretetmegnyilvánulást. Társadalmilag elfogadhatatlan, hogy nem házas külföldi párok együtt éljenek. A drónt hagyja otthon: az Egyesült Királyság szerint legalább 10 munkanappal az utazás előtt engedélyt kell kérnie, Franciaország szerint pedig a drónokat érkezéskor elkobozzák. Franciaország arra is figyelmeztet, hogy külön engedély nélkül a távcsöveket is elkobozzák. Régiségeket kivinni az országból tilos. Petrán belül szigorúan tartsa be a nyitvatartási időt: a zárás után a parkban talált látogatókat letartóztathatják, és turistákat már bezártak éjszakára ([a petrai útmutatónk](jordan/petra) megadja a nyitvatartást).",
-    "A ramadán idején – amely 2027-ben várhatóan február 7-én vagy annak környékén kezdődik – napkeltétől napnyugtáig ne egyen, ne igyon és ne dohányozzon nyilvánosan. Általában és a mecsetekben is öltözködjön visszafogottan; a mecsetekben a nők eltakarják a fejüket és a karjukat. A menekülttáborokba csak kormányzati engedéllyel lehet belépni, és egyes városok közelében lévő táborok nincsenek egyértelműen jelölve."
+    "A ramadán idején – amely 2027-ben várhatóan február 8-án vagy annak környékén kezdődik – napkeltétől napnyugtáig ne egyen, ne igyon és ne dohányozzon nyilvánosan. Általában és a mecsetekben is öltözködjön visszafogottan; a mecsetekben a nők eltakarják a fejüket és a karjukat. A menekülttáborokba csak kormányzati engedéllyel lehet belépni, és egyes városok közelében lévő táborok nincsenek egyértelműen jelölve."
    ]
   }
  ],
@@ -188,6 +188,10 @@
   {
    "label": "RSCN: a Mujib Bioszféra-rezervátum ösvényei és szabályai, 2025",
    "supports": "A Siq-ösvény az időjárástól függően általában április 1-jétől október 31-ig van nyitva; a vizes ösvények résztvevőinek legalább 18 évesnek kell lenniük."
+  },
+  {
+   "label": "Török Vallásügyi Hivatal (Diyanet): 2027 vallási napjai (számított)",
+   "supports": "Számított dátumok: ramadán 1. napja 2027. február 8., az íd al-fitr első napja március 9., az Arafát napja május 15., az íd al-adha első napja május 16., 1449. muharram 1. június 6., rabí al-avval 1. pedig 2027. augusztus 3.; nem jordániai bejelentés."
   }
  ],
  "airport": {
@@ -219,7 +223,7 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
  }
 }

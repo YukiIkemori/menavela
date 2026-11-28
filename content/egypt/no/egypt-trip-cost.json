@@ -1,7 +1,7 @@
 {
  "lang": "no",
  "source": "egypt-trip-cost",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Hva en reise til Egypt koster",
  "province": "Egypt",
  "title": "Hva koster 10 dager i Egypt? Tre budsjetter for to personer",
@@ -97,7 +97,7 @@
   {
    "title": "Abu Simbel og det som kommer i tillegg",
    "paragraphs": [
-    "**Abu Simbel.** For å få det med bruker tidagersreiseruten vår to netter i Aswan og én i Hurghada. Å flytte den natten fra Hurghada til Aswan koster USD 25 mer per rom på budsjettnivå, omtrent det samme i mellomklassen og USD 27 mindre med komfort. Kjøreturen fra Aswan er rundt 280 km hver vei. Luxor and Aswan Travels private biltur fra Aswan, fra hentingen på hotellet kl. 04:30 til returen kl. 12:30, med egyptologguide og inngangsbilletter, koster USD 200 per voksen når to bestiller sammen (EGP 10 980), så dagen legger til rundt EGP 22 000 for to. Drar du på egen hånd, koster billetten EGP 750 for en utenlandsk voksen, eller EGP 1 200 den 22. februar og 22. oktober, når solen når den innerste helligdommen. [Abu Simbel-guiden](egypt/abu-simbel) vår sammenligner veien og flyet.",
+    "**Abu Simbel.** For å få det med bruker tidagersreiseruten vår to netter i Aswan og én i Hurghada. Å flytte den natten fra Hurghada til Aswan koster USD 25 mer per rom på budsjettnivå, omtrent det samme i mellomklassen og USD 27 mindre med komfort. Kjøreturen fra Aswan er rundt 280 km hver vei. Luxor and Aswan Travels private biltur fra Aswan, fra hentingen på hotellet kl. 04:30 til returen kl. 12:30, med egyptologguide og inngangsbilletter, koster USD 200 per voksen når to bestiller sammen (EGP 10 980), så dagen legger til rundt EGP 22 000 for to. Drar du på egen hånd, koster billetten EGP 750 for en utenlandsk voksen, eller EGP 1 200 den 22. februar og 22. oktober, når solen når den innerste helligdommen. Den bilturen starter i mørket, og den britiske og den franske regjeringen fraråder kjøring utenfor byene om natten; [Abu Simbel-guiden](egypt/abu-simbel) vår sammenligner veien og flyet.",
     "**Måltider utenfor båten.** Måltidene på de seks dagene på land kommer i tillegg på alle nivåer. Gatemat er billig: en porsjon ful wi ta'ameya koster EGP 10 fra en vogn i sentrum av Kairo og en boks koshari fra EGP 20 til 40 på en koshari-restaurant, så en dag med gatemat kommer på rundt EGP 90 per person. For de seks dagene regner vi rundt EGP 625 per person per dag på budsjettnivå, prisen på en egyptisk lunsj og middag på restaurant i Luxor i matguiden vår, med frokost på hotellet: EGP 3 750 per person, noe som bringer budsjettnivået til rundt EGP 94 700 per person. For mellomklassen regner vi EGP 800 per dag, anslaget i sjudagersruten vår: EGP 4 800 per person, eller rundt EGP 103 900 per person, som i tidagersreiseruten vår. På komfortnivået legger du hotellrestaurantenes egne priser til minst disse EGP 4 800. Taxi i Kairo, som turen fra sentrum til Giza og tilbake på dag 2, er ikke med i totalbeløpene: Uber og Careem viser hver pris i appen før du bekrefter. Den siste turen fra et hotell i Hurghada til flyplassen kommer også i tillegg; hotellet ditt gir pris på bilen til flyplassen.",
     "**Flyreisene og visumet.** En tur-retur London–Kairo koster fra rundt GBP 300 på KAYAKs ruteside, og rundt GBP 400 i snitt; med den kommer reisen på rundt GBP 1 660 per person på budsjett, GBP 1 780 i mellomklassen og GBP 2 370 med komfort. For å fly hjem fra Hurghada trenger du en open jaw-billett, eller et innenlandsfly fra Hurghada til Kairo på dag 10, vanligvis USD 72–115 én vei. Britiske passinnehavere trenger normalt visum: USD 30 kontant i kioskene på andre flyplasser, eller på Kairo internasjonale lufthavn et digitalt visum til USD 36, med kort i automatene eller kontant ved bankskrankene; [innreiseguiden](egypt/entry-egypt) forklarer e-visumet og de andre alternativene."
    ]
@@ -372,6 +372,14 @@
   {
    "label": "Careem Egypt: turer",
    "supports": "Careem finnes i Kairo, Giza og Alexandria og andre store byer; prisen vises på forhånd før du bekrefter."
+  },
+  {
+   "label": "Det britiske utenriksdepartementet (FCDO): Egypt, sikkerhet",
+   "supports": "Ikke kjør utenfor de store byene og feriestedene om natten."
+  },
+  {
+   "label": "France Diplomatie: Égypte, sécurité",
+   "supports": "Reiser om natten utenfor bysentrene og turiststedene, med privatbil eller buss selv når de er bestilt gjennom et anerkjent byrå, frarådes på det sterkeste; hele grensesonen mot Sudan, inkludert veien mot Sudan sør for Abu Simbel, frarådes."
   }
  ],
  "airport": {

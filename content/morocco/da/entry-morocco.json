@@ -1,7 +1,7 @@
 {
  "lang": "da",
  "source": "entry-morocco",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Indrejse i Marokko",
  "province": "Marokko",
  "title": "Indrejse i Marokko: visumfrit ophold, pasregler, kontantgrænser og told",
@@ -11,7 +11,7 @@
  "answer": "Indehavere af pas fra Storbritannien, USA, Canada, Australien og EU kan besøge Marokko som turister uden visum i op til 90 dage. Rejs på et pas, der er gyldigt i mindst seks måneder efter den dag, du forlader Marokko: det opfylder de britiske, amerikanske, tyske og canadiske regler. Tyskland siger, at rejsende med kun et identitetskort bliver afvist, så rejs på dit pas. Du må højst medbringe MAD 2.000 i dirhamsedler ind i eller ud af Marokko. Angiv udenlandsk valuta til en værdi af MAD 100.000 eller mere over for tolden ved ankomsten, hvis du vil tage noget af den med ud igen, og gem blanketten til udrejsen. Lad dronen blive hjemme. Hvis dit pas ikke står på Marokkos liste over visumfrie lande, så tjek e-visumportalen, før du bestiller noget andet.",
  "duration": "Planlæg indrejsen, før du bestiller; vælg opholdets længde i guiden til den første rejse",
  "base": "Ankom til Marrakech, Casablanca, Fès eller Tanger med fly eller til Tanger med færge fra Spanien",
- "season": "Reglerne gælder hele året. Ramadanen ventes at begynde omkring den 7. februar 2027; uden for turistcentrene holder nogle restauranter lukket om dagen.",
+ "season": "Reglerne gælder hele året. Ramadanen ventes at begynde omkring den 8. februar 2027; uden for turistcentrene holder nogle restauranter lukket om dagen.",
  "cta": "Tjek dit pas' udløbsdato op mod seksmånedersreglen, bestil de første nætter i den by, du flyver til, og planlæg derefter ruten med guiden til den første rejse og transportguiden.",
  "keywords": [
   "visum Marokko",
@@ -186,6 +186,10 @@
   {
    "label": "DFDS: færge Tarifa–Tanger Ville",
    "supports": "DFDS sejler ikke længere Tarifa–Tanger Ville; sidste afgang var søndag den 4. maj 2025; Algeciras–Tanger Med og Algeciras–Ceuta fortsætter."
+  },
+  {
+   "label": "Diyanet (Tyrkiet): religiøse dage i 2027",
+   "supports": "Beregnede datoer: 1. ramadan 1448 den 8. februar 2027, 29. ramadan den 8. marts 2027, eid al-fitr den 9. marts 2027, eid al-adha den 16. maj 2027, hijri-nytår den 6. juni 2027, 1. rabi al-awwal 1449 den 3. august 2027 og 11. rabi al-awwal (Mevlid Kandili) den 13. august 2027, altså 12. rabi al-awwal cirka den 14. august 2027; ikke en marokkansk meddelelse."
   }
  ],
  "airport": {

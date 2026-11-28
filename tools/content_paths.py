@@ -94,6 +94,9 @@ def scalar_entries(data, photo_registry=None):
     for key in ('name', 'note'):
         if data.get('airport', {}).get('alternative', {}).get(key):
             yield f'airport.alternative.{key}', data['airport']['alternative'][key]
+    for key in ('text', 'alt'):   # the founder's travel note
+        if (data.get('experience') or {}).get(key):
+            yield f'experience.{key}', data['experience'][key]
     pick = data.get('pick') or {}   # the "MenaVela pick" box
     if pick.get('title'):
         yield 'pick.title', pick['title']
@@ -162,6 +165,10 @@ def translated_skeleton(en, old, photo_registry):
         out['pick'] = {'title': get_path(old, 'pick.title', pick['title']),
                        'paragraphs': [get_path(old, f'pick.paragraphs[{j}]', v) for j, v in enumerate(pick.get('paragraphs', []))],
                        'photos': [{'alt': get_path(old, f'pick.photos[{j}].alt', ph.get('alt', ''))} for j, ph in enumerate(pick.get('photos', []))]}
+    if en.get('experience'):   # the founder's travel note: an overlay carries its text and photo alt only
+        note = {k: get_path(old, f'experience.{k}', en['experience'][k]) for k in ('text', 'alt') if en['experience'].get(k)}
+        if note:
+            out['experience'] = note
     return out
 
 

@@ -1,7 +1,7 @@
 {
  "lang": "da",
  "source": "egypt-trip-cost",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Hvad en rejse til Egypten koster",
  "province": "Egypten",
  "title": "Hvad koster 10 dage i Egypten? Tre budgetter for to personer",
@@ -97,7 +97,7 @@
   {
    "title": "Abu Simbel og hvad der kommer oveni",
    "paragraphs": [
-    "**Abu Simbel.** For at få det med bruger vores rejseplan på ti dage to nætter i Aswan og én i Hurghada. At flytte den nat fra Hurghada til Aswan koster USD 25 mere pr. værelse på budget, omtrent det samme i mellemklassen og USD 27 mindre i komfort. Køreturen fra Aswan er omkring 280 km hver vej. Luxor and Aswan Travels private tur ad landevejen fra Aswan, fra afhentningen på hotellet kl. 04:30 til hjemkomsten kl. 12:30, med en egyptologisk guide og entré, koster USD 200 pr. voksen, når to booker sammen (EGP 10.980), så dagen lægger omkring EGP 22.000 til for to. Tager du afsted på egen hånd, koster billetten EGP 750 for en udenlandsk voksen, eller EGP 1.200 den 22. februar og den 22. oktober, når solen når ind i den inderste helligdom. Vores [guide til Abu Simbel](egypt/abu-simbel) sammenligner landevejen og flyet.",
+    "**Abu Simbel.** For at få det med bruger vores rejseplan på ti dage to nætter i Aswan og én i Hurghada. At flytte den nat fra Hurghada til Aswan koster USD 25 mere pr. værelse på budget, omtrent det samme i mellemklassen og USD 27 mindre i komfort. Køreturen fra Aswan er omkring 280 km hver vej. Luxor and Aswan Travels private tur ad landevejen fra Aswan, fra afhentningen på hotellet kl. 04:30 til hjemkomsten kl. 12:30, med en egyptologisk guide og entré, koster USD 200 pr. voksen, når to booker sammen (EGP 10.980), så dagen lægger omkring EGP 22.000 til for to. Tager du afsted på egen hånd, koster billetten EGP 750 for en udenlandsk voksen, eller EGP 1.200 den 22. februar og den 22. oktober, når solen når ind i den inderste helligdom. Den tur ad landevejen begynder i mørke, og den britiske og den franske regering fraråder kørsel uden for byerne om natten; vores [guide til Abu Simbel](egypt/abu-simbel) sammenligner landevejen og flyet.",
     "**Måltider uden for skibet.** Måltiderne på de seks dage på land kommer oveni på alle niveauer. Gademad er billig: en portion ful wi ta'ameya koster EGP 10 ved en vogn i det centrale Kairo og en boks koshari EGP 20 til 40 i en kosharirestaurant, så en dag med gademad kommer op på omkring EGP 90 pr. person. For de seks dage regner vi med omkring EGP 625 pr. person om dagen på budget, prisen på en egyptisk frokost og aftensmad ved bordet på en restaurant i Luxor i vores madguide, med morgenmad på hotellet: EGP 3.750 pr. person, hvilket bringer budgetniveauet op på omkring EGP 94.700 pr. person. Mellemklassen regner med EGP 800 om dagen, skønnet fra vores rejseplan på syv dage: EGP 4.800 pr. person, eller omkring EGP 103.900 pr. person, som i vores rejseplan på ti dage. I komfort skal du lægge hotelrestauranternes egne priser til mindst de EGP 4.800. Taxaer i Kairo, som turen fra Downtown til Giza og tilbage på dag 2, er ikke med i totalerne: Uber og Careem viser hver pris i appen, før du bekræfter. Den sidste tur fra et hotel i Hurghada til lufthavnen kommer også oveni; dit hotel giver en pris på bilen til lufthavnen.",
     "**Flyene og visummet.** En returbillet London–Kairo koster fra omkring GBP 300 på KAYAKs ruteside og omkring GBP 400 i gennemsnit; med den kommer rejsen op på omkring GBP 1.660 pr. person på budget, GBP 1.780 i mellemklassen og GBP 2.370 i komfort. At flyve hjem fra Hurghada kræver en open jaw-billet eller et indenrigsfly fra Hurghada til Kairo på dag 10, typisk USD 72–115 for en enkeltbillet. Indehavere af britisk pas skal normalt have visum: USD 30 kontant ved skrankerne i andre lufthavne, eller i Cairo International Airport et digitalt visum til USD 36, betalt med kort i automaterne eller kontant ved bankskrankerne; [indrejseguiden](egypt/entry-egypt) forklarer e-visummet og de andre muligheder."
    ]
@@ -372,6 +372,14 @@
   {
    "label": "Careem Egypten: kørsel",
    "supports": "Careem findes i Kairo, Giza, Alexandria og andre store byer; prisen vises på forhånd, før du bekræfter."
+  },
+  {
+   "label": "Det britiske udenrigsministerium (FCDO): sikkerhed i Egypten",
+   "supports": "Kør ikke uden for de større byer og resorts om natten."
+  },
+  {
+   "label": "France Diplomatie: Égypte, sécurité (det franske udenrigsministerium: Egypten, sikkerhed)",
+   "supports": "Rejser om natten uden for byområder og turiststeder, i privat bil eller med bus, også når de er booket gennem et velrenommeret bureau, frarådes formelt; hele grænsezonen mod Sudan, herunder vejen mod Sudan syd for Abu Simbel, frarådes."
   }
  ],
  "airport": {

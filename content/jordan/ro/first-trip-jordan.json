@@ -1,7 +1,7 @@
 {
  "lang": "ro",
  "source": "first-trip-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Prima călătorie în Iordania",
  "province": "Amman",
  "title": "Prima călătorie în Iordania: șapte sau zece zile, Jordan Pass și traseul",
@@ -55,7 +55,7 @@
    "title": "Alegeți sezonul",
    "paragraphs": [
     "Primăvara și toamna sunt cele mai bune anotimpuri: Autoritatea Zonei Economice Speciale Aqaba le numește anotimpurile ideale pentru Wadi Rum, cu zile calde și însorite și flori sălbatice. Vara, maximele din Wadi Rum ajung în jur de 34°C. Din noiembrie până în martie, sezonul ploios aduce riscul de viituri rapide în wadiuri, iar guvernul iordanian emite uneori alerte de inundații în Valea Iordanului. Zăpada abundentă poate bloca mașinile și drumurile de munte, inclusiv în jurul Petrei. În programul de iarnă, până la 1 martie 2027, Petra se deschide la 06:30 și se închide la 17:00. Petra nu și-a publicat încă programul pentru vara lui 2027; în vara lui 2026, situl se deschidea la 06:00 și se închidea la 18:00, așa că vara începeți devreme.",
-    "În timpul Ramadanului, este interzis să mâncați, să beți și să fumați în public pe timpul zilei, iar vizitatorilor li se cere să se abțină și ei. Alcoolul se vinde atunci doar în hotelurile mai mari. Canada se așteaptă ca Ramadanul din 2027 să înceapă în jurul datei de 7 februarie. [Ghidul despre cea mai bună perioadă](jordan/best-time-jordan) trece prin fiecare lună, iar [ghidul despre festivaluri](jordan/festivals-and-events-jordan) enumeră sărbătorile."
+    "În timpul Ramadanului, este interzis să mâncați, să beți și să fumați în public pe timpul zilei, iar vizitatorilor li se cere să se abțină și ei. Alcoolul se vinde atunci doar în hotelurile mai mari. Ramadanul din 2027 este așteptat să înceapă în jurul datei de 8 februarie. [Ghidul despre cea mai bună perioadă](jordan/best-time-jordan) trece prin fiecare lună, iar [ghidul despre festivaluri](jordan/festivals-and-events-jordan) enumeră sărbătorile."
    ]
   },
   {
@@ -257,6 +257,10 @@
   {
    "label": "Jordan Tourism Board: aeroporturi",
    "supports": "Aeroportul Internațional Queen Alia, la 35 km sud de Amman; taxiul până în centrul vechi al Ammanului durează aproximativ 30-45 de minute și costă aproximativ JOD 15; autobuze-navetă spre autogara din centrul orașului la fiecare jumătate de oră."
+  },
+  {
+   "label": "Diyanet (Turcia): zilele religioase din 2027 (calculate)",
+   "supports": "Date calculate: 1 Ramadan pe 8 februarie 2027, prima zi de Eid al-Fitr pe 9 martie, Ziua Arafah pe 15 mai și prima zi de Eid al-Adha pe 16 mai, 1 Muharram 1449 pe 6 iunie și 1 Rabi al-Awwal pe 3 august 2027; nu este un anunț iordanian."
   }
  ],
  "airport": {
@@ -288,7 +292,7 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
  }
 }

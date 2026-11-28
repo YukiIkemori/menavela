@@ -1,7 +1,7 @@
 {
  "lang": "fr",
  "source": "entry-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Entrer en Jordanie",
  "province": "Amman",
  "title": "Entrée en Jordanie : visa à l'arrivée, Jordan Pass et frontières terrestres",
@@ -64,7 +64,7 @@
     "**Sheikh Hussein (frontière nord) :** à environ 90 km d'Amman, ouvert du dimanche au jeudi de 08:30 à 19:30 et le vendredi et le samedi de 10:00 à 18:00 ; des visas y sont délivrés à l'arrivée aux nationalités non soumises à restriction.",
     "**Wadi Araba (Yitzhak Rabin), entre Eilat et Aqaba :** ouvert du dimanche au jeudi de 07:30 à 21:00 et le vendredi et le samedi de 09:00 à 21:00, fermé le jour du Nouvel An islamique et le jour de Yom Kippour. Organisez un Jordan Pass ou un visa avant de passer ici, car les sources officielles se contredisent au sujet des visas à cette frontière. Le site du Jordan Pass indique que les titulaires du pass de nationalités non soumises à restriction y obtiennent un visa à l'arrivée. Il indique aussi qu'entrer et sortir par là avec un séjour d'au moins deux nuits supprime les frais de visa, avec ou sans pass, et qu'un titulaire du pass qui repart par là en moins de deux nuits paie JOD 60. L'office du tourisme de Jordanie indique qu'aucun visa n'y est délivré depuis le 1er janvier 2016, sauf aux groupes touristiques israéliens et aux voyageurs dont les documents d'entrée ont été préparés à l'avance. Le visa gratuit de la zone d'Aqaba ne s'applique pas à ce poste-frontière.",
     "Les trois postes-frontières avec Israël et la Cisjordanie changent d'horaires et peuvent fermer sans préavis, y compris le week-end. Le Royaume-Uni signale des attaques à ces postes-frontières en 2024 et en 2025. La photographie y est interdite. Les agents jordaniens tamponnent votre passeport, sauf si, avant de le leur remettre, vous leur demandez de ne pas le tamponner. Le Canada signale que certains pays ont refusé l'entrée à des voyageurs dont le passeport portait un tampon jordanien d'un poste-frontière avec Israël.",
-    "**Arabie saoudite :** les postes-frontières d'Umari (à 155 km d'Amman), de Mudawara et de Durra sont ouverts 24 heures sur 24. **Égypte :** AB Maritime assure des ferries du terminal passagers du port d'Aqaba jusqu'à Nuweiba, une traversée de deux heures et demie à trois heures et demie, et un ferry rapide de Marina Tala Bay à Taba Heights, qui met de 45 minutes à une heure. Les deux suivent un horaire hebdomadaire. Arrivez trois heures avant un départ pour Nuweiba et une heure avant un départ pour Taba, et payez en espèces la taxe de départ de JOD 10. Les tarifs dépendent de l'âge et du type de billet et figurent sur le site de réservation d'AB Maritime. Conservez vos tampons d'entrée et de sortie égyptiens, que les agents jordaniens vérifient selon le Canada. **Syrie et Irak :** le Royaume-Uni déconseille tout voyage en Syrie et en Irak et à moins de 3 km de la frontière syrienne ; ce guide ne traite donc pas de ces postes-frontières."
+    "**Arabie saoudite :** les postes-frontières d'Umari (à 155 km d'Amman), de Mudawara et de Durra sont ouverts 24 heures sur 24. **Égypte :** AB Maritime assure des ferries du terminal passagers du port d'Aqaba jusqu'à Nuweiba, une traversée de deux heures et demie à trois heures et demie, et un ferry rapide de Marina Tala Bay à Taba Heights, qui met de 45 minutes à une heure. Le ferry de Nuweiba part tous les jours et celui de Taba suit un horaire hebdomadaire ; notre [guide d'Aqaba](jordan/aqaba) donne l'heure de départ et les tarifs. Arrivez trois heures avant un départ pour Nuweiba et une heure avant un départ pour Taba, et payez en espèces la taxe de départ de JOD 10. Les tarifs dépendent de l'âge et du type de billet et figurent sur le site de réservation d'AB Maritime. Conservez vos tampons d'entrée et de sortie égyptiens, que les agents jordaniens vérifient selon le Canada. **Syrie et Irak :** le Royaume-Uni déconseille tout voyage en Syrie et en Irak et à moins de 3 km de la frontière syrienne ; ce guide ne traite donc pas de ces postes-frontières."
    ]
   },
   {
@@ -213,6 +213,10 @@
   {
    "label": "AB Maritime : ferry rapide Aqaba–Taba",
    "supports": "Ferry rapide de Marina Tala Bay, à Aqaba, jusqu'à la marina de Taba Heights selon un horaire hebdomadaire régulier ; 45 minutes à 1 heure ; arriver au moins 1 heure avant ; taxe de départ de JOD 10 en espèces (en JOD uniquement) ; tarifs par tranche d'âge sur la grille officielle."
+  },
+  {
+   "label": "AB Maritime (Arab Bridge Maritime) : page d'accueil (en arabe)",
+   "supports": "Traversées quotidiennes régulières de passagers entre le port d'Aqaba et le port de Nuweiba en Égypte ; passagers au port trois heures avant le départ ; frais supplémentaires pour les réservations le jour même ; la taxe de départ jordanienne n'est pas comprise dans le billet ; Aqaba-Nuweiba départ à 23:30, arrivée à 02:30, tous les jours ; USD 85 l'aller simple et USD 150 l'aller-retour pour les plus de deux ans."
   }
  ],
  "airport": {
@@ -244,7 +248,7 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
  }
 }
