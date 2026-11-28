@@ -1,4 +1,213 @@
 {
   "_note": "Notices shown at the top of the listed guides (above the short answer), in every published language. Use one for a disruption or a deadline that the guide text does not yet reflect; remove it once the guides are rewritten or the service is back. \"guides\" lists country/slug pairs (the older \"country\" + \"slugs\" form also works). Optional showFrom/showUntil (ISO dates, inclusive) set the window in which the notice is shown: the build hides it outside the window and assets/site.js shows or hides it by the reader's date, so a \"-ends\" notice before a deadline and an \"-ended\" notice after it can be prepared in advance. When a rule is extended, rewrite the guides and delete both notices. checkedOn is the day the sources were read. tools/freshness_issues.py opens Issues 30 and 7 days before deadlines in the guide text.",
-  "alerts": []
+  "alerts": [
+    {
+      "id": "uae-guggenheim-abu-dhabi-opens",
+      "guides": [
+        "uae/abu-dhabi",
+        "uae/day-trips-from-dubai",
+        "uae/first-trip-uae",
+        "uae/uae-7-days",
+        "uae/uae-10-days",
+        "uae/uae-and-oman-10-days"
+      ],
+      "showUntil": "2026-12-10",
+      "checkedOn": "2026-11-28",
+      "sources": [
+        {
+          "label": "Abu Dhabi Media Office (DCT Abu Dhabi): Guggenheim Abu Dhabi opens on 11 December 2026",
+          "url": "https://www.mediaoffice.abudhabi/en/arts-culture/department-of-culture-and-tourism-abu-dhabi-announces-opening-of-guggenheim-abu-dhabi-on-11-december-2026/"
+        },
+        {
+          "label": "Abu Dhabi Media Office (DCT Abu Dhabi): architectural vision ahead of the 11 December opening; tickets on sale",
+          "url": "https://www.mediaoffice.abudhabi/en/arts-culture/department-of-culture-and-tourism-abu-dhabi-reveals-guggenheim-abu-dhabis-architectural-vision-ahead-of-11-december-opening/"
+        },
+        {
+          "label": "Visit Abu Dhabi (DCT Abu Dhabi): Guggenheim Abu Dhabi",
+          "url": "https://visitabudhabi.ae/en/things-to-do/culture/museums-and-art/guggenheim-abu-dhabi"
+        }
+      ],
+      "langs": {
+        "en": {
+          "title": "Guggenheim Abu Dhabi opens on 11 December 2026",
+          "text": "Guggenheim Abu Dhabi, a museum of modern and contemporary art designed by Frank Gehry, opens on 11 December 2026 in the Saadiyat Cultural District, where the Louvre Abu Dhabi and Zayed National Museum already stand. This guide was written before the opening and does not cover it yet. Tickets are on sale on the museum’s own site, guggenheimabudhabi.ae.",
+          "sources": "Official sources"
+        },
+        "de": {
+          "title": "Guggenheim Abu Dhabi öffnet am 11. Dezember 2026",
+          "text": "Guggenheim Abu Dhabi, ein von Frank Gehry entworfenes Museum für moderne und zeitgenössische Kunst, öffnet am 11. Dezember 2026 im Saadiyat Cultural District, wo bereits der Louvre Abu Dhabi und das Zayed National Museum stehen. Dieser Guide entstand vor der Eröffnung und behandelt das Museum noch nicht. Tickets gibt es auf der Website des Museums, guggenheimabudhabi.ae.",
+          "sources": "Amtliche Quellen"
+        },
+        "fr": {
+          "title": "Le Guggenheim Abu Dhabi ouvre le 11 décembre 2026",
+          "text": "Le Guggenheim Abu Dhabi, musée d’art moderne et contemporain conçu par Frank Gehry, ouvre le 11 décembre 2026 dans le Saadiyat Cultural District, où se trouvent déjà le Louvre Abu Dhabi et le Zayed National Museum. Ce guide a été rédigé avant l’ouverture et ne le présente pas encore. Les billets sont en vente sur le site du musée, guggenheimabudhabi.ae.",
+          "sources": "Sources officielles"
+        },
+        "it": {
+          "title": "Il Guggenheim Abu Dhabi apre l’11 dicembre 2026",
+          "text": "Il Guggenheim Abu Dhabi, museo d’arte moderna e contemporanea progettato da Frank Gehry, apre l’11 dicembre 2026 nel Saadiyat Cultural District, dove si trovano già il Louvre Abu Dhabi e lo Zayed National Museum. Questa guida è stata scritta prima dell’apertura e non lo tratta ancora. I biglietti sono in vendita sul sito del museo, guggenheimabudhabi.ae.",
+          "sources": "Fonti ufficiali"
+        },
+        "es": {
+          "title": "El Guggenheim Abu Dhabi abre el 11 de diciembre de 2026",
+          "text": "El Guggenheim Abu Dhabi, un museo de arte moderno y contemporáneo diseñado por Frank Gehry, abre el 11 de diciembre de 2026 en el distrito cultural de Saadiyat, donde ya están el Louvre Abu Dhabi y el Museo Nacional Zayed. Esta guía se escribió antes de la apertura y todavía no lo incluye. Las entradas están a la venta en la web del museo, guggenheimabudhabi.ae.",
+          "sources": "Fuentes oficiales"
+        },
+        "sv": {
+          "title": "Guggenheim Abu Dhabi öppnar den 11 december 2026",
+          "text": "Guggenheim Abu Dhabi, ett museum för modern och samtida konst ritat av Frank Gehry, öppnar den 11 december 2026 i Saadiyat Cultural District, där Louvre Abu Dhabi och Zayed National Museum redan ligger. Den här guiden skrevs före invigningen och tar ännu inte upp museet. Biljetter säljs på museets egen webbplats, guggenheimabudhabi.ae.",
+          "sources": "Officiella källor"
+        },
+        "nl": {
+          "title": "Guggenheim Abu Dhabi opent op 11 december 2026",
+          "text": "Guggenheim Abu Dhabi, een museum voor moderne en hedendaagse kunst ontworpen door Frank Gehry, opent op 11 december 2026 in het Saadiyat Cultural District, waar het Louvre Abu Dhabi en het Zayed National Museum al staan. Deze gids is vóór de opening geschreven en behandelt het museum nog niet. Tickets zijn te koop op de eigen website van het museum, guggenheimabudhabi.ae.",
+          "sources": "Officiële bronnen"
+        },
+        "da": {
+          "title": "Guggenheim Abu Dhabi åbner den 11. december 2026",
+          "text": "Guggenheim Abu Dhabi, et museum for moderne kunst og samtidskunst tegnet af Frank Gehry, åbner den 11. december 2026 i Saadiyat Cultural District, hvor Louvre Abu Dhabi og Zayed National Museum allerede ligger. Denne guide blev skrevet før åbningen og dækker endnu ikke museet. Billetter sælges på museets egen hjemmeside, guggenheimabudhabi.ae.",
+          "sources": "Officielle kilder"
+        },
+        "no": {
+          "title": "Guggenheim Abu Dhabi åpner 11. desember 2026",
+          "text": "Guggenheim Abu Dhabi, et museum for moderne kunst og samtidskunst tegnet av Frank Gehry, åpner 11. desember 2026 i Saadiyat Cultural District, der Louvre Abu Dhabi og Zayed National Museum allerede ligger. Denne guiden ble skrevet før åpningen og omtaler ikke museet ennå. Billetter selges på museets eget nettsted, guggenheimabudhabi.ae.",
+          "sources": "Offisielle kilder"
+        },
+        "fi": {
+          "title": "Guggenheim Abu Dhabi avautuu 11. joulukuuta 2026",
+          "text": "Frank Gehryn suunnittelema modernin ja nykytaiteen museo Guggenheim Abu Dhabi avautuu 11. joulukuuta 2026 Saadiyatin kulttuurialueella, jolla Louvre Abu Dhabi ja Zayedin kansallismuseo jo ovat. Tämä opas kirjoitettiin ennen avajaisia, eikä se vielä käsittele museota. Lippuja myydään museon omilla sivuilla osoitteessa guggenheimabudhabi.ae.",
+          "sources": "Viralliset lähteet"
+        },
+        "pl": {
+          "title": "Muzeum Guggenheim Abu Dhabi zostanie otwarte 11 grudnia 2026",
+          "text": "Guggenheim Abu Dhabi, muzeum sztuki nowoczesnej i współczesnej zaprojektowane przez Franka Gehry’ego, zostanie otwarte 11 grudnia 2026 w dzielnicy kultury Saadiyat, gdzie stoją już Louvre Abu Dhabi i Muzeum Narodowe Zayeda. Ten przewodnik powstał przed otwarciem i jeszcze go nie opisuje. Bilety są w sprzedaży na stronie muzeum, guggenheimabudhabi.ae.",
+          "sources": "Oficjalne źródła"
+        },
+        "pt": {
+          "title": "O Guggenheim Abu Dhabi abre a 11 de dezembro de 2026",
+          "text": "O Guggenheim Abu Dhabi, um museu de arte moderna e contemporânea projetado por Frank Gehry, abre a 11 de dezembro de 2026 no Saadiyat Cultural District, onde já estão o Louvre Abu Dhabi e o Museu Nacional Zayed. Este guia foi escrito antes da abertura e ainda não o inclui. Os bilhetes estão à venda no site do próprio museu, guggenheimabudhabi.ae.",
+          "sources": "Fontes oficiais"
+        },
+        "cs": {
+          "title": "Muzeum Guggenheim Abu Dhabi se otevře 11. prosince 2026",
+          "text": "Guggenheim Abu Dhabi, muzeum moderního a současného umění navržené Frankem Gehrym, se otevře 11. prosince 2026 v kulturní čtvrti Saadiyat Cultural District, kde už stojí Louvre Abu Dhabi a Zayed National Museum. Tento průvodce vznikl před otevřením a muzeum zatím nepopisuje. Vstupenky se prodávají na webu muzea, guggenheimabudhabi.ae.",
+          "sources": "Oficiální zdroje"
+        },
+        "hu": {
+          "title": "A Guggenheim Abu Dhabi 2026. december 11-én nyílik meg",
+          "text": "A Frank Gehry tervezte Guggenheim Abu Dhabi, a modern és kortárs művészet múzeuma, 2026. december 11-én nyílik meg a Saadiyat kulturális negyedben (Saadiyat Cultural District), ahol már a Louvre Abu Dhabi és a Zayed National Museum is áll. Ez az útmutató a megnyitó előtt készült, és még nem foglalkozik a múzeummal. Jegyet a múzeum saját honlapján, a guggenheimabudhabi.ae oldalon lehet venni.",
+          "sources": "Hivatalos források"
+        },
+        "ro": {
+          "title": "Guggenheim Abu Dhabi se deschide pe 11 decembrie 2026",
+          "text": "Guggenheim Abu Dhabi, un muzeu de artă modernă și contemporană proiectat de Frank Gehry, se deschide pe 11 decembrie 2026 în Saadiyat Cultural District, unde se află deja Louvre Abu Dhabi și Zayed National Museum. Acest ghid a fost scris înainte de deschidere și nu îl prezintă încă. Biletele se vând pe site-ul muzeului, guggenheimabudhabi.ae.",
+          "sources": "Surse oficiale"
+        }
+      }
+    },
+    {
+      "id": "uae-guggenheim-abu-dhabi-opened",
+      "guides": [
+        "uae/abu-dhabi",
+        "uae/day-trips-from-dubai",
+        "uae/first-trip-uae",
+        "uae/uae-7-days",
+        "uae/uae-10-days",
+        "uae/uae-and-oman-10-days"
+      ],
+      "showFrom": "2026-12-11",
+      "checkedOn": "2026-11-28",
+      "sources": [
+        {
+          "label": "Abu Dhabi Media Office (DCT Abu Dhabi): Guggenheim Abu Dhabi opens on 11 December 2026",
+          "url": "https://www.mediaoffice.abudhabi/en/arts-culture/department-of-culture-and-tourism-abu-dhabi-announces-opening-of-guggenheim-abu-dhabi-on-11-december-2026/"
+        },
+        {
+          "label": "Abu Dhabi Media Office (DCT Abu Dhabi): architectural vision ahead of the 11 December opening; tickets on sale",
+          "url": "https://www.mediaoffice.abudhabi/en/arts-culture/department-of-culture-and-tourism-abu-dhabi-reveals-guggenheim-abu-dhabis-architectural-vision-ahead-of-11-december-opening/"
+        },
+        {
+          "label": "Visit Abu Dhabi (DCT Abu Dhabi): Guggenheim Abu Dhabi",
+          "url": "https://visitabudhabi.ae/en/things-to-do/culture/museums-and-art/guggenheim-abu-dhabi"
+        }
+      ],
+      "langs": {
+        "en": {
+          "title": "Guggenheim Abu Dhabi was due to open on 11 December 2026",
+          "text": "This guide was written before Guggenheim Abu Dhabi, a museum of modern and contemporary art designed by Frank Gehry, was due to open on 11 December 2026, and does not cover it yet. The museum stands in the Saadiyat Cultural District, home also to the Louvre Abu Dhabi and Zayed National Museum. Check opening hours and book tickets on its own site, guggenheimabudhabi.ae.",
+          "sources": "Official sources"
+        },
+        "de": {
+          "title": "Guggenheim Abu Dhabi sollte am 11. Dezember 2026 öffnen",
+          "text": "Dieser Guide entstand, bevor Guggenheim Abu Dhabi, ein von Frank Gehry entworfenes Museum für moderne und zeitgenössische Kunst, am 11. Dezember 2026 öffnen sollte, und behandelt das Museum noch nicht. Es steht im Saadiyat Cultural District, wo auch der Louvre Abu Dhabi und das Zayed National Museum liegen. Öffnungszeiten und Tickets finden Sie auf der Website des Museums, guggenheimabudhabi.ae.",
+          "sources": "Amtliche Quellen"
+        },
+        "fr": {
+          "title": "Le Guggenheim Abu Dhabi devait ouvrir le 11 décembre 2026",
+          "text": "Ce guide a été rédigé avant l’ouverture prévue le 11 décembre 2026 du Guggenheim Abu Dhabi, musée d’art moderne et contemporain conçu par Frank Gehry, et ne le présente pas encore. Le musée se trouve dans le Saadiyat Cultural District, comme le Louvre Abu Dhabi et le Zayed National Museum. Consultez les horaires et réservez vos billets sur son site, guggenheimabudhabi.ae.",
+          "sources": "Sources officielles"
+        },
+        "it": {
+          "title": "Il Guggenheim Abu Dhabi doveva aprire l’11 dicembre 2026",
+          "text": "Questa guida è stata scritta prima dell’apertura del Guggenheim Abu Dhabi, museo d’arte moderna e contemporanea progettato da Frank Gehry, prevista per l’11 dicembre 2026, e non lo tratta ancora. Il museo si trova nel Saadiyat Cultural District, come il Louvre Abu Dhabi e lo Zayed National Museum. Controllate gli orari e prenotate i biglietti sul suo sito, guggenheimabudhabi.ae.",
+          "sources": "Fonti ufficiali"
+        },
+        "es": {
+          "title": "El Guggenheim Abu Dhabi debía abrir el 11 de diciembre de 2026",
+          "text": "Esta guía se escribió antes de la apertura del Guggenheim Abu Dhabi, un museo de arte moderno y contemporáneo diseñado por Frank Gehry, prevista para el 11 de diciembre de 2026, y todavía no lo incluye. El museo está en el distrito cultural de Saadiyat, como el Louvre Abu Dhabi y el Museo Nacional Zayed. Consulta el horario y reserva las entradas en su web, guggenheimabudhabi.ae.",
+          "sources": "Fuentes oficiales"
+        },
+        "sv": {
+          "title": "Guggenheim Abu Dhabi skulle öppna den 11 december 2026",
+          "text": "Den här guiden skrevs innan Guggenheim Abu Dhabi, ett museum för modern och samtida konst ritat av Frank Gehry, skulle öppna den 11 december 2026, och tar ännu inte upp museet. Det ligger i Saadiyat Cultural District, liksom Louvre Abu Dhabi och Zayed National Museum. Kontrollera öppettiderna och boka biljetter på museets egen webbplats, guggenheimabudhabi.ae.",
+          "sources": "Officiella källor"
+        },
+        "nl": {
+          "title": "Guggenheim Abu Dhabi zou op 11 december 2026 opengaan",
+          "text": "Deze gids is geschreven voordat Guggenheim Abu Dhabi, een museum voor moderne en hedendaagse kunst ontworpen door Frank Gehry, op 11 december 2026 zou opengaan, en behandelt het museum nog niet. Het staat in het Saadiyat Cultural District, net als het Louvre Abu Dhabi en het Zayed National Museum. Bekijk de openingstijden en boek tickets op de eigen website van het museum, guggenheimabudhabi.ae.",
+          "sources": "Officiële bronnen"
+        },
+        "da": {
+          "title": "Guggenheim Abu Dhabi skulle åbne den 11. december 2026",
+          "text": "Denne guide blev skrevet, før Guggenheim Abu Dhabi, et museum for moderne kunst og samtidskunst tegnet af Frank Gehry, skulle åbne den 11. december 2026, og dækker endnu ikke museet. Det ligger i Saadiyat Cultural District ligesom Louvre Abu Dhabi og Zayed National Museum. Tjek åbningstiderne, og book billetter på museets egen hjemmeside, guggenheimabudhabi.ae.",
+          "sources": "Officielle kilder"
+        },
+        "no": {
+          "title": "Guggenheim Abu Dhabi skulle åpne 11. desember 2026",
+          "text": "Denne guiden ble skrevet før Guggenheim Abu Dhabi, et museum for moderne kunst og samtidskunst tegnet av Frank Gehry, skulle åpne 11. desember 2026, og omtaler ikke museet ennå. Det ligger i Saadiyat Cultural District, i likhet med Louvre Abu Dhabi og Zayed National Museum. Sjekk åpningstidene og bestill billetter på museets eget nettsted, guggenheimabudhabi.ae.",
+          "sources": "Offisielle kilder"
+        },
+        "fi": {
+          "title": "Guggenheim Abu Dhabin oli määrä avautua 11. joulukuuta 2026",
+          "text": "Tämä opas kirjoitettiin ennen Frank Gehryn suunnitteleman modernin ja nykytaiteen museon Guggenheim Abu Dhabin avajaisia, joiden oli määrä olla 11. joulukuuta 2026, eikä se vielä käsittele museota. Museo sijaitsee Saadiyatin kulttuurialueella samoin kuin Louvre Abu Dhabi ja Zayedin kansallismuseo. Tarkista aukioloajat ja varaa liput museon omilla sivuilla osoitteessa guggenheimabudhabi.ae.",
+          "sources": "Viralliset lähteet"
+        },
+        "pl": {
+          "title": "Muzeum Guggenheim Abu Dhabi miało zostać otwarte 11 grudnia 2026",
+          "text": "Ten przewodnik powstał przed planowanym na 11 grudnia 2026 otwarciem Guggenheim Abu Dhabi, muzeum sztuki nowoczesnej i współczesnej zaprojektowanego przez Franka Gehry’ego, i jeszcze go nie opisuje. Muzeum stoi w dzielnicy kultury Saadiyat, tak jak Louvre Abu Dhabi i Muzeum Narodowe Zayeda. Sprawdź godziny otwarcia i zarezerwuj bilety na stronie muzeum, guggenheimabudhabi.ae.",
+          "sources": "Oficjalne źródła"
+        },
+        "pt": {
+          "title": "O Guggenheim Abu Dhabi devia abrir a 11 de dezembro de 2026",
+          "text": "Este guia foi escrito antes da abertura do Guggenheim Abu Dhabi, um museu de arte moderna e contemporânea projetado por Frank Gehry, prevista para 11 de dezembro de 2026, e ainda não o inclui. O museu fica no Saadiyat Cultural District, tal como o Louvre Abu Dhabi e o Museu Nacional Zayed. Consulte o horário e reserve os bilhetes no site do próprio museu, guggenheimabudhabi.ae.",
+          "sources": "Fontes oficiais"
+        },
+        "cs": {
+          "title": "Muzeum Guggenheim Abu Dhabi se mělo otevřít 11. prosince 2026",
+          "text": "Tento průvodce vznikl dříve, než se 11. prosince 2026 mělo otevřít muzeum moderního a současného umění Guggenheim Abu Dhabi, navržené Frankem Gehrym, a muzeum zatím nepopisuje. Stojí v kulturní čtvrti Saadiyat Cultural District, stejně jako Louvre Abu Dhabi a Zayed National Museum. Otevírací dobu si ověřte a vstupenky si rezervujte na webu muzea, guggenheimabudhabi.ae.",
+          "sources": "Oficiální zdroje"
+        },
+        "hu": {
+          "title": "A Guggenheim Abu Dhabi megnyitóját 2026. december 11-re tervezték",
+          "text": "Ez az útmutató a Frank Gehry tervezte Guggenheim Abu Dhabi, a modern és kortárs művészet múzeuma 2026. december 11-re tervezett megnyitója előtt készült, és még nem foglalkozik a múzeummal. A múzeum a Saadiyat kulturális negyedben áll, akárcsak a Louvre Abu Dhabi és a Zayed National Museum. A nyitvatartást nézze meg, és a jegyet foglalja le a múzeum saját honlapján, a guggenheimabudhabi.ae oldalon.",
+          "sources": "Hivatalos források"
+        },
+        "ro": {
+          "title": "Guggenheim Abu Dhabi urma să se deschidă pe 11 decembrie 2026",
+          "text": "Acest ghid a fost scris înainte de deschiderea muzeului Guggenheim Abu Dhabi, un muzeu de artă modernă și contemporană proiectat de Frank Gehry, programată pentru 11 decembrie 2026, și nu îl prezintă încă. Muzeul se află în Saadiyat Cultural District, ca și Louvre Abu Dhabi și Zayed National Museum. Verificați programul și rezervați biletele pe site-ul muzeului, guggenheimabudhabi.ae.",
+          "sources": "Surse oficiale"
+        }
+      }
+    }
+  ]
 }
