@@ -8,7 +8,7 @@
  "description": "Hatta na jednodenní výlet nebo na noc z Dubaje: expresní autobus H02, kajaky na přehradním jezeře, historická vesnice a Wadi Hub, horské chaty a kolik den stojí.",
  "searchIntent": "Naplánujte si jednodenní výlet nebo noc v Hattě z Dubaje s autobusem Hatta Express, kajakem na přehradě Hatta, historickou vesnicí Hatta Heritage Village, Hatta Wadi Hub, pěší turistikou a náklady",
  "intro": "Hatta je dubajské horské městečko, exkláva v pohoří Hadžar u hranice s Ománem, asi 90 minut od města. Holé hnědé vrcholy obklopují zelené přehradní jezero, kde můžete pádlovat na kajaku mezi útesy, a pod přehradou ukazuje obnovená vesnice z nepálených cihel s pevností a dvěma věžemi na kopcích, jak tu lidé žili před érou ropy. Vejde se do celého dne z [Dubaje](uae/dubai) autobusem nebo autem; noc v horské chatě přidá večerní světlo, klidné ráno a turistické stezky.",
- "answer": "Udělejte si z Hatty jednodenní výlet z Dubaje mezi říjnem a začátkem května: autobus RTA Hatta Express (H02) jezdí z autobusového nádraží Dubai Mall za AED 25 za jízdu a dvoumístný kajak na přehradě stojí AED 150. Historická vesnice je zdarma. Celkem vyjde den asi na AED 410 pro dva. Jednu noc přidejte, jen pokud chcete jít na túru; nejdřív si rezervujte chaty v Hatta Wadi Hub.",
+ "answer": "Udělejte si z Hatty jednodenní výlet z Dubaje mezi říjnem a začátkem května: autobus RTA Hatta Express (H02) jezdí z autobusového nádraží Dubai Mall za AED 25 za jízdu a dvoumístný kajak na přehradě stojí AED 150. Historická vesnice je zdarma. Celkem vyjde den asi na AED 410 pro dva. Jednu noc přidejte, jen pokud chcete jít na túru; jako první volbu ubytování si vyberte chaty v Hatta Wadi Hub.",
  "duration": "1 den z Dubaje, nebo 1 noc (2 dny)",
  "base": "Váš hotel v Dubaji, nebo jedna noc v chatě u Hatta Wadi Hub",
  "season": "Hatta je výlet na chladnou sezónu: Hatta Wadi Hub je otevřené od 1. října do 5. května a glampingové resorty zahajují sezónu koncem září a v létě část ubytování zavírají. V horách je chladněji než na pobřeží, ale letní slunce na holé skále je i tak nemilosrdné.",
@@ -191,7 +191,7 @@
   },
   {
    "label": "Visit Hatta: dobrodružství v Hatta Wadi Hub",
-   "supports": "Lanový park (ziplines, obří houpačka, lanové dráhy) a skluzavky Drop In, od neděle do čtvrtka od 10:00 do 19:00, v pátek a sobotu od 10:00 do 21:00; vstup k bazénu AED 25 na osobu."
+   "supports": "Lanový park (zipliny, obří houpačka, lanové dráhy) a skluzavky Drop In, od neděle do čtvrtka od 10:00 do 19:00, v pátek a sobotu od 10:00 do 21:00; vstup k bazénu AED 25 na osobu."
   },
   {
    "label": "Visit Hatta: pěší turistika",

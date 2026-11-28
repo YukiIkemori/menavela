@@ -71,7 +71,7 @@
   {
    "title": "El aeropuerto, el metro y cómo moverse",
    "paragraphs": [
-    "El **aeropuerto internacional de Dubái (DXB)** está en la línea roja del metro, con estaciones en las terminales 1 y 3, donde las taquillas y las máquinas venden billetes rojos y tarjetas nol. Los trenes circulan de 05:00 a medianoche de lunes a jueves y los sábados, de 05:00 a 01:00 los viernes y de 08:00 a medianoche los domingos. Lleva como máximo dos bultos de equipaje, incluido el de mano. Los taxis esperan en las paradas frente a cada terminal a todas horas. Los taxis del aeropuerto empiezan en AED 20 (AED 25 en el caso de una furgoneta) más la distancia, y Uber, Careem y Bolt recogen en puntos señalizados.",
+    "El **aeropuerto internacional de Dubái (DXB)** está en la línea roja del metro, con estaciones en las terminales 1 y 3, donde las taquillas y las máquinas venden billetes rojos y tarjetas nol. Los trenes circulan de 05:00 a medianoche de lunes a jueves y los sábados, de 05:00 a 01:00 los viernes y de 08:00 a medianoche los domingos. Lleva como máximo dos bultos de equipaje, incluido el de mano. Los taxis esperan en las paradas frente a cada terminal a todas horas. Los taxis del aeropuerto empiezan en AED 20 (AED 25 en el caso de una furgoneta) más la tarifa por kilómetro, y Uber, Careem y Bolt recogen en puntos señalizados.",
     "La línea roja recorre Sheikh Zayed Road desde el aeropuerto hasta Downtown y Dubai Marina; la línea verde da servicio a la ría, con Union y BurJuman como estaciones de correspondencia, y el tranvía de Dubái (Dubai Tram) enlaza con la línea roja en Sobha Realty y DMCC para ir a JBR. Las tarifas dependen de las zonas que cruces. Un billete rojo de papel cuesta AED 2 y admite hasta 10 viajes, cada uno a AED 4 dentro de una zona, AED 6 entre dos y AED 8,50 si cruzas más de dos. Una tarjeta nol Silver cuesta AED 25, con AED 19 de saldo incluidos, y rebaja los viajes a AED 3, AED 5 y AED 7,50; también sirve en los autobuses acuáticos de la RTA. Mantén al menos AED 7,50 en la tarjeta para pasar el torniquete, y acércala al lector también al salir al final de cada trayecto. Los vagones de clase Gold cuestan el doble, y algunos vagones son solo para mujeres y niños.",
     "Dentro del Dubái antiguo, camina y toma la abra. Entre las distintas zonas, usa el metro, y toma un taxi para ir a la playa o a altas horas de la noche. Desde el 30 de septiembre de 2026, los trenes de pasajeros de Etihad Rail unen la estación de Dubái con Abu Dabi y Fujairah, con tarifas desde AED 39 en Comfort Class y AED 109 en Premium Class. La estación está unida por una pasarela peatonal con la estación de metro Jumeirah Golf Estates, y nuestra [guía de transporte](uae/transport-uae) explica los trenes y los autobuses a los demás emiratos. Desde el conflicto regional que comenzó a principios de 2026, Alemania desaconseja los viajes no esenciales a los EAU, y los vuelos pueden cancelarse con poca antelación; nuestra [guía de salud y seguridad](uae/health-and-safety-uae) compara las recomendaciones de cada gobierno."
    ]
@@ -117,7 +117,7 @@
   },
   {
    "q": "¿Cómo llego del aeropuerto de Dubái a la ciudad?",
-   "a": "Toma la línea roja del metro desde la terminal 1 o 3, con dos bultos de equipaje como máximo, o un taxi en la parada, que empieza en AED 20 (AED 25 en el caso de una furgoneta) más la distancia."
+   "a": "Toma la línea roja del metro desde la terminal 1 o 3, con dos bultos de equipaje como máximo, o un taxi en la parada, que empieza en AED 20 (AED 25 en el caso de una furgoneta) más la tarifa por kilómetro."
   },
   {
    "q": "¿Está abierto el Museo del Futuro?",
@@ -282,7 +282,7 @@
   },
   {
    "label": "RTA: tarifas de taxi",
-   "supports": "Bajada de bandera en los aeropuertos de Dubái AED 20 (normal) y AED 25 (furgoneta), más la distancia."
+   "supports": "Bajada de bandera en los aeropuertos de Dubái AED 20 (normal) y AED 25 (furgoneta), más la tarifa por kilómetro."
   },
   {
    "label": "Oficina de Medios del Gobierno de Dubái: abre la estación de Etihad Rail en Dubái, 28 de septiembre de 2026",
@@ -331,7 +331,7 @@
  ],
  "airport": {
   "name": "Aeropuerto internacional de Dubái",
-  "onward": "Toma la línea roja del metro desde la terminal 1 o 3, o un taxi en la parada, desde AED 20 (AED 25 en el caso de una furgoneta) más la distancia; la sección sobre el aeropuerto recoge el horario y las tarifas del metro."
+  "onward": "Toma la línea roja del metro desde la terminal 1 o 3, o un taxi en la parada, desde AED 20 (AED 25 en el caso de una furgoneta) más la tarifa por kilómetro; la sección sobre el aeropuerto recoge el horario y las tarifas del metro."
  },
  "photos": {
   "dubai-1": {
