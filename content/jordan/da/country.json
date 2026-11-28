@@ -1,0 +1,43 @@
+{
+ "title": "Rejseguides til Jordan: Petra, Wadi Rum, Det Døde Hav og Amman | MenaVela",
+ "description": "Guides til Amman, Petra, Wadi Rum, Det Døde Hav, Aqaba, Jerash og Madaba med indrejse og Jordan Pass, busser og billeje, priser, årstider, mad og ruter på syv og ti dage.",
+ "heading": "Jordan",
+ "intro": "Jordan er et kompakt land, som du kan krydse fra nord til syd på en dags kørsel: Amman og den romerske by Jerash i nord, Det Døde Hav og Madabas mosaikker under dem og klippebyen Petra, Wadi Rums ørken og Det Røde Hav ved Aqaba i syd. Disse guides dækker indrejse og Jordan Pass, hvordan busser, taxaer og lejebiler forbinder seværdighederne, hvad en rejse koster i alt, de bedste måneder, ramadan og helligdage, hvad du skal spise, sikkerhed og ruter på syv og ti dage.",
+ "regions": [
+  {
+   "slug": "amman-and-north",
+   "name": "Amman og nord",
+   "intro": "Hovedstaden med dens citadel og romerske teater og den romerske by Jerash en time mod nord."
+  },
+  {
+   "slug": "dead-sea-and-kings-highway",
+   "name": "Det Døde Hav og King's Highway",
+   "intro": "Den laveste kyst på jorden, mosaikbyen Madaba og Nebobjerget over Jordandalen."
+  },
+  {
+   "slug": "petra-and-the-south",
+   "name": "Petra, Wadi Rum og Aqaba",
+   "intro": "Nabatæernes by Petra, Wadi Rums røde ørken og havnebyen Aqaba ved Det Røde Hav."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinationer",
+   "title": "Hvor du skal tage hen i Jordan",
+   "description": "Vælg dine steder, antallet af nætter hvert sted kræver, og de veje og busser, der forbinder dem."
+  },
+  {
+   "slug": "planning",
+   "name": "Planlæg din rejse",
+   "title": "Træf de vigtige valg først",
+   "description": "Indrejse og Jordan Pass, årstider, transport, priser, ramadan og helligdage, mad og sikkerhed."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Ruter",
+   "title": "Ruter med tid til at blive",
+   "description": "Planer på syv og ti dage med nætter og transferdage."
+  }
+ ]
+}

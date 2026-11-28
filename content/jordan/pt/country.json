@@ -1,0 +1,43 @@
+{
+ "title": "Guias de viagem da Jordânia: Petra, Wadi Rum, mar Morto e Amã | MenaVela",
+ "description": "Guias da Jordânia sobre Amã, Petra, Wadi Rum, mar Morto, Aqaba, Jerash e Madaba, com entrada e Jordan Pass, autocarros e aluguer de carros, custos, estações, comida e itinerários de sete e dez dias.",
+ "heading": "Jordânia",
+ "intro": "A Jordânia é um país compacto que se atravessa de norte a sul num dia de condução: Amã e a cidade romana de Jerash no norte, o mar Morto e os mosaicos de Madaba abaixo delas, e a cidade escavada na rocha de Petra, o deserto do Wadi Rum e o mar Vermelho em Aqaba no sul. Estes guias tratam da entrada e do Jordan Pass, de como os autocarros, os táxis e os carros de aluguer ligam os locais de interesse, do custo total de uma viagem, dos melhores meses, do Ramadão e dos feriados, do que comer, da segurança e de itinerários de sete e dez dias.",
+ "regions": [
+  {
+   "slug": "amman-and-north",
+   "name": "Amã e o norte",
+   "intro": "A capital, a sua cidadela e o teatro romano, e a cidade romana de Jerash, a uma hora para norte."
+  },
+  {
+   "slug": "dead-sea-and-kings-highway",
+   "name": "O mar Morto e a Estrada dos Reis",
+   "intro": "A margem mais baixa da Terra, a cidade dos mosaicos de Madaba e o monte Nebo sobre o vale do Jordão."
+  },
+  {
+   "slug": "petra-and-the-south",
+   "name": "Petra, Wadi Rum e Aqaba",
+   "intro": "A cidade nabateia de Petra, o deserto vermelho do Wadi Rum e o porto de Aqaba no mar Vermelho."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinos",
+   "title": "Para onde ir na Jordânia",
+   "description": "Escolha os seus lugares, as noites de que cada um precisa e as estradas e autocarros que os ligam."
+  },
+  {
+   "slug": "planning",
+   "name": "Planear a viagem",
+   "title": "Tome primeiro as decisões importantes",
+   "description": "Entrada e Jordan Pass, estações, transportes, custos, Ramadão e feriados, comida e segurança."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerários",
+   "title": "Percursos com tempo para ficar",
+   "description": "Planos de sete e dez dias com as noites e os dias de transferência."
+  }
+ ]
+}

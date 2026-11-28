@@ -1,0 +1,300 @@
+{
+ "lang": "hu",
+ "source": "aqaba",
+ "sourceModifiedAt": "2026-11-28",
+ "name": "Akaba",
+ "province": "Akaba",
+ "title": "Akaba: a Vörös-tenger, a zátonyok, a régi erőd és az aktuális tanácsok",
+ "description": "Mielőtt Akabát tervezi: aktuális kormányzati tanácsok, vörös-tengeri zátonyok és merülőhelyek, az akabai vár és Ayla, a különleges övezeti vízum és az út Petrából.",
+ "searchIntent": "Akaba tervezése az aktuális utazási tanácsokkal, sznorkelezés és búvárkodás a Vörös-tengeren, az akabai vár, a különleges övezeti vízum és az út Petrából",
+ "intro": "Akaba Jordánia vörös-tengeri kikötője, pálmákkal és alacsony épületekkel teli város az Akabai-öböl csúcsánál, a víz túloldalán a Sínai-félsziget hegyeivel. A korallzátonyok szinte a strandnál kezdődnek. Jordánia 26 km-es partszakaszán több mint 20 merülőhely található, többségük az Akabai Tengeri Rezervátumon belül, korallokkal, teknősökkel és búvárok kedvéért szándékosan elsüllyesztett roncsokkal. A városban a mameluk erőd, a korai iszlám kori Ayla város romjai és az arab felkelés hatalmas zászlaja meséli el a település történetét. Franciaország nyomós ok hiányában nem javasolja az utazást Akabába és környékére, ezért tervezés előtt olvassa el az első részt.",
+ "answer": "Ha saját kormánya tanácsa megengedi az utat, két éjszaka elég: szálljon meg a városközpontban a Corniche közelében, vagy a South Beachen a zátonyok mellett. Egy napot szánjon az erődre, a múzeumra és Aylára, egyet pedig a vízre: az Aqaba Adventure Diversnél a parti sznorkelezés felszereléssel JOD 10-be kerül, a Dive Aqaba sznorkeles hajókirándulása ebéddel USD 20. Az akabai vár a múzeummal együtt külföldi látogatóknak JOD 3, és mindkettőt tartalmazza a Jordan Pass. Akaba közúton mintegy 120 km-re délre fekszik Petrától.",
+ "duration": "2 éjszaka Akabában",
+ "base": "A városközpont a Corniche mentén, vagy a South Beach a Tengeri Rezervátum közelében",
+ "season": "Márciustól májusig és szeptembertől novemberig a legkellemesebb az idő; nyáron a hőmérséklet meghaladhatja a 40 °C-ot. A tenger átlagosan mintegy 22,5 °C-os, télen nagyjából 20 °C-ra hűl.",
+ "cta": "Foglaljon két éjszakát a Corniche mentén vagy a South Beachen, és egy délelőttöt a zátonyon.",
+ "stayText": "Hasonlítsa össze a szállásokat itt: {places}.",
+ "keywords": [
+  "Akaba utazási tanács",
+  "Akaba sznorkelezés",
+  "Akaba búvárkodás",
+  "akabai vár",
+  "Petra Akaba távolság"
+ ],
+ "sections": [
+  {
+   "title": "Először olvassa el a kormányzati tanácsokat",
+   "paragraphs": [
+    "Franciaország nyomós ok hiányában nem javasolja az utazást Akaba városába és környékére, mert 2026. július 17. óta rakéták és drónok indultak Jordánia felé, és fennáll az elfogott eszközök lehulló darabjainak kockázata; tanácsát utoljára 2026. október 30-án frissítette. A francia szöveg nem mondja meg, hogy a mintegy 66 km-re fekvő Wadi Rum Akaba környékének számít-e, ezért a francia olvasók foglalás előtt érdeklődjenek a France Diplomatie-nál. Kanada arra kéri az utazókat, hogy a lehetséges rakéta- és drónaktivitás miatt legyenek éberek az akabai kikötő és a Huszein Király nemzetközi repülőtér környékén. Más kormányok más tanácsokat adnak: foglalás előtt olvassa el az [egészségről és biztonságról](jordan/health-and-safety-jordan) szóló útmutatót és saját kormánya tanácsát.",
+    "Hét- és tíznapos jordániai útvonalaink Ammanban kezdődnek és végződnek, és Wadi Rumot Petra felől érik el, nem Akabán keresztül. Előfordulhat, hogy az utasbiztosítás nem fedezi a kormánya tanácsa ellenére tett utat, ezért a kötvényét is ellenőrizze."
+   ]
+  },
+  {
+   "title": "Hol szálljon meg: a városközpontban vagy a South Beachen",
+   "paragraphs": [
+    "Akabának két bázisa van. A **városközpont** a Corniche mentén húzódik a Nagy Arab Felkelés terétől az Al Hafayer Beachen át az erődig, tengerparti kávézókkal, a sukkal és a múzeummal gyalogos távolságban. A kikötőtől délre fekvő **South Beach** az Akabai Tengeri Rezervátum mentén fut, ahol sok zátony közvetlenül a partnál kezdődik; azoknak a búvároknak és sznorkelezőknek való, akik már reggeli előtt a vízben szeretnének lenni. Két éjszaka egy napot ad a városra és egyet a tengerre.",
+    "A szállodák a tengerparti üdülőktől és butikhotelektől a vendégházakig és bútorozott apartmanokig terjednek; [szálláskereső útmutatónk](jordan/where-to-stay-jordan) név szerint említett szállodákkal mutatja be Jordánia bázisait."
+   ]
+  },
+  {
+   "title": "Az óváros: az akabai vár, Ayla és a zászló",
+   "paragraphs": [
+    "Az **akabai vár** a tenger mellett áll a Corniche-on. Eredete a 16. század elejére, Kanszuh al-Gauri mameluk szultán uralkodására nyúlik vissza, és előbb a mameluk, majd az oszmán uralom alatt felújították. Karavánszerájként és kaszárnyaként is szolgált, és szerepet játszott abban, hogy az arab felkelés elfoglalta Akabát az oszmán hadseregtől. Kapuja fölé a Hásimita címert faragták. A vár mellett áll a **Huszein bin Ali serif háza**, amelyet 1917-ben hidzsázi stílusban építettek, és ahol az arab felkelés vezetője hat hónapig élt. A ház ma az **Akabai Régészeti Múzeum**. Egy jegy mindkettőre érvényes: külföldi látogatóknak JOD 3, és mindkettőt tartalmazza a Jordan Pass.",
+    "Rövid sétára északra a **Nagy Arab Felkelés terén** a világ egyik legmagasabb szabadon álló zászlórúdján lobog a felkelés zászlaja az öböl fölött. A téren egy 800 férőhelyes színház és kávézók vannak. A halpiac és az üvegfenekű hajók a közeli új tengeri kikötőnél találhatók. Kora reggel vagy napnyugta előtt a halászok a **Fishermen Harbourba** (halászkikötő) hozzák be a zsákmányukat.",
+    "A tengerparti szállodanegyedben fekszenek **Ayla** romjai, a Kr. u. 650 körül alapított korai iszlám városé. Ayla az Arab-félszigeten kívül épült első iszlám városok egyike volt, és a Mekkába tartó egyiptomi zarándokok egyik megállója. Sétálhat a falai, a kapui és a nagy mecset alapfalai között. A közelben 1998-ban a régészek megtalálták azt, amelyet a világ legrégebbi ismert, kifejezetten templomnak épült keresztény templomának tartanak, a Kr. u. 3. század végéről. A templomot védelme érdekében újra betemették, így a felszínen nincs mit látni."
+   ]
+  },
+  {
+   "title": "A Vörös-tenger: zátonyok, roncsok és hajók",
+   "paragraphs": [
+    "A legtöbb merülőhely az **Akabai Tengeri Rezervátumban** fekszik, és a partról vagy hajóval is elérhető. Az öbölben több mint 300 féle kemény- és lágykorall és több mint 500 halfaj él, dugongokkal és négy tengeriteknős-fajjal. A falak és a meredek letörések 10 méteren kezdődnek, az áramlás csekély, a látótávolság pedig általában 20 méter fölött van. A **Japanese Garden** (Japánkert) a sznorkelezők körében népszerű sekély zátony, ahol karetteknősök, barrakudák és ezredeshal-rajok úsznak a korallok fölött.",
+    "A roncsokat a búvárok kedvéért süllyesztették el. Az 1985. november 16-án elsüllyesztett **Cedar Pride** teherhajó az oldalán fekszik két zátonyon átívelve, árbocain lágykorallokkal. 2017. november 16-án egy **C-130 Hercules** repülőgép követte. A **Víz alatti Katonai Múzeum** 19 régi haditechnikai eszközt – köztük harckocsikat és egy helikoptert – sorakoztat fel csatarendben a tengerfenéken. A brit külügyminisztérium megjegyzi, hogy a búvárszolgáltatók biztonsági színvonala eltérő, ezért hosszú múltú, engedéllyel rendelkező búvárközpontnál foglaljon. Az akabai Prince Hashem bin Abdullah kórházban van dekompressziós kamra.",
+    "A zátonyt merülés nélkül is megnézheti: üljön **üvegfenekű hajóra** a tér melletti tengeri kikötőben, sznorkelezzen a partról, vagy látogasson el a Tengertudományi Állomás **Akabai Akváriumába**. Két régóta működő búvárközpont közzéteszi az árait. A 2004 óta a South Beachen működő Aqaba Adventure Divers a felszereléssel együtt JOD 10-et kér a parti sznorkelezésért, és JOD 30–130-at a vezetett parti merülésekért – egyetlen merüléstől a csomagig –, teljes felszereléssel és akabai szállodai felvétellel. A 2002 óta PADI-központként működő Dive Aqaba USD 20-at kér egy sznorkeles hajókirándulásért ebéddel, üdítőkkel, maszkkal, pipával és uszonnyal, és USD 75-öt két vezetett hajós merülésért ebéddel; egy teljes búvárfelszerelés napi USD 35. Úszni a városban az Al Hafayer Beachre vagy a South Beach nyilvános strandjaira menjen, ahová a városból szervezett transzferjáratok közlekednek."
+   ]
+  },
+  {
+   "title": "Odajutás és a különleges övezeti vízum",
+   "paragraphs": [
+    "Akaba mintegy 120 km-re délre fekszik Petrától, és Ammanból közúton nagyjából 4 óra, a Sivatagi országút végén; Wadi Rum 66 km-re északkeletre van, mintegy 55 percre. A JETT buszai kötik össze Akabát Ammannal: az Abdaliból 07:00-kor és 14:00-kor, a 7. körforgalomtól naponta ötször 08:00 és 19:30 között indulnak, 4–4,5 óra alatt érnek oda, egy normál ülőhely ára JOD 10; Abdaliba 01:00-kor, 07:00-kor, 14:00-kor és 16:30-kor indulnak vissza a buszok. A JETT-nél nem lehet jegyet venni Akabából Petrába vagy Wadi Rumba. Petrába közforgalmú buszok közlekednek mintegy 2 óra alatt, a Wadi Rum Nomads pedig autónként JOD 25-öt ad meg egy Akabából Rum faluba tartó taxiútra. Franciaország nem javasolja az éjszakai vezetést, különösen a Sivatagi országúton, ezért minden autóutat fejezzen be sötétedés előtt. A buszokat és az autóbérlést [közlekedési útmutatónk](jordan/transport-jordan) tárgyalja.",
+    "A város repülőtere a **Huszein Király nemzetközi repülőtér (AQJ)**. A Royal Jordanian és a Turkish Airlines egész évben repül ide, az easyJet, a Wizz Air és a Ryanair pedig téli járatokkal egészíti ki a kínálatot. Akaba különleges gazdasági övezet saját vízumszabállyal. Ha Akaba repülőterére, kikötőjébe vagy a Wadi Araba kivételével bármely szárazföldi határátkelőre érkezik, a vízum ingyenes, feltéve, hogy egy hónapon belül ugyanazon a határon át távozik. Ha máshol lép be Jordániába, és Akabát jelöli meg úti célként, szintén igényelheti az ingyenes vízumot, de 48 órán belül regisztrálnia kell az ASEZA akabai vízumirodájában. Az ingyenes övezeti vízum nem érvényes az Eilat felől érkező Wadi Araba-átkelőnél, ezért ha ott lép be, előre intézze el a vízumát vagy a Jordan Passt. [Beutazási útmutatónk](jordan/entry-jordan) elmagyarázza, ki jogosult rá, és hogyan működik a Jordan Pass.",
+    "Az AB Maritime minden éjjel közlekedik az akabai kikötőből az egyiptomi Sínai-part Nuweiba nevű kikötőjébe: a komp 23:30-kor indul, és 02:30-kor kellene megérkeznie, a két év feletti utasoknak a csak oda szóló jegy USD 85 (oda-vissza USD 150). Legyen a kikötőben három órával indulás előtt, foglaljon előre, hogy elkerülje az aznapi jegyekre felszámított pótdíjat, és a jordániai kiutazási illetéket külön fizesse meg. A brit utazóknak általában vízum kell Egyiptomba, és a brit kormány kétféle módot nevez meg a megszerzésére: előre, online igényelt e-vízumot vagy a kijelölt repülőtereken érkezéskor kiadott vízumot. Nuweiba tengeri kikötő, ezért a hajóút előtt szerezze be az e-vízumot, és nézze meg saját kormánya Egyiptomra vonatkozó tanácsát. Őrizze meg az egyiptomi be- és kiléptető bélyegzőket, mert Kanada szerint a jordániai hatóságok ellenőrzik őket. Az Izraelbe és Ciszjordániába vezető szárazföldi átkelők, köztük a közvetlenül Akabától északra fekvő Wadi Araba, előzetes értesítés nélkül bezárhatnak."
+   ]
+  },
+  {
+   "title": "Mennyibe kerülnek Akaba látnivalói",
+   "paragraphs": [
+    "Az akabai vár a Régészeti Múzeummal együtt külföldi látogatóknak **JOD 3**, és bármelyik Jordan Passszal ingyenes. Ayla, a Nagy Arab Felkelés tere és a Corniche szabadon bejárható nyílt terek. A vízen az Aqaba Adventure Diversnél a parti sznorkelezés JOD 10, a vezetett parti merülések JOD 30–130; a Dive Aqaba USD 20-at kér egy sznorkeles hajókirándulásért és USD 75-öt két vezetett hajós merülésért. A szobák ára itt nem szerepel; ezeket a [szálláskereső útmutató](jordan/where-to-stay-jordan) adja meg."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Biztonságos most Akabába látogatni?",
+   "a": "A kormányok álláspontja eltér. Franciaország nyomós ok hiányában nem javasolja az utazást Akabába és környékére, Kanada pedig éberséget kér Akaba kikötőjében és repülőterén. Foglalás előtt olvassa el saját kormánya tanácsát."
+  },
+  {
+   "q": "Hány éjszakát töltsek Akabában?",
+   "a": "Két éjszakát: egy napot az erődre, a múzeumra és Aylára, egyet pedig a vízre."
+  },
+  {
+   "q": "Mennyibe kerül az akabai vár?",
+   "a": "Külföldi látogatóknak JOD 3, a szomszédos Akabai Régészeti Múzeummal együtt; mindkettőt tartalmazza a Jordan Pass."
+  },
+  {
+   "q": "Lehet sznorkelezni a strandról Akabában?",
+   "a": "Igen. Az Akabai Tengeri Rezervátum sok zátonya elérhető a partról; a Japanese Garden a sznorkelezők körében népszerű sekély zátony."
+  },
+  {
+   "q": "Milyen messze van Akaba Petrától és Wadi Rumtól?",
+   "a": "Petrától mintegy 120 km, közforgalmú busszal nagyjából 2 óra, Wadi Rumtól pedig 66 km, autóval mintegy 55 perc."
+  },
+  {
+   "q": "Kell vízum Akabába?",
+   "a": "Akaba különleges gazdasági övezet: ha repülőterére, kikötőjébe vagy a Wadi Araba kivételével bármely szárazföldi határátkelőre érkezik, a vízum ingyenes, feltéve, hogy egy hónapon belül ugyanazon a határon át távozik. A beutazási útmutató elmagyarázza, ki jogosult rá."
+  }
+ ],
+ "food": [
+  {
+   "name": "Szajjádija",
+   "description": "Akaba saját halétele: fűszeres hal a hal alaplevében főtt rizsen tálalva.",
+   "whereToLook": "A régi kikötő melletti haléttermekben és a Nagy Arab Felkelés tere közelében lévő halpiacon.",
+   "mealPlan": "Vacsora az erőd és a tér után."
+  },
+  {
+   "name": "Grillezett vörös-tengeri hal",
+   "description": "Friss hammúr vagy szultán ibrahim az öbölből, grillezve, ropogós salátával tálalva.",
+   "whereToLook": "A régi kikötő halpiacán, ahol Ön választja ki a halat, egy étterem pedig megsüti.",
+   "mealPlan": "Ebéd a városban töltött napon."
+  },
+  {
+   "name": "Al-húh",
+   "description": "Az akabai desszert: dióval vagy datolyával töltött tésztarétegek, ghíben kisütve és cukorszirupba mártva.",
+   "whereToLook": "A városközpont édességboltjaiban.",
+   "mealPlan": "Vacsora után, teával."
+  },
+  {
+   "name": "Falafel és shawarma sarák kenyérben",
+   "description": "Sült csicseriborsógolyók, illetve nyárson sült bárány- vagy csirkehús vékony beduin sarák kenyérbe tekerve.",
+   "whereToLook": "A suk körüli szendvicsárusoknál.",
+   "mealPlan": "Gyors ebéd a strand és az erőd között."
+  },
+  {
+   "name": "Jordániai reggeli",
+   "description": "Hummusz, mutabbal, fehér sajt, labane, savanyúság, paradicsom és uborka meleg pitával és mentateával.",
+   "whereToLook": "A városközpont kávézóiban és éttermeiben.",
+   "mealPlan": "Egy zátonyon töltött délelőtt előtt.",
+   "caution": "Sok itteni étel és édesség tartalmaz diófélét; ha allergiás, kérdezzen rá."
+  }
+ ],
+ "hotelBases": [
+  {
+   "name": "A városközpont és a Corniche",
+   "note": "Gyalog elérhető az erőd, a múzeum, a suk és a tengerparti kávézók."
+  },
+  {
+   "name": "A South Beach és a Tengeri Rezervátum",
+   "note": "A zátonyok és a búvárközpontok mellett, búvároknak és sznorkelezőknek."
+  }
+ ],
+ "offers": [
+  {
+   "title": "Vörös-tengeri üvegfenekű hajós túra és korallzátony-nézés Akabából",
+   "location": "Akaba",
+   "fit": "Kétórás üvegfenekű hajókirándulás a zátonyok fölött Akabából, azoknak az olvasóknak, akik nem merülnek."
+  },
+  {
+   "title": "Parti sznorkelezés Akabában szállodai felvétellel",
+   "location": "Akaba",
+   "fit": "Sznorkelezés a strandról Akaba zátonyainál, szállodai felvétellel."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Franciaország, Conseils aux voyageurs: Jordanie, sécurité (francia nyelven)",
+   "supports": "Frissítve 2026. október 30-án: nyomós ok hiányában nem javasolt az utazás Ma'anba, az északkeletre, valamint Akaba városába és környékére a július 17. óta tartó iráni rakéta- és dróntámadások és az elfogott eszközök lehulló darabjainak kockázata miatt; a tanács a fenyegetettség szintjével együtt változik; az Izraelbe és Palesztinába vezető átkelők, köztük az Akaba–Eilat átkelő, előzetes értesítés nélkül bezárhatnak; az éjszakai vezetés nem javasolt, különösen a Sivatagi országúton; dekompressziós kamra az akabai Prince Hashem bin Abdullah kórházban."
+  },
+  {
+   "label": "Kanadai kormány: jordániai utazási tanácsok",
+   "supports": "A lehetséges rakéta- és drónaktivitás miatt legyen éber Dél-Jordánia közlekedési csomópontjainál, különösen az akabai kikötőben és a Huszein Király nemzetközi repülőtéren; a jordániai hatóságok ellenőrzik az egyiptomi be- és kiléptető bélyegzőket."
+  },
+  {
+   "label": "Brit külügyminisztérium: Jordánia, védelem és biztonság",
+   "supports": "Az akabai búvárszolgáltatók biztonsági színvonala eltérő lehet."
+  },
+  {
+   "label": "Visit Aqaba (ASEZA): történelem és kultúra",
+   "supports": "Ayla, az Arab-félszigeten kívüli első iszlám város, az egyiptomi zarándokok megállóhelye, falak, kapuk és mecset a tengerparti szállodanegyedben; 1998-ban talált 3. századi templom; az akabai vár Kanszuh al-Gauri idejéből (1501–1517), karavánszeráj és kaszárnya, Hásimita címer a kapu fölött; Huszein bin Ali serif háza, hat hónapos tartózkodás; a Nagy Arab Felkelés tere a világ egyik legmagasabb, támasz nélkül álló zászlórúdjával, 800 férőhelyes színház, régi kikötő halászhajókkal, üvegfenekű hajókkal és halpiaccal; Fishermen Harbour; Al Hafayer Beach."
+  },
+  {
+   "label": "Jordániai Turisztikai Hivatal: Akaba",
+   "supports": "Ammantól mintegy 4 óra; az akabai vár; Huszein bin Ali serif háza, amelyet 1917-ben hidzsázi stílusban építettek, ma az Akabai Régészeti Múzeum; Ayla, Kr. u. 650-ben épült; 3. század végi, visszatemetett templom; Akabai Akvárium a Tengertudományi Állomáson; Víz alatti Katonai Múzeum 19 eszközzel; a Cedar Pride-ot 1985. november 16-án süllyesztették el; Japanese Garden zátony karetteknősökkel, barrakudákkal és ezredeshalakkal; a C-130-ast 2017. november 16-án süllyesztették el."
+  },
+  {
+   "label": "Visit Aqaba (ASEZA): búvárkodás",
+   "supports": "Több mint 20 merülőhely 26 km-es partszakaszon; meredek letörések 10 m-től; a víz mintegy 22,5 °C, télen 20 °C; minimális áramlás, 20 m feletti látótávolság; a legtöbb merülőhely az Akabai Tengeri Rezervátumban, a partról vagy hajóról; több mint 300 korallfaj, több mint 500 halfaj, dugong és négy tengeriteknős-faj."
+  },
+  {
+   "label": "Visit Aqaba (ASEZA): vízum",
+   "supports": "Ingyenes vízum a kikötőn, a repülőtéren vagy a déli Wadi Araba-átkelő kivételével bármely szárazföldi határon át történő belépéskor, ha egy hónapon belül ugyanazon a határon át távozik; ha az ingyenes vízumot máshol igénylik, 48 órán belül regisztrálni kell az ASEZA vízumirodájában."
+  },
+  {
+   "label": "Visit Aqaba (ASEZA): repülővel",
+   "supports": "Huszein Király nemzetközi repülőtér; a Royal Jordanian és a Turkish Airlines egész évben; az easyJet, a Wizz Air és a Ryanair szezonális téli járatai."
+  },
+  {
+   "label": "Visit Aqaba (ASEZA): szárazföldön",
+   "supports": "Taxik és buszok a városban; szervezett transzferjáratok a déli strandövezetbe és a nyilvános strandokra."
+  },
+  {
+   "label": "Visit Aqaba (ASEZA): alapvető tudnivalók",
+   "supports": "A legjobb hónapok március–május és szeptember–november; nyáron 40 °C-os vagy magasabb hőmérséklet; üdülőszállodák, butikhotelek, vendégházak és hostelek."
+  },
+  {
+   "label": "Visit Aqaba (ASEZA): étel és ital",
+   "supports": "Szajjádija, fűszeres hal rizsen; grillezett hammúr és szultán ibrahim salátával; al-húh akabai desszert; falafel és shawarma sarák kenyérben; hagyományos reggeli hummusszal, mutabbellel, fehér sajttal, savanyúsággal, paradicsommal, uborkával, labanéval, pitával és mentateával."
+  },
+  {
+   "label": "Visit Aqaba (ASEZA): Wadi Rum",
+   "supports": "Wadi Rum Akabától 66 km-re, autóval mintegy 55 percre fekszik."
+  },
+  {
+   "label": "Visit Aqaba (ASEZA): Petra",
+   "supports": "Petra Akabától 120 km-re északra fekszik."
+  },
+  {
+   "label": "Visit Petra (PDTRA): hogyan jut el Petrába",
+   "supports": "Az Akabából Petrába tartó közforgalmú buszok menetideje nagyjából 2 óra."
+  },
+  {
+   "label": "Jordániai Turisztikai Hivatal: belépődíjak",
+   "supports": "Az akabai vár, Humayma és a Huszein bin Ali serif mecset: jordániaiaknak JD 0,25, külföldieknek JD 3, a múzeummal együtt."
+  },
+  {
+   "label": "Jordan Pass: a benne foglalt látnivalók",
+   "supports": "Az akabai vár és az Akabai Múzeum benne foglaltatik."
+  },
+  {
+   "label": "Jordániai Turisztikai Hivatal: kikötők",
+   "supports": "Az akabai kikötő utasterminálja a tengerjáró és utasszállító hajók számára; a kikötőből elérhető az egyiptomi Sarm es-Sejk."
+  },
+  {
+   "label": "Brit külügyminisztérium: jordániai utazási tanácsok",
+   "supports": "Az FCDO nem javasol semmilyen utazást a szíriai határtól 3 km-en belül; ha az FCDO tanácsa ellenére utazik, az utasbiztosítás érvényét vesztheti."
+  },
+  {
+   "label": "Franciaország, Conseils aux voyageurs: Jordanie (francia nyelven)",
+   "supports": "További értesítésig nyomatékosan nem javasolja az utazást Azraq és Mafraq térségébe az elfogott eszközök lehulló darabjainak kockázata miatt."
+  },
+  {
+   "label": "JETT: élő menetrend",
+   "supports": "Akabai buszok az Abdaliba és a 7. körforgalomhoz (Amman) indulási időkkel és viteldíjakkal; az Akaba–Petra és az Akaba–Wadi Rum útvonal szerepel a listán, de 2026 novemberének végére és 2026 decemberére nincs rájuk megvásárolható járat."
+  },
+  {
+   "label": "Jordan Pass: árak",
+   "supports": "A Jordan Wanderer, az Explorer és az Expert egyaránt ingyenes belépést ad több mint 40 látnivalóhoz."
+  },
+  {
+   "label": "AB Maritime (Arab Bridge Maritime): kezdőlap (arab nyelven)",
+   "supports": "Rendszeres napi utasjáratok az akabai kikötő és az egyiptomi Nuweiba kikötője között; az utasok indulás előtt három órával legyenek a kikötőben; az aznapi foglalásokra pótdíj; a jordániai kiutazási illeték nincs benne a jegyárban; Akaba–Nuweiba indulás 23:30, érkezés 02:30, naponta; két év felett USD 85 csak oda és USD 150 oda-vissza."
+  },
+  {
+   "label": "Német Szövetségi Külügyminisztérium: Jordánia, utazási és biztonsági tanácsok",
+   "supports": "Nyomatékosan nem javasolja az utazást a szíriai–jordániai határvidékre, az északkeletre és az iraki határvidékre; Jordánia többi részébe a nem feltétlenül szükséges utazást nem javasolja."
+  },
+  {
+   "label": "Aqaba Adventure Divers: parti merülés és sznorkelezés",
+   "supports": "South Beach-i központ 2004 óta; parti sznorkelezés felszereléssel JOD 10; vezetett parti merülés JOD 30–130, akabai szállodai felvétellel, a merülőhelyre szállítással és teljes búvárfelszereléssel."
+  },
+  {
+   "label": "Dive Aqaba: árak",
+   "supports": "PADI-búvárközpont 2002 óta; hajókirándulás sznorkelezéssel USD 20, ebéddel, üdítőkkel, maszkkal, pipával és uszonnyal; két vezetett hajós merülés USD 75 ebéddel; teljes búvárfelszerelés napi USD 35."
+  },
+  {
+   "label": "Wadi Rum Nomads: hogyan jut el Wadi Rumba",
+   "supports": "Taxi Akaba városából Wadi Rum faluba nagyjából 1 óra, autónként JOD 25."
+  },
+  {
+   "label": "AB Maritime: utastájékoztató",
+   "supports": "Akaba–Nuweiba komp naponta 23:30-kor, érkezés 02:30-kor; két év feletti utasoknak USD 85 csak oda, USD 150 oda-vissza; a kikötőben három órával indulás előtt; pótdíj az aznapi foglalásra; a jordániai kiutazási illeték nincs benne a jegyárban."
+  },
+  {
+   "label": "Brit kormány: egyiptomi utazási tanácsok, beutazási feltételek",
+   "supports": "A brit útlevéllel rendelkezőknek általában vízum kell Egyiptomba; előre, online igényelt e-vízum vagy a kijelölt repülőtereken érkezéskor kiadott vízum."
+  }
+ ],
+ "airport": {
+  "name": "Huszein Király nemzetközi repülőtér",
+  "onward": "Jordániai útvonalaink ehelyett Ammanban (AMM) kezdődnek és végződnek."
+ },
+ "photos": {
+  "aqaba-1": {
+   "alt": "Akaba városa és hatalmas zászlaja az öböl fölött, mögötte hegyekkel",
+   "caption": "Akaba és az arab felkelés zászlaja az öböl fölött"
+  },
+  "aqaba-2": {
+   "alt": "Az akabai vár kapuja és kerek tornyai",
+   "caption": "Az akabai vár a Corniche-on"
+  },
+  "aqaba-3": {
+   "alt": "A korai iszlám kori Ayla kőfalai és egy íve Akabában",
+   "caption": "Ayla Egyiptomi kapuja"
+  },
+  "aqaba-4": {
+   "alt": "Kristálytiszta türkiz víz egy akabai strand előtt, a háttérben hegyekkel",
+   "caption": "A Vörös-tenger Akaba partjainál"
+  },
+  "aqaba-5": {
+   "alt": "Nyilvános strand napernyőkkel Akaba South Beachén",
+   "caption": "A South Beach"
+  },
+  "aqaba-6": {
+   "alt": "Az Akabai Régészeti Múzeum Huszein bin Ali serif házában",
+   "caption": "Az Akabai Régészeti Múzeum"
+  }
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-28",
+  "translator": "Claude (Opus)"
+ }
+}
