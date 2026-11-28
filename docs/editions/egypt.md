@@ -26,3 +26,28 @@
   (403), smartraveller.gov.au (empty), enr.gov.eg (login/JS), egyptair.com timetable (JS), gem.eg (403),
   english.ahram.org.eg and egyptindependent.com (403), uber.com (406), viator.com.
 - Per-guide gaps are in each guide's `review.notes`.
+
+## English precheck (Claude, 2026-11-28)
+
+- Stage: **english-prechecked**. Branch `claude/project-thread-gcvzqk`, precheck commit on top of the writer head
+  6e45642 of `claude/project-thread-kmqid5`. Next: the independent review, then merge.
+- Guides checked: all 21. Ledger `docs/precheck/egypt/english-claims.json`: 1,486 live claims (ok 1,155, general 295,
+  unverifiable 36) plus 415 resolved (fixed 295, softened 71, removed 49). `claims.py check egypt`: 0 problems.
+  edition_lint 0/0.
+- Two rounds per guide (claims against official pages with quotes; reader-voice rewrite with one idea per sentence
+  and a second verdict pass), then a consistency sweep over all 21. Each guide's review.notes has a "Prechecked by
+  Claude (Opus) on 2026-11-28" line with its own open items.
+- Sweep decisions: FCDO wording "west of the Nile Valley and the Nile Delta" with its exceptions everywhere; visa on
+  arrival USD 30 cash at approved airports / USD 36 by card at Cairo; Sharm stamp only for under 15 days in the four
+  resorts; one CBE rate (EGP 54.91 per USD, 71.97 per GBP, owner egypt-trip-cost); GEM EGP 1,830 / 920 credited to
+  Egyptian Streets (27 Oct 2026; visit-gem.com bot wall); card-only ticketing only as the attributed June 2023
+  report; Giza plateau 08:00–16:00; Medinet Habu EGP 230; koshari EGP 40 (Egypt Telegraph); Abela sleeper trains for
+  foreigners from Giza 20:00–22:50; per-day ranges: first-trip and trip-cost use the 10-day cruise model
+  (EGP 9,200 / 9,700 / 13,000 pp a day), egypt-7-days its own train-and-hotels total (EGP 39,900 pp), each stated;
+  egypt-10-days equals trip-cost mid-range (EGP 96,800 pp); named hotels removed from luxor and abu-simbel.
+- Sample: seed 5813, 40 `ok` claims rechecked by a fresh worker: 39 agree, 1 miss (Sharm visa trigger; fixed).
+- Open for the reviewer / Yuki: luxor food box names the Nefertiti Hotel rooftop restaurant (food, not lodging);
+  tickets.gem.eg and visit-gem.com both say "only official website"; Cairo–Aswan flight time 1 h 20 (FlightMapper)
+  vs "about an hour" elsewhere; where-to-stay street addresses from KAYAK only; Karnak/Luxor hours rest on the 2024
+  MoTA ticket PDF; alexandria day-trip train timing is a plan (ENR timetable needs a login); photo issues from the
+  writer stage (trip-cost photo 3 watermark; luxor-3 and festivals photo-3 alt text).
