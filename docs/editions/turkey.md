@@ -167,3 +167,40 @@
 | cs | 31128512 | 1 / 0 | PASS | 3 |
 | hu | 31128513 | 0 / 0 | PASS | 5 |
 | ro | 31128514 | 0 / 0 | PASS | 4 |
+
+
+## Cross-country and theme guides (English drafted) (2026-11-28)
+
+- Branch `x32-turkey`. Three new English guides, `review.status: drafted`, registry `drafted`, no `factCheckedOn`,
+  not translated; Turkey stays hidden. The 21 reviewed guides were not edited (no links added to them).
+- `turkey-14-days` (itineraries): 13 nights = the reviewed ten-day route's first nine days word for word, then
+  Fethiye 2, Kaş 2, Antalya 1, home from Antalya (AYT). All coast legs and prices come from the fethiye, kas and
+  antalya guides. Budget TRY 256,000 for two (ledger in review.notes). Route map `routemaps/turkey-14-days.json`,
+  checked visually. Çanakkale and Troy offered as a swap, not routed.
+- `istanbul-stopover` (planning): entry rule for leaving the airport, Turkish Airlines' Touristanbul (6–24 h) and
+  Stopover hotel (20 h–7 days) from the airline's own pages, left luggage at IST (prices) and SAW (no price
+  published), plans for under 6 h, 8–12 h, one night, two nights, and the SAW differences.
+- `day-trips-from-istanbul` (planning): Princes' Islands (TRY 151.23, 1 h 45 from Kabataş), Bosphorus shore
+  (Rumeli Hisarı €6, Beylerbeyi TRY 800), Bursa (BUDO 1 h 50 from Kabataş; bus from TRY 729), Edirne (about
+  3 h 15 by coach); Troy, Gallipoli, Cappadocia and Ephesus explained as too far for a day.
+- Gate: `article_check` reports only "published without review.factCheckedOn" for each (a draft has none);
+  `edition_lint turkey` 0 errors (1 old warning in best-time-turkey); generate + validate pass (1981 pages, 0 indexable).
+  Photos: 5 + 4 + 5 approved, each converted file looked at.
+- Open items:
+  - No blind editor score: the writer session had no tool to start a scoring worker. Score all three blind first.
+  - Turkish Airlines, Istanbul Airport service pages, yotel.com, the UNESCO pages and the İBB tariff PDF were read
+    through a fetch tool that returns a summary with quotes; confirm every figure in a browser.
+  - Advisory: turkey-14-days names the US "reconsider travel" provinces (Mersin, Adana, Hatay) to explain why the
+    route ends at Antalya; the precheck had removed that sentence from turkey-10-days. Reviewer decides.
+  - turkey-14-days: Kaş→Antalya bus facts are the Antalya→Kaş direction's; coast hotel rates are KAYAK medians, not
+    May–October quotes; no Kaş or Antalya menu priced; 81 sources (most inherited from turkey-10-days).
+  - istanbul-stopover: no M11 or Havaist journey time or M11 hours (no operator page states one); the 8-hour
+    minimum is a rule of thumb; no rule stated about airside transit without a visa; no SAW luggage price.
+  - day-trips-from-istanbul: islands timetable and Edirne duration rest on third-party copies / a booking site;
+    no BUDO fare or timetable (script pages); Mudanya–Bursa time is an estimate; Grand Mosque and Ortaköy
+    descriptions have no official source; no Bosphorus bus line numbers.
+  - Related links from istanbul, turkey-10-days and canakkale-and-troy to the new guides are for the publish step.
+- Blocked or unreadable, never got around: evisa.gov.tr (403), sehirhatlari.istanbul (403), viator.com (403),
+  metro.istanbul (no answer), budo.burulas.com.tr price and timetable pages (script), istairport.com transfer guide
+  (robots unreadable), tuhim.ibb.gov.tr PDF by curl (connection reset; read by fetch), TCDD (script).
+- Scratch (not committed): `.work/x32/`, `.work/photos/`.
