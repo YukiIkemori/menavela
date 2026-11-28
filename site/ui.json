@@ -249,7 +249,7 @@
   "flightGateway": "Anreiseflughafen für diese Route: {airport} ({iata}).",
   "flightAlternative": "Alternativer Flughafen",
   "flightCheck": "Wählen Sie Abflughafen und Reisedaten auf der Buchungsseite selbst. Prüfen Sie vor dem Bezahlen Gepäck, Ankunftszeit und den letzten Transfer.",
-  "stay22Disclosure": "Affiliate-Links über Stay22. MenaVela erhält bei berechtigten Buchungen möglicherweise eine Provision.",
+  "stay22Disclosure": "Affiliate-Links über Stay22. MenaVela erhält bei qualifizierten Buchungen möglicherweise eine Provision.",
   "questions": "Praktische Fragen",
   "sourcesTitle": "Quellen und Checks vor der Reise",
   "sourcesIntro": "Quellen für die Fassung vom",
@@ -408,7 +408,7 @@
    "tour": "Touren",
    "transfer": "Transfers",
    "pass": "Pässe und Tickets",
-   "disclosure": "Affiliate-Links über Stay22 oder Viator. MenaVela erhält bei berechtigten Buchungen möglicherweise eine Provision."
+   "disclosure": "Affiliate-Links über Stay22 oder Viator. MenaVela erhält bei qualifizierten Buchungen möglicherweise eine Provision."
   },
   "tripRoute": "Route",
   "tripBudget": "Budget vor Ort, alles inklusive",
@@ -591,7 +591,7 @@
   "notFoundText": "Le lien est peut-être ancien, ou le guide a été déplacé. Faites une recherche sur le site ou choisissez un pays ci-dessous.",
   "notFoundSearch": "Rechercher dans les guides",
   "notFoundHome": "Retour à l’accueil de MenaVela",
-  "aiNotice": "Les guides de MenaVela sont recherchés, rédigés et vérifiés par l’IA (Claude et Codex). Ils sont publiés par tsam Inc.",
+  "aiNotice": "Les guides de MenaVela sont documentés, rédigés et vérifiés par l’IA (Claude et Codex). Ils sont publiés par tsam Inc.",
   "aiTranslated": "Cette page a été traduite de l’anglais par l’IA.",
   "englishVersion": "Original en anglais",
   "searchLoading": "Chargement de la recherche…",
@@ -718,7 +718,7 @@
    ],
    [
     "Esperienze e link di affiliazione",
-    "I link segnalati a Viator, GetYourGuide, Klook, 12Go e Stay22 possono far guadagnare ad MenaVela una commissione, senza costi aggiuntivi per voi. Scegliamo le esperienze per la loro pertinenza con l’articolo e la sua logistica, non come prova di aver testato personalmente il servizio. Disponibilità, requisiti e condizioni di cancellazione sono stabiliti dal fornitore. Non inventiamo recensioni né valutazioni."
+    "I link contrassegnati di Viator, GetYourGuide, Klook, 12Go e Stay22 possono far guadagnare a MenaVela una commissione, senza costi aggiuntivi per voi. Scegliamo le esperienze per la loro pertinenza con l’articolo e la sua logistica, non come prova di aver testato personalmente il servizio. Disponibilità, requisiti e condizioni di cancellazione sono stabiliti dal fornitore. Non inventiamo recensioni né valutazioni."
    ],
    [
     "Cucina regionale",
@@ -800,7 +800,7 @@
   "notFoundTitle": "Pagina non trovata",
   "notFoundText": "Il link potrebbe essere vecchio, oppure la guida è stata spostata. Cerca nel sito o scegli un paese qui sotto.",
   "notFoundSearch": "Cerca nelle guide",
-  "notFoundHome": "Torna alla home di MenaVela",
+  "notFoundHome": "Tornate alla home di MenaVela",
   "aiNotice": "Le guide di MenaVela sono ricercate, scritte e verificate dall’IA (Claude e Codex). Sono pubblicate da tsam Inc.",
   "aiTranslated": "Questa pagina è stata tradotta dall’inglese dall’IA.",
   "englishVersion": "Originale in inglese",
@@ -928,7 +928,7 @@
    ],
    [
     "Experiencias y enlaces de afiliado",
-    "Los enlaces señalados a Viator, GetYourGuide, Klook, 12Go y Stay22 pueden generar una comisión para MenaVela sin coste adicional para ti. Elegimos las experiencias por su relación con el artículo y su logística, no como prueba de que hayamos probado el servicio. El proveedor fija la disponibilidad, los requisitos y las condiciones de cancelación. No inventamos opiniones ni valoraciones."
+    "Los enlaces marcados de Viator, GetYourGuide, Klook, 12Go y Stay22 pueden generar una comisión para MenaVela sin coste adicional para ti. Elegimos las experiencias por su relación con el artículo y su logística, no como prueba de que hayamos probado el servicio. El proveedor fija la disponibilidad, los requisitos y las condiciones de cancelación. No inventamos opiniones ni valoraciones."
    ],
    [
     "Cocina regional",
@@ -1929,7 +1929,7 @@
   "flightGateway": "Tämän reitin saapumislentoasema: {airport} ({iata}).",
   "flightAlternative": "Vaihtoehtoinen lentoasema",
   "flightCheck": "Valitse lähtökenttä ja päivämäärät itse varaussivulla. Tarkista matkatavarat, saapumisaika ja viimeinen siirto ennen maksamista.",
-  "stay22Disclosure": "Kumppanilinkit Stay22:n kautta. MenaVela voi saada palkkion hyväksytyistä varauksista.",
+  "stay22Disclosure": "Kumppanilinkit Stay22:n kautta. MenaVela voi saada palkkion ehdot täyttävistä varauksista.",
   "questions": "Käytännön kysymyksiä",
   "sourcesTitle": "Lähteet ja tarkistukset ennen matkaa",
   "sourcesIntro": "Lähteet versioon, joka on päivätty",
@@ -2088,7 +2088,7 @@
    "tour": "Retket ja kierrokset",
    "transfer": "Kuljetukset",
    "pass": "Passit ja liput",
-   "disclosure": "Kumppanilinkkejä Stay22:n tai Viatorin kautta. MenaVela voi saada palkkion hyväksytyistä varauksista."
+   "disclosure": "Kumppanilinkkejä Stay22:n tai Viatorin kautta. MenaVela voi saada palkkion ehdot täyttävistä varauksista."
   },
   "tripRoute": "Reitti",
   "tripBudget": "Kulut perillä, kaikki mukana",
@@ -2188,7 +2188,7 @@
    ],
    [
     "Atrakcje i linki partnerskie",
-    "Oznaczone linki do Viator, GetYourGuide, Klook, 12Go i Stay22 mogą przynieść MenaVela prowizję bez dodatkowych kosztów dla Ciebie. Atrakcje wybieramy ze względu na ich związek z artykułem i logistyką, a nie dlatego, że sami przetestowaliśmy usługę. Dostępność, wymagania i warunki anulowania ustala dostawca. Nie wymyślamy opinii ani ocen."
+    "Oznaczone linki do Viator, GetYourGuide, Klook, 12Go i Stay22 mogą przynieść MenaVela prowizję bez dodatkowych kosztów dla Ciebie. Atrakcje wybieramy ze względu na ich związek z artykułem i jego logistyką, nie twierdząc przy tym, że sami przetestowaliśmy usługę. Dostępność, wymagania i warunki anulowania ustala dostawca. Nie wymyślamy opinii ani ocen."
    ],
    [
     "Kuchnia regionalna",
@@ -2399,7 +2399,7 @@
    ],
    [
     "Experiências e ligações de afiliado",
-    "As ligações assinaladas para a Viator, a GetYourGuide, a Klook, a 12Go e a Stay22 podem render uma comissão à MenaVela, sem custos adicionais para si. Escolhemos as experiências pela sua relevância para o artigo e a sua logística, e não como garantia de que testámos o serviço. O fornecedor define a disponibilidade, os requisitos e as condições de cancelamento. Não inventamos avaliações nem classificações."
+    "As ligações assinaladas para a Viator, a GetYourGuide, a Klook, a 12Go e a Stay22 podem render uma comissão à MenaVela, sem custos adicionais para si. Escolhemos as experiências pela sua relevância para o artigo e a sua logística, e não como afirmação de que testámos pessoalmente o serviço. O fornecedor define a disponibilidade, os requisitos e as condições de cancelamento. Não inventamos avaliações nem classificações."
    ],
    [
     "Cozinha regional",
