@@ -68,7 +68,7 @@
 - Commit budget: 114 new files, 10.8 MB (photos 96 files, 10.2 MB; everything else 18 files, 0.56 MB), above the
   30-file / 2 MB rule; the coordinator decides how to split it.
 
-## Theme guides: Ramadan and desert camps (english-drafted, 2026-11-28)
+## Theme guides: Ramadan and desert camps (english-reviewed, 2026-11-28)
 
 - Branch `x-region-themes` (from `claude/project-thread-vr4kum`). Two new guides, `review.status: drafted`,
   registry rows `planned`, `kind` planning, `region` "", no offers, no food or hotel boxes:
@@ -105,3 +105,53 @@
   translated in another thread).
 - **Yearly refresh**: the Ramadan guide's dated section (2027, with 2028 start) joins the month guides' list.
 - Same publishing rule as the month guides: they stay unbuilt until all six countries are public.
+
+### Independent verification and review (2026-11-28)
+
+- Verifier: a session that did not write the two guides (skills `menavela-precheck-english`, the review steps of
+  `menavela-review-english`). Branch `x-region-themes`, merged with `origin/main` first (no conflicts).
+- Result: both guides pass and are `review.status: "reviewed"` with `factCheckedOn` and `photosApprovedOn`
+  2026-11-28, like the month guides; registry rows stay `planned` (not built while the countries are hidden).
+- Editor read (`briefs/editor.md`), done by the verifier before reading the writer's notes (no separate scoring
+  agent was available, so it is not a third reader): Ramadan 7.5/10, desert camps 7/10. The findings were the
+  contract list; all booking-critical and advisory items are fixed, and the open ones are listed below.
+- Claims ledger `docs/precheck/middle-east/english-claims.json` (new; covers only these two guides): 108 claims,
+  ok 89, general 19 (Ramadan 57: ok 47, general 10; desert camps 51: ok 42, general 9), unverifiable 0. Every
+  source page was re-read on 2026-11-28 (text in `.work/precheck/middle-east/pages/`, not committed);
+  `claims.py verify` found 87 of 89 quotes; the two others are in the France Jordan PDF, checked with pdftotext.
+  The text was fixed before the verdicts were set, so the ledger has no `fixed` entries; the fixes are listed here
+  and in each guide's `review.notes`.
+- Fixes, Ramadan: the answer and the "everywhere" section no longer tell readers not to eat in public in all six
+  countries (Turkey: be discreet); "may cause offence" for the UAE and Morocco attributed to the UK's advice, so
+  only Germany (Oman: "untersagt" for non-Muslims too) and the Jordan Tourism Board ("prohibited") state a rule;
+  the research sentence on bar hours removed; Jordan and Egypt cells of the dates table made exact; an unsourced
+  "fill from the weekend before" softened; the weather lines now quote WMO February highs (three new sources);
+  "on or around 8 February" in the description; Kadir Gecesi "the night of 5 March". Dates agree with the country
+  guides (on or around 8 February 2027; Eid al-Fitr about 9 March; Turkey 8 February to 8 March, bayram 9-11 March).
+- Fixes, desert camps: Egypt's White Desert and Siwa reduced to an advisory-only note (UK, Canada, France,
+  Germany quoted exactly; no booking or route advice). Erg Chigaga reduced to one sentence ("left out"), its
+  table row, section and photo removed: Canada advises against all travel within 20 km of the Algerian border, and
+  the erg reaches into that band (Natural Earth 1:10m: the writer's photo point about 12 km from the line, the
+  main dunes 22-25 km). Canada's 20 km line added to the Erg Chebbi section; France's Aqaba reason added as in
+  `jordan/wadi-rum`; TourRadar "from USD 274".
+- Photos: 9 checked on Commons (licence, author, SHA-1, templates, location), none reused in any `photos.json`;
+  `desert-camps-middle-east-4` (Erg Chigaga) removed with its files, so the desert guide has 4 photos.
+- Checks: `article_check.py` OK for both; `edition_lint.py middle-east` 0 errors (the 4 warnings are the
+  February and June month guides' photo reuse, see below); `claims.py check` passes for the two guides.
+
+### Open points after the review
+
+- **Merzouga and Canada's 20 km line (for Yuki, affects the Morocco edition).** Measured on Natural Earth 1:10m,
+  Merzouga is about 17 km and the high dunes of Erg Chebbi about 12-15 km from the Algerian border, inside the band
+  where Canada advises against all travel. The Morocco edition log says no route enters these areas, and
+  `morocco/merzouga-and-the-sahara` and the itineraries send readers there. Natural Earth is not an official
+  source and Canada gives no map in its text; the desert guide now states Canada's line next to Erg Chebbi and
+  asks readers to check their camp against their government's map. Decide whether the Morocco guides need the
+  same sentence or a stronger change.
+- KAYAK (Wahiba camps) and TourRadar (Fes-Marrakech tour) are aggregators; kept as dated snapshots, as the Oman
+  and Morocco editions do.
+- No Al Marmoom (visitdubai.com blocks the page reader); no Morocco Eid day count (no source).
+- Month guides, found by the lint: `where-to-go-in-the-middle-east-february-4` reuses the Commons file of
+  `uae/uae-and-oman-10-days-4`, and `where-to-go-in-the-middle-east-june-3` that of `turkey/turkey-14-days-1`.
+- Hub copy in `content/middle-east/country.json` still says "by month" only; not changed here (translation thread).
+
