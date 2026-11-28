@@ -5,7 +5,7 @@
  "name": "Coste de un viaje a Omán",
  "province": "Omán",
  "title": "¿Cuánto cuestan 7 días en Omán? Tres presupuestos para dos",
- "description": "Una semana por Omán en coche de alquiler: unos OMR 215 por persona en económico, OMR 275 en gama media u OMR 480 en confort, compartiendo, más OMR 12 de combustible.",
+ "description": "Una semana en coche de alquiler por Omán: unos OMR 215 por persona en económico, OMR 275 en gama media u OMR 480 en confort, y unos OMR 12 cada uno de gasolina.",
  "searchIntent": "Cuánto cuesta un viaje de 7 días a Omán: presupuesto total para Muscat, Nizwa, Wahiba Sands y Sur en nivel económico, gama media y confort, con alojamiento, comida, coche de alquiler, combustible, entradas y el vuelo desde Londres.",
  "intro": "La mayoría de los primeros viajes a Omán son una ruta circular de una semana en coche de alquiler desde Muscat: dos noches en la capital, dos en Nizwa, al pie de las montañas, una noche en un campamento en el desierto de Wahiba Sands y una noche en Sur para ver las tortugas de Ras al Jinz. El alojamiento y el coche son los grandes gastos, y el campamento en el desierto es la noche más cara del viaje en todos los niveles. Esta guía calcula esa ruta en tres niveles, con todas las habitaciones, las comidas, el coche y las entradas incluidos, y después añade el vuelo desde Londres.",
  "answer": "Siete días y seis noches en Omán cuestan unos **OMR 215 por persona en nivel económico**, **OMR 275 en gama media** u **OMR 480 en confort**, para dos personas que comparten habitación. Eso cubre todas las habitaciones, tres comidas al día, un SUV de alquiler desde el aeropuerto de Muscat, las visitas y un margen del 10 %; el combustible para la ruta añade unos OMR 12 por persona, a OMR 0,229 el litro de gasolina M91. La Gran Mezquita del Sultán Qaboos cobra una entrada de OMR 8, y la observación de tortugas de Ras al Jinz cuesta OMR 12 por adulto turista (a partir de 12 años). Un vuelo de ida y vuelta desde Londres a unos GBP 550 añade unos OMR 280 por persona, así que la semana de gama media sale por unos OMR 567 por persona con combustible y vuelo. Reserva primero el campamento en el desierto con su traslado desde la carretera principal, la observación de tortugas de Ras al Jinz (con la oficina de reservas de la reserva, por teléfono o por correo electrónico) y el coche.",
@@ -80,7 +80,7 @@
   {
    "title": "Un día en cada nivel",
    "paragraphs": [
-    "El día 2 en Muscat es el día de las visitas: la Gran Mezquita por la mañana y después el Museo Nacional y Bait Al Zubair en el casco antiguo de Muscat, OMR 16 por persona en entradas. Los costes son por persona. Cada uno incluye la mitad de la habitación y la mitad del alquiler del coche del día, lo que supone unos OMR 7 u 8 por persona."
+    "El día 2 en Muscat es el día de las visitas: la Gran Mezquita por la mañana y después el Museo Nacional y Bait Al Zubair en Old Muscat, OMR 16 por persona en entradas. Los costes son por persona. Cada uno incluye la mitad de la habitación y la mitad del alquiler del coche del día, lo que supone unos OMR 7 u 8 por persona."
    ],
    "bullets": [
     "**Económico, unos OMR 42.** La mitad de la habitación del Mutrah Hotel (unos OMR 7), la comida (OMR 8), las entradas (OMR 16) y la parte del coche suman unos OMR 38; con el margen del 10 %, unos OMR 42.",
@@ -144,27 +144,27 @@
  "offers": [],
  "sources": [
   {
-   "label": "Experience Oman (Ministry of Heritage and Tourism): Sultan Qaboos Grand Mosque",
+   "label": "Experience Oman (Ministerio de Patrimonio y Turismo): Gran Mezquita del Sultán Qaboos",
    "supports": "Entrada de 8 riales omaníes; los visitantes no musulmanes son bienvenidos de sábado a jueves de 08:00 a 11:00."
   },
   {
-   "label": "The National Museum: ticket fees",
+   "label": "Museo Nacional: precios de las entradas",
    "supports": "Turistas OMR 5; pago con Visa o Mastercard."
   },
   {
-   "label": "Experience Oman: Bait Al Zubair Museum",
+   "label": "Experience Oman: Museo Bait Al Zubair",
    "supports": "OMR 3 para visitantes extranjeros; abierto de sábado a jueves de 09:30 a 18:00."
   },
   {
-   "label": "Oman Observer: Now pay and enjoy Omani heritage at Nizwa Fort (10 December 2017)",
+   "label": "Oman Observer: Now pay and enjoy Omani heritage at Nizwa Fort (10 de diciembre de 2017)",
    "supports": "Tarifas anunciadas por el operador del fuerte, Bawader International: RO 5 para adultos no omaníes, RO 3 para niños."
   },
   {
-   "label": "Ras Al Jinz Turtle Reserve: Turtle Viewing",
+   "label": "Reserva de Tortugas de Ras Al Jinz: observación de tortugas",
    "supports": "Adulto turista (a partir de 12 años) OMR 12, niño turista de 6 a 12 años OMR 6; observación nocturna desde las 21:00, observación al amanecer desde las 05:00, los horarios pueden cambiar según la temporada; las tarifas de las habitaciones de los huéspedes alojados incluyen la observación del amanecer y de la noche; reservas individuales a través del departamento de reservas por correo electrónico o por teléfono."
   },
   {
-   "label": "Discover Cars: car hire at Muscat Airport",
+   "label": "Discover Cars: alquiler de coches en el aeropuerto de Muscat",
    "supports": "Tarifas diarias anunciadas para el aeropuerto de Muscat el 28 de noviembre de 2026: SUV desde $37 al día; MG ZS (SUV estándar) USD 38,59, Peugeot 3008 (SUV intermedio) USD 41,65, Nissan X-Trail (SUV estándar) USD 42,50; tarifa diaria media de todos los coches USD 42 en enero, USD 50 en diciembre (USD 49,91) y USD 37 en el conjunto del año; diciembre es el mes más caro."
   },
   {
@@ -212,7 +212,7 @@
    "supports": "Ofertas desde USD 61 la noche (anunciado como Best Western Sur), por noche con tasas."
   },
   {
-   "label": "GOV.UK (FCDO): Oman travel advice, safety and security",
+   "label": "GOV.UK (FCDO): recomendaciones de viaje para Omán, seguridad",
    "supports": "Tensiones regionales; los aeropuertos y el espacio aéreo podrían cerrarse con poca antelación; los viajes por carretera al desierto y a la montaña pueden ser peligrosos sin un todoterreno 4x4 bien equipado."
   },
   {
@@ -220,15 +220,15 @@
    "supports": "Se desaconsejan los viajes a la región de Salalah, Duqm, Musandam y la frontera con Yemen salvo por motivo imperativo."
   },
   {
-   "label": "Government of Canada: Oman travel advice",
+   "label": "Gobierno de Canadá: recomendaciones de viaje para Omán",
    "supports": "Evitar los viajes no esenciales a Omán debido a la situación de seguridad inestable en la región."
   },
   {
-   "label": "Khaleej Times: Oman temporarily caps fuel top-up near border crossings to 30 litres (29 October 2026)",
+   "label": "Khaleej Times: Oman temporarily caps fuel top-up near border crossings to 30 litres (29 de octubre de 2026)",
    "supports": "Gasolina M91 a OMR 0,229 el litro, M95 a OMR 0,239, diésel a OMR 0,258."
   },
   {
-   "label": "Experience Oman (Ministry of Heritage and Tourism): Oman at a glance",
+   "label": "Experience Oman (Ministerio de Patrimonio y Turismo): Omán de un vistazo",
    "supports": "El rial omaní (OMR) equivale aproximadamente a 2,6 USD."
   },
   {
@@ -236,23 +236,23 @@
    "supports": "Ofertas desde USD 84 la noche, por noche con tasas, 2 huéspedes, 1 habitación."
   },
   {
-   "label": "Auswärtiges Amt: Oman, Reise- und Sicherheitshinweise",
+   "label": "Auswärtiges Amt (Ministerio Federal de Asuntos Exteriores de Alemania): Omán, recomendaciones de viaje y seguridad",
    "supports": "Se desaconsejan los viajes al enclave de Musandam y a la zona fronteriza inmediata con Yemen."
   },
   {
-   "label": "KAYAK: flights from London to Muscat",
+   "label": "KAYAK: vuelos de Londres a Muscat",
    "supports": "Los vuelos de ida y vuelta Londres–Muscat oscilaron entre GBP 458 y GBP 667, con una media de GBP 547, en los últimos 12 meses; enero fue el mes más barato, con GBP 478 ida y vuelta (consultado el 28 de noviembre de 2026)."
   },
   {
-   "label": "UK FCDO: Oman travel advice",
+   "label": "FCDO del Reino Unido: recomendaciones de viaje para Omán",
    "supports": "Tensiones regionales: hay que estar preparado para posibles cancelaciones de vuelos, cierres del espacio aéreo y alteraciones en los viajes; los aeropuertos y el espacio aéreo podrían cerrarse con poca antelación."
   },
   {
-   "label": "Grand Hyatt Muscat: Mokha Cafe menu",
+   "label": "Grand Hyatt Muscat: carta del Mokha Cafe",
    "supports": "Harees de pollo omaní tradicional OMR 8,00; jarrete de cordero estofado shuwa omaní OMR 15; pudin omaní de dátiles y azafrán OMR 5,60."
   },
   {
-   "label": "European Central Bank: euro foreign exchange reference rates",
+   "label": "Banco Central Europeo: tipos de cambio de referencia del euro",
    "supports": "Tipos de referencia del 27 de noviembre de 2026: EUR 1 = USD 1,0957 y GBP 0,83504 (GBP 1 = unos USD 1,31)."
   },
   {
@@ -260,23 +260,23 @@
    "supports": "Los vehículos eléctricos ya pueden subir a Jabal Akhdhar sin ser 4x4; antes, el acceso por el control de Birkat Al Mouz estaba restringido a los vehículos 4x4."
   },
   {
-   "label": "Oman Observer: Fuel prices in Oman set to continue at October 2021 rates (1 January 2024)",
+   "label": "Oman Observer: Fuel prices in Oman set to continue at October 2021 rates (1 de enero de 2024)",
    "supports": "El Ministerio de Finanzas mantiene los precios del combustible en los valores aplicados desde octubre de 2021: M91 229 baisas, M95 239 baisas el litro."
   },
   {
-   "label": "Ras Al Jinz Turtle Reserve: Accommodation",
+   "label": "Reserva de Tortugas de Ras Al Jinz: alojamiento",
    "supports": "Las tarifas lo incluyen todo: desayuno bufé, observación de tortugas (de noche y al amanecer), entrada al centro de visitantes, e impuestos y cargo por servicio."
   },
   {
-   "label": "Experience Oman (Ministry of Heritage and Tourism): Wonders of cities, beaches, deserts and mountains (self-drive plan)",
+   "label": "Experience Oman (Ministerio de Patrimonio y Turismo): maravillas de ciudades, playas, desiertos y montañas (plan para viajar en coche propio)",
    "supports": "Trayectos en coche: de Muscat a Ras Al-Jinz 248 km, 3 h 11 min; de Ras Al-Jinz a Wahiba Sands 194 km, 4 h 41 min; de Wahiba Sands a Nizwa 231 km, 4 h 44 min; de Nizwa a Jabal Shams 85 km, 1 h 54 min."
   },
   {
-   "label": "Experience Oman (Ministry of Heritage and Tourism): Al Hajar route adventure trail (self-drive plan)",
+   "label": "Experience Oman (Ministerio de Patrimonio y Turismo): ruta de aventura por Al Hajar (plan para viajar en coche propio)",
    "supports": "Trayectos en coche: de Al Hamra a Jabal Shams 40 km; de Jabal Shams a Al Hamra 40 km, 1 h 13 min; de Al Hamra a Bahla 22 km, 27 min; de Bahla a Nizwa 49 km, 40 min; de Nizwa a Muscat 160 km, 1 h 39 min; Jebel Shams a unos 240 km de Muscat."
   },
   {
-   "label": "Oman Observer: Wadi Shab tourist area, what visitors can expect now (25 October 2023)",
+   "label": "Oman Observer: Wadi Shab tourist area, what visitors can expect now (25 de octubre de 2023)",
    "supports": "Según el nivel del agua, los visitantes cruzan en barca al otro lado del aparcamiento por una tarifa simbólica que incluye el trayecto de vuelta."
   }
  ],

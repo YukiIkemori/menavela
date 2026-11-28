@@ -5,7 +5,7 @@
  "name": "Dinero y pagos en Omán",
  "province": "Omán",
  "title": "¿Efectivo o tarjeta en Omán? Riales, baisas, cajeros e IVA",
- "description": "Pagar en Omán: cuánto vale un rial, dónde funcionan tarjetas y cajeros, cambiar en el aeropuerto, IVA y combustible, multas antes de salir y billetes antiguos.",
+ "description": "Pagar en Omán: cuánto vale un rial, tarjetas y cajeros, cambiar en el aeropuerto, IVA y combustible, multas que pagar antes de salir y billetes viejos que dejar en casa.",
  "searchIntent": "se puede pagar con tarjeta en Omán, rial omaní a dólar estadounidense, OMR baisa, cajeros aeropuerto de Muscat, cambio de divisas aeropuerto de Muscat, efectivo o tarjeta en Omán, tarjeta de débito Omán, IVA Omán 5% hoteles, devolución del IVA a turistas Omán, precio de la gasolina en Omán, billetes omaníes antiguos retirados, propinas en Omán, multas de tráfico sin pagar al salir de Omán, cuánto efectivo llevar a Omán",
  "intro": "Omán es un país fácil para pagar sobre la marcha: las tarjetas de crédito se aceptan en muchos sitios, y los cajeros automáticos del aeropuerto y de las ciudades dan riales. Hay algunas cosas que pillan desprevenidos a los visitantes. Los precios se escriben con tres decimales, los billetes antiguos ya no son de curso legal, las tarjetas de débito alemanas girocard no se aceptan y las multas de tráfico sin pagar pueden impedirte salir del país. Esta guía trata la moneda, las tarjetas y los cajeros, dónde cambiar dinero, lo que cuestan algunas cosas cotidianas, el IVA y lo que debes dejar saldado antes de volver a casa.",
  "answer": "Lleva una tarjeta de crédito Visa o Mastercard y una segunda tarjeta de reserva. Saca riales en un cajero de la sala de llegadas del Aeropuerto Internacional de Muscat: Bank Muscat, Bank Dhofar, NBO y Bank Suhar tienen cajeros allí, y los mostradores de cambio abren las 24 horas. El rial omaní (OMR) se divide en 1.000 baisas y vale unos USD 2,60, así que OMR 0,229 significa 229 baisas. Dos precios para orientarte: la gasolina M91 cuesta OMR 0,229 el litro, el precio que el gobierno mantiene desde octubre de 2021, y el Museo Nacional de Muscat cobra a los visitantes extranjeros OMR 5, que se pueden pagar con Visa o Mastercard. Lleva algo de efectivo para las tiendas de los pueblos, los zocos y las cafeterías pequeñas. El IVA es del 5 % y se aplica a las estancias en hoteles. Paga cualquier multa de tráfico del coche de alquiler antes de salir del país.",
@@ -103,95 +103,95 @@
  "offers": [],
  "sources": [
   {
-   "label": "Oman's Foreign Ministry: key facts",
+   "label": "Ministerio de Asuntos Exteriores de Omán: datos clave",
    "supports": "El rial omaní es la moneda de Omán, con 1.000 baisas por rial"
   },
   {
-   "label": "Oman's Foreign Ministry: Central Bank of Oman to withdraw some banknotes from circulation (9 June 2024)",
+   "label": "Ministerio de Asuntos Exteriores de Omán: el Banco Central de Omán retirará de la circulación algunos billetes (9 de junio de 2024)",
    "supports": "Retirada como moneda de curso legal de los billetes emitidos antes de 2020: los billetes de 1995 de 1 rial, medio rial, 200 y 100 baisas, los billetes de 2000 de 50, 20, 10 y 5 riales, los billetes conmemorativos de 2005, 2010 y 2015, los billetes de 2011 y 2012 de 50, 10 y 5 riales y el billete de 50 riales de 2019; cambio en bancos autorizados como muy tarde el 31 de diciembre de 2024"
   },
   {
-   "label": "Experience Oman (Ministry of Heritage and Tourism): Oman at a glance",
+   "label": "Experience Oman (Ministerio de Patrimonio y Turismo): Omán de un vistazo",
    "supports": "El rial omaní como moneda oficial, equivalente aproximadamente a 2,6 USD; usar la moneda local evita tipos de cambio desfavorables; servicios de cambio en bancos, hoteles y casas de cambio"
   },
   {
-   "label": "Experience Oman (Ministry of Heritage and Tourism): National Museum",
+   "label": "Experience Oman (Ministerio de Patrimonio y Turismo): Museo Nacional",
    "supports": "Entrada OMR 1 para ciudadanos omaníes y del CCG, OMR 2 para residentes y OMR 5 para extranjeros; pago con Visa y Mastercard"
   },
   {
-   "label": "Muscat International Airport: currency exchange",
+   "label": "Aeropuerto Internacional de Muscat: cambio de divisas",
    "supports": "Tiendas y quioscos de cambio de divisas en todas las terminales, abiertos 24/7; cajeros automáticos; puntos de Travelex en las salas de salidas y de llegadas; Global Money Exchange en la zona Arrivals Meet & Greet"
   },
   {
-   "label": "Muscat International Airport: banking services",
+   "label": "Aeropuerto Internacional de Muscat: servicios bancarios",
    "supports": "Sucursales de Bank Muscat y Bank Dhofar en la sala de llegadas; cajeros de Bank Muscat, Bank Dhofar, NBO y Bank Suhar en la zona pública de llegadas (las sucursales y cajeros de Bank of Beirut están en el lado de salidas); los 645 cajeros y máquinas de depósito de efectivo de Bank Muscat en todo el país"
   },
   {
-   "label": "Muscat International Airport: to and from the airport",
+   "label": "Aeropuerto Internacional de Muscat: cómo llegar al aeropuerto y salir de él",
    "supports": "Tarifas de aparcamiento: OMR 0,600 de 0 a 30 minutos, OMR 1,100 de 30 minutos a 1 hora, OMR 2,100 de 1 a 2 horas"
   },
   {
-   "label": "Oman Tax Authority: VAT FAQs",
+   "label": "Autoridad Tributaria de Omán: preguntas frecuentes sobre el IVA",
    "supports": "Tipo general del IVA del 5 % sobre la mayoría de los bienes y servicios; determinados alimentos y servicios sanitarios con tipo cero; estancias en hoteles, alquileres vacacionales y arrendamientos de corta duración sujetos a IVA; a los visitantes y turistas se les cobra el IVA, pero pueden obtener una devolución bajo las condiciones de la normativa"
   },
   {
-   "label": "Oman Observer: Tax Authority unveils VAT refund plan for tourists (5 February 2026)",
+   "label": "Oman Observer: Tax Authority unveils VAT refund plan for tourists (5 de febrero de 2026)",
    "supports": "El presidente de la Autoridad Tributaria dijo que el servicio de devolución del IVA para turistas se pondría en marcha tras un acuerdo con las empresas que lo presten sobre costes y porcentajes"
   },
   {
-   "label": "Zawya: Oman tourist VAT refunds to be rolled out soon (February 2026)",
+   "label": "Zawya: Oman tourist VAT refunds to be rolled out soon (febrero de 2026)",
    "supports": "El presidente de la Autoridad Tributaria dijo que el programa de devolución del IVA para turistas se pondrá en marcha una vez cerrados los acuerdos contractuales con las empresas operadoras, y no precisó una fecha de lanzamiento"
   },
   {
-   "label": "Khaleej Times: Oman temporarily caps fuel top-up near border crossings to 30 litres (29 October 2026)",
+   "label": "Khaleej Times: Omán limita temporalmente a 30 litros los repostajes cerca de los pasos fronterizos (29 de octubre de 2026)",
    "supports": "Un límite de 30 litros en las gasolineras situadas a menos de 50 km de los pasos fronterizos; precios de OMR 0,229 el litro para la M91, OMR 0,239 para la M95, OMR 0,399 para la Ultimax 98 y OMR 0,258 para el diésel"
   },
   {
-   "label": "German Federal Foreign Office: Oman travel and safety advice (German)",
+   "label": "Ministerio Federal de Asuntos Exteriores de Alemania: recomendaciones de viaje y seguridad para Omán (en alemán)",
    "supports": "La moneda es el rial omaní; en muchos lugares se puede sacar dinero en cajeros y pagar con tarjeta de crédito (no con tarjetas de débito girocard), normalmente con PIN; atracos y robos en lugares frecuentados por turistas; las clínicas privadas esperan un depósito o una garantía considerables antes del tratamiento"
   },
   {
-   "label": "Government of Canada: Oman travel advice",
+   "label": "Gobierno de Canadá: recomendaciones de viaje para Omán",
    "supports": "Las tarjetas de crédito se aceptan en muchos sitios; la semana laboral va de domingo a jueves"
   },
   {
-   "label": "France Diplomatie: Oman entry and stay (French)",
+   "label": "France Diplomatie: entrada y estancia en Omán (en francés)",
    "supports": "Tasa del visado electrónico de 20 riales para estancias de hasta 30 días; multa por exceder la estancia de 10 riales al día."
   },
   {
-   "label": "UK FCDO: Oman safety and security",
+   "label": "FCDO del Reino Unido: seguridad en Omán",
    "supports": "Los extranjeros deben pagar todas las deudas y multas de tráfico antes de salir, que se consultan a través de la aplicación de la ROP o del pago en línea de infracciones de tráfico; no pagar las facturas de hotel o el alquiler del coche es un delito económico castigado con multas, cárcel o la prohibición de salir del país"
   },
   {
-   "label": "UK FCDO: Oman entry requirements",
+   "label": "FCDO del Reino Unido: requisitos de entrada en Omán",
    "supports": "Los visitantes británicos pueden quedarse hasta 14 días sin visado; una estancia más larga requiere visado."
   },
   {
-   "label": "UK FCDO: Oman health",
+   "label": "FCDO del Reino Unido: salud en Omán",
    "supports": "A los visitantes sin seguro o sin medios para pagar los gastos médicos se les puede impedir salir del país hasta que paguen la deuda"
   },
   {
-   "label": "Royal Oman Police, Directorate General of Customs: traveller services",
+   "label": "Policía Real de Omán, Dirección General de Aduanas: servicios para viajeros",
    "supports": "Declaración de divisas, metales preciosos o piedras preciosas por encima de 6.000 riales a la llegada y a la salida"
   },
   {
-   "label": "Oman Observer: Fuel prices in Oman set to continue at October 2021 rates (1 January 2024)",
+   "label": "Oman Observer: los precios del combustible en Omán seguirán en los niveles de octubre de 2021 (1 de enero de 2024)",
    "supports": "El gobierno mantiene los precios del combustible en los valores aplicados desde octubre de 2021: M91 229 baisas, M95 239 baisas y diésel 258 baisas el litro."
   },
   {
-   "label": "Grand Hyatt Muscat: Mokha Cafe menu",
+   "label": "Grand Hyatt Muscat: carta del Mokha Cafe",
    "supports": "Harees de pollo omaní tradicional OMR 8,00; jarrete de cordero estofado shuwa omaní OMR 15."
   },
   {
-   "label": "Experience Oman (Ministry of Heritage and Tourism): Sultan Qaboos Grand Mosque",
+   "label": "Experience Oman (Ministerio de Patrimonio y Turismo): Gran Mezquita del Sultán Qaboos",
    "supports": "Se paga una entrada de 8 riales omaníes."
   },
   {
-   "label": "Ras Al Jinz Turtle Reserve: Accommodation",
+   "label": "Reserva de Tortugas de Ras Al Jinz: alojamiento",
    "supports": "Las tarifas lo incluyen todo: desayuno bufé, observación de tortugas, entrada al centro de visitantes, e impuestos y cargo por servicio."
   },
   {
-   "label": "Oman Observer: Taxi fares from Muscat Airport slashed (4 October 2023)",
+   "label": "Oman Observer: rebajadas las tarifas de taxi desde el aeropuerto de Muscat (4 de octubre de 2023)",
    "supports": "Ministerio de Transporte, Comunicaciones y Tecnologías de la Información: taxis del aeropuerto a través de las aplicaciones con licencia OTaxi y Oman Taxi desde RO 1,5 más 250 baisas por kilómetro; del aeropuerto a Ruwi unos RO 9,2-9,5; precios fijos establecidos antes del trayecto."
   },
   {
@@ -209,8 +209,8 @@
    "caption": "Una gasolinera en el norte de Omán: la mayoría de los visitantes conducen, y el combustible se paga en riales"
   },
   "money-oman-2": {
-   "alt": "Gorros omaníes kumma bordados apilados en una tienda del zoco de Muttrah",
-   "caption": "Gorros kumma bordados a la venta en el zoco de Muttrah, Muscat; guarda efectivo para las compras pequeñas en el zoco"
+   "alt": "Gorros omaníes kumma bordados apilados en una tienda del zoco de Mutrah",
+   "caption": "Gorros kumma bordados a la venta en el zoco de Mutrah, Muscat; guarda efectivo para las compras pequeñas en el zoco"
   },
   "money-oman-3": {
    "alt": "Atunes dispuestos sobre hielo en un puesto de pescado del zoco de Sinaw",
