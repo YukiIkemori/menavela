@@ -1,0 +1,48 @@
+{
+ "title": "Guías de viaje de Turquía: Estambul, Capadocia, Éfeso y la Costa Turquesa | MenaVela",
+ "description": "Guías de Turquía sobre Estambul, Capadocia, Éfeso, Pamukkale, Antalya, Fethiye, Kaş y Troya, con entrada y e-Visa, vuelos, autobuses y trenes, costes, épocas, comida e itinerarios de siete y diez días.",
+ "heading": "Turquía",
+ "intro": "Turquía es tan grande que la mayoría de los primeros viajes combinan unos pocos trayectos largos: Estambul a orillas del Bósforo, los valles de cuevas de Capadocia en el centro, la ciudad romana de Éfeso y las terrazas blancas de Pamukkale en el oeste egeo, y las playas y ruinas licias de la Costa Turquesa de Fethiye a Antalya. Estas guías tratan la entrada y el visado electrónico (e-Visa), cómo conectan los lugares los vuelos nacionales, los autobuses de larga distancia y los trenes rápidos, cuánto cuesta un viaje con todo incluido, los mejores meses, el Ramadán y los festivos, qué comer, la seguridad y los itinerarios de siete y diez días.",
+ "regions": [
+  {
+   "slug": "istanbul-and-marmara",
+   "name": "Estambul y el Mármara",
+   "intro": "Estambul, a ambas orillas del Bósforo, y Çanakkale, con Troya y los campos de batalla de Galípoli, en los Dardanelos."
+  },
+  {
+   "slug": "aegean",
+   "name": "El Egeo",
+   "intro": "La ciudad romana de Éfeso desde Selçuk, y las terrazas de travertino y las ruinas de Pamukkale y Hierápolis en el interior."
+  },
+  {
+   "slug": "turquoise-coast",
+   "name": "La Costa Turquesa",
+   "intro": "El casco antiguo de Antalya, la laguna y las excursiones en barco de Fethiye y Ölüdeniz, y el pequeño puerto de Kaş."
+  },
+  {
+   "slug": "central-anatolia",
+   "name": "Anatolia Central",
+   "intro": "Los valles, los hoteles cueva, las iglesias rupestres y las ciudades subterráneas de Capadocia."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinos",
+   "title": "Adónde ir en Turquía",
+   "description": "Elige tus lugares, las noches que necesita cada uno y los vuelos, autobuses y trenes que los conectan."
+  },
+  {
+   "slug": "planning",
+   "name": "Planifica tu viaje",
+   "title": "Toma primero las decisiones importantes",
+   "description": "Entrada y e-Visa, épocas, transporte, costes, Ramadán y festivos, comida y seguridad."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerarios",
+   "title": "Rutas con tiempo para quedarse",
+   "description": "Planes de siete y diez días con sus noches y sus días de traslado."
+  }
+ ]
+}

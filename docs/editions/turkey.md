@@ -88,3 +88,48 @@
   Gaziantep, Hatay) and within 10 km of the Syrian and Iraqi borders; no routes via Adana or Mersin airports.
 - For Yuki: Viator offers were confirmed by search snippets only; hotel and car rates are dated KAYAK snapshots.
 - Scratch (not committed): `.work/review/turkey/`.
+
+## Translation precheck (Claude, 2026-11-28)
+
+- Stage: **translation-prechecked**. 14 languages (de fr it es sv nl da no fi pl pt cs hu ro), 21 overlays each,
+  translated from the English review merged as ef76a32 (PR #10). Statuses stay `translated`; Turkey stays hidden.
+- Translation: two translators per language by stable ID (`translation_batch.py`), no translation service; numbers
+  converted with `translation_numbers.py` (negative decimals in best-time-turkey fixed by hand);
+  `translation_check.py turkey <lang>`: 0 errors in every language. Build and validate: 525 pages, 0 indexable.
+- Full fidelity review: four fresh workers per language (G1-G4 below) read every string against the English.
+  Patterns each worker found went into a shared list that later workers checked; the seven languages reviewed
+  before that list was long (sv no da nl pl es de) got a separate pattern sweep. fr and it had a second full review
+  (fr's first review was weak; it failed its first sample).
+- Groups: G1 where-to-stay, cappadocia, first-trip, antalya, money, solo-female; G2 health-and-safety, ephesus,
+  transport, festivals, pamukkale; G3 istanbul, 7-days, canakkale, trip-cost, entry; G4 10-days, fethiye, kas,
+  best-time, turkey-food, country.json.
+- Sample: 150 of 832 long strings per language, pass = at most 5 real errors and at most 1 booking-critical.
+
+| Lang | Full review fixes G1 / G2 / G3 / G4 (real/booking) | Sweep | Sample (seed: errors/booking) | Result |
+| --- | --- | --- | --- | --- |
+| de | 30/10, 27/4, 40/4, 21/1 | 9/1 | 6919: 2/0 | PASS |
+| fr | 1st 3, 3, 7, 9/1; 2nd 25/8, 14/1, 19/2, 19/3 | - | 5074: 5 (1st); 8452: 0/0 (after 2nd) | PASS |
+| it | 1st 9, 7/1, 8/2, 7; 2nd 12/1, 10, 30/1, 15/1 | - | 6249: FAIL (1st); 1221: 2/1 (after 2nd) | PASS |
+| es | 17/1, 14/2, 30/4, 12/2 | 30/15 | 2891: 2/0; 8830: 0/0 (after sweep) | PASS |
+| sv | 7, 9, 12/1, 7 | 33/9 | 3249: 1; 6602: 4/0 (after sweep) | PASS |
+| nl | 16/2, 14/3, 13/1, 21/1 | 27/11 | 4042: 3/0; 7714: 2/0 (after sweep) | PASS |
+| da | 13/2, 24/3, 12/2, 26/4 | 48/1 | 3784: 3/1; 9126: 4/1 (after sweep) | PASS |
+| no | 23/1, 13, 9/1, 11 | 28/4 | 1508: 3/1 | PASS |
+| fi | 24/5, 27/6, 27/4, 32/5 | - | 7316: 4/1 | PASS |
+| pl | 12/1, 15/2, 16/1, 34/1 | 18/1 | 1248: 1/0 | PASS |
+| pt | 20/1, 26/7, 44/7, 58/7 | - | 5583: 1/0 | PASS |
+| cs | 28/2, 26/4, 40/1, 47/2 | - | 2647: 2/0 | PASS |
+| hu | 46/2, 27/6, 34/1, 41/4 | - | 4478: 3/0 | PASS |
+| ro | 33/2, 28/8, 36/3, 32/11 | - | 3911: 3/0 | PASS |
+
+- Hard sentences (checked in every language): the German advisory "On the Syrian side, Germany names the provinces
+  of Şanlıurfa and Mardin" (the provinces are Turkish); Pegasus Kayseri-İzmir flights that "connect at Sabiha
+  Gökçen" (passengers change planes); the balloon "cancellation can move" (the flight moves); M11 "full fare" (the
+  maximum fare); "TRY 100 minibus to and from Ephesus" (each way); "around the prayer times" (avoid them); "the
+  Kayseri shuttles" (airport shuttles); "gateway" (the airport you fly into); "from 13:00 on the eve" (the day
+  before); German "Stand 28.11.2026" (local numeric date).
+- For the reviewer: some sweeps found many booking-critical errors after a first sample had passed, so es, sv, nl
+  and da were sampled again after their sweeps. Source titles keep official names (GoTürkiye, "Türkiye" in the
+  Canadian advice title). The fi kas "hammasahven (mercan)" is kept (Sparidae); a sample worker's "meriahven"
+  (redfish) was reverted.
+- Scratch (not committed): `.work/translations/turkey/`, `.work/qa/turkey/` (fix lists, samples, QUEUE.txt).

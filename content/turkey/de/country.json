@@ -1,0 +1,48 @@
+{
+ "title": "Türkei-Reiseführer: Istanbul, Kappadokien, Ephesos und Türkisküste | MenaVela",
+ "description": "Türkei-Ratgeber zu Istanbul, Kappadokien, Ephesos, Pamukkale, Antalya, Fethiye, Kaş und Troja, mit Einreise und E-Visum, Flügen, Bussen und Zügen, Kosten, Reisezeiten, Essen und Routen für sieben und zehn Tage.",
+ "heading": "Türkei",
+ "intro": "Die Türkei ist so groß, dass die meisten ersten Reisen einige lange Etappen verbinden: Istanbul am Bosporus, die Höhlentäler Kappadokiens in der Mitte des Landes, die römische Stadt Ephesos und die weißen Terrassen von Pamukkale im ägäischen Westen sowie die Strände und lykischen Ruinen der Türkisküste von Fethiye bis Antalya. Diese Ratgeber behandeln Einreise und E-Visum, wie Inlandsflüge, Fernbusse und Schnellzüge die Sehenswürdigkeiten verbinden, was eine Reise insgesamt kostet, die besten Monate, Ramadan und die Feiertage, was man isst, Sicherheit und Routen für sieben und zehn Tage.",
+ "regions": [
+  {
+   "slug": "istanbul-and-marmara",
+   "name": "Istanbul und die Marmararegion",
+   "intro": "Istanbul an beiden Ufern des Bosporus und Çanakkale mit Troja und den Schlachtfeldern von Gallipoli an den Dardanellen."
+  },
+  {
+   "slug": "aegean",
+   "name": "Die Ägäis",
+   "intro": "Die römische Stadt Ephesos von Selçuk aus und im Landesinneren die Sinterterrassen und Ruinen von Pamukkale und Hierapolis."
+  },
+  {
+   "slug": "turquoise-coast",
+   "name": "Die Türkisküste",
+   "intro": "Die Altstadt von Antalya, die Lagune und die Bootsausflüge von Fethiye und Ölüdeniz und der kleine Hafen von Kaş."
+  },
+  {
+   "slug": "central-anatolia",
+   "name": "Zentralanatolien",
+   "intro": "Die Täler Kappadokiens, Höhlenhotels, Felsenkirchen und unterirdische Städte."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Reiseziele",
+   "title": "Wohin in der Türkei",
+   "description": "Wählen Sie Ihre Orte, die Nächte, die jeder braucht, und die Flüge, Busse und Züge, die sie verbinden."
+  },
+  {
+   "slug": "planning",
+   "name": "Reiseplanung",
+   "title": "Treffen Sie zuerst die wichtigen Entscheidungen",
+   "description": "Einreise und E-Visum, Reisezeiten, Verkehr, Kosten, Ramadan und Feiertage, Essen und Sicherheit."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reiserouten",
+   "title": "Routen mit Zeit zum Bleiben",
+   "description": "Pläne für sieben und zehn Tage mit ihren Übernachtungen und Reisetagen."
+  }
+ ]
+}

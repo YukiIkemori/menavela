@@ -1,0 +1,48 @@
+{
+ "title": "Törökországi útikalauzok: Isztambul, Kappadókia, Epheszosz, Türkiz-part | MenaVela",
+ "description": "Útmutatók Isztambulhoz, Kappadókiához, Epheszoszhoz, Pamukkaléhoz, Antalyához, Fethiyéhez, Kaşhoz és Trójához: beutazás, e-vízum, járatok, buszok, vonatok, költségek, évszakok, ételek, hét- és tíznapos útvonalak.",
+ "heading": "Törökország",
+ "intro": "Törökország olyan nagy, hogy a legtöbb első út néhány hosszabb ugrással köti össze a következő helyeket: Isztambult a Boszporusz partján, Kappadókia barlangvölgyeit az ország közepén, Epheszosz római városát és Pamukkale fehér teraszait az égei-tengeri nyugaton, valamint a Türkiz-part strandjait és lükiai romjait Fethiyétől Antalyáig. Ezek az útmutatók a beutazást és az e-vízumot, azt, hogy a belföldi járatok, a távolsági buszok és a gyorsvonatok hogyan kötik össze a látnivalókat, mennyibe kerül egy út mindennel együtt, a legjobb hónapokat, a ramadánt és az ünnepeket, az ételeket, a biztonságot, valamint a hét- és tíznapos útvonalakat tárgyalják.",
+ "regions": [
+  {
+   "slug": "istanbul-and-marmara",
+   "name": "Isztambul és a Márvány-tenger vidéke",
+   "intro": "Isztambul a Boszporusz mindkét partján, valamint Çanakkale Trójával és a gallipoli csatamezőkkel a Dardanelláknál."
+  },
+  {
+   "slug": "aegean",
+   "name": "Az Égei-tenger vidéke",
+   "intro": "Epheszosz római városa Selçukból, beljebb pedig Pamukkale és Hierapolisz travertinteraszai és romjai."
+  },
+  {
+   "slug": "turquoise-coast",
+   "name": "A Türkiz-part",
+   "intro": "Antalya óvárosa, Fethiye és Ölüdeniz lagúnája és hajókirándulásai, valamint Kaş kis kikötője."
+  },
+  {
+   "slug": "central-anatolia",
+   "name": "Közép-Anatólia",
+   "intro": "Kappadókia völgyei, barlangszállodái, sziklatemplomai és földalatti városai."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Úti célok",
+   "title": "Hová utazzon Törökországban",
+   "description": "Válassza ki a helyeket, az egyes helyekhez szükséges éjszakák számát, és az őket összekötő járatokat, buszokat és vonatokat."
+  },
+  {
+   "slug": "planning",
+   "name": "Tervezze meg az útját",
+   "title": "Először a fontos döntéseket hozza meg",
+   "description": "Beutazás és e-vízum, évszakok, közlekedés, költségek, ramadán és ünnepek, ételek és biztonság."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Útvonalak",
+   "title": "Útvonalak elegendő idővel minden helyen",
+   "description": "Hét- és tíznapos tervek az éjszakákkal és az utazási napokkal."
+  }
+ ]
+}
