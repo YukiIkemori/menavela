@@ -46,3 +46,8 @@
   (tourism board) vs "19 trips a day" (RAKTA news); abaya loan rests on The National; KAYAK rates are snapshots for
   default dates; 10 hotel street addresses area-level only (marriott.com, rixos.com no text); area maps and the
   first-trip route map not built; Viator offers not opened.
+
+## Maps and routes (2026-11-28, writer)
+- Region map (first-trip, best-time, where-to-stay) and Dubai area map built from OSM; routes.json written.
+  Staged in docs/research/uae-staged/ until publication because validate.py rejects them for hidden guides
+  (see its README). Dubai background site/geo/cities/dubai.json; specs in docs/research/area-maps/.
