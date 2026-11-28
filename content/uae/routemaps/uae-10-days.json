@@ -1,0 +1,206 @@
+{
+ "stops": [
+  {
+   "id": "dubai",
+   "at": [
+    55.2985,
+    25.2634
+   ],
+   "guide": "dubai",
+   "name": "Dubai",
+   "nights": 4,
+   "label": "w"
+  },
+  {
+   "id": "ras-al-khaimah",
+   "at": [
+    55.943,
+    25.789
+   ],
+   "guide": "ras-al-khaimah",
+   "name": "Ras Al Khaimah",
+   "nights": 2,
+   "label": "w"
+  },
+  {
+   "id": "abu-dhabi",
+   "at": [
+    54.356,
+    24.487
+   ],
+   "guide": "abu-dhabi",
+   "name": "Abu Dhabi",
+   "nights": 2,
+   "label": "s"
+  },
+  {
+   "id": "al-ain",
+   "at": [
+    55.77,
+    24.219
+   ],
+   "guide": "al-ain",
+   "name": "Al Ain",
+   "nights": 1,
+   "label": "e"
+  }
+ ],
+ "via": [
+  {
+   "id": "sharjah",
+   "at": [
+    55.387,
+    25.3585
+   ],
+   "guide": "sharjah",
+   "name": "Sharjah",
+   "label": "e"
+  },
+  {
+   "id": "jebel-jais",
+   "at": [
+    56.13,
+    25.953
+   ],
+   "name": "Jebel Jais",
+   "label": "e"
+  },
+  {
+   "id": "dhayah",
+   "at": [
+    56.043,
+    25.881
+   ],
+   "name": "Dhayah Fort",
+   "label": "e",
+   "names": {
+    "de": "Festung Dhayah",
+    "fr": "Fort de Dhayah",
+    "it": "Forte di Dhayah",
+    "es": "Fuerte de Dhayah",
+    "sv": "Dhayah-fortet",
+    "nl": "Fort Dhayah",
+    "da": "Dhayah-fortet",
+    "no": "Dhayah-fortet",
+    "fi": "Dhayahin linnake",
+    "pl": "Fort Dhayah",
+    "pt": "Forte de Dhayah",
+    "cs": "Pevnost Dhayah",
+    "hu": "Dhayah-erőd",
+    "ro": "Fortul Dhayah"
+   }
+  },
+  {
+   "id": "jebel-hafeet",
+   "at": [
+    55.775,
+    24.059
+   ],
+   "name": "Jebel Hafeet",
+   "label": "e"
+  }
+ ],
+ "legs": [
+  {
+   "mode": "road",
+   "path": [
+    "dubai",
+    "sharjah"
+   ],
+   "daytrip": true
+  },
+  {
+   "mode": "road",
+   "path": [
+    "dubai",
+    [
+     55.45,
+     25.42
+    ],
+    [
+     55.62,
+     25.55
+    ],
+    [
+     55.8,
+     25.68
+    ],
+    "ras-al-khaimah"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "ras-al-khaimah",
+    "dhayah",
+    "jebel-jais"
+   ],
+   "daytrip": true
+  },
+  {
+   "mode": "road",
+   "path": [
+    "ras-al-khaimah",
+    [
+     55.8,
+     25.66
+    ],
+    [
+     55.6,
+     25.52
+    ],
+    [
+     55.42,
+     25.38
+    ],
+    [
+     55.13,
+     25.07
+    ],
+    [
+     54.85,
+     24.85
+    ],
+    [
+     54.6,
+     24.6
+    ],
+    "abu-dhabi"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "abu-dhabi",
+    [
+     54.65,
+     24.38
+    ],
+    [
+     55.05,
+     24.3
+    ],
+    [
+     55.45,
+     24.25
+    ],
+    "al-ain"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "al-ain",
+    "jebel-hafeet"
+   ],
+   "daytrip": true
+  }
+ ],
+ "bbox": [
+  53.9,
+  23.85,
+  56.6,
+  26.15
+ ],
+ "legend": "sw"
+}
