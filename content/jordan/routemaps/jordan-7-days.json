@@ -1,0 +1,211 @@
+{
+ "stops": [
+  {
+   "id": "amman",
+   "at": [
+    35.934,
+    31.953
+   ],
+   "guide": "amman",
+   "name": "Amman",
+   "label": "ne",
+   "nights": 2
+  },
+  {
+   "id": "petra",
+   "at": [
+    35.468,
+    30.321
+   ],
+   "guide": "petra",
+   "name": "Petra",
+   "label": "w",
+   "nights": 2
+  },
+  {
+   "id": "wadi-rum",
+   "at": [
+    35.42,
+    29.576
+   ],
+   "guide": "wadi-rum",
+   "name": "Wadi Rum",
+   "label": "e",
+   "nights": 1
+  },
+  {
+   "id": "dead-sea",
+   "at": [
+    35.588,
+    31.718
+   ],
+   "guide": "dead-sea",
+   "name": "Dead Sea",
+   "label": "w",
+   "nights": 1
+  }
+ ],
+ "via": [
+  {
+   "id": "amm",
+   "at": [
+    35.993,
+    31.722
+   ],
+   "name": "Queen Alia Airport",
+   "label": "e"
+  },
+  {
+   "id": "jerash",
+   "at": [
+    35.891,
+    32.281
+   ],
+   "guide": "jerash",
+   "name": "Jerash",
+   "label": "e"
+  },
+  {
+   "id": "madaba",
+   "at": [
+    35.794,
+    31.716
+   ],
+   "guide": "madaba-and-mount-nebo",
+   "name": "Madaba and Mount Nebo",
+   "label": "s"
+  },
+  {
+   "id": "kerak",
+   "at": [
+    35.702,
+    31.181
+   ],
+   "name": "Kerak",
+   "label": "e"
+  }
+ ],
+ "legs": [
+  {
+   "mode": "road",
+   "path": [
+    "amm",
+    "amman"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "amman",
+    "jerash"
+   ],
+   "daytrip": true
+  },
+  {
+   "mode": "road",
+   "path": [
+    "amman",
+    "madaba",
+    [
+     35.78,
+     31.5
+    ],
+    "kerak",
+    [
+     35.605,
+     30.84
+    ],
+    [
+     35.555,
+     30.52
+    ],
+    "petra"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "petra",
+    [
+     35.6,
+     30.18
+    ],
+    [
+     35.5,
+     29.99
+    ],
+    [
+     35.36,
+     29.8
+    ],
+    [
+     35.4,
+     29.65
+    ],
+    "wadi-rum"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "wadi-rum",
+    [
+     35.4,
+     29.65
+    ],
+    [
+     35.36,
+     29.8
+    ],
+    [
+     35.5,
+     29.99
+    ],
+    [
+     35.6,
+     30.18
+    ],
+    "petra",
+    [
+     35.3,
+     30.55
+    ],
+    [
+     35.4,
+     30.85
+    ],
+    [
+     35.48,
+     31.05
+    ],
+    [
+     35.53,
+     31.26
+    ],
+    [
+     35.56,
+     31.5
+    ],
+    "dead-sea"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "dead-sea",
+    [
+     35.8,
+     31.76
+    ],
+    "amm"
+   ]
+  }
+ ],
+ "bbox": [
+  34.9,
+  29.35,
+  36.6,
+  32.45
+ ],
+ "legend": "sw"
+}

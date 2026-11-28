@@ -1,0 +1,10 @@
+{
+ "dubai": ["sharjah", "abu-dhabi", "hatta", "ras-al-khaimah"],
+ "sharjah": ["dubai", "ras-al-khaimah", "fujairah-and-east-coast"],
+ "abu-dhabi": ["dubai", "al-ain", "liwa"],
+ "al-ain": ["abu-dhabi", "dubai", "liwa"],
+ "liwa": ["abu-dhabi", "al-ain"],
+ "ras-al-khaimah": ["dubai", "fujairah-and-east-coast", "sharjah"],
+ "hatta": ["dubai", "fujairah-and-east-coast"],
+ "fujairah-and-east-coast": ["dubai", "ras-al-khaimah", "hatta"]
+}

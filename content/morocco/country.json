@@ -1,0 +1,43 @@
+{
+ "title": "Morocco travel guides: Marrakech, Fes, Chefchaouen and the Sahara | MenaVela",
+ "description": "Morocco guides to Marrakech, Fes, Chefchaouen, Rabat, Essaouira, the High Atlas and the Sahara at Merzouga, with entry, trains and buses, costs, seasons, Ramadan, food and itineraries of seven and ten days.",
+ "heading": "Morocco",
+ "intro": "Morocco puts very different trips within a few days of each other: the walled medinas of Fes and Marrakech, the blue town of Chefchaouen in the Rif, the capital Rabat on the Atlantic, the windy port of Essaouira, the villages below Toubkal in the High Atlas, and the kasbahs and dunes of the south at Ait Ben Haddou and Merzouga. These guides cover entry, how the trains, buses and drivers connect the cities, what a trip costs all in, the best months, Ramadan and the holidays, what to eat, safety, and itineraries of seven and ten days.",
+ "regions": [
+  {
+   "slug": "north-and-imperial-cities",
+   "name": "Rabat, Fes and the north",
+   "intro": "The capital on the Atlantic, the old medina of Fes and the blue town of Chefchaouen in the Rif."
+  },
+  {
+   "slug": "marrakech-atlas-and-coast",
+   "name": "Marrakech, the High Atlas and Essaouira",
+   "intro": "The red city, the Berber villages below Toubkal and the Atlantic port of Essaouira."
+  },
+  {
+   "slug": "south-and-sahara",
+   "name": "The south and the Sahara",
+   "intro": "Ouarzazate, the fortified village of Ait Ben Haddou and the Erg Chebbi dunes at Merzouga."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinations",
+   "title": "Where to go in Morocco",
+   "description": "Choose your cities, the nights each needs and the trains, buses and roads that connect them."
+  },
+  {
+   "slug": "planning",
+   "name": "Plan your trip",
+   "title": "Make the important choices first",
+   "description": "Entry, seasons, transport, costs, Ramadan and holidays, food, money and safety."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itineraries",
+   "title": "Routes with time to stay",
+   "description": "Seven- and ten-day plans with their nights and transfer days."
+  }
+ ]
+}
