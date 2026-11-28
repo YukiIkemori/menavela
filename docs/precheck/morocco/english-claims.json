@@ -706,6 +706,17 @@
    "note": "Advice; heading wording only changed."
   },
   {
+   "id": "where-to-stay-morocco:561655f2204e",
+   "slug": "where-to-stay-morocco",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "Merzouga and its desert camps lie inside the 20 km band along the Algerian border where Canada advises against all travel; other governments differ, so check your own government's advice and your travel insurance before you book.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/morocco",
+   "evidence": "Avoid all travel to the area within 20 km of the border with Algeria",
+   "note": "Merzouga inside the band: our own measurement (verifier, Natural Earth 1:10m admin-0, straight line: village about 17 km, high Erg Chebbi dunes about 12-15 km), given in the text as a measurement on a map; see the guide's review note. Canada's page last updated 26 May 2026."
+  },
+  {
    "id": "where-to-stay-morocco:6fbbc0ede0b6",
    "slug": "where-to-stay-morocco",
    "path": "sections[4].paragraphs[1]",
@@ -1507,6 +1518,17 @@
    "source": "https://www.tourradar.com/t/143843",
    "evidence": "$274 ... Group Size 1 - 10",
    "note": ""
+  },
+  {
+   "id": "best-time-morocco:561655f2204e",
+   "slug": "best-time-morocco",
+   "path": "sections[5].paragraphs[0]",
+   "sentence": "Merzouga and its desert camps lie inside the 20 km band along the Algerian border where Canada advises against all travel; other governments differ, so check your own government's advice and your travel insurance before you book.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/morocco",
+   "evidence": "Avoid all travel to the area within 20 km of the border with Algeria",
+   "note": "Merzouga inside the band: our own measurement (verifier, Natural Earth 1:10m admin-0, straight line: village about 17 km, high Erg Chebbi dunes about 12-15 km), given in the text as a measurement on a map; see the guide's review note. Canada's page last updated 26 May 2026."
   },
   {
    "id": "best-time-morocco:a2f9e7adba97",
@@ -4248,15 +4270,15 @@
    "note": ""
   },
   {
-   "id": "health-and-safety-morocco:d61f23b125bc",
+   "id": "health-and-safety-morocco:1a7cdf52598c",
    "slug": "health-and-safety-morocco",
    "path": "intro",
-   "sentence": "The areas governments warn about lie far from the usual route, in Western Sahara and along the closed Algerian border.",
+   "sentence": "Most of the areas governments warn about lie far from the usual route, in Western Sahara and along the closed Algerian border; the exception is the desert at Merzouga, which lies inside the 20 km band along that border where Canada advises against all travel.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/western-sahara",
-   "evidence": "FCDO advises against all travel to: Areas in Western Sahara within 40km North and West of ‘the Berm’ boundary line, including the city of Es Semara",
-   "note": "Algerian border: UK regional risks 'The authorities have closed land and sea borders between Morocco and Algeria'; France: zones along the Mauritanian border and the south of the Algerian border, Western Sahara."
+   "source": "https://travel.gc.ca/destinations/morocco",
+   "evidence": "Avoid all travel to the area within 20 km of the border with Algeria",
+   "note": "Merzouga inside the band: our own measurement (verifier, Natural Earth 1:10m admin-0, straight line: village about 17 km, high Erg Chebbi dunes about 12-15 km), given in the text as a measurement on a map; see the guide's review note. Canada's page last updated 26 May 2026."
   },
   {
    "id": "health-and-safety-morocco:ba6bcb91f74a",
@@ -4268,6 +4290,17 @@
    "source": "",
    "evidence": "",
    "note": "Order-of-booking advice; the insurance content is in the next sentence."
+  },
+  {
+   "id": "health-and-safety-morocco:f335902dc95c",
+   "slug": "health-and-safety-morocco",
+   "path": "answer",
+   "sentence": "Merzouga and its desert camps lie inside that 20 km band; other governments differ, so check your own government's advice and your travel insurance before you book.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/morocco",
+   "evidence": "Avoid all travel to the area within 20 km of the border with Algeria",
+   "note": "Merzouga inside the band: our own measurement (verifier, Natural Earth 1:10m admin-0, straight line: village about 17 km, high Erg Chebbi dunes about 12-15 km), given in the text as a measurement on a map; see the guide's review note. Canada's page last updated 26 May 2026."
   },
   {
    "id": "health-and-safety-morocco:fdc0d5561fab",
@@ -4301,17 +4334,6 @@
    "source": "https://travel.gc.ca/destinations/morocco",
    "evidence": "Exercise a high degree of caution in Morocco due to the threat of terrorism",
    "note": "No country-wide advice against travel in UK, DE, FR pages either; 20 km line: \"Avoid all travel to the area within 20 km of the border with Algeria\"."
-  },
-  {
-   "id": "health-and-safety-morocco:ad9ce66270f1",
-   "slug": "health-and-safety-morocco",
-   "path": "answer",
-   "sentence": "Before you book a desert camp near Merzouga, check its location against your government's advice map.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "advice (D1)"
   },
   {
    "id": "health-and-safety-morocco:eaa54398dcff",
@@ -4424,15 +4446,26 @@
    "note": "Jet skis: GOV.UK regional risks \"stay within Moroccan waters\"; illegal to cross: GOV.UK."
   },
   {
-   "id": "health-and-safety-morocco:a3421cacc965",
+   "id": "health-and-safety-morocco:5bf144e331bb",
    "slug": "health-and-safety-morocco",
    "path": "sections[0].paragraphs[2]",
-   "sentence": "Merzouga and the Erg Chebbi dunes lie in the south-east, near the Algerian border, so check your camp's location against your own government's advice map before you book.",
+   "sentence": "Measured in a straight line on a map, Merzouga village is about 17 km from the Algerian border and the high dunes of Erg Chebbi about 12 to 15 km, so the village and its camps are within the 20 km where Canada advises against all travel.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/morocco",
+   "evidence": "Avoid all travel to the area within 20 km of the border with Algeria",
+   "note": "Merzouga inside the band: our own measurement (verifier, Natural Earth 1:10m admin-0, straight line: village about 17 km, high Erg Chebbi dunes about 12-15 km), given in the text as a measurement on a map; see the guide's review note. Canada's page last updated 26 May 2026."
+  },
+  {
+   "id": "health-and-safety-morocco:56d88b1d5195",
+   "slug": "health-and-safety-morocco",
+   "path": "sections[0].paragraphs[2]",
+   "sentence": "Other governments differ, so check your own government's advice and your travel insurance before you book.",
    "kind": "rule",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": "advice (D1); no claim on camp positions"
+   "note": "Advice to check the reader's own government and insurance; no fact claimed."
   },
   {
    "id": "health-and-safety-morocco:319beb41d1ac",
@@ -4851,6 +4884,17 @@
    "source": "https://travel.gc.ca/destinations/morocco",
    "evidence": "Avoid all travel to the area within 20 km of the border with Algeria",
    "note": "Berm regions and non-essential Western Sahara on the same page."
+  },
+  {
+   "id": "health-and-safety-morocco:b9069bd2b246",
+   "slug": "health-and-safety-morocco",
+   "path": "faqs[1].a",
+   "sentence": "Marrakech, Fes, Rabat, Chefchaouen and the High Atlas are far from these areas, but Merzouga and its desert camps lie inside Canada's 20 km band along the Algerian border; other governments differ, so check your own government's advice and your travel insurance before you book.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/morocco",
+   "evidence": "Avoid all travel to the area within 20 km of the border with Algeria",
+   "note": "Merzouga inside the band: our own measurement (verifier, Natural Earth 1:10m admin-0, straight line: village about 17 km, high Erg Chebbi dunes about 12-15 km), given in the text as a measurement on a map; see the guide's review note. Canada's page last updated 26 May 2026."
   },
   {
    "id": "health-and-safety-morocco:5b9f2fc079e0",
@@ -6250,6 +6294,17 @@
    "note": "'At least one night' is the guide's advice; camel or 4x4 from Merzouga stated."
   },
   {
+   "id": "merzouga-and-the-sahara:561655f2204e",
+   "slug": "merzouga-and-the-sahara",
+   "path": "answer",
+   "sentence": "Merzouga and its desert camps lie inside the 20 km band along the Algerian border where Canada advises against all travel; other governments differ, so check your own government's advice and your travel insurance before you book.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/morocco",
+   "evidence": "Avoid all travel to the area within 20 km of the border with Algeria",
+   "note": "Merzouga inside the band: our own measurement (verifier, Natural Earth 1:10m admin-0, straight line: village about 17 km, high Erg Chebbi dunes about 12-15 km), given in the text as a measurement on a map; see the guide's review note. Canada's page last updated 26 May 2026."
+  },
+  {
    "id": "merzouga-and-the-sahara:46b873f25e3a",
    "slug": "merzouga-and-the-sahara",
    "path": "answer",
@@ -6426,15 +6481,37 @@
    "note": ""
   },
   {
-   "id": "merzouga-and-the-sahara:be806eabc2fb",
+   "id": "merzouga-and-the-sahara:1069e9c1b42a",
    "slug": "merzouga-and-the-sahara",
    "path": "sections[2].paragraphs[3]",
-   "sentence": "Several governments draw advice lines along it, so check your own government's advice map, and our health and safety guide, before you book.",
+   "sentence": "Measured in a straight line on a map, Merzouga village is about 17 km from it and the high dunes of Erg Chebbi about 12 to 15 km, so the village and the camps lie inside the 20 km band where Canada advises against all travel.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/morocco",
+   "evidence": "Avoid all travel to the area within 20 km of the border with Algeria",
+   "note": "Merzouga inside the band: our own measurement (verifier, Natural Earth 1:10m admin-0, straight line: village about 17 km, high Erg Chebbi dunes about 12-15 km), given in the text as a measurement on a map; see the guide's review note. Canada's page last updated 26 May 2026."
+  },
+  {
+   "id": "merzouga-and-the-sahara:d12f0acc5209",
+   "slug": "merzouga-and-the-sahara",
+   "path": "sections[2].paragraphs[3]",
+   "sentence": "Germany says desert tours to Erg Chebbi south of Merzouga can be done with a local tour operator, preferably in a group, and strongly advises against leaving the main roads towards Algeria.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080",
-   "evidence": "Von Reisen in die unmittelbare Grenzregion mit Algerien wird dringend abgeraten.",
-   "note": "Germany; health-and-safety-morocco (owner) states each government's scope."
+   "evidence": "Wüstentouren in die Dünenlandschaften Südmarokkos (Erg Chebbi südlich von Merzouga bzw. Erg Chegaga und Erg Lihoudi südlich von Zagora) können mit einem ortskundigen Reiseveranstalter und vorzugsweise als Gruppe durchgeführt werden.",
+   "note": "Same page: \"Von einem Verlassen der Hauptstraßen in Richtung Algerien wird jedoch dringend abgeraten.\""
+  },
+  {
+   "id": "merzouga-and-the-sahara:82cc4dd6b09a",
+   "slug": "merzouga-and-the-sahara",
+   "path": "sections[2].paragraphs[3]",
+   "sentence": "Other governments differ, so check your own government's advice and your travel insurance before you book; our health and safety guide gives each government's wording.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Advice to check the reader's own government and insurance; no fact claimed."
   },
   {
    "id": "merzouga-and-the-sahara:b2ab6044a2bc",
@@ -6547,26 +6624,37 @@
    "note": "Reader step; camp times kept once in sections[1] (camp's own page)."
   },
   {
-   "id": "merzouga-and-the-sahara:60c3e6c8883b",
+   "id": "merzouga-and-the-sahara:702ba018960d",
    "slug": "merzouga-and-the-sahara",
    "path": "faqs[4].a",
-   "sentence": "The land and sea borders between Morocco and Algeria are closed and patrolled, and several governments advise against the border area.",
+   "sentence": "The land and sea borders between Morocco and Algeria are closed and patrolled.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.gov.uk/foreign-travel-advice/morocco/regional-risks",
-   "evidence": "They patrol and closely monitor them.",
-   "note": "Germany: \"Von Reisen in die unmittelbare Grenzregion mit Algerien wird dringend abgeraten.\""
+   "evidence": "The authorities have closed land and sea borders between Morocco and Algeria. They patrol and closely monitor them.",
+   "note": ""
   },
   {
-   "id": "merzouga-and-the-sahara:9d26b5a5ab78",
+   "id": "merzouga-and-the-sahara:04ac6ac38c8f",
    "slug": "merzouga-and-the-sahara",
    "path": "faqs[4].a",
-   "sentence": "Stay with your camp's guide, and read your government's advice and our health and safety guide before you book.",
+   "sentence": "Merzouga village is about 17 km from the border in a straight line on a map, and the Erg Chebbi camps lie inside the 20 km band where Canada advises against all travel.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/morocco",
+   "evidence": "Avoid all travel to the area within 20 km of the border with Algeria",
+   "note": "Merzouga inside the band: our own measurement (verifier, Natural Earth 1:10m admin-0, straight line: village about 17 km, high Erg Chebbi dunes about 12-15 km), given in the text as a measurement on a map; see the guide's review note. Canada's page last updated 26 May 2026."
+  },
+  {
+   "id": "merzouga-and-the-sahara:7be690535526",
+   "slug": "merzouga-and-the-sahara",
+   "path": "faqs[4].a",
+   "sentence": "Check your own government's advice and your travel insurance before you book, and stay with your camp's guide.",
    "kind": "rule",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "Advice to check the reader's own government and insurance; no fact claimed."
   },
   {
    "id": "merzouga-and-the-sahara:f18c8d5551ab",
@@ -7691,6 +7779,17 @@
    "note": "Ifrane in the Middle Atlas surrounded by cedar forest (existing source)"
   },
   {
+   "id": "morocco-10-days:561655f2204e",
+   "slug": "morocco-10-days",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Merzouga and its desert camps lie inside the 20 km band along the Algerian border where Canada advises against all travel; other governments differ, so check your own government's advice and your travel insurance before you book.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/morocco",
+   "evidence": "Avoid all travel to the area within 20 km of the border with Algeria",
+   "note": "Merzouga inside the band: our own measurement (verifier, Natural Earth 1:10m admin-0, straight line: village about 17 km, high Erg Chebbi dunes about 12-15 km), given in the text as a measurement on a map; see the guide's review note. Canada's page last updated 26 May 2026."
+  },
+  {
    "id": "morocco-10-days:9ecd26cce908",
    "slug": "morocco-10-days",
    "path": "sections[3].paragraphs[0]",
@@ -8670,6 +8769,17 @@
    "note": "Labelled day-trip time (D3); rest is a reader step."
   },
   {
+   "id": "morocco-7-days:561655f2204e",
+   "slug": "morocco-7-days",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Merzouga and its desert camps lie inside the 20 km band along the Algerian border where Canada advises against all travel; other governments differ, so check your own government's advice and your travel insurance before you book.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/morocco",
+   "evidence": "Avoid all travel to the area within 20 km of the border with Algeria",
+   "note": "Merzouga inside the band: our own measurement (verifier, Natural Earth 1:10m admin-0, straight line: village about 17 km, high Erg Chebbi dunes about 12-15 km), given in the text as a measurement on a map; see the guide's review note. Canada's page last updated 26 May 2026."
+  },
+  {
    "id": "morocco-7-days:943664c88c92",
    "slug": "morocco-7-days",
    "path": "sections[3].paragraphs[1]",
@@ -9361,6 +9471,17 @@
    "source": "",
    "evidence": "",
    "note": "Model definition (party, days, nights) of the guide's own route; matches morocco-10-days."
+  },
+  {
+   "id": "morocco-trip-cost:561655f2204e",
+   "slug": "morocco-trip-cost",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Merzouga and its desert camps lie inside the 20 km band along the Algerian border where Canada advises against all travel; other governments differ, so check your own government's advice and your travel insurance before you book.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/morocco",
+   "evidence": "Avoid all travel to the area within 20 km of the border with Algeria",
+   "note": "Merzouga inside the band: our own measurement (verifier, Natural Earth 1:10m admin-0, straight line: village about 17 km, high Erg Chebbi dunes about 12-15 km), given in the text as a measurement on a map; see the guide's review note. Canada's page last updated 26 May 2026."
   },
   {
    "id": "morocco-trip-cost:f28ed7bf9c33",
@@ -11508,6 +11629,17 @@
    "note": "auswaertiges-amt.de rate-limited on 2026-11-28 (not worked around); quote from .work/precheck/morocco/pages/auswaertiges-amt-marokko-2026-11-28.txt saved the same day."
   },
   {
+   "id": "solo-female-travel-morocco:561655f2204e",
+   "slug": "solo-female-travel-morocco",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "Merzouga and its desert camps lie inside the 20 km band along the Algerian border where Canada advises against all travel; other governments differ, so check your own government's advice and your travel insurance before you book.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/morocco",
+   "evidence": "Avoid all travel to the area within 20 km of the border with Algeria",
+   "note": "Merzouga inside the band: our own measurement (verifier, Natural Earth 1:10m admin-0, straight line: village about 17 km, high Erg Chebbi dunes about 12-15 km), given in the text as a measurement on a map; see the guide's review note. Canada's page last updated 26 May 2026."
+  },
+  {
    "id": "solo-female-travel-morocco:4c13ba2397df",
    "slug": "solo-female-travel-morocco",
    "path": "sections[4].paragraphs[1]",
@@ -12729,6 +12861,17 @@
    "note": "Land and sea borders with Algeria closed and patrolled."
   },
   {
+   "id": "first-trip-morocco:561655f2204e",
+   "slug": "first-trip-morocco",
+   "path": "sections[10].paragraphs[0]",
+   "sentence": "Merzouga and its desert camps lie inside the 20 km band along the Algerian border where Canada advises against all travel; other governments differ, so check your own government's advice and your travel insurance before you book.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/morocco",
+   "evidence": "Avoid all travel to the area within 20 km of the border with Algeria",
+   "note": "Merzouga inside the band: our own measurement (verifier, Natural Earth 1:10m admin-0, straight line: village about 17 km, high Erg Chebbi dunes about 12-15 km), given in the text as a measurement on a map; see the guide's review note. Canada's page last updated 26 May 2026."
+  },
+  {
    "id": "first-trip-morocco:b64d9fa606c6",
    "slug": "first-trip-morocco",
    "path": "sections[10].paragraphs[0]",
@@ -13609,26 +13752,26 @@
    "note": "Business page for its own price. [Identical sentence verified in marrakech on 2026-11-28]"
   },
   {
-   "id": "morocco-14-days:d0a16ad4b1cd",
+   "id": "morocco-14-days:f102a5ecc532",
    "slug": "morocco-14-days",
    "path": "sections[6].paragraphs[3]",
-   "sentence": "It does not go to the Algerian border either: Canada advises against all travel within 20 km of it, and Germany against travel to the immediate border region.",
+   "sentence": "At Merzouga it does come close to the Algerian border: the village and its desert camps lie inside the 20 km band where Canada advises against all travel, and Germany, which strongly advises against the immediate border region, says desert tours to Erg Chebbi south of Merzouga can be done with a local tour operator, preferably in a group.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/morocco",
    "evidence": "Avoid all travel to the area within 20 km of the border with Algeria",
-   "note": "Germany, read today: \"Von Reisen in die unmittelbare Grenzregion mit Algerien wird dringend abgeraten.\""
+   "note": "Merzouga inside the band: our own measurement (verifier, Natural Earth 1:10m admin-0, straight line: village about 17 km, high Erg Chebbi dunes about 12-15 km), given in the text as a measurement on a map; see the guide's review note. Canada's page last updated 26 May 2026. Germany:  \"Von Reisen in die unmittelbare Grenzregion mit Algerien wird dringend abgeraten.\" and \"Wüstentouren in die Dünenlandschaften Südmarokkos (Erg Chebbi südlich von Merzouga bzw. Er...\" (https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080)."
   },
   {
-   "id": "morocco-14-days:edaffe4e82b1",
+   "id": "morocco-14-days:56d88b1d5195",
    "slug": "morocco-14-days",
    "path": "sections[6].paragraphs[3]",
-   "sentence": "Merzouga lies in the south-east, near that border, so check your camp's location against your own government's advice map before you book.",
+   "sentence": "Other governments differ, so check your own government's advice and your travel insurance before you book.",
    "kind": "rule",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": "Reader step, same as health-and-safety-morocco and merzouga-and-the-sahara; advisories of UK, Germany, France and Canada read on 2026-11-28."
+   "note": "Advice to check the reader's own government and insurance; no fact claimed."
   },
   {
    "id": "morocco-14-days:77c3d75881e5",
@@ -21837,6 +21980,94 @@
    "source": "https://travel.gc.ca/destinations/morocco",
    "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
    "note": "'dates move each year': gov.uk safety-and-security 'The dates vary by year and country, next starting in February 2027.'"
+  },
+  {
+   "id": "health-and-safety-morocco:d61f23b125bc",
+   "slug": "health-and-safety-morocco",
+   "path": "intro",
+   "sentence": "The areas governments warn about lie far from the usual route, in Western Sahara and along the closed Algerian border.",
+   "kind": "rule",
+   "verdict": "fixed",
+   "source": "https://www.gov.uk/foreign-travel-advice/western-sahara",
+   "evidence": "FCDO advises against all travel to: Areas in Western Sahara within 40km North and West of ‘the Berm’ boundary line, including the city of Es Semara",
+   "note": "Algerian border: UK regional risks 'The authorities have closed land and sea borders between Morocco and Algeria'; France: zones along the Mauritanian border and the south of the Algerian border, Western Sahara. 2026-11-28 Merzouga decision: rewritten with the plain Canada 20 km warning and Germany's Erg Chebbi wording."
+  },
+  {
+   "id": "health-and-safety-morocco:ad9ce66270f1",
+   "slug": "health-and-safety-morocco",
+   "path": "answer",
+   "sentence": "Before you book a desert camp near Merzouga, check its location against your government's advice map.",
+   "kind": "rule",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "advice (D1) 2026-11-28 Merzouga decision: rewritten with the plain Canada 20 km warning and Germany's Erg Chebbi wording."
+  },
+  {
+   "id": "health-and-safety-morocco:a3421cacc965",
+   "slug": "health-and-safety-morocco",
+   "path": "sections[0].paragraphs[2]",
+   "sentence": "Merzouga and the Erg Chebbi dunes lie in the south-east, near the Algerian border, so check your camp's location against your own government's advice map before you book.",
+   "kind": "rule",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "advice (D1); no claim on camp positions 2026-11-28 Merzouga decision: rewritten with the plain Canada 20 km warning and Germany's Erg Chebbi wording."
+  },
+  {
+   "id": "merzouga-and-the-sahara:be806eabc2fb",
+   "slug": "merzouga-and-the-sahara",
+   "path": "sections[2].paragraphs[3]",
+   "sentence": "Several governments draw advice lines along it, so check your own government's advice map, and our health and safety guide, before you book.",
+   "kind": "rule",
+   "verdict": "fixed",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080",
+   "evidence": "Von Reisen in die unmittelbare Grenzregion mit Algerien wird dringend abgeraten.",
+   "note": "Germany; health-and-safety-morocco (owner) states each government's scope. 2026-11-28 Merzouga decision: rewritten with the plain Canada 20 km warning and Germany's Erg Chebbi wording."
+  },
+  {
+   "id": "merzouga-and-the-sahara:60c3e6c8883b",
+   "slug": "merzouga-and-the-sahara",
+   "path": "faqs[4].a",
+   "sentence": "The land and sea borders between Morocco and Algeria are closed and patrolled, and several governments advise against the border area.",
+   "kind": "rule",
+   "verdict": "fixed",
+   "source": "https://www.gov.uk/foreign-travel-advice/morocco/regional-risks",
+   "evidence": "They patrol and closely monitor them.",
+   "note": "Germany: \"Von Reisen in die unmittelbare Grenzregion mit Algerien wird dringend abgeraten.\" 2026-11-28 Merzouga decision: rewritten with the plain Canada 20 km warning and Germany's Erg Chebbi wording."
+  },
+  {
+   "id": "merzouga-and-the-sahara:9d26b5a5ab78",
+   "slug": "merzouga-and-the-sahara",
+   "path": "faqs[4].a",
+   "sentence": "Stay with your camp's guide, and read your government's advice and our health and safety guide before you book.",
+   "kind": "rule",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "2026-11-28 Merzouga decision: rewritten with the plain Canada 20 km warning and Germany's Erg Chebbi wording."
+  },
+  {
+   "id": "morocco-14-days:d0a16ad4b1cd",
+   "slug": "morocco-14-days",
+   "path": "sections[6].paragraphs[3]",
+   "sentence": "It does not go to the Algerian border either: Canada advises against all travel within 20 km of it, and Germany against travel to the immediate border region.",
+   "kind": "rule",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/morocco",
+   "evidence": "Avoid all travel to the area within 20 km of the border with Algeria",
+   "note": "Germany, read today: \"Von Reisen in die unmittelbare Grenzregion mit Algerien wird dringend abgeraten.\" 2026-11-28 Merzouga decision: rewritten with the plain Canada 20 km warning and Germany's Erg Chebbi wording."
+  },
+  {
+   "id": "morocco-14-days:edaffe4e82b1",
+   "slug": "morocco-14-days",
+   "path": "sections[6].paragraphs[3]",
+   "sentence": "Merzouga lies in the south-east, near that border, so check your camp's location against your own government's advice map before you book.",
+   "kind": "rule",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "Reader step, same as health-and-safety-morocco and merzouga-and-the-sahara; advisories of UK, Germany, France and Canada read on 2026-11-28. 2026-11-28 Merzouga decision: rewritten with the plain Canada 20 km warning and Germany's Erg Chebbi wording."
   }
  ],
  "updated": "2026-11-28"

@@ -187,3 +187,18 @@ Independent checkers who translated none of the strings; statuses stay `translat
 - pt cs hu ro (precheck, x-pc2-c 396aac84): precheck of travel-during-ramadan-middle-east and desert-camps-middle-east, pt cs hu ro (~300 paths/lang; month guides not touched). Fixes: hu 3 (France "formally": "hivatalosan" -> "nyomatékosan" in desert sections[5].p1 and sources[41]; Ramadan faqs[1].a Ön form). Dates and advisories correct. Open: pt/ro descriptions shorten "on or around" to "around". Sample seed 1128241 (71): 0/71 after fixes.
 - nl da no fi pl (precheck, x-pc2-b 2104fce5): precheck of the two theme guides, nl da no fi pl (month guides untouched): full read plus sample (seed 6203, 71/lang). 20 fixes (Ramadan fi 4, pl 2, no 2, nl 2; desert fi 2, pl 6, no 1). Advice-critical: fi France "formally" virallisesti -> ehdottomasti. Also pl licensed -> approved operators, no labour act name, Sheikh Zayed forms, fi "expected" restored, fi bayram dates, pl case errors.
 - de fr it es sv (precheck, x-pc2-a 93a9e1a3): precheck of the two theme guides, de fr it es sv (month guides untouched): samples 30 rows/lang (seeds 91128221–91128225). 12 fixes (de 3, fr 4, es 4, sv 3). Booking-relevant: camp arrival "by midday" had become "around midday" in fr/es/sv; sv Laylat al-Qadr date ("natten den 5 mars 2027"). Also de description articles, es "a primera hora de la noche"/"segundo semestre", fr 24-hour times, camp access roads (de, fr).
+
+## Merzouga decision: Erg Chebbi kept with a clear border warning (Yuki, 2026-11-28)
+
+Branch `x-merzouga` (from main 3d5fbd35). desert-camps-middle-east keeps Erg Chebbi and now says plainly, in the
+answer and in sections[3].paragraphs[2], that Merzouga village (about 17 km from the border in a straight line on a
+map, our Natural Earth 1:10m measurement; high dunes about 12-15 km) and its camps lie inside the 20 km band where
+Canada advises against all travel, gives Germany's wording, and sends the reader to their own government's advice
+and their travel insurance. The Erg Chigaga exclusion is made consistent: Chigaga also reaches into the band and has
+no guide of ours, so it stays out; Erg Chebbi is kept with the warning. In the month guides that recommend the
+Morocco desert (january, february, march, april, may, october, november, december) the vague "near the border, check
+your camp's location" sentence is replaced by the same Canada 20 km sentence; june-september (no desert in season)
+are unchanged. february and march sources (Canada) now name the 20 km line. Ledger entries for the desert-camps
+changes added (`claims.py check middle-east desert-camps-middle-east`: 0 problems; the month guides' pre-existing
+"not in the ledger" error is unchanged). Overlays refreshed in all 14 languages; statuses left as they were (the
+changed strings in `reviewed` overlays still need a translation review read).
