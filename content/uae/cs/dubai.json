@@ -71,7 +71,7 @@
   {
    "title": "Letiště, metro a doprava po městě",
    "paragraphs": [
-    "**Mezinárodní letiště Dubaj (DXB)** leží na červené lince metra se stanicemi u terminálů 1 a 3, kde pokladny a automaty prodávají červené jízdenky a karty nol. Vlaky jezdí od pondělí do čtvrtka a v sobotu od 05:00 do půlnoci, v pátek od 05:00 do 01:00 a v neděli od 08:00 do půlnoci. Vezměte si nejvýše dvě zavazadla včetně příručního. Taxíky čekají na stanovištích před každým terminálem nonstop. Letištní taxi začíná na AED 20 (AED 25 za van) plus vzdálenost a Uber, Careem a Bolt vyzvedávají na označených místech.",
+    "**Mezinárodní letiště Dubaj (DXB)** leží na červené lince metra se stanicemi u terminálů 1 a 3, kde pokladny a automaty prodávají červené jízdenky a karty nol. Vlaky jezdí od pondělí do čtvrtka a v sobotu od 05:00 do půlnoci, v pátek od 05:00 do 01:00 a v neděli od 08:00 do půlnoci. Vezměte si nejvýše dvě zavazadla včetně příručního. Taxíky čekají na stanovištích před každým terminálem nonstop. Letištní taxi začíná na AED 20 (AED 25 za van) plus jízdné za ujetou vzdálenost a Uber, Careem a Bolt vyzvedávají na označených místech.",
     "Červená linka vede podél Sheikh Zayed Road z letiště do Downtownu a do Dubai Mariny; zelená linka obsluhuje zátoku Creek s přestupními stanicemi Union a BurJuman a tramvaj Dubai Tram navazuje na červenou linku ve stanicích Sobha Realty a DMCC směrem k JBR. Jízdné závisí na zónách, kterými projedete. Červená papírová jízdenka stojí AED 2 a pojme až 10 jízd, přičemž každá jízda stojí AED 4 v rámci jedné zóny, AED 6 přes dvě zóny a AED 8,50 přes více než dvě. Karta nol Silver stojí AED 25 včetně kreditu AED 19 a snižuje jízdné na AED 3, AED 5 a AED 7,50; platí také na vodních autobusech RTA. Abyste prošli turniketem, musíte mít na kartě alespoň AED 7,50, a na konci každé jízdy kartu přiložte ke čtečce při výstupu. Vozy třídy Gold stojí dvojnásobek a některé vozy jsou vyhrazeny jen pro ženy a děti.",
     "Ve staré Dubaji choďte pěšky a jezděte abrou. Mezi čtvrtěmi jezděte metrem a na pláž nebo pozdě v noci si vezměte taxi. Od 30. září 2026 spojují osobní vlaky Etihad Rail stanici Dubai Station s Abú Dhabí a Fudžajrou, s jízdným od AED 39 v Comfort Class a od AED 109 v Premium Class. Stanice je lávkou propojena se stanicí metra Jumeirah Golf Estates a náš [průvodce dopravou](uae/transport-uae) popisuje vlaky i autobusy do ostatních emirátů. Od regionálního konfliktu, který začal na začátku roku 2026, Německo nedoporučuje cesty do SAE, které nejsou nezbytně nutné, a lety mohou být zrušeny na poslední chvíli; náš [průvodce zdravím a bezpečností](uae/health-and-safety-uae) porovnává doporučení jednotlivých vlád."
    ]
@@ -117,7 +117,7 @@
   },
   {
    "q": "Jak se dostanu z dubajského letiště do města?",
-   "a": "Jeďte červenou linkou metra z terminálu 1 nebo 3, s nejvýše dvěma zavazadly, nebo taxíkem ze stanoviště, který začíná na AED 20 (AED 25 za van) plus vzdálenost."
+   "a": "Jeďte červenou linkou metra z terminálu 1 nebo 3, s nejvýše dvěma zavazadly, nebo taxíkem ze stanoviště, který začíná na AED 20 (AED 25 za van) plus jízdné za ujetou vzdálenost."
   },
   {
    "q": "Je Muzeum budoucnosti otevřené?",
@@ -282,7 +282,7 @@
   },
   {
    "label": "RTA: jízdné v taxi",
-   "supports": "Nástupní sazba na dubajských letištích AED 20 (běžné) a AED 25 (van) plus vzdálenost."
+   "supports": "Nástupní sazba na dubajských letištích AED 20 (běžné) a AED 25 (van) plus jízdné za ujetou vzdálenost."
   },
   {
    "label": "Mediální úřad vlády Dubaje: otevření stanice Etihad Rail Dubai Station, 28. září 2026",
@@ -331,7 +331,7 @@
  ],
  "airport": {
   "name": "Mezinárodní letiště Dubaj",
-  "onward": "Jeďte červenou linkou metra z terminálu 1 nebo 3, nebo taxíkem ze stanoviště, od AED 20 (AED 25 za van) plus vzdálenost; oddíl o letišti uvádí provozní dobu metra a jízdné."
+  "onward": "Jeďte červenou linkou metra z terminálu 1 nebo 3, nebo taxíkem ze stanoviště, od AED 20 (AED 25 za van) plus jízdné za ujetou vzdálenost; oddíl o letišti uvádí provozní dobu metra a jízdné."
  },
  "photos": {
   "dubai-1": {
