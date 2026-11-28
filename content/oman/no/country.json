@@ -1,0 +1,43 @@
+{
+ "title": "Reiseguider for Oman: Muscat, Nizwa, fjellene og ørkenen | MenaVela",
+ "description": "Guider for Oman til Muscat, Nizwa, Jebel Akhdar, Jebel Shams, Wahiba Sands, Sur og skilpaddestranden ved Ras al Jinz, Salalah og Musandam, med innreise, leiebil og busser, kostnader, sesonger, ramadan, mat og reiseruter på sju og ti dager.",
+ "heading": "Oman",
+ "intro": "Oman er en biltur langs Arabiahavet: hovedstaden Muscat mellom fjellene og kysten, fortbyen Nizwa og terrasselandsbyene på Jebel Akhdar og Jebel Shams i innlandet, de oransje dynene i Wahiba Sands og dhow-byggerbyen Sur med skilpaddestranden ved Ras al Jinz i øst. Langt i sør ligger Salalah med sommermonsunen, og i nord fjordene i Musandam. Disse guidene dekker innreise, leiebil og busser, hva en reise koster totalt, de kjøligere månedene, ramadan og helligdagene, hva du bør spise, sikkerhet og reiseruter på sju og ti dager.",
+ "regions": [
+  {
+   "slug": "muscat-and-the-east",
+   "name": "Muscat, Sur og Wahiba Sands",
+   "intro": "Hovedstaden og den gamle havnen, kystveien til Sur og Ras al Jinz, og dynene i Sharqiya."
+  },
+  {
+   "slug": "nizwa-and-the-mountains",
+   "name": "Nizwa og Hajar-fjellene",
+   "intro": "Fortet og souken i Nizwa og høyplatåene på Jebel Akhdar og Jebel Shams."
+  },
+  {
+   "slug": "dhofar-and-musandam",
+   "name": "Salalah og Musandam",
+   "intro": "To utposter som nås med fly: monsunkysten i Dhofar i sør og fjordene i Musandam ved Hormuzstredet."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Reisemål",
+   "title": "Hvor du bør reise i Oman",
+   "description": "Velg basene dine, hvor mange netter hver trenger og veiene som binder dem sammen."
+  },
+  {
+   "slug": "planning",
+   "name": "Planlegg reisen",
+   "title": "Ta de viktige valgene først",
+   "description": "Innreise, sesonger, leiebil, kostnader, ramadan og helligdager, mat, penger og sikkerhet."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reiseruter",
+   "title": "Ruter med tid til å bli",
+   "description": "Planer på sju og ti dager med netter og kjøredager."
+  }
+ ]
+}

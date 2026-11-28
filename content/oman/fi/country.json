@@ -1,0 +1,43 @@
+{
+ "title": "Omanin matkaoppaat: Muscat, Nizwa, vuoret ja aavikko | MenaVela",
+ "description": "Omanin oppaat: Muscat, Nizwa, Jebel Akhdar, Jebel Shams, Wahiba Sands, Sur, Ras al Jinzin kilpikonnaranta, Salalah ja Musandam sekä maahantulo, vuokra-autot ja bussit, kustannukset, sesongit, ramadan, ruoka ja seitsemän ja kymmenen päivän reitit.",
+ "heading": "Oman",
+ "intro": "Oman on automatka Arabianmeren rannalla: pääkaupunki Muscat vuorten ja rannikon välissä, sisämaassa Nizwan linnoituskaupunki sekä Jebel Akhdarin ja Jebel Shamsin terassikylät, Wahiba Sandsin oranssit dyynit ja idässä dhow-aluksia rakentava Sur sekä Ras al Jinzin kilpikonnaranta. Kaukana etelässä on Salalah kesämonsuuneineen ja pohjoisessa Musandamin vuonot. Nämä oppaat kertovat maahantulosta, vuokra-autoista ja busseista, matkan kokonaiskustannuksista, viileämmistä kuukausista, ramadanista ja juhlapyhistä, ruoasta, turvallisuudesta sekä seitsemän ja kymmenen päivän reiteistä.",
+ "regions": [
+  {
+   "slug": "muscat-and-the-east",
+   "name": "Muscat, Sur ja Wahiba Sands",
+   "intro": "Pääkaupunki vanhoine satamineen, rannikkotie Suriin ja Ras al Jinziin sekä Sharqiyahin dyynit."
+  },
+  {
+   "slug": "nizwa-and-the-mountains",
+   "name": "Nizwa ja Hajar-vuoret",
+   "intro": "Nizwan linnoitus ja souq sekä Jebel Akhdarin ja Jebel Shamsin korkeat ylätasangot."
+  },
+  {
+   "slug": "dhofar-and-musandam",
+   "name": "Salalah ja Musandam",
+   "intro": "Kaksi lentäen saavutettavaa etuvartiota: Dhofarin monsuunirannikko etelässä ja Musandamin vuonot Hormuzinsalmen rannalla."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Kohteet",
+   "title": "Minne mennä Omanissa",
+   "description": "Valitse tukikohtasi, kunkin tarvitsemat yöt ja niitä yhdistävät tiet."
+  },
+  {
+   "slug": "planning",
+   "name": "Suunnittele matkasi",
+   "title": "Tee tärkeät valinnat ensin",
+   "description": "Maahantulo, sesongit, vuokra-autot, kustannukset, ramadan ja juhlapyhät, ruoka, raha ja turvallisuus."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reitit",
+   "title": "Reittejä, joilla ehtii viipyä",
+   "description": "Seitsemän ja kymmenen päivän suunnitelmat öineen ja ajopäivineen."
+  }
+ ]
+}
