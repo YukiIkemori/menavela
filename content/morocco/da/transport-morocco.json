@@ -5,7 +5,7 @@
  "name": "Transport i Marokko",
  "province": "Marokko",
  "title": "Transport i Marokko: Al Boraq, ONCF-tog, CTM-busser og veje",
- "description": "Sådan kommer du rundt i Marokko: Al Boraq og ONCF-tog, CTM-busser til Chefchaouen og syd, grands taxis, chauffører, billeje, fly og sporvogne i byerne.",
+ "description": "Sådan kommer du rundt i Marokko: Al Boraq og ONCF-tog, CTM-busser til Chefchaouen og det sydlige Marokko, grands taxis, chauffører, billeje, fly og sporvogne i byerne.",
  "searchIntent": "sådan kommer man rundt i Marokko: højhastighedstoget Al Boraq Tanger Rabat Casablanca, ONCF-tog til Marrakech og Fès, CTM-bus til Chefchaouen, grand taxi, chauffør til Merzouga, regler for billeje, indenrigsfly",
  "intro": "Marokkos tog klarer de lige linjer godt: Al Boraq kører med høj hastighed fra Tanger til Casablanca, og ONCF's almindelige tog når Marrakech, Fès og Meknès. De steder, der gør en første rejse mindeværdig, ligger dog væk fra skinnerne: Chefchaouen i Rif-bjergene, Essaouira ved Atlanterhavet og kasbahene og klitterne i syd. Denne guide sorterer, hvilke strækninger du skal tage med tog, hvilke med bus, og hvornår en bil med chauffør eller et fly er det værd.",
  "answer": "Tag toget mellem de store byer: Al Boraq klarer Tanger–Casablanca på 2 t 10 min. og Tanger–Rabat på 1 t 20 min., og ONCF's Al Atlas-tog kører videre til Marrakech og Fès; slå tider og priser for din dato op på oncf-voyages.ma. Brug CTM-busser til Chefchaouen (Rabat–Chefchaouen fra MAD 135, 11 afgange om dagen, omkring 6 timer) og Essaouira (Marrakech–Essaouira, omkring fem om dagen, fra MAD 205 én vej). Til Sahara tager du en bil med chauffør eller en tur: fælles tredagesture mellem Fès og Marrakech står på TourRadar til USD 274 pr. person. Ouarzazate ligger 194,1 km og omkring 3 t 45 min. ad landevejen fra Marrakech, og Royal Air Maroc flyver Casablanca–Ouarzazate med returbilletter på økonomiklasse fra MAD 840.",
@@ -225,7 +225,7 @@
   }
  ],
  "airport": {
-  "name": "Mohammed V-lufthavnen (Casablanca)",
+  "name": "Mohammed V-lufthavnen i Casablanca",
   "onward": "ONCF's hurtige shuttletog (TNR) forbinder lufthavnens station med Casablanca, hvor Al Boraq og Al Atlas-togene fortsætter til Rabat, Tanger, Fès og Marrakech."
  },
  "photos": {

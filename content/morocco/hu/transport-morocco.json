@@ -50,7 +50,7 @@
     "Ahol a sínek véget érnek, a buszok veszik át a szerepet. A CTM, a nemzeti buszvállalat több mint 200 járatot indít több mint 100 városba, légkondicionált Confort, Confort Plus és Premium osztályon, és a helyeket a ctm.ma oldalon, saját buszpályaudvarain és irodáiban, valamint partnereken keresztül árulja. Délen a CTM többek között Marrákesből, Fezből és Errachidiából naponta közlekedik Ouarzazate-ba. A Fez–Chefchaouen és a Marrákes–Ouarzazate szakaszon, valamint az Errachidia és Merzouga felé tartó buszoknál keresse meg az adott nap indulási idejeit és árait a ctm.ma oldalon és a Supratours menetrendkeresőjében (supratours.ma/recherche-horaires), mielőtt lefoglalja a köréjük tervezett szobákat.",
     "A táblázat azokat a CTM útvonalakat mutatja, amelyek egy első utazáson a legfontosabbak. Az árak a CTM által feltüntetett legalacsonyabb árak, és az osztálytól, valamint a vásárlás napjától függően változnak.",
     "| Útvonal | Távolság | Menetidő | Indulások | Jegyár ettől |\n| --- | --- | --- | --- | --- |\n| Rabat–Chefchaouen | 254 km | Körülbelül 6 óra | Naponta 11 | MAD 135 |\n| Tanger–Chefchaouen | 112 km | Körülbelül 2 óra 30 perc | Naponta 4 | MAD 50 |\n| Marrákes–Essaouira | 191 km | – | Naponta 5 | MAD 205 |\n| Rabat–Marrákes | 286 km | Körülbelül 4–7 óra | Naponta 10 | MAD 150 |",
-    "Az e-jegyet nem kell kinyomtatni; az utazás napján mutassa be a CTM állomáson. A jegyek nem téríthetők vissza, de az indulás előtt legfeljebb 12 órával a weboldalon vagy egy irodában módosíthatók. Két, egyenként legfeljebb 20 kg-os csomag mehet a csomagtérbe, csomagonként MAD 5-től, és egy legfeljebb 40 × 50 × 16 cm-es kézipoggyász vihető fel a fedélzetre. A 4 év alatti gyerekek egy felnőtt ölében ingyen utaznak, felnőttenként egy; 4 éves kortól teljes árú jegyet kell venni nekik egy ülésre."
+    "Az e-jegyet nem kell kinyomtatni; az utazás napján mutassa be a CTM állomáson. A jegyek nem téríthetők vissza, de legkésőbb 12 órával az indulás előtt a weboldalon vagy egy irodában módosíthatók. Két, egyenként legfeljebb 20 kg-os csomag mehet a csomagtérbe, csomagonként MAD 5-től, és egy legfeljebb 40 × 50 × 16 cm-es kézipoggyász vihető fel a fedélzetre. A 4 év alatti gyerekek egy felnőtt ölében ingyen utaznak, felnőttenként egy; 4 éves kortól teljes árú jegyet kell venni nekik egy ülésre."
    ]
   },
   {
@@ -104,7 +104,7 @@
   },
   {
    "q": "Visszatéríthető a CTM buszjegy?",
-   "a": "Nem, a CTM jegyei nem téríthetők vissza, de az indulás előtt legfeljebb 12 órával a ctm.ma oldalon vagy egy irodában módosíthatók."
+   "a": "Nem, a CTM jegyei nem téríthetők vissza, de legkésőbb 12 órával az indulás előtt a ctm.ma oldalon vagy egy irodában módosíthatók."
   },
   {
    "q": "Kell nemzetközi vezetői engedély Marokkóban?",
@@ -145,7 +145,7 @@
   },
   {
    "label": "CTM: Súgó és GYIK",
-   "supports": "A jegyek az utazás előtt legfeljebb 12 órával online vagy egy irodában módosíthatók; nem téríthetők vissza; az e-jegyet nem kell kinyomtatni; a ctm.ma oldalon, a CTM irodáiban és buszpályaudvarain, valamint partnereken keresztül kaphatók; a 4 év alattiak egy felnőtt ölében ingyen utaznak, felnőttenként egy, 4 éves kortól teljes ár; kézipoggyász legfeljebb 40x50x16 cm; két, egyenként legfeljebb 20 kg-os feladott csomag; poggyász MAD 5-től. Az árak a szolgáltatástól és a vásárlás dátumától függően változnak (a CTM útvonaloldalai szerint)."
+   "supports": "A jegyek legkésőbb 12 órával az utazás előtt online vagy egy irodában módosíthatók; nem téríthetők vissza; az e-jegyet nem kell kinyomtatni; a ctm.ma oldalon, a CTM irodáiban és buszpályaudvarain, valamint partnereken keresztül kaphatók; a 4 év alattiak egy felnőtt ölében ingyen utaznak, felnőttenként egy, 4 éves kortól teljes ár; kézipoggyász legfeljebb 40x50x16 cm; két, egyenként legfeljebb 20 kg-os feladott csomag; poggyász MAD 5-től. Az árak a szolgáltatástól és a vásárlás dátumától függően változnak (a CTM útvonaloldalai szerint)."
   },
   {
    "label": "CTM: buszos utazás Marokkóban",
@@ -246,7 +246,7 @@
    "caption": "Rabat–Szalé villamos Rabat központjában"
   },
   "transport-morocco-5": {
-   "alt": "Fehér grand taxik sora egy tiznit-i taxiállomáson",
+   "alt": "Fehér grand taxik sora egy tiznití taxiállomáson",
    "caption": "Közös taxiállomáson várakozó grand taxik Tiznitben, Dél-Marokkóban"
   }
  },

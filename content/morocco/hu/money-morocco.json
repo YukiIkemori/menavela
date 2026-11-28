@@ -116,63 +116,63 @@
  "offers": [],
  "sources": [
   {
-   "label": "Bank Al-Maghrib: banknotes in circulation",
+   "label": "Bank Al-Maghrib: forgalomban lévő bankjegyek",
    "supports": "Forgalomban lévő bankjegyek a 2023-as, 2012-es, 2002-es és 1987-es sorozatból, valamint az 1996-os és 2005-ös 20 dirhamos bankjegyek, 10 (csak az 1987-es sorozatban), 20, 50, 100 és 200 dirhamos címletben; forgalomban lévő érmék a 2023-as, 2011-es, 2002-es, 1987-es és 1974-es sorozatból, a 2023-as sorozat 10 és 20 centime-os, ½, 1, 5 és 10 dirhamos címletben"
   },
   {
-   "label": "Bank Al-Maghrib: foreign banknotes exchange rate",
+   "label": "Bank Al-Maghrib: külföldi bankjegyek árfolyama",
    "supports": "Valutaárfolyamok dirhamban, vétel az ügyfelektől és eladás az ügyfeleknek: euró 10,0004 és 11,6220; amerikai dollár 9,12110 és 10,6001; angol font 11,9680 és 13,9080; a kanadai dollár és más valuták is szerepelnek"
   },
   {
-   "label": "UK Foreign Office (GOV.UK): Morocco entry requirements",
+   "label": "Brit külügyminisztérium (GOV.UK): marokkói beutazási feltételek",
    "supports": "A marokkói dirham zárt, nem konvertibilis valuta, amelyet Marokkón kívül nem könnyű váltani; a MAD 100 000 (kb. GBP 8000) vagy annál nagyobb értékű külföldi valutát be- és kilépéskor be kell jelenteni"
   },
   {
-   "label": "UK Foreign Office (GOV.UK): Morocco safety and security",
+   "label": "Brit külügyminisztérium (GOV.UK): biztonság Marokkóban",
    "supports": "Ne vigyen magával nagy összegű pénzt vagy értéktárgyakat; legyen óvatos az ATM-eknél, gyakori az agresszív kéregetés; gyakori a hitelkártyás csalás és a szélhámosság; a csalók a megvett árut gyengébb minőségűre cserélik; szélhámosságok; előre egyezzen meg a taxi viteldíjában, vagy ellenőrizze a taxiórát; csak hivatalos igazolvánnyal rendelkező idegenvezetőt fogadjon fel, gyakoriak a hivatalos idegenvezetőnek kiadó emberek"
   },
   {
-   "label": "German Federal Foreign Office: Morocco travel and safety advice",
+   "label": "Német Szövetségi Külügyminisztérium: utazási és biztonsági tanácsok – Marokkó",
    "supports": "A pénznem a marokkói dirham (MAD); a hitelkártyát széles körben elfogadják, különösen a turisztikai területeken; a kisebb szállodák és üzletek és a távoli régiók csak készpénzt fogadhatnak el; készpénzfelvétel hitelkártyával a megjelölt ATM-ekből; a betéti kártyák a bank feltételeitől függenek; külföldi valuta bejelentése MAD 100 000-től; legfeljebb MAD 2000 készpénz be- vagy kivitele"
   },
   {
-   "label": "Office des Changes: frequently asked questions (exporting dirhams; non-residents exporting foreign currency)",
+   "label": "Office des Changes: gyakori kérdések (dirham kivitele; külföldi valuta kivitele nem rezidensek által)",
    "supports": "A dirham be- és kivitele tilos, de az utazók legfeljebb MAD 2000 értékű dirhambankjegyet vihetnek be vagy ki; a külföldi nem rezidensek távozáskor kivihetik a behozott külföldi valutában lévő fizetőeszközöket, ha bejelentik a határon a vámnál, és a belépéskor tett behozatali nyilatkozattal igazolják"
   },
   {
-   "label": "Office des Changes: Instruction régissant l'activité de change de devises (15 June 2026)",
+   "label": "Office des Changes: Instruction régissant l'activité de change de devises (2026. június 15.)",
    "supports": "A pénzváltási tevékenységhez az Office des Changes engedélye kell; A (pénzváltó cégek), B és C (pénzforgalmi intézmények ügynökségei) és D (turisztikai vállalkozások, a recepciójukon) kategória; a valutaárfolyamok a Bank Al-Maghrib szabályai szerint alkudhatók, és ki kell függeszteni őket; minden műveletről bordereau de change; útlevél szükséges; az A, B és C kategória a nem rezidensektől visszaveheti a fel nem használt dirhamot a rávezetéssel ellátott behozatali nyilatkozat és hat hónapnál nem régebbi váltási bizonylatok alapján, nyilatkozat nélkül legfeljebb MAD 20 000-ig, a kikötőkben és repülőtereken pedig külföldre szóló beszállókártya felmutatásával útlevelenként legfeljebb MAD 2000-ig"
   },
   {
-   "label": "Visit Morocco (Moroccan National Tourist Office): useful information, currency",
+   "label": "Visit Morocco (Marokkói Nemzeti Idegenforgalmi Hivatal): hasznos információk, pénznem",
    "supports": "A dirham rövidítése DH vagy MAD; pénzváltás a repülőtereken, egyes szállodákban, bankokban és pénzváltókban, útlevél szükséges; a pénzváltásra minden városban a turisztikai tereken lévő pénzváltók a legjobbak; az ATM-ek elterjedtek; a Visa és a Mastercard kártyát a legtöbb szálloda, valamint egyes éttermek, üzletek és benzinkutak elfogadják; a kártyás jutalékot a kibocsátó intézmény határozza meg, általában 1%"
   },
   {
-   "label": "Ministry of Youth, Culture and Communication: e-ticket office for historic monuments",
+   "label": "Ifjúsági, Kulturális és Kommunikációs Minisztérium: a történelmi műemlékek e-jegyirodája",
    "supports": "Online jegyek a minisztérium műemlékeibe; látogatási idő 09:00-tól 17:00-ig; Bahia-palota, El Badi-palota és Volubilis: marokkói vagy Marokkóban élő felnőtt MAD 30, gyerek (7–13 éves) MAD 10, külföldi felnőtt MAD 100, külföldi gyerek (7–13 éves) MAD 50; chefchaoueni kasba: külföldi felnőtt MAD 80, külföldi gyerek MAD 40"
   },
   {
-   "label": "Fondation Nationale des Musées: Al Batha Museum of Islamic Arts",
+   "label": "Fondation Nationale des Musées: Al Batha Iszlám Művészeti Múzeum",
    "supports": "Fez; marokkóiaknak MAD 30, külföldieknek MAD 60, gyerekeknek MAD 15"
   },
   {
-   "label": "Jardin Majorelle: official ticket office",
+   "label": "Jardin Majorelle: hivatalos jegyiroda",
    "supports": "A Majorelle-kert, a Musée Pierre Bergé des arts berbères és a Musée Yves Saint Laurent Marrakech hivatalos jegyirodája; biztonsági figyelmeztetés, hogy fizetés előtt ellenőrizze az URL-t"
   },
   {
-   "label": "Jardin Majorelle: official site",
+   "label": "Jardin Majorelle: hivatalos weboldal",
    "supports": "Jegyek csak online kaphatók a tickets.jardinmajorelle.com oldalon; a nem engedélyezett oldalakon vett jegyek nem érvényesek"
   },
   {
-   "label": "CTM: Rabat–Chefchaouen by coach",
+   "label": "CTM: Rabat–Chefchaouen busszal",
    "supports": "254 km, kb. 6 óra, naponta 11 indulás, viteldíjak MAD 135-től"
   },
   {
-   "label": "CTM: Rabat–Marrakech by coach",
+   "label": "CTM: Rabat–Marrákes busszal",
    "supports": "Viteldíjak MAD 150-től"
   },
   {
-   "label": "Moroccan Customs (ADII): foreigners visiting Morocco",
+   "label": "Marokkói vámhatóság (ADII): Marokkóba látogató külföldiek",
    "supports": "A látogatók korlátozás nélkül, szabadon hozhatnak be külföldi valutát; a MAD 100 000 vagy annál nagyobb értékű bankjegyeket a belépési vámhivatalban be kell jelenteni, és a nyilatkozatot meg kell őrizni a kilépéskori igazoláshoz; a dirham be- és kivitele MAD 2000-ig megengedett"
   },
   {
@@ -180,15 +180,15 @@
    "supports": "92. cikk I. 39°: áfamentesség, visszatérítés útján, a nem rezidens magánszemélyek által Marokkóban vásárolt árukra távozáskor, a MAD 2000 vagy annál nagyobb, áfát is tartalmazó összegű vásárlásokra; kizárások (élelmiszerek és italok, dohányáru, gyógyszerek, foglalatlan drágakövek, fegyverek, magánjárművek és felszereléseik, kulturális javak); 124. cikk II.: a visszatérítés magáncégre is átruházható. A 2-06-574. számú rendelet 26. cikke: kiskereskedelmi, nem kereskedelmi célú vásárlás, ugyanazon a napon, ugyanannál az áfa-nyilvántartásba vett eladónál, amely vállalja az alaki teendőket; exportértékesítési bizonylat (eredeti és három másolat, számlák, előre bérmentesített boríték); az árut, a bizonylatot és a számlákat távozáskor, a vásárlást követő harmadik hónap végéig be kell mutatni a vámnál; a vám lebélyegzi; az eredetit a távozástól számított 30 napon belül el kell küldeni az adóhatóságnak; visszatérítés a bizonylaton megadott bankszámlára"
   },
   {
-   "label": "Le Jardin Marrakech: menu",
+   "label": "Le Jardin Marrakech: étlap",
    "supports": "A számlához további 7% szervizdíjat számolnak fel"
   },
   {
-   "label": "Nomad, Marrakech: menu",
+   "label": "Nomad, Marrákes: étlap",
    "supports": "A számlához 9% szervizdíjat számolnak fel"
   },
   {
-   "label": "Riad Laaroussa, Fes: rates",
+   "label": "Riad Laaroussa, Fez: árak",
    "supports": "Az árak nem tartalmazzák a 12 éves és idősebb vendégek után fizetendő helyi idegenforgalmi adót, amely személyenként és naponta MAD 30"
   }
  ],

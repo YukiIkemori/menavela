@@ -7,7 +7,7 @@
  "title": "Imlil és a Toubkal: egynapos út a Magas-Atlaszba, egy éjszaka vagy a csúcs",
  "description": "Egynapos út Marrákesből vagy egy éjszaka Imlilben, a Toubkal megmászása idegenvezetővel két nap alatt, a menedékház, transzferek, árak és évszakok.",
  "searchIntent": "Egynapos kirándulás, egy éjszaka vagy kétnapos Toubkal-mászás Imlilből idegenvezetővel, a menedékház, transzferek Marrákesből, árak és évszakok",
- "intro": "Imlil a Jbel Toubkal alatti zsákutca végén fekvő falu; a Toubkal 4167 méterével Észak-Afrika legmagasabb hegye, Imlil pedig a legegyszerűbb hely, ahol Marrákesből a Magas-Atlaszba léphet. A faluból öszvérutak vezetnek gyümölcsösökön, diófaligeteken és teraszos földeken át a környező falvakba, például Aroumdba, és a hágókon át a szomszédos völgyekbe. Egy egynapos kirándulás egy völgyi sétát és egy teraszon elfogyasztott ebédet ad. Egy éjszaka mellett a reggeli hűvösben sétálhat. Két éjszaka, amelyből az egyiket a 3207 méteren álló menedékházban tölti, idegenvezetővel a csúcsra viszi.",
+ "intro": "Imlil az út végén fekvő falu a Jbel Toubkal alatt; a Toubkal 4167 méterével Észak-Afrika legmagasabb hegye, Imlil pedig a legegyszerűbb hely, ahol Marrákesből a Magas-Atlaszba léphet. A faluból öszvérutak vezetnek gyümölcsösökön, diófaligeteken és teraszos földeken át a környező falvakba, például Aroumdba, és a hágókon át a szomszédos völgyekbe. Egy egynapos kirándulás egy völgyi sétát és egy teraszon elfogyasztott ebédet ad. Egy éjszaka mellett a reggeli hűvösben sétálhat. Két éjszaka, amelyből az egyiket a 3207 méteren álló menedékházban tölti, idegenvezetővel a csúcsra viszi.",
  "answer": "Ha csak ízelítőt szeretne a hegyekből, tegyen egynapos kirándulást vagy töltsön egy éjszakát Imlilben, és sétáljon el helyi idegenvezetővel Aroumdba és a hágókhoz. A Toubkal megmászásához foglaljon két éjszakát, egyet Imlilben és egyet egy csúcs alatti menedékházban, és még Marrákesből való indulás előtt foglaljon hivatásos idegenvezetőt. A Kasbah du Toubkal áprilistól októberig szervezi vezetett csúcsmászását, nyáron pedig az útvonal hómentes. Teljes ellátású csúcsmászása legalább két főtől fejenként EUR 310, és a nem a Kasbahban megszálló hegymászók EUR 50 túrapótdíjat fizetnek. Magánautója Marrákesből vagy a Menara repülőtérről Imlilbe autónként, legfeljebb négy főre egy irányban EUR 90.",
  "duration": "Egynapos kirándulás, 1 éjszaka a völgyi túrákhoz, 2 éjszaka a Toubkalhoz",
  "base": "Imlil falu, a csúcshoz egy éjszakával a Toubkal-menedékházban",
@@ -35,7 +35,7 @@
    "paragraphs": [
     "**Imlil** faluban vagy a közvetlenül fölötte lévő lejtőkön aludjon, hogy a túrák és a **Toubkal**-mászás az ajtaja előtt kezdődjenek.",
     "A hegyen két menedékház áll a csúcs alatt: a **Refuge Les Mouflons**, egy 3207 m-en álló magán-menedékház hálótermekkel, egyágyas és családi szobákkal és meleg zuhanyokkal, valamint a 3106 m-en álló Neltner-menedékház. A menedékházi éjszakát az idegenvezetőjével foglalja le.",
-    "A Kasbah du Toubkal, amely az ebben a kalauzban árazott transzfereket és vezetett csúcsmászásokat szervezi, minden számlához 5% hozzájárulást ad az imlili falusi egyesület és az Education For All javára. A [marokkói szálláskalauzunk](morocco/where-to-stay-morocco) bemutatja a szobákat a kirándulás előtti és utáni marrákesi éjszakákra."
+    "A Kasbah du Toubkal, amely az ebben a kalauzban árazott transzfereket és vezetett csúcsmászásokat szervezi, minden számlán 5% hozzájárulást számít fel az imlili falusi egyesület és az Education For All javára. A [marokkói szálláskalauzunk](morocco/where-to-stay-morocco) bemutatja a szobákat a kirándulás előtti és utáni marrákesi éjszakákra."
    ]
   },
   {
@@ -82,7 +82,7 @@
   },
   {
    "q": "Kell idegenvezető a Toubkalhoz?",
-   "a": "Menjen eggyel. A brit külügyminisztérium azt tanácsolja, hogy az Atlasz-hegységben tett túrákhoz fogadjon fel hivatásos idegenvezetőt, és az idegenvezető intézi a menedékházi éjszakát és az öszvéreket."
+   "a": "Igen, menjen idegenvezetővel. A brit külügyminisztérium azt tanácsolja, hogy az Atlasz-hegységben tett túrákhoz fogadjon fel hivatásos idegenvezetőt, és az idegenvezető intézi a menedékházi éjszakát és az öszvéreket."
   },
   {
    "q": "Mennyibe kerül egy vezetett Toubkal-mászás?",
@@ -141,7 +141,7 @@
  ],
  "offers": [
   {
-   "title": "Egynapos túra az Atlasz-hegységbe tevegolással",
+   "title": "Egynapos túra az Atlasz-hegységbe tevegeléssel",
    "location": "Marrákes",
    "fit": "Egynapos kirándulás Marrákesből az imlili völgybe és vissza azoknak az olvasóknak, akik éjszakázás nélkül nézik meg a Magas-Atlaszt."
   }
@@ -153,7 +153,7 @@
   },
   {
    "label": "Kasbah du Toubkal: szállás- és túraárak 2026. november 1. – 2027. október 31.",
-   "supports": "Legalább kétéjszakás foglalási szabály (egyetlen éjszakát akkor fogadnak el, ha egy-egy üres hely betöltendő); standard kétágyas szoba reggelivel és hammammal EUR 210; a Kasbahtól 500 m-re lévő Dar Imlil (szoba reggelivel) standard franciaágyas/kétágyas szoba EUR 135, a reggelit és a vacsorát a Dar Imlilben szolgálják fel; étkezés a szállóvendégeknek: ebéd EUR 25, vacsora EUR 30, vízzel, teával vagy kávéval; nem szállóvendégeknek: ebéd EUR 40, vacsora EUR 45; túrapótdíj nem szállóvendégeknek EUR 50; minden számlán 5% hozzájárulás a falusi egyesület és az Education For All javára; vezetett félnapos túra fejenként EUR 45 (legalább 2 fő); teljes nap idegenvezetővel, öszvérhajcsárral/szakáccsal és piknikkel EUR 95; Toubkal-csúcsmászás fejenként EUR 310 (legalább 2 fő), további túrázóknak EUR 245, az idegenvezetőt, a szakácsot, az öszvéreket, az öszvérhajcsárokat, az éjszakai szállást, az ételt és az italokat is tartalmazó teljes ár; magántranszfer Marrákesből vagy a Menara repülőtérről, 65 km-es út, autónként EUR 90 (legfeljebb 4 fő) egy irányban."
+   "supports": "Legalább kétéjszakás foglalási szabály (egyetlen éjszakát akkor fogadnak el, ha egy-egy üres hely betöltendő); standard franciaágyas szoba reggelivel és hammammal EUR 210; a Kasbahtól 500 m-re lévő Dar Imlil (szoba reggelivel) standard franciaágyas/kétágyas szoba EUR 135, a reggelit és a vacsorát a Dar Imlilben szolgálják fel; étkezés a szállóvendégeknek: ebéd EUR 25, vacsora EUR 30, vízzel, teával vagy kávéval; nem szállóvendégeknek: ebéd EUR 40, vacsora EUR 45; túrapótdíj nem szállóvendégeknek EUR 50; minden számlán 5% hozzájárulás a falusi egyesület és az Education For All javára; vezetett félnapos túra fejenként EUR 45 (legalább 2 fő); teljes nap idegenvezetővel, öszvérhajcsárral/szakáccsal és piknikkel EUR 95; Toubkal-csúcsmászás fejenként EUR 310 (legalább 2 fő), további túrázóknak EUR 245, az idegenvezetőt, a szakácsot, az öszvéreket, az öszvérhajcsárokat, az éjszakai szállást, az ételt és az italokat is tartalmazó teljes ár; magántranszfer Marrákesből vagy a Menara repülőtérről, 65 km-es út, autónként EUR 90 (legfeljebb 4 fő) egy irányban."
   },
   {
    "label": "Kasbah du Toubkal: transzferek és útleírás",

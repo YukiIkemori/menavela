@@ -1,0 +1,43 @@
+{
+ "title": "Ghiduri de călătorie Maroc: Marrakech, Fes, Chefchaouen și Sahara | MenaVela",
+ "description": "Ghiduri pentru Maroc despre Marrakech, Fes, Chefchaouen, Rabat, Essaouira, Atlasul Înalt și Sahara la Merzouga, cu intrarea în țară, trenuri și autocare, costuri, anotimpuri, Ramadan, mâncare și itinerarii de șapte și de zece zile.",
+ "heading": "Maroc",
+ "intro": "Marocul pune călătorii foarte diferite la doar câteva zile una de alta: medinele cu ziduri din Fes și Marrakech, orașul albastru Chefchaouen din munții Rif, capitala Rabat la Atlantic, portul bătut de vânt Essaouira, satele de sub Toubkal din Atlasul Înalt și kasbahurile și dunele din sud, la Ait Ben Haddou și Merzouga. Aceste ghiduri acoperă intrarea în țară, felul în care trenurile, autocarele și șoferii leagă orașele, cât costă o călătorie cu totul inclus, cele mai bune luni, Ramadanul și sărbătorile, ce să mâncați, siguranța și itinerarii de șapte și de zece zile.",
+ "regions": [
+  {
+   "slug": "north-and-imperial-cities",
+   "name": "Rabat, Fes și nordul",
+   "intro": "Capitala de la Atlantic, vechea medină din Fes și orașul albastru Chefchaouen din munții Rif."
+  },
+  {
+   "slug": "marrakech-atlas-and-coast",
+   "name": "Marrakech, Atlasul Înalt și Essaouira",
+   "intro": "Orașul roșu, satele berbere de sub Toubkal și portul atlantic Essaouira."
+  },
+  {
+   "slug": "south-and-sahara",
+   "name": "Sudul și Sahara",
+   "intro": "Ouarzazate, satul fortificat Ait Ben Haddou și dunele Erg Chebbi de la Merzouga."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinații",
+   "title": "Unde să mergeți în Maroc",
+   "description": "Alegeți orașele, câte nopți cere fiecare și trenurile, autocarele și drumurile care le leagă."
+  },
+  {
+   "slug": "planning",
+   "name": "Planificați călătoria",
+   "title": "Luați mai întâi deciziile importante",
+   "description": "Intrarea în țară, anotimpurile, transportul, costurile, Ramadanul și sărbătorile, mâncarea, banii și siguranța."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerarii",
+   "title": "Trasee cu timp pentru fiecare oprire",
+   "description": "Planuri de șapte și de zece zile, cu nopțile și zilele de transfer."
+  }
+ ]
+}
