@@ -108,3 +108,10 @@ a perfect half-guide. Report back: per slug, checks result, photos count, source
 - The shared advisory wording above was corrected: the UK line covers the Syrian border only (3 km); Canada's covers
   5 km of both borders plus non-essential travel to Zarqa and Mafraq governorates. Use the corrected sentence.
 - "JETT does not run to X" must be checked against https://www.jett.com.jo/api/v2/live-schedule, not the home-page tiles.
+- Precheck patterns (Amman): the RJ City Terminal Shuttle is for Royal Jordanian passengers only; the QAIA
+  ride-hailing booth names no app (don't name one); JETT fares are per adult (child JOD 7.6 on the Petra route);
+  Jerash is "about 45 km" from Amman.
+- Auswärtiges Amt: use .../jordaniensicherheit/218008 (the -212756 link redirects elsewhere). Canada also covers all
+  areas east of Ruwaished. custodia.org is 403: Vatican News (Jan 2026) is the readable stand-in for Mount Nebo.
+- KAYAK weeknight averages, stars and landmarks are NOT sources: use the hotel's own site, or a price band without a
+  figure. In budgets, a room without a hotel-site rate is left out of the total and said plainly.
