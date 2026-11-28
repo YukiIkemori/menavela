@@ -1,0 +1,43 @@
+{
+ "title": "Reiseguider til Jordan: Petra, Wadi Rum, Dødehavet og Amman | MenaVela",
+ "description": "Guider til Amman, Petra, Wadi Rum, Dødehavet, Aqaba, Jerash og Madaba, med innreise og Jordan Pass, busser og leiebil, kostnader, årstider, mat og reiseruter på sju og ti dager.",
+ "heading": "Jordan",
+ "intro": "Jordan er et kompakt land du kan krysse fra nord til sør på en dags kjøring: Amman og den romerske byen Jerash i nord, Dødehavet og mosaikkene i Madaba nedenfor, og den uthogde byen Petra, ørkenen Wadi Rum og Rødehavet ved Aqaba i sør. Disse guidene dekker innreise og Jordan Pass, hvordan busser, drosjer og leiebiler knytter severdighetene sammen, hva en reise koster alt inkludert, de beste månedene, ramadan og helligdagene, hva du bør spise, sikkerhet og reiseruter på sju og ti dager.",
+ "regions": [
+  {
+   "slug": "amman-and-north",
+   "name": "Amman og nord",
+   "intro": "Hovedstaden med citadellet og det romerske teateret, og den romerske byen Jerash en time nordover."
+  },
+  {
+   "slug": "dead-sea-and-kings-highway",
+   "name": "Dødehavet og Kongeveien",
+   "intro": "Den laveste strandlinjen på jorden, mosaikkbyen Madaba og Nebofjellet over Jordandalen."
+  },
+  {
+   "slug": "petra-and-the-south",
+   "name": "Petra, Wadi Rum og Aqaba",
+   "intro": "Nabateernes by Petra, den røde ørkenen Wadi Rum og havnebyen Aqaba ved Rødehavet."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Reisemål",
+   "title": "Hvor du bør reise i Jordan",
+   "description": "Velg stedene, hvor mange netter hvert av dem trenger, og veiene og bussene som forbinder dem."
+  },
+  {
+   "slug": "planning",
+   "name": "Planlegg reisen",
+   "title": "Ta de viktige valgene først",
+   "description": "Innreise og Jordan Pass, årstider, transport, kostnader, ramadan og helligdager, mat og sikkerhet."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reiseruter",
+   "title": "Ruter med tid til å bli",
+   "description": "Planer på sju og ti dager med netter og transferdager."
+  }
+ ]
+}
