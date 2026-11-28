@@ -2,7 +2,7 @@
 
 Ask (Yuki, 2026-11-28): write the full English edition for the UAE, article choice and structure based on
 AsiaVela's Uzbekistan edition (20 guides, `YukiIkemori/mononippon` `asiavela/content/uzbekistan`, read-only).
-English only; `uae` stays `hidden`; the site stays noindex. Verification by Codex through dots.
+English only; `uae` stays `hidden`; the site stays noindex. Verification by a separate Claude thread (Yuki, 2026-11-28: no Codex check).
 
 | Kind | Slug | Region | Booking decision it answers |
 |---|---|---|---|

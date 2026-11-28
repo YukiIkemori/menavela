@@ -1,0 +1,86 @@
+{
+ "stops": [
+  {
+   "id": "mezairaa",
+   "at": [
+    53.7805,
+    23.1389
+   ],
+   "name": "Mezaira'a (Liwa)",
+   "label": "w",
+   "nights": 1
+  }
+ ],
+ "via": [
+  {
+   "id": "abudhabi",
+   "at": [
+    54.3705,
+    24.4764
+   ],
+   "name": "Abu Dhabi",
+   "guide": "abu-dhabi",
+   "label": "e",
+   "indexGuide": false
+  },
+  {
+   "id": "madinatzayed",
+   "at": [
+    53.7047,
+    23.652
+   ],
+   "name": "Madinat Zayed",
+   "label": "w"
+  },
+  {
+   "id": "moreeb",
+   "at": [
+    53.7866,
+    22.9805
+   ],
+   "name": "Moreeb Dune",
+   "label": "e"
+  }
+ ],
+ "legs": [
+  {
+   "mode": "road",
+   "path": [
+    "abudhabi",
+    [
+     54.5,
+     24.36
+    ],
+    [
+     54.45,
+     24.22
+    ],
+    [
+     54.2,
+     24.1
+    ],
+    [
+     53.85,
+     23.95
+    ],
+    "madinatzayed",
+    "mezairaa"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "mezairaa",
+    "moreeb"
+   ],
+   "daytrip": true
+  }
+ ],
+ "legend": "se",
+ "bbox": [
+  53.2,
+  22.8,
+  54.8,
+  24.65
+ ]
+}
