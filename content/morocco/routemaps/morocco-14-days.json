@@ -50,9 +50,25 @@
     -5.987,
     31.373
    ],
-   "name": "Dades gorges",
-   "label": "se",
-   "nights": 1
+   "name": "Desert tour stop",
+   "label": "s",
+   "nights": 1,
+   "names": {
+    "de": "Halt der Tour",
+    "fr": "Étape du circuit",
+    "it": "Tappa del tour",
+    "es": "Parada del circuito",
+    "sv": "Ökenturens stopp",
+    "nl": "Stop van de tour",
+    "da": "Ørkenturens stop",
+    "no": "Ørkenturens stopp",
+    "fi": "Retken pysähdys",
+    "pl": "Postój wycieczki",
+    "pt": "Etapa do circuito",
+    "cs": "Zastávka zájezdu",
+    "hu": "A túra megállója",
+    "ro": "Oprire a circuitului"
+   }
   },
   {
    "id": "marrakech",
@@ -148,7 +164,10 @@
     34.0735
    ],
    "name": "Volubilis",
-   "label": "n"
+   "label": "n",
+   "names": {
+    "pl": "Wolubilis"
+   }
   },
   {
    "id": "meknes",
@@ -164,7 +183,7 @@
     "it": "Meknès",
     "es": "Mequinez",
     "pt": "Meknès",
-    "pl": "Meknes",
+    "pl": "Mekines",
     "cs": "Meknes",
     "hu": "Meknesz",
     "fi": "Meknès",
