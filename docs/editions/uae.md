@@ -51,3 +51,37 @@
 - Region map (first-trip, best-time, where-to-stay) and Dubai area map built from OSM; routes.json written.
   Staged in docs/research/uae-staged/ until publication because validate.py rejects them for hidden guides
   (see its README). Dubai background site/geo/cities/dubai.json; specs in docs/research/area-maps/.
+
+## English review (Claude, 2026-11-28)
+
+- Stage: **english-reviewed**. All 21 guides marked reviewed (`review.factCheckedOn`, `photosApprovedOn`,
+  `offersCheckedOn` 2026-11-28; `review.status` and registry `published`). The UAE stays **hidden** (noindex, not in
+  the sitemap); publishing is a separate step (`menavela-publish`). Translations start from the commit that merges
+  this review into `main`.
+- Process (skill `menavela-review-english`): independent audit and sample; offer check (8 offers removed, 5
+  reworded, new ones only with a search snippet tying code to title); two photo checks; five blind editors writing a
+  numbered contract per guide; fix packets; a consistency sync (62 strings; trip-cost "from about" AED 3,610 / 5,750
+  / 12,040 for two); photo fixes (17 items, 7 replaced); fresh checklist checkers; a second and last fix round.
+  `claims.py check uae`: 0 problems.
+- Key fixes: Dubai-Abu Dhabi buses E101 AED 25 each way, E100 AED 30 from Dubai and AED 25 back; Dubai-RAK about
+  2-2.5 h, RAK buses hourly from 07:30; Al Ain Main Bus Station naming; Qasr Al Hosn AED 31.5; desert evening from
+  AED 795 per adult (Platinum Heritage) priced into the Dubai and first-trip totals; RAK tourism fee AED 15 (u.ae);
+  7-day plan leads with its own total (about AED 6,940 for two); trip-cost day 6 is the Louvre and Qasr Al Watan.
+- OPEN-OK (no readable official page; the text gives the reader a step): Louvre and Zayed National Museum prices
+  (403), Qasr Al Watan hours (JavaScript), bus frequencies and last buses (S'hail app), Etihad Rail fares to Liwa,
+  visa-on-arrival nationality list (u.ae unreadable), Grand Prix ticket prices, Fujairah taxi fares.
+- Open polish items: Yas parks, Abrahamic Family House and mangroves; chebab, souk hours and size, Al Ain shuttle and
+  food places; sea temperatures; Oman exit fee from the UAE side; Abu Dhabi New Year fireworks and Al Dhafra visitor
+  details; Dibba/Masafi and an all-year east-coast dish; Hatta lodge rate, food places and honey centre fee; drinking
+  water and pharmacies; Liwa road distance; tip amounts; Salik price (Cloudflare); AUH airport bus and DXB-Downtown
+  time; a named hammour place; Al Mrzab menu, where residents eat, Friday brunch; trip-cost dinner bases and the data
+  pack; where-to-stay rate bands that differ.
+- Dated items to refresh before translation is published: Liwa stations opening 30 November, Grand Prix 4-6
+  December, the 2-3 December holiday, the New Year plans and the Dubai World Cup early-bird tickets until 31 December
+  are written as future events and become past tense after those dates. Eid al-Fitr 2027 (about 8-11 March) is an
+  expectation; the UAE has not announced it.
+- For Yuki: Viator offers were confirmed by search snippets only; hotel rates are dated KAYAK snapshots; Rove's own
+  page prints "AED 10 Tourism Dirham" for all four hotels, including Al Marjan in RAK, while u.ae gives RAK AED 15
+  (the guides use AED 15); dubai-3 and uae-trip-cost-4 are public-domain photos that Commons tags {{NoFoP-UAE}} (no
+  freedom of panorama for buildings in the UAE): keep or replace is your call.
+- Scratch (not committed): `.work/review/uae/`.
