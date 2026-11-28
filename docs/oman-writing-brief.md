@@ -47,11 +47,14 @@ thread prechecks afterwards, so record honestly what you could and could not ver
 - UK FCDO (updated 18 Nov 2026): regional tensions since conflict began in early 2026, risk of attacks across the region
   at short notice, possible flight cancellations and airspace closures; flash floods in wadis Oct–Mar (check the
   forecast, avoid for a day after heavy rain); no alcohol in public, zero drink-driving; wandering camels on roads.
-- Germany and the US: the health-and-safety worker reads them (auswaertiges-amt.de Oman Reise- und Sicherheitshinweise;
-  travel.state.gov) and reports back; until then do not state their position.
+- Germany (Auswärtiges Amt, 28.11.2026): advises against travel to the Musandam exclave and the immediate Yemen
+  border region; warns airspace may close again as in spring 2026. US: travel.state.gov returns 403; do not state it.
+- Entry (owner entry-oman): visa-free stay 14 days for listed nationalities (fm.gov.om), not extendable; otherwise
+  the tourist e-visa at evisa.rop.gov.om. Link entry-oman for details.
 - Shared wording (once per guide, where it changes a booking): "Governments differ: Canada advises against
   non-essential travel to Oman as a whole; France advises against the Salalah region, Duqm, Musandam and the Yemen
-  border except for an imperative reason; the UK warns of regional tensions that can close airspace at short notice.
+  border except for an imperative reason; Germany advises against travel to Musandam and the immediate Yemen
+  border region; the UK warns of regional tensions that can close airspace at short notice.
   Read [health and safety](oman/health-and-safety-oman) and your own government's advice before you book."
 - salalah and musandam guides are still written, but open with France's advice plainly; they are not linked from
   other guides as recommended stops. No route to the Yemen border or Duqm.
