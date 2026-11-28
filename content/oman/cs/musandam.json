@@ -13,13 +13,13 @@
  "base": "Khasab, u přístavu",
  "season": "Musandam je zimní destinace: ománská zima trvá od listopadu do začátku března a nejrušnějšími měsíci společnosti National Ferries Company na Musandamu jsou listopad až únor. Léto, od června do srpna, přináší v nížinách 35–45 °C.",
  "cta": "Nejdříve si přečtěte doporučení své vlády; pokud pojedete, rezervujte let nebo trajekt do Khasabu, potom dvě noci ve městě a den na lodi dhau.",
- "stayText": "Porovnejte ubytování v {places}. Obě noci strávte v Khasabu, u přístavu, odkud vyplouvají lodě dhau.",
+ "stayText": "Porovnejte ubytování: {places}. Obě noci strávte v Khasabu, u přístavu, odkud vyplouvají lodě dhau.",
  "keywords": [
   "Musandam cestovní doporučení",
   "Khasab plavba lodí dhau",
   "Khor Ash Sham",
   "Telegraph Island Musandam",
-  "pevnost Khasab",
+  "hrad Khasab",
   "kde se ubytovat v Khasabu"
  ],
  "sections": [
@@ -43,7 +43,7 @@
    "paragraphs": [
     "Plavba na tradiční lodi dhau je tím pravým způsobem, jak Musandam poznat. Celodenní výlet míří do Khor Ash Sham, zátoky 17 km od přístavu Khasab, kolem malých rybářských vesnic, jako jsou Nadafi a Qanaha. Voda v zátoce je klidná, takže den zahrnuje koupání a šnorchlování a někdy i kajak nebo rybaření. Kolem lodí často vyskakují delfíni a právě jejich pozorování sem láká většinu návštěvníků.",
     "Telegraph Island, Jazirat al Maqlab, je druhou dominantou plavby: Britové sem v roce 1864 položili první telegrafní kabel na jeho trase z Indie do Iráku a ostrov byl deset let obsazen posádkou. Zbytky budovy stanice stojí dodnes.",
-    "Khasab Tours, provozovatel působící na Musandamu od roku 1992, pořádá celodenní plavbu na sdílené lodi dhau z přístavu Khasab za OMR 20 na dospělého. Nastupuje se v 09:00, vyplouvá se v 09:30 a zpět jste v 16:00, s pozorováním delfínů a zastávkami na koupání a šnorchlování u ostrovů Telegraph Island a Seebi Island. Cena zahrnuje oběd formou bufetu, ovoce, nealkoholické nápoje, čaj a kávu, šnorchlovací masky a ploutve, záchranné vesty a ručníky; vyzvednutí v hotelu je možné na požádání. Její půldenní plavba vyplouvá v 09:15 a zpět je ve 13:00, s jednou zastávkou na koupání a občerstvením."
+    "Khasab Tours, provozovatel působící na Musandamu od roku 1992, pořádá celodenní plavbu na sdílené lodi dhau z přístavu Khasab za OMR 20 na dospělého. Nastupuje se v 09:00, vyplouvá se v 09:30 a zpět jste v 16:00, s pozorováním delfínů a zastávkami na koupání a šnorchlování u ostrovů Telegraph Island a Seebi Island. Cena zahrnuje oběd formou bufetu, ovoce, nealkoholické nápoje, čaj a kávu, šnorchlovací masky a ploutve, záchranné vesty a ručníky; vyzvednutí v hotelu je možné na požádání. Jeho půldenní plavba vyplouvá v 09:15 a zpět je ve 13:00, s jednou zastávkou na koupání a občerstvením."
    ]
   },
   {
@@ -103,7 +103,7 @@
    "mealPlan": "Dopoledne v den ve městě."
   },
   {
-   "name": "Mishkak",
+   "name": "Miškak",
    "description": "Špízy z masa, kuřete nebo ryby, marinované v česneku, zázvoru a koření a grilované na dřevěném uhlí, jedené s chilli nebo tamarindovou omáčkou a chlebem; levné pouliční jídlo.",
    "whereToLook": "Stánky s grilem a malé restaurace ve městě Khasab.",
    "mealPlan": "Večeře v den návštěvy hradu."
@@ -122,7 +122,7 @@
    "supports": "Aktualizováno 29. října 2026: cesty do regionů Salalah, Duqm a Musandam a k hranici s Jemenem se nedoporučují, pokud k nim není naléhavý důvod"
   },
   {
-   "label": "Auswärtiges Amt: Oman, Reise- und Sicherheitshinweise",
+   "label": "Německé spolkové ministerstvo zahraničí (Auswärtiges Amt): Oman, Reise- und Sicherheitshinweise",
    "supports": "Stav k 28. listopadu 2026: cesty do exklávy Musandam u Hormuzského průlivu a do bezprostředního pohraničí s Jemenem se nedoporučují"
   },
   {
@@ -130,7 +130,7 @@
    "supports": "Vyhněte se cestám do Ománu, které nejsou nezbytné, kvůli nestabilní bezpečnostní situaci v regionu; naposledy aktualizováno 6. srpna 2026"
   },
   {
-   "label": "UK FCDO: cestovní doporučení pro Omán",
+   "label": "Britské ministerstvo zahraničí (FCDO): cestovní doporučení pro Omán",
    "supports": "Regionální napětí: možné rušení letů, uzavření vzdušného prostoru a narušení cestování; letiště a vzdušný prostor mohou být uzavřeny v krátké lhůtě"
   },
   {
@@ -207,7 +207,7 @@
   },
   {
    "label": "Oman Observer: 5 street foods to try when in Oman",
-   "supports": "Mishkak z kuřete, hovězího, skopového nebo ryby, který prodejci prodávají levně, s chlebem a pálivou omáčkou."
+   "supports": "Miškak z kuřete, hovězího, skopového nebo ryby, který prodejci prodávají levně, s chlebem a pálivou omáčkou."
   },
   {
    "label": "Experience Oman (Ministerstvo kulturního dědictví a cestovního ruchu): O Ománu",

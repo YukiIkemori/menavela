@@ -13,7 +13,7 @@
  "base": "Nizwa, nebo resort či penzion u Al Khitaym na okraji kaňonu",
  "season": "Na hoře je v zimě chladno a v létě mírně, kdy návštěvníci kempují u okraje kaňonu, aby unikli vedru; v kterékoli sezóně choďte brzy ráno, protože polední slunce je na stezce silné.",
  "cta": "Vyjeďte z Nizwy nejpozději v 06:30 s vodou a plnou nádrží, dopoledne projděte Balcony Walk a dolů sjeďte přes Misfat al Abriyeen a Al Hamru.",
- "stayText": "Porovnejte ubytování v {places}. Kvůli západu slunce a brzké procházce spěte na okraji kaňonu, na jednodenní výlet v Nizwě.",
+ "stayText": "Porovnejte ubytování: {places}. Kvůli západu slunce a brzké procházce spěte na okraji kaňonu, kvůli jednodennímu výletu v Nizwě.",
  "keywords": [
   "Jebel Shams Balcony Walk",
   "Jebel Shams výlet z Nizwy",
@@ -47,7 +47,7 @@
   {
    "title": "Misfat al Abriyeen, Al Hamra a jeskyně Al Hoota",
    "paragraphs": [
-    "**Misfat al Abriyeen** leží na svahu nad Al Hamrou, vesnice domů z kamene a malty sarooj nad hlubokou palmovou oázou. Její jméno znamená místo, které se vyhýbá větru; pramen napájí zavlažovací kanály falaj, které zavlažují datlové palmy, banánovníky, mangovníky, granátovníky, fíkovníky a pomerančovníky, a každá rodina odebírá svůj podíl vody podle rozpisu, ve dne i v noci. Auto nechte nahoře a sejděte dolů uličkami a podél kanálu falaj. Vesnice je obydlená, proto se oblékejte skromně a u domů ztište hlas a fotoaparát mějte stranou.",
+    "**Misfat al Abriyeen**, vesnice domů z kamene a malty sarúdž nad hlubokou palmovou oázou, leží na svahu nad Al Hamrou. Její jméno znamená místo, které se vyhýbá větru; pramen napájí zavlažovací kanály falaj, které zavlažují datlové palmy, banánovníky, mangovníky, granátovníky, fíkovníky a pomerančovníky, a každá rodina odebírá svůj podíl vody podle rozpisu, ve dne i v noci. Auto nechte nahoře a sejděte dolů uličkami a podél kanálu falaj. Vesnice je obydlená, proto se oblékejte skromně a u domů ztište hlas a fotoaparát mějte stranou.",
     "**Al Hamra** pod ní je staré město z nepálených cihel s vysokými domy podél uliček na okraji palmových zahrad. **Numismatické muzeum Al Hamra** v pevnosti Al Ghanimah sleduje ománské peníze od směnného obchodu po bankovky ve dvou patrech; je otevřeno denně od 09:00 do 12:30 a od 15:00 do 17:00, za OMR 2 pro zahraniční návštěvníky a zdarma pro děti do 12 let.",
     "**Jeskyně Al Hoota** u Al Hamry je druhou největší jeskyní v Ománu. Do jejích síní nyní vozí návštěvníky elektrická vozítka a vedle ní byl otevřen zábavní park. Jeskyně je dobrou zastávkou, pokud se počasí zhorší. Ceny vstupenek ani návštěvní doba pro ni nejsou zveřejněny; než vyrazíte, zeptejte se v hotelu v Nizwě nebo v Al Hamře na časy pro daný den. Britská vláda varuje, že vádí po silném dešti od října do března náhle zaplavuje voda; nejméně den po bouři se silnicím ve vádí vyhýbejte."
    ]
@@ -156,7 +156,7 @@
   },
   {
    "label": "Oman Observer: The timeless beauty of Misfat al Abriyeen (28. července 2024)",
-   "supports": "Horská silnice s výhledy na Al Hamru; staré domy z kamene a malty sarooj; Misfah znamená místo, které se vyhýbá větru; pramen a kanály falaj, o které se rodiny dělí podle rozpisu ve dne i v noci; palmy, pomeranče, manga, granátová jablka, fíky, olivy a banány; kavárna s výhledem na kanál falaj a staré domy; Al Hamra známá jeskyní Al Hoota a terasami."
+   "supports": "Horská silnice s výhledy na Al Hamru; staré domy z kamene a malty sarúdž; Misfah znamená místo, které se vyhýbá větru; pramen a kanály falaj, o které se rodiny dělí podle rozpisu ve dne i v noci; palmy, pomeranče, manga, granátová jablka, fíky, olivy a banány; kavárna s výhledem na kanál falaj a staré domy; Al Hamra známá jeskyní Al Hoota a terasami."
   },
   {
    "label": "Ministerstvo kulturního dědictví a cestovního ruchu (Experience Oman): numismatické muzeum Al Hamra",
@@ -171,7 +171,7 @@
    "supports": "Stezka Jebel Shams a výstup na Jebel Shams mezi ománskými turistickými trasami; Jebel Shams pro skalní lezení a slaňování; sledujte počasí."
   },
   {
-   "label": "UK FCDO: bezpečnost v Ománu",
+   "label": "Britské ministerstvo zahraničí (FCDO): bezpečnost v Ománu",
    "supports": "Dobře vybavené auto s pohonem všech kol (4WD) na výlety do pouště a hor, s vodou a telefonem; držet se značených turistických stezek; toulaví velbloudi a kozy na silnicích; vádí náchylná k bleskovým povodním po silném dešti od října do března, vyhýbat se jim nejméně jeden den poté."
   },
   {
@@ -179,7 +179,7 @@
    "supports": "Cesty do regionu Salalah, do Duqmu, na Musandam a k hranici s Jemenem se nedoporučují, pokud k nim není naléhavý důvod (stránka ve francouzštině, aktualizováno 29. října 2026)."
   },
   {
-   "label": "Německý spolkový úřad pro zahraniční věci: cestovní a bezpečnostní doporučení pro Omán (v němčině)",
+   "label": "Německé spolkové ministerstvo zahraničí: cestovní a bezpečnostní doporučení pro Omán (v němčině)",
    "supports": "Nedoporučuje cesty do exklávy Musandam a do bezprostředního pohraničí s Jemenem (stránka v němčině)."
   },
   {
@@ -195,7 +195,7 @@
    "supports": "Nizwa 1,5 hodiny jízdy od Muscatu."
   },
   {
-   "label": "UK FCDO: cestovní doporučení pro Omán",
+   "label": "Britské ministerstvo zahraničí (FCDO): cestovní doporučení pro Omán",
    "supports": "Regionální napětí od konfliktu, který začal na začátku roku 2026; letiště a vzdušný prostor se mohou v krátké době uzavřít."
   },
   {

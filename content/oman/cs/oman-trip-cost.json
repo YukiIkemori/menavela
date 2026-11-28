@@ -13,7 +13,7 @@
  "base": "Muscat, Nizwa, pouštní kemp ve Wahiba Sands a Sur, s výletem na Jebel Shams z Nizwy a pobřežní silnicí zpět na letiště Muscat 7. den.",
  "season": "Ceny jsou nejnižší ceny, které KAYAK a Discover Cars zobrazily 28. listopadu 2026, takže pro vaše termíny se budou lišit; Discover Cars uvádí prosinec jako nejdražší měsíc pro auta.",
  "cta": "Vyberte si úroveň a pak rezervujte pouštní kemp, pozorování želv v Ras al Jinz a půjčené auto.",
- "stayText": "Porovnejte pokoje v {places} pro své vlastní termíny. Tři výše uvedené úrovně jmenují hotely, které jsme ocenili.",
+ "stayText": "Porovnejte pokoje pro své vlastní termíny v těchto místech: {places}. Tři výše uvedené úrovně jmenují hotely, které jsme ocenili.",
  "keywords": [
   "náklady na cestu do Ománu",
   "Omán rozpočet",
@@ -58,7 +58,7 @@
    ],
    "bullets": [
     "**Pokoje, asi OMR 170.** Crowne Plaza Muscat (od USD 58 za noc), Golden Tulip Nizwa (od USD 61), Arabian Oryx Camp u Al Wasil (od USD 144) a Best Western Sur (od USD 61). Šest nocí vyjde asi na USD 443.",
-    "**Jídlo, asi OMR 170.** Asi OMR 12 denně na osobu, podle našeho odhadu na snídani v kavárně, místní oběd a večeři u stolu, například šuvu nebo mishkak v ománské restauraci v Mutrahu.",
+    "**Jídlo, asi OMR 170.** Asi OMR 12 denně na osobu, podle našeho odhadu na snídani v kavárně, místní oběd a večeři u stolu, například šuvu nebo miškak v ománské restauraci v Mutrahu.",
     "**Auto, asi OMR 95.** SUV střední třídy, například Peugeot 3008, za asi USD 42 denně, jak ho Discover Cars nabízel na letišti, na šest dní (asi USD 250).",
     "**Památky, asi OMR 65.** Stejných pět vstupenek, OMR 33 na osobu.",
     "**Rezerva, asi OMR 50.** 10 % na svačiny, spropitné, loď ve Wadi Shab a SIM kartu."
@@ -193,7 +193,7 @@
   },
   {
    "label": "KAYAK: Sand Delight Camp",
-   "supports": "Od USD 106 za noc. Nabídky od USD 106 za noc, za noc včetně poplatků, 2 hosté, 1 pokoj; beduínské stany; tradiční beduínská kuchyně; čaj a káva zdarma; snídaně a večeře formou bufetu každý den; jízda na velbloudech a pouštní safari za příplatek; parkování zdarma; 10 minut jízdy od Al Wasil a 180 km od Mezinárodního letiště Muscat."
+   "supports": "Od USD 106 za noc. Nabídky od USD 106 za noc, za noc včetně poplatků, 2 hosté, 1 pokoj; beduínské stany; tradiční beduínská kuchyně; čaj a káva zdarma; snídaně a večeře formou bufetu každý den; jízda na velbloudech a pouštní safari za příplatek; parkování zdarma; 10 minut jízdy od Al Wasil a 180 km od mezinárodního letiště Muscat."
   },
   {
    "label": "KAYAK: Arabian Oryx Camp",
@@ -212,7 +212,7 @@
    "supports": "Nabídky od USD 61 za noc (uvedeno jako Best Western Sur), za noc včetně poplatků."
   },
   {
-   "label": "GOV.UK (FCDO): cestovní doporučení pro Omán, bezpečnost",
+   "label": "Britské ministerstvo zahraničí (FCDO): cestovní doporučení pro Omán, bezpečnost",
    "supports": "Regionální napětí; letiště a vzdušný prostor mohou být uzavřeny v krátké lhůtě; výlety autem do pouště a hor mohou být bez dobře vybaveného vozu s pohonem všech kol (4WD) nebezpečné."
   },
   {
@@ -236,7 +236,7 @@
    "supports": "Nabídky od USD 84 za noc, za noc včetně poplatků, 2 hosté, 1 pokoj."
   },
   {
-   "label": "Auswärtiges Amt: Oman, Reise- und Sicherheitshinweise",
+   "label": "Německé spolkové ministerstvo zahraničí (Auswärtiges Amt): Oman, Reise- und Sicherheitshinweise",
    "supports": "Cesty do exklávy Musandam a do bezprostředního pohraničí s Jemenem se nedoporučují."
   },
   {
@@ -244,7 +244,7 @@
    "supports": "Zpáteční lety Londýn–Muscat stály za posledních 12 měsíců od GBP 458 do GBP 667, v průměru GBP 547; nejlevnějším měsícem byl leden s GBP 478 za zpáteční let (zjištěno 28. listopadu 2026)."
   },
   {
-   "label": "UK FCDO: cestovní doporučení pro Omán",
+   "label": "Britské ministerstvo zahraničí (FCDO): cestovní doporučení pro Omán",
    "supports": "Regionální napětí: buďte připraveni na možné rušení letů, uzavření vzdušného prostoru a narušení cestování; letiště a vzdušný prostor mohou být uzavřeny v krátké lhůtě."
   },
   {
@@ -277,7 +277,7 @@
   },
   {
    "label": "Oman Observer: Wadi Shab tourist area, what visitors can expect now (25. října 2023)",
-   "supports": "Podle výšky hladiny se návštěvníci na druhou stranu od parkoviště převážejí lodí za symbolické jízdné, které zahrnuje i cestu zpět."
+   "supports": "Podle výšky hladiny se návštěvníci od parkoviště převážejí lodí na druhý břeh za symbolické jízdné, které zahrnuje i cestu zpět."
   }
  ],
  "airport": {

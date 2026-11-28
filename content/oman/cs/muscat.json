@@ -13,7 +13,7 @@
  "base": "Mutrah, u nábřeží a súku, nebo Qurum, u pláže a Královské opery",
  "season": "Od listopadu do začátku března je mírná sezóna, kdy v Muscatu bývá v průměru kolem 26°C, a nejlepší doba na procházky po nábřeží a starém městě; od června do srpna dosahují teploty v nížinách obvykle od 35 do 45°C, proto si prohlídky nechte na brzké ráno a na večer.",
  "cta": "Rezervujte si dvě noci v Mutrahu nebo v Qurumu, jedno dopoledne před 11:00 si nechte na Velkou mešitu a za soumraku se projděte po nábřeží Mutrah Corniche.",
- "stayText": "Porovnejte ubytování v {places}. Na obě noci si nechte jednu základnu.",
+ "stayText": "Porovnejte ubytování: {places}. Na obě noci si nechte jednu základnu.",
  "keywords": [
   "Muscat dva dny",
   "Velká mešita sultána Kábúse návštěvní hodiny",
@@ -40,14 +40,14 @@
    "title": "Mutrah: nábřeží, súk a pevnost",
    "paragraphs": [
     "**Nábřeží Mutrah Corniche** se stáčí kolem starého přístavu, na jedné straně s obílenými domy a mešitami, na druhé s mořskou zdí a za ním s hnědými horami. Je to místo pro procházku za soumraku, kdy den ztrácí žár a na promenádu vycházejí rodiny.",
-    "**Súk Mutrah** se otevírá z nábřeží, krytý labyrint uliček, kde se obchody stejného druhu shlukují pohromadě. V době plachetnic byl obchodním místem mezi Muscatem, Indií, Čínou a Evropou. Dnes se tu prodává textil, koření, ománské stříbro, dýky chandžar a kadidlo z Dhofáru, které se používá v ománských domácnostech.",
+    "**Súk Mutrah** se otevírá z nábřeží, krytý labyrint uliček, kde se obchody stejného druhu shlukují pohromadě. V době plachetnic byl obchodním místem mezi Muscatem, Indií, Čínou a Evropou. Dnes se tu prodává textil, koření, ománské stříbro, dýky chandžar a kadidlo z Dhofaru, které se používá v ománských domácnostech.",
     "**Pevnost Mutrah** stojí na skále nad nábřežím. Postavili ji Portugalci v 80. letech 16. století a vládci z dynastie Ja'rubovců ji přestavěli v letech 1624 až 1742. Vrchol korunuje velká kruhová věž, se dvěma menšími věžemi na západě a na severu. Z hradeb se díváte přímo dolů na přístav a súk. Pevnost je otevřena denně od 08:00 do 23:00; dospělí nerezidenti platí OMR 3 a děti nerezidentů OMR 2."
    ]
   },
   {
    "title": "Starý Muscat: palác, pevnosti a Národní muzeum",
    "paragraphs": [
-    "Starý Muscat leží kolem malého přístavu. **Palác Al Alam**, ceremoniální palác s modrozlatým průčelím, hledí na rozlehlé dlážděné náměstí. **Pevnost Al Mirani** stojí na skalách nad přístavem. Začínala jako věž, kterou Portugalci v roce 1588 přestavěli na pevnost s dělostřeleckými plošinami. Dnes je v pevnosti muzeum zbraní, amfiteátr pod širým nebem a dalekohledy namířené na lodě vytesané do skal. Otevřeno je denně od 08:00 do půlnoci; vstupenky se prodávají na recepci a žádné vstupné není zveřejněné, proto si vezměte pár rijálů. Pevnost Al Jalali, druhá pevnost z portugalské doby, rovněž střeží zátoku; nejlépe je vidět z vody a plavby na dhau při západu slunce proplouvají kolem obou pevností i paláce.",
+    "Starý Muscat leží kolem malého přístavu. **Palác Al Alam**, ceremoniální palác s modrozlatým průčelím, hledí na rozlehlé dlážděné náměstí. **Pevnost Al Mirani** stojí na skalách nad přístavem. Začínala jako věž, kterou Portugalci v roce 1588 přestavěli na pevnost s dělostřeleckými plošinami. Dnes je v pevnosti muzeum zbraní, amfiteátr pod širým nebem a dalekohledy namířené na lodě vytesané do skal. Otevřeno je denně od 08:00 do půlnoci; vstupenky se prodávají na recepci a žádné vstupné není zveřejněné, proto si vezměte pár riálů. Pevnost Al Jalali, druhá pevnost z portugalské doby, rovněž střeží zátoku; nejlépe je vidět z vody a plavby na dhau při západu slunce proplouvají kolem obou pevností i paláce.",
     "**Národní muzeum** naproti paláci vypráví příběh Ománu od nejstarších sídel ve 14 galeriích s více než 7 000 předměty, od námořních přístrojů po raně islámské rukopisy. Muzeum je otevřeno každý den od 10:00 do 18:00 a pokladna zavírá v 17:30. První a druhý den svátků íd al-fitr a íd al-adhá je muzeum zavřené. Turisté platí OMR 5 pouze kartou Visa nebo Mastercard (ne v hotovosti) a potřebují průkaz totožnosti.",
     "**Bait Al Zubair**, rodinné muzeum otevřené v roce 1998, zaplňuje několik tradičních domů ománskými zbraněmi, šperky, oděvy a předměty pro domácnost. Je otevřeno od soboty do čtvrtka od 09:30 do 18:00 a zahraniční návštěvníci platí OMR 3. Národní muzeum, náměstí před palácem, Al Mirani a Bait Al Zubair dohromady zaplní odpoledne. Starý Muscat je asi 4 km od Mutrahu; mezi nimi jezděte taxíkem."
    ]
@@ -55,7 +55,7 @@
   {
    "title": "Qurum, opera a ostrovy Daymaniyat",
    "paragraphs": [
-    "**Pláž Qurum** je dlouhá písečná pláž s promenádou. **Královská opera v Muscatu** byla otevřena v roce 2011 jako první operní dům v Perském zálivu; její program sahá od opery a baletu po arabskou a ománskou hudbu a v jejích zahradách jsou restaurace a malý súk. Návštěvníci si mohou budovu prohlédnout od soboty do čtvrtka mezi 08:30 a 17:30; vstup stojí OMR 3,15 za dospělého, nebo OMR 4,2 včetně jejího muzea. Od října do dubna pořádá Sidab Sea Tours dvouhodinovou plavbu při západu slunce na tradiční dhau z přístaviště Marina Bandar Al Rowdha kolem Starého Muscatu, za OMR 21 za dospělého včetně transferů z hotelů v Muscatu, pro skupiny nejméně 10 osob. Její dvouhodinové výlety za delfíny vyplouvají v 07:45 a 09:45 a stojí OMR 18 za dospělého.",
+    "**Pláž Qurum** je dlouhá písečná pláž s promenádou. **Královská opera v Muscatu** byla otevřena v roce 2011 jako první operní dům v Perském zálivu; její program sahá od opery a baletu po arabskou a ománskou hudbu a v jejích zahradách jsou restaurace a malý súk. Návštěvníci si mohou budovu prohlédnout od soboty do čtvrtka mezi 08:30 a 17:30; vstup stojí OMR 3,15 za dospělého, nebo OMR 4,2 včetně jejího muzea. Od října do dubna pořádá Sidab Sea Tours dvouhodinovou plavbu při západu slunce na tradiční dhau z přístaviště Marina Bandar Al Rowdha kolem Starého Muscatu, za OMR 21 za dospělého včetně transferů z hotelů v Muscatu, pro skupiny nejméně 10 osob. Dvouhodinové výlety za delfíny, které Sidab Sea Tours také pořádá, vyplouvají v 07:45 a 09:45 a stojí OMR 18 za dospělého.",
     "**Přírodní rezervace ostrovy Daymaniyat** je souostroví devíti ostrovů u pobřeží Seebu a Barky, vyhlášené přírodní rezervací v roce 1996. Na ostrovech hnízdí mořští ptáci, na jejich plážích každý rok kladou vejce mořské želvy a obklopují je korálové útesy. Společný šnorchlovací výlet SeaOman vyplouvá z přístaviště Al Mouj Marina v 08:30 a vrací se ve 13:00: asi 45 minut lodí každým směrem a dvě zastávky u útesů po zhruba hodině. Stojí OMR 27 za dospělého a OMR 19 za dítě, k tomu povolení Úřadu pro životní prostředí pro každého účastníka (OMR 3 za zahraničního dospělého, OMR 1 za dítě do 16 let), které se připočítá při rezervaci, nejpozději 15 hodin předem. Přistávat na ostrovech je zakázáno od začátku května do konce října; lodě v té době šnorchlaře k útesům přesto vozí. Chcete-li den na lodi s časem na plážích, přijeďte mezi listopadem a dubnem a přidejte třetí noc v Muscatu."
    ]
   },
@@ -196,7 +196,7 @@
   },
   {
    "label": "Oman Observer: A complete guide to Muttrah Souq",
-   "supports": "Obchody stejného druhu seskupené pohromadě; kadidlo z Dhofáru; ománské stříbro; dýky chandžar."
+   "supports": "Obchody stejného druhu seskupené pohromadě; kadidlo z Dhofaru; ománské stříbro; dýky chandžar."
   },
   {
    "label": "Bait Al Luban: jídelní lístek",
@@ -215,7 +215,7 @@
    "supports": "Chalva ze škrobu, cukru, ghí, růžové vody, šafránu, kardamomu a ořechů; tmavá, datlová a kadidlová varianta; nabízená hostům; obchody s chalvou přeplněné před svátkem íd."
   },
   {
-   "label": "Diwan of Royal Court: Velká mešita sultána Kábúse",
+   "label": "Díván královského dvora: Velká mešita sultána Kábúse",
    "supports": "Blízko silnice do metropole, v Bawsharu; celková kapacita 20 000, hlavní modlitebna 6 500; 50metrová kupole; pět minaretů za pět pilířů islámu; severní a jižní chodba, každá 240 m, rozdělené na sály vyzdobené v různých islámských stylech; jednodílný perský koberec o rozloze 4 200 m², výroba asi 27 měsíců; lidé, kteří nejsou muslimové, každý den kromě pátku od 08:30 do 11:00; ženy si zakrývají vlasy."
   },
   {
@@ -231,7 +231,7 @@
    "supports": "Ceremoniální palác sultána Kábúse, známý svým modrozlatým průčelím."
   },
   {
-   "label": "Auswärtiges Amt: Oman, Reise- und Sicherheitshinweise",
+   "label": "Německé spolkové ministerstvo zahraničí (Auswärtiges Amt): Oman, Reise- und Sicherheitshinweise",
    "supports": "Německo nedoporučuje cesty do exklávy Musandam u Hormuzského průlivu a do bezprostředního pohraničí s Jemenem (stav k 28.11.2026)."
   },
   {
@@ -243,7 +243,7 @@
    "supports": "Cesty do regionů Salalah, Duqm a Musandam a k hranici s Jemenem se nedoporučují, pokud k nim není naléhavý důvod."
   },
   {
-   "label": "GOV.UK: cestovní doporučení pro Omán",
+   "label": "Britské ministerstvo zahraničí (FCDO): cestovní doporučení pro Omán",
    "supports": "Regionální napětí: možné rušení letů a uzavření vzdušného prostoru v krátké době."
   },
   {

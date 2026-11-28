@@ -7,13 +7,13 @@
  "title": "Salalah: pobřeží v období khareef, kadidlová naleziště a cestovní doporučení",
  "description": "Francie nedoporučuje cesty do regionu Salalah. Pokud musíte jet: khareef, nebo zima, Al Baleed, Wadi Darbat, Mughsail a kde se ubytovat.",
  "searchIntent": "zda navštívit Salalah navzdory cestovním doporučením, khareef, nebo zima, Al Baleed a kadidlová naleziště, Wadi Darbat, Mughsail a kde se ubytovat",
- "intro": "Salalah leží v Dhofaru, nejjižnějším regionu Ománu, letecky daleko od Muscatu: přímořské město písečných pláží pod zelenými horami, se starověkým kadidlovým městem Al Baleed na okraji a od června do září s obdobím khareef, kdy roviny a hory pokrývá mlha a slabé přeháňky. Není součástí našich tras po Ománu. Tento průvodce je pro čtenáře, kteří tam přesto cestují, kvůli rodině, práci nebo z jiného vlastního důvodu.",
+ "intro": "Salalah leží v Dhofaru, nejjižnějším regionu Ománu, daleko od Muscatu, odkud se sem létá: přímořské město písečných pláží pod zelenými horami, se starověkým kadidlovým městem Al Baleed na okraji a od června do září s obdobím khareef, kdy roviny a hory pokrývá mlha a slabé přeháňky. Není součástí našich tras po Ománu. Tento průvodce je pro čtenáře, kteří tam přesto cestují, kvůli rodině, práci nebo z jiného vlastního důvodu.",
  "answer": "Francie nedoporučuje cesty do regionu Salalah, pokud k nim nemáte naléhavý důvod, a Kanada nedoporučuje cesty do celého Ománu, které nejsou nezbytné; nejdříve si přečtěte doporučení vlastní vlády. Pokud přesto pojedete, leťte z Muscatu na mezinárodní letiště Salalah (SLL): Oman Air a SalamAir létají na této lince přímo, se zpátečními letenkami na KAYAKu přibližně od USD 111. Rezervujte si tři noci na pobřeží u Al Baleed: jeden den na město a Al Baleed, jeden na východ do Taqahu, Wadi Darbat a Mirbatu, jeden na západ k gejzírům v útesech v Mughsailu. Discover Cars uvádí půjčená auta na letišti přibližně od USD 14 na den, ale v srpnu vycházejí v průměru asi na USD 56 na den. V období khareef, od června do září, si nejdříve rezervujte pokoj a auto: je to nejrušnější sezóna Dhofaru.",
  "duration": "3 noci v Salalah, s lety tam i zpět z Muscatu",
  "base": "Salalah, na pobřežním pásu u Al Baleed",
  "season": "Khareef, monzunové období Dhofaru, trvá od června do září a přináší mlhu, slabé přeháňky, zelené kopce, vodopády plné vody a nejrušnější týdny roku. Sezóna akcí městského úřadu Dhofaru v roce 2026 trvala od 21. června do 21. září. Od října do dubna je v Salalah sucho, s průměrnými maximy 28–32 °C a méně než dvěma deštivými dny v měsíci.",
  "cta": "Nejdříve si rezervujte lety z Muscatu, potom tři noci na pobřeží u Al Baleed a půjčené auto na oba jednodenní výlety.",
- "stayText": "Porovnejte ubytování v {places}. Všechny tři noci strávte na jedné základně na pobřeží u Al Baleed.",
+ "stayText": "Porovnejte ubytování: {places}. Všechny tři noci strávte na jedné základně na pobřeží u Al Baleed.",
  "keywords": [
   "Salalah cestovní doporučení",
   "Salalah khareef",
@@ -94,7 +94,7 @@
    "name": "Ušně z Mirbatu",
    "description": "Divoké ušně (mušle abalone), které sezónně sbírají místní potápěči u Mirbatu, patří k nejcennějším mořským plodům v Ománu.",
    "whereToLook": "Degustační menu v resortu Alila Hinu Bay, v sezóně.",
-   "mealPlan": "K večeři po dni na východ do Mirbatu."
+   "mealPlan": "K večeři po celodenním výletu na východ do Mirbatu."
   },
   {
    "name": "Madhbi",
@@ -103,7 +103,7 @@
    "mealPlan": "K večeři po dni v Mughsailu."
   },
   {
-   "name": "Mishkak",
+   "name": "Miškak",
    "description": "Špízy grilované na dřevěném uhlí, v Dhofaru kořeněné hřebíčkem, kardamomem, skořicí a pepřem, připomínka starého obchodu s Indií a východní Afrikou.",
    "whereToLook": "Večer grily u silnice v Salalah.",
    "mealPlan": "Večerní svačina ve městě."
@@ -146,7 +146,7 @@
    "supports": "Regionální napětí: možné rušení letů, uzavření vzdušného prostoru a narušení cestování; letiště a vzdušný prostor se mohou uzavřít v krátké lhůtě"
   },
   {
-   "label": "Auswärtiges Amt: Oman, Reise- und Sicherheitshinweise",
+   "label": "Německé spolkové ministerstvo zahraničí (Auswärtiges Amt): Oman, Reise- und Sicherheitshinweise",
    "supports": "Stav k 28. listopadu 2026: cesty do exklávy Musandam u Hormuzského průlivu a do bezprostřední příhraniční oblasti s Jemenem se nedoporučují; silnice Muscat–Salalah je dlouhá 1 000 km"
   },
   {
@@ -171,7 +171,7 @@
   },
   {
    "label": "Oman Observer: Dhofar's real attraction is on the plate",
-   "supports": "madhbi (jehněčí nebo velbloudí maso připravené na rozpálených kamenech); dhofarský mishkak s hřebíčkem, kardamomem, skořicí a pepřem; divoké ušně z Mirbatu v degustačních menu, například v Alila Hinu Bay; kadidlová zmrzlina, dezerty a čokolády; chleby regag, lahooh a kak pečené v hliněných pecích nebo na plotnách"
+   "supports": "madhbi (jehněčí nebo velbloudí maso připravené na rozpálených kamenech); dhofarský miškak s hřebíčkem, kardamomem, skořicí a pepřem; divoké ušně z Mirbatu v degustačních menu, například v Alila Hinu Bay; kadidlová zmrzlina, dezerty a čokolády; chleby regag, lahooh a kak pečené v hliněných pecích nebo na plotnách"
   },
   {
    "label": "Times of Oman: Over 125 cultural and artistic events scheduled for Khareef Dhofar Season 2026",
