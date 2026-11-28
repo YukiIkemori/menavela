@@ -1,0 +1,240 @@
+{
+ "stops": [
+  {
+   "id": "muscat",
+   "at": [
+    58.488,
+    23.615
+   ],
+   "guide": "muscat",
+   "name": "Muscat",
+   "label": "n",
+   "nights": 2
+  },
+  {
+   "id": "nizwa",
+   "at": [
+    57.53,
+    22.933
+   ],
+   "guide": "nizwa",
+   "name": "Nizwa",
+   "label": "sw",
+   "nights": 2
+  },
+  {
+   "id": "wahiba",
+   "at": [
+    58.64,
+    22.37
+   ],
+   "guide": "wahiba-sands",
+   "name": "Wahiba Sands",
+   "label": "s",
+   "nights": 1
+  },
+  {
+   "id": "sur",
+   "at": [
+    59.529,
+    22.567
+   ],
+   "guide": "sur-and-ras-al-jinz",
+   "name": "Sur",
+   "label": "ne",
+   "nights": 1
+  }
+ ],
+ "via": [
+  {
+   "id": "mct",
+   "at": [
+    58.284,
+    23.593
+   ],
+   "name": "Muscat airport (MCT)",
+   "label": "w"
+  },
+  {
+   "id": "jebelshams",
+   "at": [
+    57.26,
+    23.237
+   ],
+   "name": "Jebel Shams",
+   "label": "n"
+  },
+  {
+   "id": "banikhalid",
+   "at": [
+    59.091,
+    22.619
+   ],
+   "name": "Wadi Bani Khalid",
+   "label": "n"
+  },
+  {
+   "id": "rasaljinz",
+   "at": [
+    59.825,
+    22.422
+   ],
+   "name": "Ras al Jinz",
+   "label": "s"
+  },
+  {
+   "id": "wadishab",
+   "at": [
+    59.237,
+    22.838
+   ],
+   "name": "Wadi Shab",
+   "label": "e"
+  },
+  {
+   "id": "bimmah",
+   "at": [
+    59.07,
+    23.036
+   ],
+   "name": "Bimmah Sinkhole",
+   "label": "e"
+  }
+ ],
+ "legs": [
+  {
+   "mode": "road",
+   "path": [
+    "mct",
+    "muscat"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "muscat",
+    [
+     58.15,
+     23.45
+    ],
+    [
+     57.98,
+     23.2
+    ],
+    [
+     57.77,
+     22.94
+    ],
+    "nizwa"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "nizwa",
+    [
+     57.29,
+     23.12
+    ],
+    "jebelshams"
+   ],
+   "daytrip": true
+  },
+  {
+   "mode": "road",
+   "path": [
+    "nizwa",
+    [
+     57.77,
+     22.94
+    ],
+    [
+     58.15,
+     22.79
+    ],
+    [
+     58.53,
+     22.7
+    ],
+    [
+     58.9,
+     22.62
+    ],
+    "banikhalid"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "banikhalid",
+    [
+     58.75,
+     22.5
+    ],
+    [
+     58.633,
+     22.43
+    ],
+    "wahiba"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "wahiba",
+    [
+     58.633,
+     22.43
+    ],
+    [
+     59.0,
+     22.35
+    ],
+    [
+     59.17,
+     22.25
+    ],
+    [
+     59.35,
+     22.42
+    ],
+    "sur"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "sur",
+    [
+     59.66,
+     22.52
+    ],
+    "rasaljinz"
+   ],
+   "daytrip": true
+  },
+  {
+   "mode": "road",
+   "path": [
+    "sur",
+    "wadishab",
+    "bimmah",
+    [
+     58.92,
+     23.26
+    ],
+    [
+     58.62,
+     23.55
+    ],
+    "mct"
+   ]
+  }
+ ],
+ "bbox": [
+  56.9,
+  22.0,
+  60.3,
+  23.85
+ ]
+}

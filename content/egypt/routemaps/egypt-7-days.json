@@ -1,0 +1,99 @@
+{
+ "stops": [
+  {
+   "id": "giza",
+   "at": [
+    31.141,
+    29.975
+   ],
+   "guide": "giza-pyramids",
+   "name": "Giza",
+   "label": "w",
+   "nights": 2
+  },
+  {
+   "id": "luxor",
+   "at": [
+    32.645,
+    25.697
+   ],
+   "guide": "luxor",
+   "name": "Luxor",
+   "label": "e",
+   "nights": 2
+  },
+  {
+   "id": "aswan",
+   "at": [
+    32.894,
+    24.089
+   ],
+   "guide": "aswan",
+   "name": "Aswan",
+   "label": "e",
+   "nights": 2
+  }
+ ],
+ "via": [
+  {
+   "id": "cairo-airport",
+   "at": [
+    31.425,
+    30.114
+   ],
+   "name": "Cairo airport",
+   "label": "e",
+   "guide": "cairo",
+   "indexGuide": false
+  }
+ ],
+ "legs": [
+  {
+   "mode": "road",
+   "path": [
+    "cairo-airport",
+    "giza"
+   ]
+  },
+  {
+   "mode": "flight",
+   "path": [
+    "cairo-airport",
+    "luxor"
+   ]
+  },
+  {
+   "mode": "train",
+   "path": [
+    "luxor",
+    [
+     32.553,
+     25.294
+    ],
+    [
+     32.875,
+     24.98
+    ],
+    [
+     32.95,
+     24.476
+    ],
+    "aswan"
+   ]
+  },
+  {
+   "mode": "flight",
+   "path": [
+    "aswan",
+    "cairo-airport"
+   ],
+   "bend": -1
+  }
+ ],
+ "bbox": [
+  29.6,
+  23.5,
+  34.4,
+  30.6
+ ]
+}
