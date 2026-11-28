@@ -7,7 +7,7 @@
  "title": "Muscat en deux jours : la Grande Mosquée, Mutrah et le vieux Muscat",
  "description": "Deux nuits à Muscat : les horaires de visite matinaux de la Grande Mosquée, le souk et la corniche de Mutrah, les forts et le musée du vieux Muscat, Qurum et où dormir.",
  "searchIntent": "Préparer deux nuits à Muscat avec les horaires et le prix de la Grande Mosquée du Sultan Qaboos, le souk et la corniche de Mutrah, le vieux Muscat, le Musée national, Qurum et les îles Daymaniyat",
- "intro": "Muscat est un chapelet de baies entre des montagnes brunes et dénudées et la mer d'Oman, et les sites de la ville se trouvent dans trois d'entre elles. La Grande Mosquée du Sultan Qaboos se dresse à l'intérieur des terres, à côté de la route principale qui mène à la capitale, construite en grès indien sous une coupole de 50 mètres. Mutrah est le vieux port, une corniche incurvée avec un souk derrière et un fort au-dessus. Le vieux Muscat, à quelques minutes de route plus à l'est, est une petite crique fortifiée avec le palais Al Alam, deux forts de l'époque portugaise et le Musée national. Deux nuits laissent du temps pour chacun d'eux et gardent les soirées pour la corniche, avant de partir vers l'intérieur pour Nizwa ou le long de la côte vers Sur.",
+ "intro": "Muscat est un chapelet de baies entre des montagnes brunes et dénudées et la mer d'Oman, et les sites de la ville se trouvent dans trois d'entre elles. La Grande Mosquée du Sultan Qaboos, construite en grès indien sous une coupole de 50 mètres, se dresse à l'intérieur des terres, à côté de la route principale qui mène à la capitale. Mutrah est le vieux port, une corniche incurvée avec un souk derrière et un fort au-dessus. Le vieux Muscat, à quelques minutes de route plus à l'est, est une petite crique fortifiée avec le palais Al Alam, deux forts de l'époque portugaise et le Musée national. Deux nuits laissent du temps pour chacun d'eux et gardent les soirées pour la corniche, avant de partir vers l'intérieur pour Nizwa ou le long de la côte vers Sur.",
  "answer": "Réservez deux nuits à **Mutrah**, pour le souk et la corniche à pied, ou à **Qurum**, pour la plage et l'Opéra. Gardez une matinée pour la Grande Mosquée : les visiteurs non musulmans sont admis du samedi au jeudi de 08:30 à 11:00, et l'entrée coûte **OMR 8**. Passez l'autre journée à Mutrah et dans le vieux Muscat, où le Musée national ouvre tous les jours à partir de 10:00 et fait payer **OMR 5** aux touristes. Prenez des taxis en ville et récupérez la voiture de location pour le reste d'Oman au moment de partir. De novembre à avril, ajoutez une troisième nuit pour une journée en bateau aux îles Daymaniyat.",
  "duration": "2 nuits à Muscat",
  "base": "Mutrah, près de la corniche et du souk, ou Qurum, près de la plage et de l'Opéra royal",
@@ -16,7 +16,7 @@
  "stayText": "Comparez les hébergements à {places}. Gardez la même base pour les deux nuits.",
  "keywords": [
   "Muscat en deux jours",
-  "horaires de visite Grande Mosquée Sultan Qaboos",
+  "horaires de visite Grande Mosquée du Sultan Qaboos",
   "souk de Mutrah",
   "où dormir à Muscat",
   "billet Musée national Oman"
@@ -97,7 +97,7 @@
  "food": [
   {
    "name": "Shuwa",
-   "description": "Le plat des fêtes omanais : de la viande marinée aux épices, enveloppée de feuilles et cuite lentement dans un four souterrain, puis servie avec du riz. Les familles la préparent pour l'Aïd ; les restaurants la servent toute l'année.",
+   "description": "Le plat des fêtes omanais : de la viande marinée aux épices, enveloppée de feuilles et cuite lentement dans un four souterrain, puis servie avec du riz. Les familles le préparent pour l'Aïd ; les restaurants le servent toute l'année.",
    "whereToLook": "Le Bait Al Luban, un restaurant omanais sur Al Mina Street, corniche de Mutrah.",
    "mealPlan": "Le dîner après la promenade du soir sur la corniche."
   },
@@ -200,11 +200,11 @@
   },
   {
    "label": "Bait Al Luban : carte",
-   "supports": "Restaurant omanais sur la corniche de Muttrah ; la carte propose la shuwa (viande marinée rôtie dans une fosse à feu souterraine, servie avec du riz qabuli), la soupe de poisson papllo à la tomate et au curcuma, et des mini-mishkak."
+   "supports": "Restaurant omanais sur la corniche de Muttrah ; la carte propose le shuwa (viande marinée rôtie dans une fosse à feu souterraine, servie avec du riz qabuli), la soupe de poisson papllo à la tomate et au curcuma, et des mini-mishkak."
   },
   {
    "label": "Oman Observer : 6 plats à goûter à Oman",
-   "supports": "Shuwa cuite pour l'Aïd dans un four souterrain dans le sable, servie avec du riz ; soupe de poisson paplou, souvent au thon, servie sur du riz ; mishkak avec une sauce au tamarin ou au piment."
+   "supports": "Shuwa cuit pour l'Aïd dans un four souterrain dans le sable, servi avec du riz ; soupe de poisson paplou, souvent au thon, servie sur du riz ; mishkak avec une sauce au tamarin ou au piment."
   },
   {
    "label": "Oman Observer : 5 plats de rue à goûter à Oman",
@@ -231,7 +231,7 @@
    "supports": "Le palais de cérémonie du sultan Qaboos, connu pour sa façade bleu et or."
   },
   {
-   "label": "Auswärtiges Amt: Oman, Reise- und Sicherheitshinweise",
+   "label": "Ministère fédéral allemand des Affaires étrangères (Auswärtiges Amt) : Oman, Reise- und Sicherheitshinweise",
    "supports": "L'Allemagne déconseille les voyages dans l'exclave de Musandam, sur le détroit d'Ormuz, et dans la zone immédiatement frontalière du Yémen (état au 28.11.2026)."
   },
   {

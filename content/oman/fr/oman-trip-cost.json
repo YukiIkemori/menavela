@@ -5,10 +5,10 @@
  "name": "Coût d'un voyage à Oman",
  "province": "Oman",
  "title": "Combien coûtent 7 jours à Oman ? Trois budgets pour deux",
- "description": "Une semaine à Oman en voiture de location, à deux : environ OMR 215 par personne petit budget, OMR 275 en moyen ou OMR 480 en confort, plus OMR 12 chacun de carburant.",
+ "description": "Une semaine à deux à Oman en voiture de location : environ OMR 215 chacun (petit budget), OMR 275 (moyen) ou OMR 480 (confort), plus environ OMR 12 chacun d'essence.",
  "searchIntent": "Combien coûte un voyage de 7 jours à Oman : un budget tout compris pour Muscat, Nizwa, les Wahiba Sands et Sur aux niveaux petit budget, catégorie moyenne et confort, avec chambres, repas, voiture de location, carburant, billets et vol depuis Londres.",
  "intro": "La plupart des premiers voyages à Oman prennent la forme d'une boucle d'une semaine en voiture de location depuis Muscat : deux nuits dans la capitale, deux à Nizwa au pied des montagnes, une nuit dans un camp du désert des Wahiba Sands et une nuit à Sur pour les tortues de Ras al Jinz. Les chambres et la voiture sont les gros postes de dépense, et le camp dans le désert est la nuit la plus chère à tous les niveaux. Ce guide chiffre cette boucle à trois niveaux, en incluant chaque chambre, chaque repas, la voiture et les billets, puis ajoute le vol depuis Londres.",
- "answer": "Sept jours et six nuits à Oman coûtent environ **OMR 215 par personne avec un petit budget**, **OMR 275 en catégorie moyenne** ou **OMR 480 en confort**, pour deux personnes partageant une chambre. Cela couvre toutes les chambres, trois repas par jour, un SUV de location pris à l'aéroport de Muscat, les visites et une marge de 10 % ; le carburant pour la boucle ajoute environ OMR 12 par personne, à OMR 0,229 le litre d'essence M91. La Grande Mosquée Sultan Qaboos perçoit un droit d'entrée de OMR 8, et l'observation des tortues à Ras al Jinz coûte OMR 12 par adulte touriste (12 ans et plus). Un vol aller-retour depuis Londres à environ GBP 550 ajoute environ OMR 280 par personne : la semaine en catégorie moyenne revient donc à environ OMR 567 par personne avec le carburant et le vol. Réservez en premier le camp dans le désert avec son transfert depuis la route principale, l'observation des tortues de Ras al Jinz (auprès du service des réservations de la réserve, par téléphone ou par e-mail) et la voiture.",
+ "answer": "Sept jours et six nuits à Oman coûtent environ **OMR 215 par personne avec un petit budget**, **OMR 275 en catégorie moyenne** ou **OMR 480 en confort**, pour deux personnes partageant une chambre. Cela couvre toutes les chambres, trois repas par jour, un SUV de location pris à l'aéroport de Muscat, les visites et une marge de 10 % ; le carburant pour la boucle ajoute environ OMR 12 par personne, à OMR 0,229 le litre d'essence M91. La Grande Mosquée du Sultan Qaboos perçoit un droit d'entrée de OMR 8, et l'observation des tortues à Ras al Jinz coûte OMR 12 par adulte touriste (12 ans et plus). Un vol aller-retour depuis Londres à environ GBP 550 ajoute environ OMR 280 par personne : la semaine en catégorie moyenne revient donc à environ OMR 567 par personne avec le carburant et le vol. Réservez en premier le camp dans le désert avec son transfert depuis la route principale, l'observation des tortues de Ras al Jinz (auprès du service des réservations de la réserve, par téléphone ou par e-mail) et la voiture.",
  "duration": "7 jours, 6 nuits : 2 à Muscat, 2 à Nizwa, 1 dans les Wahiba Sands et 1 à Sur.",
  "base": "Muscat, Nizwa, un camp dans le désert des Wahiba Sands et Sur, avec le Jebel Shams en excursion d'une journée depuis Nizwa et la route côtière du retour vers l'aéroport de Muscat le jour 7.",
  "season": "Les tarifs sont les prix les plus bas affichés par KAYAK et Discover Cars le 28 novembre 2026 : ils seront donc différents pour vos dates ; Discover Cars indique que décembre est le mois le plus cher pour les voitures.",
@@ -41,7 +41,7 @@
   {
    "title": "Petit budget : environ OMR 430 pour deux",
    "paragraphs": [
-    "Ce niveau s'appuie sur des hôtels de ville simples, un camp plus modeste, des cafés et des restaurants locaux, et le SUV le moins cher de la liste."
+    "Ce niveau s'appuie sur des hôtels simples en ville, un camp plus modeste, des cafés et des restaurants locaux, et le SUV le moins cher de la liste."
    ],
    "bullets": [
     "**Chambres, environ OMR 120.** Mutrah Hotel à Muscat (à partir de USD 35 la nuit), Al Diyar Hotel à Nizwa (à partir de USD 48), Sand Delight Camp dans les Wahiba Sands (à partir de USD 106) et Sur Hotel à Sur (à partir de USD 40). Les six nuits reviennent à environ USD 312.",
@@ -144,7 +144,7 @@
  "offers": [],
  "sources": [
   {
-   "label": "Experience Oman (ministère du Patrimoine et du Tourisme) : Grande Mosquée Sultan Qaboos",
+   "label": "Experience Oman (ministère du Patrimoine et du Tourisme) : Grande Mosquée du Sultan Qaboos",
    "supports": "Droit d'entrée de 8 rials omanais ; visiteurs non musulmans bienvenus du samedi au jeudi de 08:00 à 11:00."
   },
   {
@@ -236,7 +236,7 @@
    "supports": "Offres à partir de USD 84 la nuit, prix par nuit frais compris, 2 personnes, 1 chambre."
   },
   {
-   "label": "Auswärtiges Amt : Oman, Reise- und Sicherheitshinweise",
+   "label": "Ministère fédéral allemand des Affaires étrangères : Oman, Reise- und Sicherheitshinweise",
    "supports": "Les déplacements dans l'exclave du Musandam et dans la zone frontalière immédiate avec le Yémen sont déconseillés."
   },
   {
