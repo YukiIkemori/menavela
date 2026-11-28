@@ -8,7 +8,7 @@
  "description": "Yö Wahiban (Sharqiyahin) hiekka-aavikolla: leirin valinta, hiekalle pääsy Al Wasilista, Wadi Bani Khalid matkan varrella ja yön suunnittelu.",
  "searchIntent": "Suunnittele yö Wahiba (Sharqiyah) Sandsissa: mikä aavikkoleiri, miten hiekalle pääsee Al Wasilista ja Bidiyahista, Wadi Bani Khalid matkan varrella, ajomatka Nizwasta ja edelleen Suriin",
  "intro": "Ibrasta Suriin johtavan tien eteläpuolella Al Mintaribin tasainen soratasanko vaihtuu Wahiba Sandsiksi, jota kutsutaan myös Sharqiyah Sandsiksi: noin 10 000 neliökilometriä dyynejä, jotka muuttuvat päivän mittaan vaaleankeltaisesta ruosteenruskeaksi ja oranssiksi. Beduiiniperheet pitävät täällä yhä kameleita, ja Bidiyah tunnetaan kameli- ja hevoskilpailuistaan. Yksi yö on klassinen vierailu: ajo hiekan yli leiriin, kiipeäminen dyynille auringonlaskua katsomaan, illallinen leirissä, tähtitaivas ja auringonnousu ennen aamiaista. Wadi Bani Khalid, vesiputousten ja luonnonaltaiden laakso pohjoisessa Itä-Hajarin vuoristossa, on pysähdyspaikka matkan varrella.",
- "answer": "Varaa ensin yksi yö leiristä Al Wasilin tai Bidiyahin läheltä, koska leiriyö määrää ajopäiväsi. KAYAKissa kahden hengen huoneet maksoivat alkaen 106 USD yöltä Sand Delight Campissa aamiais- ja illallisbuffetin kera, 144 USD Arabian Oryx Campissa ja 336 USD 1000 Nights Campissa, kahdessa jälkimmäisessä aamiaisen kera; [majoitusoppaamme](oman/where-to-stay-oman) vertailee niitä. Varaa leirin kuljetus valtatieltä samalla kun varaat yön, koska viimeinen osuus kulkee hiekalla; Britannia suosittelee aavikkoajoon nelivetoautoa. Nizwasta hiekka-aavikolle on Experience Omanin mukaan noin 231 km, joten lähde aikaisin, ui matkalla Wadi Bani Khalidissa ja ehdi leiriin ennen pimeää. Seuraavana päivänä Sur on saman valtatien varrella kauempana. Kameliratsastukset ja dyyniajelut maksavat erikseen.",
+ "answer": "Varaa ensin yksi yö leiristä Al Wasilin tai Bidiyahin läheltä, koska leiriyö määrää ajopäiväsi. KAYAKissa kahden hengen huoneet maksoivat alkaen USD 106 yöltä Sand Delight Campissa aamiais- ja illallisbuffetin kera, USD 144 Arabian Oryx Campissa ja USD 336 1000 Nights Campissa, kahdessa jälkimmäisessä aamiaisen kera; [majoitusoppaamme](oman/where-to-stay-oman) vertailee niitä. Varaa leirin kuljetus valtatieltä samalla kun varaat yön, koska viimeinen osuus kulkee hiekalla; Britannia suosittelee aavikkoajoon nelivetoautoa. Nizwasta hiekka-aavikolle on Experience Omanin mukaan noin 231 km, joten lähde aikaisin, ui matkalla Wadi Bani Khalidissa ja ehdi leiriin ennen pimeää. Seuraavana päivänä Sur on saman valtatien varrella kauempana. Kameliratsastukset ja dyyniajelut maksavat erikseen.",
  "duration": "1 yö aavikkoleirissä, saapuminen iltapäivällä",
  "base": "Leiri hiekka-aavikon pohjoisreunalla, Al Wasilin ja Bidiyahin eteläpuolella",
  "season": "Syyskuusta huhtikuuhun on paras aika vierailla hiekka-aavikolla. Kesäpäivät ovat äärimmäisen kuumia, ja Britannia varoittaa, että äärimmäinen helle on aiheuttanut kuolemia Omanissa. Kesällä käy dyyneillä vain varhain aamulla ja illalla.",
@@ -80,7 +80,7 @@
   },
   {
    "q": "Kuinka pitkä ajomatka Wahiba Sandsiin on?",
-   "a": "Experience Oman ilmoittaa Nizwan ja Wahiba Sandsin väliseksi ajomatkaksi noin 231 km ja 4 tuntia 44 minuuttia ennen uintia Wadi Bani Khalidissa, joten lähde aikaisin ja saavu leiriin ennen pimeää. Al Wasilin lähellä oleva Sand Delight Camp on 180 km:n päässä Muscatin kansainväliseltä lentoasemalta, ja Surin takana oleva Ras al Jinz on noin 194 km:n päässä hiekka-aavikolta."
+   "a": "Experience Oman ilmoittaa Nizwan ja Wahiba Sandsin väliseksi ajomatkaksi noin 231 km ja 4 tuntia 44 minuuttia ilman Wadi Bani Khalidin uintitaukoa, joten lähde aikaisin ja saavu leiriin ennen pimeää. Al Wasilin lähellä oleva Sand Delight Camp on 180 km:n päässä Muscatin kansainväliseltä lentoasemalta, ja Surin takana oleva Ras al Jinz on noin 194 km:n päässä hiekka-aavikolta."
   },
   {
    "q": "Voiko Wadi Bani Khalidissa uida?",
@@ -107,7 +107,7 @@
   {
    "name": "Shuwa",
    "description": "Omanilaisissa mausteissa marinoitua lihaa, joka kääritään palmun- tai banaaninlehtiin ja haudutetaan hitaasti maanalaisessa hiekkauunissa jopa 48 tuntia ja tarjoillaan sitten riisin kanssa; juhlaruoka esimerkiksi eid-juhlaan.",
-   "whereToLook": "Bait Al Luban Muscatin Mutrah Cornichella tarjoilee sitä ympäri vuoden qabuli-riisin kanssa.",
+   "whereToLook": "Bait Al Luban Muscatin Mutrahin rantakadulla tarjoilee sitä ympäri vuoden qabuli-riisin kanssa.",
    "mealPlan": "Illallinen Muscatissa ennen aavikkoyötä tai sen jälkeen."
   },
   {
@@ -156,20 +156,20 @@
    "supports": "Aavikko- ja vuoristoretket voivat olla vaarallisia, ellei käytössä ole hyvin varusteltu 4x4-nelivetoauto; matkusta saattueessa, ota mukaan vettä ja puhelin, kerro suunnitelmistasi jollekulle; wadit ovat alttiita äkkitulville lokakuusta maaliskuuhun, vältä niitä vähintään vuorokausi rankkasateen jälkeen; alueen jännitteet."
   },
   {
-   "label": "Britannian ulkoministeriö (FCDO): terveys Omanissa",
+   "label": "Britannian ulkoministeriö (FCDO): Omanin terveys",
    "supports": "Äärimmäinen helle on aiheuttanut Omanissa kuolemia nestehukan ja lämpöuupumuksen vuoksi."
   },
   {
-   "label": "Kanadan hallitus: Omanin matkustustiedote",
-   "supports": "Vältä kaikkea muuta kuin välttämätöntä matkustamista Omaniin alueen epävakaan turvallisuustilanteen vuoksi."
+   "label": "Kanadan hallitus: Omanin matkustusohjeet",
+   "supports": "Vältä muuta kuin välttämätöntä matkustamista Omaniin alueen epävakaan turvallisuustilanteen vuoksi."
   },
   {
    "label": "France Diplomatie: Oman, conseils aux voyageurs",
-   "supports": "Matkustamista Salalahin alueelle, Duqmiin, Musandamiin ja Jemenin rajalle ei suositella muuten kuin pakottavasta syystä."
+   "supports": "Matkustamista Salalahin alueelle, Duqmiin, Musandamiin ja Jemenin rajalle kehotetaan välttämään, ellei siihen ole pakottavaa syytä."
   },
   {
    "label": "Saksan ulkoministeriö: Omanin matkustus- ja turvallisuustiedote (saksaksi)",
-   "supports": "Matkustamista Hormuzinsalmen rannalla olevaan Musandamin eksklaaviin ja välittömälle Jemenin raja-alueelle ei suositella. Vältä ajamista Muscatin ulkopuolella pimeän jälkeen."
+   "supports": "Matkustamista Hormuzinsalmen rannalla olevaan Musandamin eksklaaviin ja välittömälle Jemenin raja-alueelle kehotetaan välttämään. Vältä ajamista Muscatin ulkopuolella pimeän jälkeen."
   },
   {
    "label": "Oman Observer: Omani qahwa, the essence of Omani hospitality",
@@ -185,7 +185,7 @@
   },
   {
    "label": "Ras Al Jinz Turtle Reserve: kilpikonnien katselu",
-   "supports": "Kilpikonnien yökatselu klo 21:00 alkaen; muiden kuin reservin majoittujien on oltava reservissä viimeistään klo 20:30."
+   "supports": "Kilpikonnien yökatselu klo 21:00 alkaen; muiden kuin suojelualueella majoittuvien on oltava suojelualueella viimeistään klo 20:30."
   },
   {
    "label": "Experience Oman (kulttuuriperintö- ja matkailuministeriö): tietoa Omanista",
@@ -197,19 +197,19 @@
   },
   {
    "label": "KAYAK: Sand Delight Camp",
-   "supports": "Tarjouksia alkaen 106 USD yöltä, yöhinta maksuineen, 2 vierasta, 1 huone; beduiiniteltat; perinteinen beduiiniruoka; ilmainen tee ja kahvi; aamiais- ja illallisbuffet joka päivä; kameliratsastus ja aavikkosafarit lisämaksusta; ilmainen pysäköinti; 10 minuutin ajomatka Al Wasilista ja 180 km Muscatin kansainväliseltä lentoasemalta."
+   "supports": "Tarjouksia alkaen USD 106 yöltä, yöhinta maksuineen, 2 vierasta, 1 huone; beduiiniteltat; perinteinen beduiiniruoka; ilmainen tee ja kahvi; aamiais- ja illallisbuffet joka päivä; kameliratsastus ja aavikkosafarit lisämaksusta; ilmainen pysäköinti; 10 minuutin ajomatka Al Wasilista ja 180 km Muscatin kansainväliseltä lentoasemalta."
   },
   {
    "label": "KAYAK: Arabian Oryx Camp",
-   "supports": "Tarjouksia alkaen 144 USD yöltä, yöhinta maksuineen, 2 vierasta, 1 huone; ilmainen buffet-aamiainen; 112 ilmastoitua majoitusyksikköä, joista on käynti parvekkeelle; ilmainen pysäköinti."
+   "supports": "Tarjouksia alkaen USD 144 yöltä, yöhinta maksuineen, 2 vierasta, 1 huone; ilmainen buffet-aamiainen; 112 ilmastoitua majoitusyksikköä, joista on käynti parvekkeelle; ilmainen pysäköinti."
   },
   {
    "label": "KAYAK: 1000 Nights Camp",
-   "supports": "Tarjouksia alkaen 336 USD yöltä, yöhinta maksuineen, 2 vierasta, 1 huone; 65 ilmastoitua majoitusyksikköä; kylpyhuoneet suihkuineen; ulkouima-allas; ilmainen täysi aamiainen; ilmainen pysäköinti."
+   "supports": "Tarjouksia alkaen USD 336 yöltä, yöhinta maksuineen, 2 vierasta, 1 huone; 65 ilmastoitua majoitusyksikköä; kylpyhuoneet suihkuineen; ulkouima-allas; ilmainen täysi aamiainen; ilmainen pysäköinti."
   },
   {
    "label": "Bait Al Luban: ruokalista",
-   "supports": "Omanilainen ravintola Mutrah Cornichella; sen ruokalistalla ovat shuwa qabuli-riisin kanssa ja qabouli laham."
+   "supports": "Omanilainen ravintola Mutrahin rantakadulla; sen ruokalistalla ovat shuwa qabuli-riisin kanssa ja qabouli laham."
   }
  ],
  "airport": {
@@ -222,12 +222,12 @@
    "caption": "Ajoa Wahiba Sandsin hiekkaurilla nelivetoautolla"
   },
   "wahiba-sands-2": {
-   "alt": "Rivi leiritelttoja ja autoja korkeiden dyynien juurella Sharqiya Sandsissa",
-   "caption": "Aavikkoleiri Sharqiya Sandsin dyynien keskellä"
+   "alt": "Rivi leiritelttoja ja autoja korkeiden dyynien juurella Sharqiyah Sandsissa",
+   "caption": "Aavikkoleiri Sharqiyah Sandsin dyynien keskellä"
   },
   "wahiba-sands-3": {
-   "alt": "Aurinko matalalla aaltoilevien dyynien yllä Sharqiya Sandsissa",
-   "caption": "Auringonlasku Sharqiya Sandsin dyynien yllä"
+   "alt": "Aurinko matalalla aaltoilevien dyynien yllä Sharqiyah Sandsissa",
+   "caption": "Auringonlasku Sharqiyah Sandsin dyynien yllä"
   },
   "wahiba-sands-4": {
    "alt": "Kameleita aidatulla juottopaikalla dyynien keskellä Bidiyahin lähellä",

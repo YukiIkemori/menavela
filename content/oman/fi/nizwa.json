@@ -5,12 +5,12 @@
  "name": "Nizwa",
  "province": "Ad Dakhiliyah",
  "title": "Nizwa: linnoitus, perjantaitori, Bahla ja Jabrin",
- "description": "Kaksi yötä Nizwassa: pyöreä linnoitus ja souk, perjantain karjatori, Falaj Daris, Bahlan linnoitus ja Jabrinin linna, aukioloajat, liput ja majoitus.",
- "searchIntent": "Suunnittele kaksi yötä Nizwassa: linnoitus, perjantain karjatori, souk, Bahlan linnoitus, Jabrinin linna, aukioloajat, liput ja hotellit",
- "intro": "Nizwa oli Omanin imaamien istuin, ja sen pyöreä linnoitus kohoaa yhä palmupuutarhojen ja sen viereen kasvaneen soukin yllä. Se on luonteva tukikohta sisämaan tutkimiseen: Bahlan savitiilinen linnoitus ja Jabrinin linnan koristellut salit ovat lyhyen ajomatkan päässä lännessä, ja tiet ylös [Jebel Akhdarille](oman/jebel-akhdar) ja [Jebel Shamsille](oman/jebel-shams) alkavat kaupungin laidalta. Kahdessa yössä ehdit nähdä linnoituksen illan valossa, karjatorin perjantaiaamuna ja kaksi linnaa siinä välissä.",
- "answer": "Varaa kaksi yötä Nizwasta, mieluiten torstaiksi ja perjantaiksi, jotta ehdit perjantain karjatorille viimeistään noin klo 07:00 ja sinulle jää silti päivä Bahlan linnoitukselle ja Jabrinin linnalle. Nizwan linnoitus on avoinna klo 08:00–20:00, perjantaisin keskipäivän tauolla, ja ulkomaiset aikuiset maksavat OMR 5. Oman Across Ages Museum perii OMR 5 GCC-maiden ulkopuolelta tulevilta kävijöiltä. Yövy linnoituksen ja soukin lähellä, jos haluat kävellä illalla, tai kaupungin laidalla, jos sinulla on auto. Varaa ensin vuokra-auto, sitten huone.",
+ "description": "Kaksi yötä Nizwassa: pyöreä linnoitus ja souq, perjantain karjatori, Falaj Daris, Bahlan linnoitus ja Jabrinin linna, aukioloajat, liput ja majoitus.",
+ "searchIntent": "Suunnittele kaksi yötä Nizwassa: linnoitus, perjantain karjatori, souq, Bahlan linnoitus, Jabrinin linna, aukioloajat, liput ja hotellit",
+ "intro": "Nizwa oli Omanin imaamien istuin, ja sen pyöreä linnoitus kohoaa yhä palmupuutarhojen ja sen viereen kasvaneen souqin yllä. Se on luonteva tukikohta sisämaan tutkimiseen: Bahlan savitiilinen linnoitus ja Jabrinin linnan koristellut salit ovat lyhyen ajomatkan päässä lännessä, ja tiet ylös [Jebel Akhdarille](oman/jebel-akhdar) ja [Jebel Shamsille](oman/jebel-shams) alkavat kaupungin laidalta. Kahdessa yössä ehdit nähdä linnoituksen illan valossa, karjatorin perjantaiaamuna ja kaksi linnaa siinä välissä.",
+ "answer": "Varaa kaksi yötä Nizwasta, mieluiten torstaiksi ja perjantaiksi, jotta ehdit perjantain karjatorille viimeistään noin klo 07:00 ja sinulle jää silti päivä Bahlan linnoitukselle ja Jabrinin linnalle. Nizwan linnoitus on avoinna klo 08:00–20:00, perjantaisin keskipäivän tauolla, ja ulkomaiset aikuiset maksavat OMR 5. Oman Across Ages Museum perii OMR 5 GCC-maiden ulkopuolelta tulevilta kävijöiltä. Yövy linnoituksen ja souqin lähellä, jos haluat kävellä illalla, tai kaupungin laidalla, jos sinulla on auto. Varaa ensin vuokra-auto, sitten huone.",
  "duration": "2 yötä Nizwassa",
- "base": "Nizwa, linnoituksen ja soukin lähellä tai kaupungin Firqin puolella",
+ "base": "Nizwa, linnoituksen ja souqin lähellä tai kaupungin Firqin puolella",
  "season": "Kulttuuriperintö- ja matkailuministeriö mainitsee lokakuusta huhtikuuhun parhaaksi ajaksi Nizwan linnoitukselle, Bahlan linnoitukselle ja Jabrinin linnalle; kesäpäivät ovat kuumia, joten aloita linnat aikaisin.",
  "cta": "Varaa vuokra-auto ja kaksi yötä Nizwasta torstain ja perjantain ajaksi, ja ole karjatorilla viimeistään seitsemältä.",
  "stayText": "Vertaile majoituksia kohteessa {places}. Vanhasta keskustasta linnoitukselle ja perjantaitorille pääsee kävellen; kaupungin laita on helpompi autolla.",
@@ -22,17 +22,17 @@
  ],
  "sections": [
   {
-   "title": "Pyöreä linnoitus ja sen alla oleva souk",
+   "title": "Pyöreä linnoitus ja sen alla oleva souq",
    "paragraphs": [
     "**Nizwan linnoitus** on yksittäinen lieriö kiveä ja sarooj-laastia, perinteistä omanilaista laastia, 34 m korkea ja halkaisijaltaan 45 m. Imaami Sultan bin Saif bin Malik Al Ya’rubi, joka hallitsi vuosina 1649–1679, rakennutti linnoitusta kaksitoista vuotta. Linnoitus seisoo perustalla, joka on täytetty kivillä 15 metrin korkeuteen. Tykkitasanteelle noustaan kapeita portaita, jotka kääntyvät seitsemän oven läpi, ja jokaisen oven yläpuolella on aukkoja puolustajia varten. Huipulta näkymä ulottuu palmupuutarhojen, moskeijan minareetin ja Hajar-vuorten ylle. Tornin vieressä on vanhempi linna, jonka imaami Salt bin Malik Al Kharusi rakennutti 800-luvun lopulla, ja siinä ovat imaamin yksityishuoneet ja kirjasto, sotilashuone, kahvihuoneet ja taatelivarastot.",
-    "Linnoitus on avoinna lauantaista torstaihin klo 08:00–20:00 ja perjantaisin klo 08:00–11:30 ja 13:30–20:00. Liput myydään paikan päällä vastaanottotiskillä, oppaita saa pyynnöstä, ja valokuvaaminen on sallittua. Myöhäinen iltapäivä on paras aika: kivi muuttuu hunajanväriseksi, ja alapuolella oleva souk herää keskipäivän hiljaiselon jälkeen.",
-    "**Nizwan souk** on linnoituksen muurien vieressä kaarikäytävin varustetuissa paviljongeissa: keramiikkaa ja savisia suitsukepolttimia, hopeaa ja khanjar-tikareita, mausteita ja kuivattuja ruusunterälehtiä sekä katettuja toreja vihanneksille, taateleille ja lihalle. Ilmastoiduissa taatelikaupoissa voit maistaa useiden lajikkeiden kuivattuja ja tuoreita taateleita ennen ostamista, ja halwan myyjät jakavat lusikallisia makeista, tavallisesta ruusuvesihalwasta sahrami- ja suitsukehalwaan."
+    "Linnoitus on avoinna lauantaista torstaihin klo 08:00–20:00 ja perjantaisin klo 08:00–11:30 ja 13:30–20:00. Liput myydään paikan päällä vastaanottotiskillä, oppaita saa pyynnöstä, ja valokuvaaminen on sallittua. Myöhäinen iltapäivä on paras aika: kivi muuttuu hunajanväriseksi, ja alapuolella oleva souq herää keskipäivän hiljaiselon jälkeen.",
+    "**Nizwan souq** on linnoituksen muurien vieressä kaarikäytävin varustetuissa paviljongeissa: keramiikkaa ja savisia suitsukepolttimia, hopeaa ja khanjar-tikareita, mausteita ja kuivattuja ruusunterälehtiä sekä katettuja toreja vihanneksille, taateleille ja lihalle. Ilmastoiduissa taatelikaupoissa voit maistaa useiden lajikkeiden kuivattuja ja tuoreita taateleita ennen ostamista, ja halwan myyjät jakavat lusikallisia makeista, tavallisesta ruusuvesihalwasta sahrami- ja suitsukehalwaan."
    ]
   },
   {
    "title": "Perjantain karjatori",
    "paragraphs": [
-    "Joka perjantaiaamu ympäröivien kylien maanviljelijät tuovat vuohia ja nautoja pyöreälle areenalle soukin viereen. Kauppiaat taluttavat eläimiä kehän ympäri ja huutelevat ostajille. Ostajat tarkastelevat eläimiä ja huutavat tarjouksiaan, ja huutokauppa kestää pari tuntia. Kävijät seisovat tai istuvat reunan korotetuilla penkereillä, ja väkijoukko väistyy, kun naudat tuodaan läpi. Areenan ympärillä kojut myyvät kaikkea tekstiileistä mausteisiin, ja iäkkäämmät myyjät levittävät soukin kujille hopeaesineitä, antiikkikivääreitä ja tikareita.",
+    "Joka perjantaiaamu ympäröivien kylien maanviljelijät tuovat vuohia ja nautoja pyöreälle areenalle souqin viereen. Kauppiaat taluttavat eläimiä kehän ympäri ja huutelevat ostajille. Ostajat tarkastelevat eläimiä ja huutavat tarjouksiaan, ja huutokauppa kestää pari tuntia. Kävijät seisovat tai istuvat reunan korotetuilla penkereillä, ja väkijoukko väistyy, kun naudat tuodaan läpi. Areenan ympärillä kojut myyvät kaikkea tekstiileistä mausteisiin, ja iäkkäämmät myyjät levittävät souqin kujille hopeaesineitä, antiikkikivääreitä ja tikareita.",
     "Tori alkaa aikaisin: kaupankäynti on täydessä vauhdissa jo klo 06:30, joten ole paikalla viimeistään noin klo 07:00. Päätä aamu karak-teehen, kun kaupankäynti hiljenee. Pukeudu peittävästi, kysy lupa ennen kuin kuvaat ihmisiä läheltä, ja pysy etäällä eläimistä, joita talutetaan kehän ympäri. Ennen eid al-fitriä ja eid al-adhaa tori muuttuu **habta**-markkinoiksi, eid-juhlan markkinoiksi. Perheet tulevat ostamaan vuohia, lampaita ja nautoja juhlaa varten sekä halwaa, vaatteita ja taloustavaroita."
    ]
   },
@@ -40,9 +40,9 @@
    "title": "Falaj Daris, museot ja vanhat korttelit",
    "paragraphs": [
     "Nizwan puutarhoja kastelevat aflaj, kanavat, jotka tuovat vettä vuorilta painovoiman avulla ja jakavat sen perheiden kesken aikataulun mukaan. **Falaj Daris** Nizwassa on Ad Dakhiliyahin suurin falaj, jossa on kaksi haaraa ja kokonaispituutta 7 990 m. Falaj Daris on yksi viidestä aflajista, jotka merkittiin yhdessä Unescon maailmanperintöluetteloon vuonna 2006. Toinen viidestä on **Falaj al Khatmain** Birkat Al Mouzissa Jebel Akhdarille johtavan tien varrella. Alkuilta on hyvä aika katsella veden virtausta.",
-    "Soukin takana oleva **Harat al Aqr** on vanha asuinkortteli, jossa on savitiilitaloja, kaiverrettuja ovia ja kapeita kujia; useita taloja on kunnostettu pieniksi perinnemajataloiksi. **Nizwan museossa** on yhdeksän salia keramiikkaa, koruja, kuparia, palmunlehvätöitä, puutöitä ja asiakirjoja. Museo on avoinna päivittäin klo 08:00–22:00 (perjantaisin klo 14:00 alkaen), ja ulkomaiset kävijät maksavat OMR 2.",
+    "Souqin takana oleva **Harat al Aqr** on vanha asuinkortteli, jossa on savitiilitaloja, kaiverrettuja ovia ja kapeita kujia; useita taloja on kunnostettu pieniksi perinnemajataloiksi. **Nizwan museossa** on yhdeksän salia keramiikkaa, koruja, kuparia, palmunlehvätöitä, puutöitä ja asiakirjoja. Museo on avoinna päivittäin klo 08:00–22:00 (perjantaisin klo 14:00 alkaen), ja ulkomaiset kävijät maksavat OMR 2.",
     "**Oman Across Ages Museum** Manahissa Nizwan eteläpuolella on maan suuri uusi historiamuseo, jossa on interaktiivisia näyttelyitä esihistoriasta nykypäivään. Sen näyttelysalit ovat avoinna lauantaista torstaihin klo 09:00–17:00 ja perjantaisin klo 13:30–19:00, ja GCC-maiden ulkopuolelta tulevat kävijät maksavat OMR 5. Museossa kuluu aamupäivä; yhdistä se iltapäivään kaupungissa.",
-    "Birkat Al Mouzin länsipuolella, noin 24 km:n päässä Nizwan keskustasta, **Bait al Ridaydah** on 1600-luvun linnoitus, jossa on maalattuja kattoja ja kaiverrettua kipsiä ja jonka sisäpihan läpi virtaa Falaj al Khatmain. Linnoitus on avoinna päivittäin klo 08:30–22:00, ja siinä on hyvä lyhyt pysähdys matkalla [Jebel Akhdarille](oman/jebel-akhdar) tai sieltä takaisin."
+    "Birkat Al Mouzin länsipuolella, noin 24 km:n päässä Nizwan keskustasta, **Bait al Ridaydah** on 1600-luvun linnoitus, jossa on maalattuja kattoja ja kaiverrettua kipsiä ja jonka sisäpihan läpi virtaa Falaj al Khatmain. Linnoitus on avoinna päivittäin klo 08:30–22:00, ja se on hyvä lyhyen pysähdyksen paikka matkalla [Jebel Akhdarille](oman/jebel-akhdar) tai sieltä takaisin."
    ]
   },
   {
@@ -56,18 +56,18 @@
   {
    "title": "Kaksi yötä Nizwassa päivä päivältä",
    "paragraphs": [
-    "Tämä suunnitelma olettaa, että saavut autolla Muscatista torstaina ja lähdet lauantaiaamuna. Jos saavut toisena päivänä, vaihda toriaamu museoihin."
+    "Tämä suunnitelma olettaa, että saavut autolla Muscatista torstaina ja lähdet lauantaiaamuna. Jos saavut jonain muuna viikonpäivänä, vaihda toriaamu museoihin."
    ],
    "bullets": [
-    "**Päivä 1, torstai:** aja Muscatista ja kirjaudu sisään. Kävele myöhään iltapäivällä soukin läpi ja kiipeä Nizwan linnoitukseen illan valoon; illallinen soukin lähellä. Yöpyminen Nizwassa.",
-    "**Päivä 2, perjantai:** karjatori noin klo 07:00 alkaen, karak-teetä, sitten taateli- ja halwakaupat. Aja aamupäivällä Jabrinin linnaan ja Bahlan linnoitukseen sillä aikaa, kun Nizwan linnoitus on suljettu perjantaitaukonsa ajan klo 11:30–13:30. Myöhäinen iltapäivä Nizwan museossa tai Falaj Darisin varrella. Yöpyminen Nizwassa.",
+    "**Päivä 1, torstai:** aja Muscatista ja kirjaudu sisään. Kävele myöhään iltapäivällä souqin läpi ja kiipeä Nizwan linnoitukseen illan valoon; illallinen souqin lähellä. Yöpyminen Nizwassa.",
+    "**Päivä 2, perjantai:** karjatori noin klo 07:00 alkaen, karak-teetä, sitten taateli- ja halwakaupat. Aja myöhään aamupäivällä Jabrinin linnaan ja Bahlan linnoitukseen sillä aikaa, kun Nizwan linnoitus on suljettu perjantaitaukonsa ajan klo 11:30–13:30. Myöhäinen iltapäivä Nizwan museossa tai Falaj Darisin varrella. Yöpyminen Nizwassa.",
     "**Päivä 3, lähtö:** Oman Across Ages Museum matkalla etelään, tai ylös [Jebel Akhdarille](oman/jebel-akhdar) tai kohti [Wahiba Sandsia](oman/wahiba-sands)."
    ]
   },
   {
    "title": "Missä yöpyä Nizwassa",
    "paragraphs": [
-    "Nizwassa on kahdenlaisia majoituksia. Harat al Aqrissa ja soukia ympäröivillä kaduilla pienet perinnemajatalot kunnostetuissa savitiilitaloissa ovat lyhyen kävelymatkan päässä linnoituksesta ja perjantaitorista. Kaupungin laitojen pääteiden varrella suuremmat hotellit uima-altaineen ja pysäköintipaikkoineen sopivat automatkalle, ja keskustaan on lyhyt ajomatka.",
+    "Nizwassa on kahdenlaisia majoituksia. Harat al Aqrissa ja souqia ympäröivillä kaduilla pienet perinnemajatalot kunnostetuissa savitiilitaloissa ovat lyhyen kävelymatkan päässä linnoituksesta ja perjantaitorista. Kaupungin laitojen pääteiden varrella suuremmat hotellit uima-altaineen ja pysäköintipaikkoineen sopivat automatkalle, ja keskustaan on lyhyt ajomatka.",
     "Valitse vanha keskusta, jos haluat kävellä linnoitukselle illalla ja torille perjantaina seitsemältä siirtämättä autoa; valitse kaupungin laita, jos saavut myöhään, haluat uima-altaan tai lähdet aikaisin Bahlaan tai vuorille. Habta-tori houkuttelee suuria väkijoukkoja juuri ennen eid al-fitriä, joten varaa huone noiksi päiviksi ajoissa. [Majoitusoppaamme](oman/where-to-stay-oman) nimeää hotelleja molemmilta alueilta ja vertaa Nizwaa vuoristohotelleihin."
    ]
   },
@@ -75,7 +75,7 @@
    "title": "Nizwaan pääsy ja nähtävyyksien hinnat",
    "paragraphs": [
     "Experience Omanin mukaan Nizwaan on Muscatista noin 1,5 tunnin ajomatka. Vuokra-auto on helpoin tapa tulla, koska Bahlaan, Jabriniin ja vuorille tarvitaan auto; ilman autoa voit käyttää Mwasalatin Muscat–Nizwa-bussilinjaa, jolla on noin neljä vuoroa päivässä kumpaankin suuntaan; tarkista lähtöajat ja hinnat Mwasalatin verkkosivuilta ennen matkaa, ja [liikenneoppaamme](oman/transport-oman) kertoo autonvuokrauksesta ja busseista.",
-    "Kanada kehottaa välttämään kaikkea muuta kuin välttämätöntä matkustamista koko Omaniin, ja Britannia varoittaa, että alueen jännitteet voivat sulkea ilmatilan lyhyellä varoitusajalla; alueet, joille Ranska ja Saksa eivät suosittele matkustamista (Salalahin alue, Duqm, Musandam ja Jemenin raja), eivät ole tällä reitillä. Lue [terveys ja turvallisuus](oman/health-and-safety-oman) ja oman maasi hallituksen matkustustiedote ennen kuin varaat.",
+    "Kanada kehottaa välttämään muuta kuin välttämätöntä matkustamista koko Omaniin, ja Britannia varoittaa, että alueen jännitteet voivat sulkea ilmatilan lyhyellä varoitusajalla; alueet, joille Ranska ja Saksa kehottavat välttämään matkustamista (Salalahin alue, Duqm, Musandam ja Jemenin raja), eivät ole tällä reitillä. Lue [terveys ja turvallisuus](oman/health-and-safety-oman) ja oman maasi hallituksen matkustustiedote ennen kuin varaat.",
     "Kahdelle aikuiselle Nizwan linnoitus (OMR 5 kultakin), Bahlan linnoitus (OMR 3 kultakin) ja Oman Across Ages Museum (OMR 5 kultakin) tekevät yhteensä OMR 26; Jabrinin linnan oma maksu tulee lisäksi. Myös huoneet, ateriat, polttoaine ja auto tulevat lisäksi; [matkakustannusopas](oman/oman-trip-cost) hinnoittelee ne koko reitille."
    ]
   }
@@ -103,31 +103,31 @@
   },
   {
    "q": "Tarvitsenko Nizwassa auton?",
-   "a": "Et linnoitusta ja soukia varten, sillä ne ovat vierekkäin. Bahlaan, Jabriniin, Oman Across Ages Museumiin ja vuorille tarvitset auton tai kuljettajan."
+   "a": "Et linnoitusta ja souqia varten, sillä ne ovat vierekkäin. Bahlaan, Jabriniin, Oman Across Ages Museumiin ja vuorille tarvitset auton tai kuljettajan."
   },
   {
    "q": "Mitä Nizwassa kannattaa syödä?",
-   "a": "Halwaa ja taateleita soukista kahwakupin kanssa, tuoreeseen tahiniin kastettuja taateleita, karak-teetä perjantaitorilla ja shuwaa, eid-juhlan kuopassa kypsennettyä lihaa, jos löydät sitä ruokalistalta."
+   "a": "Halwaa ja taateleita souqista kahwakupin kanssa, tuoreeseen tahiniin kastettuja taateleita, karak-teetä perjantaitorilla ja shuwaa, eid-juhlan kuopassa kypsennettyä lihaa, jos löydät sitä ruokalistalta."
   }
  ],
  "food": [
   {
    "name": "Omanilainen halwa",
    "description": "Tiivis, kiiltävä makeinen sokerista, tärkkelyksestä, gheestä, ruusuvedestä, sahramista, kardemummasta ja pähkinöistä, jota tarjoillaan lusikallisina kahvin kanssa; Nizwan myyjät tekevät myös sahrami-, viikuna-, saksanpähkinä- ja suitsukeversioita.",
-   "whereToLook": "Nizwan soukin halwanmyyjät, jotka tarjoavat maistiaisia.",
+   "whereToLook": "Nizwan souqin halwanmyyjät, jotka tarjoavat maistiaisia.",
    "mealPlan": "Kahwan kanssa linnoituksen jälkeen."
   },
   {
    "name": "Kahwa ja taatelit",
    "description": "Mietoa, kardemummalla maustettua omanilaista kahvia, joka kaadetaan pieniin kuppeihin ja tarjoillaan aina taateleiden kanssa.",
-   "whereToLook": "Soukin taatelikaupat, joissa voit maistaa useita lajikkeita, ja mikä tahansa kahvila linnoituksen lähellä.",
+   "whereToLook": "Souqin taatelikaupat, joissa voit maistaa useita lajikkeita, ja mikä tahansa kahvila linnoituksen lähellä.",
    "mealPlan": "Aamupäivällä torin jälkeen."
   },
   {
    "name": "Tuoreeseen tahiniin kastetut taatelit",
    "description": "Kuivattuja taateleita, jotka kastetaan paikan päällä jauhettuun seesamitahnaan; makea ja pähkinäinen yhdistelmä, jota omanilaiset tarjoavat kahvin kanssa.",
-   "whereToLook": "Nizwan soukin taatelikaupat, joista osa jauhaa tahinin itse.",
-   "mealPlan": "Välipala soukin ja linnoituksen välissä."
+   "whereToLook": "Nizwan souqin taatelikaupat, joista osa jauhaa tahinin itse.",
+   "mealPlan": "Välipala souqin ja linnoituksen välissä."
   },
   {
    "name": "Shuwa",
@@ -145,7 +145,7 @@
  "hotelBases": [
   {
    "name": "Vanha keskusta ja Harat al Aqr",
-   "note": "Perinnemajataloja ja pieniä hotelleja lyhyen kävelymatkan päässä linnoituksesta, soukista ja perjantaitorista."
+   "note": "Perinnemajataloja ja pieniä hotelleja lyhyen kävelymatkan päässä linnoituksesta, souqista ja perjantaitorista."
   },
   {
    "name": "Firq ja kaupungin laita",
@@ -156,13 +156,13 @@
   {
    "title": "Nizwan koko päivän retki",
    "location": "Muscat",
-   "fit": "Päiväretki Muscatista, ei Nizwasta lähtevä retki: nouto hotellilta, Nizwan linnoitus ja souk, Al Hamran vanha kylä ja Misfat al Abriyeen. Valitse se, jos et aja itse etkä voi jäädä yöksi."
+   "fit": "Päiväretki Muscatista, ei Nizwasta lähtevä retki: nouto hotellilta, Nizwan linnoitus ja souq, Al Hamran vanha kylä ja Misfat al Abriyeen. Valitse se, jos et aja itse etkä voi jäädä yöksi."
   }
  ],
  "sources": [
   {
    "label": "Kulttuuriperintö- ja matkailuministeriö (Experience Oman): Nizwan linnoitus",
-   "supports": "Rakennettu imaami Sultan bin Saif bin Malik Al-Ya'rubin (1649–1679) aikana; pyöreä, 34 m korkea ja halkaisijaltaan 45 m, kiveä ja sarooj-laastia; perusta täytetty kivillä 15 metriin asti; kapeat H:n muotoiset portaat seitsemän oven läpi, joissa puolustusaukot; paikallishallinnon istuin ja imaamin asunto, vankiloineen; Nizwan souk vieressä; aukioloajat lauantaista torstaihin klo 08:00–20:00, perjantaisin klo 08:00–11:30 ja 13:30–20:00; liput vastaanottotiskiltä; oppaita pyynnöstä; valokuvaaminen sallittu; paras aika lokakuusta huhtikuuhun."
+   "supports": "Rakennettu imaami Sultan bin Saif bin Malik Al-Ya'rubin (1649–1679) aikana; pyöreä, 34 m korkea ja halkaisijaltaan 45 m, kiveä ja sarooj-laastia; perusta täytetty kivillä 15 metriin asti; kapeat H:n muotoiset portaat seitsemän oven läpi, joissa puolustusaukot; paikallishallinnon istuin ja imaamin asunto, vankiloineen; Nizwan souq vieressä; aukioloajat lauantaista torstaihin klo 08:00–20:00, perjantaisin klo 08:00–11:30 ja 13:30–20:00; liput vastaanottotiskiltä; oppaita pyynnöstä; valokuvaaminen sallittu; paras aika lokakuusta huhtikuuhun."
   },
   {
    "label": "Nizwan linnoitus: virallinen sivusto (About Fort)",
@@ -209,7 +209,7 @@
    "supports": "Perjantaina kello seitsemään mennessä tori on vilkas; iäkkäitä vanhojen aseiden, hopea-astioiden ja tikareiden myyjiä."
   },
   {
-   "label": "Oman Observer: Nizwan souk (24. lokakuuta 2022)",
+   "label": "Oman Observer: Nizwan souq (24. lokakuuta 2022)",
    "supports": "Läheisten kylien maanviljelijät tuovat karjaa pyöreään ulkopaviljonkiin; huutokauppa kestää pari tuntia; katettu vihannestori ja lihatori; taatelikaupat maistiaisineen; paikan päällä jauhettua tahinia tarjoillaan taateleiden ja kahvin kanssa; halwan raaka-aineita sekä hunaja-, saksanpähkinä-, viikuna-, sahrami- ja suitsukeversiot; mausteita, kuivattuja ruusunterälehtiä, savisia suitsukepolttimia, hopea- ja kuparikäsitöitä."
   },
   {
@@ -218,7 +218,7 @@
   },
   {
    "label": "Oman Observer: Nizwan habta-tori ennen eid-juhlaa (24. kesäkuuta 2017)",
-   "supports": "Nizwan eid-juhlan habta-tori, perinteiset markkinat, joita pidetään joka perjantai sekä eid al-fitrin ja eid al-adhan aikaan Nizwan keskussoukin vieressä; paljon väkeä; lampaita, lehmiä ja vuohia huutokaupataan; myynnissä halwaa, vaatteita ja taloustavaroita."
+   "supports": "Nizwan eid-juhlan habta-tori, perinteiset markkinat, joita pidetään joka perjantai sekä eid al-fitrin ja eid al-adhan aikaan Nizwan keskussouqin vieressä; paljon väkeä; lampaita, lehmiä ja vuohia huutokaupataan; myynnissä halwaa, vaatteita ja taloustavaroita."
   },
   {
    "label": "Oman Observer: Omanin aflaj maailmanperintöluettelossa (28. helmikuuta 2017)",
@@ -229,20 +229,20 @@
    "supports": "Al-Aqr on Nizwan historiallinen kaupunginosa linnoituksen vieressä, ja sen kunnostetuista savimuurisista taloista on tehty perinnemajataloja."
   },
   {
-   "label": "Britannian ulkoministeriö (FCDO): Omanin matkustustiedote",
+   "label": "Britannian ulkoministeriö (FCDO): Omanin matkustusohjeet",
    "supports": "Alueen jännitteet; varaudu mahdollisiin lentojen peruutuksiin, ilmatilan sulkemisiin ja matkustushäiriöihin; lentoasemat ja ilmatila voidaan sulkea lyhyellä varoitusajalla."
   },
   {
    "label": "Ranskan Eurooppa- ja ulkoasiainministeriö: Omanin matkustustiedote",
-   "supports": "Matkustamista Salalahin alueelle, Duqmiin ja Musandamiin sekä Jemenin rajalle ei suositella muuten kuin pakottavasta syystä (ranskankielinen sivu, päivitetty 29. lokakuuta 2026)."
+   "supports": "Matkustamista Salalahin alueelle, Duqmiin ja Musandamiin sekä Jemenin rajalle kehotetaan välttämään, ellei siihen ole pakottavaa syytä (ranskankielinen sivu, päivitetty 29. lokakuuta 2026)."
   },
   {
    "label": "Saksan ulkoministeriö: Omanin matkustus- ja turvallisuustiedote (saksaksi)",
-   "supports": "Ei suosittele matkustamista Musandamin eksklaaviin ja välittömälle Jemenin raja-alueelle (saksankielinen sivu)."
+   "supports": "Kehottaa välttämään matkustamista Musandamin eksklaaviin ja välittömälle Jemenin raja-alueelle (saksankielinen sivu)."
   },
   {
-   "label": "Kanadan hallitus: Omanin matkustustiedote",
-   "supports": "Vältä kaikkea muuta kuin välttämätöntä matkustamista Omaniin alueen epävakaan turvallisuustilanteen vuoksi."
+   "label": "Kanadan hallitus: Omanin matkustusohjeet",
+   "supports": "Vältä muuta kuin välttämätöntä matkustamista Omaniin alueen epävakaan turvallisuustilanteen vuoksi."
   },
   {
    "label": "Oman Observer: Pact inked to manage, operate and utilize Jabreen Castle (14. kesäkuuta 2021)",
@@ -267,8 +267,8 @@
    "caption": "Nizwan linnoituksen 34 metriä korkea pyöreä torni"
   },
   "nizwa-2": {
-   "alt": "Pinoja saviruukkuja ja maalattuja astioita Nizwan soukin kaarikäytävien edessä",
-   "caption": "Keramiikkakojuja Nizwan soukin kaarikäytävillä"
+   "alt": "Pinoja saviruukkuja ja maalattuja astioita Nizwan souqin kaarikäytävien edessä",
+   "caption": "Keramiikkakojuja Nizwan souqin kaarikäytävillä"
   },
   "nizwa-3": {
    "alt": "Bahlan linnoituksen savitiilitornit kumpareella kaupungin yllä",

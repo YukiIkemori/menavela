@@ -5,7 +5,7 @@
  "name": "Maahantulo Omaniin",
  "province": "Muscat",
  "title": "Omanin maahantulo: 14 päivää ilman viisumia, e-viisumi ja tulli",
- "description": "Millä passeilla Omaniin pääsee 14 päiväksi ilman viisumia, mitä rajalla näytetään, milloin tarvitaan OMR 20:n e-viisumi, tullisäännöt ja rajat Arabiemiirikuntiin.",
+ "description": "Millä passeilla Omaniin pääsee 14 päiväksi ilman viisumia, mitä rajalla näytetään, milloin tarvitaan OMR 20:n e-viisumi, tulli ja maarajanylitykset Arabiemiirikunnista.",
  "searchIntent": "Omanin maahantulovaatimukset Ison-Britannian, EU:n, Yhdysvaltain, Kanadan ja Australian passin haltijoille: 14 päivää ilman viisumia, asiakirjat rajalla, Omanin e-viisumin hinta ja kesto, passin voimassaolo, ylioleskelusakot, tullirajat ja käteisen ilmoittaminen, lääkkeet, sähkösavukkeet, droonit, maarajat Arabiemiirikuntien kanssa",
  "intro": "Useimmilla eurooppalaisilla, pohjoisamerikkalaisilla sekä Australian ja Uuden-Seelannin passeilla Omaniin ei tarvita viisumia enintään 14 päivän oleskeluun, vaan tiskillä riittävät oikeat asiakirjat. Jos oleskelet yli 14 päivää tai passiasi ei ole listalla, tarvitset viisumin. Omanin kuninkaallinen poliisi myöntää viisumit verkossa e-viisumeina, ja haet niitä ennen lentoa. Tämä opas käy säännöt läpi siinä järjestyksessä kuin kohtaat ne: viisumivapaiden maiden lista, tiskillä tarkistettavat asiakirjat, e-viisumi, tulli ja lääkkeet, lentoasema sekä rajanylitykset Yhdistyneistä arabiemiirikunnista maanteitse.",
  "answer": "Ison-Britannian, Yhdysvaltain, Kanadan, Australian, Uuden-Seelannin ja Japanin passin haltijat sekä useimpien Euroopan maiden passin haltijat voivat vierailla Omanissa ilman viisumia enintään 14 päivää; oleskelua ei voi pidentää. Rajalla sinun on pystyttävä esittämään vähintään kuusi kuukautta voimassa oleva passi, paluu- tai jatkolippu, vahvistettu hotellivaraus ja matkasairausvakuutus. Yli 14 päivän matkaa varten hae ennen lentoa sponsoroimatonta turistien e-viisumia osoitteessa evisa.rop.gov.om: OMR 20 yhden maahantulon oleskeluun, joka kestää enintään 30 päivää. Ylioleskelu maksaa OMR 10 päivässä, ja yli OMR 6 000:n arvoinen käteinen tai kulta on ilmoitettava tullissa. Jätä sähkösavukkeet kotiin, ota mukaan lääkkeidesi reseptit ja varaa ensimmäinen yö ennen laskeutumista, koska se varaus on yksi tarkistettavista asiakirjoista.",
@@ -70,7 +70,7 @@
   {
    "title": "Matkustusohjeet, jotka vaikuttavat siihen, minne voit mennä",
    "paragraphs": [
-    "Ranska kehottaa olemaan matkustamatta Musandamiin, ellei siihen ole pakottavaa syytä, Saksa kehottaa olemaan matkustamatta sinne lainkaan, ja Kanada kehottaa välttämään muuta kuin välttämätöntä matkustamista koko Omaniin. [Terveys- ja turvallisuusoppaamme](oman/health-and-safety-oman) esittelee kunkin hallituksen ohjeet; lue oman maasi hallituksen ohjeet ennen kuin varaat.",
+    "Ranska kehottaa välttämään matkustamista Musandamiin, ellei siihen ole pakottavaa syytä, Saksa kehottaa välttämään matkustamista sinne kokonaan, ja Kanada kehottaa välttämään muuta kuin välttämätöntä matkustamista koko Omaniin. [Terveys- ja turvallisuusoppaamme](oman/health-and-safety-oman) esittelee kunkin hallituksen ohjeet; lue oman maasi hallituksen ohjeet ennen kuin varaat.",
     "Matkavakuutuksesi on myös yksi asiakirjoista, joita Oman voi pyytää nähdä, joten tarkista, että vakuutus kattaa koko matkan ja paikat, joissa aiot käydä, oman hallituksesi ohjeiden valossa."
    ]
   }
@@ -118,20 +118,20 @@
    "supports": "Omanin kuninkaallisen poliisin verkkoviisumihakemussivusto turisti- ja sponsoroiduille viisumipalveluille"
   },
   {
-   "label": "Ison-Britannian FCDO: Omanin matkustusohjeet, varoitukset ja vakuutus",
+   "label": "Britannian ulkoministeriö (FCDO): Omanin matkustusohjeet, varoitukset ja vakuutus",
    "supports": "Alueelliset jännitteet vuoden 2026 alussa alkaneen konfliktin jälkeen, uusien iskujen riski eri puolilla aluetta ja mahdolliset lentojen peruutukset ja ilmatilan sulkemiset lyhyellä varoitusajalla (päivitetty 18. marraskuuta 2026)"
   },
   {
-   "label": "Ison-Britannian FCDO: Omanin maahantulovaatimukset",
+   "label": "Britannian ulkoministeriö (FCDO): Omanin maahantulovaatimukset",
    "supports": "Passi voimassa vähintään kuusi kuukautta saapumisen jälkeen; enintään 14 päivää ilman viisumia; ylioleskelusakot enintään 10 rialia päivässä ja yhteensä 500 rialia sekä mahdollinen pidätys; e-viisumi ennen matkaa (sponsoroimaton vierailuviisumi) tai viisumi saapuessa; paluulippu, majoitus ja sairausvakuutus rajatarkastuksessa; keltakuumetodistus; tulli-ilmoitus; jotkin lääkkeet laittomia ja asian tarkistaminen terveysministeriöltä; kaksoiskansalaisuutta ei tunnusteta"
   },
   {
-   "label": "Ison-Britannian FCDO: Omanin turvallisuus",
+   "label": "Britannian ulkoministeriö (FCDO): Omanin turvallisuus",
    "supports": "Sähkösavukkeiden ja vape-laitteiden maahantuonti tai käyttö on laitonta; droonien lennättäminen ilman lupaa on laitonta; turistit voivat juoda alkoholia luvanvaraisissa paikoissa, kuten hotelleissa, ravintoloissa ja klubeissa, ja juominen julkisilla paikoilla on laitonta"
   },
   {
-   "label": "Saksan liittotasavallan ulkoministeriö: Omanin matkustus- ja turvallisuusohjeet (saksaksi)",
-   "supports": "Kehotus olla matkustamatta Musandamiin ja välittömälle Jemenin raja-alueelle; passin oltava voimassa kuusi kuukautta maahantulon jälkeen; lentoyhtiöt ovat joissakin tapauksissa hylänneet väliaikaiset passit; maksuton viisumi saapuessa enintään 14 päiväksi ja maksullinen viisumi enintään 30 päiväksi; ei pidennystä yli 14 päivän; ylioleskelusta 10 OMR:n seuraamus päivässä; kauttakulku ilman viisumia kansainvälisellä alueella; yhden maahantulon viisumi ei salli paluuta Arabiemiirikunnista; vuokra-auton vakuutuksen oltava voimassa Arabiemiirikunnissa; matkatavarat läpivalaistaan; tuoreet elintarvikkeet ja sianlihatuotteet kielletty; monikielinen lääkärintodistus kipulääkkeille, masennuslääkkeille ja muille psyykenlääkkeille"
+   "label": "Saksan ulkoministeriö: Omanin matkustus- ja turvallisuustiedote (saksaksi)",
+   "supports": "Kehotus välttää matkustamista Musandamiin ja välittömälle Jemenin raja-alueelle; passin oltava voimassa kuusi kuukautta maahantulon jälkeen; lentoyhtiöt ovat joissakin tapauksissa hylänneet väliaikaiset passit; maksuton viisumi saapuessa enintään 14 päiväksi ja maksullinen viisumi enintään 30 päiväksi; ei pidennystä yli 14 päivän; ylioleskelusta seuraamus OMR 10 päivässä; kauttakulku ilman viisumia kansainvälisellä alueella; yhden maahantulon viisumi ei salli paluuta Arabiemiirikunnista; vuokra-auton vakuutuksen oltava voimassa Arabiemiirikunnissa; matkatavarat läpivalaistaan; tuoreet elintarvikkeet ja sianlihatuotteet kielletty; monikielinen lääkärintodistus kipulääkkeille, masennuslääkkeille ja muille psyykenlääkkeille"
   },
   {
    "label": "France Diplomatie: Omanin maahantulo ja oleskelu (ranskaksi)",
@@ -143,7 +143,7 @@
   },
   {
    "label": "France Diplomatie: Omanin viimeisimmät ohjeet (ranskaksi)",
-   "supports": "Kehotus olla matkustamatta Salalahin, Duqmin ja Musandamin alueille ja Jemenin rajalle, ellei siihen ole pakottavaa syytä (päivitetty 29. lokakuuta 2026)"
+   "supports": "Kehotus välttää matkustamista Salalahin, Duqmin ja Musandamin alueille ja Jemenin rajalle, ellei siihen ole pakottavaa syytä (päivitetty 29. lokakuuta 2026)"
   },
   {
    "label": "Kanadan hallitus: Omanin matkustusohjeet",
@@ -162,7 +162,7 @@
    "supports": "Raja-asemat Al Darahissa, Dibbassa, Khatmat Milahassa, Al Wajajahissa (Hatta) ja Mezyadissa (Al Ain); AED 35:n poistumismaksu, joka maksetaan Arabiemiirikuntien raja-asemalla poistuttaessa; Omanin liikennevakuutus (Orange Card, vain vastuuvakuutus) ostetaan rajalta itsepalvelukioskeista, vähintään viideksi päiväksi, noin AED 106; vuokrayhtiöt veloittavat rajat ylittävästä vakuutuksesta enemmän"
   },
   {
-   "label": "Muscatin kansainvälinen lentoasema: lentokentälle ja sieltä pois",
+   "label": "Muscatin kansainvälinen lentoasema: lentoasemalle ja sieltä pois",
    "supports": "Kansainvälisten saapuvien matkustajien aulassa: viisumin hankinta tarvittaessa, rahanvaihto, maahantulotarkastus tiskeillä tai e-Gate-porteilla, tulli; autovuokraamot auki 24 tuntia saapuvien matkustajien yleisessä aulassa; taksit taksialueelta aivan terminaalin ulkopuolelta"
   },
   {
@@ -170,13 +170,13 @@
    "supports": "Verkossa viisumin hakeneet matkustajat säilyttävät viitenumeron ja esittävät sen passin kanssa maahantulotiskillä saapuessaan"
   },
   {
-   "label": "Experience Oman (perintö- ja matkailuministeriö): saapuminen",
+   "label": "Experience Oman (kulttuuriperintö- ja matkailuministeriö): saapuminen",
    "supports": "Nopeat katamaraanit Shinasin ja Musandamin välillä; alukset saapuvat Khasabiin"
   }
  ],
  "airport": {
   "name": "Muscatin kansainvälinen lentoasema",
-  "onward": "Nouda vuokra-auto lentokentältä tai mene Muscatiin taksilla tai bussilla; liikenneopas käsittelee kaikki vaihtoehdot sekä Salalahin ja Khasabin lennot."
+  "onward": "Nouda vuokra-auto lentoasemalta tai mene Muscatiin taksilla tai bussilla; liikenneopas käsittelee kaikki vaihtoehdot sekä Salalahin ja Khasabin lennot."
  },
  "photos": {
   "entry-oman-1": {
