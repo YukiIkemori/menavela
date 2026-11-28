@@ -1,402 +1,482 @@
 {
- "slug": "jordan-7-days",
- "region": "",
- "name": "Jordan in seven days",
- "kind": "itineraries",
- "title": "Jordan in 7 days: Amman, Petra, Wadi Rum and the Dead Sea",
- "description": "Seven days by hire car from Amman airport: Amman and Jerash, the King's Highway to Petra, a Wadi Rum camp night and the Dead Sea, with an all-in cost for two.",
- "intro": "Seven days in Jordan is enough for the four places most first visitors come for, if you drive yourself and give Petra two nights. The route starts in Amman with the Citadel and a morning in the Roman city of Jerash, follows the King's Highway past Madaba, Mount Nebo and Kerak Castle to [Petra](jordan/petra), spends a night in a Bedouin camp in [Wadi Rum](jordan/wadi-rum), and ends on the shore of the Dead Sea, an easy morning's drive from the airport.",
- "answer": "Book six nights: two in Amman, two in Wadi Musa by Petra, one in a Wadi Rum camp and one at the Dead Sea, and a hire car from Queen Alia airport for the whole week. Buy the Jordan Wanderer pass (JOD 70) before you fly: it covers one day in Petra, Jerash, Kerak and Wadi Rum, and waives the JOD 40 visa fee. Book the Wadi Rum jeep tour with its camp night (JOD 70 a person for two at Wadi Rum Nomads) first, since day 5 is built around its 09:30 start. Before the five hotel nights and flights, the mid-range budget for two adults is about JOD 1,020, JOD 510 each, with food, the car and fuel, tickets, the Wadi Rum tour and camp, SIMs and a 10% buffer.",
- "duration": "7 days / 6 nights: Amman 2, Petra 2, Wadi Rum 1, Dead Sea 1",
- "base": "Nights 1-2 in Jabal Amman; nights 3-4 in Wadi Musa by the Petra Visitor Center; night 5 in a camp in the Wadi Rum Protected Area; night 6 on the Dead Sea shore at Sweimeh",
- "season": "The route works best from March to May and from October to November. In winter Petra closes at 17:00 and the King's Highway day is short of light, so leave Amman by 08:00. Summer days in Petra and Wadi Rum are very hot: start at opening time and rest in the middle of the day.",
- "searchIntent": "Seven days in Jordan itinerary, six nights, Amman Jerash King's Highway Petra Wadi Rum Dead Sea road trip, hire car from Queen Alia airport, Jordan Pass, all-in budget for two",
- "sections": [
-  {
-   "title": "Book the six nights as one loop from Queen Alia airport",
-   "paragraphs": [
-    "Use one hotel per stop: **Amman for nights 1-2**, **Wadi Musa for nights 3-4**, **a Wadi Rum camp for night 5** and **the Dead Sea for night 6**. Days 3, 5 and 6 are driving days, and day 7 ends at the airport, not at another hotel. The loop starts and ends at Queen Alia International Airport (AMM), so one hire car covers it.",
-    "The hotels are mid-range. Hisham Hotel stands on Abu Firas Al Hamadani Street by the 3rd Circle in Jabal Amman, a short taxi ride from the Citadel and downtown. Petra Moon Hotel is on Petra Visitor Center Street in Wadi Musa, near the gate. Holiday Inn Resort Dead Sea is a beach resort on the Dead Sea Road. Room rates change with the date and where you book, so the cost section leaves the five hotel nights out; in Wadi Rum the night is part of the tour, as described under day 5.",
-    "Drive yourself. Buses do not link Wadi Rum and the Dead Sea, and JETT runs one coach a day each way between Amman's Abdali station and Petra. Car-hire desks of companies such as Avis, ABBYCAR and Economy Rent a Car are at the airport; KAYAK's typical price for a medium car there was about USD 51 a day. The UK government asks British drivers for their licence and a 1949 International Driving Permit, and every car must carry a fire extinguisher and a warning triangle. Plan every drive for daylight: France advises against driving at night, especially on the Desert Highway and the Dead Sea road, and the UK warns against unlit roads after dark. The [transport guide](jordan/transport-jordan) covers buses, taxis and the rules of the road.",
-    "Buy the **Jordan Pass** online before you fly. The Wanderer pass (JOD 70) includes one day at Petra, Jerash, the Amman Citadel, Kerak Castle and the Wadi Rum entrance, and waives the visa fee if you stay at least two nights; the [entry guide](jordan/entry-jordan) has the visa rules by nationality. Mount Nebo and St George's Church in Madaba are not in the pass and charge at the door.",
-    "Governments differ: Germany advises against non-essential travel to Jordan as a whole; France advises against Aqaba and its surroundings, the city of Ma'an, the north-east and the border zone with the Palestinian territories except for an imperative reason, and strongly against the Azraq and Mafraq areas; the UK advises against all travel within 3 km of the Syrian border, and Canada against travel within 5 km of the Iraqi and Syrian borders and east of Ruwaished, and non-essential travel to the Zarqa and Mafraq governorates. Read [health and safety](jordan/health-and-safety-jordan) and your own government's advice before you book."
-   ]
+  "slug": "jordan-7-days",
+  "region": "",
+  "name": "Jordan in seven days",
+  "kind": "itineraries",
+  "title": "Jordan in 7 days: Amman, Petra, Wadi Rum and the Dead Sea",
+  "description": "Seven days by hire car from Amman airport: Amman and Jerash, the King's Highway to Petra, a Wadi Rum camp night and the Dead Sea, with the costs for two.",
+  "intro": "Seven days in Jordan is enough for the four places most first visitors come for, if you drive yourself and give Petra two nights. The route starts in Amman with the Citadel and a morning in the Roman city of Jerash, follows the King's Highway past Madaba, Mount Nebo and Kerak Castle to [Petra](jordan/petra), spends a night in a Bedouin camp in [Wadi Rum](jordan/wadi-rum), and ends on the shore of the Dead Sea, an easy morning's drive from the airport.",
+  "answer": "Book six nights: two in Amman, two in Wadi Musa by Petra, one in a Wadi Rum camp and one at the Dead Sea, and a hire car from Queen Alia airport for the whole week. Buy the Jordan Wanderer pass (JOD 70) before you fly. It covers one day in Petra, Jerash, Kerak and Wadi Rum, and it waives the JOD 40 visa fee if you buy it before arrival and stay at least two whole nights (three days). Book the Wadi Rum jeep tour with its camp night first (JOD 70 a person for two at Wadi Rum Nomads), because day 5 is built around its 09:30 start. At mid-range the week costs two adults about JOD 1,390, about JOD 700 each, before the flight: rooms, the hire car and fuel, food, tickets, the Wadi Rum tour and camp, SIMs and a 10% buffer.",
+  "duration": "7 days / 6 nights: Amman 2, Petra 2, Wadi Rum 1, Dead Sea 1",
+  "base": "Nights 1-2 in Jabal Al-Hussein, Amman; nights 3-4 in Wadi Musa by the entrance to Petra; night 5 in a camp in the Wadi Rum Protected Area; night 6 on the Dead Sea shore",
+  "season": "The route works best in April and May and from October to early November, when Amman's average highs are 22.6°C to 27.8°C in spring and 27.1°C to 20.4°C in autumn, with little rain. In winter Petra closes at 17:00 and the King's Highway day is short of light, so leave Amman by 08:00. Summer days in Petra and Wadi Rum are very hot: start at opening time and rest in the middle of the day.",
+  "searchIntent": "Seven days in Jordan itinerary, six nights, Amman Jerash King's Highway Petra Wadi Rum Dead Sea road trip, hire car from Queen Alia airport, Jordan Pass, budget for two",
+  "sections": [
+    {
+      "title": "Book the six nights as one loop from Queen Alia airport",
+      "paragraphs": [
+        "Use one hotel per stop: **Amman for nights 1-2**, **Wadi Musa for nights 3-4**, **a Wadi Rum camp for night 5** and **the Dead Sea for night 6**. Days 3, 5 and 6 are driving days, and day 7 ends at the airport, not at another hotel. The loop starts and ends at Queen Alia International Airport (AMM), so one hire car covers it.",
+        "The hotels are mid-range. Toledo Hotel is a four-star hotel at 37 Al Razi Street in Jabal Al-Hussein, a ten-minute walk from Abdali Boulevard. Petra Moon Hotel is on Tourism Street in Wadi Musa, moments from the entrance to Petra. Holiday Inn Resort Dead Sea has a private beach on the Dead Sea Road. In Wadi Rum the night is part of the tour, as described under day 5. The cost section below gives each hotel's rate.",
+        "Drive yourself. JETT runs one coach a day each way between Amman's Abdali station and Petra, and no coach between Petra and Wadi Rum or between Wadi Rum and the Dead Sea. The UK government asks British drivers for their licence and a 1949 International Driving Permit, and every car must carry a fire extinguisher and a warning triangle. Plan every drive for daylight: France advises against driving at night, especially on the Desert Highway and the Dead Sea road, and the UK warns against unlit roads after dark. The [transport guide](jordan/transport-jordan) covers buses, taxis and the rules of the road.",
+        "Buy the **Jordan Pass** online before you fly. The Wanderer pass (JOD 70) includes one day at Petra, Jerash, the Amman Citadel, Kerak Castle and the Wadi Rum entrance, and waives the JOD 40 visa fee if you buy it before arrival and stay at least two whole nights (three days); the [entry guide](jordan/entry-jordan) has the visa rules by nationality. Mount Nebo and St George's Church in Madaba are not in the pass and sell their own tickets.",
+        "Governments differ on Jordan. Germany strongly advises against travel to the immediate Syrian border area, the north-east and the Iraqi border region, and against non-essential travel to the rest of Jordan. France formally advises against the Syrian and Iraqi border areas and strongly advises against the Azraq and Mafraq areas. Except for an imperative reason, France also advises against the city of Ma'an, the strip next to the red zone, the border zone with the Palestinian territories, the north-east, and Aqaba and its surroundings. The UK advises against all travel within 3 km of the Syrian border. Canada advises against all travel within 5 km of the Iraqi and Syrian borders and east of Ruwaished, and against non-essential travel to Zarqa governorate and Mafraq governorate west of and including Ruwaished. Read [health and safety](jordan/health-and-safety-jordan) and your own government's advice before you book."
+      ]
+    },
+    {
+      "title": "Days 1-2: Amman, the Citadel and Jerash",
+      "paragraphs": [
+        "**Day 1 - arrive at AMM.** Collect the car and drive to Toledo Hotel. If you land after dark, take an airport taxi or a ride-hailing car instead, and collect the car from the company's city office the next morning. Airport taxi fares are fixed by the Land Transport Regulatory Commission and posted at the stand; the ride-hailing booth is at arrivals Gate 3. For a first dinner, go down to downtown Amman for falafel and hummus at Hashem's downtown branch. Sleep in Amman, night 1.",
+        "**Day 2 - Jerash and the Citadel.** Drive about 45 km north to [Jerash](jordan/jerash) for the opening at 08:00. Gerasa was one of the Decapolis cities and is one of the best-preserved Roman provincial towns anywhere. Enter by the Oval Plaza and walk the 800 m colonnaded Cardo, still paved with stones rutted by chariots. Then climb to the Temple of Artemis and to the South Theatre, which was built between 90 and 92 AD and seats more than 3,000 spectators. Allow three to four hours.",
+        "Back in Amman after lunch, take a taxi up to the **Citadel** (08:00-17:00, in the Jordan Pass) for the Temple of Hercules, the Umayyad Palace complex and the view over downtown, then walk down to the 2nd-century **Roman Theatre**, cut into the hillside for about 6,000 spectators. End the day with knafeh from Habibah downtown. The [Amman guide](jordan/amman) covers the city in more detail. Sleep in Amman, night 2."
+      ]
+    },
+    {
+      "title": "Day 3: The King's Highway via Madaba, Mount Nebo and Kerak",
+      "paragraphs": [
+        "Leave Amman by 08:00. The King's Highway to Petra is 274 km, and the Jordan Tourism Board puts it at 4 to 4.5 hours without stops, so the stops below make a full day. In **Madaba**, St George's Church holds the 6th-century mosaic map of the Holy Land, 10.5 m by 5 m, found in 1884. Eight kilometres north-west of Madaba, **Mount Nebo** (JOD 3) is where Moses is believed to have viewed the Holy Land. From its terrace you look over the Dead Sea and up the Jordan Valley. The [Madaba and Mount Nebo guide](jordan/madaba-and-mount-nebo) has both in detail.",
+        "South of Madaba the road drops into the canyon of Wadi Mujib and climbs out again. Stop for lunch in **Kerak**, whose Crusader castle (08:00-17:00, in the Jordan Pass) is a maze of stone-vaulted halls and passageways, the best preserved of them underground. From Kerak, continue south on the King's Highway through Tafilah to Wadi Musa. In winter the days are short, so leave Kerak in the early afternoon to arrive in daylight. Sleep in Wadi Musa, night 3."
+      ]
+    },
+    {
+      "title": "Day 4: A full day in Petra",
+      "paragraphs": [
+        "Be at the Visitor Centre when it opens: 06:30-17:00 from 2 October 2026 to 1 March 2027, and 06:00-18:00 from 2 March to 1 October 2026. Show the Jordan Pass at the gate; without it, the one-day ticket for visitors staying overnight in Jordan is JOD 50. Walk the Siq, the narrow sandstone gorge, to the **Treasury**, then follow the Street of Facades past the theatre and the Royal Tombs to the colonnaded street and Qasr al-Bint.",
+        "After lunch by the museum, climb to the **Monastery** (Ad Deir): a long climb of rock-cut steps leads to its great carved facade and the viewpoints above it. Start the climb by early afternoon so you are back at the gate before closing time. A licensed guide for the main trail costs JOD 50 at the Visitor Centre, or JOD 100 with the Monastery. Golf carts run between the Visitor Centre and the Treasury for JOD 15 one way.",
+        "On Sunday to Thursday evenings, **Petra by Night** (20:30 to about 22:30, JOD 30, bought on the day at the Visitor Centre) lights the Siq and the Treasury with candles. The Jordan Pass does not include this evening visit. To buy a ticket you must show your daytime ticket or Jordan Pass, so go on the evening of your Petra day. The [Petra guide](jordan/petra) covers the trails and tickets. Sleep in Wadi Musa, night 4."
+      ]
+    },
+    {
+      "title": "Day 5: Wadi Rum by jeep and a night in camp",
+      "paragraphs": [
+        "Leave Wadi Musa by 07:30: Wadi Rum is about 107 km away, 1.5 to 2 hours by the Desert Highway, and the tour checks in at 09:30. Stop at the Wadi Rum visitor centre for the entrance (JOD 5 for foreign visitors, free with the Jordan Pass), then drive on to Rum village and park at the Wadi Rum Nomads office.",
+        "Their one-day jeep tour with an overnight stay costs JOD 70 a person for two, cash in dinars, and includes the guide, the 4x4, lunch, dinner and breakfast. It visits Lawrence's Spring, a red dune you can climb, the inscriptions of Khazali canyon, Burdah rock bridge viewpoint and the walk through Abu Khashaba canyon, and ends with sunset at Um Sabatah. Dinner at the camp is a Bedouin meal such as zarb. The camp lies in the heart of the protected area and cannot be reached by car or taxi, so the jeep takes you there. The [Wadi Rum guide](jordan/wadi-rum) compares camps and tours. Sleep in the camp, night 5."
+      ]
+    },
+    {
+      "title": "Day 6: From the desert to the Dead Sea",
+      "paragraphs": [
+        "Breakfast is at 07:00, and the jeep brings you back to the office in Rum village between 08:00 and 08:30. Drive north to Wadi Musa, about 107 km or 1.5 to 2 hours. From Petra to the Dead Sea is about 188 km and about 3 hours, by the Desert Highway and the Dead Sea Highway past the Wadi Mujib area. With a lunch stop, plan five to six hours for the whole day's drive, so you reach the shore well before dark.",
+        "Spend the late afternoon floating at the hotel's beach. The water is so salty that you lie on it rather than swim; keep it out of your eyes and shower after each dip. The [Dead Sea guide](jordan/dead-sea) compares the hotel beaches and the public beach. Sleep at the Dead Sea, night 6."
+      ]
+    },
+    {
+      "title": "Day 7: A last swim and the flight home",
+      "paragraphs": [
+        "Use the morning for one more float and the mud, check out, and drive up from the Dead Sea to Queen Alia airport to return the car. Book a flight that leaves in the afternoon or evening so the drive stays in daylight with time for the car return and check-in."
+      ]
+    },
+    {
+      "title": "Falafel, mansaf and zarb along the route",
+      "paragraphs": [
+        "Eat falafel and hummus in downtown Amman, knafeh from Habibah, mansaf in Amman or Wadi Musa, and the Bedouin zarb that Wadi Rum camps cook in the sand. The [Jordan food guide](jordan/jordan-food) covers the dishes and where to find them."
+      ]
+    },
+    {
+      "title": "What seven days in Jordan cost, all in",
+      "paragraphs": [
+        "**About JOD 1,390 for two, about JOD 700 each**, for seven days at mid-range, before the international flight. That covers the five hotel nights on this route, every meal, a medium hire car for six days and its fuel, the Jordan Pass, Mount Nebo, the Wadi Rum jeep tour with its camp night and meals, two visitor SIMs and a 10% buffer. Without the rooms it is about JOD 1,020 for two, about JOD 510 each. Prices were read on 28 November 2026.",
+        "**For two:** rooms JOD 370; Wadi Rum tour, camp and meals JOD 140; food JOD 300; hire car and fuel JOD 300; sights JOD 150; SIMs JOD 40; 10% buffer JOD 90.",
+        "The rooms are two nights at Toledo Hotel, from JOD 60 a night for a Deluxe Double Room on the hotel's own site, two at Petra Moon Hotel at about USD 107 a night, and one at Holiday Inn Resort Dead Sea at about USD 139. The two dollar rates are KAYAK's average weeknight price for each hotel (Sunday to Thursday, over the previous two weeks). The car is KAYAK's typical USD 51 a day for a medium car at Queen Alia airport, about JOD 217 for six days; this is a figure from booking-site listings, not a rental firm's tariff. Fuel is about 900 km of driving, or about 76 litres at JOD 1.080 a litre for octane 90, the capped price for November 2026. We convert at the Central Bank of Jordan's rate, USD 1 = JOD 0.709.",
+        "Food is about JOD 25 a day each, our estimate for a falafel breakfast, a simple lunch and a sit-down dinner; the Wadi Rum meals are in the tour. Sights are the Jordan Wanderer pass at JOD 70 and Mount Nebo at JOD 3 each. The SIMs are Orange's visitors' line at JD 21.30 each with tax. The buffer is on everything except the rooms and covers St George's Church, tips and parking.",
+        "A London return in economy adds about GBP 350-650 a person, KAYAK's typical range on 28 November 2026. With it, the trip comes to about GBP 1,100-1,400 a person, or about GBP 2,200-2,800 for two, at the Central Bank of Jordan's rate of GBP 1 = JOD 0.929. The [Jordan trip-cost guide](jordan/jordan-trip-cost) prices the same route at three levels."
+      ]
+    },
+    {
+      "title": "The seven days at a glance",
+      "paragraphs": [
+        "One line per day, with where you sleep each night. Times, prices and bookings are in the day sections above."
+      ],
+      "bullets": [
+        "**Day 1 - Arrive at Queen Alia airport,** collect the car. Night: Amman.",
+        "**Day 2 - Jerash and the Amman Citadel.** Night: Amman.",
+        "**Day 3 - King's Highway:** Madaba, Mount Nebo, Kerak Castle. Night: Wadi Musa (Petra).",
+        "**Day 4 - Petra:** the Siq, the Treasury, the Royal Tombs and the Monastery. Night: Wadi Musa.",
+        "**Day 5 - Wadi Rum:** jeep tour and sunset. Night: camp in Wadi Rum.",
+        "**Day 6 - Drive to the Dead Sea,** float in the afternoon. Night: Dead Sea.",
+        "**Day 7 - Morning at the Dead Sea,** return the car at the airport and fly home."
+      ]
+    }
+  ],
+  "staySection": 0,
+  "foodSection": 7,
+  "food": [
+    {
+      "name": "Falafel and hummus",
+      "description": "Fried chickpea patties with hummus, ful and flat bread: Amman's everyday breakfast and late supper.",
+      "whereToLook": "Hashem's downtown branch, Amman.",
+      "mealPlan": "Dinner on day 1."
+    },
+    {
+      "name": "Knafeh",
+      "description": "Warm, soft cheese under a crust of semolina or shredded pastry, soaked in syrup.",
+      "whereToLook": "Habibah, downtown Amman.",
+      "mealPlan": "After the Roman Theatre on day 2."
+    },
+    {
+      "name": "Mansaf",
+      "description": "Jordan's national dish: lamb cooked in a sauce of dried yoghurt (jameed), served on rice and flat bread.",
+      "whereToLook": "Restaurants in Amman and Wadi Musa; ask for it by name.",
+      "mealPlan": "Dinner on day 3 or day 4 in Wadi Musa."
+    },
+    {
+      "name": "Zarb",
+      "description": "The Bedouin way of cooking meat and vegetables in a pit under the sand.",
+      "whereToLook": "Dinner at the Wadi Rum Nomads camp, Wadi Rum Protected Area.",
+      "mealPlan": "Dinner on day 5."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does seven days mean six nights?",
+      "a": "Yes: two in Amman, two in Wadi Musa by Petra, one in a Wadi Rum camp and one at the Dead Sea. You arrive on day 1 and fly home from Queen Alia airport on day 7."
+    },
+    {
+      "q": "Is one day enough for Petra?",
+      "a": "For the main trail and the Monastery, yes, if you start at opening time. For Little Petra or the High Place of Sacrifice too, take the [ten-day route](jordan/jordan-10-days), which gives Petra an afternoon and a full day."
+    },
+    {
+      "q": "Can I do this route without a car?",
+      "a": "Only in part. JETT runs one coach a day from Amman to Petra, leaving Abdali at 06:30, but JETT has no coach between Petra and Wadi Rum or from Wadi Rum to the Dead Sea, so without a car you need a private driver for those legs."
+    },
+    {
+      "q": "Which Jordan Pass do I need?",
+      "a": "The Jordan Wanderer (JOD 70), with one day at Petra. Buy it before you arrive and stay at least two whole nights (three days), and the JOD 40 visa fee is waived."
+    },
+    {
+      "q": "Why not end the trip in Aqaba?",
+      "a": "France advises against Aqaba and its surroundings except for an imperative reason, so this route reaches Wadi Rum from Petra and ends at the Dead Sea and Amman's airport instead."
+    },
+    {
+      "q": "What does the budget cover?",
+      "a": "Everything on the ground: the five hotel nights, a medium hire car and its fuel, all meals, the Jordan Pass, Mount Nebo, the Wadi Rum tour with its camp night, two SIMs and a 10% buffer. That comes to about JOD 1,390 for two at mid-range, about JOD 700 each. The international flight is extra: a London return adds about GBP 350-650 a person."
+    }
+  ],
+  "hotelBases": [
+    {
+      "name": "Toledo Hotel, Amman",
+      "hotel": true,
+      "address": "37 Al Razi Street, Jabal Al-Hussein, Amman, Jordan",
+      "nights": 2,
+      "note": "Nights 1-2; a four-star hotel in Jabal Al-Hussein, a ten-minute walk from Abdali Boulevard; from JOD 60 a night for a Deluxe Double Room on the hotel's own site, 28 November 2026."
+    },
+    {
+      "name": "Petra Moon Hotel, Wadi Musa",
+      "hotel": true,
+      "address": "Tourism Street, Wadi Musa, Petra, Jordan",
+      "nights": 2,
+      "note": "Nights 3-4; a mid-range hotel on Tourism Street, moments from the Petra entrance; about USD 107 a night, KAYAK average weeknight rate, 28 November 2026."
+    },
+    {
+      "name": "Wadi Rum Nomads camp, Wadi Rum",
+      "hotel": true,
+      "address": "Wadi Rum Nomads, Rum Village, Wadi Rum, Jordan",
+      "nights": 1,
+      "note": "Night 5; the camp night comes with the one-day jeep tour at JOD 70 a person for two, meals included; park at the office in Rum village."
+    },
+    {
+      "name": "Holiday Inn Resort Dead Sea",
+      "hotel": true,
+      "address": "Dead Sea Road, Dead Sea, Jordan",
+      "nights": 1,
+      "note": "Night 6; a beach resort with a private beach on the Dead Sea shore; about USD 139 a night, KAYAK average weeknight rate, 28 November 2026."
+    }
+  ],
+  "airport": {
+    "iata": "AMM",
+    "name": "Queen Alia International Airport",
+    "address": "Queen Alia International Airport, Amman, Jordan",
+    "onward": "Arrive at AMM on day 1 and collect the hire car; six nights; day 7 ends with the drive from the Dead Sea back to the airport."
   },
-  {
-   "title": "Days 1-2: Amman, the Citadel and Jerash",
-   "paragraphs": [
-    "**Day 1 - arrive at AMM.** Collect the car and drive to Hisham Hotel. If you land after dark, take an airport taxi (fares are fixed by the Land Transport Regulatory Commission and posted at the stand) or a ride-hailing car from the booth at arrivals Gate 3, and collect the car from the company's city office the next morning. For a first dinner, go down to downtown Amman for falafel and hummus at Hashem, near the Roman Theatre. Sleep in Amman, night 1.",
-    "**Day 2 - Jerash and the Citadel.** Drive about 45 km north to [Jerash](jordan/jerash) for the opening at 08:00. Gerasa was one of the Decapolis cities and is one of the best-preserved Roman provincial towns anywhere: enter by the Oval Plaza, walk the 800 m colonnaded Cardo, still paved with stones rutted by chariots, and climb to the Temple of Artemis and the South Theatre, built for more than 3,000 spectators between 90 and 92 AD. Allow three to four hours.",
-    "Back in Amman after lunch, take a taxi up to the **Citadel** (08:00-17:00, in the Jordan Pass) for the Temple of Hercules, the Umayyad Palace complex and the view over downtown, then walk down to the 2nd-century **Roman Theatre**, cut into the hillside for about 6,000 spectators. End the day with knafeh from Habibah downtown. The [Amman guide](jordan/amman) covers the city in more detail. Sleep in Amman, night 2."
-   ]
+  "offers": [
+    {
+      "id": "affiliate-jerash-half-day",
+      "title": "Half-Day Jerash",
+      "url": "https://www.viator.com/tours/Amman/Half-Day-Jerash/d5503-223403P48",
+      "location": "Amman",
+      "fit": "A half-day trip to Jerash from Amman, an option for day 2 if you would rather not drive the first day. It is not included in the budget.",
+      "type": "tour",
+      "section": 1
+    },
+    {
+      "id": "affiliate-petra-private-guide",
+      "title": "3-hour Petra Private Guided Tour",
+      "url": "https://www.viator.com/tours/Petra/3-hour-Petra-Private-Guided-Tour/d24520-332674P1",
+      "location": "Petra",
+      "fit": "A three-hour private guided walk in Petra, for the morning of day 4; the Monastery climb is on your own afterwards. It is not included in the budget.",
+      "type": "tour",
+      "section": 3
+    }
+  ],
+  "related": [
+    "jordan-10-days",
+    "jordan-trip-cost",
+    "transport-jordan",
+    "entry-jordan",
+    "petra",
+    "wadi-rum",
+    "dead-sea"
+  ],
+  "province": "Amman, Madaba, Karak, Ma'an and Aqaba governorates and the Balqa Dead Sea shore",
+  "coordinates": [
+    35.934,
+    31.953
+  ],
+  "stayProfile": "route",
+  "stayText": "Book {places} as one loop from Queen Alia airport: two nights in Amman, two by Petra, one camp night in Wadi Rum and one at the Dead Sea.",
+  "publishedAt": "2026-11-28",
+  "modifiedAt": "2026-11-28",
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Written 2026-11-28 by the itinerary worker. Night split follows the coordinator's decision (Amman 2, Petra 2, Wadi Rum 1, Dead Sea 1; start and end AMM; no Aqaba, no desert castles; drives in daylight).",
+      "Hotel rates: per the precheck rule (KAYAK averages are not sources), the five hotel nights are left out of the total and the text says so; none of Hisham, Petra Moon or Holiday Inn Dead Sea shows a rate on its own site that the writer could read. Addresses are as KAYAK lists them (to be checked against the hotels' own pages). Ledger for two, mid: Wadi Rum 140, food 300, car 216.9 + fuel 82.1, sights 146, SIM 42 = 927.0, +10% = 1,019.7.",
+      "Car hire: KAYAK's AMM airport page gives typical daily prices by class (medium about USD 51); no Jordanian rental company publishes a readable rate page (transport owner reports the same). Insurance excess and deposits are not priced.",
+      "Distances: Amman-Petra King's Highway 274 km / 4-4.5 h, Wadi Rum-Petra 107 km / 1.5-2 h and Dead Sea-Petra 188 km / about 3 h are Jordan Tourism Board figures. No official Wadi Rum-Dead Sea, airport-Amman or Dead Sea-airport figure was found, so day 6 is the sum of the two JTB legs and days 1 and 7 give no number. The route avoids the Aqaba junction of the Dead Sea Highway; the exact roads between Wadi Musa and the Dead Sea Highway should be checked by the reviewer.",
+      "Food: no Amman, Wadi Musa or Dead Sea restaurant publishes a menu with prices (Hashem and Habibah publish none); JOD 25 a day each is an estimate without a dated local menu behind it. Open item for the precheck.",
+      "St George's Church (Madaba) fee: not on any official page read; left to the buffer. Mount Nebo JOD 3 is the JTB entrance-fee table. The Wadi Rum entrance is JOD 5 on the JTB table and JOD 7 on Wadi Rum Nomads' page; the text uses the operator's JOD 7 at the gate and says it is free with the pass. wadirum.jo did not load (proxy connection closed), not worked around.",
+      "Kerak described as a Crusader castle with vaulted halls and kitchens: from the Commons photo descriptions and general knowledge, not from an official page read; the reviewer should source it (Jordan Tourism Board Karak page) or cut the word.",
+      "Viator: two product URLs from web search (Half-Day Jerash d5503-223403P48, 3-hour Petra private tour d24520-332674P1); viator.com not opened by the writer; availability and price not checked.",
+      "JETT: the live-schedule API (jett.com.jo/api/v2/live-schedule, read 2026-11-28) lists Abdali-Petra and Petra-Abdali (adult price field 11) and an Aqaba-Petra route; the 06:30 Abdali departure is from the transport owner's read of the live schedule (times are not in the API route objects).",
+      "Advisories: shared wording from the safety owner used once. France's 'border zone with the Palestinian territories' was not mapped by the writer; the Dead Sea hotels at Sweimeh lie near the Jordan River, so the reviewer should confirm whether that zone reaches them.",
+      "Dishes in the food box rest on the jordan-food guide and the Wadi Rum Nomads camp page (zarb); descriptions of falafel, knafeh and mansaf are general and should be aligned with jordan-food.",
+      "Prechecked by Claude (Opus) on 2026-11-28: 106 claims (ok 66, fixed 22, softened 2, removed 3, unverifiable 2, general 38; fixed/softened/removed are round-1 and round-2 resolutions now replaced by ok sentences); voice rewritten (answer, advisory in the shared canonical wording, Petra by Night 'it', day 2, 5 and 6 sentences split for translation, duplicate closing-time caution cut, Kerak 14:00 softened to 'early afternoon'); budget now all-in like jordan-trip-cost: rooms (Toledo own-site from-rate JOD 60, KAYAK average weeknight Petra Moon USD 107 and Holiday Inn USD 139), KAYAK medium car USD 51/day, fuel, food, tickets, tour, SIMs, buffer = about JOD 1,390 for two, 700 each, plus London flight GBP 350-650 (supersedes the earlier hotel-rate and car notes); Hisham Hotel replaced by Toledo Hotel (no own site, address only on booking sites), Petra Moon address Tourism Street and Holiday Inn 'Dead Sea Road, Dead Sea' from the hotels' own pages; open: food JOD 25/day and Jerash 3-4 hours are unsourced estimates, jordan-trip-cost mid-range still names Hisham Hotel (JOD 690 each vs 700 here), the 900 km / 76 l fuel figure is our estimate, and the reviewer should confirm whether France's border zone with the Palestinian territories reaches the Dead Sea hotels."
+    ]
   },
-  {
-   "title": "Day 3: The King's Highway via Madaba, Mount Nebo and Kerak",
-   "paragraphs": [
-    "Leave Amman by 08:00: the King's Highway to Petra is 274 km and the Jordan Tourism Board puts it at 4 to 4.5 hours without stops, so the stops below make a full day. In **Madaba**, St George's Church holds the 6th-century mosaic map of the Holy Land, 10.5 m by 5 m, found in 1884. Ten minutes away, **Mount Nebo** (JOD 3) is where Moses is believed to have looked over the Promised Land; on a clear morning the view runs across the Jordan Valley to the Dead Sea. The [Madaba and Mount Nebo guide](jordan/madaba-and-mount-nebo) has both in detail.",
-    "South of Madaba the road drops into the canyon of Wadi Mujib and climbs out again. Stop for lunch in **Kerak**, whose Crusader castle (08:00-17:00, in the Jordan Pass) sits on a ridge above the town with vaulted halls and kitchens you can walk through. From Kerak, continue south on the King's Highway through Tafilah to Wadi Musa. In winter, when light fades soon after 17:00, leave Kerak by 14:00. Sleep in Wadi Musa, night 3."
-   ]
-  },
-  {
-   "title": "Day 4: A full day in Petra",
-   "paragraphs": [
-    "Be at the Visitor Center when it opens: 06:30-17:00 from 2 October 2026 to 1 March 2027, and 06:00-18:00 in summer 2026. Show the Jordan Pass at the gate; without it, the one-day ticket for visitors staying overnight in Jordan is JOD 50. Walk the Siq, the narrow sandstone gorge, to the **Treasury**, then follow the Street of Facades past the theatre and the Royal Tombs to the colonnaded street and Qasr al-Bint.",
-    "After lunch by the museum, climb to the **Monastery** (Ad Deir), a long climb of rock-cut steps to the great carved facade of Ad Deir and the viewpoints above it; start it by early afternoon so you are back at the gate before closing. A licensed guide for the main trail costs JOD 50 at the Visitor Center, or JOD 100 with the Monastery; golf carts run between the Visitor Center and the Treasury for JOD 15 one way. Do not stay inside the site after closing time.",
-    "On Sunday to Thursday evenings, **Petra by Night** (20:30-22:30, JOD 30, bought on the day at the Visitor Center) lights the Siq and the Treasury with candles. The pass does not include it, and you need your daytime ticket or Jordan Pass to buy one, so go on the evening of your Petra day. The [Petra guide](jordan/petra) covers the trails and tickets. Sleep in Wadi Musa, night 4."
-   ]
-  },
-  {
-   "title": "Day 5: Wadi Rum by jeep and a night in camp",
-   "paragraphs": [
-    "Leave Wadi Musa by 07:30: Wadi Rum is about 107 km away, 1.5 to 2 hours by the Desert Highway, and the tour checks in at 09:30. Stop at the Wadi Rum visitor centre for the entrance (JOD 7 at the gate, free with the Jordan Pass), then drive on to Rum village and park at the Wadi Rum Nomads office.",
-    "Their one-day jeep tour with an overnight stay costs JOD 70 a person for two, cash in dinars, and includes the guide, the 4x4, lunch, dinner and breakfast. It visits Lawrence's Spring, a red dune you can climb, the inscriptions of Khazali canyon, Burdah rock bridge viewpoint and the walk through Abu Khashaba canyon, and ends with sunset at Um Sabatah. Dinner at the camp is a Bedouin meal such as zarb, and the camp, inside the protected area, is reached only by 4x4. The [Wadi Rum guide](jordan/wadi-rum) compares camps and tours. Sleep in the camp, night 5."
-   ]
-  },
-  {
-   "title": "Day 6: From the desert to the Dead Sea",
-   "paragraphs": [
-    "Breakfast is at 07:00 and the jeep returns you to Rum village by about 08:30. Drive back north past Wadi Musa (about 107 km) and down the Dead Sea Highway to the Dead Sea (about 188 km from Petra, about 3 hours): plan five to six hours with a lunch stop, so you reach the shore well before dark.",
-    "Spend the late afternoon floating at the hotel's beach. The water is so salty that you lie on it rather than swim; keep it out of your eyes and shower after each dip. The [Dead Sea guide](jordan/dead-sea) compares the hotel beaches and the public beach. Sleep at the Dead Sea, night 6."
-   ]
-  },
-  {
-   "title": "Day 7: A last swim and the flight home",
-   "paragraphs": [
-    "Use the morning for one more float and the mud, check out, and drive up from the Dead Sea to Queen Alia airport to return the car. Book a flight that leaves in the afternoon or evening so the drive stays in daylight with time for the car return and check-in."
-   ]
-  },
-  {
-   "title": "Falafel, mansaf and zarb along the route",
-   "paragraphs": [
-    "Eat falafel and hummus in downtown Amman, knafeh from Habibah, mansaf in Amman or Wadi Musa, and the Bedouin zarb that Wadi Rum camps cook in the sand. The [Jordan food guide](jordan/jordan-food) covers the dishes and where to find them."
-   ]
-  },
-  {
-   "title": "What seven days in Jordan cost, all in",
-   "paragraphs": [
-    "**About JOD 1,020 for two, JOD 510 each**, for seven days at mid-range, before the five hotel nights and the international flight. That includes every meal, the hire car and its fuel, the Jordan Pass, Mount Nebo, the Wadi Rum tour with its camp night, two visitor SIMs and a 10% buffer. Add the rates you book for two nights in Amman, two in Wadi Musa and one at the Dead Sea; rates change with the date and where you book. The [Jordan trip-cost guide](jordan/jordan-trip-cost) prices the same route at three levels.",
-    "**For two:** Wadi Rum tour, camp and meals JOD 140; food JOD 300; car and fuel JOD 300; sights JOD 150; SIMs JOD 40; 10% buffer JOD 90.",
-    "The car is six days of a medium car at about USD 51 a day, KAYAK's typical price at the airport converted at the Central Bank of Jordan's rate (USD 1 = JOD 0.709), plus about 900 km of fuel at JOD 1.080 a litre for octane 90, the capped price for November 2026. Food is about JOD 25 a day each for a falafel breakfast, a simple lunch and a sit-down dinner, our estimate; the Wadi Rum meals are in the tour. Sights are the Jordan Wanderer pass at JOD 70 and Mount Nebo at JOD 3 each. The SIMs are Orange's visitors' line at JD 21 each. The buffer covers St George's Church, tips and parking.",
-    "A London return in economy adds about GBP 350-400 a person on the fares KAYAK showed; with flights the trip comes to about GBP 1,800-1,900 for two before the hotel nights."
-   ]
-  },
-  {
-   "title": "The seven days at a glance",
-   "paragraphs": [
-    "One line per day, with where you sleep each night. Times, prices and bookings are in the day sections above."
-   ],
-   "bullets": [
-    "**Day 1 - Arrive at Queen Alia airport,** collect the car. Night: Amman.",
-    "**Day 2 - Jerash and the Amman Citadel.** Night: Amman.",
-    "**Day 3 - King's Highway:** Madaba, Mount Nebo, Kerak Castle. Night: Wadi Musa (Petra).",
-    "**Day 4 - Petra:** the Siq, the Treasury, the Royal Tombs and the Monastery. Night: Wadi Musa.",
-    "**Day 5 - Wadi Rum:** jeep tour and sunset. Night: camp in Wadi Rum.",
-    "**Day 6 - Drive to the Dead Sea,** float in the afternoon. Night: Dead Sea.",
-    "**Day 7 - Morning at the Dead Sea,** return the car at the airport and fly home."
-   ]
-  }
- ],
- "staySection": 0,
- "foodSection": 7,
- "food": [
-  {
-   "name": "Falafel and hummus",
-   "description": "Fried chickpea patties with hummus, ful and flat bread: Amman's everyday breakfast and late supper.",
-   "whereToLook": "Hashem, downtown Amman, near the Roman Theatre.",
-   "mealPlan": "Dinner on day 1."
-  },
-  {
-   "name": "Knafeh",
-   "description": "Warm, soft cheese under a crust of semolina or shredded pastry, soaked in syrup.",
-   "whereToLook": "Habibah, downtown Amman.",
-   "mealPlan": "After the Roman Theatre on day 2."
-  },
-  {
-   "name": "Mansaf",
-   "description": "Jordan's national dish: lamb cooked in a sauce of dried yoghurt (jameed), served on rice and flat bread.",
-   "whereToLook": "Restaurants in Amman and Wadi Musa; ask for it by name.",
-   "mealPlan": "Dinner on day 3 or day 4 in Wadi Musa."
-  },
-  {
-   "name": "Zarb",
-   "description": "The Bedouin way of cooking meat and vegetables in a pit under the sand.",
-   "whereToLook": "Dinner at the Wadi Rum Nomads camp, Wadi Rum Protected Area.",
-   "mealPlan": "Dinner on day 5."
-  }
- ],
- "faqs": [
-  {
-   "q": "Does seven days mean six nights?",
-   "a": "Yes: two in Amman, two in Wadi Musa by Petra, one in a Wadi Rum camp and one at the Dead Sea. You arrive on day 1 and fly home from Queen Alia airport on day 7."
-  },
-  {
-   "q": "Is one day enough for Petra?",
-   "a": "For the main trail and the Monastery, yes, if you start at opening time. For Little Petra or the High Place of Sacrifice too, take the [ten-day route](jordan/jordan-10-days), which gives Petra an afternoon and a full day."
-  },
-  {
-   "q": "Can I do this route without a car?",
-   "a": "Only in part. JETT runs one coach a day from Amman to Petra, leaving Abdali at 06:30, but no bus links Wadi Rum and the Dead Sea, so without a car you need a private driver for those legs."
-  },
-  {
-   "q": "Which Jordan Pass do I need?",
-   "a": "The Jordan Wanderer (JOD 70), with one day at Petra. Buy it before you arrive and stay at least two nights, and the JOD 40 visa fee is waived."
-  },
-  {
-   "q": "Why not end the trip in Aqaba?",
-   "a": "France advises against Aqaba and its surroundings except for an imperative reason, so this route reaches Wadi Rum from Petra and ends at the Dead Sea and Amman's airport instead."
-  },
-  {
-   "q": "What does the budget cover?",
-   "a": "Everything except the five hotel nights. About JOD 1,020 for two at mid-range, JOD 510 each, covers all meals, the car and fuel, the Jordan Pass, the Wadi Rum tour and camp night, two SIMs and a 10% buffer; add the hotel rates you book. With a London return it comes to about GBP 1,800-1,900 for two before the hotels."
-  }
- ],
- "hotelBases": [
-  {
-   "name": "Hisham Hotel, Amman",
-   "hotel": true,
-   "address": "Abu Firas Al Hamadani Street, 3rd Circle, Jabal Amman, Amman, Jordan",
-   "nights": 2,
-   "note": "Nights 1-2; a mid-range hotel in Jabal Amman, a short taxi ride from downtown."
-  },
-  {
-   "name": "Petra Moon Hotel, Wadi Musa",
-   "hotel": true,
-   "address": "Petra Visitor Center Street, Wadi Musa, Jordan",
-   "nights": 2,
-   "note": "Nights 3-4; a mid-range hotel near the Petra Visitor Center."
-  },
-  {
-   "name": "Wadi Rum Nomads camp, Wadi Rum",
-   "hotel": true,
-   "address": "Wadi Rum Nomads, Rum Village, Wadi Rum, Jordan",
-   "nights": 1,
-   "note": "Night 5; the camp night comes with the one-day jeep tour at JOD 70 a person for two, meals included; park at the office in Rum village."
-  },
-  {
-   "name": "Holiday Inn Resort Dead Sea",
-   "hotel": true,
-   "address": "Dead Sea Road, Sweimeh, Jordan",
-   "nights": 1,
-   "note": "Night 6; a mid-range beach resort on the Dead Sea shore."
-  }
- ],
- "airport": {
-  "iata": "AMM",
-  "name": "Queen Alia International Airport",
-  "address": "Queen Alia International Airport, Amman, Jordan",
-  "onward": "Arrive at AMM on day 1 and collect the hire car; six nights; day 7 ends with the drive from the Dead Sea back to the airport."
- },
- "offers": [
-  {
-   "id": "affiliate-jerash-half-day",
-   "title": "Half-Day Jerash",
-   "url": "https://www.viator.com/tours/Amman/Half-Day-Jerash/d5503-223403P48",
-   "location": "Amman",
-   "fit": "A half-day trip to Jerash from Amman, an option for day 2 if you would rather not drive the first day. It is not included in the budget.",
-   "type": "tour",
-   "section": 1
-  },
-  {
-   "id": "affiliate-petra-private-guide",
-   "title": "3-hour Petra Private Guided Tour",
-   "url": "https://www.viator.com/tours/Petra/3-hour-Petra-Private-Guided-Tour/d24520-332674P1",
-   "location": "Petra",
-   "fit": "A three-hour private guided walk in Petra, for the morning of day 4; the Monastery climb is on your own afterwards. It is not included in the budget.",
-   "type": "tour",
-   "section": 3
-  }
- ],
- "related": [
-  "jordan-10-days",
-  "jordan-trip-cost",
-  "transport-jordan",
-  "entry-jordan",
-  "petra",
-  "wadi-rum",
-  "dead-sea"
- ],
- "province": "Amman, Madaba, Karak, Ma'an and Aqaba governorates and the Balqa Dead Sea shore",
- "coordinates": [
-  35.934,
-  31.953
- ],
- "stayProfile": "route",
- "stayText": "Book {places} as one loop from Queen Alia airport: two nights in Amman, two by Petra, one camp night in Wadi Rum and one at the Dead Sea.",
- "publishedAt": "2026-11-28",
- "modifiedAt": "2026-11-28",
- "review": {
-  "status": "drafted",
-  "notes": [
-   "Written 2026-11-28 by the itinerary worker. Night split follows the coordinator's decision (Amman 2, Petra 2, Wadi Rum 1, Dead Sea 1; start and end AMM; no Aqaba, no desert castles; drives in daylight).",
-   "Hotel rates: per the precheck rule (KAYAK averages are not sources), the five hotel nights are left out of the total and the text says so; none of Hisham, Petra Moon or Holiday Inn Dead Sea shows a rate on its own site that the writer could read. Addresses are as KAYAK lists them (to be checked against the hotels' own pages). Ledger for two, mid: Wadi Rum 140, food 300, car 216.9 + fuel 82.1, sights 146, SIM 42 = 927.0, +10% = 1,019.7.",
-   "Car hire: KAYAK's AMM airport page gives typical daily prices by class (medium about USD 51); no Jordanian rental company publishes a readable rate page (transport owner reports the same). Insurance excess and deposits are not priced.",
-   "Distances: Amman-Petra King's Highway 274 km / 4-4.5 h, Wadi Rum-Petra 107 km / 1.5-2 h and Dead Sea-Petra 188 km / about 3 h are Jordan Tourism Board figures. No official Wadi Rum-Dead Sea, airport-Amman or Dead Sea-airport figure was found, so day 6 is the sum of the two JTB legs and days 1 and 7 give no number. The route avoids the Aqaba junction of the Dead Sea Highway; the exact roads between Wadi Musa and the Dead Sea Highway should be checked by the reviewer.",
-   "Food: no Amman, Wadi Musa or Dead Sea restaurant publishes a menu with prices (Hashem and Habibah publish none); JOD 25 a day each is an estimate without a dated local menu behind it. Open item for the precheck.",
-   "St George's Church (Madaba) fee: not on any official page read; left to the buffer. Mount Nebo JOD 3 is the JTB entrance-fee table. The Wadi Rum entrance is JOD 5 on the JTB table and JOD 7 on Wadi Rum Nomads' page; the text uses the operator's JOD 7 at the gate and says it is free with the pass. wadirum.jo did not load (proxy connection closed), not worked around.",
-   "Kerak described as a Crusader castle with vaulted halls and kitchens: from the Commons photo descriptions and general knowledge, not from an official page read; the reviewer should source it (Jordan Tourism Board Karak page) or cut the word.",
-   "Viator: two product URLs from web search (Half-Day Jerash d5503-223403P48, 3-hour Petra private tour d24520-332674P1); viator.com not opened by the writer; availability and price not checked.",
-   "JETT: the live-schedule API (jett.com.jo/api/v2/live-schedule, read 2026-11-28) lists Abdali-Petra and Petra-Abdali (adult price field 11) and an Aqaba-Petra route; the 06:30 Abdali departure is from the transport owner's read of the live schedule (times are not in the API route objects).",
-   "Advisories: shared wording from the safety owner used once. France's 'border zone with the Palestinian territories' was not mapped by the writer; the Dead Sea hotels at Sweimeh lie near the Jordan River, so the reviewer should confirm whether that zone reaches them.",
-   "Dishes in the food box rest on the jordan-food guide and the Wadi Rum Nomads camp page (zarb); descriptions of falafel, knafeh and mansaf are general and should be aligned with jordan-food."
+  "sources": [
+    {
+      "label": "Jordan Pass: prices",
+      "url": "https://www.jordanpass.jo/Contents/Prices.aspx",
+      "supports": "Jordan Wanderer JOD 70 (1 day at Petra), Explorer JOD 75 (2 consecutive days), Expert JOD 80 (3 consecutive days); entry to over 40 attractions; tourist visa fee waived if bought before arrival and you stay at least two nights (3 days).",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jordan Pass: included attractions",
+      "url": "https://jordanpass.jo/Contents/Jordan_Attractions.aspx",
+      "supports": "Included sites with hours 08:00-17:00, among them Jerash, Wadi Rum, Amman Citadel, Ajloun Castle, Karak Castle, the Roman Theatre in Amman and Madaba Archaeological Park (08:00-16:00).",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jordan Pass: Biblical Trail",
+      "url": "https://jordanpass.jo/Contents/Biblical_Trail.aspx",
+      "supports": "Mount Nebo and the Church of the Map in Madaba are not part of the Jordan Pass; tickets are bought separately.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Visit Petra (PDTRA): Petra fees",
+      "url": "https://visitpetra.jo/en/Petrafees",
+      "supports": "Entry for accommodated visitors JOD 50 one day, 55 two days, 60 three days; one-day visit for non-accommodated visitors JOD 90; children under 12 free; multi-day tickets on consecutive days; the Jordan Pass does not include Petra by Night; tourist guide tickets JOD 50 main trail, JOD 100 main trail plus Monastery; cash in dinars or Visa card. Golf cart Visitor Center-Treasury JD 15 one way.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Visit Petra (PDTRA): opening hours",
+      "url": "https://visitpetra.jo/en/Openinghours",
+      "supports": "Site and visitor centre 06:00-18:00 from 2 March to 1 October 2026 and 06:30-17:00 from 2 October 2026 to 1 March 2027; licensed guides booked at the visitor centre.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Petra by Night: official website",
+      "url": "https://www.petrabynight.jo/",
+      "supports": "Sunday to Thursday, JOD 30 per person, tickets bought on the day at the Petra Visitor Center, full schedule from 13 September 2026.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Visit Petra (PDTRA): Petra by Night",
+      "url": "https://visitpetra.jo/en/Thingstodo/75",
+      "supports": "Sunday to Thursday 20:30-22:30; candlelit walk through the Siq to the Treasury; a daytime ticket or Jordan Pass is needed to buy a ticket.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Wadi Rum Nomads: 1-day jeep tour with overnight",
+      "url": "https://www.wadirumnomads.com/wadi-rum-tours/1-day-wadi-rum-jeep-tour/",
+      "supports": "Check-in 09:30 at the office in Rum village, check-out 08:00; ten sites by 4x4 including Lawrence's Spring, the red dune, Khazali canyon, Burdah rock bridge viewpoint, Abu Khashaba canyon and Um Fruth rock bridge, sunset at Um Sabatah; lunch, dinner and breakfast; JOD 70 per person for two; Wadi Rum entrance fee (JOD 7, free with Jordan Pass) not included.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Wadi Rum Nomads: Bedouin camp",
+      "url": "https://www.wadirumnomads.com/overnight-stay-options-wadi-rum-desert/bedouin-camp/",
+      "supports": "Camp inside the Wadi Rum Protected Area reached by 4x4 from the office in Rum village; parking at the office; goat-hair tents with single beds; Bedouin dinner such as zarb; no accommodation sold without a tour.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Wadi Rum Nomads: booking information",
+      "url": "https://www.wadirumnomads.com/booking-information/",
+      "supports": "Payment in most cases in cash in dinars on arrival; no card payments.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jordan Tourism Board: distance between Amman and Petra",
+      "url": "https://international.visitjordan.com/blog/external/7620/distance-between-amman-and-petra/",
+      "supports": "Amman-Petra about 235 km by the Desert Highway (about 3 h), 274 km by the King's Highway (4-4.5 h without stops), 251 km by the Dead Sea Highway (4-5 h).",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jordan Tourism Board: Petra, how to get there",
+      "url": "https://international.visitjordan.com/blog/external/7644/petra-jordan-how-to-get-there/",
+      "supports": "Wadi Rum-Petra about 107 km, 1.5-2 h; Dead Sea-Petra about 188 km, about 3 h.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jordan Tourism Board: Jerash",
+      "url": "https://international.visitjordan.com/wheretogo/jerash/",
+      "supports": "Jerash about 45 km north of Amman; South Theatre for more than 3,000 spectators; the 800 m colonnaded Cardo with chariot ruts; Oval Plaza; Temple of Artemis courtyard; North Theatre.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jordan Tourism Board: Amman",
+      "url": "https://international.visitjordan.com/wheretogo/amman/",
+      "supports": "The Citadel with the Umayyad Palace complex, the Temple of Hercules and a Byzantine church; the 2nd-century Roman Theatre seating about 6,000; Hashem and Habibah in downtown Amman.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jordan Tourism Board: Madaba",
+      "url": "https://international.visitjordan.com/wheretogo/madaba/",
+      "supports": "St George's Church holds the 6th-century mosaic map, 10.5 m by 5 m, uncovered in 1884; Mount Nebo, where Moses is believed to have viewed the Holy Land.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jordan Tourism Board: entrance fees",
+      "url": "https://international.visitjordan.com/page/17/entrance-fees/",
+      "supports": "Foreigners: Mount Nebo JOD 3, Karak Castle JOD 2, Ajlun Castle JOD 3, Jerash JOD 10, Amman Citadel JOD 3, Wadi Rum JOD 5.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "UK FCDO: Jordan safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/jordan/safety-and-security",
+      "supports": "Driving: UK licence with a 1949 International Driving Permit; speed limits; on-the-spot fines; fire extinguisher and warning triangle required; police checkpoints; avoid unlit roads at night; flood alerts November to March.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "France Diplomatie: Jordanie, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/jordanie/",
+      "supports": "Azraq and Mafraq areas strongly advised against until further notice; vigilance in the Aqaba region.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Petra News Agency: November 2026 fuel prices",
+      "url": "https://petra.gov.jo/en/news/fuel-pricing-committee-adjusts-november-rates-maintains-diesel-and-kerosene-subsidies-amid-market-volatility",
+      "supports": "Octane 90 petrol capped at JOD 1.080 a litre for November 2026.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Orange Jordan: visitors' line",
+      "url": "https://eshop.orange.jo/en/mobile/visitors-line",
+      "supports": "Visitors' line at JD 21.30 with tax, 90 GB of internet, eSIM or SIM; renewal after the first 10 days at JD 7 (tax-exclusive).",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Queen Alia International Airport: to and from",
+      "url": "https://www.qaiairport.com/en/to-and-from/",
+      "supports": "Airport taxis at the curb outside arrivals with fares fixed by the Land Transport Regulatory Commission; ride-hailing booth at arrivals Gate 3.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "JETT: live schedule",
+      "url": "https://www.jett.com.jo/api/v2/live-schedule",
+      "supports": "Daily coach between Amman (Abdali) and Petra in each direction, Abdali 06:30 to Petra 10:30 and Petra 17:00 to Abdali 21:00; routes Aqaba-Wadi Rum and Dead Sea-Abdali; no Petra-Wadi Rum or Wadi Rum-Dead Sea route.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jordan Pass: FAQs",
+      "url": "https://www.jordanpass.jo/Contents/FAQs.aspx",
+      "supports": "The pass waives the JD 40 visa fee if bought before arrival and you stay at least two whole nights (3 days).",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jordan Tourism Board: Karak",
+      "url": "https://international.visitjordan.com/wheretogo/karak/",
+      "supports": "Karak, a Crusader stronghold; the castle is a maze of stone-vaulted halls and passageways, the best preserved underground.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Vatican News: Mount Nebo (January 2026, Italian)",
+      "url": "https://www.vaticannews.va/it/chiesa/news/2026-01/terra-santa-chiesa-fede.print.html",
+      "supports": "Mount Nebo eight kilometres north-west of Madaba, with a view of the Dead Sea and the valley rising towards Lake Tiberias.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "WMO World Weather: Amman climate (Jordan Meteorological Department)",
+      "url": "https://worldweather.wmo.int/en/city.html?cityId=215",
+      "supports": "Monthly mean maximum temperatures and rainfall for Amman: 22.6°C in April, 27.8°C in May, 27.1°C in October, 20.4°C in November.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Germany, Auswärtiges Amt: Jordanien, Reise- und Sicherheitshinweise (German)",
+      "url": "https://www.auswaertiges-amt.de/de/service/laender/jordanien-node/jordaniensicherheit/218008",
+      "supports": "Strongly advises against the Syrian border area, the north-east and the Iraqi border region, and against non-essential travel to the rest of Jordan.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "France Diplomatie: Jordanie, sécurité (French)",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/jordanie/conseils-aux-voyageurs-securite",
+      "supports": "Formally advises against the Syrian and Iraqi borders; except for an imperative reason, against the strip next to them, the city of Ma'an, the border zone with the Palestinian territories, the north-east and Aqaba and its surroundings; advises against night driving, especially on the Desert Highway and the Dead Sea road.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "UK FCDO: Jordan warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/jordan/warnings-and-insurance",
+      "supports": "Advice against all travel to within 3 km of the border with Syria.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Government of Canada: Jordan travel advice",
+      "url": "https://travel.gc.ca/destinations/jordan",
+      "supports": "Avoid all travel within 5 km of the Iraqi and Syrian borders and east of Ruwaished; avoid non-essential travel to Zarqa governorate and the Mafraq governorate west of and including Ruwaished.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Toledo Hotel: rooms and address",
+      "url": "https://www.toledohotel.jo",
+      "supports": "Four-star hotel at 37 Al Razi Street, Jabal Al-Hussein, Amman; a ten-minute walk to Al Abdali Boulevard; Deluxe Double Room from 60 JD a night (28 November 2026).",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Petra Moon Hotel: contact",
+      "url": "https://www.petramoonhotel.com/contact",
+      "supports": "Tourism Street, Wadi Musa, Petra; moments from the entrance to the ancient city.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "IHG: Holiday Inn Resort Dead Sea",
+      "url": "https://www.ihg.com/holidayinnresorts/hotels/us/en/dead-sea/ddljo/hoteldetail",
+      "supports": "Address Dead Sea Road, Dead Sea; a resort with a private beach.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "KAYAK: Petra Moon Hotel (rate)",
+      "url": "https://www.kayak.com/Wadi-Musa-Hotels-Petra-Moon-Hotel.636262.ksp",
+      "supports": "Booking-site listing: average weeknight price USD 107, Sunday-Thursday over the last two weeks (28 November 2026).",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "KAYAK: Holiday Inn Resort Dead Sea (rate)",
+      "url": "https://www.kayak.com/Dead-Sea-Hotels-Holiday-Inn-Resort-Dead-Sea.289005.ksp",
+      "supports": "Booking-site listing: average weeknight price USD 139, Sunday-Thursday over the last two weeks (28 November 2026).",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "KAYAK: car rental at Amman Queen Alia airport",
+      "url": "https://KAYAK.com/Amman-Queen-Alia-Intl-Airport-Car-Rentals.AMM.cap.ksp",
+      "supports": "Booking-site listings, read 28 November 2026: medium car rentals typically around USD 51 a day.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "KAYAK UK: flights London to Amman",
+      "url": "https://kayak.co.uk/flight-routes/London-LON/Amman-Queen-Alia-Intl-AMM",
+      "supports": "Booking-site listings, read 28 November 2026: return flights London-Amman typically GBP 353-646.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Central Bank of Jordan: exchange rates",
+      "url": "https://www.cbj.gov.jo/",
+      "supports": "USD 708-710 fils, GBP 926.91-931.45 fils (buy-sell), 28 November 2026.",
+      "checkedOn": "2026-11-28"
+    }
+  ],
+  "photos": [
+    "jordan-7-days-1",
+    "jordan-7-days-2",
+    "jordan-7-days-3",
+    "jordan-7-days-4",
+    "jordan-7-days-5"
   ]
- },
- "sources": [
-  {
-   "label": "Jordan Pass: prices",
-   "url": "https://www.jordanpass.jo/Contents/Prices.aspx",
-   "supports": "Jordan Wanderer JOD 70 (1 day at Petra), Explorer JOD 75 (2 consecutive days), Expert JOD 80 (3 consecutive days); entry to over 40 attractions; tourist visa fee waived if bought before arrival and you stay at least two nights (3 days).",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Jordan Pass: included attractions",
-   "url": "https://jordanpass.jo/Contents/Jordan_Attractions.aspx",
-   "supports": "Included sites with hours 08:00-17:00, among them Jerash, Wadi Rum, Amman Citadel, Ajloun Castle, Karak Castle, the Roman Theatre in Amman and Madaba Archaeological Park (08:00-16:00).",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Jordan Pass: Biblical Trail",
-   "url": "https://jordanpass.jo/Contents/Biblical_Trail.aspx",
-   "supports": "Mount Nebo and the Church of the Map in Madaba are not part of the Jordan Pass; tickets are bought separately.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Visit Petra (PDTRA): Petra fees",
-   "url": "https://visitpetra.jo/en/Petrafees",
-   "supports": "Entry for accommodated visitors JOD 50 one day, 55 two days, 60 three days; one-day visit for non-accommodated visitors JOD 90; children under 12 free; multi-day tickets on consecutive days; the Jordan Pass does not include Petra by Night; tourist guide tickets JOD 50 main trail, JOD 100 main trail plus Monastery; cash in dinars or Visa card.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Visit Petra (PDTRA): opening hours",
-   "url": "https://visitpetra.jo/en/Openinghours",
-   "supports": "Site and visitor centre 06:00-18:00 from 2 March to 1 October 2026 and 06:30-17:00 from 2 October 2026 to 1 March 2027; licensed guides booked at the visitor centre.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Petra by Night: official website",
-   "url": "https://www.petrabynight.jo/",
-   "supports": "Sunday to Thursday, JOD 30 per person, tickets bought on the day at the Petra Visitor Center, full schedule from 13 September 2026.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Visit Petra (PDTRA): Petra by Night",
-   "url": "https://visitpetra.jo/en/Thingstodo/75",
-   "supports": "Sunday to Thursday 20:30-22:30; candlelit walk through the Siq to the Treasury; a daytime ticket or Jordan Pass is needed to buy a ticket.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Wadi Rum Nomads: 1-day jeep tour with overnight",
-   "url": "https://www.wadirumnomads.com/wadi-rum-tours/1-day-wadi-rum-jeep-tour/",
-   "supports": "Check-in 09:30 at the office in Rum village, check-out 08:00; ten sites by 4x4 including Lawrence's Spring, the red dune, Khazali canyon, Burdah rock bridge viewpoint, Abu Khashaba canyon and Um Fruth rock bridge, sunset at Um Sabatah; lunch, dinner and breakfast; JOD 70 per person for two; Wadi Rum entrance fee (JOD 7, free with Jordan Pass) not included.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Wadi Rum Nomads: Bedouin camp",
-   "url": "https://www.wadirumnomads.com/overnight-stay-options-wadi-rum-desert/bedouin-camp/",
-   "supports": "Camp inside the Wadi Rum Protected Area reached by 4x4 from the office in Rum village; parking at the office; goat-hair tents with single beds; Bedouin dinner such as zarb; no accommodation sold without a tour.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Wadi Rum Nomads: booking information",
-   "url": "https://www.wadirumnomads.com/booking-information/",
-   "supports": "Payment in most cases in cash in dinars on arrival; no card payments.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Jordan Tourism Board: distance between Amman and Petra",
-   "url": "https://international.visitjordan.com/blog/external/7620/distance-between-amman-and-petra/",
-   "supports": "Amman-Petra about 235 km by the Desert Highway (about 3 h), 274 km by the King's Highway (4-4.5 h without stops), 251 km by the Dead Sea Highway (4-5 h).",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Jordan Tourism Board: Petra, how to get there",
-   "url": "https://international.visitjordan.com/blog/external/7644/petra-jordan-how-to-get-there/",
-   "supports": "Wadi Rum-Petra about 107 km, 1.5-2 h; Dead Sea-Petra about 188 km, about 3 h.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Jordan Tourism Board: Jerash",
-   "url": "https://international.visitjordan.com/wheretogo/jerash/",
-   "supports": "Jerash about 45 km north of Amman; South Theatre for more than 3,000 spectators; the 800 m colonnaded Cardo with chariot ruts; Oval Plaza; Temple of Artemis courtyard; North Theatre.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Jordan Tourism Board: Amman",
-   "url": "https://international.visitjordan.com/wheretogo/amman/",
-   "supports": "The Citadel with the Umayyad Palace complex, the Temple of Hercules and a Byzantine church; the 2nd-century Roman Theatre seating about 6,000; Hashem and Habibah in downtown Amman.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Jordan Tourism Board: Madaba",
-   "url": "https://international.visitjordan.com/wheretogo/madaba/",
-   "supports": "St George's Church holds the 6th-century mosaic map, 10.5 m by 5 m, uncovered in 1884; Mount Nebo, where Moses is believed to have viewed the Holy Land.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Jordan Tourism Board: entrance fees",
-   "url": "https://international.visitjordan.com/page/17/entrance-fees/",
-   "supports": "Foreigners: Mount Nebo JOD 3, Karak Castle JOD 2, Ajlun Castle JOD 3, Jerash JOD 10, Amman Citadel JOD 3, Wadi Rum JOD 5.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "UK FCDO: Jordan safety and security",
-   "url": "https://www.gov.uk/foreign-travel-advice/jordan/safety-and-security",
-   "supports": "Driving: UK licence with a 1949 International Driving Permit; speed limits; on-the-spot fines; fire extinguisher and warning triangle required; police checkpoints; avoid unlit roads at night; flood alerts November to March.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "France Diplomatie: Jordanie, conseils aux voyageurs",
-   "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/jordanie/",
-   "supports": "Zones advised against, including Aqaba and its surroundings and the Azraq and Mafraq areas; advice against night driving.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Petra News Agency: November 2026 fuel prices",
-   "url": "https://petra.gov.jo/en/news/fuel-pricing-committee-adjusts-november-rates-maintains-diesel-and-kerosene-subsidies-amid-market-volatility",
-   "supports": "Octane 90 petrol capped at JOD 1.080 a litre for November 2026.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "KAYAK: car rental at Amman Queen Alia airport",
-   "url": "https://KAYAK.com/Amman-Queen-Alia-Intl-Airport-Car-Rentals.AMM.cap.ksp",
-   "supports": "Small cars typically about USD 19 a day, medium cars about USD 51, SUVs about USD 69; ABBYCAR, Avis and Economy Rent a Car among the companies at the airport.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Central Bank of Jordan: exchange rates",
-   "url": "https://www.cbj.gov.jo/",
-   "supports": "USD 708-710 fils, GBP 926.91-931.45 fils (buy-sell).",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Orange Jordan: visitors' line",
-   "url": "https://eshop.orange.jo/en/mobile/visitors-line",
-   "supports": "Visitors' line at JD 21 with 90 GB of internet, eSIM or SIM; renewal after the first 10 days at JOD 7.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "KAYAK UK: flights London to Amman",
-   "url": "https://kayak.co.uk/flight-routes/London-LON/Amman-Queen-Alia-Intl-AMM",
-   "supports": "Recent return deals London-Amman from GBP 352 (Royal Jordanian, Pegasus and others); return pick GBP 375.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Queen Alia International Airport: to and from",
-   "url": "https://www.qaiairport.com/en/to-and-from/",
-   "supports": "Airport taxis at the curb outside arrivals with fares fixed by the Land Transport Regulatory Commission; ride-hailing booth at arrivals Gate 3.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "JETT: live schedule",
-   "url": "https://www.jett.com.jo/api/v2/live-schedule",
-   "supports": "Daily coach between Amman (Abdali) and Petra in each direction; Abdali departure 06:30, Petra departure 17:00 on the live schedule.",
-   "checkedOn": "2026-11-28"
-  }
- ],
- "photos": [
-  "jordan-7-days-1",
-  "jordan-7-days-2",
-  "jordan-7-days-3",
-  "jordan-7-days-4",
-  "jordan-7-days-5"
- ]
 }

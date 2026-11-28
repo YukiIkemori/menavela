@@ -1,244 +1,293 @@
 {
- "slug": "festivals-and-events-jordan",
- "region": "",
- "name": "Jordan festivals and events 2027",
- "kind": "planning",
- "title": "Jordan festivals and events 2027: holidays, Ramadan and the Jerash Festival",
- "description": "Jordan's 2027 calendar: Ramadan and the two Eids, Independence Day, the Dead Sea Ultra Marathon, the Jerash Festival, Petra by Night and Christmas.",
- "intro": "Jordan's year has two kinds of dates. New Year's Day, Labour Day, Independence Day and Christmas are fixed; Ramadan, the two Eids, the Islamic New Year and the Prophet's birthday follow the moon and move about eleven days earlier each year. Around them sit a handful of events worth planning for: the Dead Sea Ultra Marathon in spring, the Jerash Festival among the Roman ruins in high summer, and Petra by Night, which runs five evenings a week all year. This guide puts them in order for 2027 and says which ones change what you book.",
- "answer": "For a trip built around an event, choose the **Jerash Festival** (late July to early August; in 2026 it ran from 22 July to 2 August) or a calendar evening of **Petra by Night**, which runs Sunday to Thursday from 20:30 to 22:30 for JOD 30 on top of a Petra day ticket or the Jordan Pass (from JOD 70). Ramadan is expected to begin around 7 or 8 February 2027 and end with **Eid al-Fitr around 9 March**; **Eid al-Adha** falls around 16 May, and **Independence Day** on 25 May. The government announces the Eid holidays a few weeks ahead, so book rooms for those weeks early and keep the exact days flexible.",
- "duration": "Most public holidays last one day; the Eid holidays run four to five days, and the Jerash Festival about twelve.",
- "base": "Amman for the holidays and the Jerash Festival evenings; Wadi Musa for Petra by Night; a Dead Sea hotel for the Ultra Marathon.",
- "season": "Ramadan falls in February and early March in 2027, both Eids and Independence Day fall between March and May, and the Jerash Festival is in high summer.",
- "searchIntent": "Plan a 2027 trip to Jordan around its holidays and events: Ramadan and Eid dates, Independence Day, the Jerash Festival, the Dead Sea Ultra Marathon, Petra by Night and Christmas.",
- "keywords": [
-  "Jordan festivals 2027",
-  "Jordan public holidays 2027",
-  "Ramadan 2027 Jordan",
-  "Jerash Festival",
-  "Petra by Night",
-  "Dead Sea Ultra Marathon"
- ],
- "province": "Jordan",
- "coordinates": [
-  35.9284,
-  31.9539
- ],
- "sections": [
-  {
-   "title": "How Jordan's holidays are set",
-   "paragraphs": [
-    "The weekend in Jordan is Friday and Saturday: banks, ministries and the stock exchange close on those days, and the official holidays come on top. Four of them are fixed by the calendar: New Year's Day (1 January), Labour Day (1 May), Independence Day (25 May) and Christmas Day (25 December). Five follow the Islamic lunar calendar: Eid al-Fitr at the end of Ramadan, the Day of Arafah and Eid al-Adha, the Hijri New Year and the Prophet's birthday (al-Mawlid al-Nabawi).",
-    "The Prime Minister announces each holiday by official circular, usually two to six weeks before it. The circular sets how many days the Eid break lasts and can move a holiday: in 2026 Labour Day fell on a Friday, so the day off moved to Thursday 30 April. The lunar dates below are calculated in advance and can shift by a day or two once the new moon is sighted.",
-    "During the holidays, Jordanian families travel too: hotels at the Dead Sea, in Aqaba and in Wadi Musa fill with domestic guests, and the roads out of Amman are busy on the first day of each Eid. Book rooms for an Eid week as soon as you have your dates. For weather month by month, read our [best-time guide](jordan/best-time-jordan).",
-    "Governments differ: Germany advises against non-essential travel to Jordan as a whole; France advises against Aqaba and its surroundings, the city of Ma'an, the north-east and the border zone with the Palestinian territories except for an imperative reason, and strongly against the Azraq and Mafraq areas; the UK advises against all travel within 3 km of the Syrian border, and Canada against travel within 5 km of the Iraqi and Syrian borders and non-essential travel to the Zarqa and Mafraq governorates. Read [health and safety](jordan/health-and-safety-jordan) and your own government's advice before you book."
-   ],
-   "bullets": [],
-   "asOf": "2026-11-28"
+  "slug": "festivals-and-events-jordan",
+  "region": "",
+  "name": "Jordan festivals and events 2027",
+  "kind": "planning",
+  "title": "Jordan festivals and events 2027: holidays, Ramadan and the Jerash Festival",
+  "description": "Jordan's 2027 calendar: Ramadan and the two Eids, Independence Day, the Dead Sea Ultra Marathon, the Jerash Festival, Petra by Night and Christmas.",
+  "intro": "Jordan's year has two kinds of dates. New Year's Day, Labour Day, Independence Day and Christmas are fixed; Ramadan, the two Eids, the Islamic New Year and the Prophet's birthday follow the moon and move about eleven days earlier each year. Around them sit a handful of events worth planning for: the Dead Sea Ultra Marathon in spring, the Jerash Festival among the Roman ruins in high summer, and Petra by Night, which runs five evenings a week all year. This guide puts them in order for 2027 and says which ones change what you book.",
+  "answer": "For a trip built around an event, choose the **Jerash Festival** (late July to early August; in 2026 it ran from 22 July to 2 August) or a calendar evening of **Petra by Night**, which runs Sunday to Thursday from 20:30 to about 22:30 for JOD 30 on top of a Petra day ticket or the Jordan Pass (from JOD 70). Ramadan is expected to begin on or around 7 February 2027 and end with **Eid al-Fitr around 9 March**; **Eid al-Adha** falls around 16 May, and **Independence Day** on 25 May. The government announces the Eid holidays a few weeks ahead, so book rooms for those weeks early and keep the exact days flexible.",
+  "duration": "Most public holidays last one day; the Eid holidays run four to five days, and the Jerash Festival about twelve.",
+  "base": "Amman for the holidays and the Jerash Festival evenings; Wadi Musa for Petra by Night; a Dead Sea hotel for the Ultra Marathon.",
+  "season": "Ramadan falls in February and early March in 2027, both Eids and Independence Day fall between March and May, and the Jerash Festival is in high summer.",
+  "searchIntent": "Plan a 2027 trip to Jordan around its holidays and events: Ramadan and Eid dates, Independence Day, the Jerash Festival, the Dead Sea Ultra Marathon, Petra by Night and Christmas.",
+  "keywords": [
+    "Jordan festivals 2027",
+    "Jordan public holidays 2027",
+    "Ramadan 2027 Jordan",
+    "Jerash Festival",
+    "Petra by Night",
+    "Dead Sea Ultra Marathon"
+  ],
+  "province": "Jordan",
+  "coordinates": [
+    35.9284,
+    31.9539
+  ],
+  "sections": [
+    {
+      "title": "How Jordan's holidays are set",
+      "paragraphs": [
+        "The weekend in Jordan is Friday and Saturday; the Amman Stock Exchange, for example, closes on both days. Official holidays come on top of the weekend. Four of them are fixed by the calendar: New Year's Day (1 January), Labour Day (1 May), Independence Day (25 May) and Christmas Day (25 December). Five follow the Islamic lunar calendar: Eid al-Fitr at the end of Ramadan, the Day of Arafah and Eid al-Adha, the Hijri New Year and the Prophet's birthday (al-Mawlid al-Nabawi).",
+        "The Prime Minister announces each holiday by official circular, between about a week and a month before it: in 2026 the Eid al-Adha circular came on 27 April, four weeks ahead, and the Hijri New Year one on 7 June, nine days ahead. The circular sets how many days the Eid break lasts and can move a holiday: in 2026 Labour Day fell on a Friday, so the day off moved to Thursday 30 April. The lunar dates below are calculated in advance and can shift by a day or two once the new moon is sighted.",
+        "During the holidays, Jordanian families travel too: hotels at the Dead Sea, in Aqaba and in Wadi Musa fill with domestic guests, and the roads out of Amman are busy on the first day of each Eid. Book rooms for an Eid week as soon as you have your dates. For weather month by month, read our [best-time guide](jordan/best-time-jordan).",
+        "Governments differ on Jordan. Germany strongly advises against travel to the immediate Syrian border area, the north-east and the Iraqi border region, and against non-essential travel to the rest of Jordan. France formally advises against the Syrian and Iraqi border areas and strongly advises against the Azraq and Mafraq areas. Except for an imperative reason, France also advises against the city of Ma'an, the strip next to the red zone, the border zone with the Palestinian territories, the north-east, and Aqaba and its surroundings. The UK advises against all travel within 3 km of the Syrian border. Canada advises against all travel within 5 km of the Iraqi and Syrian borders and east of Ruwaished, and against non-essential travel to Zarqa governorate and Mafraq governorate west of and including Ruwaished. Read [health and safety](jordan/health-and-safety-jordan) and your own government's advice before you book."
+      ],
+      "bullets": [],
+      "asOf": "2026-11-28"
+    },
+    {
+      "title": "February and March: Ramadan and Eid al-Fitr",
+      "paragraphs": [
+        "**Ramadan** is expected to begin on or around 7 February 2027. Between sunrise and sunset, do not eat, drink or smoke in public. Hotels serve their guests as usual. Many restaurants in Amman open for iftar, the meal that breaks the fast at sunset, and stay busy late into the night. Sights keep running on Ramadan hours: Jerash, for example, opens from 08:30 to 18:00. Offices and banks work shorter days: in Ramadan 2026, ministries worked from 09:00 to 14:30 and banks served customers from 09:30 to 14:30. Plan the day's driving and visits for the morning.",
+        "**Eid al-Fitr** ends the fast around Tuesday 9 March 2027. In 2026 the government's break ran from a Friday to the following Monday. Expect full hotels at the Dead Sea and in Wadi Musa over those days and quieter streets in Amman on the first morning, when families visit each other."
+      ],
+      "bullets": [],
+      "asOf": "2026-11-28"
+    },
+    {
+      "title": "April and May: the Dead Sea race, Eid al-Adha and Independence Day",
+      "paragraphs": [
+        "**The Dead Sea Ultra Marathon** is a spring road race beside the lowest shore on earth, organised by Run Jordan. The 2026 edition, the 30th, was held on Friday 10 April with a 50 km ultra marathon (individual or relay), a 21 km half marathon, a 10 km race and races for runners with disabilities; registration was through Run Jordan's website or its office in Shmeisani, Amman. Run Jordan has not yet announced the next edition.",
+        "**Labour Day, 1 May**, falls on a Saturday in 2027, a weekend day. The circular may move the day off, as it did in 2026. **The Day of Arafah and Eid al-Adha** follow around Saturday 15 and Sunday 16 May 2027; in 2026 the Eid al-Adha break ran from Tuesday 26 to Saturday 30 May.",
+        "**Independence Day, 25 May**, marks the end of the British mandate in 1946 and falls on a Tuesday in 2027. In 2026 it fell the day before the Eid al-Adha break began, which made a six-day break; in 2027 the two are about nine days apart, so the second half of May has two busy stretches rather than one."
+      ],
+      "bullets": [],
+      "asOf": "2026-11-28"
+    },
+    {
+      "title": "July and August: the Jerash Festival among the Roman ruins",
+      "paragraphs": [
+        "**The Jerash Festival for Culture and Arts** fills the Roman city of Jerash, north of Amman, with concerts, theatre, poetry and folklore for about twelve days in high summer. The 2026 edition, the 40th, opened on 22 July and closed on 2 August, with more than 220 events and about 130,000 visitors. The headline Arab singers play the South Theatre, the North Theatre hosts Jordanian, Arab and international music, and the Artemis Theatre and the new Hippodrome Theatre, which seats about 3,000, take the folklore troupes and other shows. Between shows, the Oval Plaza and the colonnaded street turn into an arts corridor with a crafts market, food stalls and embassy pavilions.",
+        "Tickets for the South and North Theatre concerts are sold on the eTathkara online platform once the programme is out; in 2026 the organisers published it in late June, about four weeks ahead. In 2026, South Theatre seats cost JOD 25 to 50 (JOD 15 in a new Families and Friends category) and North Theatre seats JOD 15 to 25, with wing seats at JOD 10. Most evenings end late, so the easy plan is a room in Amman and a taxi or hire car for the evening; in 2026 JETT also ran return buses from Amman to Jerash for JOD 6 a person. Our [Jerash guide](jordan/jerash) covers the ruins by day and the drive from Amman.",
+        "Two lunar holidays fall in the summer of 2027: **the Hijri New Year** around Sunday 6 June and **the Prophet's birthday** around Saturday 14 August. Each is a single day off."
+      ],
+      "bullets": [],
+      "asOf": "2026-11-28"
+    },
+    {
+      "title": "Petra by Night: five evenings a week",
+      "paragraphs": [
+        "Petra by Night is not a festival, but many visitors plan an evening around it: a path of about 2,000 candles through the Siq to the Treasury, where projections and narration tell the Nabataean story. It has run since 1998 and was redesigned with projection mapping in May 2025. It runs every Sunday, Monday, Tuesday, Wednesday and Thursday from 20:30 to about 22:30, and there is none on Friday or Saturday.",
+        "A ticket costs JOD 30 a person, and children under 10 go free. You also need a Petra day ticket or the Jordan Pass for the same date, because the night ticket is valid only on its issue date. The night ticket is sold separately: the day ticket and the Jordan Pass do not include it. If your Petra days include a Friday or Saturday, put the evening on another night. The [Petra guide](jordan/petra) has the day tickets and trails."
+      ],
+      "bullets": [],
+      "asOf": "2026-11-28"
+    },
+    {
+      "title": "December: Christmas and the New Year",
+      "paragraphs": [
+        "**Christmas Day, 25 December**, is an official holiday for everyone in Jordan, not only for its Christian minority, and falls on a Saturday in 2027. Madaba, with its Greek Orthodox Church of St George and the mosaic map, and Mount Nebo above the Jordan Valley are the Christian sites closest to Amman; our [Madaba and Mount Nebo guide](jordan/madaba-and-mount-nebo) covers them. **New Year's Day, 1 January**, falls on a Friday in 2027, already a weekend day.",
+        "Flash floods can sweep through the wadis between November and March, so a winter trip keeps canyon walks for dry days."
+      ],
+      "bullets": [],
+      "asOf": "2026-11-28"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When is Ramadan in Jordan in 2027?",
+      "a": "It is expected to begin on or around 7 February 2027 and to end with Eid al-Fitr around 9 March. The exact days depend on the moon sighting and the government's announcement."
+    },
+    {
+      "q": "Is it a problem to visit Jordan during Ramadan?",
+      "a": "No. Sights and hotels stay open, but do not eat, drink or smoke in public between sunrise and sunset, and expect shorter office and bank hours. Evenings after iftar are lively in Amman."
+    },
+    {
+      "q": "When is the Jerash Festival?",
+      "a": "In high summer. The 2026 edition ran from 22 July to 2 August; the programme came out on 24 June, four weeks ahead, and concert tickets are sold on eTathkara."
+    },
+    {
+      "q": "Which nights does Petra by Night run?",
+      "a": "Sunday to Thursday, from 20:30 to about 22:30. A ticket is JOD 30 and needs a Petra day ticket or the Jordan Pass for the same date."
+    },
+    {
+      "q": "What are Jordan's public holidays in 2027?",
+      "a": "New Year's Day (1 January), Eid al-Fitr (around 9 March), Labour Day (1 May), the Day of Arafah and Eid al-Adha (around 15 and 16 May), Independence Day (25 May), the Hijri New Year (around 6 June), the Prophet's birthday (around 14 August) and Christmas Day (25 December). The government confirms each one by circular."
+    },
+    {
+      "q": "Which holiday weeks fill the hotels?",
+      "a": "The two Eid breaks, when Jordanian families head for the Dead Sea, Aqaba and Wadi Musa. Book rooms for those weeks as soon as your dates are fixed."
+    }
+  ],
+  "airport": {
+    "iata": "AMM",
+    "name": "Queen Alia International Airport",
+    "address": "Queen Alia International Airport, Amman, Jordan",
+    "onward": "Our [transport guide](jordan/transport-jordan) covers the airport bus and taxis into Amman, and the buses and hire cars to Jerash, the Dead Sea and Petra."
   },
-  {
-   "title": "February and March: Ramadan and Eid al-Fitr",
-   "paragraphs": [
-    "**Ramadan** is expected to begin on or around 7 February 2027 (8 February in Turkey's calculated calendar) and lasts 29 or 30 days. Between sunrise and sunset, refrain from eating, drinking and smoking in public; hotels serve their guests as usual, and many restaurants in Amman open for iftar, the meal that breaks the fast at sunset, and stay busy late into the night. Sights keep running, but shops and offices work shorter hours, so plan the day's driving and visits for the morning.",
-    "**Eid al-Fitr** ends the fast around Tuesday 9 March 2027. In 2026 the government's break ran from a Friday to the following Monday. Expect full hotels at the Dead Sea and in Wadi Musa over those days and quieter streets in Amman on the first morning, when families visit each other."
-   ],
-   "bullets": [],
-   "asOf": "2026-11-28"
-  },
-  {
-   "title": "April and May: the Dead Sea race, Eid al-Adha and Independence Day",
-   "paragraphs": [
-    "**The Dead Sea Ultra Marathon** is a spring road race beside the lowest shore on earth, organised by Run Jordan. The 2026 edition, the 30th, was held on Friday 10 April with a 50 km ultra marathon (individual or relay), a 21 km half marathon, a 10 km race and races for runners with disabilities; registration was through Run Jordan's website or its office in Shmeisani, Amman. The organiser announces each year's date and opens registration in early spring.",
-    "**Labour Day, 1 May**, falls on a Saturday in 2027, so watch for the circular that sets the day off. **The Day of Arafah and Eid al-Adha** follow around Saturday 15 and Sunday 16 May 2027; in 2026 the Eid al-Adha break ran from Tuesday 26 to Saturday 30 May.",
-    "**Independence Day, 25 May**, marks the end of the British mandate in 1946 and falls on a Tuesday in 2027. In 2026 it fell the day before Eid al-Adha, which made a six-day break; in 2027 the two are about nine days apart, so the second half of May has two busy stretches rather than one."
-   ],
-   "bullets": [],
-   "asOf": "2026-11-28"
-  },
-  {
-   "title": "July and August: the Jerash Festival among the Roman ruins",
-   "paragraphs": [
-    "**The Jerash Festival for Culture and Arts** fills the Roman city of Jerash, north of Amman, with concerts, theatre, poetry and folklore for about twelve days in high summer. The 2026 edition, the 40th, opened on 22 July and closed on 2 August, with more than 220 events and about 130,000 visitors. The headline Arab singers play the South Theatre, the North Theatre hosts Jordanian, Arab and international music, and smaller shows use the Artemis Theatre and the new Hippodrome Theatre, which seats about 3,000. Between shows, the Oval Plaza and the colonnaded street turn into an arts corridor with a crafts market, food stalls and embassy pavilions.",
-    "Tickets for the South and North Theatre concerts are sold on the eTathkara online platform once the programme is out; in 2026 the organisers published it in late June, about four weeks ahead. Most evenings end late, so the easy plan is a room in Amman and a taxi or hire car for the evening. Our [Jerash guide](jordan/jerash) covers the ruins by day and the drive from Amman.",
-    "Two lunar holidays fall in the summer of 2027: **the Hijri New Year** around Sunday 6 June and **the Prophet's birthday** around Saturday 14 August. Each is a single day off."
-   ],
-   "bullets": [],
-   "asOf": "2026-11-28"
-  },
-  {
-   "title": "Petra by Night: five evenings a week",
-   "paragraphs": [
-    "Petra by Night is not a festival but the evening most visitors plan around: a path of about 2,000 candles through the Siq to the Treasury, where projections and narration tell the Nabataean story. It has run since 1998 and was redesigned with projection mapping in May 2025. It runs every Sunday, Monday, Tuesday, Wednesday and Thursday from 20:30 to about 22:30, and there is none on Friday or Saturday.",
-    "A ticket costs JOD 30 a person, children under 10 go free, and you need a Petra day ticket or the Jordan Pass for the same date, because the night ticket is valid only on its issue date. Neither the day ticket nor the Jordan Pass includes the night. If your Petra days include a Friday, put the evening on another night. The [Petra guide](jordan/petra) has the day tickets and trails."
-   ],
-   "bullets": [],
-   "asOf": "2026-11-28"
-  },
-  {
-   "title": "December: Christmas and the New Year",
-   "paragraphs": [
-    "**Christmas Day, 25 December**, is an official holiday for everyone in Jordan, not only for its Christian minority, and falls on a Saturday in 2027. Madaba, with its Greek Orthodox Church of St George and the mosaic map, and Mount Nebo above the Jordan Valley are the Christian sites closest to Amman; our [Madaba and Mount Nebo guide](jordan/madaba-and-mount-nebo) covers them. **New Year's Day, 1 January**, falls on a Friday in 2027, already a weekend day.",
-    "Flash floods can sweep through the wadis between November and March, so a winter trip keeps canyon walks for dry days."
-   ],
-   "bullets": [],
-   "asOf": "2026-11-28"
+  "cta": "Pick the event first, then book the room in its town: Amman for Jerash, Wadi Musa for Petra by Night.",
+  "related": [
+    "best-time-jordan",
+    "first-trip-jordan",
+    "jerash",
+    "petra",
+    "amman",
+    "jordan-7-days"
+  ],
+  "food": [],
+  "offers": [],
+  "photos": [
+    "festivals-and-events-jordan-1",
+    "festivals-and-events-jordan-2",
+    "festivals-and-events-jordan-3",
+    "festivals-and-events-jordan-4",
+    "festivals-and-events-jordan-5"
+  ],
+  "publishedAt": "2026-11-28",
+  "modifiedAt": "2026-11-28",
+  "sources": [
+    {
+      "label": "Amman Stock Exchange: official holidays 2026",
+      "url": "https://www.exchange.jo/en/Corporate-Profile/About-Us/Official-Holiday",
+      "supports": "Closed every Friday and Saturday and on the official holidays of 2026: New Year, Eid al-Fitr (Friday to Monday), Labour Day, Jordan Independence Day, the Day of Arafah, Eid al-Adha, the Hijri New Year, the Prophet Mohammad's birthday and Christmas; religious holidays follow the lunar calendar and may differ by one or two days.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Amman Stock Exchange: holiday for the Prophet Mohammad's birthday (Prime Minister's statement No. 14 of 2026)",
+      "url": "https://www.exchange.jo/en/node/20147",
+      "supports": "Work suspended in ministries and public institutions on Tuesday 25 August 2026 for the Prophet's birthday, announced on 19 August 2026.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jordan News Agency (Petra): holidays announced for Eid al-Adha and Independence Day, 27 April 2026",
+      "url": "https://petra.gov.jo/index.php/en/news/official-holidays-announced-for-eid-al-adha-independence-day",
+      "supports": "Prime Minister's circular: Independence Day holiday on Monday 25 May 2026; the Eid al-Adha holiday from Tuesday 26 May to Saturday 30 May 2026.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jordan News Agency (Petra): public holiday for the Hijri New Year, 7 June 2026",
+      "url": "https://petra.gov.jo/cgi-bin/index.php/en/news/public-holiday-announced-for-hijri-new-year%C2%A0on-june-16",
+      "supports": "Prime Minister's communiqué declaring Tuesday 16 June 2026, the first day of Muharram 1448, a public holiday.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jordan News: holiday on 30 April 2026 for International Workers' Day",
+      "url": "https://www.jordannews.jo/Section-109/News/Official-Holiday-Announced-for-April-30th-to-Mark-International-Workers-Day-50572",
+      "supports": "Labour Day falls on 1 May; the Prime Minister's circular of 15 April 2026 declared Thursday 30 April 2026 the official holiday.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Turkish Diyanet: religious days of 2027 (calculated)",
+      "url": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+      "supports": "Calculated dates: 1 Ramadan on 8 February 2027, the first day of Eid al-Fitr on 9 March, the Day of Arafah on 15 May and the first day of Eid al-Adha on 16 May, 1 Muharram 1449 on 6 June and 1 Rabi al-Awwal on 3 August 2027; not a Jordanian announcement.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Government of Canada: Jordan travel advice, laws and culture",
+      "url": "https://travel.gc.ca/destinations/jordan",
+      "supports": "In 2027 Ramadan is expected to begin on or around 7 February; between sunrise and sunset refrain from drinking, eating and smoking in public.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jordan News Agency (Petra): Jerash Festival marks its 40th edition, 24 June 2026",
+      "url": "https://petra.gov.jo/en/news/jerash%C2%A0festival-marks-40th-edition-with-more-than-200-cultural-artistic-events",
+      "supports": "The 40th Jerash Festival opens on 22 July with activities from 23 July; more than 212 events in Jerash, Amman and other governorates; headline concerts at the Southern Theater, programmes at the North Theater, the Artemis Theater and the Hippodrome; tickets for the Southern and North theaters on the eTathkara online platform.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jordan News Agency (Petra): Jerash Festival completes preparations, 21 July 2026",
+      "url": "https://petra.gov.jo/en/news/jerash-festival-completes-preparations-for-landmark-40th-edition",
+      "supports": "New Hippodrome Theater seating about 3,000; crafts market; embassy pavilions; Oval Plaza redesigned; the colonnaded street turned into an arts corridor. 2026 ticket prices: South Theatre JD 25-50 (Families and Friends JD 15), North Theatre JD 15-25, wing seats JD 10; JETT return transport from Amman to Jerash JD 6 per person; the Hippodrome hosts folklore and cultural exchange groups.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jordan News Agency (Petra): 40th Jerash Festival concludes, 2 August 2026",
+      "url": "https://petra.gov.jo/en/news/40th-jerash-festival-concludes-after-attracting-130000-visitors-hosting-over-220-events",
+      "supports": "The festival closed on Sunday evening (2 August 2026) at the Oval Plaza after more than 226 events and about 130,000 visitors.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Al-Taj News: Run Jordan opens registration for the 30th Dead Sea Ultra Marathon, 18 March 2026",
+      "url": "https://www.altaj.news/article/556391",
+      "supports": "The 30th Dead Sea Ultra Marathon on Friday 10 April 2026 at the Dead Sea, organised by Run Jordan; 50 km ultra (individual or relay), 21 km half marathon, 10 km and races for runners with disabilities; registration on runjordan.com or at the office in Shmeisani.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Visit Petra (PDTRA): Petra by Night",
+      "url": "https://www.visitpetra.jo/en/Thingstodo/75",
+      "supports": "Runs Sunday to Thursday, 20:30 to around 22:30; JOD 30 per person; children under 10 free; about 2,000 candles in the Siq; launched in 1998 and reimagined in May 2025; a daytime ticket or Jordan Pass is required; the ticket is valid only on its issue date.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Visit Petra (PDTRA): Petra fees",
+      "url": "https://www.visitpetra.jo/en/Petrafees",
+      "supports": "Daytime tickets and the Jordan Pass do not include Petra by Night; a valid daytime ticket is required for the night visit.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jordan Pass: prices",
+      "url": "https://www.jordanpass.jo/Contents/Prices.aspx",
+      "supports": "Jordan Wanderer JOD 70, Jordan Explorer JOD 75, Jordan Expert JOD 80; visa fee waived if bought before arrival with a stay of at least two nights.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "UK FCDO: Jordan travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice/jordan",
+      "supports": "Flash floods can occur between November and March; advice against all travel within 3 km of the Syrian border.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Federal Foreign Office (Germany): Jordan travel and safety advice",
+      "url": "https://www.auswaertiges-amt.de/de/service/laender/jordanien-node/jordaniensicherheit-218008",
+      "supports": "Strongly advises against travel to the Syrian border area, the north-east and the Iraqi border region; advises against non-essential travel to the other parts of Jordan.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "French Ministry for Europe and Foreign Affairs: Jordan security advice",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/jordanie/conseils-aux-voyageurs-securite",
+      "supports": "Updated 30 October 2026: against travel except for an imperative reason to the border zone with the Palestinian territories, the north-east, Aqaba and its surroundings and the city of Ma'an.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "French Ministry for Europe and Foreign Affairs: Jordan latest alerts",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/jordanie/dernieres-minutes-et-alertes",
+      "supports": "Strongly advises against going to the areas of the cities of Azraq and Mafraq until further notice.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jordan News: official working hours during Ramadan, 7 February 2026",
+      "url": "https://www.jordannews.jo/Section-109/News/Official-Working-Hours-During-Ramadan-Announced-48679",
+      "supports": "Prime Minister's statement: public-sector working hours in Ramadan 2026 from 09:00 to 14:30.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jordan News: Central Bank sets bank hours for Ramadan, 10 February 2026",
+      "url": "https://www.jordannews.jo/Section-109/News/Central-Bank-Sets-Bank-Working-Hours-for-Ramadan-9-AM-to-3-PM-48772",
+      "supports": "Bank staff work 09:00 to 15:00 in Ramadan 2026; direct service to the public 09:30 to 14:30.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jerash (Visit Jordan): visiting information",
+      "url": "https://jerash.visitjordan.com/en/page/10/Jerash-Visiting-Information",
+      "supports": "Site hours in the holy month of Ramadan 08:30 to 18:00.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Visit Jordan: Jerash",
+      "url": "https://international.visitjordan.com/wheretogo/jerash/",
+      "supports": "The Jerash Festival usually takes place at the end of July and the beginning of August.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Royal Hashemite Court: King Abdullah bin Al Hussein (1882-1951)",
+      "url": "https://rhc.jo/en/king-abdullah-bin-al-hussein-1882-1951",
+      "supports": "Britain recognised an emirate in Transjordan under its mandate; Jordan gained full independence on 25 May 1946.",
+      "checkedOn": "2026-11-28"
+    }
+  ],
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Writer draft, 2026-11-28 (Claude worker). Research notes: .work/research/jordan/festivals-and-events-jordan.md.",
+      "Lunar dates for 2027 are calculated (Diyanet, Turkey) and Canada's advice (Ramadan on or around 7 February 2027); no Jordanian announcement for 2027 exists yet. Mawlid 2027 date (about 14 August) is derived from Diyanet's 1 Rabi al-Awwal = 3 August 2027 plus 11 days (12 Rabi al-Awwal); Hijri New Year 6 June 2027 from Diyanet.",
+      "Blocked or unreadable: jerashfestival.jo (Cloudflare 525 SSL error), jordantimes.com (403 to scripts), runjordan.com (JavaScript-only page, no text). Jerash Festival facts rest on Petra news agency articles; Dead Sea Ultra Marathon facts on an Al-Taj News article (local news, not the organiser). The 2027 dates of both events are not announced.",
+      "'Usually two to six weeks before' for holiday circulars is inferred from the 2026 examples (Eid al-Adha circular 27 April for 25-30 May; Hijri New Year 7 June for 16 June; Labour Day 15 April for 30 April; Mawlid 19 August for 25 August). Reviewer may prefer 'a few weeks ahead'.",
+      "Ramadan sentence on iftar restaurants and shorter shop/office hours is general knowledge, not from a cited page; reviewer should source or trim. 'Hotels at the Dead Sea, Aqaba and Wadi Musa fill with domestic guests over Eid' is likewise unsourced.",
+      "Flash-flood sentence uses the FCDO advisory text summarised in the brief's advisory facts (read by the safety owner on 2026-11-28); the trail-closure clause is not on that page.",
+      "Not covered for lack of a readable source: Jerash Festival ticket prices on eTathkara, Amman Design Week (irregular; returned in 2026 after seven years), Easter dates, the Baptism Site at Epiphany (in the border zone France advises against).",
+      "No offers: no Viator product checked for this guide; festival-stays box comes from site/stay-boxes.json (none for Jordan yet).",
+      "Prechecked by Claude (Opus) on 2026-11-28: 72 claims (ok 51, general 11, fixed 8, softened 1, removed 0, unverifiable 1); voice rewritten; open: Dead Sea Ultra Marathon 2026 facts rest on Al-Taj News (runjordan.com is JavaScript-only, no official page found on a second search); 2027 lunar dates are calculated (Canada, Diyanet), not announced; 'hotels fill with domestic guests over Eid' and 'restaurants open for iftar' remain general advice without a cited page."
+    ]
   }
- ],
- "faqs": [
-  {
-   "q": "When is Ramadan in Jordan in 2027?",
-   "a": "It is expected to begin on or around 7 February 2027 and to end with Eid al-Fitr around 9 March. The exact days depend on the moon sighting and the government's announcement."
-  },
-  {
-   "q": "Is it a problem to visit Jordan during Ramadan?",
-   "a": "No. Sights and hotels stay open, but do not eat, drink or smoke in public between sunrise and sunset, and expect shorter shop and office hours. Evenings after iftar are lively in Amman."
-  },
-  {
-   "q": "When is the Jerash Festival?",
-   "a": "In high summer. The 2026 edition ran from 22 July to 2 August; the organisers publish each year's programme about four weeks ahead, and concert tickets are sold on eTathkara."
-  },
-  {
-   "q": "Which nights does Petra by Night run?",
-   "a": "Sunday to Thursday, from 20:30 to about 22:30. A ticket is JOD 30 and needs a Petra day ticket or the Jordan Pass for the same date."
-  },
-  {
-   "q": "What are Jordan's public holidays in 2027?",
-   "a": "New Year's Day (1 January), Eid al-Fitr (around 9 March), Labour Day (1 May), the Day of Arafah and Eid al-Adha (around 15 and 16 May), Independence Day (25 May), the Hijri New Year (around 6 June), the Prophet's birthday (around 14 August) and Christmas Day (25 December). The government confirms each one by circular."
-  },
-  {
-   "q": "Which holiday weeks fill the hotels?",
-   "a": "The two Eid breaks, when Jordanian families head for the Dead Sea, Aqaba and Wadi Musa. Book rooms for those weeks as soon as your dates are fixed."
-  }
- ],
- "airport": {
-  "iata": "AMM",
-  "name": "Queen Alia International Airport",
-  "address": "Queen Alia International Airport, Amman, Jordan",
-  "onward": "Our [transport guide](jordan/transport-jordan) covers the airport bus and taxis into Amman, and the buses and hire cars to Jerash, the Dead Sea and Petra."
- },
- "cta": "Pick the event first, then book the room in its town: Amman for Jerash, Wadi Musa for Petra by Night.",
- "related": [
-  "best-time-jordan",
-  "first-trip-jordan",
-  "jerash",
-  "petra",
-  "amman",
-  "jordan-7-days"
- ],
- "food": [],
- "offers": [],
- "photos": [
-  "festivals-and-events-jordan-1",
-  "festivals-and-events-jordan-2",
-  "festivals-and-events-jordan-3",
-  "festivals-and-events-jordan-4",
-  "festivals-and-events-jordan-5"
- ],
- "publishedAt": "2026-11-28",
- "modifiedAt": "2026-11-28",
- "sources": [
-  {
-   "label": "Amman Stock Exchange: official holidays 2026",
-   "url": "https://www.exchange.jo/en/Corporate-Profile/About-Us/Official-Holiday",
-   "supports": "Closed every Friday and Saturday and on the official holidays of 2026: New Year, Eid al-Fitr (Friday to Monday), Labour Day, Jordan Independence Day, the Day of Arafah, Eid al-Adha, the Hijri New Year, the Prophet Mohammad's birthday and Christmas; religious holidays follow the lunar calendar and may differ by one or two days.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Amman Stock Exchange: holiday for the Prophet Mohammad's birthday (Prime Minister's statement No. 14 of 2026)",
-   "url": "https://www.exchange.jo/en/node/20147",
-   "supports": "Work suspended in ministries and public institutions on Tuesday 25 August 2026 for the Prophet's birthday, announced on 19 August 2026.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Jordan News Agency (Petra): holidays announced for Eid al-Adha and Independence Day, 27 April 2026",
-   "url": "https://petra.gov.jo/index.php/en/news/official-holidays-announced-for-eid-al-adha-independence-day",
-   "supports": "Prime Minister's circular: Independence Day holiday on Monday 25 May 2026; the Eid al-Adha holiday from Tuesday 26 May to Saturday 30 May 2026.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Jordan News Agency (Petra): public holiday for the Hijri New Year, 7 June 2026",
-   "url": "https://petra.gov.jo/cgi-bin/index.php/en/news/public-holiday-announced-for-hijri-new-year%C2%A0on-june-16",
-   "supports": "Prime Minister's communiqué declaring Tuesday 16 June 2026, the first day of Muharram 1448, a public holiday.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Jordan News: holiday on 30 April 2026 for International Workers' Day",
-   "url": "https://www.jordannews.jo/Section-109/News/Official-Holiday-Announced-for-April-30th-to-Mark-International-Workers-Day-50572",
-   "supports": "Labour Day falls on 1 May; the Prime Minister's circular of 15 April 2026 declared Thursday 30 April 2026 the official holiday.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Turkish Diyanet: religious days of 2027 (calculated)",
-   "url": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
-   "supports": "Calculated dates: 1 Ramadan on 8 February 2027, the first day of Eid al-Fitr on 9 March, the Day of Arafah on 15 May and the first day of Eid al-Adha on 16 May, 1 Muharram 1449 on 6 June and 1 Rabi al-Awwal on 3 August 2027; not a Jordanian announcement.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Government of Canada: Jordan travel advice, laws and culture",
-   "url": "https://travel.gc.ca/destinations/jordan",
-   "supports": "In 2027 Ramadan is expected to begin on or around 7 February; between sunrise and sunset refrain from drinking, eating and smoking in public.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Jordan News Agency (Petra): Jerash Festival marks its 40th edition, 24 June 2026",
-   "url": "https://petra.gov.jo/en/news/jerash%C2%A0festival-marks-40th-edition-with-more-than-200-cultural-artistic-events",
-   "supports": "The 40th Jerash Festival opens on 22 July with activities from 23 July; more than 212 events in Jerash, Amman and other governorates; headline concerts at the Southern Theater, programmes at the North Theater, the Artemis Theater and the Hippodrome; tickets for the Southern and North theaters on the eTathkara online platform.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Jordan News Agency (Petra): Jerash Festival completes preparations, 21 July 2026",
-   "url": "https://petra.gov.jo/en/news/jerash-festival-completes-preparations-for-landmark-40th-edition",
-   "supports": "New Hippodrome Theater seating about 3,000; crafts market; embassy pavilions; Oval Plaza redesigned; the colonnaded street turned into an arts corridor.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Jordan News Agency (Petra): 40th Jerash Festival concludes, 2 August 2026",
-   "url": "https://petra.gov.jo/en/news/40th-jerash-festival-concludes-after-attracting-130000-visitors-hosting-over-220-events",
-   "supports": "The festival closed on Sunday evening (2 August 2026) at the Oval Plaza after more than 226 events and about 130,000 visitors.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Al-Taj News: Run Jordan opens registration for the 30th Dead Sea Ultra Marathon, 18 March 2026",
-   "url": "https://www.altaj.news/article/556391",
-   "supports": "The 30th Dead Sea Ultra Marathon on Friday 10 April 2026 at the Dead Sea, organised by Run Jordan; 50 km ultra (individual or relay), 21 km half marathon, 10 km and races for runners with disabilities; registration on runjordan.com or at the office in Shmeisani.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Visit Petra (PDTRA): Petra by Night",
-   "url": "https://www.visitpetra.jo/en/Thingstodo/75",
-   "supports": "Runs Sunday to Thursday, 20:30 to around 22:30; JOD 30 per person; children under 10 free; about 2,000 candles in the Siq; launched in 1998 and reimagined in May 2025; a daytime ticket or Jordan Pass is required; the ticket is valid only on its issue date.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Visit Petra (PDTRA): Petra fees",
-   "url": "https://www.visitpetra.jo/en/Petrafees",
-   "supports": "Daytime tickets and the Jordan Pass do not include Petra by Night; a valid daytime ticket is required for the night visit.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Jordan Pass: prices",
-   "url": "https://www.jordanpass.jo/Contents/Prices.aspx",
-   "supports": "Jordan Wanderer JOD 70, Jordan Explorer JOD 75, Jordan Expert JOD 80; visa fee waived if bought before arrival with a stay of at least two nights.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "UK FCDO: Jordan travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/jordan",
-   "supports": "Flash floods can occur between November and March; advice against all travel within 3 km of the Syrian border.",
-   "checkedOn": "2026-11-28"
-  }
- ],
- "review": {
-  "status": "drafted",
-  "notes": [
-   "Writer draft, 2026-11-28 (Claude worker). Research notes: .work/research/jordan/festivals-and-events-jordan.md.",
-   "Lunar dates for 2027 are calculated (Diyanet, Turkey) and Canada's advice (Ramadan on or around 7 February 2027); no Jordanian announcement for 2027 exists yet. Mawlid 2027 date (about 14 August) is derived from Diyanet's 1 Rabi al-Awwal = 3 August 2027 plus 11 days (12 Rabi al-Awwal); Hijri New Year 6 June 2027 from Diyanet.",
-   "Blocked or unreadable: jerashfestival.jo (Cloudflare 525 SSL error), jordantimes.com (403 to scripts), runjordan.com (JavaScript-only page, no text). Jerash Festival facts rest on Petra news agency articles; Dead Sea Ultra Marathon facts on an Al-Taj News article (local news, not the organiser). The 2027 dates of both events are not announced.",
-   "'Usually two to six weeks before' for holiday circulars is inferred from the 2026 examples (Eid al-Adha circular 27 April for 25-30 May; Hijri New Year 7 June for 16 June; Labour Day 15 April for 30 April; Mawlid 19 August for 25 August). Reviewer may prefer 'a few weeks ahead'.",
-   "Ramadan sentence on iftar restaurants and shorter shop/office hours is general knowledge, not from a cited page; reviewer should source or trim. 'Hotels at the Dead Sea, Aqaba and Wadi Musa fill with domestic guests over Eid' is likewise unsourced.",
-   "Flash-flood sentence uses the FCDO advisory text summarised in the brief's advisory facts (read by the safety owner on 2026-11-28); the trail-closure clause is not on that page.",
-   "Not covered for lack of a readable source: Jerash Festival ticket prices on eTathkara, Amman Design Week (irregular; returned in 2026 after seven years), Easter dates, the Baptism Site at Epiphany (in the border zone France advises against).",
-   "No offers: no Viator product checked for this guide; festival-stays box comes from site/stay-boxes.json (none for Jordan yet)."
-  ]
- }
 }
