@@ -1,0 +1,43 @@
+{
+ "title": "Guides de voyage en Égypte : Le Caire, les pyramides, Louxor, Assouan et la mer Rouge | MenaVela",
+ "description": "Guides de l'Égypte : Le Caire, Gizeh, Louxor, Assouan, Abou Simbel, Alexandrie et la mer Rouge, avec l'e-visa et le visa à l'arrivée, les trains, les vols et les croisières sur le Nil, les budgets, les saisons, la cuisine et des itinéraires de sept et dix jours.",
+ "heading": "Égypte",
+ "intro": "L'Égypte s'étire le long d'un seul fleuve : Le Caire et les pyramides de Gizeh près du delta du Nil, Alexandrie sur la Méditerranée, puis une longue vallée vers le sud jusqu'aux temples et aux tombeaux de Louxor, aux îles de granit d'Assouan et aux temples rupestres d'Abou Simbel, avec les stations balnéaires de la mer Rouge à quelques heures à l'est. Ces guides couvrent l'e-visa et le visa à l'arrivée, la manière dont les trains de nuit, les vols et les croisières sur le Nil relient les sites, le coût total d'un voyage, les meilleurs mois, le ramadan et les jours fériés, la cuisine, la sécurité, et des itinéraires de sept et dix jours.",
+ "regions": [
+  {
+   "slug": "cairo-and-the-north",
+   "name": "Le Caire, Gizeh et Alexandrie",
+   "intro": "La capitale et ses vieux quartiers, les pyramides et le Grand Musée égyptien à Gizeh, et Alexandrie, la ville méditerranéenne."
+  },
+  {
+   "slug": "nile-valley",
+   "name": "Louxor, Assouan et le Nil",
+   "intro": "Les temples et les tombeaux royaux de Louxor, le fleuve et les îles d'Assouan, la croisière qui les relie et Abou Simbel près de la frontière soudanaise."
+  },
+  {
+   "slug": "red-sea",
+   "name": "La mer Rouge",
+   "intro": "Stations balnéaires, récifs et plongée autour de Hurghada, sur la côte continentale."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinations",
+   "title": "Où aller en Égypte",
+   "description": "Choisissez vos étapes, le nombre de nuits que chacune demande et les trains, vols et bateaux qui les relient."
+  },
+  {
+   "slug": "planning",
+   "name": "Préparer votre voyage",
+   "title": "Faites d'abord les choix importants",
+   "description": "Visas, saisons, transports, budget, ramadan et jours fériés, cuisine et sécurité."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinéraires",
+   "title": "Des itinéraires qui laissent le temps de rester",
+   "description": "Des programmes de sept et dix jours, avec leurs nuits et leurs journées de transfert."
+  }
+ ]
+}

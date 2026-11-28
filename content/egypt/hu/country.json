@@ -1,0 +1,43 @@
+{
+ "title": "Egyiptomi útikalauzok: Kairó, piramisok, Luxor, Asszuán, Vörös-tenger | MenaVela",
+ "description": "Útmutatók Kairóhoz, Gízához, Luxorhoz, Asszuánhoz, Abu Szimbelhez, Alexandriához és a Vörös-tengerhez: e-vízum és érkezési vízum, vonatok, járatok és nílusi hajóutak, költségek, évszakok, ételek, valamint hét- és tíznapos útitervek.",
+ "heading": "Egyiptom",
+ "intro": "Egyiptom egyetlen folyó mentén húzódik: Kairó és a gízai piramisok a Nílus-delta közelében, Alexandria a Földközi-tenger partján, majd egy hosszú völgy dél felé Luxor templomaihoz és sírjaihoz, Asszuán gránitszigeteihez és Abu Szimbel sziklatemplomaihoz, keletre pedig néhány órányira a vörös-tengeri üdülőhelyek. Ezek az útmutatók bemutatják az e-vízumot és az érkezési vízumot, azt, hogyan kötik össze a látnivalókat a hálókocsis vonatok, a járatok és a nílusi hajóutak, mennyibe kerül egy utazás mindennel együtt, melyek a legjobb hónapok, a ramadánt és az ünnepeket, mit érdemes enni, a biztonságot, valamint hét- és tíznapos útiterveket.",
+ "regions": [
+  {
+   "slug": "cairo-and-the-north",
+   "name": "Kairó, Gíza és Alexandria",
+   "intro": "A főváros és régi negyedei, a piramisok és a Nagy Egyiptomi Múzeum Gízában, valamint Alexandria földközi-tengeri városa."
+  },
+  {
+   "slug": "nile-valley",
+   "name": "Luxor, Asszuán és a Nílus",
+   "intro": "Luxor templomai és királysírjai, Asszuán folyója és szigetei, a kettő közötti hajóút, valamint Abu Szimbel a szudáni határ közelében."
+  },
+  {
+   "slug": "red-sea",
+   "name": "A Vörös-tenger",
+   "intro": "Tengerparti üdülőhelyek, zátonyok és búvárkodás Hurghada környékén, a szárazföldi partvidéken."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Úti célok",
+   "title": "Hová utazzon Egyiptomban",
+   "description": "Válassza ki a helyszíneket, az egyes helyekhez szükséges éjszakák számát, valamint az őket összekötő vonatokat, járatokat és hajókat."
+  },
+  {
+   "slug": "planning",
+   "name": "Utazástervezés",
+   "title": "Először a fontos döntéseket hozza meg",
+   "description": "Vízumok, évszakok, közlekedés, költségek, ramadán és ünnepek, ételek és biztonság."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Útitervek",
+   "title": "Útvonalak, amelyeken van idő megpihenni",
+   "description": "Hét- és tíznapos tervek az éjszakákkal és az utazási napokkal."
+  }
+ ]
+}

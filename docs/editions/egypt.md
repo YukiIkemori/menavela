@@ -84,3 +84,41 @@
   `tools/photos.py` reads the licence from the Commons summary, which says "Public domain" for some Wiki Loves
   uploads that are CC BY-SA 4.0: new approvals must be checked on the file page until the tool is fixed.
 - Scratch (not committed): `.work/review/egypt/`.
+
+
+## Stage: translation-prechecked (2026-11-28)
+
+- Translation from the reviewed English on main 1ef936a (PR #7), branch `claude/project-thread-kmqid5`.
+  14 languages × 21 guides, translator Claude (6 chunks per language), statuses `translated`, country `hidden`.
+- English change during translation: `egypt-7-days` got `keywords` (it had none, translation_check failed
+  in every language); festivals answer now says "16 May 2027" for Eid al-Adha (the checker read "16 May. In 2026"
+  as one date).
+
+## Translation precheck
+
+Four fresh fidelity reviewers per language (groups by guide), then a 150-row residual sample by another worker
+(`tools/translation_sample.py`), then one cross-language pass (booking-critical fixes compared in all 14,
+named passes, one term per site/airport/operator; fix list `.work/qa/egypt/xlang-r1.json`, 43 strings).
+Seeds used: 28114101-28114114 (one per language, in the order below); the reviewer must draw with other seeds.
+
+| Lang | Strings read | Fixes (real / booking) | Sample seed | Sample errors / booking | Result |
+|---|---|---|---|---|---|
+| de | 3231 | 41 / 2 | 28114101 | 1 / 0 | pass |
+| fr | 3231 | 29 / 5 | 28114102 | 1 / 0 | pass |
+| it | 3177 | 20 / 0 | 28114103 | 0 / 0 | pass |
+| es | 3229 | 47 / 3 | 28114104 | 3 / 0 | pass |
+| sv | 3231 | 58 / 0 | 28114105 | 0 / 0 | pass |
+| nl | 3231 | 48 / 2 | 28114106 | 0 / 0 | pass |
+| da | 3177 | 66 / 1 | 28114107 | 0 / 0 | pass |
+| no | 3231 | 55 / 3 | 28114108 | 3 / 1 | pass |
+| fi | 3231 | 87 / 7 | 28114109 | 2 / 0 | pass |
+| pl | 3220 | 71 / 2 | 28114110 | 1 / 0 | pass |
+| pt | 3231 | 40 / 0 | 28114111 | 5 / 1 | pass |
+| cs | 3231 | 45 / 1 | 28114112 | 3 / 0 | pass |
+| hu | 3231 | 78 / 10 | 28114113 | 1 / 0 | pass |
+| ro | 3236 | 75 / 3 | 28114114 | 4 / 0 | pass |
+
+Open: German "Flughafen Kairo" vs "Internationaler Flughafen Kairo" and "Cheops-Boote"/"Cheops-Barken" left as
+variants in some guides; Romanian "trenul de dormit" understandable but not idiomatic; the "2.45 minutes" metro
+headway in transport-egypt sources is probably 2 min 45 s in the English (check before review).
+Next: `menavela-review-translation` by an agent that did not precheck, then `menavela-publish` only when Yuki asks.

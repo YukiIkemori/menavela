@@ -1,0 +1,43 @@
+{
+ "title": "Rejseguider til Egypten: Kairo, pyramiderne, Luxor, Aswan og Det Røde Hav | MenaVela",
+ "description": "Guider til Kairo, Giza, Luxor, Aswan, Abu Simbel, Alexandria og Det Røde Hav, med e-visum og visum ved ankomst, tog, fly og Nil-krydstogter, priser, sæsoner, mad og rejseruter på syv og ti dage.",
+ "heading": "Egypten",
+ "intro": "Egypten strækker sig langs én flod: Kairo og pyramiderne i Giza nær Nildeltaet, Alexandria ved Middelhavet og derefter en lang dal mod syd til templerne og gravene i Luxor, granitøerne i Aswan og klippetemplerne i Abu Simbel, med ferieområderne ved Det Røde Hav nogle timer mod øst. Disse guider dækker e-visum og visum ved ankomst, hvordan sovevognstog, fly og Nil-krydstogter forbinder seværdighederne, hvad en rejse koster alt i alt, de bedste måneder, ramadanen og helligdagene, hvad du skal spise, sikkerhed og rejseruter på syv og ti dage.",
+ "regions": [
+  {
+   "slug": "cairo-and-the-north",
+   "name": "Kairo, Giza og Alexandria",
+   "intro": "Hovedstaden og dens gamle kvarterer, pyramiderne og Grand Egyptian Museum i Giza og middelhavsbyen Alexandria."
+  },
+  {
+   "slug": "nile-valley",
+   "name": "Luxor, Aswan og Nilen",
+   "intro": "Templerne og kongegravene i Luxor, floden og øerne ved Aswan, krydstogtet mellem dem og Abu Simbel nær grænsen til Sudan."
+  },
+  {
+   "slug": "red-sea",
+   "name": "Det Røde Hav",
+   "intro": "Ferieanlæg ved stranden, rev og dykning omkring Hurghada på fastlandskysten."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinationer",
+   "title": "Hvor du skal tage hen i Egypten",
+   "description": "Vælg dine steder, de nætter hvert sted kræver, og de tog, fly og både, der forbinder dem."
+  },
+  {
+   "slug": "planning",
+   "name": "Planlæg din rejse",
+   "title": "Træf de vigtige valg først",
+   "description": "Visum, sæsoner, transport, priser, ramadan og helligdage, mad og sikkerhed."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Rejseruter",
+   "title": "Ruter med tid til at blive",
+   "description": "Planer på syv og ti dage med deres overnatninger og transferdage."
+  }
+ ]
+}

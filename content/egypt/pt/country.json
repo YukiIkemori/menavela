@@ -1,0 +1,43 @@
+{
+ "title": "Guias de viagem do Egito: Cairo, as Pirâmides, Luxor, Assuão e o Mar Vermelho | MenaVela",
+ "description": "Guias do Egito sobre o Cairo, Gizé, Luxor, Assuão, Abu Simbel, Alexandria e o Mar Vermelho, com o visto eletrónico e o visto à chegada, comboios, voos e cruzeiros no Nilo, custos, épocas, comida e itinerários de sete e de dez dias.",
+ "heading": "Egito",
+ "intro": "O Egito estende-se ao longo de um só rio: o Cairo e as Pirâmides de Gizé perto do Delta do Nilo, Alexandria no Mediterrâneo, e depois um longo vale para sul até aos templos e túmulos de Luxor, às ilhas de granito de Assuão e aos templos escavados na rocha de Abu Simbel, com as estâncias balneares do Mar Vermelho a poucas horas para leste. Estes guias tratam do visto eletrónico e do visto à chegada, de como os comboios-cama, os voos e os cruzeiros no Nilo ligam os locais de interesse, do custo total de uma viagem, dos melhores meses, do Ramadão e dos feriados, do que comer, da segurança e de itinerários de sete e de dez dias.",
+ "regions": [
+  {
+   "slug": "cairo-and-the-north",
+   "name": "Cairo, Gizé e Alexandria",
+   "intro": "A capital e os seus bairros antigos, as Pirâmides e o Grande Museu Egípcio em Gizé, e a cidade mediterrânica de Alexandria."
+  },
+  {
+   "slug": "nile-valley",
+   "name": "Luxor, Assuão e o Nilo",
+   "intro": "Os templos e os túmulos reais de Luxor, o rio e as ilhas de Assuão, o cruzeiro entre as duas e Abu Simbel, perto da fronteira com o Sudão."
+  },
+  {
+   "slug": "red-sea",
+   "name": "O Mar Vermelho",
+   "intro": "Estâncias balneares, recifes e mergulho à volta de Hurghada, na costa continental."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinos",
+   "title": "Para onde ir no Egito",
+   "description": "Escolha os seus destinos, as noites de que cada um precisa e os comboios, voos e barcos que os ligam."
+  },
+  {
+   "slug": "planning",
+   "name": "Planeie a sua viagem",
+   "title": "Faça primeiro as escolhas importantes",
+   "description": "Vistos, épocas, transportes, custos, Ramadão e feriados, comida e segurança."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerários",
+   "title": "Roteiros com tempo para ficar",
+   "description": "Planos de sete e de dez dias com as suas noites e os dias de viagem."
+  }
+ ]
+}

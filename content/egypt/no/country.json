@@ -1,0 +1,43 @@
+{
+ "title": "Reiseguider til Egypt: Kairo, pyramidene, Luxor, Aswan og Rødehavet | MenaVela",
+ "description": "Guider til Egypt om Kairo, Giza, Luxor, Aswan, Abu Simbel, Alexandria og Rødehavet, med e-visum og visum ved ankomst, tog, fly og nilcruise, kostnader, årstider, mat og reiseruter på sju og ti dager.",
+ "heading": "Egypt",
+ "intro": "Egypt strekker seg langs én elv: Kairo og pyramidene i Giza nær Nildeltaet, Alexandria ved Middelhavet, og deretter en lang dal sørover til templene og gravene i Luxor, granittøyene i Aswan og klippetemplene i Abu Simbel, med feriestedene ved Rødehavet noen timer mot øst. Disse guidene tar for seg e-visum og visum ved ankomst, hvordan sovetog, fly og nilcruise binder sammen severdighetene, hva en tur koster alt inkludert, de beste månedene, ramadan og helligdagene, hva du bør spise, sikkerhet og reiseruter på sju og ti dager.",
+ "regions": [
+  {
+   "slug": "cairo-and-the-north",
+   "name": "Kairo, Giza og Alexandria",
+   "intro": "Hovedstaden og de gamle bydelene, pyramidene og Grand Egyptian Museum i Giza, og middelhavsbyen Alexandria."
+  },
+  {
+   "slug": "nile-valley",
+   "name": "Luxor, Aswan og Nilen",
+   "intro": "Templene og kongegravene i Luxor, elven og øyene i Aswan, cruiset mellom dem og Abu Simbel nær grensen mot Sudan."
+  },
+  {
+   "slug": "red-sea",
+   "name": "Rødehavet",
+   "intro": "Strandferiesteder, korallrev og dykking rundt Hurghada på fastlandskysten."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Reisemål",
+   "title": "Hvor du bør reise i Egypt",
+   "description": "Velg stedene dine, hvor mange netter hvert av dem trenger, og togene, flyene og båtene som binder dem sammen."
+  },
+  {
+   "slug": "planning",
+   "name": "Planlegg reisen",
+   "title": "Ta de viktige valgene først",
+   "description": "Visum, årstider, transport, kostnader, ramadan og helligdager, mat og sikkerhet."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reiseruter",
+   "title": "Ruter med tid til å bli",
+   "description": "Planer på sju og ti dager med netter og reisedager."
+  }
+ ]
+}

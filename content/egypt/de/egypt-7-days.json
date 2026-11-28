@@ -1,0 +1,403 @@
+{
+ "lang": "de",
+ "source": "egypt-7-days",
+ "sourceModifiedAt": "2026-11-28",
+ "name": "Ägypten in 7 Tagen",
+ "province": "Gouvernements Gizeh, Luxor und Assuan",
+ "title": "Ägypten in 7 Tagen: Gizeh, Luxor und Assuan mit zwei Flügen und einem Zug",
+ "description": "Sieben Tage, je zwei Nächte in Gizeh, Luxor und Assuan: Pyramiden und Grand Egyptian Museum, Karnak, Tal der Könige, Philae und die Kosten für zwei.",
+ "searchIntent": "sieben Tage Ägypten, Reiseroute Kairo Gizeh Luxor Assuan, sechs Nächte, Pyramiden und Grand Egyptian Museum, Tal der Könige, Philae, Flug Kairo nach Luxor, Zug Luxor nach Assuan, Gesamtbudget für zwei Personen",
+ "intro": "Eine Woche reicht für die drei Orte, die eine erste Ägyptenreise ausmachen: die Pyramiden und das Grand Egyptian Museum in Gizeh, die Tempel und Königsgräber von [Luxor](egypt/luxor) sowie den Fluss und die Inseln von [Assuan](egypt/aswan). Geben Sie jedem Ort zwei Nächte, fliegen Sie die lange Strecke von Kairo nach Luxor, fahren Sie mit dem Zug das Niltal hinauf nach Assuan und fliegen Sie für den Heimflug zurück nach Kairo. Eine Nilkreuzfahrt, Alexandria und das Rote Meer heben Sie sich für eine längere Reise auf.",
+ "answer": "Buchen Sie sechs Nächte: zwei in Gizeh, zwei in Luxor und zwei in Assuan. Drei Dinge buchen Sie zuerst: das Zeitfensterticket des Grand Egyptian Museum auf tickets.gem.eg und die beiden Flüge mit EgyptAir, Kairo–Luxor an Tag 3 und Assuan–Kairo an Tag 7. Das Museum kostet für ausländische Erwachsene EGP 1.830, das Ticket für das Pyramidengelände von Gizeh EGP 700 und das Tal der Könige EGP 750. Der Zug von Luxor nach Assuan an Tag 5 braucht etwa drei Stunden, und ein Platz in der ersten Klasse kostet etwa USD 40. Zimmer, die beiden Flüge, der Zug, die Fahrt vom Flughafen Kairo, Eintrittskarten, Essen und ein Puffer von 10 % ergeben für zwei Erwachsene im gemeinsamen Zimmer etwa EGP 85.300, also EGP 42.600 pro Person; Taxis in Luxor und Assuan, Boote und Ihr internationaler Flug kommen hinzu.",
+ "duration": "7 Tage / 6 Nächte: Gizeh 2, Luxor 2, Assuan 2",
+ "base": "Nächte 1–2 in Gizeh bei den Pyramiden; Nächte 3–4 am Ostufer von Luxor; Nächte 5–6 an der Corniche in Assuan",
+ "season": "Am einfachsten ist der Plan im Winter, den das ägyptische Tourismusministerium mit November bis März angibt. Der Sommer von Mai bis September ist heiß und trocken. In Luxor und Assuan liegt die durchschnittliche Tageshöchsttemperatur von Juni bis August bei etwa 41 °C; beginnen Sie dann jeden Tag zur Öffnungszeit und verbringen Sie die Mittagsstunden in Innenräumen.",
+ "stayText": "Buchen Sie {places} als drei Aufenthalte mit je zwei Nächten; das Budget nennt für jedes Hotel einen ungefähren Preis.",
+ "keywords": [
+  "Ägypten 7 Tage",
+  "Ägypten Rundreise eine Woche",
+  "Kairo Luxor Assuan Route",
+  "Ägypten sechs Nächte"
+ ],
+ "sections": [
+  {
+   "title": "Sechs Nächte an drei Orten, mit zwei Flügen und einem Zug",
+   "paragraphs": [
+    "Nehmen Sie an jedem Ort ein Hotel: **Gizeh für die Nächte 1–2**, **Luxor für die Nächte 3–4** und **Assuan für die Nächte 5–6**. Tag 3 ist ein Flugtag, Tag 5 ein Zugtag, und Tag 7 endet mit dem Flug von Assuan nach Kairo und Ihrem Heimflug, nicht mit einer weiteren Hotelnacht. Der Plan geht davon aus, dass Sie an Tag 1 am Flughafen Kairo landen.",
+    "Jedes Hotel ist wegen seiner Lage gewählt. **Giza Pyramids View Inn** liegt in Gizeh, nah am Plateau und am Grand Egyptian Museum. **Aracan Eatabe Luxor Hotel** liegt am Ostufer in der Nähe des Luxor-Tempels. **Philae Hotel Aswan** liegt an der Corniche, der Uferstraße durch Assuan. Das Budget unten nennt für jedes einen ungefähren Preis.",
+    "Inhaber britischer Reisepässe brauchen in der Regel ein Visum. Ein Visum bei Ankunft für die einmalige Einreise kostet an den zugelassenen Flughäfen USD 30 in bar und gilt bis zu 30 Tage. Am Flughafen Kairo, wo diese Route ankommt, ist es ein digitales Visum für USD 36 einschließlich einer Servicegebühr von USD 6, das Sie an den Automaten mit Karte oder an den Bankschaltern in bar bezahlen. Das E-Visum von visa2egypt.gov.eg kostet für die einmalige Einreise USD 30 und wird vor dem Abflug mit Karte bezahlt. Ihr Reisepass muss nach der Ankunft noch mindestens sechs Monate gültig sein und eine leere Seite haben. Der [Einreiseratgeber](egypt/entry-egypt) behandelt andere Staatsangehörigkeiten und den Antrag. Kreditkarten werden in den großen Städten und Urlaubsorten angenommen, Taxis und kleine Geschäfte wollen aber Bargeld; haben Sie deshalb jeden Tag Ägyptische Pfund (EGP) dabei.",
+    "Die britische Regierung rät von allen nicht notwendigen Reisen in das Gebiet westlich des Niltals und des Nildeltas ab, nennt aber Luxor, Assuan, Abu Simbel und das Tal der Könige unter ihren Ausnahmen; diese Route durch Gizeh und das Niltal bleibt also außerhalb ihrer Warnungen. Andere Regierungen ziehen eigene Grenzen; unser [Ratgeber zu Gesundheit und Sicherheit](egypt/health-and-safety-egypt) stellt die Hinweise zusammen."
+   ]
+  },
+  {
+   "title": "Tage 1–2: Gizeh, die Pyramiden und das Grand Egyptian Museum",
+   "paragraphs": [
+    "**Tag 1 – Ankunft in Kairo (CAI).** Fahrdienst-Apps funktionieren im gesamten Großraum Kairo, und Taxis müssen gesetzlich ein funktionierendes Taxameter haben. Ein Wagen über die App oder ein Hoteltransfer ist der einfachste Weg nach Gizeh. Halten Sie den Abend ruhig: Das Plateau öffnet am nächsten Morgen um 08:00. Übernachtung in Gizeh, Nacht 1.",
+    "**Tag 2 – das Pyramidenplateau.** Seien Sie um 08:00 am Eingang, wenn das Plateau öffnet; es schließt täglich um 16:00. Das Geländeticket für ausländische Erwachsene kostet EGP 700 (Studierende EGP 350). Es gilt nicht für das Innere der Cheops-Pyramide, die Pyramiden des Chephren und des Mykerinos oder das Grab der Meresanch III., die eigene Tickets haben. Die Große Pyramide wurde um 2589–2566 v. Chr. für Cheops gebaut, und rund 3.800 Jahre lang übertraf kein Bauwerk ihre Höhe. Gehen Sie um sie herum und dann den Aufweg hinunter zur Sphinx und zum Taltempel. Der [Ratgeber zu Gizeh](egypt/giza-pyramids) behandelt die Tickets für das Innere und Sakkara.",
+    "Am Nachmittag besuchen Sie das **Grand Egyptian Museum**, etwa zwei Kilometer von den Pyramiden entfernt. Ihr Ticket umfasst die Tutanchamun-Galerien, die Hauptgalerien, die Große Halle und die Große Treppe sowie das Museum der Cheops-Boote. Der Eintritt erfolgt mit einem Zeitfensterticket, das Sie im Voraus auf tickets.gem.eg buchen, der einzigen offiziellen Ticketseite des Museums. Ausländische Erwachsene zahlen EGP 1.830, Studierende und Kinder EGP 920. Die Tickets werden nicht erstattet und gelten nur für ihr Datum und ihre Uhrzeit. Die Galerien öffnen um 09:00 und schließen sonntags, montags, dienstags, donnerstags und freitags um 18:00, mittwochs und samstags um 21:00. Letzter Einlass ist eine Stunde vor Schließung; buchen Sie daher ein Zeitfenster um 14:00 oder 15:00. Übernachtung in Gizeh, Nacht 2."
+   ]
+  },
+  {
+   "title": "Tag 3: Flug nach Luxor zu Karnak und zum Luxor-Tempel",
+   "paragraphs": [
+    "Nehmen Sie einen Morgenflug von EgyptAir von Kairo nach Luxor. Inlandsflüge in Ägypten dauern etwa eine Stunde, und auch Air Cairo und Nile Air fliegen innerhalb des Landes. Die Preise ändern sich je nach Datum; buchen Sie daher auf der Website der Fluggesellschaft, sobald Ihre Daten feststehen. Vom Flughafen Luxor nehmen Sie ein Taxi zu Ihrem Hotel und lassen dort Ihr Gepäck.",
+    "Verbringen Sie den Nachmittag in **Karnak**, der Tempelstadt des Gottes Amun am Ostufer. Fast jeder König des Neuen Reiches hat dort etwas hinzugefügt. Der Große Säulensaal ist ein Wald aus 134 Säulen, von denen die zwölf mittleren 21 Meter hoch sind, und der Obelisk der Hatschepsut in Karnak ist fast 30 Meter hoch. Karnak ist von 06:00 bis 17:00 geöffnet; das Ticket für ausländische Erwachsene zu EGP 600 gilt für den Tempel und sein Freilichtmuseum, der separate Bezirk der Mut kostet EGP 200.",
+    "Gehen Sie zu Fuß oder fahren Sie mit einer Pferdekutsche (Kalesche) die Corniche entlang zum **Luxor-Tempel** für den Abend. Amenophis III. ließ seine Kolonnade aus zwei Reihen mit je sieben Säulen bauen. Ramses II. fügte den Pylon und ein Paar Obelisken hinzu. Einer steht noch am Eingang, der andere steht seit 1836 auf der Place de la Concorde in Paris. Der Tempel ist von 07:00 bis 20:00 geöffnet, und ausländische Erwachsene zahlen EGP 500. Übernachtung in Luxor, Nacht 3."
+   ]
+  },
+  {
+   "title": "Tag 4: Das Westufer, das Tal der Könige und der Tempel der Hatschepsut",
+   "paragraphs": [
+    "Setzen Sie früh mit der Fähre vom Ostufer über den Nil über, bezahlen Sie die Überfahrt in bar an der Anlegestelle, und mieten Sie am Westufer ein Taxi: Vereinbaren Sie vor der Abfahrt den Preis für den ganzen Vormittag einschließlich Wartezeit. Wenn Sie lieber buchen, kostet die private Westufer-Tour von Luxor and Aswan Travel mit Wagen, Guide und Eintrittsgeldern USD 112 pro Erwachsenem, wenn zwei Personen zusammen buchen. Fahren Sie zuerst zum **Tal der Könige**, dem Begräbnistal der Pharaonen des Neuen Reiches, mit mehr als sechzig Gräbern unter einem pyramidenförmigen Gipfel. Das Tal öffnet um 06:00 und schließt um 17:00, und das Ticket für ausländische Erwachsene kostet EGP 750. Das Grab des Tutanchamun braucht ein eigenes Ticket zu EGP 700. Fragen Sie an der Kasse, welche Gräber das allgemeine Ticket an diesem Tag öffnet.",
+    "Fahren Sie dann hinüber nach **Deir al-Bahari** zum Terrassentempel der Hatschepsut, erbaut für die Königin, die Pharao wurde, mit bemalten Reliefs ihrer Expedition nach Punt auf der mittleren Terrasse. Der Tempel ist von 06:00 bis 17:00 geöffnet, und ausländische Erwachsene zahlen EGP 440. Zurück am Ostufer ruhen Sie sich in der Nachmittagshitze aus und sehen sich den Sonnenuntergang von einer Dachterrasse über dem Luxor-Tempel an. Der [Ratgeber zu Luxor](egypt/luxor) behandelt die übrigen Gräber, die Ballonfahrten und einen dritten Tag. Übernachtung in Luxor, Nacht 4."
+   ]
+  },
+  {
+   "title": "Tag 5: Der Zug nach Assuan und eine Feluke bei Sonnenuntergang",
+   "paragraphs": [
+    "Nehmen Sie einen Vormittagszug vom Bahnhof Luxor das Tal hinauf nach Assuan. Die Egyptian National Railways betreiben klimatisierte VIP-Express-Tageszüge mit Plätzen der ersten Klasse. Ihre Website enr.gov.eg und ihre App verkaufen Tickets nur zu ägyptischen Tarifen; kaufen Sie Ihres daher am Fahrkartenschalter im Bahnhof, wo Plätze bis zu sieben Tage im Voraus reserviert werden können. Seat61, ein unabhängiger Bahnratgeber, nennt zwischen Luxor und Assuan Tarife für Ausländer von USD 40 in der ersten und USD 35 in der zweiten Klasse. Auch die Abela-Schlafwagenzüge aus Gizeh (früher Watania) fahren morgens weiter nach Assuan: In Richtung Süden verlassen sie Luxor zwischen 05:15 und 09:00, brauchen 2 Std. 40 bis 3 Std. 20 und werden auf abelatrains.com gebucht. Der [Verkehrsratgeber](egypt/transport-egypt) vergleicht Züge, Busse und Flüge auf dieser Strecke.",
+    "Vom Bahnhof Assuan ist es eine kurze Taxifahrt zur Corniche. Am späten Nachmittag fahren Sie mit einer Feluke, dem traditionellen Segelboot von Assuan, hinaus zwischen die Inseln; vereinbaren Sie Preis und Dauer der Fahrt mit dem Kapitän, bevor Sie an Bord gehen, oder buchen Sie die zweistündige Segelfahrt von Luxor and Aswan Travel mit Abholung im Hotel für USD 60 pro Erwachsenem, wenn zwei Personen zusammen buchen. Übernachtung in Assuan, Nacht 5."
+   ]
+  },
+  {
+   "title": "Tag 6: Philae, Elephantine und ein nubisches Dorf",
+   "paragraphs": [
+    "Beginnen Sie in **Philae**, das Sie nur mit eigens für die Fahrt gemieteten Booten erreichen: Vereinbaren Sie mit dem Bootsführer vor dem Einsteigen einen einzigen Preis für Hin- und Rückfahrt und die Wartezeit, oder buchen Sie den privaten sechsstündigen Tag von Luxor and Aswan Travel mit Philae, dem Hochdamm und dem Unvollendeten Obelisken für USD 125 pro Erwachsenem, wenn zwei Personen zusammen buchen, mit Guide, Transport und Eintrittsgeldern. Der Isis-Tempel, begonnen unter Ptolemaios II., war einer der letzten antiken Tempel, die in Gebrauch blieben. Die letzte datierte Hieroglypheninschrift wurde dort im Jahr 394 n. Chr. gemeißelt. Die gesamte Anlage wurde während der UNESCO-Nubienkampagne der 1960er-Jahre auf die Insel Agilkia versetzt. Philae ist von 07:00 bis 16:00 geöffnet, und ausländische Erwachsene zahlen EGP 550.",
+    "Am Nachmittag fahren Sie mit dem Boot hinüber zur **Insel Elephantine**, dem antiken Südtor Ägyptens. Ihre ausgegrabene Stadt umfasst den Tempel des Chnum, des Gottes der jährlichen Nilflut, das Nilometer, das die Flut maß, und ein kleines Museum mit den Funden der deutschen Grabung. Die Stätte ist von 08:00 bis 16:00 geöffnet, und ausländische Erwachsene zahlen EGP 200. Fahren Sie dann mit dem Boot weiter zum nubischen Dorf **Gharb Soheil** am Westufer mit seinen bunt bemalten Häusern und trinken Sie Hibiskustee, der in Nubien seit der Antike serviert wird. Die vierstündige Bootsfahrt von Luxor and Aswan Travel zu einem nubischen Dorf mit Tee in einem nubischen Haus und Hoteltransfers kostet USD 85 pro Erwachsenem, wenn zwei Personen zusammen buchen. Übernachtung in Assuan, Nacht 6.",
+    "Wenn Sie lieber **Abu Simbel** sehen möchten, geben Sie ihm diesen Tag und verlegen Philae auf den Nachmittag von Tag 5. Der Große Tempel Ramses’ II. mit seinen vier sitzenden Kolossen und der Kleine Tempel der Königin Nefertari stehen nahe der Südgrenze Ägyptens. Beide wurden 1968 nach dem Bau des Hochdamms versetzt. Die Tempel sind von 06:00 bis 17:00 geöffnet. Ausländische Erwachsene zahlen EGP 750, am 22. Februar und 22. Oktober, wenn die Sonne das innere Heiligtum erreicht, EGP 1.200. Der [Ratgeber zu Abu Simbel](egypt/abu-simbel) behandelt die Straße und die Flüge ab Assuan."
+   ]
+  },
+  {
+   "title": "Tag 7: Flug von Assuan nach Kairo zum Heimflug",
+   "paragraphs": [
+    "Verbringen Sie den Vormittag in Assuan, fliegen Sie dann von Assuan nach Kairo und steigen Sie dort in Ihren Heimflug um. Die beiden Flüge sind meist getrennte Tickets; lassen Sie daher mehrere Stunden dazwischen, oder fügen Sie eine siebte Nacht in Kairo hinzu, wenn Ihr Heimflug früh am nächsten Morgen startet. Wenn Sie die Reise lieber am Meer oder auf einer Kreuzfahrt beenden möchten, ergänzt die [Zehn-Tage-Route](egypt/egypt-10-days) Alexandria oder das Rote Meer und eine Nilkreuzfahrt."
+   ]
+  },
+  {
+   "title": "Koshari in Kairo, gefüllte Taube in Luxor, Hibiskus in Assuan",
+   "paragraphs": [
+    "Essen Sie, was man an jeder Station isst. Beginnen Sie den Tag mit Ful wi Ta'ameya, dem Frühstück aus Saubohnen, und essen Sie Koshari zu Mittag, solange Sie in der Nähe von Kairo sind. In Luxor essen Sie Hamam Mahshi, mit Freekeh gefüllte Taube, im Al-Sahaby Lane, dem Dachrestaurant des Nefertiti Hotel in der Al-Sahaby Street, wo sie EGP 350 kostet, und kaufen im Souk eine Tüte geröstete Erdnüsse, Foul Sodani. In Assuan trinken Sie in einem nubischen Haus ein Glas Hibiskustee."
+   ]
+  },
+  {
+   "title": "Was sieben Tage in Ägypten insgesamt kosten",
+   "paragraphs": [
+    "**Etwa EGP 42.600 pro Person, EGP 85.300 für zwei**, für sieben Tage und sechs Nächte in den oben genannten Hotels: alle sechs Hotelnächte, die beiden Inlandsflüge, der Zug von Luxor nach Assuan, die Fahrt vom Flughafen Kairo, drei Mahlzeiten am Tag, alle Eintritte im Tagesplan und ein Puffer von 10 %.",
+    "| Posten | Für zwei | Pro Person |\n| --- | ---: | ---: |\n| Zimmer, sechs Nächte | EGP 17.200 | EGP 8.600 |\n| Flüge Kairo–Luxor und Assuan–Kairo | EGP 33.300 | EGP 16.600 |\n| Zug Luxor–Assuan, erste Klasse | EGP 4.400 | EGP 2.200 |\n| Fahrt vom Flughafen Kairo | EGP 300 | EGP 150 |\n| Sehenswürdigkeiten | EGP 11.100 | EGP 5.600 |\n| Essen und Getränke | EGP 11.200 | EGP 5.600 |\n| Puffer 10 % | EGP 7.800 | EGP 3.900 |\n| **Summe** | **EGP 85.300** | **EGP 42.600** |",
+    "Das Modell sind zwei Erwachsene, die sich in der kühleren Jahreszeit sechs Nächte lang ein Doppelzimmer teilen, mit Preisen, die am 28. November 2026 abgelesen wurden. Die Zimmer kosten etwa USD 36 pro Nacht im Giza Pyramids View Inn, USD 66 im Aracan Eatabe und USD 55 im Philae Hotel, Preise mit Gebühren für zwei Gäste laut der KAYAK-Seite des jeweiligen Hotels: USD 314 für die sechs Nächte. Die Flüge sind die Tarife von EgyptAir unter den aktuellen Angeboten für einfache Strecken auf den KAYAK-Streckenseiten, USD 148 pro Person von Kairo nach Luxor und USD 155 von Assuan nach Kairo; auf denselben Seiten begannen die Angebote Kairo–Luxor bei etwa USD 86, und einfache Flüge von Assuan nach Kairo kosteten typischerweise USD 83–154. Dollar sind zum Verkaufskurs der Zentralbank von Ägypten vom 26. November 2026 umgerechnet, USD 1 = EGP 54,91.",
+    "Die Sehenswürdigkeiten sind die Preise des Ministeriums für Tourismus und Altertümer für ausländische Erwachsene sowie der Preis des Grand Egyptian Museum ab dem 1. November 2026, festgelegt von seinem Vorstand und berichtet von Egyptian Streets: das Plateau von Gizeh EGP 700, das Museum EGP 1.830, Karnak EGP 600, der Luxor-Tempel EGP 500, das Tal der Könige EGP 750, der Tempel der Hatschepsut EGP 440, Philae EGP 550 und Elephantine EGP 200, zusammen EGP 5.570 pro Person. Der Zug kostet in der ersten Klasse USD 40 pro Person, der Tarif, den Seat61 nennt. Das Essen ist unsere Schätzung von etwa EGP 800 pro Person und Tag für Frühstück von der Straße, ein Koshari zu Mittag und ein Abendessen im Restaurant; ein Wagen in der Innenstadt von Kairo verkauft Ful wi Ta'ameya für EGP 10.",
+    "Die Fahrt vom Flughafen Kairo ist mit dem durchschnittlichen Uber-Preis von EGP 293 pro Wagen angesetzt. Taxis in Luxor und Assuan, die Fähre in Luxor, das Boot nach Philae und die Feluke werden Fahrt für Fahrt zu vor Ort vereinbarten Preisen bezahlt und kommen daher hinzu; bucht man stattdessen im Voraus über Luxor and Aswan Travel, kosten die Westufer-Tour, der Tag in Philae und die Feluke zusammen USD 297 pro Erwachsenem, wenn zwei Personen zusammen buchen, mit ihren Eintrittsgeldern. Ein Hin- und Rückflug in der Economy von London nach Kairo war bei aktuellen Angeboten auf der KAYAK-Streckenseite für etwa USD 400–700 gelistet. Bei etwa USD 550 pro Person kommt die Reise auf etwa EGP 72.800 pro Person, EGP 145.600 für zwei."
+   ]
+  },
+  {
+   "title": "Die sieben Tage im Überblick",
+   "paragraphs": [
+    "Eine Zeile pro Tag, mit dem Übernachtungsort jeder Nacht. Zeiten, Preise und Buchungen stehen oben in den Abschnitten zu den einzelnen Tagen."
+   ],
+   "bullets": [
+    "**Tag 1 – Ankunft in Kairo,** Transfer nach Gizeh. Nacht: Gizeh.",
+    "**Tag 2 – Gizeh:** vormittags das Pyramidenplateau, nachmittags das Grand Egyptian Museum. Nacht: Gizeh.",
+    "**Tag 3 – Flug nach Luxor:** nachmittags Karnak, abends der Luxor-Tempel. Nacht: Luxor.",
+    "**Tag 4 – Westufer von Luxor:** das Tal der Könige und der Tempel der Hatschepsut. Nacht: Luxor.",
+    "**Tag 5 – Zug nach Assuan:** eine Feluke bei Sonnenuntergang. Nacht: Assuan.",
+    "**Tag 6 – Assuan:** Philae, Elephantine und Gharb Soheil oder Abu Simbel. Nacht: Assuan.",
+    "**Tag 7 – Flug nach Kairo** und Umstieg in Ihren Heimflug."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Bedeuten sieben Tage sechs Nächte?",
+   "a": "Ja, sechs: zwei in Gizeh, zwei in Luxor und zwei in Assuan. Sie kommen an Tag 1 an, fliegen an Tag 3 nach Luxor, fahren an Tag 5 mit dem Zug nach Assuan und fliegen an Tag 7 für Ihren Heimflug zurück nach Kairo."
+  },
+  {
+   "q": "Kann ich statt zu fliegen mit dem Schlafwagenzug von Gizeh nach Luxor fahren?",
+   "a": "Ja, am Abend von Tag 2. Die Schlafwagenzüge verlassen Gizeh zwischen 19:50 und 23:10 und erreichen Luxor 8 Std. 20 bis 10 Std. 10 später; die Online-Buchung zeigt nur die Züge, in denen für Ihr Datum und Ihre Abteilart noch Betten frei sind, daher erscheint nicht jeder Zug an jedem Tag. Nacht 2 verbringen Sie dann im Zug statt in Gizeh und gewinnen einen Vormittag in Luxor. Buchen Sie das Grand Egyptian Museum an diesem Tag für den frühen Nachmittag."
+  },
+  {
+   "q": "Kann ich Abu Simbel hinzufügen?",
+   "a": "Ja, anstelle von Tag 6 in Assuan, wobei Philae auf den Nachmittag von Tag 5 rückt. Das Ticket kostet für ausländische Erwachsene EGP 750; der [Ratgeber zu Abu Simbel](egypt/abu-simbel) behandelt die Straße und die Flüge."
+  },
+  {
+   "q": "Sollte ich statt des Zuges eine Nilkreuzfahrt machen?",
+   "a": "Nicht in sieben Tagen: Eine Kreuzfahrt zwischen Luxor und Assuan dauert drei Nächte oder länger. Die [Zehn-Tage-Route](egypt/egypt-10-days) baut eine ein."
+  },
+  {
+   "q": "Welche Tickets sollte ich vor der Reise buchen?",
+   "a": "Das Zeitfensterticket des Grand Egyptian Museum, das nicht erstattet und nur auf tickets.gem.eg verkauft wird, und die beiden Inlandsflüge. Die Tempeltickets des Ministeriums werden an den Kassen der einzelnen Stätten verkauft, außerdem online auf egymonuments.com und in der App Experience Egypt."
+  },
+  {
+   "q": "Deckt das Budget für zwei Personen alles ab?",
+   "a": "Etwa EGP 85.300 für zwei decken sechs Hotelnächte, die beiden Inlandsflüge, den Zug von Luxor nach Assuan, die Fahrt vom Flughafen Kairo, drei Mahlzeiten am Tag, alle Eintritte im Plan und einen Puffer von 10 % ab. Taxis in Luxor und Assuan, Boote und Ihr internationaler Flug kommen hinzu; im Voraus über Luxor and Aswan Travel gebucht, kosten die Westufer-Tour, der Tag in Philae und eine Feluke zusätzlich USD 297 pro Erwachsenem."
+  }
+ ],
+ "food": [
+  {
+   "name": "Koshari",
+   "description": "Reis, Nudeln, Linsen und Kichererbsen unter einer knoblauchkräftigen Tomatensauce und knusprigen Röstzwiebeln, dazu nach Geschmack Essig, Knoblauch und scharfe Sauce; die UNESCO hat die Bräuche rund um das Gericht 2025 als immaterielles Kulturerbe eingetragen.",
+   "whereToLook": "Abou Tarek in der Champollion Street in der Innenstadt von Kairo, wo der ursprüngliche Wagen des Gründers noch vor der Tür steht.",
+   "mealPlan": "Mittagessen an Tag 1 oder Tag 2."
+  },
+  {
+   "name": "Ful wi Ta'ameya",
+   "description": "Zerdrückte, gewürzte Saubohnen mit Ta'ameya, Ägyptens Falafel, die aus Saubohnen statt aus Kichererbsen gemacht wird; das alltägliche Frühstück, gegessen mit Brot.",
+   "whereToLook": "Frühstückswagen überall in Kairo, etwa Nasser Al Fayoumi in der Innenstadt von Kairo; an einem Wagen in der Innenstadt kostet eine Portion EGP 10.",
+   "mealPlan": "Frühstück an Tag 2."
+  },
+  {
+   "name": "Hamam Mahshi",
+   "description": "Junge Taube, gefüllt mit Freekeh, grünem Hartweizen, und gebraten: das Festtagsgericht der ägyptischen Hausmannskost.",
+   "whereToLook": "Al-Sahaby Lane, das Dachrestaurant des Nefertiti Hotel in der Al-Sahaby Street in Luxor, wo sie EGP 350 kostet.",
+   "mealPlan": "Abendessen an Tag 4, nach dem Westufer."
+  },
+  {
+   "name": "Foul Sodani",
+   "description": "Geröstete Erdnüsse, der klassische Snack Oberägyptens.",
+   "whereToLook": "Der Souk in Luxor, in der Nähe der Corniche am Ostufer.",
+   "mealPlan": "Abend von Tag 3."
+  },
+  {
+   "name": "Hibiskustee (Karkadeh)",
+   "description": "In Nubien seit der Antike heiß oder kalt serviert.",
+   "whereToLook": "Nubische Häuser und Cafés in Gharb Soheil und an der Corniche von Assuan.",
+   "mealPlan": "Nachmittag von Tag 6."
+  }
+ ],
+ "hotelBases": [
+  {
+   "name": "Giza Pyramids View Inn",
+   "note": "Nächte 1–2 in Gizeh; das Budget rechnet mit etwa USD 36 pro Nacht für zwei."
+  },
+  {
+   "name": "Aracan Eatabe Luxor Hotel",
+   "note": "Nächte 3–4, am Ostufer in der Nähe des Luxor-Tempels; das Budget rechnet mit etwa USD 66 pro Nacht für zwei."
+  },
+  {
+   "name": "Philae Hotel Aswan",
+   "note": "Nächte 5–6, an der Corniche in Assuan; das Budget rechnet mit etwa USD 55 pro Nacht für zwei."
+  }
+ ],
+ "offers": [
+  {
+   "title": "Tour zu den Pyramiden und zum Grand Egyptian Museum",
+   "location": "Kairo und Gizeh",
+   "fit": "Tag 2: die Pyramiden und das Grand Egyptian Museum an einem geführten Tag ab Kairo."
+  },
+  {
+   "title": "Private Tour am Westufer von Luxor: Tal der Könige und Tempel der Hatschepsut",
+   "location": "Luxor",
+   "fit": "Tag 4: eine private Westufer-Tour ab Luxor mit dem Tal der Könige und dem Tempel der Hatschepsut."
+  },
+  {
+   "title": "Private Tour zum Philae-Tempel und zu einem nubischen Dorf",
+   "location": "Assuan",
+   "fit": "Tag 6: Philae und ein nubisches Dorf in einer privaten Tour ab Assuan."
+  },
+  {
+   "title": "Morgenausflug zu den Tempeln von Abu Simbel ab Assuan im Minivan",
+   "location": "Assuan",
+   "fit": "Tag 6, wenn Sie stattdessen Abu Simbel einplanen: ein Tagesausflug über die Straße ab Assuan, mit der langen Fahrt in beide Richtungen."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Ministerium für Tourismus und Altertümer: Plateau von Gizeh",
+   "supports": "Öffnungszeiten täglich von 08:00 bis 16:00; Geländeticket für Ausländer EGP 700 für Erwachsene / EGP 350 für Studierende, ohne das Innere der Cheops-Pyramide, die Pyramiden des Chephren und des Mykerinos oder das Grab der Meresanch III.; Cheops um 2589–2566 v. Chr.; die Höhe der Großen Pyramide 3.800 Jahre lang nicht übertroffen; Aufweg und Taltempel"
+  },
+  {
+   "label": "Grand Egyptian Museum: offizielle Ticket-Website",
+   "supports": "Die einzige offizielle Website für den Kauf von Tickets für das Grand Egyptian Museum (die Museumsseite gem.eg verlinkt darauf, visit-gem.com leitet dorthin weiter); Tickets nicht erstattungsfähig, nur für das gebuchte Datum und die gebuchte Uhrzeit gültig, einmaliger Eintritt; Galerien sonntags, montags, dienstags, donnerstags und freitags von 09:00 bis 18:00, Gesamtanlage von 08:30 bis 19:00, mittwochs und samstags bis 22:00; letzter Einlass eine Stunde vor Schließung der Galerien."
+  },
+  {
+   "label": "Egyptian Streets: Ticketpreise des Grand Egyptian Museum ab 1. November 2026",
+   "supports": "Ab 1. November 2026 Tickets für ausländische Erwachsene EGP 1.830, für Studierende und Kinder EGP 920; Eintritt mit im Voraus gebuchtem Zeitfenster seit 16. November 2025; das Museum etwa zwei Kilometer von den Pyramiden entfernt"
+  },
+  {
+   "label": "Ministerium für Tourismus und Altertümer: Karnak",
+   "supports": "Öffnungszeiten von 06:00 bis 17:00; Ticket für ausländische Erwachsene EGP 600 für den Karnak-Tempel und das Freilichtmuseum, Mut-Tempel EGP 200; Großer Säulensaal mit 134 Säulen, die zwölf mittleren 21 m hoch; Obelisk der Hatschepsut fast 30 m"
+  },
+  {
+   "label": "Ministerium für Tourismus und Altertümer: Luxor-Tempel",
+   "supports": "Öffnungszeiten von 07:00 bis 20:00; Ticket für ausländische Erwachsene EGP 500; Große Kolonnade Amenophis’ III. aus zwei Reihen mit je sieben Säulen, Pylon und Obelisken Ramses’ II., der zweite Obelisk seit 1836 auf der Place de la Concorde in Paris"
+  },
+  {
+   "label": "Ministerium für Tourismus und Altertümer: Tal der Könige",
+   "supports": "Öffnungszeiten von 06:00 bis 17:00; Ticket für ausländische Erwachsene EGP 750; Königsgräber des Neuen Reiches, mehr als sechzig Gräber, der pyramidenförmige Gipfel über dem Tal"
+  },
+  {
+   "label": "Ministerium für Tourismus und Altertümer: Tempel der Hatschepsut",
+   "supports": "Öffnungszeiten von 06:00 bis 17:00; Ticket für ausländische Erwachsene EGP 440; drei Terrassen und die Punt-Reliefs auf der mittleren Ebene"
+  },
+  {
+   "label": "Ministerium für Tourismus und Altertümer: Philae",
+   "supports": "Öffnungszeiten von 07:00 bis 16:00; Ticket für ausländische Erwachsene EGP 550; Isis-Tempel, begonnen unter Ptolemaios II.; letzte datierte Hieroglypheninschrift aus dem Jahr 394 n. Chr.; Denkmäler in den 1960er-Jahren auf die Insel Agilkia versetzt"
+  },
+  {
+   "label": "Ministerium für Tourismus und Altertümer: Abu Simbel",
+   "supports": "Großer Tempel Ramses’ II. mit vier sitzenden Kolossen und Kleiner Tempel der Nefertari nahe der Südgrenze Ägyptens; Öffnungszeiten von 06:00 bis 17:00; Ticket für ausländische Erwachsene EGP 750, am 22. Februar und 22. Oktober, wenn die Sonne das Heiligtum beleuchtet, EGP 1.200; Tempel 1968 versetzt"
+  },
+  {
+   "label": "Experience Egypt (Ministerium für Tourismus und Altertümer): nützliche Informationen",
+   "supports": "Bargeld für Taxis und kleine Geschäfte; Fahrdienst-Apps im Großraum Kairo und Taxis mit Taxameter; Inlandsflüge von etwa 60 Minuten mit Egypt Air, Nile Air und Air Cairo; klimatisierte Züge der ersten Klasse nach Luxor und Assuan, bis zu sieben Tage im Voraus auf der Website der Bahn buchbar; Schlafwagen; Feluken; zurückhaltende Kleidung an Gotteshäusern; Winter von November bis März und Sommer von Mai bis September, Sommer heiß und trocken"
+  },
+  {
+   "label": "Experience Egypt: Luxor",
+   "supports": "Ost- und Westufer, die Fähre hinüber, Fahrten mit der Kalesche, Sonnenuntergänge von Dachterrassen über dem Luxor-Tempel, Foul Sodani im Souk"
+  },
+  {
+   "label": "Experience Egypt: Assuan und Abu Simbel",
+   "supports": "Insel Elephantine, das Boot nach Philae, das nubische Dorf Gharb Soheil, bunte nubische Dörfer, Feluken und Hibiskustee, der in Nubien seit der Antike serviert wird"
+  },
+  {
+   "label": "Abela Egypt Schlafwagenzüge: Fahrplan",
+   "supports": "Fahrplan der Abela-Schlafwagenzüge (der JSON-Feed, den abelatrains.com lädt): Abfahrten in Luxor Richtung Süden von 05:15 bis 09:00 und Luxor–Assuan in 2 Std. 40 bis 3 Std. 20; die Züge 1086, 86, 82 und 1088 verlassen Gizeh von 20:00 bis 22:50 und erreichen Luxor von 05:35 bis 09:00"
+  },
+  {
+   "label": "Britisches FCDO: Reisehinweise für Ägypten",
+   "supports": "Abraten von allen Reisen in den Nordsinai und in das Gebiet im Umkreis von 20 km um die libysche Grenze sowie von allen nicht notwendigen Reisen in den nördlichen Teil des Südsinai jenseits der Straße St. Katharina–Nuweiba, in das Gouvernement Ismailia östlich des Suezkanals, in das Halaib-Dreieck und nach Bir Tawil sowie in das Gebiet westlich des Niltals und des Nildeltas, mit Ausnahmen unter anderem für Luxor, Qina, Assuan, Abu Simbel und das Tal der Könige"
+  },
+  {
+   "label": "Britisches FCDO: Einreisebestimmungen für Ägypten",
+   "supports": "Reisepass nach der Ankunft noch mindestens 6 Monate gültig, mit einer leeren Seite; Inhaber britischer Reisepässe brauchen in der Regel ein Visum; E-Visum im Voraus; Visum bei Ankunft an zugelassenen Flughäfen für USD 30 in bar, gültig bis zu 30 Tage; am Flughafen Kairo ein digitales Visum bei Ankunft mit Kartenzahlung für USD 36 einschließlich einer Gebühr von USD 6."
+  },
+  {
+   "label": "Zentralbank von Ägypten: Wechselkurse",
+   "supports": "Kurse vom 26. November 2026: US-Dollar 54,7709 Ankauf / 54,9097 Verkauf"
+  },
+  {
+   "label": "Kayak: Giza Pyramids View Inn",
+   "supports": "Seite einer Buchungsplattform für das Hotel (2 Gäste, 1 Zimmer): Preise pro Nacht mit Gebühren, im Budget als ungefährer Zimmerpreis („etwa“) verwendet"
+  },
+  {
+   "label": "Kayak: Aracan Eatabe Luxor Hotel",
+   "supports": "Seite einer Buchungsplattform für das Hotel (2 Gäste, 1 Zimmer): Preise pro Nacht mit Gebühren, im Budget als ungefährer Zimmerpreis („etwa“) verwendet"
+  },
+  {
+   "label": "Kayak: Philae Hotel Aswan",
+   "supports": "Seite einer Buchungsplattform für das Hotel (2 Gäste, 1 Zimmer): Preise pro Nacht mit Gebühren, im Budget als ungefährer Zimmerpreis („etwa“) verwendet"
+  },
+  {
+   "label": "UNESCO: Koshary, ein Gericht des Alltags",
+   "supports": "Eingetragen 2025; Reis, Nudeln, schwarze Linsen und Röstzwiebeln, dazu nach Vorliebe Essig, Knoblauch und scharfe Sauce; Dessertläden in der Nähe der Koshary-Lokale, die Milchreis servieren"
+  },
+  {
+   "label": "Egyptian Streets: Koshari bei Abou Tarek",
+   "supports": "Das Lokal von Abou Tarek in der Champollion Street in der Innenstadt von Kairo, mit seinem ursprünglichen Wagen vor der Tür"
+  },
+  {
+   "label": "NPR: Ta'ameya, Ägyptens Frühstück aus Saubohnen",
+   "supports": "Ful wi Ta'ameya als alltägliches Frühstück; Ta'ameya aus Saubohnen; der Wagen Nasser Al Fayoumi in der Innenstadt von Kairo verkauft eine Portion für EGP 10"
+  },
+  {
+   "label": "Abela Egypt: Online-Buchungssuche Luxor nach Assuan, ausländischer Fahrgast",
+   "supports": "Für den 10. Dezember 2026 bot die Buchung ausländischen Fahrgästen die Züge 1086 (Luxor 05:35, Assuan 08:35), 86 (06:10, 09:25) und 82 (07:50, 11:10) an"
+  },
+  {
+   "label": "Abela Egypt: Online-Buchungssuche Gizeh nach Luxor, ausländischer Fahrgast",
+   "supports": "Ausländischen Fahrgästen ab Gizeh angebotene Züge: 1086, 86, 82 und 1088, Abfahrt von 20:00 bis 22:50; Preise erst nach der Anmeldung (die Preis-API gibt 401 zurück)"
+  },
+  {
+   "label": "KAYAK: Flüge von Kairo nach Luxor",
+   "supports": "Streckenseite einer Buchungsplattform: aktuelle Angebote für einfache Strecken USD 86–148, EGYPTAIR USD 148 (abgelesen am 28. November 2026)"
+  },
+  {
+   "label": "KAYAK: Flüge von Assuan nach Kairo",
+   "supports": "Streckenseite einer Buchungsplattform: typische einfache Strecke USD 83–154; aktuelle Angebote für einfache Strecken, EGYPTAIR USD 155 (abgelesen am 28. November 2026)"
+  },
+  {
+   "label": "KAYAK: Flüge von London nach Kairo",
+   "supports": "Streckenseite einer Buchungsplattform: aktuelle Angebote für Hin- und Rückflug London–Kairo USD 387–712 (abgelesen am 28. November 2026)"
+  },
+  {
+   "label": "WMO World Weather (Ägyptische Meteorologische Behörde): Klima von Luxor",
+   "supports": "Durchschnittliche Tageshöchsttemperatur etwa 41 °C im Juni, Juli und August (1981–2010)"
+  },
+  {
+   "label": "WMO World Weather (Ägyptische Meteorologische Behörde): Klima von Assuan",
+   "supports": "Durchschnittliche Tageshöchsttemperatur etwa 41 °C im Juni, Juli und August (1981–2010)"
+  },
+  {
+   "label": "OpenStreetMap (Nominatim): Eatabe Luxor Hotel",
+   "supports": "Eatabe Luxor Hotel bei 25,7044; 32,6425 am Ostufer, etwa 600 m vom Luxor-Tempel (25,6995; 32,6391) entfernt"
+  },
+  {
+   "label": "OpenStreetMap (Nominatim): Philae Hotel Aswan",
+   "supports": "Philae Hotel in der 79 Corniche El Nile Street, Assuan"
+  },
+  {
+   "label": "EgyMonuments (Ministerium für Tourismus und Altertümer): häufige Fragen",
+   "supports": "Offizielle Ticketplattform; Tickets auch in der App Experience Egypt oder vor Ort an den Kassen"
+  },
+  {
+   "label": "Seat61 (unabhängiger Bahnratgeber): Bahnreisen in Ägypten",
+   "supports": "Tarife für Ausländer 2026, Luxor nach Assuan: VIP Express oder Express 1. Klasse USD 40, 2. Klasse USD 35; Website und App der ENR verkaufen nur Tickets zu ägyptischen Preisen; Ausländer kaufen am Bahnhof."
+  },
+  {
+   "label": "Ministerium für Tourismus und Altertümer: Elephantine",
+   "supports": "Tor für Händler, die aus Nubien kamen; Reste antiker Häuser, Tempel des Chnum (Gott der jährlichen Flut); Nilometer; Museum mit Funden der deutschen Grabung; geöffnet von 08:00 bis 16:00; ausländische Erwachsene EGP 200, Studierende EGP 100."
+  },
+  {
+   "label": "Ministerium für Tourismus und Altertümer: Grab des Tutanchamun",
+   "supports": "KV62 im Tal der Könige; Ausländer Erwachsene EGP 700, Studierende EGP 350; geöffnet von 06:00 bis 17:00."
+  },
+  {
+   "label": "E-Visa-Portal Ägyptens (Innenministerium): häufige Fragen",
+   "supports": "Touristisches E-Visum für die einmalige Einreise USD 30, online mit Karte bezahlt."
+  },
+  {
+   "label": "UN Tourism Best Tourism Villages: Gharb Suhayl",
+   "supports": "Nubisches Dorf am Ufer des Nils bei Assuan, mit bunt bemalten Häusern."
+  },
+  {
+   "label": "Uber: Fahrten vom Flughafen Kairo (CAI)",
+   "supports": "UberX-Fahrten ab CAI dauern im Durchschnitt 35 Minuten und kosten EGP 293 (letzte sechs Monate); Festpreise werden vor der Fahrt angezeigt."
+  },
+  {
+   "label": "Luxor and Aswan Travel: private Tour zum Westufer",
+   "supports": "Private Tour zum Tal der Könige, zum Tempel der Hatschepsut und zu den Memnonkolossen mit Abholung in Ihrem Hotel in Luxor, Guide und Eintrittsgeldern; USD 112 pro Erwachsenem bei 2 Erwachsenen."
+  },
+  {
+   "label": "Luxor and Aswan Travel: Tagestour zu Philae, zum Hochdamm und zum Unvollendeten Obelisken",
+   "supports": "Sechsstündige private Tour mit englischsprachigem Guide, Abholung im Hotel und Eintrittsgeldern; USD 125 pro Erwachsenem bei 2 Erwachsenen."
+  },
+  {
+   "label": "Luxor and Aswan Travel: Felukenfahrt auf dem Nil in Assuan",
+   "supports": "Zweistündige Felukenfahrt mit Abholung in Ihrem Hotel in Assuan; USD 60 pro Erwachsenem bei 2 Erwachsenen."
+  },
+  {
+   "label": "Luxor and Aswan Travel: Bootsausflug zu den nubischen Dörfern",
+   "supports": "Vierstündige Bootsfahrt von Assuan zu einem nubischen Dorf mit Tee in einem nubischen Haus und Hoteltransfers; USD 85 pro Erwachsenem bei 2 Erwachsenen."
+  },
+  {
+   "label": "Nefertiti Hotel, Luxor: Speisekarte des Al-Sahaby Lane",
+   "supports": "Gefüllte Taube mit Freekeh EGP 350; El Sahabi Street, Luxor."
+  }
+ ],
+ "airport": {
+  "name": "Flughafen Kairo",
+  "onward": "Ankunft in CAI an Tag 1, dann mit einem App-Wagen oder Hoteltransfer nach Gizeh. Sechs Nächte; an Tag 7 fliegen Sie von Assuan zurück nach Kairo zum Heimflug."
+ },
+ "photos": {
+  "egypt-7-days-1": {
+   "alt": "Pyramide von Gizeh hinter den Steingräbern des östlichen Mastabafelds unter blauem Himmel",
+   "caption": "Das östliche Mastabafeld in Gizeh, dahinter die Pyramiden"
+  },
+  "egypt-7-days-2": {
+   "alt": "Mächtige skulptierte Säulen des Großen Säulensaals in Karnak",
+   "caption": "Der Große Säulensaal in Karnak, Luxor"
+  },
+  "egypt-7-days-3": {
+   "alt": "Terrassentempel der Hatschepsut unter den Felsen von Deir el-Bahari",
+   "caption": "Der Tempel der Hatschepsut in Deir el-Bahari am Westufer von Luxor"
+  },
+  "egypt-7-days-4": {
+   "alt": "Erster Pylon des Isis-Tempels in Philae mit gemeißelten Reliefs",
+   "caption": "Der erste Pylon des Isis-Tempels in Philae bei Assuan"
+  }
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-28",
+  "translator": "Claude"
+ }
+}

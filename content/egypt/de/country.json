@@ -1,0 +1,43 @@
+{
+ "title": "Ägypten Reiseführer: Kairo, Pyramiden, Luxor, Assuan, Rotes Meer | MenaVela",
+ "description": "Ägypten-Ratgeber zu Kairo, Gizeh, Luxor, Assuan, Abu Simbel, Alexandria und dem Roten Meer, mit E-Visum und Visum bei Ankunft, Zügen, Flügen und Nilkreuzfahrten, Kosten, Reisezeiten, Essen und Reiserouten für sieben und zehn Tage.",
+ "heading": "Ägypten",
+ "intro": "Ägypten erstreckt sich entlang eines einzigen Flusses: Kairo und die Pyramiden von Gizeh nahe dem Nildelta, Alexandria am Mittelmeer, dann ein langes Tal nach Süden zu den Tempeln und Gräbern von Luxor, den Granitinseln von Assuan und den Felsentempeln von Abu Simbel, mit den Urlaubsorten am Roten Meer einige Stunden weiter östlich. Diese Ratgeber behandeln E-Visum und Visum bei Ankunft, wie Schlafwagenzüge, Flüge und Nilkreuzfahrten die Sehenswürdigkeiten verbinden, was eine Reise alles in allem kostet, die besten Monate, Ramadan und die Feiertage, was man isst, Sicherheit und Reiserouten für sieben und zehn Tage.",
+ "regions": [
+  {
+   "slug": "cairo-and-the-north",
+   "name": "Kairo, Gizeh und Alexandria",
+   "intro": "Die Hauptstadt und ihre alten Viertel, die Pyramiden und das Grand Egyptian Museum in Gizeh und die Mittelmeerstadt Alexandria."
+  },
+  {
+   "slug": "nile-valley",
+   "name": "Luxor, Assuan und der Nil",
+   "intro": "Die Tempel und Königsgräber von Luxor, der Fluss und die Inseln von Assuan, die Kreuzfahrt dazwischen und Abu Simbel nahe der sudanesischen Grenze."
+  },
+  {
+   "slug": "red-sea",
+   "name": "Das Rote Meer",
+   "intro": "Urlaubsorte am Strand, Riffe und Tauchen rund um Hurghada an der Festlandküste."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Reiseziele",
+   "title": "Wohin in Ägypten",
+   "description": "Wählen Sie Ihre Orte, die Nächte, die jeder braucht, und die Züge, Flüge und Boote, die sie verbinden."
+  },
+  {
+   "slug": "planning",
+   "name": "Reise planen",
+   "title": "Die wichtigen Entscheidungen zuerst",
+   "description": "Visa, Reisezeiten, Verkehrsmittel, Kosten, Ramadan und Feiertage, Essen und Sicherheit."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reiserouten",
+   "title": "Routen mit Zeit zum Bleiben",
+   "description": "Pläne für sieben und zehn Tage mit ihren Nächten und Reisetagen."
+  }
+ ]
+}
