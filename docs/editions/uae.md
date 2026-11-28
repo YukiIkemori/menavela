@@ -335,3 +335,33 @@ English fixes from the region-data checks (plan `.work/region/guide-fixes-plan.m
 - **Translations (2026-11-29).** The changed strings were carried into the 14 overlays of these guides (de fr it es sv nl da no fi pl pt cs hu ro) by one agent per language and checked against the English by a different agent per language, which then marked them `reviewed`; `translation_check.py uae` shows 0 ERROR and every overlay of the country is `reviewed`. Strings the checkers fixed: nl `festivals-and-events-uae` word order; cs `festivals-and-events-uae` "finálovými koly"; fi "klo" before clock times (`best-time-uae`).
 - Tool problem found in this round: `translation_batch.py apply` rebuilt each overlay without its top-level `experience` block (Yuki's travel note), so the translated note was lost in six overlays per language; they were restored from HEAD. Fixed in `tools/content_paths.py` (`scalar_entries` and `translated_skeleton` now carry `experience.text` and `experience.alt`; test `tools/test_experience_translation.py`); `claims.py` skips the note. `apply` still leaves out `review` on purpose, so run `--stamp` and, after the independent check, `--mark reviewed`.
 - **Photo duplicate (2026-11-28).** `uae-and-oman-10-days-4` used the same Commons file as the February month guide's photo 4 (`content/middle-east`), which keeps it. Replaced in place (same id) by "File:Muttrah-Muscat مطرح، مسقط 30.jpg" (Mostafameraji, CC BY-SA 4.0; no NoFoP template), the Mutrah Corniche with Mutrah Fort; 800 px file opened. English alt and caption in `photos.json`, and the 14 overlays' alt and caption, rewritten for the new photo; `edition_lint.py middle-east` shows no duplicate.
+
+## Cross-country guides: fix round after the translation precheck (2026-11-28)
+
+Branch `x-uae-fix` (from `x-batch2`, with the partial WIP commit of an earlier session cherry-picked). Guides:
+`uae-and-oman-10-days`, `dubai-stopover`, `day-trips-from-dubai`. English changed by the WIP commit and checked
+here; the changed strings were carried into all 14 overlays by stable IDs (no MT service).
+
+- `dubai-stopover` faqs[2].a: "Terminals 1 and 2 and AED 35" now "at Terminal 1 and at Terminal 2, and AED 35 at
+  Terminal 3", so each price reads with its terminal; hu currency check passes (`translation_check.py uae`: 0 ERROR
+  in every language).
+- `dubai-stopover` desert evening: "fly before the early hours" now "You are back too late to catch a flight that
+  leaves the same evening or around midnight"; the meaning read in all 14 languages.
+- `uae-and-oman-10-days`: Germany's Musandam advice is a full clause with its own verb (no language inherits
+  France's "except for an imperative reason"; read in all 14); return fares printed as KAYAK gives them (USD
+  154-275 from Abu Dhabi, USD 184-273 from Dubai) and the cost table's flight for two is USD 272 = 2 x 136 (the
+  USD 3,210 total already used 272), consistent in all 14; "Australasian" is "Australian and New Zealand" in the
+  answer and FAQ (Oman's Foreign Ministry list names both, read again today; no literal "Australasian" is left in
+  any overlay); the no-objection letter is gone (Gulf News states the NOC for borrowed cars only; the sentence now
+  says what it states for rental firms, "typically charge higher fees for cross-border travel due to additional
+  insurance coverage", read again today with `readpage.py`).
+- `day-trips-from-dubai`: "Platinum Heritage's evening safari, one of them" is now "Platinum Heritage is one of the
+  approved operators" (DDCR's approved-tours list names it). fi still had "Yksi niistä" and was rewritten.
+- Mosque access pass: no/fi/cs already use besøkspass / kulkulupa / propustka in every mosque string of the three
+  guides; one bare "pass" (no, `day-trips-from-dubai` sources[33].supports, the hotel's day passes) is now "dagspass".
+  The same string in `no/fujairah-and-east-coast` was not touched (outside this round).
+- Strings changed per language (WIP commit plus this round): de 8, fr 7, it 7, es 7, sv 8, nl 9, da 9, no 10, fi 9,
+  pl 7, pt 9, cs 9, hu 8, ro 9. `translation_numbers.py`: 0 changes.
+- English: `review.notes` lines added to the three guides; claims ledger re-extracted, 10 changed sentences given
+  verdicts (8 ok with quotes, 2 general: the return-time inference and the cost-table arithmetic);
+  `claims.py check uae` 0 problems. Overlays stay `translated` for the independent translation review.
