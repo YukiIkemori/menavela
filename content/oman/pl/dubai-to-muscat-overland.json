@@ -1,0 +1,458 @@
+{
+ "lang": "pl",
+ "source": "dubai-to-muscat-overland",
+ "sourceModifiedAt": "2026-11-28",
+ "name": "Z Dubaju do Muscatu drogą lądową",
+ "province": "Muscat i Al Buraimi",
+ "title": "Z Dubaju do Muscatu lądem w 3 dni: autobusy, granica i Al Ain",
+ "description": "Lądem z Dubaju, Abu Zabi lub Al Ain do Muscatu: autobusy Mwasalat, które przejście graniczne wybrać, na co pozwalają wypożyczalnie, zasady wjazdu, opłaty i lot.",
+ "searchIntent": "Jak dostać się z Dubaju do Muscatu drogą lądową: autobus Dubaj–Muscat, linia 202 Mwasalat z Al Ain i Abu Zabi, linia 203 z Szardży, granica Hatta–Al Wajajah, opłata wyjazdowa ze ZEA AED 35, wiza do Omanu na granicy lądowej, zasady przekraczania granicy wypożyczonym autem i ubezpieczenie Orange Card, lot jako alternatywa, Musandam",
+ "intro": "Dubaj i Muscat dzieli około 450 km, a między nimi leżą góry Hajar i jedna granica lądowa. Nie ma pociągu ani publicznego autobusu z samego Dubaju: omański narodowy przewoźnik autobusowy Mwasalat przekracza granicę z Al Ain i z Szardży, prywatny autokar odjeżdża z Deiry, a kierowcy korzystają z przejścia granicznego za Hattą. Ten przewodnik opisuje każdy sposób przekroczenia granicy, czego oba kraje wymagają na granicy i ile to kosztuje. Następnie planuje przeprawę jako osobną krótką podróż: nocleg w oazowym mieście Al Ain, następnego dnia autobus do Muscatu i pierwszy poranek w stolicy Omanu.",
+ "answer": "Zaplanuj **3 dni i 2 noce**: jedną noc w Al Ain i jedną w Muscacie. Jedź autobusem RTA E201 z Al Ghubaiba w Dubaju do Al Ain (AED 30), przenocuj tam, a następnego dnia pojedź linią 202 Mwasalat z Al Ain Central Bus Station do Muscatu (AED 80,75; sześć i pół godziny według rozkładu Mwasalat z 2023 roku). Jeśli się spieszysz, linia 203 Mwasalat odjeżdża z Al Jubail Bus Station w Szardży do Muscatu o 06:30, 15:30 i 20:30 (AED 95). Wyjazd ze ZEA drogą lądową kosztuje na przejściu granicznym **AED 35** od osoby, a z większością paszportów europejskich, brytyjskich i północnoamerykańskich wjedziesz do Omanu bezpłatnie na 14 dni. Na przykład Europcar nie pozwala, by jego samochody przekraczały granicę, więc zaplanuj osobne auto z wypożyczalni w każdym kraju. W sumie trzy dni kosztują dwie osoby około **OMR 240** (około AED 2 280). Najpierw zarezerwuj miejsce w autobusie Mwasalat, potem dwa pokoje.",
+ "duration": "3 dni / 2 noce: Al Ain 1, Muscat 1",
+ "base": "Noc 1 w Al Ain; noc 2 w Muscacie",
+ "season": "Od listopada do marca jest przyjemnie na spacer po oazie w Al Ain i w Muscacie. Między październikiem a marcem ulewne deszcze mogą zalać wadi, przez które przebiegają omańskie drogi; jeśli prowadzisz sam, sprawdź prognozę pogody przed wyjazdem.",
+ "cta": "Najpierw zarezerwuj miejsce w autobusie Mwasalat, potem nocleg w Al Ain i pierwszą noc w Muscacie, a przed zapłatą sprawdź omańskie zasady wjazdu dla swojego paszportu.",
+ "stayText": "Zarezerwuj noclegi na dwie noce przeprawy ({places}) i poinformuj hotel w Muscacie, że przyjedziesz autobusem wieczorem.",
+ "keywords": [
+  "autobus Dubaj Muscat",
+  "z Dubaju do Muscatu samochodem",
+  "przejście graniczne Dubaj Oman",
+  "autobus Mwasalat Muscat Dubaj",
+  "granica Hatta Al Wajajah",
+  "autobus Abu Zabi Muscat",
+  "wypożyczony samochód z Dubaju do Omanu"
+ ],
+ "sections": [
+  {
+   "title": "Cztery sposoby przekroczenia granicy i plan na trzy dni",
+   "paragraphs": [
+    "Do wyboru masz publiczny autobus z Al Ain lub Szardży, prywatny autokar z Deiry, własny samochód i lot trwający nieco ponad godzinę. Tabela je porównuje; poniższe sekcje podają szczegóły każdego z nich.",
+    "| Sposób | Skąd | Czas | Dla kogo |\n| --- | --- | --- | --- |\n| Linia 202 Mwasalat | Al Ain Central Bus Station (z Dubaju autobusem E201, z Abu Zabi autobusem CX90) | Około 6½ godziny z Al Ain (rozkład z 2023 roku) | Dla podróżnych, którzy chcą po drodze zobaczyć Al Ain |\n| Linia 203 Mwasalat | Al Jubail Bus Station, Szardża | Około 8 godzin; trzy odjazdy dziennie | Najszybszy publiczny autobus z okolic Dubaju |\n| Autokar Al Khanjry Transport | Deira, Dubaj | Około sześciu godzin | Dla podróżnych, którzy chcą wsiąść w samym Dubaju |\n| Własny samochód | Dowolny emirat, przez przejście Al Wajajah za Hattą | Cztery do pięciu godzin jazdy plus granica | Dla mieszkańców ZEA z autem ubezpieczonym na Oman |\n| Lot | Dubaj (DXB) lub Abu Zabi (AUH) | Około 1 godziny 10 minut w powietrzu | Dla każdego, komu brakuje czasu |",
+    "Nasz plan wybiera pierwszy sposób i przeznacza na niego trzy dni. Dzień 1 to autobus z Dubaju do Al Ain, oaza palmowa i zachód słońca na Jebel Hafeet. Dzień 2 to autobus Mwasalat przez Buraimi i wzdłuż wybrzeża Batina do Muscatu. Dzień 3 to Wielki Meczet i Mutrah w Muscacie, gdzie zaczynają się nasze trasy po Omanie. Jeśli jedziesz z Abu Zabi, autobus Capital Express CX90 do Al Ain zastępuje E201; [przewodnik po Al Ain](uae/al-ain) podaje godziny.",
+    "Rządy różnie oceniają oba kraje. W przypadku ZEA Niemcy odradzają podróże, które nie są niezbędne, a Kanada prosi podróżnych o zachowanie dużej ostrożności. Kanada odradza też podróże, które nie są niezbędne, w okolice bazy lotniczej Al Minhad na południe od Dubaju; E66, autostrada z Dubaju do Al Ain, biegnie wzdłuż północno-wschodniej granicy tego obszaru. W przypadku Omanu Kanada odradza podróże do całego kraju, które nie są niezbędne, a Francja i Niemcy odradzają obszary, które nie leżą na tej trasie (Musandam i pogranicze z Jemenem, a Francja także region Salalah i Duqm). Wielka Brytania nie odradza podróży do żadnego z tych krajów. Przed rezerwacją przeczytaj [zdrowie i bezpieczeństwo w Omanie](oman/health-and-safety-oman), [zdrowie i bezpieczeństwo w ZEA](uae/health-and-safety-uae) oraz zalecenia własnego rządu."
+   ],
+   "bullets": [
+    "**Dzień 1:** autobus E201 z Al Ghubaiba do Al Ain; oaza Al Ain i Al Jahili Fort; Jebel Hafeet o zachodzie słońca. Nocleg: Al Ain.",
+    "**Dzień 2:** rano Qasr Al Muwaiji, potem linia 202 Mwasalat z Al Ain Central Bus Station przez granicę do Muscatu. Nocleg: Muscat.",
+    "**Dzień 3:** Wielki Meczet Sułtana Kabusa przed 11:00, potem promenada Corniche i suk w Mutrah oraz obiad z shuwą. Tu podróż się kończy."
+   ]
+  },
+  {
+   "title": "Dzień 1: z Dubaju do Al Ain",
+   "paragraphs": [
+    "Linia RTA **E201** kursuje z dworca autobusowego Al Ghubaiba w starym Dubaju do Al Ain Main Bus Station, który Mwasalat nazywa Al Ain Central Bus Station. Planer podróży RTA podaje AED 30 i około 2 godzin 15 minut; godziny odjazdów są w aplikacji RTA S'hail. Z Abu Zabi Capital Express CX90 odjeżdża z Main Bus Station co godzinę za AED 30. Wybierz poranny autobus, żeby mieć wolne popołudnie.",
+    "Al Ain to miasto-ogród emiratu Abu Zabi, zbudowane wokół oaz u stóp gór Hajar. **Oaza Al Ain** zajmuje 1 200 hektarów w środku miasta: cieniste ścieżki biegną między około 147 000 palm daktylowych, a obok płyną kanały falaj, które od około 3 000 lat doprowadzają wodę z gór. Oaza jest otwarta od 09:00 do 19:00, a wstęp jest bezpłatny. **Al Jahili Fort** zbudował z suszonej na słońcu cegły mułowej w latach 90. XIX wieku szejk Zayed bin Khalifa Al Nahyan jako siedzibę rodu panującego. W środku jest stała wystawa fotografii Wilfreda Thesigera, który pod koniec lat 40. XX wieku dwukrotnie przemierzył Pustą Ćwiartkę. Fort również jest bezpłatny i otwarty od 09:00 do 19:00.",
+    "O zachodzie słońca pojedź taksówką na **Jebel Hafeet**, górę o wysokości 1 249 metrów, która stoi na granicy. Jej asfaltowa, oświetlona droga wspina się przez 11,7 km do punktu widokowego nad miastem i w głąb Omanu, kraju, do którego wjedziesz jutro. Według taksometru w Abu Zabi droga w górę i z powrotem z godziną czekania dodaje do kursu z miasta około AED 73. Przenocuj w Al Ain, noc 1; Danat Al Ain Resort, pięć minut od centrum, to pokój uwzględniony w budżecie."
+   ]
+  },
+  {
+   "title": "Dzień 2: autobus Mwasalat z Al Ain do Muscatu",
+   "paragraphs": [
+    "Mwasalat podaje godzinę odjazdu z Al Ain na swojej stronie rezerwacji. Według rozkładu z grudnia 2023 roku autobus wyjeżdżał z Abu Zabi o 10:45 i docierał do Muscatu o 20:35, więc przejeżdżał przez Al Ain wczesnym popołudniem. Jeśli twój autobus odjeżdża po południu, wymelduj się, zostaw bagaż w hotelu i spędź przedpołudnie w mieście. **Qasr Al Muwaiji**, krótki kurs taksówką od centrum, otwiera się o 09:00, a wstęp jest bezpłatny. Zbudowano go na początku XX wieku jako ufortyfikowany dom i miejsce spotkań rodu panującego, a od 1946 roku był rezydencją szejka Zayeda bin Sultana Al Nahyana, późniejszego prezydenta-założyciela ZEA; szklany pawilon na dziedzińcu opowiada tę historię, a zwiedzanie trwa około godziny.",
+    "**Linia 202** Mwasalat kursuje z Al Ain Central Bus Station przez Buraimi, omańskie miasto leżące naprzeciw Al Ain po drugiej stronie granicy, do Muscatu. Według rozkładu Mwasalat z 2023 roku przejazd między Muscatem a Al Ain trwał sześć i pół godziny, łącznie z granicą i przerwami. Bilet w jedną stronę z Al Ain kosztuje **AED 80,75** i obejmuje jedną nadaną torbę do 23 kg oraz 7 kg bagażu podręcznego. Zarezerwuj go na stronie Mwasalat (mwasalat.om), gdzie podajesz dane paszportowe i widzisz godzinę odjazdu w wybranym dniu. Z Abu Zabi pojedź CX90 do Al Ain i tam wsiądź. Kup w Al Ain wodę i przekąskę na drogę.",
+    "Na granicy autobus zatrzymuje się na posterunku ZEA, gdzie płacisz opłatę wyjazdową (miej pod ręką dirhamy w gotówce i kartę płatniczą), oraz na posterunku omańskim, gdzie dostajesz pieczątkę w paszporcie. Miej w bagażu podręcznym rezerwację hotelu, bilet na dalszą podróż lub powrotny i polisę ubezpieczeniową, bo to dokumenty, o które Oman może poprosić.",
+    "Za Buraimi kończą się ogrody oazy, a droga przecina nagie brązowe grzbiety gór Hajar i schodzi na Batinę, długą nadmorską równinę północnego Omanu. Autobus jedzie równiną na południowy wschód, cały czas z górami po prawej stronie, i przed Muscatem robi przerwę przy Barka Bridge.",
+    "Autobus kończy trasę przy **kładce dla pieszych Al Mabelah** w zachodnich przedmieściach Muscatu, za lotniskiem. Stamtąd jedź taksówką do hotelu: licencjonowane aplikacje OTaxi i Oman Taxi podają stałą cenę przed kursem. Na późną kolację wieczorem stoiska z grillem sprzedają na nadmorskiej promenadzie w Qurum mishkak, szaszłyki z marynowanego mięsa. Nasz [przewodnik po Muscacie](oman/muscat) porównuje Mutrah i Qurum jako bazę. Przenocuj w Muscacie, noc 2."
+   ]
+  },
+  {
+   "title": "Dzień 3: Wielki Meczet i Mutrah, i dokąd droga prowadzi dalej",
+   "paragraphs": [
+    "Zacznij od **Wielkiego Meczetu Sułtana Kabusa**, po tej stronie miasta, gdzie jest lotnisko. Nad główną salą modlitewną wznosi się kopuła o wysokości 50 metrów, a w sali leży drugi co do wielkości ręcznie tkany dywan perski na świecie, jeden kawałek o powierzchni 4 200 metrów kwadratowych, którego wykonanie trwało około 27 miesięcy. Niemuzułmanie są wpuszczani od soboty do czwartku w godzinach od 08:30 do 11:00, a opłata za wstęp wynosi OMR 8. Zakryj ramiona i kolana; kobiety zakrywają też włosy. Jeśli dzień 3 wypada w piątek, kiedy meczet jest zamknięty dla zwiedzających, jedź od razu do Mutrah.",
+    "Potem pojedź taksówką do **Mutrah**, gdzie promenada Corniche wygina się wokół starego portu pod wzgórzami, a kryty suk, dawny punkt handlu z Indiami, Chinami i Europą, grupuje sklepy tego samego rodzaju: kadzidło z Dhofaru, omańskie srebro, sztylety khanjar, tkaniny i przyprawy. Bait Al Luban na Corniche otwiera się w południe: obiad z shuwą to ostatni posiłek podróży.",
+    "Tu zaczyna się właściwa podróż po Omanie. Odbierz samochód z wypożyczalni na międzynarodowym lotnisku w Muscacie, gdzie stanowiska wypożyczalni w hali przylotów są czynne 24 godziny na dobę, i dołącz do trasy [Oman w 7 dni](oman/oman-7-days) od jej dnia 3, przejazdu do Nizwy, a potem jedź dalej przez Wahiba Sands i Sur. Pobyt bezwizowy w Omanie trwa najwyżej 14 dni i nie można go przedłużyć, więc trasa [Oman w 14 dni](oman/oman-14-days) po tej przeprawie wymaga e-wizy, o którą trzeba wystąpić przed podróżą."
+   ]
+  },
+  {
+   "title": "Bezpośredni autobus z Szardży i autokar z Deiry",
+   "paragraphs": [
+    "**Linia 203** to publiczny autobus odjeżdżający najbliżej Dubaju. Mwasalat obsługuje ją razem z Sharjah Roads and Transport Authority (SRTA) z Al Jubail Bus Station w Szardży, emiracie sąsiadującym z Dubajem, do Muscatu wzdłuż wybrzeża: około 450 km przez Fudżajrę, Kalbę, Shinas i Sohar. Odjeżdża z Szardży do Muscatu trzy razy dziennie, o **06:30, 15:30 i 20:30**, i jedzie około ośmiu godzin: autobus z 06:30 dociera do Muscatu około 14:30, ten z 15:30 przyjeżdża późno w nocy, a ten z 20:30 przed świtem, więc jeśli możesz, wybierz poranny. W drugą stronę jeden autobus odjeżdża z Muscatu do Szardży o 15:00, a dwa kolejne z Soharu o 07:00 i 13:30. W Muscacie zatrzymuje się na stacjach Al Mawaleh i Burj Al Sahwa, na międzynarodowym lotnisku w Muscacie i na dworcu autobusowym Azaiba: wysiądź na lotnisku, jeśli odbierasz auto z wypożyczalni, albo w Azaibie, na ostatnim przystanku, jeśli jedziesz taksówką do hotelu w Qurum lub Mutrah.",
+    "Bilet w jedną stronę kosztuje **AED 95**, obejmuje te same 23 kg i 7 kg bagażu i rezerwuje się go na tej samej stronie. Z Dubaju autobus RTA E306 kursuje z Al Ghubaiba do Al Jubail Bus Station, a E308 jedzie ze Stadium za AED 12 w 23 do 29 minut. Na odjazd o 06:30 weź taksówkę; taksówka z Dubaju, która wjeżdża do Szardży, dolicza AED 20. Nasz [przewodnik po transporcie w ZEA](uae/transport-uae) opisuje pozostałe autobusy do Szardży.",
+    "Obie linie kursują też w drugą stronę: autobus do Al Ain odjeżdża z Muscatu wcześnie rano, a autobus do Szardży o 15:00. Mwasalat zawiesza linie międzymiastowe, gdy władze wydają ostrzeżenia pogodowe, jak w marcu 2026 roku, więc sprawdź prognozę dzień wcześniej.",
+    "Własna linia Mwasalat Dubaj–Muscat przestała kursować w czasie pandemii. Autokar, który nadal odjeżdża z Dubaju, obsługuje prywatna omańska firma Al Khanjry Transport, ze stacji metra Abu Hail w Deirze. W listopadzie 2025 roku The National podał odjazdy o 07:00, 15:00 i 21:00, czas podróży około sześciu godzin i cenę AED 100. Bilety sprzedaje się wyłącznie osobiście, w biurach firmy."
+   ]
+  },
+  {
+   "title": "Samochodem: które przejście i na co pozwalają wypożyczalnie",
+   "paragraphs": [
+    "Oba kraje łączy kilka przejść, a właściwe zależy od tego, skąd ruszasz. **Al Wajajah** na E44 za Hattą to zwykłe przejście z Dubaju do Muscatu. **Khatmat Milaha**, na południe od Kalby przy nadmorskiej drodze w Fudżajrze, prowadzi wzdłuż wybrzeża do Soharu i Muscatu. Z Al Ain przejścia do Buraimi obsługują podróżnych z Abu Zabi i Al Ain, a **Mezyad**, także przy Al Ain, służy drodze do środkowego Omanu. Z Dubaju do Muscatu jest około 450 km, cztery do pięciu godzin jazdy, nie licząc czasu na granicy.",
+    "Wypożyczone auto to trudny sposób na przekroczenie granicy. Europcar zabrania tego w obu kierunkach: jego warunki w Dubaju nie pozwalają wyjeżdżać autami poza ZEA, a warunki w Omanie nie pozwalają, by wypożyczone samochody przekraczały granice Omanu. Firma, która na to pozwala, pobiera więcej za dodatkowe ubezpieczenie obejmujące Oman. Przy większości podróży najprostszy plan to osobne auto z wypożyczalni w każdym kraju, a między nimi autobus lub samolot.",
+    "Przy własnym samochodzie sprawdź, czy ubezpieczenie obejmuje Oman. Jeśli nie, ubezpieczenie OC na Oman, Orange Card, sprzedają samoobsługowe kioski na granicy, od około AED 106 za minimalne pięć dni; nie obejmuje ono szkód we własnym aucie. Zabierz dowód rejestracyjny, a jeśli auto nie jest twoje, poświadczony notarialnie list od właściciela. Po posterunku ZEA i omańskiej kontroli paszportowej omańscy funkcjonariusze sprawdzają samochód, zanim pojedziesz dalej.",
+    "Dwa postoje przerywają jazdę. [Hatta](uae/hatta), górskie miasteczko Dubaju, leży kilka kilometrów przed przejściem Al Wajajah: zielone jezioro zaporowe wśród nagich szczytów, a pod nim odrestaurowana wioska z cegły mułowej. Po stronie omańskiej Sohar, dawny port wybrzeża Batina, ma odrestaurowany fort z muzeum morskiej przeszłości miasta. Zaplanuj tankowanie: od października 2026 roku omańskie stacje w promieniu 50 km od przejścia granicznego tymczasowo sprzedają najwyżej 30 litrów na jedno tankowanie. Nasz [przewodnik po transporcie w Omanie](oman/transport-oman) omawia przepisy drogowe."
+   ]
+  },
+  {
+   "title": "Zasady graniczne obu krajów",
+   "paragraphs": [
+    "**Wyjazd ze ZEA.** Na posterunku granicznym ZEA płacisz opłatę wyjazdową AED 35 od osoby; pasażerowie autobusów też ją płacą, oprócz biletu. Jeśli wracasz, wjeżdżasz do ZEA ponownie na zwykłych zasadach: na przykład obywatele brytyjscy dostają bezpłatną wizę po przylocie, która pozwala na 90 dni w ciągu 180 dni od pierwszego wjazdu. [Przewodnik po wjeździe do ZEA](uae/entry-uae) zawiera listy dla innych paszportów.",
+    "**Wjazd do Omanu.** Na granicy lądowej obowiązują te same zasady co na lotnisku. Obywatele ponad 100 krajów, w tym Wielkiej Brytanii, USA, Kanady i większości Europy, mogą przebywać do 14 dni bez wizy, z pieczątką w paszporcie wbitą na przejściu, a tego pobytu nie można przedłużyć. Musisz móc okazać paszport ważny co najmniej sześć miesięcy, bilet powrotny lub na dalszą podróż, potwierdzoną rezerwację hotelu i podróżne ubezpieczenie zdrowotne. Na dłuższy pobyt albo z paszportem spoza listy wystąp przed podróżą o turystyczną e-wizę na evisa.rop.gov.om. [Przewodnik po wjeździe do Omanu](oman/entry-oman) omawia opłaty wizowe, cło i leki.",
+    "**Powrót.** Omańska wiza jednokrotnego wjazdu wygasa, gdy wyjeżdżasz: po wypadzie do ZEA potrzebujesz nowej, by wrócić. Fotografowanie przejść granicznych, policji i żołnierzy jest niedozwolone, więc na obu posterunkach schowaj telefon."
+   ]
+  },
+  {
+   "title": "Musandam to osobna przeprawa",
+   "paragraphs": [
+    "Musandam, górzysty cypel Arabii nad Cieśniną Ormuz, należy do Omanu, ale od reszty kraju oddzielają go ZEA. Nie leży na drodze do Muscatu i jest jednym z obszarów, do których Francja i Niemcy odradzają podróże, więc ten przewodnik nie prowadzi cię przez niego.",
+    "Zasady są tam surowsze niż na drodze do Muscatu. Do Musandamu wjeżdża się z Ras al-Chajma przez przejście Al Darah albo z Dibby przez przejście Wam, a każde z nich pobiera AED 30, płatne wyłącznie kartą. Przez granicę może przejechać tylko osoba, na którą wystawione jest ubezpieczenie samochodu, więc żadne wypożyczone auto nie wjedzie. Podróżny z omańską e-wizą, który wjeżdża do Musandamu z reszty Omanu, potrzebuje wizy wielokrotnego wjazdu. Nasz [przewodnik po Musandamie](oman/musandam) opisuje resztę."
+   ]
+  },
+  {
+   "title": "Zamiast tego lot",
+   "paragraphs": [
+    "Lot z Dubai International (DXB) do Muscat International (MCT) trwa około 1 godziny 10 minut. Oman Air, flydubai i Emirates latają na tej trasie bez przesiadek, a Etihad lata bez przesiadek z Abu Zabi (AUH). Na KAYAK bilety w obie strony z Dubaju kosztowały zwykle od USD 184 do USD 273, a bilety w jedną stronę zaczynały się od USD 83; bilety w obie strony z Abu Zabi kosztowały zwykle od USD 154 do USD 275.",
+    "Lot pasuje do podróży, która zaczyna się od auta z wypożyczalni na lotnisku w Muscacie, jak nasze trasy po Omanie, i omija kwestię przewiezienia samochodu przez granicę. Autobus jest tańszy i pokazuje kraj między dwiema stolicami. Wielka Brytania ostrzega, że napięcia w regionie mogą w krótkim czasie doprowadzić do zamknięcia przestrzeni powietrznej, więc przy każdym planie rezerwuj bilet, który można zmienić."
+   ]
+  },
+  {
+   "title": "Ile przeprawa kosztuje dwie osoby",
+   "paragraphs": [
+    "**Około OMR 240 za dwie osoby, OMR 120 na osobę (około AED 2 280 za dwie osoby)**, za trzy dni autobusem z dworca Al Ghubaiba: oba pokoje, wszystkie posiłki, dwa bilety autobusowe, opłata wyjazdowa, taksówki w Al Ain i Muscacie, Wielki Meczet i 10% zapasu na przekąski, napiwki i kartę SIM.",
+    "| Pozycja | Za dwie osoby |\n| --- | ---: |\n| Autobus E201, Dubaj–Al Ain | AED 60 |\n| Linia 202 Mwasalat, Al Ain–Muscat | AED 162 |\n| Opłata wyjazdowa ze ZEA | AED 70 |\n| Danat Al Ain Resort, jedna noc | od AED 260 |\n| Jedzenie w Al Ain, do autobusu w dniu 2 | około AED 360 |\n| Taksówki w Al Ain, z Jebel Hafeet | około AED 200 |\n| **W ZEA** | **około AED 1 110 (OMR 117)** |\n| Crowne Plaza Muscat, jedna noc | około OMR 22 (od USD 58) |\n| Jedzenie w Muscacie, od wieczoru dnia 2 | około OMR 36 |\n| Taksówka z Al Mabelah do hotelu | około OMR 12 |\n| Taksówki w dniu 3 | około OMR 17 |\n| Wielki Meczet | OMR 16 |\n| **W Omanie** | **około OMR 103** |\n| 10% zapasu | około OMR 22 |\n| **Razem** | **około OMR 240** |",
+    "Model zakłada dwie dorosłe osoby w jednym pokoju w zwykły zimowy dzień powszedni. Ceny w dirhamach przeliczono po kursie około AED 9,5 za riala. Ceny pokoi to najniższe stawki za noc, jakie KAYAK podał dla każdego hotelu. Jedzenie w Al Ain wyceniono według menu Al Fanar: regag i herbata karak na obiad, około AED 80 za dwie osoby, dwa razy machboos z kurczakiem i dwie herbaty na kolację, około AED 160, oraz około AED 120 na daktyle, wodę, śniadanie i przekąskę przed autobusem w dniu 2. Jedzenie w Muscacie to około OMR 12 dziennie na osobę, nasz szacunek za śniadanie w kawiarni, lokalny obiad i kolację przy stole, jak w naszych trasach po Omanie.",
+    "Taksówki w Al Ain to cztery krótkie kursy po około AED 15, około AED 32 w każdą stronę do podnóża Jebel Hafeet i AED 73 na taksometrze za górską drogę z godziną czekania. Taksówki w Muscacie to szacunki według taryfy lotniskowej aplikacji: OMR 1,5 plus 250 baisa za kilometr.",
+    "Dla porównania: autobus z Szardży za AED 95 oszczędza nocleg w Al Ain, a lot w jedną stronę z Dubaju zaczynał się na KAYAK od USD 83 na osobę. Kierowca własnego auta płaci opłatę wyjazdową za każdą osobę i, jeśli polisa nie obejmuje Omanu, około AED 106 za Orange Card."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Czy jest bezpośredni autobus z Dubaju do Muscatu?",
+   "a": "Publicznego nie ma. Autobusy Mwasalat odjeżdżają z Al Jubail Bus Station w Szardży (linia 203, o 06:30, 15:30 i 20:30, AED 95) i z Al Ain Central Bus Station (linia 202, AED 80,75). Z samego Dubaju prywatny autokar Al Khanjry Transport odjeżdża z Deiry; bilety sprzedaje się w biurach firmy."
+  },
+  {
+   "q": "Którego przejścia granicznego użyć z Dubaju do Muscatu?",
+   "a": "Samochodem Al Wajajah na E44 za Hattą. Do Muscatu prowadzą też Khatmat Milaha przy nadmorskiej drodze w Fudżajrze i przejścia przy Al Ain. Przejścia Al Darah i Wam prowadzą tylko do Musandamu, który nie leży po drodze."
+  },
+  {
+   "q": "Czy potrzebuję wizy, żeby wjechać do Omanu drogą lądową?",
+   "a": "Zasady są takie same jak na lotnisku: obywatele ponad 100 krajów, w tym Wielkiej Brytanii, USA, Kanady i większości Europy, mogą przebywać 14 dni bez wizy. Potrzebujesz paszportu ważnego sześć miesięcy, biletu na dalszą podróż, rezerwacji hotelu i ubezpieczenia zdrowotnego. Sprawdź swój paszport w naszym [przewodniku po wjeździe do Omanu](oman/entry-oman)."
+  },
+  {
+   "q": "Czy za wyjazd ze ZEA drogą lądową trzeba zapłacić?",
+   "a": "Tak. Na posterunku granicznym ZEA płacisz opłatę wyjazdową AED 35 od osoby, niezależnie od tego, czy jedziesz samochodem, czy autobusem."
+  },
+  {
+   "q": "Czy mogę pojechać wypożyczonym autem z Dubaju do Omanu?",
+   "a": "Nie autem Europcar, który zabrania tego zarówno w warunkach w Dubaju, jak i w Omanie. Firma, która na to pozwala, pobiera więcej za ubezpieczenie obejmujące Oman. Najprostszy plan to osobne auto z wypożyczalni w każdym kraju, a między nimi autobus lub samolot."
+  },
+  {
+   "q": "Ile trwa podróż z Dubaju do Muscatu?",
+   "a": "Samochodem około 450 km i cztery do pięciu godzin jazdy plus granica. Autobus Mwasalat jedzie z Szardży około ośmiu godzin, a z Al Ain sześć i pół godziny według rozkładu z 2023 roku. Lot trwa około 1 godziny 10 minut."
+  }
+ ],
+ "food": [
+  {
+   "name": "Regag",
+   "description": "Chrupiący, cienki jak papier emiracki chleb, podawany z jajkiem, serem albo innym nadzieniem.",
+   "whereToLook": "Al Fanar Restaurant & Cafe, Al Jimi, Al Ain, czynne codziennie od 09:00 do 22:00; od AED 24.",
+   "mealPlan": "Obiad w dniu 1, po przyjeździe z Dubaju."
+  },
+  {
+   "name": "Machboos z kurczakiem",
+   "description": "Ryż gotowany w przyprawionym bulionie z kurczakiem, suszoną limonką i cebulą, codzienne emirackie danie z ryżu.",
+   "whereToLook": "Al Fanar Restaurant & Cafe, Al Jimi, Al Ain; AED 65 w menu.",
+   "mealPlan": "Kolacja w dniu 1, po Jebel Hafeet."
+  },
+  {
+   "name": "Mishkak",
+   "description": "Szaszłyki z marynowanego mięsa lub owoców morza, pieczone na węglu drzewnym i jedzone z sosem tamaryndowym lub chili.",
+   "whereToLook": "Stoiska z grillem wieczorem na nadmorskiej promenadzie w Qurum w Muscacie.",
+   "mealPlan": "Późna kolacja w dniu 2, po podróży autobusem."
+  },
+  {
+   "name": "Shuwa",
+   "description": "Marynowane mięso pieczone powoli w podziemnym palenisku i podawane z ryżem qabuli, odświętne danie Omanu.",
+   "whereToLook": "Bait Al Luban, Al Mina Street, Mutrah Corniche, Muscat, czynne od południa.",
+   "mealPlan": "Obiad w dniu 3, po suku."
+  },
+  {
+   "name": "Kahwa i daktyle",
+   "description": "Lekka omańska kawa z kardamonem, nalewana do małych filiżanek i podawana z daktylami, znak gościnności w tym kraju.",
+   "whereToLook": "Kawiarnie w uliczkach suku w Mutrah.",
+   "mealPlan": "Przerwa w suku w dniu 3."
+  }
+ ],
+ "hotelBases": [
+  {
+   "name": "Danat Al Ain Resort",
+   "note": "Noc 1: resort z trzema basenami pięć minut od centrum Al Ain. KAYAK podawał go od AED 260 za noc."
+  },
+  {
+   "name": "Crowne Plaza Muscat",
+   "note": "Noc 2: czterogwiazdkowy hotel z prywatną plażą, na wieczór przyjazdu i Wielki Meczet następnego ranka. KAYAK podawał go od USD 58 za noc z opłatami."
+  }
+ ],
+ "offers": [
+  {
+   "title": "Półdniowa wycieczka po Muscacie",
+   "location": "Muscat",
+   "fit": "Dzień 3: półdniowa wycieczka z przewodnikiem po głównych zabytkach Muscatu zamiast taksówek. Nie jest wliczona w budżet."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Sharjah24 (biuro medialne rządu Szardży): SRTA aktualizuje rozkład autobusu do Omanu (9 czerwca 2026)",
+   "supports": "Zmienione przez SRTA godziny linii 203 (Szardża–Sohar–Muscat): z Al Jubail Bus Station do Muscatu trzy razy dziennie o 06:30, 15:30 i 20:30; z Soharu do Szardży o 07:00 i 13:30; z Muscatu do Szardży o 15:00."
+  },
+  {
+   "label": "Oman Observer: ruszyło połączenie autobusowe Mwasalat Muscat–Szardża (28 lutego 2024)",
+   "supports": "Linia 203 z Muscatu do Szardży, około 450 km przez Shinas; przystanki: dworzec autobusowy Azaiba, międzynarodowe lotnisko w Muscacie, Burj Al Sahwa, Al Mawaleh, Sohar, Shinas, Kalba, Fudżajra i Al Jubail Bus Station w Szardży."
+  },
+  {
+   "label": "Gulf News: nowe połączenie autobusowe Muscat–Szardża rusza 27 lutego (25 lutego 2024)",
+   "supports": "Dane Mwasalat na start: ceny od OMR 10 w jedną stronę i OMR 19 w obie strony; 7 kg bagażu podręcznego i 23 kg bagażu rejestrowanego; pierwszy autobus z Al Jubail o 06:30, przyjazd do Muscatu o 14:30; przez Shinas."
+  },
+  {
+   "label": "Oman Observer: Mwasalat ogłasza połączenie autobusowe Muscat–Abu Zabi (26 września 2023)",
+   "supports": "Linia uruchomiona 1 października 2023 roku przez Buraimi i Al Ain; bilet w jedną stronę RO 11,5; autobus odjeżdża z Azaiby o 06:30 i dociera do Buraimi o 11:00, a do Al Ain o 13:00."
+  },
+  {
+   "label": "Oman Observer: ponad 7k pasażerów korzysta z połączenia Mwasalat do Abu Zabi (19 grudnia 2023)",
+   "supports": "Linia 202 Muscat–Buraimi–Abu Zabi przez Al Ain; 23 kg bagażu rejestrowanego i 7 kg podręcznego; przerwy przy Barka Bridge, w Al Buraimi i na Al Ain Central Bus Station; autobus powrotny odjeżdża z Abu Dhabi Bus Station o 10:45 i przyjeżdża do Azaiby o 20:35."
+  },
+  {
+   "label": "Gulf News: jak podróżować autobusem ze ZEA do Omanu (aktualizacja 10 czerwca 2026)",
+   "supports": "Linia 202 z Al Ain Central Bus Station do kładki dla pieszych Al Mabelah w Muscacie, bilet w jedną stronę Dh80,75; linia 203 z SRTA z Al Jubail Bus Station o 06:30, 15:30 i 20:30, bilet w jedną stronę Dh95; rezerwacja na mwasalat.om."
+  },
+  {
+   "label": "Khaleej Times: chcesz pojechać autobusem ze ZEA do Omanu? (3 marca 2024)",
+   "supports": "Mwasalat zlikwidował linię do Dubaju w czasie pandemii covid-19; Al Khanjry Transport kursuje codziennie między Dubajem a Muscatem ze swojego biura w Dubaju."
+  },
+  {
+   "label": "The National: wszystko, co trzeba wiedzieć o jeździe samochodem do Omanu (4 listopada 2025)",
+   "supports": "Z Dubaju do Muscatu około 450 km, od czterech do pięciu godzin; opłata wyjazdowa Dh35 płacona po stronie ZEA na granicy Hatta–Al Wajajah, około 6 km za Hatta Wadi Hub; kontrola pojazdu po stronie omańskiej; zakaz fotografowania na przejściach; autokar Al Khanjry Transport z Abu Hail, trzy odjazdy dziennie, około sześciu godzin, bilety kupowane osobiście; lista przejść, m.in. Hatta/Al Wajajah, Al Ain/Buraimi, Mezyad i Khatmat Malaha."
+  },
+  {
+   "label": "Gulf News: drogą ze ZEA do Omanu – wiza, ubezpieczenie auta i zasady graniczne (aktualizacja 20 maja 2026)",
+   "supports": "Opłata wyjazdowa Dh35 płacona na posterunku ZEA; przejście Al Wajajah na trasie E44 do Muscatu; trasa E99 przez Fudżajrę do Soharu i Muscatu; przejście Mezyad przy Al Ain; ubezpieczenie OC Orange Card sprzedawane w samoobsługowych kioskach na granicy, minimum pięć dni, około Dh106; samochód sprawdzany przez celników; poświadczone notarialnie oświadczenie o braku sprzeciwu w przypadku pożyczonego auta; wypożyczalnie pobierają więcej za ochronę za granicą."
+  },
+  {
+   "label": "Europcar Dubaj: regulamin wynajmu",
+   "supports": "„Nie pozwalamy na jazdę naszymi samochodami poza ZEA. Wjazd do Omanu jest niedozwolony”."
+  },
+  {
+   "label": "Europcar Oman: regulamin wynajmu",
+   "supports": "Międzynarodowy wynajem w jedną stronę niedozwolony; „Przekraczanie granic Omanu wypożyczonymi samochodami jest surowo zabronione”."
+  },
+  {
+   "label": "Ministerstwo Spraw Zagranicznych Omanu: wizy wjazdowe",
+   "supports": "Odwiedzający z ponad 100 krajów i regionów, w tym z Wielkiej Brytanii, są zwolnieni z wizy wjazdowej przy pobytach do 14 dni, których nie można przedłużyć; bilet powrotny, potwierdzona rezerwacja hotelu, ubezpieczenie zdrowotne i wystarczające środki na pobyt."
+  },
+  {
+   "label": "Brytyjskie Ministerstwo Spraw Zagranicznych (FCDO): Oman, warunki wjazdu",
+   "supports": "Paszport ważny co najmniej sześć miesięcy od przyjazdu; do 14 dni bez wizy; dowód podróżnego ubezpieczenia zdrowotnego na kontroli granicznej; wiza turystyczna bez sponsora online na dłuższe pobyty."
+  },
+  {
+   "label": "Brytyjskie FCDO: wymogi wjazdowe do Zjednoczonych Emiratów Arabskich",
+   "supports": "Bezpłatna wiza turystyczna po przylocie, ważna do 90 dni w okresie 180 dni od pierwszego wjazdu, w jednym ciągu lub w kilku pobytach."
+  },
+  {
+   "label": "Niemieckie Federalne Ministerstwo Spraw Zagranicznych: Oman, wskazówki dotyczące podróży i bezpieczeństwa (po niemiecku)",
+   "supports": "Odradza podróże do eksklawy Musandam i bezpośredniego pogranicza z Jemenem; wizę przy wjeździe ze ZEA wydaje się na granicy lądowej; omańska wiza jednokrotnego wjazdu nie pozwala na powrót po wyjeździe do ZEA; ubezpieczenie wypożyczonego auta musi przy wyjazdach do ZEA obowiązywać także tam; przejść granicznych nie wolno fotografować."
+  },
+  {
+   "label": "France Diplomatie: Oman, wjazd i pobyt (po francusku)",
+   "supports": "Przejście Wam w Musandamie, 10 minut od portu w Dibbie, i przejście Al Dara od strony Ras al-Chajma: kierowca musi być posiadaczem ubezpieczenia pojazdu, wypożyczone samochody nie mogą już wjeżdżać do Musandamu, a opłatę AED 30 płaci się wyłącznie kartą; posiadacz e-wizy wjeżdżający do Musandamu drogą z terytorium Omanu potrzebuje wizy wielokrotnego wjazdu, w przeciwnym razie na granicy dostaje nową pieczątkę na 14 dni."
+  },
+  {
+   "label": "France Diplomatie: Oman, najnowsze zalecenia (po francusku)",
+   "supports": "Aktualizacja z 29 października 2026: odradza się podróże do regionów Salalah, Duqm i Musandam oraz na pogranicze z Jemenem, chyba że z ważnego, nieodzownego powodu."
+  },
+  {
+   "label": "Rząd Kanady: zalecenia dla podróżujących do Omanu",
+   "supports": "Unikaj podróży do Omanu, które nie są niezbędne, z powodu niestabilnej sytuacji bezpieczeństwa w regionie (ostatnia aktualizacja 6 sierpnia 2026)."
+  },
+  {
+   "label": "Rząd Kanady: porady dla podróżujących do Zjednoczonych Emiratów Arabskich",
+   "supports": "Zachowaj dużą ostrożność w Zjednoczonych Emiratach Arabskich; unikaj podróży, które nie są niezbędne, do bazy lotniczej Al Minhad i jej okolic, ograniczonych drogami E611, E66, D63 i E77 (ostatnia aktualizacja 14 października 2026)."
+  },
+  {
+   "label": "Niemieckie Federalne Ministerstwo Spraw Zagranicznych: informacje o podróżach i bezpieczeństwie w Zjednoczonych Emiratach Arabskich (po niemiecku)",
+   "supports": "Odradza podróże do ZEA, które nie są niezbędne."
+  },
+  {
+   "label": "Brytyjskie Ministerstwo Spraw Zagranicznych (FCDO): porady dla podróżnych do Omanu",
+   "supports": "Napięcia w regionie; lotniska i przestrzeń powietrzna mogą zostać zamknięte w krótkim czasie."
+  },
+  {
+   "label": "RTA Wojhati: wyszukiwarka połączeń (autobusy międzymiastowe)",
+   "supports": "E201 z Al Ghubaiba Bus Station do Al Ain Main Bus Station, 2 h 15 min, AED 30; E308 Stadium–Al Jubail 23–29 min, AED 12."
+  },
+  {
+   "label": "Abu Dhabi Mobility: połączenia międzymiastowe",
+   "supports": "Al Ain: cena normalna AED 30; codzienne kursy co godzinę z Abu Zabi."
+  },
+  {
+   "label": "Experience Abu Dhabi: oaza Al Ain",
+   "supports": "1 200 hektarów; 147 000 palm daktylowych; nawadnianie falaj liczące około 3 000 lat; wstęp bezpłatny."
+  },
+  {
+   "label": "Abu Dhabi Culture (DCT): oazy Al Ain",
+   "supports": "Godziny zwiedzania 09:00–19:00; wstęp bezpłatny."
+  },
+  {
+   "label": "Abu Dhabi Culture (DCT): fort Al Jahili",
+   "supports": "Godziny otwarcia 09:00–19:00; wstęp bezpłatny."
+  },
+  {
+   "label": "Experience Abu Dhabi: fort Al Jahili",
+   "supports": "Zbudowany w latach 90. XIX wieku przez szejka Zayeda bin Khalifę Al Nahyana (Zayeda Pierwszego) jako dom rodziny panującej; architektura z cegły mułowej; wstęp bezpłatny."
+  },
+  {
+   "label": "Experience Abu Dhabi: Jebel Hafit",
+   "supports": "1 249 m, na granicy z Omanem; Jebel Hafit Mountain Road, 11,7 km, w całości asfaltowa i dobrze oświetlona."
+  },
+  {
+   "label": "Abu Dhabi Mobility: ceny taksówek",
+   "supports": "Opłata początkowa AED 5, AED 1,82 za km i AED 0,50 za minutę czekania w dzień."
+  },
+  {
+   "label": "Visit Abu Dhabi: Danat Al Ain Resort",
+   "supports": "Resort przy Nyadat Street, pięć minut od centrum Al Ain, z trzema basenami."
+  },
+  {
+   "label": "KAYAK: Danat Al Ain Resort",
+   "supports": "Oferty od AED 260, najniższa cena za noc."
+  },
+  {
+   "label": "Al Fanar Restaurant & Cafe: menu w Al Ain",
+   "supports": "Machboos z kurczakiem AED 65; regag od AED 24; herbata karak AED 14; czynne codziennie 09:00–22:00."
+  },
+  {
+   "label": "KAYAK: Crowne Plaza Muscat",
+   "supports": "Oferty od USD 58 za noc, za noc z opłatami; 4 gwiazdki, prywatna plaża."
+  },
+  {
+   "label": "KAYAK: loty z Dubaju do Muscatu",
+   "supports": "Loty bez przesiadek trwające około 1 h 10 min, średnio 1 h 11 min; Oman Air, flydubai i Emirates wśród linii latających bez przesiadek; w obie strony zwykle od USD 184 do USD 273; najtańszy bilet w jedną stronę znaleziony w ostatnich pięciu dniach USD 83."
+  },
+  {
+   "label": "KAYAK: loty z Abu Zabi do Muscatu",
+   "supports": "Etihad Airways lata bez przesiadek, średnio 1 h 10 min; w obie strony zwykle od USD 154 do USD 275."
+  },
+  {
+   "label": "Khaleej Times: Oman tymczasowo ogranicza tankowanie w pobliżu przejść granicznych (29 października 2026)",
+   "supports": "Tymczasowy limit 30 litrów na stacjach w promieniu 50 km od przejść granicznych."
+  },
+  {
+   "label": "Experience Oman (Ministerstwo Dziedzictwa i Turystyki): jak dojechać",
+   "supports": "Liczne przejścia graniczne ze ZEA do Omanu, wybierane według celu podróży; Oman Taxi, Otaxi i Mwasalat jako transport za granicą."
+  },
+  {
+   "label": "Experience Oman (Ministerstwo Dziedzictwa i Turystyki): Północna Al Batinah",
+   "supports": "Fort w Soharze, historyczny fort i muzeum morskiego dziedzictwa miasta, na wybrzeżu Batina."
+  },
+  {
+   "label": "Experience Oman (Ministerstwo Dziedzictwa i Turystyki): Wielki Meczet Sułtana Kabusa",
+   "supports": "Kopuła o wysokości 50 metrów; drugi co do wielkości ręcznie tkany dywan perski na świecie, jeden kawałek o powierzchni 4 200 metrów kwadratowych, którego wykonanie trwało około 27 miesięcy; opłata za wstęp OMR 8; skromny strój."
+  },
+  {
+   "label": "Diwan Dworu Królewskiego: Wielki Meczet Sułtana Kabusa",
+   "supports": "Niemuzułmanie mogą zwiedzać codziennie z wyjątkiem piątku, od 08:30 do 11:00; kobiety zakrywają włosy."
+  },
+  {
+   "label": "Międzynarodowe lotnisko w Muscacie: dojazd na lotnisko i z lotniska",
+   "supports": "Biura wypożyczalni samochodów w ogólnodostępnej hali przylotów czynne 24 godziny na dobę."
+  },
+  {
+   "label": "Oman Observer: Ceny taksówek z lotniska w Muscacie mocno obniżone (4 października 2023)",
+   "supports": "Licencjonowane aplikacje OTaxi i Oman Taxi podają stałe ceny przed kursem, od RO 1,5 plus 250 baisa za kilometr."
+  },
+  {
+   "label": "Bait Al Luban: karta dań",
+   "supports": "Restauracja omańska przy Al Mina Street, Mutrah Corniche, czynna od południa do 23:00; w menu shuwa z ryżem qabuli."
+  },
+  {
+   "label": "Experience Oman: o Omanie",
+   "supports": "Kawa i daktyle jako symbol omańskiej gościnności."
+  },
+  {
+   "label": "Visit Hatta (Dubai Holding): zaplanuj wizytę",
+   "supports": "Hatta leży we wschodniej części emiratu Dubaj, około 90 minut jazdy od lotniska w Dubaju, wśród gór Hatta; Hatta Kayak jest jedną z atrakcji."
+  },
+  {
+   "label": "Dubai Municipality: Hatta Heritage Village",
+   "supports": "Około 30 budynków odrestaurowanych gliną i słomą."
+  },
+  {
+   "label": "Gulf News: ze ZEA do Omanu za mniej niż Dh100? (aktualizacja 23 kwietnia 2025)",
+   "supports": "Rezerwacja na mwasalat.om: wybierz kurs oraz miejsce wsiadania i wysiadania, podaj dane osobowe, w tym dane paszportowe, i zapłać kartą; czas przejazdu linii 203 szacowany na osiem godzin."
+  },
+  {
+   "label": "Experience Abu Dhabi: Qasr Al Muwaiji",
+   "supports": "Zbudowany na początku XX wieku; rezydencja szejka Zayeda bin Sultana Al Nahyana od 1946 roku; ponownie otwarty w 2015 roku ze szklanym pawilonem; wstęp bezpłatny, około godziny."
+  },
+  {
+   "label": "Abu Dhabi Culture (DCT): Qasr Al Muwaiji",
+   "supports": "Godziny otwarcia 09:00–19:00; wstęp bezpłatny."
+  },
+  {
+   "label": "Oman Observer: 5 dań ulicznych, których warto spróbować w Omanie",
+   "supports": "Mishkak sprzedawany przez uliczną gastronomię na plażach i w parkach, z chlebem i ostrym sosem."
+  },
+  {
+   "label": "Experience Abu Dhabi: starożytny świat Al Ain",
+   "supports": "Al Jahili Fort z fotografiami Wilfreda Thesigera, bezpłatnie, około godziny."
+  },
+  {
+   "label": "Oman Observer: Life at Muttrah Souq is slowly returning to normalcy (29 marca 2026)",
+   "supports": "Dawny punkt handlu z Indiami, Chinami i Europą; sprzedaje tkaniny, przyprawy, kadzidło i omańskie srebro."
+  },
+  {
+   "label": "Oman Observer: A complete guide to Muttrah Souq",
+   "supports": "Sklepy tego samego rodzaju zgrupowane razem; kadzidło z Dhofaru; omańskie srebro; sztylety khanjar."
+  },
+  {
+   "label": "RTA: lista linii autobusowych (PDF, listopad 2026)",
+   "supports": "Linia E201 Al Ghubaiba–Al Ain; linia E306 Ghubaiba–Al Jubail; linia E308 Stadium–Al Jubail."
+  },
+  {
+   "label": "RTA: nowa linia autobusowa między Dubajem a Szardżą (aktualności, 2025)",
+   "supports": "Linia E308 ze Stadium Bus Station do Al Jubail Bus Station w Szardży; bilet w jedną stronę AED 12."
+  },
+  {
+   "label": "RTA: taksówki w Dubaju",
+   "supports": "AED 20 dopłaty, gdy taksówka przejeżdża przez Szardżę."
+  },
+  {
+   "label": "Oman Observer: Mwasalat suspends bus routes due to weather conditions (25 marca 2026)",
+   "supports": "Linie miejskie i międzymiastowe zawieszone przy ostrzeżeniach pogodowych, w tym linia 53 Muscat–Ibri–Buraimi."
+  },
+  {
+   "label": "Al Fanar Restaurant & Cafe: lokal w Al Ain",
+   "supports": "Al Jimi, w pobliżu Souq Al Zafarana; czynne codziennie 09:00–22:00."
+  },
+  {
+   "label": "Experience Abu Dhabi: najlepszy czas na podróż",
+   "supports": "Od października do marca: temperatury od 28°C do 18°C."
+  }
+ ],
+ "airport": {
+  "name": "Międzynarodowe lotnisko w Muscacie",
+  "onward": "Jeśli jednak lecisz, lot z Dubaju (DXB) do MCT trwa około 1 godziny 10 minut. Linia 203 Mwasalat z Szardży również zatrzymuje się na lotnisku, a stanowiska wypożyczalni samochodów w hali przylotów są czynne 24 godziny na dobę."
+ },
+ "photos": {
+  "dubai-to-muscat-overland-1": {
+   "alt": "Fort w Soharze za palmami i rondem pod błękitnym niebem",
+   "caption": "Fort w Soharze na wybrzeżu Batina; autobus z Szardży zatrzymuje się w Soharze w drodze do Muscatu."
+  },
+  "dubai-to-muscat-overland-2": {
+   "alt": "Pusta droga na koronie zapory Hatta z nagimi czerwonymi górami w tle",
+   "caption": "Droga przez zaporę Hatta, kilka kilometrów przed przejściem granicznym Al Wajajah."
+  },
+  "dubai-to-muscat-overland-4": {
+   "alt": "Okrągła wieża strażnicza z cegły mułowej między blankowanymi murami fortu Mezyad",
+   "caption": "Wieża strażnicza fortu Mezyad na południe od Al Ain, w pobliżu przejścia granicznego Mezyad."
+  },
+  "dubai-to-muscat-overland-5": {
+   "alt": "Mury z cegły mułowej i kwadratowa wieża narożna Qasr Al Muwaiji wśród palm pod błękitnym niebem",
+   "caption": "Qasr Al Muwaiji w Al Ain, krótki kurs taksówką od centrum, na przedpołudnie przed autobusem Mwasalat."
+  }
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-28",
+  "translator": "Claude"
+ }
+}

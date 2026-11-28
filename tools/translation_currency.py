@@ -111,6 +111,12 @@ def number_context_text(text, lang='en'):
         return match.group().replace(',', ';')
 
     text = identifiers.sub(separate_identifiers, text)
+    # A route or line number followed by a separate price is an identifier,
+    # not a suffix-code amount: "(route 202, AED 80.75)".
+    text = re.sub(
+        r'(?i)\b((?:routes?|lines?|ligne|linea|l[ií]nea|linha|linie|linje|lijn|'
+        r'rute|linja|linia|linka|j[áa]rat|ruta|rut[ăa]|bus)\s+\d+)\s*,(?=\s*(?:'
+        + CURRENCY.pattern + r'))', r'\1;', text)
     if lang != 'en':
         return text
     grouped = re.compile(r'(?<![\d.,])\d{1,3}(?:,[ \t\u00a0\u202f]+\d{3})+(?!\d)')
@@ -138,16 +144,23 @@ def number_context_text(text, lang='en'):
         if re.match(r'\s*(?:GB|MB|hours?|minutes?|years?|days?|aged?)\b', after, re.I):
             return match.group()
         # These comma-separated identifiers precede a distinct measurement.
-        # "Exit 2, 203 m", "T2, 850 m" and "founded in 660, 330 m"
-        # are not thousands-grouped measurements.
+        # "Exit 2, 203 m", "T2, 850 m", "founded in 660, 330 m" and a
+        # duration "02 h 30, 112 km" are not thousands-grouped measurements.
         if re.match(r'\s*(?:km|m|ha|kg|g)\b', after, re.I) and re.search(
-                r'(?i:(?:\b(?:exit|gate|platform|terminal|factor)\s*|\b(?:founded|built|established)\s+in\s*|[A-Za-z]|:)\Z)',
+                r'(?i:(?:\b(?:exit|gate|platform|terminal|factor)\s*|\b(?:founded|built|established)\s+in\s*|\d\s*h\s*|[A-Za-z]|:)\Z)',
                 before):
+            return match.group()
+        # The minutes of an "02 h 30" duration followed by a distance: "02 h 30, 112 km".
+        if re.match(r'\s*(?:km|m)\b', after, re.I) and re.search(r'\d\s*h\s*\Z', before):
             return match.group()
         # Three comma/conjunction-separated prices are a list, not a large
         # amount followed by a second price: "LKR 850, 450 and 220 rupees".
         conjunctions = '|'.join(re.escape(w) for words in CONFIG['list_words'].values() for w in words)
         if re.match(r'\s+(?:and|or|' + conjunctions + r')\s+\d', after, re.I):
+            return match.group()
+        # A list of price ranges is not one grouped amount: in "TRY 200–400, 400–600"
+        # the comma ends the first range and the next number starts a second one.
+        if re.search(r'\d\s*[-–—]\s*\Z', before) and re.match(r'\s*[-–—]\s*\d', after):
             return match.group()
         clause = re.split(r'[;!?\n]', before)[-1]
         inherited_money = bool(CURRENCY.search(clause) and (

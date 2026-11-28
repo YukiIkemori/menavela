@@ -92,7 +92,7 @@
    "title": "Cum ajungeți la Kaş: aeroporturi și autobuze de coastă",
    "paragraphs": [
     "Kaş nu are aeroport propriu; Antalya (AYT), la 192 km spre est, este aeroportul pe care se aterizează de obicei. De la aeroport, tramvaiul AntRay merge prin centrul orașului până la autogara din Antalya, iar până acolo merg de la aeroport și autobuze urbane. Plătiți la validator cu un card bancar contactless sau cumpărați un Antalyakart (TRY 100 pentru card) de la un automat de bilete sau de la un distribuitor; un singur card poate plăti pentru mai mulți călători. Midibuzele de 29 de locuri ale Batı Antalya Tur pleacă de mai multe ori pe zi de la peronul 7 al terminalului pentru districte (İlçeler Terminali) din autogară. Drumul de-a lungul coastei până la Kaş durează aproximativ 4 ore și costă TRY 485. Rețeaua companiei deservește și Kekova și Kalkan.",
-    "Dalaman (DLM), spre vest, se potrivește cu o călătorie care combină Kaş cu [Fethiye](turkey/fethiye). Naveta Havaş și linia Muttaş 48-25 merg de la aeroport până la autogara din Fethiye. De acolo, autocarele Pamukkale Turizm parcurg cei 111 km până la Kaş în aproximativ 2 h 15, cu tarife de la TRY 460. [Ghidul nostru de transport](turkey/transport-turkey) prezintă rutele și operatorii.",
+    "Dalaman (DLM), spre vest, se potrivește cu o călătorie care combină Kaş cu [Fethiye](turkey/fethiye). Naveta Havaş și linia Muttaş 48-25 merg de la aeroport până la autogara din Fethiye. De acolo, autocarele Pamukkale Turizm parcurg cei circa 110 km până la Kaş în aproximativ 2 ore, cu tarife de la TRY 460. [Ghidul nostru de transport](turkey/transport-turkey) prezintă rutele și operatorii.",
     "Majoritatea oamenilor sosesc din Antalya sau din Fethiye și pleacă în sens invers, așa că Kaş se încadrează între ele pe un traseu de coastă. [Ghidul nostru de sănătate și siguranță](turkey/health-and-safety-turkey) conține recomandările de călătorie pentru Turcia."
    ]
   },
@@ -124,7 +124,7 @@
   },
   {
    "q": "Cum ajung din Antalya la Kaş?",
-   "a": "Cu midibuzul Batı Antalya Tur de la terminalul pentru districte din autogara din Antalya: mai multe pe zi, aproximativ 4 ore, TRY 485. Tramvaiul AntRay merge de la aeroport până la autogară. Din Dalaman, mergeți prin Fethiye, apoi luați autocarul Pamukkale Turizm spre Kaş, aproximativ 2 h 15."
+   "a": "Cu midibuzul Batı Antalya Tur de la terminalul pentru districte din autogara din Antalya: mai multe pe zi, aproximativ 4 ore, TRY 485. Tramvaiul AntRay merge de la aeroport până la autogară. Din Dalaman, mergeți prin Fethiye, apoi luați autocarul Pamukkale Turizm spre Kaş, aproximativ 2 ore."
   },
   {
    "q": "Se pot scufunda începătorii în Kaş?",
@@ -269,7 +269,7 @@
   },
   {
    "label": "Pamukkale Turizm: autobuzul Fethiye–Kaş (în turcă)",
-   "supports": "Aproximativ 111 km; aproximativ 2 h 15; tarife de la TL 460."
+   "supports": "Aproximativ 110 km; aproximativ 2 ore; tarife de la TL 460 (citit pe 28 noiembrie 2026)."
   },
   {
    "label": "Aeroportul Antalya (Fraport TAV): autobuze și transport în comun",
@@ -289,7 +289,7 @@
   "onward": "Luați tramvaiul AntRay până la autogara din Antalya, apoi un midibuz Batı Antalya Tur de la peronul 7 al terminalului pentru districte: aproximativ 4 ore, TRY 485. Cealaltă variantă este Aeroportul Dalaman (DLM), prin Fethiye.",
   "alternative": {
    "name": "Aeroportul Dalaman",
-   "note": "Luați naveta Havaş sau linia Muttaş 48-25 până la autogara din Fethiye, apoi autocarul Pamukkale Turizm spre Kaş: aproximativ 2 h 15, de la TRY 460."
+   "note": "Luați naveta Havaş sau linia Muttaş 48-25 până la autogara din Fethiye, apoi autocarul Pamukkale Turizm spre Kaş: aproximativ 2 ore, de la TRY 460."
   }
  },
  "photos": {
@@ -315,9 +315,9 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation, no MT engine)",
   "reviewedAt": "2026-11-28"
  }
 }

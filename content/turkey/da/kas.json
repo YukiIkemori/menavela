@@ -92,7 +92,7 @@
    "title": "Sådan kommer du til Kaş: lufthavne og kystbusser",
    "paragraphs": [
     "Kaş har ingen lufthavn selv; Antalya (AYT), 192 km mod øst, er den lufthavn, de fleste flyver til. Fra lufthavnen kører sporvognen AntRay via byens centrum til Antalyas busstation, og bybusser kører også derhen. Betal ved kortlæseren med et kontaktløst bankkort, eller køb et Antalyakart (TRY 100 for kortet) i en billetautomat eller hos en forhandler; ét kort kan betale for mere end én passager. Batı Antalya Turs midibusser med 29 pladser kører flere gange om dagen fra perron 7 i distriktsterminalen (İlçeler Terminali) på busstationen. Turen langs kysten til Kaş tager omkring 4 timer og koster TRY 485. Selskabets net betjener også Kekova og Kalkan.",
-    "Dalaman (DLM) mod vest passer til en rejse, der kombinerer Kaş med [Fethiye](turkey/fethiye). Havaş' shuttlebus og Muttaş' linje 48-25 kører fra lufthavnen til Fethiyes busstation. Derfra tager Pamukkale Turizms busser omkring 2 t 15 for de 111 km til Kaş, med billetpriser fra TRY 460. Vores [transportguide](turkey/transport-turkey) dækker ruterne og selskaberne.",
+    "Dalaman (DLM) mod vest passer til en rejse, der kombinerer Kaş med [Fethiye](turkey/fethiye). Havaş' shuttlebus og Muttaş' linje 48-25 kører fra lufthavnen til Fethiyes busstation. Derfra tager Pamukkale Turizms busser omkring 2 timer for de cirka 110 km til Kaş, med billetpriser fra TRY 460. Vores [transportguide](turkey/transport-turkey) dækker ruterne og selskaberne.",
     "De fleste ankommer fra Antalya eller Fethiye og rejser den anden vej, så Kaş passer ind mellem dem på en kystrute. Vores [guide til sundhed og sikkerhed](turkey/health-and-safety-turkey) har rejsevejledningen for Tyrkiet."
    ]
   },
@@ -124,7 +124,7 @@
   },
   {
    "q": "Hvordan kommer jeg fra Antalya til Kaş?",
-   "a": "Med Batı Antalya Turs midibus fra distriktsterminalen på Antalyas busstation: flere om dagen, omkring 4 timer, TRY 485. Sporvognen AntRay kører fra lufthavnen til busstationen. Fra Dalaman skal du rejse via Fethiye og derefter tage Pamukkale Turizms bus til Kaş, omkring 2 t 15."
+   "a": "Med Batı Antalya Turs midibus fra distriktsterminalen på Antalyas busstation: flere om dagen, omkring 4 timer, TRY 485. Sporvognen AntRay kører fra lufthavnen til busstationen. Fra Dalaman skal du rejse via Fethiye og derefter tage Pamukkale Turizms bus til Kaş, omkring 2 timer."
   },
   {
    "q": "Kan begyndere dykke i Kaş?",
@@ -269,7 +269,7 @@
   },
   {
    "label": "Pamukkale Turizm: bus Fethiye–Kaş (tyrkisk)",
-   "supports": "Omkring 111 km; omkring 2 t 15; priser fra TL 460."
+   "supports": "Omkring 110 km; omkring 2 timer; priser fra TL 460 (læst 28. november 2026)."
   },
   {
    "label": "Antalya Lufthavn (Fraport TAV): busser og kollektiv transport",
@@ -289,7 +289,7 @@
   "onward": "Tag sporvognen AntRay til Antalyas busstation og derefter en midibus fra Batı Antalya Tur fra perron 7 i distriktsterminalen: omkring 4 timer, TRY 485. Dalaman (DLM) er den alternative lufthavn, via Fethiye.",
   "alternative": {
    "name": "Dalaman Lufthavn",
-   "note": "Tag Havaş' shuttlebus eller Muttaş' linje 48-25 til Fethiyes busstation og derefter Pamukkale Turizms bus til Kaş: omkring 2 t 15, fra TRY 460."
+   "note": "Tag Havaş' shuttlebus eller Muttaş' linje 48-25 til Fethiyes busstation og derefter Pamukkale Turizms bus til Kaş: omkring 2 timer, fra TRY 460."
   }
  },
  "photos": {
@@ -315,9 +315,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude (Opus, direct translation, no MT engine)"
  }
 }

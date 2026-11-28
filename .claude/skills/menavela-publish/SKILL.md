@@ -28,13 +28,28 @@ the country page (`""`); never into an area under a travel advisory.
 
 ## 3. Switch on
 
+Pace (CLAUDE.md): 30-50 new indexable URLs (guides x languages) a week, and the next batch only
+after half of the last one is indexed in Search Console. A country's English guides are usually
+the first batch; its languages follow a few at a time. Overlays not yet `published` stay noindex
+and out of hreflang and the sitemaps, so mark only this batch's languages:
+
 ```bash
-for l in de fr it es sv nl da no fi pl pt cs hu ro; do
+for l in <this batch's languages>; do
   python3 tools/translation_check.py --mark published <country> $l $(ls content/<country>/$l | grep -v country.json | sed 's/.json//')
 done
 ```
 
-Set the country to `public` in `site/country-policy.json`. Then:
+Set the country to `public` in `site/country-policy.json`, and make `homeHero` a public country
+(the build refuses a hidden one).
+
+**First launch only** (no country public yet): remove the site-wide `X-Robots-Tag: noindex` rule
+(the last `"source": "**"` block) from `site/firebase.json`, and keep the one on
+`build-report.json`. From then on each page's `<meta name="robots">` decides: hidden countries,
+fallback pages and unpublished overlays stay `noindex,follow`. The hosting workflow refuses to
+deploy a public country while the site-wide rule is there, and refuses to deploy without it while
+no country is public.
+
+Then:
 
 ```bash
 python3 tools/make_thumbs.py
@@ -56,7 +71,10 @@ credentials outside GitHub Actions.
 
 - `https://menavela.com/en/<country>/` and one guide in two other languages: 200, no `noindex`.
 - An old slug in two languages: 301 to the mapped target.
-- `https://menavela.com/sitemap.xml` lists the country.
+- `https://menavela.com/sitemap.xml` lists the country; `robots.txt` names the sitemap; `llms.txt`
+  lists the country's planning guides.
+- First launch: ask dots (through the project's dots thread) to submit `sitemap.xml` in Search
+  Console and to add the site to Bing Webmaster Tools. IndexNow runs in the hosting workflow.
 
 Update `docs/editions/<country>.md` (stage `public`, merged PR, live checks, remaining open
 items) and `STATUS.md`, and report to Yuki in Japanese.

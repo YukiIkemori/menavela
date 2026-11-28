@@ -85,7 +85,7 @@
       "title": "Getting to Kaş: airports and coast buses",
       "paragraphs": [
         "Kaş has no airport of its own; Antalya (AYT), 192 km to the east, is the usual gateway. From the airport, the AntRay tram runs by way of the city centre to Antalya bus station, and city buses also go there. Pay at the validator with a contactless bank card, or buy an Antalyakart (TRY 100 for the card) at a ticket machine or dealer; one card can pay for more than one rider. Batı Antalya Tur's 29-seat midibuses leave several times a day from platform 7 of the district terminal (İlçeler Terminali) at the bus station. The ride along the coast to Kaş takes about 4 hours and costs TRY 485. The company's network also serves Kekova and Kalkan.",
-        "Dalaman (DLM), to the west, suits a trip that combines Kaş with [Fethiye](turkey/fethiye). The Havaş shuttle and Muttaş line 48-25 run from the airport to Fethiye bus station. From there, Pamukkale Turizm's coaches take about 2 h 15 for the 111 km to Kaş, with fares from TRY 460. Our [transport guide](turkey/transport-turkey) covers the routes and operators.",
+        "Dalaman (DLM), to the west, suits a trip that combines Kaş with [Fethiye](turkey/fethiye). The Havaş shuttle and Muttaş line 48-25 run from the airport to Fethiye bus station. From there, Pamukkale Turizm's coaches take about 2 hours for the roughly 110 km to Kaş, with fares from TRY 460. Our [transport guide](turkey/transport-turkey) covers the routes and operators.",
         "Most people arrive from Antalya or Fethiye and leave the other way, so Kaş fits between them on a coast route. Our [health and safety guide](turkey/health-and-safety-turkey) has the travel advice for Turkey."
       ],
       "asOf": "2026-11-28"
@@ -153,7 +153,7 @@
     },
     {
       "q": "How do I get from Antalya to Kaş?",
-      "a": "By Batı Antalya Tur midibus from the district terminal at Antalya bus station: several a day, about 4 hours, TRY 485. The AntRay tram runs from the airport to the bus station. From Dalaman, go by way of Fethiye, then take Pamukkale Turizm's coach to Kaş, about 2 h 15."
+      "a": "By Batı Antalya Tur midibus from the district terminal at Antalya bus station: several a day, about 4 hours, TRY 485. The AntRay tram runs from the airport to the bus station. From Dalaman, go by way of Fethiye, then take Pamukkale Turizm's coach to Kaş, about 2 hours."
     },
     {
       "q": "Can beginners dive in Kaş?",
@@ -177,7 +177,7 @@
       "iata": "DLM",
       "name": "Dalaman Airport",
       "address": "Dalaman Airport, Dalaman, Muğla, Türkiye",
-      "note": "Take the Havaş shuttle or Muttaş line 48-25 to Fethiye bus station, then Pamukkale Turizm's coach to Kaş: about 2 h 15, from TRY 460."
+      "note": "Take the Havaş shuttle or Muttaş line 48-25 to Fethiye bus station, then Pamukkale Turizm's coach to Kaş: about 2 hours, from TRY 460."
     }
   },
   "offers": [
@@ -213,6 +213,7 @@
   "related": [
     "fethiye",
     "antalya",
+    "turkish-coast-10-days",
     "entry-turkey",
     "transport-turkey",
     "first-trip-turkey",
@@ -248,7 +249,8 @@
       "Still open: no Kaş–Kekova shared-boat price or times on a readable operator page (only agency/aggregator listings); no Fethiye–Kaş or Dalaman–Kaş timetable (Batı Antalya's system shows Antalya-origin routes only); no road distances from an official page; no Kaş–Kaputaş/Patara minibus fare or timetable page; whether the Patara ticket covers the beach is not stated on the ministry page (left out); Kastellorizo crossing time and season not readable (script-loaded schedule); the 1,500 m distance is the Kaş District Governorate's figure. Food: hibeş, octopus and Finike oranges are general knowledge; no restaurant verified.",
       "Prechecked by Claude (Opus) on 2026-11-28: 61 claims after round 2 (ok 51, general 10; across both rounds fixed 19, softened 2, removed 1, unverifiable 0); voice rewritten; scope rule applied: Hideaway Hotel and Kaş Aphrodite Otel removed from prose, hotelBases and sources, one old-town area base linking where-to-stay-turkey; 1,500 m to Kastellorizo (kas.gov.tr unreadable) softened to 'a short ferry ride' with Meis Ferry Lines' 09:30-09:37 times; Fethiye-Kaş coach removed (no operator page), Dalaman leg now ends at Fethiye bus station plus the coast road; Kastellorizo day moved to an optional fourth night (return 16:07 leaves no afternoon bus). Notes 0 and 7 above are partly superseded (journey time now given; distance removed). Open: Meis winter 'few or no sailings' rests on round-1 sampled dates of the schedule endpoint (only three responses saved in .work/precheck/turkey/pages/); Kaş-Kalkan minibuses above Kaputaş, Fethiye-Kaş onward transport and Xanthos/Letoon access unsourced (transport-turkey to supply); 'red castle', bougainvillea, peninsula hotels and turtle-nest advice are description without a source; links to where-to-stay-turkey and transport-turkey wait for those guides.",
       "Consistency sweep 2026-11-28 (Claude): canonical short advisory. Changed claims re-verified in the ledger; claims.py check passes.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/turkey.md. Unreachable from here, never got around: tcdd.gov.tr / ebilet (script shell), sehirhatlari.istanbul (403), viator.com (403), HavaUlasim and Havas fare pages (connection reset / script)."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/turkey.md. Unreachable from here, never got around: tcdd.gov.tr / ebilet (script shell), sehirhatlari.istanbul (403), viator.com (403), HavaUlasim and Havas fare pages (connection reset / script).",
+      "2026-11-28 alignment by Claude (Opus, after the turkish-coast-10-days verification): operator pages re-read today. Pamukkale Turizm's Fethiye–Kaş page now says about 110 km and about 2 hours (fares from TL 460); the Getting there paragraph, the Antalya FAQ and the Dalaman note now say about 2 hours for the roughly 110 km (was 111 km, 2 h 15). Translations of the four changed strings (three reader strings and the source line) refreshed in 14 languages (status translated, for an independent check)."
     ],
     "factCheckedOn": "2026-11-28",
     "photosApprovedOn": "2026-11-28",
@@ -385,7 +387,7 @@
     {
       "label": "Pamukkale Turizm: Fethiye–Kaş bus (Turkish)",
       "url": "https://www.pamukkale.com.tr/otobus-bileti/fethiye-kas",
-      "supports": "About 111 km; about 2 h 15; fares from TL 460.",
+      "supports": "About 110 km; about 2 hours; fares from TL 460 (read 28 November 2026).",
       "checkedOn": "2026-11-28"
     },
     {
