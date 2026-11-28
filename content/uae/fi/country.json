@@ -1,0 +1,43 @@
+{
+ "title": "Arabiemiirikuntien matkaoppaat: Dubai, Abu Dhabi, Sharjah ja aavikko | MenaVela",
+ "description": "Arabiemiirikuntien oppaat Dubaihin, Abu Dhabiin, Sharjahiin, Al Ainiin, Ras Al Khaimahiin, itärannikolle ja Liwan aavikolle: maahantulo, metro ja bussit, kulut, vuodenajat, ramadan, ruoka sekä seitsemän ja kymmenen päivän reitit.",
+ "heading": "Arabiemiirikunnat",
+ "intro": "Arabiemiirikunnat on seitsemän emiraattia Persianlahden rannalla, ja ne voi ylittää aamupäivän ajomatkalla: Dubai ja Sharjah vierekkäin rannikolla, Abu Dhabi ja keidaskaupunki Al Ain lounaassa, Liwan punaiset dyynit Rub al-Khalin aavikon laidalla sekä Hajar-vuoret, Ras Al Khaimah ja Fujairahin Omaninlahden rannat pohjoisessa ja idässä. Nämä oppaat kertovat maahantulosta, siitä, miten metro, bussit, taksit ja vuokra-autot yhdistävät emiraatit, mitä matka maksaa kaikkineen, viileämmistä kuukausista, ramadanista ja juhlapyhistä, mitä syödä, turvallisuudesta sekä seitsemän ja kymmenen päivän reiteistä.",
+ "regions": [
+  {
+   "slug": "dubai-and-sharjah",
+   "name": "Dubai ja Sharjah",
+   "intro": "Dubain tornit, suqit ja Creek sekä naapurissa Sharjahin museot ja vanha kaupunki."
+  },
+  {
+   "slug": "abu-dhabi-and-the-west",
+   "name": "Abu Dhabi, Al Ain ja Liwa",
+   "intro": "Pääkaupunki ja sen suurmoskeija, keidaskaupunki Al Ain ja Liwan korkeat dyynit."
+  },
+  {
+   "slug": "north-and-east-coast",
+   "name": "Ras Al Khaimah, Hatta ja itärannikko",
+   "intro": "Hajar-vuoret, Jebel Jaisin huippu, Hattan pato ja Fujairahin Omaninlahden rannat."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Kohteet",
+   "title": "Minne mennä Arabiemiirikunnissa",
+   "description": "Valitse emiraattisi, kunkin tarvitsemat yöt sekä metro, bussit ja tiet, jotka yhdistävät ne."
+  },
+  {
+   "slug": "planning",
+   "name": "Suunnittele matkasi",
+   "title": "Tee tärkeät valinnat ensin",
+   "description": "Maahantulo, vuodenajat, liikenne, kulut, ramadan ja juhlapyhät, ruoka, raha ja turvallisuus."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reitit",
+   "title": "Reitit, joissa on aikaa viipyä",
+   "description": "Seitsemän ja kymmenen päivän suunnitelmat öineen ja siirtymäpäivineen."
+  }
+ ]
+}

@@ -1,0 +1,317 @@
+{
+ "lang": "fi",
+ "source": "transport-uae",
+ "sourceModifiedAt": "2026-11-28",
+ "name": "Liikkuminen Arabiemiirikunnissa",
+ "province": "Dubai, Abu Dhabi, Sharjah ja Ras Al Khaimah",
+ "title": "Emiraattien liikenne: Dubain metro, Etihad Rail, bussit, taksit ja vuokra-autot",
+ "description": "Dubain metro ja nol-kortit, uudet Etihad Railin junat, AED 25 maksavat bussit Dubain ja Abu Dhabin välillä, lentokenttätaksit ja mitä tietää ennen auton vuokraamista.",
+ "searchIntent": "miten liikkua Arabiemiirikunnissa: Dubain metron nol-kortin hinnat, bussi Dubaista Abu Dhabiin E101 E100, Etihad Railin henkilöjuna Dubai Abu Dhabi Fujairah liput, bussi Dubaista Sharjahiin, bussi Dubaista Ras Al Khaimahiin, bussi Abu Dhabista Al Ainiin, Hattan bussi H02, Dubain lentokentän metro ja taksi, Abu Dhabin lentokentän taksi, auton vuokraus Arabiemiirikunnissa, Salik- ja Darb-tietullit",
+ "intro": "Arabiemiirikunnat on niin pieni maa, että jokainen klassinen matka mahtuu yhden tien varrelle: Dubai ja Sharjah vierekkäin Persianlahden rannalla, Abu Dhabi rannikkoa pitkin etelämpänä, Al Ain ja Hatta sisämaassa sekä Ras Al Khaimah ja Fujairah pohjoisessa ja idässä. Dubain sisällä metro hoitaa suurimman osan liikkumisesta, ja emiraattien välillä voit valita julkisten bussien, jotka maksavat AED 12–AED 50, vuonna 2026 liikennöinnin aloittaneiden Etihad Railin henkilöjunien, taksien ja vuokra-auton välillä. Tämä opas käy jokaisen vaihtoehdon läpi vuorollaan ja päättyy varausjärjestykseen seitsemän ja kymmenen päivän reiteille.",
+ "answer": "Dubain sisällä kannattaa ostaa Silver-nol-kortti ja kulkea metrolla. Kortti maksaa AED 25, ja siinä on AED 19 saldoa; matka maksaa matkan pituuden mukaan AED 3, AED 5 tai AED 7,50. Dubain ja Abu Dhabin välillä voit ottaa kaupunkienvälisen bussin E101 Ibn Battutasta Abu Dhabi Main Bus Stationille, AED 25 suuntaansa ja noin 1 tunti 45 minuuttia, tai 57 minuuttia kestävän Etihad Railin junan, jonka liput alkavat AED 39:stä Comfort Classissa. Sharjahiin pääsee Dubain Stadium-bussiasemalta AED 12 maksavalla bussilla. Ras Al Khaimahiin kulkee RAKTAn bussi Dubain Union Bus Stationilta hintaan AED 30 (takaisin Dubaihin AED 27), ja Al Ainiin pääsee Abu Dhabista kerran tunnissa kulkevalla AED 30 maksavalla bussilla. Vuokraa auto vain vuoristoon, itärannikolle tai Liwan aavikolle. Varaa Etihad Railin istumapaikat ensimmäisenä: sen sovellus ja verkkosivusto myyvät lippuja enintään neljä viikkoa etukäteen.",
+ "duration": "Metro, bussit, junat ja taksit 7–10 päivän reitille Dubai–Sharjah–Abu Dhabi–Al Ain–Ras Al Khaimah",
+ "base": "Dubai saapumiseen ja metroon; Abu Dhabi, Al Ain ja Ras Al Khaimah bussilla tai junalla",
+ "season": "Yhteydet toimivat ympäri vuoden; metro kulkee pidempään yleisinä vapaapäivinä ja koko kaupungin juhlien aikaan.",
+ "cta": "Osta Silver-nol-kortti heti saavuttuasi, varaa Etihad Railin istumapaikat heti kun myynti alkaa (enintään neljä viikkoa etukäteen), ja suunnittele pysähdykset [ensimmäisen Arabiemiirikuntien-matkan oppaamme](uae/first-trip-uae) avulla.",
+ "keywords": [
+  "liikkuminen Arabiemiirikunnissa",
+  "Dubain metro nol-kortti",
+  "bussi Dubaista Abu Dhabiin",
+  "Etihad Rail henkilöjuna",
+  "bussi Dubaista Sharjahiin",
+  "auton vuokraus Arabiemiirikunnissa"
+ ],
+ "sections": [
+  {
+   "title": "Millä kulkea kukin osuus",
+   "paragraphs": [
+    "Useimmat matkat yhdistävät täällä neljä kulkutapaa: metron Dubain sisällä, julkiset bussit tai junan emiraattien välillä, taksit viimeiselle osuudelle ja vuokra-auton vain sinne, minne bussit eivät kulje. Taulukko näyttää klassisen reitin jokaiselle osuudelle julkisen vaihtoehdon, matka-ajan ja yhdensuuntaisen hinnan henkeä kohden.",
+    "| Osuus | Julkinen vaihtoehto | Hinta yhteen suuntaan | Liput |\n| --- | --- | --- | --- |\n| Dubain sisällä | Metron punainen ja vihreä linja, raitiovaunu, bussit | AED 3–7,50 nol-kortilla | Metron lipputoimistot ja -automaatit |\n| Dubai – Abu Dhabi | Bussi E101 (Ibn Battuta, noin 1 h 45 min) tai E100 (Al Ghubaiba, noin 2 h 10 min) Abu Dhabi Main Bus Stationille | AED 25 bussissa E101, AED 30 bussissa E100 | RTA:n e-lippu tai asemalta |\n| Dubai – Abu Dhabi, Al Dhaid, Fujairah | Etihad Rail Dubain asemalta (Jumeirah Golf Estates): 57 min Abu Dhabiin, 69 min Fujairahiin | Alkaen AED 39 (Comfort Class) | Etihad Railin sovellus, verkkosivusto, aseman lippuautomaatit |\n| Dubai – Sharjah | Bussi E308 (Stadium, 23–29 min) ja muut E300-linjat Al Jubail Bus Stationille | AED 12 bussissa E308 | nol-kortti |\n| Dubai – Hatta | Bussi H02 (Hatta Express) Dubai Mallilta, noin 1,5 h | AED 25 | nol-kortti |\n| Dubai – Fujairah | Bussi E700 e& (Etisalat) -bussiasemalta, noin 2 h | AED 30 | nol-kortti |\n| Dubai – Ras Al Khaimah | RAKTAn bussi Union Bus Stationilta, noin 2–2,5 h (Dubain suuntaan noin 2 h) | AED 30 (Dubain suuntaan AED 27) | Sayr-sovellus |\n| Abu Dhabi – Al Ain | Capital Express CX90, kerran tunnissa, noin 160 km | AED 30 tavallinen, AED 40 premium | Bussiasemalta |",
+    "Etihad Railin verkosto laajenee yhä. Liwan asema ja Madinat Zayedin asema avautuvat matkustajille 30. marraskuuta 2026, ja matka Abu Dhabista Liwaan kestää noin tunnin ja 20 minuuttia. Liwan radalla kulkee 9. joulukuuta 2026 – 3. tammikuuta 2027 neljä junaa päivässä kumpaankin suuntaan; muiden päivien aikataulut näet Etihad Railin verkkosivuston ajantasaisesta aikataulusta. Al Dhafran muiden asemien on määrä avautua tammikuun 2027 alussa ja Sharjahin aseman 30. maaliskuuta 2027. Kunnes Sharjahin asema avautuu, kulje Dubain ja Sharjahin väliä bussilla."
+   ]
+  },
+  {
+   "title": "Dubain metro, raitiovaunu ja nol-kortti",
+   "paragraphs": [
+    "Dubain metrossa on kaksi linjaa. Punainen linja kulkee Centrepointista Dubain kansainvälisen lentoaseman (DXB) terminaalien 1 ja 3 kautta ja sitten Sheikh Zayed Roadin suuntaisesti Expo 2020 -asemalle; vihreä linja kulkee Deiran ja Bur Dubain läpi suunnilleen Dubai Creekin suuntaisesti, ja linjat kohtaavat Unionin ja BurJumanin asemilla. Junat kulkevat maanantaista torstaihin ja lauantaisin kello 5.00:stä keskiyöhön, perjantaisin kello 5.00:stä seuraavan yön kello 1.00:een ja sunnuntaisin kello 8.00:sta keskiyöhön, ja yleisinä vapaapäivinä ja koko kaupungin juhlien aikaan liikenne jatkuu pidempään. [Dubai-oppaamme](uae/dubai) kertoo, mitkä asemat palvelevat mitäkin nähtävyyksiä.",
+    "Jokaisessa junassa on Gold Class -vaunu, jossa on leveämmät nahkaistuimet Gold-kortin ja Gold-lipun haltijoille, vain naisille ja lapsille tarkoitetut vaunut sekä tavalliset vaunut. Saat ottaa mukaan kaksi matkalaukkua, yhden ison (enintään 81 × 58 × 30 cm) ja yhden pienen (enintään 55 × 38 × 20 cm), jotka on sijoitettava vaunun matkatavaratilaan. Syömisestä ja juomisesta junassa saa AED 100 sakon. Sama sakko koskee istumista vaunussa, joka on varattu muille matkustajaryhmille. Alkoholin kuljettamisesta saa AED 500 sakon.",
+    "Kortti tai lippu leimataan lukijaan sekä sisään että ulos mennessä. Hinta riippuu siitä, kuinka monen vyöhykkeen läpi kuljet, ja vaihto metron, raitiovaunun ja bussin välillä 30 minuutin sisällä lasketaan yhdeksi matkaksi. Silver-kortti sopii lähes jokaiselle matkailijalle. Se maksaa AED 25 sisältäen AED 19 saldoa, on voimassa viisi vuotta ja käy myös busseissa ja RTA:n vesibusseissa; sisään leimaamiseen tarvitset vähintään AED 7,50 saldoa. Paperinen Red-lippu maksaa AED 2, se ladataan matka kerrallaan ja on voimassa 90 päivää. Red-lippuna saa myös vuorokausilipun hintaan AED 20 (Gold Classissa AED 40). Alle 5-vuotiaat tai alle 90 cm pituiset lapset matkustavat metrossa ja raitiovaunussa ilmaiseksi.",
+    "| Lippu | Yksi vyöhyke tai alle 3 km kahden vyöhykkeen alueella (T1) | Seuraavalle vyöhykkeelle (T2) | Kolme vyöhykettä tai enemmän (T3) |\n| --- | --- | --- | --- |\n| Silver-kortti, tavallinen luokka | AED 3 | AED 5 | AED 7,50 |\n| Gold-kortti, Gold Class | AED 6 | AED 10 | AED 15 |\n| Red-lippu, tavallinen luokka | AED 4 | AED 6 | AED 8,50 |",
+    "Osta kortti saavuttuasi terminaalien 1 ja 3 metron lipputoimistoista tai -automaateista ja pidä se koko matkan ajan. Dubain bussit eivät ota vastaan käteistä, joten maksat samalla kortilla myös Hattaan kulkevan H02:n ja Sharjahin linjat. Raitiovaunu kulkee Marinan ja JBR:n kautta ja on yhteydessä punaiseen linjaan. Dubai Creekillä perinteinen abra-vene Bur Dubain ja Deira Old Souqin välillä maksaa AED 1 käteisellä, ja perinneabrat maksavat AED 2."
+   ]
+  },
+  {
+   "title": "Taksit ja kyytisovellukset",
+   "paragraphs": [
+    "Dubain taksamittarilla varustetut taksit ovat kermanvärisiä ja niissä on värilliset katot; vaaleanpunakattoisilla takseilla ajaa naiskuljettaja. Vähimmäismaksu on AED 12 kadulta pysäytetyssä taksissa ja AED 13 sovelluksella tilatussa. Mittari alkaa kadulta pysäytetyssä taksissa AED 5:stä (kello 22.00–6.00 AED 5,50:stä) ja sovellustilauksessa kellonajasta riippuen AED 9:stä–AED 13:sta. Mittariin lisätään matka, odotusaika ja mahdollinen Salik-tietulli. Sharjahin kautta kulkeva matka maksaa AED 20 enemmän. RTA:n taksin voi tilata S'hail-sovelluksella tai Careemin (Hala Taxi), Boltin, Zedin ja Yangon kautta; Uber ja Careem välittävät myös yksityisautoja.",
+    "Abu Dhabin taksit ovat hopeanvärisiä, ja niiden katolla on keltainen kyltti. Voit pysäyttää taksin kadulta, tilata sen TransADin numerosta (600 535 353) tai Abu Dhabi Taxi -sovelluksella tai käyttää Uberia tai Careemia; myös naisille ja alle kymmenvuotiaille lapsille tarkoitettuja perhetakseja voi tilata. Emiraattien välillä taksi ajaa mittarilla kuten mikä tahansa muu kyyti, joten välillä Dubai–Abu Dhabi bussi tai juna on paljon edullisempi. [Naisen yksin matkustamisen oppaamme](uae/solo-female-travel-uae) kertoo naisten takseista ja vaunuista tarkemmin."
+   ]
+  },
+  {
+   "title": "Etihad Rail, uusi kansallinen juna",
+   "paragraphs": [
+    "Arabiemiirikuntien ensimmäiset kansalliset henkilöjunat aloittivat liikenteen Abu Dhabin ja Fujairahin välillä 30. kesäkuuta 2026, ja matka kestää 1 tunnin 45 minuuttia. Syyskuun 30. päivästä 2026 lähtien ne ovat yhdistäneet myös Abu Dhabin, Dubain, Al Dhaidin ja Fujairahin. Abu Dhabista Dubaihin matka kestää 57 minuuttia ja Dubaista Fujairahiin 69 minuuttia. Jokainen matkustaja saa varatun istumapaikan, wifin, pistorasian jokaisen istuimen kohdalla ja tilaa matkatavaroille. Premium Classissa on lisäksi leveämmät istuimet, enemmän jalkatilaa ja maksuttomia virvokkeita.",
+    "Koko verkostossa liput alkavat AED 39:stä Comfort Classissa ja AED 109:stä Premium Classissa, kuten Dubain aseman avajaisissa 28. syyskuuta 2026 ilmoitettiin. Välillä Abu Dhabi–Fujairah Etihad Railin avajaishinnat (23. kesäkuuta 2026) alkavat AED 55:stä Comfort Classissa ja AED 120:stä Premium Classissa. Kummassakin luokassa on kolme hintatasoa: Saver, Value ja Flex. Saver on edullisin, ja sitä myydään vain sovelluksessa, verkkosivustolla ja asiakaspalvelukeskuksen kautta. Value-lipulla voit valita istumapaikan ja muuttaa lippua, ja Flex sallii lisäksi palautuksen. Lippuja myydään enintään neljä viikkoa etukäteen Etihad Railin sovelluksessa ja verkkosivustolla, ja niitä myyvät myös asemien lippuautomaatit. Verkkosivuston reittisuunnittelija ja ajantasainen aikataulu näyttävät kunkin päivän junat ja hinnat Dubain ja Abu Dhabin välillä.",
+    "Katso asemien sijainnit ennen kuin valitset junan ja bussin välillä. Dubain asema on kaupungin eteläosassa, ja kävelysilta yhdistää sen Jumeirah Golf Estatesin metroasemaan. Yksi nol-QR-koodi voi kattaa junan sekä Dubain metron, raitiovaunun ja bussit. Abu Dhabin asema ei ole saarella vaan Mohammed Bin Zayed Cityssä, Dalma Mallia vastapäätä ja Musaffahin bussiaseman vieressä. Sieltä Cornichen tai Saadiyatin hotelliin pääsee taksilla. Kaupunkienväliset bussit pysähtyvät Abu Dhabi Main Bus Stationilla kaupungissa."
+   ]
+  },
+  {
+   "title": "Kaupunkienväliset bussit emiraattien välillä",
+   "paragraphs": [
+    "Neljä RTA:n linjaa yhdistää Dubain Abu Dhabiin ja Al Ainiin: E101 Ibn Battutan bussiasemalta ja E100 Al Ghubaiban bussiasemalta, kumpikin Abu Dhabi Main Bus Stationille, E102 Al Jafiliyasta Musaffahiin ja Abu Dhabin lentoasemalle sekä E201 Al Ghubaibasta Al Ainiin. RTA:n reittisuunnittelijan mukaan E101 maksaa AED 25 ja kestää noin 1 tunnin 45 minuuttia, E100 maksaa AED 30 ja kestää noin 2 tuntia 10 minuuttia ja E201 maksaa AED 30 ja kestää noin 2 tuntia 15 minuuttia. Paluumatkalle Dubaihin Abu Dhabi Mobilityn lipputoimistot sen bussiasemilla ilmoittavat hinnaksi AED 25 kaikilla neljällä linjalla. RTA:n verkkosivustolta ostettu e-lippu varaa istumapaikan ja antaa käyttöösi erillisen nousukaistan; voit ostaa lipun myös asemalta.",
+    "Sharjahiin pääsee useilta Dubain asemilta: E303 Unionista, E306 Al Ghubaibasta, E307 Deira City Centrestä ja E308 Stadiumilta, kaikki Sharjahin Al Jubail Bus Stationille, sekä E307A Abu Hailista Al Qasbaan. E308 maksaa AED 12 suuntaansa ja kestää 23–29 minuuttia. [Sharjah-oppaamme](uae/sharjah) kertoo, mikä pysäkki sopii museoihin ja perinnealueelle.",
+    "Hattan H02 Hatta Express lähtee Dubai Mallin bussiasemalta kahden tunnin välein kello 7.00:stä kello 19.00:ään. Deluxe-linja-autot maksavat AED 25 matkalta, ja matka kestää noin 1,5 tuntia. Hattassa H04 hop-on hop-off -kiertolinja pysähtyy Hatta Wadi Hubilla, Hatta Hill Parkissa, padolla ja Heritage Villagessa 30 minuutin välein kello 7.00:stä kello 21.00:een, ja se maksaa AED 2 pysäkiltä. Unionista Hattaan kulkee myös E16. Lisätietoja on [Hatta-oppaassa](uae/hatta).",
+    "Ras Al Khaimahin liikennevirasto RAKTA ajaa 19 vuoroa päivässä kumpaankin suuntaan Al Dhaitissa sijaitsevan RAKTA-bussiaseman ja Dubain Union Bus Stationin välillä. Bussit Dubaihin lähtevät joka päivä kello 5.00:stä kello 21.00:een hintaan AED 27; osa kulkee suoraan, ja useimmat kulkevat Sharjahin kautta. Paluubussit Unionista kulkevat kello 7.30:stä kello 23.30:een hintaan AED 30. Visit Ras Al Khaimahin mukaan matka kestää Dubaista noin kahdesta kahteen ja puoleen tuntiin ja Dubain suuntaan noin kaksi tuntia. Varaa liput RAKTAn Sayr-sovelluksella. RAKTA ajaa myös kolme bussia päivässä Abu Dhabiin (AED 50; lähdöt kello 9.00, 13.00 ja 17.00) ja perjantaista sunnuntaihin kello 14.00 lähtevän bussin Al Ainiin (AED 47). Fujairahiin pääsee junan lisäksi linjalla E700 Dubain e& (Etisalat) -bussiasemalta hintaan AED 30 noin kahdessa tunnissa.",
+    "Abu Dhabin Capital Express -bussit Al Ainiin, linja CX90, lähtevät Abu Dhabi Main Bus Stationilta kerran tunnissa hintaan AED 30 tai premium-vuorolla AED 40; Al Ainiin on maanteitse noin 160 km. Liwaan matka maksaa AED 35 ja Ruwaisiin AED 37. Abu Dhabin ja Al Ainin kaupunkibusseissa maksetaan AED 2 noustessa sekä 5 filsiä kilometriltä, enintään AED 5 matkalta. Maksat Hafilat-kortilla (AED 10), jota myyvät bussiasemien ja lentoaseman asiakaspalvelupisteet, Lulu-hypermarketit ja korttiautomaatit. [Al Ain -oppaamme](uae/al-ain) kertoo keitaan busseista."
+   ]
+  },
+  {
+   "title": "Lentoasemilta kaupunkiin",
+   "paragraphs": [
+    "Dubain kansainvälisellä lentoasemalla (DXB) punainen linja pysähtyy terminaaleissa 1 ja 3, ja bussit lähtevät terminaalien 1, 2 ja 3 saapuvien matkustajien tasolla olevilta laitureilta. Jokaisessa terminaalissa on ympäri vuorokauden auki oleva Dubai Taxin taksitolppa. Lentokenttätaksit alkavat AED 20:stä (pakettiautolla AED 25:stä), ja siihen lisätään matka; Uber, Careem ja Bolt noutavat matkustajat opastetuista paikoista. Toiselle lentoasemalle, Dubai World Centraliin (DWC), pääsee RTA:n bussilla tai taksilla Ibn Battutan ja Expo 2020:n metroasemilta.",
+    "Abu Dhabin Zayedin kansainväliseltä lentoasemalta (AUH) taksi kaupunkiin maksaa noin AED 70–80 lähtömaksu mukaan lukien, ja luksustaksit odottavat terminaaleilla yötä päivää; osta Hafilat-kortti lentoaseman asiakaspalvelupisteestä, jos aiot käyttää kaupunkibusseja. Bussi E102 yhdistää lentoaseman Dubain Al Jafiliyaan. Sharjahilla (SHJ), Ras Al Khaimahilla (RKT) ja Fujairahilla (FJR) on omat lentoasemansa; ensimmäisen matkan opas vertailee niitä."
+   ]
+  },
+  {
+   "title": "Vuokra-autolla ajaminen",
+   "paragraphs": [
+    "Auto kannattaa Jebel Jaisille, itärannikolle, Hattan vuoristoteille ja Liwan dyyneille, joille bussit kulkevat harvoin. Ison-Britannian hallituksen mukaan brittiläinen kuvallinen ajokortti kelpaa ajamiseen Arabiemiirikunnissa. Saksan mukaan EU-ajokortit hyväksytään yleensä auton vuokraamiseen lyhyellä oleskelulla. Kanadan mukaan kanadalaiset tarvitsevat kansainvälisen ajokortin kaikkialla Arabiemiirikunnissa paitsi Dubaissa. Vuokraamot vaativat yleensä luottokortin eivätkä debit-korttia.",
+    "Tiet ovat erinomaisia, mutta ylinopeus on yleistä, vaikka nopeuskameroita on kaikkialla. Poliisi voi takavarikoida auton rikkeistä, joita muualla pidettäisiin vähäisinä, kuten punaisia päin ajamisesta Abu Dhabissa tai Dubaissa. Auton saaminen takaisin maksaa AED 50 000 sakon lisäksi. Alkoholiraja on nolla. Onnettomuuden jälkeen pysähdy ja soita poliisille. Paikalta poistuminen ennen poliisin saapumista on laitonta, ja säännöt auton siirtämisestä vaihtelevat emiraatista toiseen.",
+    "Dubain teillä on Salik-tulliportteja ja Abu Dhabin teillä Darb-portteja. Darbissa jokainen ylitys maksaa AED 4 kello 7.00–9.00 ja kello 15.00–19.00, paitsi sunnuntaisin ja yleisinä vapaapäivinä. Hiekkamyrskyt ja talven sumu voivat heikentää näkyvyyttä. Aja maastossa vain nelivetoautojen saattueessa; [terveys- ja turvallisuusoppaamme](uae/health-and-safety-uae) kertoo aavikosta ja liikennesäännöistä."
+   ]
+  },
+  {
+   "title": "Varausjärjestys seitsemän ja kymmenen päivän reiteille",
+   "paragraphs": [
+    "[Seitsemän päivän reitillä](uae/uae-7-days) vietetään neljä yötä Dubaissa, josta tehdään päiväretki Sharjahiin, ja kaksi yötä Abu Dhabissa; [kymmenen päivän reitti](uae/uae-10-days) lisää mukaan Ras Al Khaimahin ja Al Ainin. Jos kuljet junalla, varaa se ensimmäisenä, sitten huoneet, ja osta kaikki muu samana päivänä."
+   ],
+   "bullets": [
+    "**Saapuminen DXB:lle:** osta Silver-nol-kortti metroasemalta ja ota punainen linja tai taksi, joka maksaa alkaen AED 20 plus matka.",
+    "**Dubaista Sharjahiin ja takaisin (päiväretki):** bussi Stadiumilta (E308, AED 12) tai Unionista (E303) Al Jubailiin tai taksi, johon lisätään AED 20 Sharjah-maksu.",
+    "**Dubaista Ras Al Khaimahiin (kymmenen päivän reitti):** RAKTAn bussi Union Bus Stationilta, AED 30, varataan Sayr-sovelluksella.",
+    "**Ras Al Khaimahista Abu Dhabiin (kymmenen päivän reitti):** RAKTAn bussi, AED 50; lähdöt kello 9.00, 13.00 tai 17.00.",
+    "**Dubaista Abu Dhabiin (seitsemän päivän reitti):** E101 Ibn Battutasta, AED 25 suuntaansa, tai Etihad Rail Dubain asemalta alkaen AED 39, sitten taksi Mohammed Bin Zayed Citystä.",
+    "**Abu Dhabista Al Ainiin (kymmenen päivän reitti):** Capital Express CX90, kerran tunnissa, AED 30.",
+    "**Kotiinlento:** Zayedin kansainväliseltä lentoasemalta, jonne pääsee kaupungista taksilla noin AED 70–80, tai takaisin DXB:lle bussilla tai junalla."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Miten pääsen Dubaista Abu Dhabiin ilman autoa?",
+   "a": "Ota bussi E101 Ibn Battutasta Abu Dhabi Main Bus Stationille, AED 25 suuntaansa ja noin 1 tunti 45 minuuttia, tai Etihad Railin juna Dubain asemalta, 57 minuuttia, liput alkaen AED 39 Comfort Classissa. E100 Al Ghubaibasta kestää noin 2 tuntia 10 minuuttia. Juna saapuu Abu Dhabiin Mohammed Bin Zayed Cityyn, saaren ulkopuolelle, joten useimmat matkailijat jatkavat perille taksilla."
+  },
+  {
+   "q": "Minkä nol-kortin ostan Dubaissa?",
+   "a": "Silver-kortin: AED 25 sisältäen AED 19 saldoa, ja se käy metrossa, raitiovaunussa, busseissa ja RTA:n vesibusseissa. Matkat maksavat matkan pituuden mukaan AED 3, AED 5 tai AED 7,50."
+  },
+  {
+   "q": "Mihin aikaan Dubain metro kulkee?",
+   "a": "Maanantaista torstaihin ja lauantaisin kello 5.00:stä keskiyöhön, perjantaisin kello 5.00:stä seuraavan yön kello 1.00:een ja sunnuntaisin kello 8.00:sta keskiyöhön; yleisinä vapaapäivinä liikenne jatkuu pidempään."
+  },
+  {
+   "q": "Kulkeeko Dubain ja Abu Dhabin välillä juna?",
+   "a": "Kyllä. Etihad Rail on liikennöinyt henkilöjunilla Abu Dhabin, Dubain, Al Dhaidin ja Fujairahin välillä 30. syyskuuta 2026 lähtien. Lippuja myydään enintään neljä viikkoa etukäteen sen sovelluksessa ja verkkosivustolla."
+  },
+  {
+   "q": "Miten pääsen Dubaista Ras Al Khaimahiin?",
+   "a": "RAKTAn bussit lähtevät Dubain Union Bus Stationilta kello 7.30:stä kello 23.30:een hintaan AED 30 ja takaisin Ras Al Khaimahista kello 5.00:stä kello 21.00:een hintaan AED 27. Matka Dubaista kestää noin kahdesta kahteen ja puoleen tuntiin. Varaa Sayr-sovelluksella."
+  },
+  {
+   "q": "Voinko ajaa Arabiemiirikunnissa omalla ajokortillani?",
+   "a": "Brittiläinen kuvallinen ajokortti kelpaa, ja EU-ajokortit hyväksytään yleensä auton vuokraamiseen lyhyellä oleskelulla. Kanadan mukaan sen kansalaiset tarvitsevat kansainvälisen ajokortin paitsi Dubaissa. Alkoholiraja on nolla."
+  }
+ ],
+ "food": [],
+ "hotelBases": [],
+ "offers": [],
+ "sources": [
+  {
+   "label": "Dubai Airports: metro DXB:llä",
+   "supports": "Punaisen linjan asemat DXB:n terminaaleissa 1 ja 3; metron aukioloajat maanantaista torstaihin kello 5.00:stä keskiyöhön, perjantaina kello 5.00:stä kello 1.00:een, lauantaina kello 5.00:stä keskiyöhön, sunnuntaina kello 8.00:sta keskiyöhön, pidempään yleisinä vapaapäivinä ja koko kaupungin juhlien aikaan; punainen ja vihreä linja; liput ja nol-kortit terminaalien 1 ja 3 lipputoimistoista ja -automaateista; DWC:lle RTA:n bussilla tai taksilla Ibn Battutan ja Expo 2020:n metroasemilta."
+  },
+  {
+   "label": "Dubai Airports: taksi DXB:llä",
+   "supports": "Dubai Taxin taksitolpat jokaisessa terminaalissa ympäri vuorokauden; Uber, Careem ja Bolt noutavat opastetuista paikoista."
+  },
+  {
+   "label": "Dubai Airports: bussi DXB:llä",
+   "supports": "Bussilaiturit terminaalien 1, 2 ja 3 saapuvien tasolla; busseissa tarvitaan nol-kortti, käteistä ei hyväksytä; nol-kortteja myydään terminaaleissa ja metroasemilla."
+  },
+  {
+   "label": "Roads and Transport Authority (RTA): tietoa Dubain metrosta",
+   "supports": "Punainen ja vihreä linja; Gold Class -vaunut, joissa leveät nahkaistuimet, naisten ja lasten vaunut, tavalliset vaunut; kaksi matkalaukkua matkustajaa kohden, 81 × 58 × 30 cm ja 55 × 38 × 20 cm; sakot: AED 100 syömisestä ja juomisesta paikoissa, joissa se ei ole sallittua, ja istumisesta tietyille matkustajaryhmille varatuilla alueilla, AED 500 alkoholijuomien kuljettamisesta."
+  },
+  {
+   "label": "RTA: Dubain metron ja raitiovaunun hinnat, sakot ja käytöstavat (esite, PDF)",
+   "supports": "Silver- ja Gold-kortit AED 25, joissa AED 19 saldoa, voimassa 5 vuotta; matkojen hinnat T1/T2/T3: Silver AED 3/5/7,5, Gold AED 6/10/15, Red-lippu AED 4/6/8,5 sekä AED 2 lipun hinta; Red-lippu voimassa 90 päivää; 1 päivän lippu AED 20 tavallinen, AED 40 Gold; hintatasojen määritelmät; vähimmäissaldo AED 7,5; 30 minuutin vaihdot; alle 5-vuotiaat tai alle 90 cm pituiset lapset ilmaiseksi."
+  },
+  {
+   "label": "RTA: nol-hinnat",
+   "supports": "Hinnat ylitettyjen vyöhykkeiden määrän mukaan; metron ja bussin välinen vaihto 30 minuutin sisällä veloitetaan yhtenä matkana; nol-kortti käy vesibussissa; Red-lipun enimmäishinta AED 8,50."
+  },
+  {
+   "label": "RTA: taksit Dubaissa",
+   "supports": "Tavalliset taksit, perhetaksit, naisten taksit, People of Determination -taksit, lentokenttätaksit ja Safe Hands -taksit; vähimmäismaksu AED 12 kadulta pysäytettynä ja AED 13 sovelluksella tilattuna; AED 20 lisämaksu Sharjahin kautta kuljettaessa; tilaus Careemin (Hala Taxi), Boltin, Zedin ja Yangon kautta; taksijono DXB:n saapuvien tasolla, maksu mittarin mukaan."
+  },
+  {
+   "label": "RTA: taksien hinnat",
+   "supports": "Kadulta pysäytetyn taksin aloitusmaksu AED 5 (6.00–22.00) ja AED 5,5 (22.00–6.00); sovellustilauksen aloitusmaksut AED 9, 10 tai 13 kellonajan mukaan; Dubain lentoasemien aloitusmaksu AED 20 tavallinen ja AED 25 pakettiauto; hinta = perusmaksu + km + odotus + Sharjah-maksu + Port Rashid -maksu + Salik + Darb."
+  },
+  {
+   "label": "RTA: bussilinjaluettelo (PDF, marraskuu 2026)",
+   "supports": "E100 Al Ghubaiba–Abu Dhabi CBS; E101 Ibn Battuta–Abu Dhabi CBS; E201 Al Ghubaiba–Al Ain; E303 Union–Al Jubail; E306 Ghubaiba–Al Jubail; E307 Deira City Centre–Al Jubail; E307A Abu Hail–Al Qasba; E308 Stadium–Al Jubail; E16 Union–Hatta; H02 Dubai Mall–Hatta; H04 Hattan hop on hop off; E700 Etisalat–Fujairah."
+  },
+  {
+   "label": "RTA: kaupunkienvälisten bussien e-liput",
+   "supports": "E-liput linjoille E101 Ibn Battuta–Abu Dhabi, E102 Jafliya–Musaffah/Abu Dhabin lentoasema, E100 Ghubaiba–Abu Dhabi ja E201 Ghubaiba–Al Ain; oma nousukaista ja odotustila asemilla."
+  },
+  {
+   "label": "RTA: uusi bussilinja Dubain ja Sharjahin välille (uutinen, 2025)",
+   "supports": "Linja E308 Stadium Bus Stationilta Sharjahin Al Jubail Bus Stationille 2. toukokuuta 2025 alkaen; hinta yhteen suuntaan AED 12."
+  },
+  {
+   "label": "Dubai Media Office: RTA avaa pikalinjan ja matkailijabussilinjan Hattaan (2023)",
+   "supports": "H02 Hatta Express Dubai Mall Bus Stationilta Hatta Bus Stationille kahden tunnin välein, deluxe-linja-autot, AED 25; H04 Hatta Hop on Hop off 30 minuutin välein Hatta Wadi Hubin, Hatta Hill Parkin, Hattan padon ja Heritage Villagen kautta, AED 2 pysäkiltä."
+  },
+  {
+   "label": "RTA: Dubain bussien aikataulut, Hattan bussit",
+   "supports": "H02 Dubai Mall Bus Stationilta Hatta Bus Stationille päivittäin kello 7.00–19.00, kahden tunnin välein, AED 25 matkalta; H04 Hatta Hop on Hop off päivittäin kello 7.00–21.00, 30 minuutin välein, AED 2 pysäkiltä."
+  },
+  {
+   "label": "Visit Hatta: suunnittele vierailusi",
+   "supports": "H02 Dubai Mallilta Hatta Main Bus Stationille noin 1,5 tunnissa, AED 25 nol-kortilla."
+  },
+  {
+   "label": "Abu Dhabi Mobility: emiraattien väliset yhteydet",
+   "supports": "Dubai AED 25 linjoilla E100, E101 ja E102 Abu Dhabi Main Bus Stationilta ja E201 Al Ain Main Bus Stationilta; Sharjah AED 30; Ajman ja Ras Al Khaimah AED 35; liput asemien asiakaspalvelupisteistä."
+  },
+  {
+   "label": "Abu Dhabi Mobility: kaupunkienväliset yhteydet",
+   "supports": "Al Ain AED 30 tavallinen ja AED 40 premium, vuoroja kerran tunnissa; Al Dhafra AED 30, Liwa AED 35, Al Ruwais AED 37; liput asemien asiakaspalvelupisteistä."
+  },
+  {
+   "label": "Abu Dhabi Mobility: joukkoliikenteen hinnat",
+   "supports": "Tavallinen liikenne Abu Dhabissa, Al Ainissa ja Al Dhafrassa: AED 2 nousumaksu sekä 5 filsiä kilometriltä, enintään AED 5 matkalta; ilmainen 10-vuotiaille ja sitä nuoremmille lapsille; kaupunkienväliset matkat eivät kuulu ilmaisiin vaihtoihin."
+  },
+  {
+   "label": "Abu Dhabi Mobility: Hafilat-älykortit",
+   "supports": "Nimetön Hafilat-kortti AED 10; myynnissä korttiautomaateissa, Lulu-hypermarketeissa, Abu Dhabi and Al Ain Cooperative Societyssä sekä bussiasemien ja lentoaseman asiakaspalvelupisteissä."
+  },
+  {
+   "label": "Abu Dhabi Mobility: Darb-maksut",
+   "supports": "AED 4 ylitykseltä kello 7.00–9.00 ja 15.00–19.00, paitsi sunnuntaisin ja virallisina vapaapäivinä."
+  },
+  {
+   "label": "Experience Abu Dhabi: taksit",
+   "supports": "Hopeanväriset taksit, joiden katolla keltainen kyltti; TransAD 600 535 353 ja Abu Dhabi Taxi -sovellus; perhetaksit; Uber ja Careem; lentoasemalta kaupunkiin noin AED 70–80 lähtömaksu mukaan lukien; luksustaksit terminaaleilla ympäri vuorokauden."
+  },
+  {
+   "label": "Experience Abu Dhabi: Etihad Rail",
+   "supports": "Abu Dhabin asema Mohammed Bin Zayed Cityssä Dalma Mallia vastapäätä ja Musaffah Bus Stationin vieressä; Saver-, Value- ja Flex-vaihtoehdot kummassakin luokassa; Comfort Classin ja Premium Classin ominaisuudet; liput enintään neljä viikkoa etukäteen Etihad Railin sivustolla ja sovelluksessa; Abu Dhabi–Fujairah alkaen AED 55 ja AED 120."
+  },
+  {
+   "label": "Etihad Rail: henkilöliikenne",
+   "supports": "Yhteydet Abu Dhabin, Dubain, Al Dhaidin ja Fujairahin välillä; Sharjahin asema avautuu 30. maaliskuuta 2027."
+  },
+  {
+   "label": "Etihad Rail: ensimmäiset maksavat matkustajat (30. kesäkuuta 2026)",
+   "supports": "Ensimmäinen vuoro Fujairahista kello 5.34 Mohammed Bin Zayed Cityyn kello 7.19 30. kesäkuuta 2026; taattu istumapaikka, wifi, pistorasiat jokaisella istuimella, matkatavararajat, Premium Class; liput verkkosivustolta ja sovelluksesta."
+  },
+  {
+   "label": "Etihad Rail: MBZ Cityn aseman avaaminen",
+   "supports": "Matka-aika Abu Dhabi–Fujairah 1 tunti 45 minuuttia; Dubain ja Al Dhaidin asemat 30. syyskuuta 2026 alkaen; hinnat Abu Dhabi–Fujairah alkaen AED 55 Comfort ja AED 120 Premium."
+  },
+  {
+   "label": "Dubai Media Office: Etihad Railin Dubain asema avataan (28. syyskuuta 2026)",
+   "supports": "Yhteydet Abu Dhabin, Dubain ja Fujairahin välillä 30. syyskuuta 2026 alkaen; liput sovelluksesta, verkkosivustolta ja asemien automaateista; hinnat alkaen AED 39 Comfort ja AED 109 Premium; kävelysilta yhdistää Dubain aseman Jumeirah Golf Estatesin metroasemaan; yksi nol-QR-koodi junaan, metroon, raitiovaunuun ja bussiin."
+  },
+  {
+   "label": "Etihad Rail: varaussivusto",
+   "supports": "Varaussivusto, jossa on reittisuunnittelija ja ajantasainen aikataulu, joka näyttää kunkin päivän junat ja hinnat."
+  },
+  {
+   "label": "RAK Transport Authority: joukkoliikenne",
+   "supports": "RAK–Dubain Union Bus Station päivittäin kello 5.00–21.00, AED 27, suoraan tai Sharjahin kautta; Dubain Union–RAK kello 7.30–23.30, AED 30; RAK–Abu Dhabi AED 50, lähdöt kello 9.00, 13.00 ja 17.00; RAK–Al Ain perjantaista sunnuntaihin kello 14.00, AED 47; varaus Sayr-sovelluksella."
+  },
+  {
+   "label": "GOV.UK: Arabiemiirikuntien matkustustiedote",
+   "supports": "Brittiläinen kuvallinen ajokortti kelpaa ajamiseen; ylinopeus yleistä nopeuskameroista huolimatta; alkoholiraja nolla; auton takavarikointi, vapautusmaksu AED 50 000 sakon lisäksi; onnettomuuden jälkeen pysähdyttävä ja soitettava poliisille; auton siirtämistä koskevat säännöt emiraateittain; Dubain taksit kermanvärisiä värillisin katoin, vaaleanpunaiset katot naiskuljettajille; Abu Dhabin taksit hopeanvärisiä; aavikkomatkat vain nelivetoautolla (4x4)."
+  },
+  {
+   "label": "Auswärtiges Amt: Vereinigte Arabische Emirate, Reise- und Sicherheitshinweise",
+   "supports": "Tiet erittäin hyvässä kunnossa; auto takavarikoidaan punaisia päin ajamisen jälkeen Abu Dhabissa ja Dubaissa, vapautus hintaan AED 50 000; alkoholiraja nolla; EU-ajokortti hyväksytään yleensä auton vuokraamiseen lyhyellä oleskelulla; vuokraamiseen tarvitaan yleensä luottokortti (ei debit-kortti)."
+  },
+  {
+   "label": "Kanadan hallitus: Arabiemiirikuntien matkustustiedote",
+   "supports": "Kansainvälinen ajokortti tarvitaan ajamiseen ja vuokraamiseen paitsi Dubaissa; tieolosuhteet erinomaiset; hiekkamyrskyt ja sumu; maastoajo vain nelivetoautojen (4x4) saattueessa."
+  },
+  {
+   "label": "Abu Dhabi Media Office: Etihad Railin Liwan ja Madinat Zayedin asemat (27. marraskuuta 2026)",
+   "supports": "Liwan ja Madinat Zayedin asemat ottavat vastaan matkustajia 30. marraskuuta 2026 alkaen; kahdeksan vuoroa päivässä Liwan asemalle ja sieltä pois (neljä menoon, neljä paluuseen) 9. joulukuuta 2026 – 3. tammikuuta 2027; Abu Dhabista Liwaan noin tunti ja 20 minuuttia; Al Dhafran muiden asemien on määrä avautua tammikuun 2027 alussa."
+  },
+  {
+   "label": "RTA: Dubain metrohanke (punainen ja vihreä linja)",
+   "supports": "Punainen linja Centrepointista Expo 2020 -asemalle, suurimmaksi osaksi Sheikh Zayed Roadin suuntaisesti; kaksi vaihtoasemaa vihreän linjan kanssa, Union ja Bur Juman (RTA kirjoittaa yhteen); vihreä linja Deiran ja Bur Dubain läpi, yleensä Dubai Creekin suuntaisesti."
+  },
+  {
+   "label": "RTA: valitse oikea nol-kortti",
+   "supports": "Silver- ja Gold-kortit AED 25 sisältäen AED 19 saldoa; Gold-kortilla pääsee Gold Class -vaunuun kaksinkertaiseen tavalliseen hintaan; Red-lippu AED 2, ladattavissa enintään 10 matkalle tai 5 vuorokausilipulle."
+  },
+  {
+   "label": "RTA Wojhati: reittisuunnittelija (kaupunkienväliset bussit)",
+   "supports": "RTA:n reittisuunnittelija, keskipäivän haut: E101 Ibn Battuta–Abu Dhabi Main Bus Station 1 h 45 min, AED 25, molempiin suuntiin; E100 Al Ghubaiba–Abu Dhabi 2 h 10 min, AED 30, molempiin suuntiin; E201 Al Ghubaiba–Al Ain Main Bus Station 2 h 15 min, AED 30; E308 Stadium–Al Jubail 23–29 min, AED 12; E700 e& (Etisalat)–Fujairah noin 2 h, AED 30."
+  },
+  {
+   "label": "Abu Dhabi Mobility: Capital Expressin aikataulu (PDF)",
+   "supports": "Linja CX90 Abu Dhabi Main Bus Stationin ja Al Ain Bus Stationin välillä."
+  },
+  {
+   "label": "Experience Abu Dhabi: Al Ainin muinainen maailma",
+   "supports": "Al Ain on noin 160 km:n päässä Abu Dhabin kaupungista."
+  },
+  {
+   "label": "Roads and Transport Authority: vesiliikenne",
+   "supports": "Perinteinen abra AED 1 matkustajalta matkalta, maksetaan käteisellä; perinneabrat AED 2."
+  },
+  {
+   "label": "Visit Ras Al Khaimah: kaupunkienvälinen bussiliikenne",
+   "supports": "Kaupunkienväliset bussit lähtevät Ras Al Khaimah Transport Authorityn bussiasemalta Al Dhaitissa Ras Al Khaimahissa."
+  },
+  {
+   "label": "Visit Ras Al Khaimah: matkatietoa",
+   "supports": "Bussi Dubaista (Union) Ras Al Khaimahiin kerran tunnissa kello 7.30–23.30, noin 2–2,5 tuntia, AED 30; Ras Al Khaimahista Dubaihin bussilla yleensä noin 2 tuntia."
+  }
+ ],
+ "airport": {
+  "name": "Dubain kansainvälinen lentoasema",
+  "onward": "Punainen metrolinja pysähtyy terminaaleissa 1 ja 3; lentokenttätaksit alkavat AED 20:stä (pakettiautolla AED 25:stä), ja siihen lisätään matka."
+ },
+ "photos": {
+  "transport-uae-1": {
+   "alt": "Sinivalkoinen Dubain raitiovaunu korotetun laiturin pysäkillä kirkkaan taivaan alla",
+   "caption": "Dubain raitiovaunu pysäkillä; kyltit opastavat metroon."
+  },
+  "transport-uae-2": {
+   "alt": "Dubain metrojuna korotetulla radalla toimistotornien välissä",
+   "caption": "Dubain metrojuna vihreällä linjalla lähellä Dubai Healthcare Cityn asemaa."
+  },
+  "transport-uae-3": {
+   "alt": "Kermanvärisiä Dubain takseja punaisin ja vihrein katoin risteyksessä Bur Dubaissa",
+   "caption": "Taksamittarilla varustettuja Dubain takseja Bur Dubaissa."
+  },
+  "transport-uae-4": {
+   "alt": "Turkoosi linjan 56 julkinen bussi pysäkillä Abu Dhabissa",
+   "caption": "Julkinen bussi Abu Dhabissa; maksu Hafilat-kortilla."
+  },
+  "transport-uae-6": {
+   "alt": "Liikennettä Dubain Sheikh Zayed Roadilla (E11) sinisten liittymän 47 opasteiden alla, taustalla torneja",
+   "caption": "Sheikh Zayed Road (E11), Dubain päämoottoritie, joka jatkuu Abu Dhabiin."
+  }
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-28",
+  "translator": "Claude"
+ }
+}
