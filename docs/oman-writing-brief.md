@@ -64,8 +64,9 @@ thread prechecks afterwards, so record honestly what you could and could not ver
 - Money (OMR = 1,000 baisa, cards, ATMs, tipping, VAT 5%): owner money-oman. Safety/advisories: health-and-safety-oman.
 - Ras al Jinz turtle reserve tickets and times: owner sur-and-ras-al-jinz (rasaljinz-turtlereserve.com / official).
 - Ramadan and Eid 2027 dates, National Day: owner festivals-and-events-oman.
-- Prices: only from a dated, local official/operator/booking page you read today. Aggregator prices (KAYAK, Booking
-  listing summaries) are not official sources: use the hotel's own site or say whose price it is. No invented
+- Prices: only from a dated, local official/operator/booking page you read today. A hotel `rate` or a room price in a budget may
+  come from the hotel's own page or a booking-site page for that hotel (or "about" with its basis), with the date
+  read. Booking sites never supply star ratings, addresses, landmarks, distances or descriptions: use the hotel's site. No invented
   prices, times, hours.
 
 ## Research tools
