@@ -231,3 +231,11 @@ Open items:
 Hard sentences for translators: "six and a half hours on Mwasalat's 2023 timetable" (keep the year and
 attribution); "can be fined up to OMR 10 a day" (a maximum, not a flat charge); "at most 14 days and cannot
 be extended"; the Al Minhad sentence (keep the highway numbers).
+
+## Translation precheck of the batch-2 guides (2026-11-28)
+
+Independent checkers who translated none of the strings; statuses stay `translated` (review is a separate stage).
+
+- pt cs hu ro (precheck, x-pc1-c 859637fa): independent translation precheck (pt cs hu ro) of dubai-to-muscat-overland and oman-14-days. Booking-critical: cs dubai sections[0].paragraphs[3] advisory reversed ("does not advise against" read as "does not recommend"), fixed. ro two advisory sentences weakened "advises against" to "nu recomandă", now "recomandă evitarea". Also hu Day 9 order and two idioms, four cs grammar/consistency fixes (Hadžar), two ro grammar fixes. cs "USD 60–61" workaround undone; oman-14-days sources[24]/[34] workarounds remain (checker still rejects "Ultimax 98 OMR 0,399" and "OMR 3 over 12" natural forms). Sample 150 rows/lang (oman 64): 0 errors (seeds 4101-4104).
+- de fr it es sv (precheck, x-pc1-a ddc5fe41): precheck de/fr/it/es/sv of dubai-to-muscat-overland and oman-14-days: full fidelity read, 15 strings fixed. Booking-critical: de Al Ain bus stations given the right gender (8 strings); it cut-off times "al più tardi verso le" (4). Fuel-price workaround in oman-14-days sources[24] stays (checker reads "Ultimax 98" as a price). Advisories match the English. Samples (seed 7311, 107 long strings per language) 0 errors.
+- nl da no fi pl (precheck, x-pc1-b 20444a28): precheck of dubai-to-muscat-overland and oman-14-days in nl da no fi pl. 29 strings fixed (nl 5, da 1, no 6, fi 4, pl 14). Booking-critical: fi sources[14] stated the single-entry visa rule the wrong way round. no "alle" and pl "wszelkie" removed from Canada's non-essential advice (same pl wording remains in other reviewed Oman pl files: sweep needed). Also "Al-Ajn" to Al Ain, Zayed/sheik spelling, nl Omanieten, pl case errors. Sample seeds 7301–7305, pool seed 9150.

@@ -334,3 +334,11 @@ English fixes from the region-data checks (plan `.work/region/guide-fixes-plan.m
   it comes to €50") and the overnight-fee bullet. Translators keep "charged daily" as a condition.
 - Checks: article_check OK; edition_lint egypt 0 errors; generate + validate pass (2162 pages, 0 indexable); unit
   tests 337 OK.
+
+## Translation precheck of the batch-2 guides (2026-11-28)
+
+Independent checkers who translated none of the strings; statuses stay `translated` (review is a separate stage).
+
+- pt cs hu ro (precheck, x-pc1-c 859637fa): precheck (pt cs hu ro) of red-sea-diving-egypt. Booking-critical: cs faqs[5].a advisory reversed, fixed. hu photo 3 alt aranymakréla (mahi-mahi) -> tüskésmakréla. Two hu fitness sentences, one cs grammar, one ro wording. 30 sample rows/lang: 0 errors.
+- de fr it es sv (precheck, x-pc1-a ddc5fe41): precheck de/fr/it/es/sv of red-sea-diving-egypt: 2 fixes (sv English gloss removed, de photo 3 fish name). South Sinai advisory strengths match. Fish names low-confidence. Samples (seed 7312, 50/lang) 0 errors.
+- nl da no fi pl (precheck, x-pc1-b 20444a28): precheck of red-sea-diving-egypt in nl da no fi pl. 19 strings fixed (fi 16, pl 2, nl 1): fi "sukellusvene" (submarine) for dive boat in 9 strings, now "sukellusalus"; fi species names pyörijädelfiini, valkoevähai; fi sources[27] label aligned with Jordan. Seeds 7401–7405, pool 9150.

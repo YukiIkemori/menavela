@@ -427,3 +427,15 @@ so only the English page is built; Turkey stays hidden.
   update them with their translations. Food TRY 2,500 a day rests on restoranim.net ranges (third-party, not per person),
   below the edition's TRY 3,100. Room rates low-season; Turkcell TRY 1,800 campaign ends 31 December 2026; Kaş–Antalya
   times are December's. Polish: no Fethiye dish in the food box; day 9 on your own has no transport line; 63 sources.
+
+## Translation precheck of the batch-2 guides (2026-11-28)
+
+Independent checkers who translated none of the strings; statuses stay `translated` (review is a separate stage).
+
+- pt cs hu ro (precheck, x-pc1-c 859637fa): precheck (pt cs hu ro) of turkish-coast-10-days, strings changed by 0426410c in kas and turkey-14-days, photo strings from 7ab0b377. One fix: ro food[0].description "dulci" -> "nepicante". 30 rows/lang: 0 errors.
+- de fr it es sv (precheck, x-pc1-a ddc5fe41): precheck de/fr/it/es/sv of turkish-coast-10-days plus strings changed by 0426410c in kas and turkey-14-days and the photo 1 caption: no fixes. Samples (seed 7313, 51/lang) 0 errors.
+- nl da no fi pl (precheck, x-pc1-b 20444a28): precheck of turkish-coast-10-days, the 0426410c kas/turkey-14-days deltas and the 7ab0b377 photo 1 strings in nl da no fi pl. 5 fixes (fi 3, pl 1, nl 1). Seeds 7501–7505, pool 9150.
+
+## transport-turkey: Fethiye–Kaş row (2026-11-28)
+
+The bus table row and its source note now give about 110 km and about 2 hours (Pamukkale Turizm page re-read 2026-11-28, as in kas and turkey-14-days), in English and all 14 overlays (numbers and duration unit only). Claims ledger: old table claim moved to resolved as fixed, new one ok.

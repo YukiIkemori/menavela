@@ -365,3 +365,18 @@ here; the changed strings were carried into all 14 overlays by stable IDs (no MT
 - English: `review.notes` lines added to the three guides; claims ledger re-extracted, 10 changed sentences given
   verdicts (8 ok with quotes, 2 general: the return-time inference and the cost-table arithmetic);
   `claims.py check uae` 0 problems. Overlays stay `translated` for the independent translation review.
+
+## Translation precheck of the batch-2 guides (2026-11-28)
+
+Independent checkers who translated none of the strings; statuses stay `translated` (review is a separate stage).
+
+- pt cs hu ro (precheck, x-pc1-c 859637fa): photo 4 strings from 7ab0b377 correct in pt cs hu ro.
+- nl da no fi pl (precheck, x-pc1-b 20444a28): uae-and-oman-10-days photo 4 strings correct in nl da no fi pl.
+
+## Translation precheck of the batch-2 guides, round 2 (2026-11-28)
+
+Independent checkers who translated none of the strings; statuses stay `translated` (review is a separate stage).
+
+- pt cs hu ro (precheck, x-pc2-c 396aac84): fix-round strings (9d5550ba/a8f0ad92/b863d349) prechecked in pt cs hu ro: one fix, pt dubai-stopover sections[7].p0 "Uma noite lá" -> "Um serão lá".
+- nl da no fi pl (precheck, x-pc2-b 2104fce5): fix-round strings (a8f0ad92, b863d349) correct in nl da no fi pl.
+- de fr it es sv (precheck, x-pc2-a 93a9e1a3): fix-round strings correct in de fr it es sv; 3 clarity fixes (de "gegen Mitternacht", comma in the Terminal 2 / AED 35 FAQ in de and sv).

@@ -179,3 +179,11 @@
   `uae/uae-and-oman-10-days-4`, and `where-to-go-in-the-middle-east-june-3` that of `turkey/turkey-14-days-1`.
 - Hub copy in `content/middle-east/country.json` still says "by month" only; not changed here (translation thread).
 
+
+## Translation precheck of the batch-2 guides, round 2 (2026-11-28)
+
+Independent checkers who translated none of the strings; statuses stay `translated` (review is a separate stage).
+
+- pt cs hu ro (precheck, x-pc2-c 396aac84): precheck of travel-during-ramadan-middle-east and desert-camps-middle-east, pt cs hu ro (~300 paths/lang; month guides not touched). Fixes: hu 3 (France "formally": "hivatalosan" -> "nyomatékosan" in desert sections[5].p1 and sources[41]; Ramadan faqs[1].a Ön form). Dates and advisories correct. Open: pt/ro descriptions shorten "on or around" to "around". Sample seed 1128241 (71): 0/71 after fixes.
+- nl da no fi pl (precheck, x-pc2-b 2104fce5): precheck of the two theme guides, nl da no fi pl (month guides untouched): full read plus sample (seed 6203, 71/lang). 20 fixes (Ramadan fi 4, pl 2, no 2, nl 2; desert fi 2, pl 6, no 1). Advice-critical: fi France "formally" virallisesti -> ehdottomasti. Also pl licensed -> approved operators, no labour act name, Sheikh Zayed forms, fi "expected" restored, fi bayram dates, pl case errors.
+- de fr it es sv (precheck, x-pc2-a 93a9e1a3): precheck of the two theme guides, de fr it es sv (month guides untouched): samples 30 rows/lang (seeds 91128221–91128225). 12 fixes (de 3, fr 4, es 4, sv 3). Booking-relevant: camp arrival "by midday" had become "around midday" in fr/es/sv; sv Laylat al-Qadr date ("natten den 5 mars 2027"). Also de description articles, es "a primera hora de la noche"/"segundo semestre", fr 24-hour times, camp access roads (de, fr).
