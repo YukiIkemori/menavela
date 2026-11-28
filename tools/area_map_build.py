@@ -19,7 +19,9 @@ grown by "pad" degrees (default 0.03) towards the sea and cut to the coast of si
 the other parts larger than "minPart" square degrees (default 0.01) go in "more", and every point is put
 in the area it falls in. Points are places (kind city, or gateway for a city with an international airport)
 looked up in Nominatim as above. "pages" maps each guide that carries the map to its afterSection, so one
-spec writes the same map into several guides of the country.
+spec writes the same map into several guides of the country. An area's optional "clip" maps a
+listed province code to [minLon, minLat, maxLon, maxLat]. Two areas may list the same province if
+their clipped claims partition its geometry without overlapping interiors.
 """
 import json, math, sys, time, urllib.parse, urllib.request
 from pathlib import Path
@@ -97,6 +99,36 @@ def point_rows(pts):
     return rows
 
 
+def province_claims(provinces, areas):
+    """Resolve each area to the portions of its listed provinces that it owns."""
+    claimed = {}
+    by_area = {}
+    for area in areas:
+        aid, codes = area['id'], area['provinces']
+        clips = area.get('clip', {})
+        if set(clips) - set(codes):
+            raise ValueError(f'{aid}: clip must refer to a listed province')
+        missing = set(codes) - provinces.keys()
+        if missing:
+            raise ValueError(f'{aid}: unknown provinces {sorted(missing)}')
+        owned = {}
+        for code in codes:
+            portion = provinces[code]
+            if code in clips:
+                bounds = clips[code]
+                if len(bounds) != 4 or not (bounds[0] < bounds[2] and bounds[1] < bounds[3]):
+                    raise ValueError(f'{aid}: invalid clip for {code}')
+                portion = portion.intersection(sbox(*bounds))
+                if portion.area == 0:
+                    raise ValueError(f'{aid}: clip does not cover any part of {code}')
+            if code in claimed and claimed[code].intersection(portion).area > 0:
+                raise ValueError(f'{aid}: overlapping claims on {code}')
+            claimed[code] = claimed[code].union(portion) if code in claimed else portion
+            owned[code] = portion
+        by_area[aid] = owned
+    return by_area
+
+
 if spec.get('scale') == 'country':
     ADM = ROOT / '.work' / 'geo' / 'ne_10m_admin_1.geojson'
     if not ADM.exists():
@@ -108,6 +140,15 @@ if spec.get('scale') == 'country':
         if f['properties']['iso_3166_2'].startswith(cc.upper() + '-'):
             prov.setdefault(f['properties']['iso_3166_2'], []).append(gshape(f['geometry']).buffer(0))
     prov = {c: unary_union(g) for c, g in prov.items()}
+    try:
+        claims = province_claims(prov, spec['areas'])
+    except ValueError as ex:
+        sys.exit(str(ex))
+    clipped = any(a.get('clip') for a in spec['areas'])
+    if clipped:
+        from shapely import set_precision
+        grid = 0.0001
+        occupied = Polygon()
     bb = spec['bbox']
     frame = sbox(*bb).buffer(-0.01)
     sys.path.insert(0, str(ROOT / 'site'))
@@ -121,17 +162,26 @@ if spec.get('scale') == 'country':
     if left: print('WARN provinces in no area: ' + ', '.join(sorted(left)), file=sys.stderr)
     areas, byid = [], {p['id']: p for p in pts}
     for a in spec['areas']:
-        miss = [c for c in a['provinces'] if c not in prov]
-        if miss: sys.exit(f'{a["id"]}: unknown provinces {miss}')
-        shp = unary_union([prov[c] for c in a['provinces']]).buffer(0.005).buffer(-0.005)
-        # grown by "pad" degrees towards the sea only, so a town on the coast falls inside its region
-        shp = shp.buffer(spec.get('pad', 0.03)).difference(unary_union([g for c, g in prov.items() if c not in a['provinces']]))
+        owned = claims[a['id']]
+        excluded = unary_union([
+            g.difference(owned[c]) if c in owned else g for c, g in prov.items()
+        ])
+        shp = unary_union(list(owned.values())).buffer(0.005).buffer(-0.005)
+        # Grow towards the coast while keeping another area's portion uncoloured.
+        shp = shp.buffer(spec.get('pad', 0.03)).difference(excluded)
         shp = shp.intersection(home.buffer(spec.get('pad', 0.03)))   # follow the coast that the map draws
         if a['id'] in isl: shp = shp.union(isl[a['id']].buffer(spec.get('pad', 0.03)))
         for o, g in isl.items():
             if o != a['id']: shp = shp.difference(g.buffer(spec.get('pad', 0.03) + 0.01))
         shp = shp.simplify(spec.get('simplify', 0.02), preserve_topology=True).intersection(frame)
-        parts = sorted(getattr(shp, 'geoms', [shp]), key=lambda g: -g.area)
+        if clipped:
+            # Reapply ownership after simplification. Leave a subpixel allowance
+            # at drawn edges so coordinate rounding cannot reintroduce overlap.
+            shp = set_precision(shp.difference(excluded).difference(occupied.buffer(2 * grid)), grid)
+        parts = sorted((g for g in getattr(shp, 'geoms', [shp]) if g.geom_type == 'Polygon' and not g.is_empty),
+                       key=lambda g: -g.area)
+        if not parts:
+            sys.exit(f'{a["id"]}: no visible region geometry')
         parts = [parts[0]] + [g for g in parts[1:] if g.area >= spec.get('minPart', 0.01)]
         ring = lambda g: [[round(x, 4), round(y, 4)] for x, y in list(g.exterior.coords)[:-1]]
         out = {k: a[k] for k in ('id', 'name', 'color') if k in a}
@@ -140,6 +190,9 @@ if spec.get('scale') == 'country':
         out['shape'] = ring(parts[0])
         if parts[1:]: out['more'] = [ring(g) for g in parts[1:]]
         areas.append(out)
+        if clipped:
+            parts = [Polygon(r) for r in [out['shape'], *out.get('more', [])]]
+            occupied = unary_union([occupied, *parts])
         for p in pts:
             if any(g.contains(Point(p['at'])) for g in parts): byid[p['id']]['area'] = a['id']
     for p in pts:
