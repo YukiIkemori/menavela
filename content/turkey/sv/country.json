@@ -1,0 +1,48 @@
+{
+ "title": "Reseguider till Turkiet: Istanbul, Kappadokien, Efesos och Turkosa kusten | MenaVela",
+ "description": "Guider till Turkiet: Istanbul, Kappadokien, Efesos, Pamukkale, Antalya, Fethiye, Kaş och Troja, med inresa och e-visum, flyg, bussar och tåg, kostnader, årstider, mat och resplaner på sju och tio dagar.",
+ "heading": "Turkiet",
+ "intro": "Turkiet är så stort att de flesta första resor kombinerar några långa sträckor: Istanbul vid Bosporen, grottdalarna i Kappadokien mitt i landet, den romerska staden Efesos och Pamukkales vita terrasser i det egeiska väst, och stränderna och de lykiska ruinerna på Turkosa kusten från Fethiye till Antalya. De här guiderna tar upp inresa och e-visum, hur inrikesflyg, långfärdsbussar och snabbtåg binder samman sevärdheterna, vad en resa kostar allt inräknat, de bästa månaderna, ramadan och helgdagarna, vad du ska äta, säkerhet och resplaner på sju och tio dagar.",
+ "regions": [
+  {
+   "slug": "istanbul-and-marmara",
+   "name": "Istanbul och Marmara",
+   "intro": "Istanbul på båda stränderna av Bosporen, och Çanakkale med Troja och slagfälten vid Gallipoli vid Dardanellerna."
+  },
+  {
+   "slug": "aegean",
+   "name": "Egeiska kusten",
+   "intro": "Den romerska staden Efesos med Selçuk som bas, och travertinterrasserna och ruinerna i Pamukkale och Hierapolis inåt land."
+  },
+  {
+   "slug": "turquoise-coast",
+   "name": "Turkosa kusten",
+   "intro": "Antalyas gamla stad, lagunen och båtturerna i Fethiye och Ölüdeniz, och den lilla hamnen i Kaş."
+  },
+  {
+   "slug": "central-anatolia",
+   "name": "Centralanatolien",
+   "intro": "Kappadokiens dalar, grotthotell, klippkyrkor och underjordiska städer."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Resmål",
+   "title": "Vart du ska åka i Turkiet",
+   "description": "Välj dina platser, hur många nätter var och en behöver och de flyg, bussar och tåg som binder samman dem."
+  },
+  {
+   "slug": "planning",
+   "name": "Planera resan",
+   "title": "Gör de viktiga valen först",
+   "description": "Inresa och e-visum, årstider, transport, kostnader, ramadan och helgdagar, mat och säkerhet."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Resplaner",
+   "title": "Rutter med tid att stanna",
+   "description": "Planer på sju och tio dagar med nätter och resdagar."
+  }
+ ]
+}

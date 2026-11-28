@@ -1,0 +1,48 @@
+{
+ "title": "Guides de voyage Turquie : Istanbul, Cappadoce, Éphèse, Côte turquoise | MenaVela",
+ "description": "Guides de la Turquie : Istanbul, Cappadoce, Éphèse, Pamukkale, Antalya, Fethiye, Kaş et Troie, avec formalités et e-Visa, vols, bus et trains, budget, saisons, cuisine et itinéraires de sept et dix jours.",
+ "heading": "Turquie",
+ "intro": "La Turquie est si vaste que la plupart des premiers voyages combinent quelques longues étapes : Istanbul sur le Bosphore, les vallées troglodytiques de la Cappadoce au centre, la cité romaine d'Éphèse et les terrasses blanches de Pamukkale dans l'ouest égéen, et les plages et les ruines lyciennes de la Côte turquoise, de Fethiye à Antalya. Ces guides présentent les formalités d'entrée et l'e-Visa, la façon dont les vols intérieurs, les bus longue distance et les trains rapides relient les sites, le coût total d'un voyage, les meilleurs mois, le Ramadan et les jours fériés, la cuisine, la sécurité, et des itinéraires de sept et dix jours.",
+ "regions": [
+  {
+   "slug": "istanbul-and-marmara",
+   "name": "Istanbul et la Marmara",
+   "intro": "Istanbul, sur les deux rives du Bosphore, et Çanakkale, avec Troie et les champs de bataille de Gallipoli sur les Dardanelles."
+  },
+  {
+   "slug": "aegean",
+   "name": "La côte égéenne",
+   "intro": "La cité romaine d'Éphèse depuis Selçuk et, dans l'arrière-pays, les terrasses de travertin et les ruines de Pamukkale et de Hiérapolis."
+  },
+  {
+   "slug": "turquoise-coast",
+   "name": "La Côte turquoise",
+   "intro": "La vieille ville d'Antalya, le lagon et les excursions en bateau de Fethiye et d'Ölüdeniz, et le petit port de Kaş."
+  },
+  {
+   "slug": "central-anatolia",
+   "name": "L'Anatolie centrale",
+   "intro": "Les vallées de la Cappadoce, ses hôtels troglodytes, ses églises rupestres et ses villes souterraines."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinations",
+   "title": "Où aller en Turquie",
+   "description": "Choisissez vos étapes, le nombre de nuits que chacune demande et les vols, bus et trains qui les relient."
+  },
+  {
+   "slug": "planning",
+   "name": "Préparer votre voyage",
+   "title": "Faites d'abord les choix importants",
+   "description": "Formalités d'entrée et e-Visa, saisons, transports, budget, Ramadan et jours fériés, cuisine et sécurité."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinéraires",
+   "title": "Des itinéraires qui laissent le temps de séjourner",
+   "description": "Des programmes de sept et dix jours, avec leurs nuits et leurs journées de transfert."
+  }
+ ]
+}
