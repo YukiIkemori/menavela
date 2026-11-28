@@ -223,3 +223,51 @@ Open items for the checker (details in each guide's `review.notes`):
 Blocked or unreachable pages, none worked around: alsa.ma (Incapsula), supratours.ma and oncf-voyages.ma (no
 connection), adala.justice.gov.ma (connection reset; laws 47-06 and 80-14), visitmarrakech.com listings (empty on
 retry, rate limit; Oukaïmeden listing has garbled numbers), riadkniza.com home page (no text). viator.com was not opened.
+
+## Cross-country and theme guides (English reviewed) (2026-11-28)
+
+Independent verification of the three guides above by a checker that did not write them (skills
+`menavela-precheck-english` and `menavela-review-english`, applied to these guides only). All three are now
+`review.status: "published"` with `factCheckedOn`, `photosApprovedOn` and `offersCheckedOn` 2026-11-28 and registry
+status `published`. The country stays **hidden**; nothing is translated or public.
+
+| Slug | Verdict | Editor score | Claims (ok / general) | Main fixes |
+|---|---|---|---|---|
+| `morocco-14-days` | pass | 8.5 | 122 (63 / 59) | TourRadar price for the Volubilis day removed; Les Matins Bleus replaced by Riad Baladin (own site: address, ten rooms, doubles from EUR 78); budget recalculated to about MAD 30,000 for two; coach "slower than a car" dropped; advisory paragraph rewritten from today's pages; route-map coordinates from OpenStreetMap |
+| `day-trips-from-marrakech` | pass | 8.5 | 58 (47 / 11) | Ouzoud "up to three hours" removed (two official figures and a reader step instead); Merzouga "565 km" dropped, nine hours attributed to the camp that states it; eleven unsourced statements removed; three Viator offers removed; Lalla Takerkoust described from Visit Marrakech; paragraph of published prices added |
+| `riad-stays-morocco` | pass | 8.5 | 58 (31 / 27) | riad/dar difference attributed to Le Jardin Secret in its own wording; tourist tax stated as what three riads publish, with a reader step; licensing reduced to what the ministry announced ("800 criteria" dropped: the May 2026 dispatch says 235 to 387); six unsourced details removed; seven "ask" sentences reworded |
+
+- Claims: 238 in the ledger for the three guides (`docs/precheck/morocco/english-claims.json`), ok 141, general 97,
+  unverifiable 0. 46 of them are sentences identical to ones verified the same day in the reviewed guides and carry
+  that evidence; the rest were read against the cited page on 2026-11-28 and each quote was matched by script against
+  the saved page text. Changes to the writer's text, counted by sentence: about 9 wrong or unsupported facts fixed, about 16
+  softened to what the page states, about 20 removed.
+- Editor score: given by the checker against `briefs/editor.md` after a must-cover list. No fresh worker was
+  available, so it is not a blind score by a third reader.
+- Advisories read 2026-11-28: UK (advises against parts of Western Sahara only), Canada (all travel within 20 km of
+  the Algerian border; Western Sahara), Germany (Western Sahara and the immediate Algerian border region), France
+  (extra vigilance on the southern Algerian border and in Western Sahara). No route or offer enters these areas.
+- Route map `morocco-14-days`: rendered and viewed (English; other languages have no page yet). Night 8 is drawn at
+  the Dades gorges, as in the ten-day map, while the text says "the stop the operator sets".
+- Photos: 15, each opened; no reuse inside the country. Commons pages of 10 were re-checked for warning templates
+  (none); the API rate limit stopped the other 5 (`morocco-14-days-6`, `riad-stays-morocco-1` to `-4`), which rest
+  on the writer's check.
+- Gate: `article_check.py` OK for the three; `edition_lint.py morocco` 0 errors, 0 warnings; `claims.py check` 0
+  problems; generate + validate pass (1984 pages, 0 indexable); unit tests 320 OK.
+
+Open items for a reader or Yuki:
+
+- `morocco-14-days`: the budget leaves out four costs and says so (the car or tour for the Volubilis day, meals in
+  Essaouira, the airport train, the Chefchaouen–Fes leg). The desert tour's USD 274 is TourRadar's regular listed
+  price, the figure the reviewed ten-day, trip-cost and Merzouga guides use; the page showed USD 243 as a sale price
+  on 2026-11-28. Riad Baladin's rate page does not say whether tax and breakfast are included.
+- `day-trips-from-marrakech`: Setti Fatma is not covered and Ouzoud is thinly described (no official page). No
+  official Marrakech–Ouzoud road time exists. Viator products for Ourika (167736P9), Agafay (447139P1) and Ouzoud
+  (18829P9) need a human to open viator.com before they can come back.
+- `riad-stays-morocco`: no official tourist-tax tariff and no public register of classified riads could be read.
+- Reviewed guides, not changed here: `essaouira` still says "the coach is slower than a car" (unsourced; CTM's page
+  gives 8 hours); `merzouga-and-the-sahara` quotes the camp's "565 km" from its home page, where this session could
+  read only "about 9 hours" on the camp's getting-there page.
+- Hard sentences for the translators: "CTM coaches cost from MAD 205 one way" (a starting price); "each way" /
+  "one way" for the Imlil car (EUR 90 per car, not per person); "Establishments were given 24 months to comply";
+  "a dar does not necessarily have the garden" (not "has no garden"); the tax table's "per guest, per night".
