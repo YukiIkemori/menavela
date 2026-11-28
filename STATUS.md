@@ -25,16 +25,19 @@ project's dots thread.
 - [x] CI: draft PRs skipped, `changes` job skips docs-only PRs, `--changed` on PRs, translation-check cache,
       60-minute deploy limit, schedules offset from AsiaVela's. Deploy and domain jobs stay idle until the
       repository variables below exist.
-- [ ] [Yuki] Ruleset on `main`: PR required, 0 approvals, required check `check`, no force push or deletion,
+- [ ] [Yuki] Ruleset on `main` (dots drafted it; saving needs Yuki's passkey): PR required, 0 approvals, required check `check`, no force push or deletion,
       "up to date" not required.
 
 ## B. Accounts and hosting
 
 - [x] Firebase project and Hosting site `menavela-5d675` on Blaze (dots, 2026-11-28).
-- [ ] [dots] Workload Identity and repository variables: Workload Identity pool for GitHub Actions
+- [x] [dots] Workload Identity (limited to the two deploy workflows on `main`) and the four repository variables
+      (dots, 2026-11-28). Monitoring SA `menavela-monitor@menavela-5d675.iam.gserviceaccount.com`: no key, no
+      project role, GA4 viewer, Search Console restricted viewer. Was: Workload Identity and repository variables: Workload Identity pool for GitHub Actions
       (`YukiIkemori/menavela`); then repository variables `FIREBASE_PROJECT_ID`, `FIREBASE_SITE_ID`
       (also put in `site/firebase.json` `hosting.site`), `GCP_WIF_PROVIDER`, `GCP_SERVICE_ACCOUNT`.
-- [ ] [dots/Yuki] Connect menavela.com and www (www → bare domain). The `menavela-domain` workflow registers the
+- [ ] [dots/Yuki] Connect menavela.com and www. DNS done (dots, 2026-11-28: Firebase DNS, apex A 199.36.158.100,
+      www CNAME menavela-5d675.web.app); HTTPS certificate still pending. Original step: (www → bare domain). The `menavela-domain` workflow registers the
       domain on Hosting and prints the DNS records Firebase wants; the DNS thread sets them.
 - [ ] Keep the site-wide noindex until launch (in `site/firebase.json`; the deploy enforces it while no country is public).
 - [x] GA4 property 566099608, measurement ID in `site/partners.json` (dots, 2026-11-28).
@@ -55,7 +58,8 @@ project's dots thread.
 
 ## D. Launch day / E. After launch
 
-As in the build guide: per-path noindex, Search Console (domain + 15 language prefixes), sitemaps, Bing and
+Search Console: domain + 15 language prefixes verified (dots, 2026-11-28). Otherwise as in the build guide:
+per-path noindex, Search Console (domain + 15 language prefixes), sitemaps, Bing and
 IndexNow, llms.txt / robots.txt check; then the watch-only thread with daily, weekly and monthly tasks,
 30-50 new URLs a week.
 
