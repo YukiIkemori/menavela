@@ -1,23 +1,231 @@
 {
  "stops": [
-  {"id": "rabat", "at": [-6.8326, 34.0209], "guide": "rabat", "name": "Rabat", "label": "w", "nights": 1},
-  {"id": "chefchaouen", "at": [-5.2636, 35.1688], "guide": "chefchaouen", "name": "Chefchaouen", "label": "n", "nights": 2},
-  {"id": "fes", "at": [-4.9998, 34.0331], "guide": "fes", "name": "Fes", "label": "e", "nights": 2},
-  {"id": "merzouga", "at": [-4.0136, 31.0994], "guide": "merzouga-and-the-sahara", "name": "Merzouga", "label": "e", "nights": 1},
-  {"id": "ait-ben-haddou", "at": [-7.1289, 31.047], "guide": "ouarzazate-and-ait-ben-haddou", "name": "Ait Ben Haddou", "label": "s", "nights": 1},
-  {"id": "marrakech", "at": [-7.9891, 31.6295], "guide": "marrakech", "name": "Marrakech", "label": "w", "nights": 2}
+  {
+   "id": "rabat",
+   "at": [
+    -6.8326,
+    34.0209
+   ],
+   "guide": "rabat",
+   "name": "Rabat",
+   "label": "w",
+   "nights": 1
+  },
+  {
+   "id": "chefchaouen",
+   "at": [
+    -5.2636,
+    35.1688
+   ],
+   "guide": "chefchaouen",
+   "name": "Chefchaouen",
+   "label": "n",
+   "nights": 2
+  },
+  {
+   "id": "fes",
+   "at": [
+    -4.9998,
+    34.0331
+   ],
+   "guide": "fes",
+   "name": "Fes",
+   "label": "e",
+   "nights": 2
+  },
+  {
+   "id": "merzouga",
+   "at": [
+    -4.0136,
+    31.0994
+   ],
+   "guide": "merzouga-and-the-sahara",
+   "name": "Merzouga",
+   "label": "e",
+   "nights": 1
+  },
+  {
+   "id": "dades",
+   "at": [
+    -5.987,
+    31.373
+   ],
+   "name": "Dades gorges",
+   "label": "s",
+   "nights": 1
+  },
+  {
+   "id": "marrakech",
+   "at": [
+    -7.9891,
+    31.6295
+   ],
+   "guide": "marrakech",
+   "name": "Marrakech",
+   "label": "w",
+   "nights": 2
+  }
  ],
  "via": [
-  {"id": "cmn", "at": [-7.5898, 33.3675], "name": "Casablanca airport", "label": "w", "names": {"de": "Flughafen Casablanca", "fr": "Aéroport de Casablanca", "it": "Aeroporto di Casablanca", "es": "Aeropuerto de Casablanca", "sv": "Casablancas flygplats", "nl": "Luchthaven Casablanca", "da": "Casablanca Lufthavn", "no": "Casablanca lufthavn", "fi": "Casablancan lentoasema", "pl": "Lotnisko w Casablance", "pt": "Aeroporto de Casablanca", "cs": "Letiště Casablanca", "hu": "Casablancai repülőtér", "ro": "Aeroportul din Casablanca"}},
-  {"id": "todra", "at": [-5.5893, 31.5874], "name": "Todra Gorge", "label": "n", "names": {"de": "Todra-Schlucht", "fr": "Gorges du Todra", "it": "Gole del Todra", "es": "Garganta del Todra", "sv": "Todraravinen", "nl": "Todrakloof", "da": "Todra-kløften", "no": "Todra-juvet", "fi": "Todran rotko", "pl": "Wąwóz Todry", "pt": "Garganta do Todra", "cs": "Soutěska Todra", "hu": "Todra-szurdok", "ro": "Defileul Todra"}}
+  {
+   "id": "cmn",
+   "at": [
+    -7.5898,
+    33.3675
+   ],
+   "name": "Casablanca airport",
+   "label": "w",
+   "names": {
+    "de": "Flughafen Casablanca",
+    "fr": "Aéroport de Casablanca",
+    "it": "Aeroporto di Casablanca",
+    "es": "Aeropuerto de Casablanca",
+    "sv": "Casablancas flygplats",
+    "nl": "Luchthaven Casablanca",
+    "da": "Casablanca Lufthavn",
+    "no": "Casablanca lufthavn",
+    "fi": "Casablancan lentoasema",
+    "pl": "Lotnisko w Casablance",
+    "pt": "Aeroporto de Casablanca",
+    "cs": "Letiště Casablanca",
+    "hu": "Casablancai repülőtér",
+    "ro": "Aeroportul din Casablanca"
+   }
+  },
+  {
+   "id": "todra",
+   "at": [
+    -5.5893,
+    31.5874
+   ],
+   "name": "Todra Gorge",
+   "label": "n",
+   "names": {
+    "de": "Todra-Schlucht",
+    "fr": "Gorges du Todra",
+    "it": "Gole del Todra",
+    "es": "Garganta del Todra",
+    "sv": "Todraravinen",
+    "nl": "Todrakloof",
+    "da": "Todra-kløften",
+    "no": "Todra-juvet",
+    "fi": "Todran rotko",
+    "pl": "Wąwóz Todry",
+    "pt": "Garganta do Todra",
+    "cs": "Soutěska Todra",
+    "hu": "Todra-szurdok",
+    "ro": "Defileul Todra"
+   }
+  },
+  {
+   "id": "ait-ben-haddou",
+   "at": [
+    -7.1289,
+    31.047
+   ],
+   "guide": "ouarzazate-and-ait-ben-haddou",
+   "name": "Ait Ben Haddou",
+   "label": "s"
+  }
  ],
  "legs": [
-  {"mode": "train", "path": ["cmn", [-7.45, 33.6], [-7.1, 33.85], "rabat"]},
-  {"mode": "road", "path": ["rabat", [-6.5, 34.5], [-5.85, 34.95], "chefchaouen"]},
-  {"mode": "road", "path": ["chefchaouen", [-5.35, 34.75], [-5.15, 34.35], "fes"]},
-  {"mode": "road", "path": ["fes", [-5.1, 33.5], [-4.75, 32.7], [-4.45, 31.95], "merzouga"]},
-  {"mode": "road", "path": ["merzouga", [-4.7, 31.35], "todra", [-6.3, 31.25], [-6.9, 30.95], "ait-ben-haddou"]},
-  {"mode": "road", "path": ["ait-ben-haddou", [-7.3, 31.3], [-7.55, 31.45], "marrakech"]}
+  {
+   "mode": "train",
+   "path": [
+    "cmn",
+    [
+     -7.45,
+     33.6
+    ],
+    [
+     -7.1,
+     33.85
+    ],
+    "rabat"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "rabat",
+    [
+     -6.5,
+     34.5
+    ],
+    [
+     -5.85,
+     34.95
+    ],
+    "chefchaouen"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "chefchaouen",
+    [
+     -5.35,
+     34.75
+    ],
+    [
+     -5.15,
+     34.35
+    ],
+    "fes"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "fes",
+    [
+     -5.1,
+     33.5
+    ],
+    [
+     -4.75,
+     32.7
+    ],
+    [
+     -4.45,
+     31.95
+    ],
+    "merzouga"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "merzouga",
+    [
+     -4.7,
+     31.35
+    ],
+    "todra",
+    "dades"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "dades",
+    [
+     -6.906,
+     30.919
+    ],
+    "ait-ben-haddou",
+    [
+     -7.381,
+     31.287
+    ],
+    "marrakech"
+   ]
+  }
  ],
- "bbox": [-8.6, 30.6, -3.6, 35.6]
+ "bbox": [
+  -8.6,
+  30.6,
+  -3.6,
+  35.6
+ ]
 }

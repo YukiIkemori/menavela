@@ -48,3 +48,38 @@
   Refuge Les Mouflons named in imlil; refuge 15 vs 10 km; CTM 286 vs 324 km on one route; trip-cost leaves named
   extras outside the total; Viator offers from search only; no region area map; merzouga-and-the-sahara-4/-6
   near-duplicate photos.
+
+## English review (Claude, 2026-11-28)
+
+- Stage: **english-reviewed**. All 21 guides marked reviewed (`review.factCheckedOn`, `photosApprovedOn`,
+  `offersCheckedOn` 2026-11-28; `review.status` and registry `published`). Morocco stays **hidden** (noindex, not in
+  the sitemap); routes stay in `docs/morocco-routes.draft.json` until publish. Translations start from the commit
+  that merges this review into `main`.
+- Process (skill `menavela-review-english`): independent audit and sample; offer check; two photo checks; five blind
+  editors writing a numbered contract per guide; fix packets (decisions D1-D10); a consistency sync; photo fixes (13
+  replaced); fresh checklist checkers; a second and last fix round. `claims.py check morocco`: 0 problems.
+- Key figures: trip-cost MAD 9,600 / 11,200 / 18,400 per person (19,200 / 22,400 / 36,800 for two) with meals on
+  every day, road lunches, a SIM and a 10% buffer; the reader adds only the Casablanca airport-Rabat train
+  (oncf-voyages.ma) and the Chefchaouen-Fes coach (ctm.ma) or car; 10 days MAD 22,400 for two; 7 days MAD 20,900 for
+  two (TourRadar Marrakech-to-Fes listing USD 312); first-trip follows these. Marrakech airport taxi MAD 70 by day /
+  100 at night, bus 19 MAD 30; Tangier-Chefchaouen coach about 2 h 30; DFDS ended Tarifa-Tanger Ville on 4 May 2025.
+- ONCF: the booking site is written oncf-voyages.ma everywhere. ONCF's Al Atlas guide (p.9) resets the connection
+  from this environment; the name rests on Dots' reading of that PDF and Le Matin's report of the ONCF communique.
+  No train fare or timetable could be read (oncf.ma, oncf-voyages.ma, supratours.ma unreachable), so trains are a
+  "check on oncf-voyages.ma" step (OPEN-OK). The Al Boraq extension to Marrakech is under construction.
+- OPEN-OK: CTM routes without a route page (Fes-Chefchaouen, Marrakech-Ouarzazate, Merzouga: search ctm.ma),
+  Supratours timetables, airport pickups (ask the riad), Volubilis and madrasa tickets (carry dirhams), Akchour and
+  Volubilis taxis (agree the price including waiting), guide and mule rates in Imlil, Ait Ben Haddou and Ouarzazate
+  fees and hours.
+- Open polish items: best-time peak weeks; chefchaouen climb time, kasbah hours, a fifth dish, Akchour walk times;
+  entry Tarifa fares, Melilla and Schengen-exit lines, arrival form; essaouira Skala fee, Mellah and Bayt Dakira,
+  fish-grill prices, wind months; fes Casablanca/Marrakech train times, Volubilis hours, day-tour price, ground-cost
+  model, synagogue and hammam, Qarawiyyin history, bissara/rfissa places; festivals Imilchil and Sefrou distances,
+  expected 2027 dates; health shop commissions and guide badge; imlil quake effects, summit months, a trek offer;
+  marrakech food day; merzouga dune size and Rissani market days; 10-days Ait Ben Haddou age (UNESCO 403); food
+  pastilla, medfouna, tanjia places; ouarzazate ksar history, Tichka height, Telouet, southern dishes; rabat kasbah
+  hours; solo hammam and calmer towns; trip-cost cheaper budget rooms; where-to-stay drop points and Essaouira/Ait
+  Ben Haddou hotels. ctm.ma shows two Essaouira fares (MAD 225 header, "from 205" text) and two Tangier-Chefchaouen
+  fares (55 / 50).
+- For Yuki: Viator offers were confirmed by search snippets only; hotel rates are dated KAYAK snapshots.
+- Scratch (not committed): `.work/review/morocco/`.
