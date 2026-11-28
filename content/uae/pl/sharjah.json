@@ -8,7 +8,7 @@
  "description": "Szardża jako jednodniowa wycieczka z Dubaju: fort Al Hisn, Muzeum Cywilizacji Islamu, suki Heart of Sharjah, Al Noor Mosque, autobusy, taksówki, bilety i zakaz alkoholu.",
  "searchIntent": "Zaplanuj jednodniową wycieczkę z Dubaju do Szardży: fort Al Hisn, Muzeum Cywilizacji Islamu, suki Heart of Sharjah, Al Noor Mosque, autobusy, taksówki, bilety i zasady dotyczące alkoholu",
  "intro": "Szardża leży około 30 km na północ od Dubaju, na tyle blisko, by pojechać tam na jeden dzień. Heart of Sharjah to odrestaurowana dzielnica domów z kamienia koralowego, wież wiatrowych i suków w dawnym stylu. Stoi w niej fort rodziny panującej z 1823 roku, a Muzeum Cywilizacji Islamu zajmuje dawny suk nad nabrzeżem Al Majarrah. Większość odwiedzających przyjeżdża na jeden dzień z [Dubaju](uae/dubai); nocleg tutaj pasuje czytelnikom, którzy chcą być w muzeach zaraz po otwarciu, a po zmroku zobaczyć meczety nad laguną. Inaczej niż w Dubaju, picie i posiadanie alkoholu jest w Szardży nielegalne.",
- "answer": "Przeznacz na Szardżę jeden pełny dzień z Dubaju, od soboty do czwartku, i zachowaj pokój w Dubaju: Al Hisn i Muzeum Cywilizacji Islamu otwierają się w te dni o 08:00, ale w piątki dopiero o 16:00. Pojedź autobusem RTA E308 z Stadium Bus Station do Al Jubail Bus Station za AED 12 w każdą stronę albo dubajską taksówką, która dolicza AED 20 za wjazd do Szardży. Kup za AED 20 Heritage Joint Ticket do muzeów Heart of Sharjah (otwarte są cztery, bo Calligraphy Museum jest zamknięte), dodaj Muzeum Cywilizacji Islamu za AED 10 i zarezerwuj wcześniej termin w Rain Room, jeśli chcesz go zobaczyć. Dzień z autobusem dla dwojga, z biletami i emirackim lunchem, kosztuje około AED 390.",
+ "answer": "Przeznacz na Szardżę jeden pełny dzień z Dubaju, od soboty do czwartku, i zachowaj pokój w Dubaju: Al Hisn i Muzeum Cywilizacji Islamu otwierają się w te dni o 08:00, ale w piątki dopiero o 16:00. Pojedź autobusem RTA E308 ze Stadium Bus Station do Al Jubail Bus Station za AED 12 w każdą stronę albo dubajską taksówką, która dolicza AED 20 za wjazd do Szardży. Kup za AED 20 Heritage Joint Ticket do muzeów Heart of Sharjah (otwarte są cztery, bo Calligraphy Museum jest zamknięte), dodaj Muzeum Cywilizacji Islamu za AED 10 i zarezerwuj wcześniej termin w Rain Room, jeśli chcesz go zobaczyć. Dzień z autobusem dla dwojga, z biletami i emirackim lunchem, kosztuje około AED 390.",
  "duration": "Jeden dzień z Dubaju, od soboty do czwartku; nocleg tylko wtedy, gdy chcesz wcześnie zacząć zwiedzanie muzeów",
  "base": "Twój hotel w Dubaju; na nocleg Heart of Sharjah",
  "season": "Od listopada do marca, w chłodnej porze roku, najlepiej chodzić pieszo między sukami a muzeami; w październiku i kwietniu jest już ciepło, a od maja do września, w lecie, odcinki na zewnątrz zostaw na wczesny ranek i czas po zmroku, bo większą część dnia można spędzić w klimatyzowanych muzeach.",
@@ -93,7 +93,7 @@
   },
   {
    "q": "Jak dostać się z Dubaju do Szardży bez samochodu?",
-   "a": "Pojedź autobusem RTA E308 z Stadium Bus Station albo E303 ze stacji metra Union do Al Jubail Bus Station; E308 kosztuje AED 12 w jedną stronę. Dubajska taksówka kosztuje około AED 100 za samochód w każdą stronę na około 30 km, wliczając AED 20 opłaty za Szardżę, plus opłaty za ewentualne bramki Salik po drodze."
+   "a": "Pojedź autobusem RTA E308 ze Stadium Bus Station albo E303 ze stacji metra Union do Al Jubail Bus Station; E308 kosztuje AED 12 w jedną stronę. Dubajska taksówka kosztuje około AED 100 za samochód w każdą stronę na około 30 km, wliczając AED 20 opłaty za Szardżę, plus opłaty za ewentualne bramki Salik po drodze."
   },
   {
    "q": "Czy mogę zwiedzać Szardżę w piątek?",
@@ -204,7 +204,7 @@
   },
   {
    "label": "Dubai Media Office: linia RTA E308",
-   "supports": "Linia E308 z Stadium Bus Station w Dubaju do Al Jubail Bus Station w Szardży od 2 maja 2025 roku, bilet w jedną stronę AED 12."
+   "supports": "Linia E308 ze Stadium Bus Station w Dubaju do Al Jubail Bus Station w Szardży od 2 maja 2025 roku, bilet w jedną stronę AED 12."
   },
   {
    "label": "Dubai Media Office: linie RTA E303, E307A i E315",
