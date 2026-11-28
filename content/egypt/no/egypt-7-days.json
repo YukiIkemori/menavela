@@ -11,7 +11,7 @@
  "answer": "Bestill seks netter: to i Giza, to i Luxor og to i Aswan. Bestill tre ting først: den tidsbestemte billetten til Grand Egyptian Museum på tickets.gem.eg og de to EgyptAir-flyene, Kairo–Luxor på dag 3 og Aswan–Kairo på dag 7. Museet koster EGP 1 830 for en utenlandsk voksen, billetten til pyramideområdet i Giza EGP 700 og Kongenes dal EGP 750. Toget fra Luxor til Aswan på dag 5 tar omtrent tre timer, og en plass på første klasse koster rundt USD 40. Rom, de to flyene, toget, turen fra flyplassen i Kairo, billetter, mat og en buffer på 10 % kommer til omtrent EGP 85 300 for to voksne som deler rom, EGP 42 600 per person; drosjer i Luxor og Aswan, båter og den internasjonale flyreisen kommer i tillegg.",
  "duration": "7 dager / 6 netter: Giza 2, Luxor 2, Aswan 2",
  "base": "Natt 1–2 i Giza ved pyramidene; natt 3–4 på østbredden i Luxor; natt 5–6 på Corniche i Aswan",
- "season": "Planen er enklest om vinteren, som Egypts turistdepartement oppgir som november til mars. Sommeren, mai til september, er varm og tørr. I Luxor og Aswan ligger gjennomsnittlig dagstemperatur på rundt 41 °C fra juni til august, så da bør du begynne hver dag ved åpningstid og tilbringe midt på dagen innendørs.",
+ "season": "Planen er enklest om vinteren, som Egypts turistdepartement oppgir som november til mars. Sommeren, mai til september, er varm og tørr. I Luxor og Aswan ligger gjennomsnittlig maksimumstemperatur på rundt 41 °C fra juni til august, så da bør du begynne hver dag ved åpningstid og tilbringe midt på dagen innendørs.",
  "stayText": "Bestill {places} som tre opphold på to netter hver; budsjettet oppgir en omtrentlig pris for hvert hotell.",
  "keywords": [
   "Egypt 7 dager",
@@ -33,7 +33,7 @@
    "title": "Dag 1–2: Giza, pyramidene og Grand Egyptian Museum",
    "paragraphs": [
     "**Dag 1 — ankomst til Kairo (CAI).** Apper for bestilling av bil fungerer i hele Stor-Kairo, og drosjer er pålagt ved lov å ha et taksameter som virker. En bil via app eller en hotelltransfer er den enkleste måten å komme seg til Giza på. Ta det rolig om kvelden: platået åpner kl. 08:00 neste morgen. Overnatt i Giza, natt 1.",
-    "**Dag 2 — pyramideplatået.** Vær ved porten kl. 08:00, når platået åpner; det stenger kl. 16:00 hver dag. Områdebilletten for utenlandske voksne koster EGP 700 (studenter EGP 350). Den dekker ikke å gå inn i Kheopspyramiden, pyramidene til Khafra og Menkaura eller graven til Meresankh III, som har egne billetter. Kheopspyramiden ble bygget for Khufu rundt 2589–2566 f.Kr., og ingen bygning var høyere enn den på omkring 3800 år. Gå rundt den, og deretter ned processionsveien mot sfinksen og daltempelet. [Giza-guiden](egypt/giza-pyramids) dekker billettene for å gå inn og Saqqara.",
+    "**Dag 2 — pyramideplatået.** Vær ved porten kl. 08:00, når platået åpner; det stenger kl. 16:00 hver dag. Områdebilletten for utenlandske voksne koster EGP 700 (studenter EGP 350). Den dekker ikke å gå inn i Den store pyramiden, pyramidene til Khafre og Menkaure eller graven til Meresankh III, som har egne billetter. Den store pyramiden ble bygget for Khufu rundt 2589–2566 f.Kr., og ingen bygning var høyere enn den på omkring 3800 år. Gå rundt den, og deretter ned prosesjonsveien mot sfinksen og daltempelet. [Giza-guiden](egypt/giza-pyramids) dekker billettene for å gå inn og Sakkara.",
     "Om ettermiddagen drar du til **Grand Egyptian Museum**, omtrent to kilometer fra pyramidene. Billetten dekker Tutankhamon-galleriene, hovedgalleriene, Grand Hall og Grand Stairs og Khufus båtmuseum. Inngang skjer med tidsbestemt billett, bestilt på forhånd på tickets.gem.eg, museets eneste offisielle billettside. Utenlandske voksne betaler EGP 1 830, og studenter og barn EGP 920. Billettene refunderes ikke og gjelder bare for sin dato og sitt klokkeslett. Galleriene åpner kl. 09:00 og stenger kl. 18:00 søndag, mandag, tirsdag, torsdag og fredag, og kl. 21:00 onsdag og lørdag. Siste inngang er en time før stengetid, så bestill et tidspunkt kl. 14:00 eller 15:00. Overnatt i Giza, natt 2."
    ]
   },
@@ -202,7 +202,7 @@
  "sources": [
   {
    "label": "Departementet for turisme og antikviteter: Gizaplatået",
-   "supports": "Åpningstider kl. 08:00–16:00 hver dag; områdebillett for utlendinger EGP 700 voksen / EGP 350 student, som ikke dekker Kheopspyramiden, pyramidene til Khafra og Menkaura eller graven til Meresankh III; Khufu ca. 2589–2566 f.Kr.; ingen bygning høyere enn Kheopspyramiden på 3800 år; processionsveien og daltempelet"
+   "supports": "Åpningstider kl. 08:00–16:00 hver dag; områdebillett for utlendinger EGP 700 voksen / EGP 350 student, som ikke dekker Den store pyramiden, pyramidene til Khafre og Menkaure eller graven til Meresankh III; Khufu ca. 2589–2566 f.Kr.; ingen bygning høyere enn Den store pyramiden på 3800 år; prosesjonsveien og daltempelet"
   },
   {
    "label": "Grand Egyptian Museum: offisiell nettside for billetter",
@@ -310,11 +310,11 @@
   },
   {
    "label": "Verdens meteorologiorganisasjon (data fra Egypts meteorologiske myndighet): klimaet i Luxor",
-   "supports": "Gjennomsnittlig dagstemperatur på omtrent 41 °C i juni, juli og august (1981–2010)"
+   "supports": "Gjennomsnittlig maksimumstemperatur på omtrent 41 °C i juni, juli og august (1981–2010)"
   },
   {
    "label": "Verdens meteorologiorganisasjon (data fra Egypts meteorologiske myndighet): klimaet i Aswan",
-   "supports": "Gjennomsnittlig dagstemperatur på omtrent 41 °C i juni, juli og august (1981–2010)"
+   "supports": "Gjennomsnittlig maksimumstemperatur på omtrent 41 °C i juni, juli og august (1981–2010)"
   },
   {
    "label": "OpenStreetMap (Nominatim): Eatabe Luxor Hotel",

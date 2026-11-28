@@ -5,10 +5,10 @@
  "name": "Egypti 7 päivässä",
  "province": "Gizan, Luxorin ja Assuanin kuvernoraatit",
  "title": "Egypti 7 päivässä: Giza, Luxor ja Assuan kahdella lennolla ja junalla",
- "description": "Seitsemän päivää, kaksi yötä Gizassa, Luxorissa ja Assuanissa: pyramidit, Suuri Egyptiläinen museo, Karnak, Kuninkaiden laakso, Philae ja hinta kahdelle.",
- "searchIntent": "Seitsemän päivää Egyptissä, Kairo Giza Luxor Assuan reittisuunnitelma, kuusi yötä, pyramidit ja Suuri Egyptiläinen museo, Kuninkaiden laakso, Philae, lento Kairosta Luxoriin, juna Luxorista Assuaniin, kokonaisbudjetti kahdelle",
- "intro": "Viikko riittää niihin kolmeen paikkaan, joista ensimmäinen Egyptin-matka muodostuu: Gizan pyramidit ja Suuri Egyptiläinen museo, [Luxorin](egypt/luxor) temppelit ja kuninkaalliset haudat sekä [Assuanin](egypt/aswan) joki ja saaret. Varaa kullekin kaksi yötä, lennä pitkä Kairon–Luxorin väli, kulje junalla laaksoa ylävirtaan Assuaniin ja lennä takaisin Kairoon kotilennolle. Niilin risteily, Aleksandria ja Punainenmeri jäävät pidemmälle matkalle.",
- "answer": "Varaa kuusi yötä: kaksi Gizassa, kaksi Luxorissa ja kaksi Assuanissa. Varaa ensin kolme asiaa: Suuren Egyptiläisen museon aikaan sidottu lippu osoitteesta tickets.gem.eg sekä kaksi EgyptAirin lentoa, Kairo–Luxor päivänä 3 ja Assuan–Kairo päivänä 7. Museo maksaa ulkomaiselle aikuiselle EGP 1 830, Gizan pyramidialueen lippu EGP 700 ja Kuninkaiden laakso EGP 750. Luxorin–Assuanin juna päivänä 5 kestää noin kolme tuntia, ja paikka ensimmäisessä luokassa maksaa noin USD 40. Huoneet, kaksi lentoa, juna, kyyti Kairon lentoasemalta, liput, ruoka ja 10 %:n varaus tekevät yhteensä noin EGP 85 300 kahdelle samassa huoneessa majoittuvalle aikuiselle, EGP 42 600 kummallekin; taksit Luxorissa ja Assuanissa, veneet ja kansainvälinen lentosi maksavat erikseen.",
+ "description": "Seitsemän päivää, kaksi yötä kussakin kohteessa (Giza, Luxor ja Assuan): pyramidit, Suuri egyptiläinen museo, Karnak, Kuninkaiden laakso, Philae ja hinta kahdelle.",
+ "searchIntent": "Seitsemän päivää Egyptissä, Kairo Giza Luxor Assuan reittisuunnitelma, kuusi yötä, pyramidit ja Suuri egyptiläinen museo, Kuninkaiden laakso, Philae, lento Kairosta Luxoriin, juna Luxorista Assuaniin, kokonaisbudjetti kahdelle",
+ "intro": "Viikko riittää niihin kolmeen paikkaan, joista ensimmäinen Egyptin-matka muodostuu: Gizan pyramidit ja Suuri egyptiläinen museo, [Luxorin](egypt/luxor) temppelit ja kuninkaalliset haudat sekä [Assuanin](egypt/aswan) joki ja saaret. Varaa kullekin kaksi yötä, lennä pitkä Kairon–Luxorin väli, kulje junalla laaksoa ylävirtaan Assuaniin ja lennä takaisin Kairoon kotilennolle. Niilin risteily, Aleksandria ja Punainenmeri jäävät pidemmälle matkalle.",
+ "answer": "Varaa kuusi yötä: kaksi Gizassa, kaksi Luxorissa ja kaksi Assuanissa. Varaa ensin kolme asiaa: Suuren egyptiläisen museon aikaan sidottu lippu osoitteesta tickets.gem.eg sekä kaksi EgyptAirin lentoa, Kairo–Luxor päivänä 3 ja Assuan–Kairo päivänä 7. Museo maksaa ulkomaiselle aikuiselle EGP 1 830, Gizan pyramidialueen lippu EGP 700 ja Kuninkaiden laakso EGP 750. Luxorin–Assuanin juna päivänä 5 kestää noin kolme tuntia, ja paikka ensimmäisessä luokassa maksaa noin USD 40. Huoneet, kaksi lentoa, juna, kyyti Kairon lentoasemalta, liput, ruoka ja 10 %:n varaus tekevät yhteensä noin EGP 85 300 kahdelle samassa huoneessa majoittuvalle aikuiselle, EGP 42 600 kummallekin; taksit Luxorissa ja Assuanissa, veneet ja kansainvälinen lentosi maksavat erikseen.",
  "duration": "7 päivää / 6 yötä: Giza 2, Luxor 2, Assuan 2",
  "base": "Yöt 1–2 Gizassa pyramidien vieressä; yöt 3–4 Luxorin itärannalla; yöt 5–6 Cornichella Assuanissa",
  "season": "Suunnitelma on helpoin talvella, jonka Egyptin matkailuministeriö määrittelee marraskuusta maaliskuuhun. Kesä, toukokuusta syyskuuhun, on kuuma ja kuiva. Luxorissa ja Assuanissa keskimääräinen ylin lämpötila on noin 41 °C kesäkuusta elokuuhun, joten aloita silloin jokainen päivä avautumisaikaan ja vietä keskipäivä sisätiloissa.",
@@ -24,17 +24,17 @@
    "title": "Kuusi yötä kolmessa paikassa, kaksi lentoa ja yksi juna",
    "paragraphs": [
     "Käytä yhtä hotellia kussakin paikassa: **Giza öinä 1–2**, **Luxor öinä 3–4** ja **Assuan öinä 5–6**. Päivä 3 on lentopäivä, päivä 5 junapäivä, ja päivä 7 päättyy lentoon Assuanista Kairoon ja kotilentoosi, ei uuteen hotelliyöhön. Suunnitelma olettaa, että laskeudut Kairon kansainväliselle lentoasemalle päivänä 1.",
-    "Jokainen hotelli on valittu sijaintinsa vuoksi. **Giza Pyramids View Inn** on Gizassa, lähellä ylätasankoa ja Suurta Egyptiläistä museota. **Aracan Eatabe Luxor Hotel** on itärannalla lähellä Luxorin temppeliä. **Philae Hotel Aswan** on Cornichella, Assuanin läpi kulkevalla rantatiellä. Alla oleva budjetti antaa likimääräisen hinnan kullekin.",
+    "Jokainen hotelli on valittu sijaintinsa vuoksi. **Giza Pyramids View Inn** on Gizassa, lähellä ylätasankoa ja Suurta egyptiläistä museota. **Aracan Eatabe Luxor Hotel** on itärannalla lähellä Luxorin temppeliä. **Philae Hotel Aswan** on Cornichella, Assuanin läpi kulkevalla rantatiellä. Alla oleva budjetti antaa likimääräisen hinnan kullekin.",
     "Britannian passin haltijat tarvitsevat yleensä viisumin. Kertamaahantuloon oikeuttava viisumi saapumisen yhteydessä maksaa USD 30 käteisellä hyväksytyillä lentoasemilla ja on voimassa enintään 30 päivää. Kairon kansainvälisellä lentoasemalla, jonne tämä reitti saapuu, se on digitaalinen viisumi hintaan USD 36, johon sisältyy USD 6:n palvelumaksu, ja se maksetaan kortilla automaateilla tai käteisellä pankkitiskeillä. Sähköinen viisumi sivustolta visa2egypt.gov.eg maksaa kertamaahantulona USD 30, ja se maksetaan kortilla ennen lentoa. Passisi on oltava voimassa vähintään kuusi kuukautta saapumisen jälkeen, ja siinä on oltava yksi tyhjä sivu. [Maahantulo-opas](egypt/entry-egypt) käsittelee muut kansalaisuudet ja hakemisen. Luottokortit käyvät suurissa kaupungeissa ja matkailukohteissa, mutta taksit ja pienet kaupat haluavat käteistä, joten pidä Egyptin puntia (EGP) mukanasi joka päivä.",
     "Britannian hallitus kehottaa välttämään kaikkea paitsi välttämätöntä matkustamista Niilin laakson ja Niilin suiston länsipuoliselle alueelle, mutta mainitsee poikkeuksina muun muassa Luxorin, Assuanin, Abu Simbelin ja Kuninkaiden laakson, joten tämä Gizan ja Niilin laakson kautta kulkeva reitti pysyy sen varoitusten ulkopuolella. Muut hallitukset vetävät omat rajansa; [terveys- ja turvallisuusoppaamme](egypt/health-and-safety-egypt) esittelee neuvot."
    ]
   },
   {
-   "title": "Päivät 1–2: Giza, pyramidit ja Suuri Egyptiläinen museo",
+   "title": "Päivät 1–2: Giza, pyramidit ja Suuri egyptiläinen museo",
    "paragraphs": [
     "**Päivä 1 – saapuminen Kairoon (CAI).** Kyytisovellukset toimivat koko Suur-Kairon alueella, ja takseilla on lain mukaan oltava toimiva taksamittari. Sovelluksella tilattu auto tai hotellin kuljetus on helpoin tapa päästä Gizaan. Pidä ilta rauhallisena: ylätasanko avautuu seuraavana aamuna klo 08.00. Yö Gizassa, yö 1.",
     "**Päivä 2 – pyramidien ylätasanko.** Ole portilla klo 08.00, kun ylätasanko avautuu; se sulkeutuu joka päivä klo 16.00. Alueen lippu maksaa ulkomaiselle aikuiselle EGP 700 (opiskelijat EGP 350). Se ei kata sisäänpääsyä Suureen pyramidiin, Khafren ja Menkauren pyramideihin tai Meresankh III:n hautaan, joihin on omat lippunsa. Suuri pyramidi rakennettiin Khufulle noin 2589–2566 eaa., eikä mikään rakennus ylittänyt sen korkeutta noin 3 800 vuoteen. Kävele sen ympäri ja sitten pengertietä alas kohti Sfinksiä ja laaksotemppeliä. [Gizan opas](egypt/giza-pyramids) käsittelee sisätilojen liput ja Saqqaran.",
-    "Iltapäivällä mene **Suureen Egyptiläiseen museoon**, noin kahden kilometrin päähän pyramideista. Lippusi kattaa Tutankhamonin gallerioiden, päägallerioiden, Suuren hallin ja Suurten portaiden sekä Khufun veneiden museon. Sisäänpääsy on aikaan sidotulla lipulla, joka varataan etukäteen vain osoitteesta tickets.gem.eg, museon ainoalta viralliselta lippusivustolta. Ulkomaiset aikuiset maksavat EGP 1 830 ja opiskelijat ja lapset EGP 920. Lippuja ei palauteta, ja ne ovat voimassa vain omana päivänään ja kellonaikanaan. Galleriat avautuvat klo 09.00 ja sulkeutuvat sunnuntaina, maanantaina, tiistaina, torstaina ja perjantaina klo 18.00 sekä keskiviikkona ja lauantaina klo 21.00. Viimeinen sisäänpääsy on tuntia ennen sulkemista, joten varaa klo 14.00:n tai 15.00:n aika. Yö Gizassa, yö 2."
+    "Iltapäivällä mene **Suureen egyptiläiseen museoon**, noin kahden kilometrin päähän pyramideista. Lippusi kattaa Tutankhamonin galleriat, päägalleriat, Suuren hallin ja Suuret portaat sekä Khufun veneiden museon. Sisäänpääsy on aikaan sidotulla lipulla, joka varataan etukäteen vain osoitteesta tickets.gem.eg, museon ainoalta viralliselta lippusivustolta. Ulkomaiset aikuiset maksavat EGP 1 830 ja opiskelijat ja lapset EGP 920. Lippuja ei palauteta, ja ne ovat voimassa vain omana päivänään ja kellonaikanaan. Galleriat avautuvat klo 09.00 ja sulkeutuvat sunnuntaina, maanantaina, tiistaina, torstaina ja perjantaina klo 18.00 sekä keskiviikkona ja lauantaina klo 21.00. Viimeinen sisäänpääsy on tuntia ennen sulkemista, joten varaa klo 14.00:n tai 15.00:n aika. Yö Gizassa, yö 2."
    ]
   },
   {
@@ -55,7 +55,7 @@
   {
    "title": "Päivä 5: juna Assuaniin ja felukka auringonlaskussa",
    "paragraphs": [
-    "Ota aamujuna Luxorin asemalta laaksoa ylävirtaan Assuaniin. Egyptin valtionrautatiet (Egyptian National Railways) liikennöi ilmastoituja VIP-pikapäiväjunia, joissa on ensimmäisen luokan paikkoja. Sen sivusto enr.gov.eg ja sovellus myyvät lippuja vain egyptiläisillä hinnoilla, joten osta omasi aseman lippukassalta, jossa paikkoja voi varata enintään seitsemän päivää etukäteen. Riippumaton rautatieopas Seat61 ilmoittaa ulkomaalaisten hinnoiksi Luxorin ja Assuanin välillä USD 40 ensimmäisessä ja USD 35 toisessa luokassa. Gizasta lähtevät Abelan makuuvaunujunat (entinen Watania) jatkavat myös aamulla Assuaniin: etelään ne lähtevät Luxorista klo 05.15–09.00 ja matka kestää 2 h 40 min – 3 h 20 min, ja ne varataan osoitteesta abelatrains.com. [Liikenneopas](egypt/transport-egypt) vertailee tämän välin junia, busseja ja lentoja.",
+    "Ota aamujuna Luxorin asemalta laaksoa ylävirtaan Assuaniin. Egyptin valtionrautatiet (Egyptian National Railways) liikennöivät ilmastoituja VIP-pikapäiväjunia, joissa on ensimmäisen luokan paikkoja. Sen sivusto enr.gov.eg ja sovellus myyvät lippuja vain egyptiläisillä hinnoilla, joten osta omasi aseman lippukassalta, jossa paikkoja voi varata enintään seitsemän päivää etukäteen. Riippumaton rautatieopas Seat61 ilmoittaa ulkomaalaisten hinnoiksi Luxorin ja Assuanin välillä USD 40 ensimmäisessä ja USD 35 toisessa luokassa. Gizasta lähtevät Abelan makuuvaunujunat (entinen Watania) jatkavat myös aamulla Assuaniin: etelään ne lähtevät Luxorista klo 05.15–09.00 ja matka kestää 2 h 40 min – 3 h 20 min, ja ne varataan osoitteesta abelatrains.com. [Liikenneopas](egypt/transport-egypt) vertailee tämän välin junia, busseja ja lentoja.",
     "Assuanin asemalta on lyhyt taksimatka Cornichelle. Myöhään iltapäivällä lähde felukalla, Assuanin perinteisellä purjeveneellä, saarten väliin; sovi hinnasta ja purjehduksen pituudesta kapteenin kanssa ennen kuin nouset kyytiin, tai varaa Luxor and Aswan Travelin kahden tunnin purjehdus hotellinoudolla hintaan USD 60 aikuiselta, kun kaksi varaa yhdessä. Yö Assuanissa, yö 5."
    ]
   },
@@ -85,8 +85,8 @@
     "**Noin EGP 42 600 henkeä kohden, EGP 85 300 kahdelta** seitsemältä päivältä ja kuudelta yöltä yllä mainituissa hotelleissa: kaikki kuusi hotelliyötä, kaksi kotimaanlentoa, Luxorin–Assuanin juna, kyyti Kairon lentoasemalta, kolme ateriaa päivässä, kaikki päiväsuunnitelman pääsymaksut ja 10 %:n varaus.",
     "| Kohde | Kahdelta | Henkeä kohden |\n| --- | ---: | ---: |\n| Huoneet, kuusi yötä | EGP 17 200 | EGP 8 600 |\n| Lennot, Kairo–Luxor ja Assuan–Kairo | EGP 33 300 | EGP 16 600 |\n| Juna, Luxor–Assuan, ensimmäinen luokka | EGP 4 400 | EGP 2 200 |\n| Kyyti Kairon lentoasemalta | EGP 300 | EGP 150 |\n| Nähtävyydet | EGP 11 100 | EGP 5 600 |\n| Ruoka ja juomat | EGP 11 200 | EGP 5 600 |\n| 10 %:n varaus | EGP 7 800 | EGP 3 900 |\n| **Yhteensä** | **EGP 85 300** | **EGP 42 600** |",
     "Mallissa kaksi aikuista jakaa kahden hengen huoneen kuuden yön ajan viileämpänä kautena, ja hinnat on luettu 28. marraskuuta 2026. Huoneet maksavat noin USD 36 yöltä Giza Pyramids View Innissä, USD 66 Aracan Eatabessa ja USD 55 Philae Hotelissa; hinnat on ilmoitettu maksuineen kahdelle vieraalle KAYAKin sivulla kustakin hotellista: kuudelta yöltä yhteensä USD 314. Lennot ovat EgyptAirin hintoja KAYAKin reittisivujen viimeaikaisista yhdensuuntaisista tarjouksista, USD 148 henkeä kohden Kairosta Luxoriin ja USD 155 Assuanista Kairoon; samoilla sivuilla Kairon–Luxorin tarjoukset alkoivat noin USD 86:sta, ja yhdensuuntaiset hinnat Assuanista Kairoon olivat tyypillisesti USD 83–154. Dollarit on muunnettu Egyptin keskuspankin 26. marraskuuta 2026 myyntikurssilla, USD 1 = EGP 54,91.",
-    "Nähtävyyksien hinnat ovat matkailu- ja muinaismuistoministeriön ulkomaisten aikuisten hintoja sekä Suuren Egyptiläisen museon 1. marraskuuta 2026 alkaen voimassa oleva hinta, jonka sen hallitus on päättänyt ja josta Egyptian Streets on uutisoinut: Gizan ylätasanko EGP 700, museo EGP 1 830, Karnak EGP 600, Luxorin temppeli EGP 500, Kuninkaiden laakso EGP 750, Hatshepsutin temppeli EGP 440, Philae EGP 550 ja Elefantiini EGP 200, yhteensä EGP 5 570 henkeä kohden. Juna maksaa USD 40 henkeä kohden ensimmäisessä luokassa, Seat61:n ilmoittama hinta. Ruoka on arviomme, noin EGP 800 henkeä kohden päivässä katuaamiaisiin, koshari-lounaaseen ja pöytään tarjoiltuun illalliseen; Kairon keskustassa kärry myy ful wi ta'ameyaa hintaan EGP 10.",
-    "Kyyti Kairon lentoasemalta on laskettu Uberin keskihinnalla EGP 293 autolta. Taksit Luxorissa ja Assuanissa, Luxorin lautta, Philaen vene ja felukka maksetaan matka kerrallaan paikan päällä sovituilla hinnoilla, joten ne tulevat päälle; jos ne sen sijaan varataan etukäteen Luxor and Aswan Travelin kautta, länsirannan kierros, Philae-päivä ja felukka maksavat USD 297 aikuiselta, kun kaksi varaa yhdessä, pääsymaksut mukaan lukien. Meno-paluulento turistiluokassa Lontoosta Kairoon oli KAYAKin reittisivulla viimeaikaisissa meno-paluutarjouksissa noin USD 400–700. Noin USD 550:llä henkeä kohden matka maksaa noin EGP 72 800 henkeä kohden, EGP 145 600 kahdelta."
+    "Nähtävyyksien hinnat ovat matkailu- ja muinaismuistoministeriön ulkomaisten aikuisten hintoja sekä Suuren egyptiläisen museon 1. marraskuuta 2026 alkaen voimassa oleva hinta, jonka sen hallitus on päättänyt ja josta Egyptian Streets on uutisoinut: Gizan ylätasanko EGP 700, museo EGP 1 830, Karnak EGP 600, Luxorin temppeli EGP 500, Kuninkaiden laakso EGP 750, Hatshepsutin temppeli EGP 440, Philae EGP 550 ja Elefantiini EGP 200, yhteensä EGP 5 570 henkeä kohden. Juna maksaa USD 40 henkeä kohden ensimmäisessä luokassa, Seat61:n ilmoittama hinta. Ruoka on arviomme, noin EGP 800 henkeä kohden päivässä katuaamiaisiin, koshari-lounaaseen ja pöytään tarjoiltuun illalliseen; Kairon keskustassa kärry myy ful wi ta'ameyaa hintaan EGP 10.",
+    "Kyyti Kairon lentoasemalta on laskettu Uberin keskihinnalla EGP 293 autolta. Taksit Luxorissa ja Assuanissa, Luxorin lautta, Philaen vene ja felukka maksetaan matka kerrallaan paikan päällä sovituilla hinnoilla, joten ne tulevat päälle; jos ne sen sijaan varataan etukäteen Luxor and Aswan Travelin kautta, länsirannan kierros, Philae-päivä ja felukka maksavat USD 297 aikuiselta, kun kaksi varaa yhdessä, pääsymaksut mukaan lukien. Meno-paluulento turistiluokassa Lontoosta Kairoon oli KAYAKin reittisivulla viimeaikaisissa meno-paluutarjouksissa noin USD 400–700. Kun lento maksaa noin USD 550 henkeä kohden, koko matka maksaa noin EGP 72 800 henkeä kohden, EGP 145 600 kahdelta."
    ]
   },
   {
@@ -96,7 +96,7 @@
    ],
    "bullets": [
     "**Päivä 1 – saapuminen Kairoon,** siirtyminen Gizaan. Yö: Giza.",
-    "**Päivä 2 – Giza:** pyramidien ylätasanko aamulla, Suuri Egyptiläinen museo iltapäivällä. Yö: Giza.",
+    "**Päivä 2 – Giza:** pyramidien ylätasanko aamulla, Suuri egyptiläinen museo iltapäivällä. Yö: Giza.",
     "**Päivä 3 – lento Luxoriin:** Karnak iltapäivällä, Luxorin temppeli illalla. Yö: Luxor.",
     "**Päivä 4 – Luxorin länsiranta:** Kuninkaiden laakso ja Hatshepsutin temppeli. Yö: Luxor.",
     "**Päivä 5 – juna Assuaniin:** felukka auringonlaskussa. Yö: Assuan.",
@@ -112,7 +112,7 @@
   },
   {
    "q": "Voinko mennä Gizasta Luxoriin makuuvaunujunalla lentämisen sijaan?",
-   "a": "Kyllä, päivän 2 iltana. Makuuvaunujunat lähtevät Gizasta klo 19.50–23.10 ja saapuvat Luxoriin 8 h 20 min – 10 h 10 min myöhemmin; verkkovaraus näyttää vain ne junat, joissa on vapaita makuupaikkoja valitsemallesi päivälle ja makuupaikkatyypille, joten kaikki junat eivät näy joka päivä. Yö 2 vietetään silloin junassa eikä Gizassa, ja saat lisäksi aamun Luxorissa. Varaa Suuri Egyptiläinen museo sille iltapäivälle aikaisin."
+   "a": "Kyllä, päivän 2 iltana. Makuuvaunujunat lähtevät Gizasta klo 19.50–23.10 ja saapuvat Luxoriin 8 h 20 min – 10 h 10 min myöhemmin; verkkovaraus näyttää vain ne junat, joissa on vapaita makuupaikkoja valitsemallesi päivälle ja makuupaikkatyypille, joten kaikki junat eivät näy joka päivä. Yö 2 vietetään silloin junassa eikä Gizassa, ja saat lisäksi aamun Luxorissa. Varaa Suureen egyptiläiseen museoon aikainen iltapäivän aika samalle päivälle."
   },
   {
    "q": "Voinko lisätä Abu Simbelin?",
@@ -124,7 +124,7 @@
   },
   {
    "q": "Mitkä liput minun pitäisi varata ennen matkaa?",
-   "a": "Suuren Egyptiläisen museon aikaan sidottu lippu, jota ei palauteta ja jota myydään vain osoitteessa tickets.gem.eg, sekä kaksi kotimaanlentoa. Ministeriön temppelilippuja myydään kunkin kohteen lippukassoilla sekä verkossa osoitteessa egymonuments.com ja Experience Egypt -sovelluksessa."
+   "a": "Suuren egyptiläisen museon aikaan sidottu lippu, jota ei palauteta ja jota myydään vain osoitteessa tickets.gem.eg, sekä kaksi kotimaanlentoa. Ministeriön temppelilippuja myydään kunkin kohteen lippukassoilla sekä verkossa osoitteessa egymonuments.com ja Experience Egypt -sovelluksessa."
   },
   {
    "q": "Kattaako budjetti kaiken kahdelle?",
@@ -179,9 +179,9 @@
  ],
  "offers": [
   {
-   "title": "Retki pyramideille ja Suureen Egyptiläiseen museoon",
+   "title": "Retki pyramideille ja Suureen egyptiläiseen museoon",
    "location": "Kairo ja Giza",
-   "fit": "Päivä 2: pyramidit ja Suuri Egyptiläinen museo yhtenä opastettuna päivänä Kairosta."
+   "fit": "Päivä 2: pyramidit ja Suuri egyptiläinen museo yhtenä opastettuna päivänä Kairosta."
   },
   {
    "title": "Luxorin länsiranta yksityisesti: Kuninkaiden laakso ja Hatshepsutin temppeli",
@@ -205,11 +205,11 @@
    "supports": "Aukioloajat päivittäin klo 08.00–16.00; ulkomaalaisten alueen pääsylippu EGP 700 aikuinen / EGP 350 opiskelija, ei kata Suurta pyramidia, Khafren ja Menkauren pyramideja eikä Meresankh III:n hautaa; Khufu n. 2589–2566 eaa.; Suuren pyramidin korkeutta ei ylitetty 3 800 vuoteen; pengertie ja laaksotemppeli"
   },
   {
-   "label": "Suuri Egyptiläinen museo: virallinen lippusivusto",
-   "supports": "Ainoa virallinen sivusto Suuren Egyptiläisen museon lippujen ostamiseen (museon sivusto gem.eg linkittää siihen; visit-gem.com ohjaa siihen); liput eivät ole palautettavissa, ovat voimassa vain varattuna päivänä ja kellonaikana, yksi sisäänpääsy; galleriat klo 09.00–18.00 sunnuntaina, maanantaina, tiistaina, torstaina ja perjantaina, museoalue klo 08.30–19.00, keskiviikkona ja lauantaina museoalue klo 22.00 asti; viimeinen sisäänpääsy tuntia ennen gallerioiden sulkemista."
+   "label": "Suuri egyptiläinen museo: virallinen lippusivusto",
+   "supports": "Ainoa virallinen sivusto Suuren egyptiläisen museon lippujen ostamiseen (museon sivusto gem.eg linkittää siihen; visit-gem.com ohjaa siihen); liput eivät ole palautettavissa, ovat voimassa vain varattuna päivänä ja kellonaikana, yksi sisäänpääsy; galleriat klo 09.00–18.00 sunnuntaina, maanantaina, tiistaina, torstaina ja perjantaina, museoalue klo 08.30–19.00, keskiviikkona ja lauantaina museoalue klo 22.00 asti; viimeinen sisäänpääsy tuntia ennen gallerioiden sulkemista."
   },
   {
-   "label": "Egyptian Streets: Suuren Egyptiläisen museon lippujen hinnat 1. marraskuuta 2026 alkaen",
+   "label": "Egyptian Streets: Suuren egyptiläisen museon lippujen hinnat 1. marraskuuta 2026 alkaen",
    "supports": "1. marraskuuta 2026 alkaen ulkomaisten aikuisten liput EGP 1 830 ja opiskelijoiden ja lasten EGP 920; aikaan sidottu sisäänpääsy etukäteen varattuna 16. marraskuuta 2025 lähtien; museo noin kahden kilometrin päässä pyramideista"
   },
   {

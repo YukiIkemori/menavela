@@ -5,13 +5,13 @@
  "name": "Egyptiläinen ruoka",
  "province": "Egypti",
  "title": "Egyptiläinen ruoka: koshari, ful, ta’ameya, molokhiya ja Aleksandrian kala",
- "description": "Missä syödä kosharia, fulia ja ta’ameyaa Kairossa, molokhiyaa, mahshia, feteeriä, kalaa ja maksaa Aleksandriassa, hibiskusteetä Assuanissa ja mitä katuruoka maksaa.",
+ "description": "Missä syödä Kairossa kosharia, fulia ja ta’ameyaa, Aleksandriassa kalaa ja maksaa, Assuanissa hibiskusteetä; molokhiya, mahshi, feteer ja katuruokapäivän hinta.",
  "searchIntent": "Mitä syödä Egyptissä: koshari, ful medames, ta’ameya, molokhiya, feteer, mahshi ja kala Aleksandriassa, missä niitä voi maistaa ja mitä ateriat maksavat",
  "intro": "Egyptiläinen ruoka on halpaa ja täyttävää, ja se perustuu papuihin, riisiin, leipään ja vihanneksiin. Koshari ja ful ta’ameyan kanssa ovat sitä, mitä Kairo syö joka päivä, molokhiya ja täytetyt vihannekset sitä, mitä perheet laittavat kotona, ja Aleksandria tuo lisäksi jäiltä valitun kalan ja voileivässä tarjottavan paistetun maksan. Tämä opas antaa kullekin ruoalle paikan, jossa sitä voi maistaa, ja hinnoittelee sen katutason hinnoin.",
  "answer": "Ruoan vuoksi ei tarvita ylimääräisiä öitä Kairossa: syö fulia ta’ameyan kanssa aamiaiseksi ja kosharia lounaaksi niinä päivinä, kun olet siellä, ja aloita Abou Tarekista Champollion Streetillä keskustassa. Lisää yksi yö Aleksandriaan kalaillallista varten Baharissa, jossa valitset kalan jäiltä. Ful ta’ameyan kanssa maksaa Kairon keskustan kärrystä EGP 10 (noin 14 penniä), ja iso rasia kosharia maksaa EGP 40 (noin 56 penniä). Katuruokapäivä Kairossa maksaa noin EGP 90 (noin £1,25) henkeä kohden, ja päivä, jona syöt pöytään tarjoillun egyptiläisen lounaan ja illallisen Luxorissa, noin EGP 625 (noin £8,70).",
  "duration": "Ei ylimääräisiä öitä Kairossa; yksi yö Aleksandriassa kalaillallista varten",
  "base": "Kairon keskusta kosharia, fulia ja ta’ameyaa varten; Aleksandrian Baharin kaupunginosa kalaa ja maksaa varten",
- "season": "Ramadanin aikana, jonka päivämäärät vaihtuvat vuosittain, syöminen, juominen tai tupakointi julkisesti päivänvalossa on kulttuurisesti loukkaavaa, joten syö päivällä hotellissasi tai ravintolassa sisällä ja liity kaupungin elämään auringonlaskun aikaan, kun perheet jakavat iltaaterian ja lyhdyt riippuvat katujen yllä.",
+ "season": "Ramadanin aikana, jonka päivämäärät vaihtuvat vuosittain, syöminen, juominen tai tupakointi julkisesti päivänvalossa on kulttuurisesti loukkaavaa, joten syö päivällä hotellissasi tai ravintolassa sisällä ja liity kaupungin elämään auringonlaskun aikaan, kun perheet jakavat ilta-aterian ja lyhdyt riippuvat katujen yllä.",
  "cta": "Aloita aamiaisella Kairon keskustan ful-kärryllä ja lounaalla Abou Tarekissa, ja pidä sitten yksi ilta Aleksandriassa kalaa varten Baharissa.",
  "keywords": [
   "egyptiläinen ruoka",
@@ -91,7 +91,7 @@
   },
   {
    "q": "Voinko syödä päivällä ramadanin aikana?",
-   "a": "Kyllä, mutta et julkisesti. Syöminen, juominen tai tupakointi kadulla päivänvalossa on ramadanin aikana kulttuurisesti loukkaavaa, joten syö hotellissa tai ravintolassa sisällä ja lähde ulos auringonlaskun aikaan, kun kaupunki istuutuu iltaaterialleen."
+   "a": "Kyllä, mutta et julkisesti. Syöminen, juominen tai tupakointi kadulla päivänvalossa on ramadanin aikana kulttuurisesti loukkaavaa, joten syö hotellissa tai ravintolassa sisällä ja lähde ulos auringonlaskun aikaan, kun kaupunki istuutuu ilta-aterialleen."
   }
  ],
  "food": [
@@ -142,7 +142,7 @@
    "supports": "Hibiskusteetä tarjottu Nubiassa muinaisten egyptiläisten ajoista asti, kuumana tai kylmänä; iltapäivätee ja auringonlasku Old Cataract Hotelin terassilla, näkymät Niilille ja Elefantiinin saarelle. Nubialaiset kylät värikkäine arkkitehtuureineen, perinteineen ja ainutlaatuisine ruokineen."
   },
   {
-   "label": "Egyptian Streets: How a cart in downtown Cairo became the ultimate koshari spot",
+   "label": "Egyptian Streets: miten Kairon keskustan kärrystä tuli koshari-paikoista paras",
    "supports": "Abou Tarek (Youssef Zaky) aloitti koshari-kärryllä Kairon keskustassa vuonna 1963; hänen suurin toimipisteensä on nelikerroksinen rakennus Champollion Streetillä, vanha kärry edessä; paistetut leivänmurut (aish mouhammas)."
   },
   {

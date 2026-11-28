@@ -11,7 +11,7 @@
  "answer": "Rezervați o noapte lângă Raml Station și Piața Saad Zaghloul, pe Corniche, sau veniți pentru o zi lungă din Cairo cu trenul: Talgo pleacă din Gara Ramses la 08:00 și ajunge la Alexandria la 10:30, iar Seat61 indică pentru străini tarife de USD 50 la clasa întâi și USD 40 la clasa a doua. O zi cuprinde Catacombele de la Kom el-Shoqafa, Coloana lui Pompei, Citadela Qaitbay și Bibliotheca Alexandrina; noaptea adaugă Kom el-Dikka, Muzeul Greco-Roman și o cină cu pește în Bahari. Qaitbay costă EGP 200 pentru un adult străin, iar biletul pentru Biblioteca Principală EGP 150. Biblioteca este închisă vinerea și se închide la 14:00 sâmbăta, așa că planificați o excursie de o zi între duminică și joi.",
  "duration": "O excursie lungă de o zi din Cairo sau o noapte",
  "base": "Raml Station și Piața Saad Zaghloul, pe Corniche",
- "season": "Din aprilie până în octombrie este aproape secetă, cu sub 8 mm de ploaie pe lună; cea mai mare parte a ploilor cade din noiembrie până în februarie, iar ianuarie este luna cea mai ploioasă (52,9 mm în medie).",
+ "season": "Din aprilie până în octombrie aproape nu plouă, cu sub 8 mm de ploaie pe lună; cea mai mare parte a ploilor cade din noiembrie până în februarie, iar ianuarie este luna cea mai ploioasă (52,9 mm în medie).",
  "cta": "Alegeți o zi între duminică și joi, rezervați trenul de dimineață din Gara Ramses și pe cel de seară la întoarcere sau o noapte lângă Piața Saad Zaghloul pentru cina cu pește din Bahari.",
  "stayText": "Comparați cazările din {places}. O noapte pe Corniche este suficientă.",
  "keywords": [
@@ -78,7 +78,7 @@
   },
   {
    "q": "Este Bibliotheca Alexandrina deschisă vinerea?",
-   "a": "Nu. Este închisă vinerea și sâmbăta este deschisă doar de la 10:00 la 14:00; de duminică până joi, tururile și muzeele funcționează de la 09:30 la 17:00."
+   "a": "Nu. Este închisă vinerea, iar sâmbăta este deschisă doar de la 10:00 la 14:00; de duminică până joi, tururile și muzeele funcționează de la 09:30 la 17:00."
   },
   {
    "q": "Cât costă biletele pentru vizitatorii străini?",
@@ -90,7 +90,7 @@
   },
   {
    "q": "Când plouă în Alexandria?",
-   "a": "Între noiembrie și februarie; ianuarie este luna cea mai ploioasă, cu aproximativ 53 mm în 11 zile. Din aprilie până în octombrie este aproape secetă."
+   "a": "Între noiembrie și februarie; ianuarie este luna cea mai ploioasă, cu aproximativ 53 mm în 11 zile. Din aprilie până în octombrie aproape nu plouă."
   }
  ],
  "food": [
@@ -98,7 +98,7 @@
    "name": "Ful Iskandarani",
    "description": "Varianta din Alexandria a bobului fiert îndelung, cu roșii tăiate cubulețe, ceapă, pătrunjel, ardei verde și usturoi sub ulei de măsline, care se mănâncă cu falafel și pâine.",
    "whereToLook": "Mohamed Ahmed, strada Shakour nr. 17, lângă Raml Station, un local cu ful aflat în acest loc din 1932.",
-   "mealPlan": "Micul-dejun în dimineața de după noaptea petrecută aici, înainte de Kom el-Dikka."
+   "mealPlan": "Micul dejun în dimineața de după noaptea petrecută aici, înainte de Kom el-Dikka."
   },
   {
    "name": "Kebda Iskandarani",
