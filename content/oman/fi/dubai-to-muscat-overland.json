@@ -1,0 +1,458 @@
+{
+ "lang": "fi",
+ "source": "dubai-to-muscat-overland",
+ "sourceModifiedAt": "2026-11-28",
+ "name": "Dubaista Muscatiin maitse",
+ "province": "Muscat ja Al Buraimi",
+ "title": "Dubaista Muscatiin maitse 3 päivässä: bussit, raja ja Al Ain",
+ "description": "Maitse Dubaista, Abu Dhabista tai Al Ainista Muscatiin: Mwasalatin bussit, oikea raja-asema, autovuokraamoiden säännöt, maahantulosäännöt, maksut ja lento.",
+ "searchIntent": "Miten matkustaa Dubaista Muscatiin maitse: bussi Dubaista Muscatiin, Mwasalatin linja 202 Al Ainista ja Abu Dhabista, linja 203 Sharjahista, Hatta Al Wajajah raja, Arabiemiirikuntien poistumismaksu AED 35, Omanin viisumi maarajalla, vuokra-auton rajanylityssäännöt ja Orange Card -vakuutus, lento vaihtoehtona, Musandam",
+ "intro": "Dubai ja Muscat ovat noin 450 km:n päässä toisistaan, ja niiden välissä ovat Hajar-vuoret ja yksi maaraja. Junaa ei ole, eikä itse Dubaista lähde julkista bussia: Omanin kansallinen bussiyhtiö Mwasalat ylittää rajan Al Ainista ja Sharjahista, yksityinen linja-auto lähtee Deirasta, ja autoilijat käyttävät Hattan takana olevaa raja-asemaa. Tämä opas käy läpi jokaisen tavan ylittää raja, sen, mitä kumpikin maa rajalla vaatii, ja mitä ylitys maksaa. Sen jälkeen opas suunnittelee ylityksen omaksi lyhyeksi matkakseen: yö Al Ainin keidaskaupungissa, seuraavana päivänä bussi Muscatiin ja ensimmäinen aamu Omanin pääkaupungissa.",
+ "answer": "Varaa **3 päivää ja 2 yötä**: yksi yö Al Ainissa ja yksi Muscatissa. Aja RTA:n bussilla E201 Dubain Al Ghubaibasta Al Ainiin (AED 30), yövy siellä ja matkusta seuraavana päivänä Mwasalatin linjalla 202 Al Ain Central Bus Stationilta Muscatiin; matkaan menee suurin osa päivästä. Jos sinulla on kiire, valitse Mwasalatin linja 203 Sharjahin Al Jubail Bus Stationilta: Sharjahin liikenneviranomaisen kesäkuussa 2026 julkistamassa aikataulussa lähdöt ovat 06:30, 15:30 ja 20:30. Kesäkuussa 2026 Gulf News ilmoitti paikkojen hinnoiksi AED 80,75 Al Ainista ja AED 95 Sharjahista; Mwasalatin verkkosivusto näyttää matkapäiväsi lähtöajan ja hinnan. Arabiemiirikunnista poistuminen maanteitse maksaa raja-asemalla **AED 35** hengeltä, ja useimmilla eurooppalaisilla, brittiläisillä ja pohjoisamerikkalaisilla passeilla pääsee Omaniin maksutta 14 päiväksi. Esimerkiksi Europcar ei anna autojensa ylittää rajaa, joten suunnittele yksi vuokra-auto kumpaankin maahan. Kaikkiaan kolme päivää maksaa kahdelta noin **OMR 240** (noin AED 2 280). Varaa ensin Mwasalatin paikka ja sitten kaksi huonetta.",
+ "duration": "3 päivää / 2 yötä: Al Ain 1, Muscat 1",
+ "base": "Yö 1 Al Ainissa; yö 2 Muscatissa",
+ "season": "Marraskuusta maaliskuuhun on miellyttävä aika Al Ainin keidaskävelylle ja Muscatiin. Loka- ja maaliskuun välillä rankkasade voi saada tulvimaan wadit, joiden yli Omanin tiet kulkevat; jos ajat itse, tarkista sääennuste ennen lähtöä.",
+ "cta": "Varaa ensin Mwasalatin paikka, sitten yö Al Ainissa ja ensimmäinen yö Muscatissa, ja tarkista passiasi koskevat Omanin maahantulosäännöt ennen kuin maksat.",
+ "stayText": "Varaa {places} ylityksen kahdeksi yöksi ja kerro Muscatin hotellille, että saavut illalla bussilla.",
+ "keywords": [
+  "bussi Dubaista Muscatiin",
+  "Dubaista Muscatiin autolla",
+  "rajanylitys Dubaista Omaniin",
+  "Mwasalat bussi Muscat Dubai",
+  "Hatta Al Wajajah raja",
+  "bussi Abu Dhabista Muscatiin",
+  "vuokra-auto Dubaista Omaniin"
+ ],
+ "sections": [
+  {
+   "title": "Neljä tapaa ylittää raja ja kolmen päivän suunnitelma",
+   "paragraphs": [
+    "Vaihtoehdot ovat julkinen bussi Al Ainista tai Sharjahista, yksityinen linja-auto Deirasta, oma auto ja hieman yli tunnin lento. Taulukko vertaa niitä; alla olevissa osioissa on kunkin yksityiskohdat.",
+    "| Tapa | Mistä | Aika | Kenelle sopii |\n| --- | --- | --- | --- |\n| Mwasalatin linja 202 | Al Ain Central Bus Station (Dubaista sinne pääsee bussilla E201, Abu Dhabista bussilla CX90) | Suurin osa päivästä | Matkailijoille, jotka haluavat nähdä Al Ainin matkan varrella |\n| Mwasalatin linja 203 | Al Jubail Bus Station, Sharjah | Noin kahdeksan tuntia; kolme lähtöä päivässä | Nopein julkinen bussi Dubain alueelta |\n| Al Khanjry Transportin linja-auto | Deira, Dubai | Noin kuusi tuntia | Matkailijoille, jotka haluavat nousta kyytiin itse Dubaissa |\n| Oma auto | Mistä tahansa emiraatista, Hattan takana olevan Al Wajajahin raja-aseman kautta | Neljästä viiteen tuntia ajoa ja lisäksi raja | Arabiemiirikunnissa asuville, joiden auto on vakuutettu Omania varten |\n| Lento | Dubai (DXB) tai Abu Dhabi (AUH) | Noin 1 tunti 10 minuuttia ilmassa | Kaikille, joilla on vähän aikaa |",
+    "Suunnitelmamme valitsee ensimmäisen tavan ja antaa sille kolme päivää. Päivä 1 on bussimatka Dubaista Al Ainiin, palmukeidas ja auringonlasku Jebel Hafeetilla. Päivä 2 on Mwasalatin bussi rajan yli ja alas Muscatiin. Päivä 3 on Muscatin suuri moskeija ja Mutrah, josta Omanin-reittimme alkavat. Jos tulet Abu Dhabista, Capital Express -bussi CX90 Al Ainiin korvaa E201:n; sen ajat ovat [Al Ainin oppaassa](uae/al-ain).",
+    "Hallitusten näkemykset kummastakin maasta eroavat. Arabiemiirikuntien osalta Saksa kehottaa välttämään muuta kuin välttämätöntä matkustamista ja Kanada kehottaa matkailijoita noudattamaan erityistä varovaisuutta. Kanada kehottaa myös välttämään muuta kuin välttämätöntä matkustamista Dubain eteläpuolella sijaitsevan Al Minhadin lentotukikohdan ympäristöön; E66 eli Dubain ja Al Ainin välinen moottoritie on tuon alueen koillisreuna. Omanin osalta Kanada kehottaa välttämään muuta kuin välttämätöntä matkustamista koko maahan, ja Ranska ja Saksa kehottavat välttämään alueita, jotka eivät ole tällä reitillä (Musandam ja Jemenin raja sekä Ranskan osalta myös Salalahin alue ja Duqm). Iso-Britannia ei kehota välttämään kumpaakaan maata. Lue [terveys ja turvallisuus Omanissa](oman/health-and-safety-oman), [terveys ja turvallisuus Arabiemiirikunnissa](uae/health-and-safety-uae) sekä oman maasi hallituksen matkustusohjeet ennen kuin varaat."
+   ],
+   "bullets": [
+    "**Päivä 1:** bussi E201 Al Ghubaibasta Al Ainiin; Al Ainin keidas ja Al Jahilin linnake; Jebel Hafeet auringonlaskun aikaan. Yö: Al Ain.",
+    "**Päivä 2:** Qasr Al Muwaiji, jos bussin lähtöaika sallii, sitten Mwasalatin linja 202 Al Ain Central Bus Stationilta rajan yli Muscatiin. Yö: Muscat.",
+    "**Päivä 3:** Sulttaani Qaboosin suuri moskeija ennen kello 11:00, sitten Mutrahin rantakatu ja souq sekä shuwa-lounas. Matka päättyy tähän."
+   ]
+  },
+  {
+   "title": "Päivä 1: Dubaista Al Ainiin",
+   "paragraphs": [
+    "RTA:n linja **E201** kulkee vanhan Dubain Al Ghubaiban bussiasemalta Al Ain Main Bus Stationille, jota Mwasalat kutsuu nimellä Al Ain Central Bus Station. RTA:n reittisuunnittelija ilmoittaa hinnaksi AED 30 ja kestoksi noin 2 tuntia 15 minuuttia; lähtöajat ovat RTA:n S'hail-sovelluksessa. Abu Dhabista Capital Express CX90 lähtee Main Bus Stationilta tunnin välein, ja matka maksaa AED 30. Lähde aamubussilla, niin iltapäivä jää vapaaksi.",
+    "Al Ain on Abu Dhabin emiraatin puutarhakaupunki, joka on rakennettu keitaiden ympärille Hajar-vuorten juurelle. **Al Ainin keidas** kattaa 1 200 hehtaaria keskellä kaupunkia: varjoisat polut kulkevat noin 147 000 taatelipalmun lomassa, ja niiden vierellä virtaavat falaj-kanavat, jotka ovat tuoneet vettä vuorilta noin 3 000 vuoden ajan. Keidas on auki kello 09:00–19:00, ja sinne on vapaa pääsy. **Al Jahilin linnakkeen** rakennutti 1890-luvulla sheikki Zayed bin Khalifa Al Nahyan hallitsijasuvun kodiksi ja keitaan vartijaksi: savitiiltä ja kalkkirappausta viileän, hiljaisen sisäpihan ympärillä. Sisällä on pysyvä näyttely Wilfred Thesigerin valokuvista; hän ylitti Tyhjän neljänneksen kahdesti 1940-luvun lopulla. Sinnekin on vapaa pääsy, ja se on auki kello 09:00–19:00.",
+    "Aja auringonlaskun aikaan taksilla ylös **Jebel Hafeetille**, 1 249 metrin korkuiselle vuorelle, joka seisoo rajalla. Sen päällystetty ja valaistu tie nousee 11,7 km näköalalle, josta näet kaupungin yli ja Omaniin, maahan, johon huomenna ylität rajan. Abu Dhabin taksamittarilla tie ylös ja takaisin tunnin odotuksineen lisää noin AED 73 kaupungista kertyvään hintaan. Yövy Al Ainissa, yö 1; Danat Al Ain Resort, viisi minuuttia keskustasta, on budjetissa hinnoiteltu huone."
+   ]
+  },
+  {
+   "title": "Päivä 2: Mwasalatin bussi Al Ainista Muscatiin",
+   "paragraphs": [
+    "Mwasalatin verkkosivusto näyttää lähtöajan Al Ainista, kun varaat, joten varaa paikka ennen kuin suunnittelet aamun. Aikataulussa, joka julkaistiin linjan avautuessa vuonna 2023, bussi lähti Abu Dhabista kello 10:45 ja saapui Muscatiin kello 20:35; ajat ovat voineet muuttua sen jälkeen. Jos bussisi lähtee keskipäivän tienoilla tai myöhemmin, kirjaudu ulos, jätä laukut hotelliin ja käytä aamu hyödyksi. **Qasr Al Muwaiji**, lyhyen taksimatkan päässä keskustasta, avautuu kello 09:00, ja sinne on vapaa pääsy. Se rakennettiin 1900-luvun alussa hallitsijasuvun linnoitetuksi kodiksi ja kokoontumispaikaksi, ja vuodesta 1946 se oli sheikki Zayed bin Sultan Al Nahyanin asuinpaikka; hänestä tuli myöhemmin Arabiemiirikuntien perustajapresidentti. Sisäpihalla oleva lasipaviljonki kertoo tarinan, ja käyntiin menee noin tunti.",
+    "Mwasalatin **linja 202** yhdistää Al Ain Central Bus Stationin Muscatiin. Se avattiin vuonna 2023 Buraimin kautta; Buraimi on omanilainen kaupunki, joka on Al Ainia vastapäätä rajan toisella puolella. Varaa matkaan suurin osa päivästä: vuoden 2023 aikataulussa bussilta kului kuusi ja puoli tuntia Muscatin ja Al Ainin välillä. Kesäkuussa 2026 Gulf News ilmoitti yhdensuuntaisen paikan hinnaksi Al Ainista **AED 80,75**; hintaan kuului yksi enintään 23 kg:n ruumaan menevä laukku ja 7 kg käsimatkatavaraa. Varaa paikka Mwasalatin verkkosivustolta (mwasalat.om), jossa annat passitietosi ja näet matkapäiväsi lähtöajan ja hinnan. Abu Dhabista aja CX90:llä Al Ainiin ja nouse bussiin siellä. Osta Al Ainista vettä ja evästä matkalle.",
+    "Rajalla on kaksi asemaa. Arabiemiirikuntien asemalla maksat poistumismaksun; pidä dirhameja käteisenä ja pankkikortti käden ulottuvilla. Omanin asemalla passisi leimataan. Pidä hotellivarauksesi, jatko- tai paluulippusi ja vakuutustodistuksesi käsimatkatavaroissa, koska nämä ovat asiakirjat, joita Oman voi pyytää.",
+    "Omanin puolella tie ylittää Hajar-vuorten paljaat ruskeat harjanteet ja laskeutuu Batinahille, Pohjois-Omanin pitkälle rannikkotasangolle, jota se seuraa Muscatiin asti.",
+    "Gulf Newsin mukaan saapumispaikka Muscatissa on **Al Mabelahin kävelysilta** läntisissä esikaupungeissa lentoaseman takana; varauksesi näyttää poistumispysäkin. Ota sieltä taksi hotellillesi: luvalliset sovellukset OTaxi ja Oman Taxi ilmoittavat kiinteän hinnan ennen kyytiä. Myöhäistä illallista varten grillikojut myyvät iltaisin Qurumin rantakadulla mishkakia, marinoituja lihavartaita. [Muscatin oppaamme](oman/muscat) vertaa Mutrahia ja Qurumia tukikohtina. Yövy Muscatissa, yö 2."
+   ]
+  },
+  {
+   "title": "Päivä 3: suuri moskeija ja Mutrah, ja minne tie vie seuraavaksi",
+   "paragraphs": [
+    "Aloita **Sulttaani Qaboosin suuresta moskeijasta**, joka on kaupungin lentoaseman puoleisella laidalla. 50 metrin kupoli kohoaa päärukoussalin yllä, ja salin lattiaa peittää maailman toiseksi suurin käsin solmittu persialaismatto, yhtenä kappaleena tehty 4 200 neliömetrin matto, jonka valmistus kesti noin 27 kuukautta. Ei-muslimit pääsevät sisään lauantaista torstaihin kello 08:30–11:00, ja pääsymaksu on OMR 8. Peitä olkapäät ja polvet; naiset peittävät myös hiuksensa. Jos päivä 3 on perjantai, jolloin moskeija on suljettu vierailijoilta, mene suoraan Mutrahiin.",
+    "Aja sitten taksilla **Mutrahiin**, jossa rantakatu kaartuu vanhan sataman ympäri kukkuloiden alla. Katettu souq, vanha kauppapaikka Intian, Kiinan ja Euroopan kanssa käydyssä kaupassa, ryhmittelee samanlaiset kaupat yhteen: Dhofarin suitsuketta, omanilaista hopeaa, khanjar-tikareita, tekstiilejä ja mausteita. Rantakadulla sijaitseva Bait Al Luban avautuu keskipäivällä: shuwa-lounas siellä on matkan viimeinen ateria.",
+    "Tästä alkaa varsinainen Omanin-matka. Nouda vuokra-auto Muscatin kansainväliseltä lentoasemalta ja liity reittiin [Oman 7 päivässä](oman/oman-7-days) sen päivästä 3, ajosta Nizwaan, ja jatka sitten Wahiba Sandsin ja Surin kautta. Viisumivapaa oleskelu Omanissa on 14 päivää, eikä sitä voi pidentää. Muscatin yön kanssa [Oman 14 päivässä](oman/oman-14-days) tämän ylityksen jälkeen kestää sitä pidempään, joten hae e-viisumi ennen matkaa."
+   ]
+  },
+  {
+   "title": "Suora bussi Sharjahista ja linja-auto Deirasta",
+   "paragraphs": [
+    "**Linja 203** on Dubaita lähinnä oleva julkinen bussi. Mwasalat ajaa sitä yhdessä Sharjahin tie- ja liikenneviranomaisen (SRTA) kanssa Al Jubail Bus Stationilta Sharjahista, Dubain naapuriemiraatista, Sohariin ja Muscatiin. Linja avattiin vuonna 2024 rannikkoa pitkin, noin 450 km Fujairahin, Kalban ja Shinasin kautta. SRTA:n kesäkuussa 2026 julkistamassa aikataulussa se lähtee Sharjahista Muscatiin kolme kertaa päivässä, kello **06:30, 15:30 ja 20:30**. Gulf News arvioi matkan kestoksi noin kahdeksan tuntia, joten valitse aamubussi, jos haluat saapua päivänvalossa. Paluusuunnassa yksi bussi lähtee Muscatista Sharjahiin kello 15:00, ja kaksi muuta lähtee Soharista kello 07:00 ja 13:30. Linjan avautuessa sen pysäkit Muscatissa olivat Al Mawalehin ja Burj Al Sahwan asemat, Muscatin kansainvälinen lentoasema ja Azaiban bussiasema. Valitse poistumispysäkkisi varatessasi: lentoasema vuokra-autoa varten tai Azaiba, josta pääset taksilla hotelliin Qurumissa tai Mutrahissa.",
+    "Kesäkuussa 2026 Gulf News ilmoitti yhdensuuntaisen paikan hinnaksi **AED 95**, samalla 23 kg:n ja 7 kg:n matkatavaraoikeudella. Paikka varataan samalta verkkosivustolta, joka näyttää matkapäiväsi hinnan. Dubaista RTA:n bussi E306 kulkee Al Ghubaibasta Al Jubail Bus Stationille, ja E308 kulkee Stadiumilta hintaan AED 12 ja 23–29 minuutissa. Kello 06:30:n lähtöä varten ota taksi; Sharjahiin ajava dubailainen taksi lisää hintaan AED 20. [Arabiemiirikuntien liikenneoppaassamme](uae/transport-uae) ovat muut Sharjahin bussit.",
+    "Mwasalat keskeyttää kaukoliikenteen linjat, kun viranomaiset antavat säävaroituksia, kuten se teki maaliskuussa 2026, joten katso sääennuste edellisenä päivänä.",
+    "Mwasalatin oma Dubai–Muscat-linja päättyi pandemian aikana. Dubaista yhä lähtevää linja-autoa ajaa yksityinen omanilainen yhtiö Al Khanjry Transport toimistoltaan Deirassa Abu Hailin metroaseman lähellä; lähtöjä on aamulla, iltapäivällä ja illalla, ja matka kestää noin kuusi tuntia. Lippuja myydään vain paikan päällä; kysy toimistolta lähtöajat ja hinta."
+   ]
+  },
+  {
+   "title": "Autolla: mikä raja-asema, ja mitä autovuokraamot sallivat",
+   "paragraphs": [
+    "Maiden välillä on useita raja-asemia, ja oikea riippuu siitä, mistä lähdet. **Al Wajajah**, E44-tiellä Hattan takana, on tavallinen ylityspaikka Dubaista Muscatiin. **Khatmat Milaha**, Kalbassa Fujairahin rannikkotiellä (E99), vie rannikkoa pitkin Sohariin ja Muscatiin. Al Ainilla on kaksi omaa asemaa, Khatm Al Shikla ja **Mezyad**. Dubaista Muscatiin on noin 450 km, neljästä viiteen tuntia ajoa ennen rajalla kuluvaa aikaa.",
+    "Vuokra-auto on vaikea tapa ylittää raja. Europcar kieltää sen kumpaankin suuntaan: sen Dubain ehdot eivät salli autojen ajamista Arabiemiirikuntien ulkopuolelle, eivätkä sen Omanin ehdot salli vuokra-autojen ylittää Omanin rajoja. Yritys, joka sallii ylityksen, veloittaa lisämaksun vakuutuksesta, joka kattaa toisen maan. Useimmilla matkoilla yksinkertainen suunnitelma on yksi vuokra-auto kummassakin maassa ja bussi tai lento niiden välillä.",
+    "Jos ajat omalla autolla, tarkista, että sen vakuutus kattaa Omanin. Jos ei kata, Omanin vastuuvakuutusta eli Orange Cardia myydään rajalla itsepalvelukioskeista, alkaen noin AED 106 vähimmäisajalta, joka on viisi päivää; se ei kata oman autosi vaurioita. Ota mukaan rekisteröintikortti ja omistajan notaarin vahvistama kirje, jos auto ei ole sinun. Arabiemiirikuntien raja-aseman ja Omanin maahantulotarkastuksen jälkeen tullivirkailijat tarkastavat auton ennen kuin jatkat matkaa.",
+    "Kaksi pysähdystä katkaisee ajon. [Hatta](uae/hatta), Dubain vuoristokaupunki, on muutaman kilometrin päässä ennen Al Wajajahin raja-asemaa: vihreä patojärvi paljaiden huippujen keskellä ja sen alapuolella entisöity savitiilikylä. Omanin puolella Soharissa, Batinahin rannikon vanhassa satamassa, on entisöity linnoitus, jonka museo kertoo kaupungin merenkulun menneisyydestä. Suunnittele tankkauksesi: lokakuusta 2026 lähtien Omanin huoltoasemat, jotka ovat enintään 50 km:n päässä rajanylityspaikasta, myyvät väliaikaisesti enintään 30 litraa tankkauskertaa kohden. [Omanin liikenneoppaamme](oman/transport-oman) kertoo liikennesäännöistä."
+   ]
+  },
+  {
+   "title": "Rajasäännöt kummassakin maassa",
+   "paragraphs": [
+    "**Poistuminen Arabiemiirikunnista.** Arabiemiirikuntien raja-asemalla maksat AED 35:n poistumismaksun hengeltä; myös bussimatkustajat maksavat sen, lipun lisäksi. Jos palaat, tulet Arabiemiirikuntiin uudelleen sen tavallisten sääntöjen mukaan: esimerkiksi Britannian kansalaiset saavat saapuessaan maksuttoman viisumin, joka sallii 90 päivää 180 päivän aikana ensimmäisestä maahantulosta. Muiden passien luettelot ovat [Arabiemiirikuntien maahantulo-oppaassa](uae/entry-uae).",
+    "**Saapuminen Omaniin.** Säännöt ovat maarajalla samat kuin lentoasemalla. Yli 100 maan kansalaiset, heidän joukossaan Ison-Britannian, Yhdysvaltain, Kanadan ja useimpien Euroopan maiden kansalaiset, voivat oleskella enintään 14 päivää ilman viisumia; oleskelu leimataan passiin raja-asemalla, eikä sitä voi pidentää. Sinun on pystyttävä esittämään vähintään kuusi kuukautta voimassa oleva passi, paluu- tai jatkolippu, vahvistettu hotellivaraus ja matkasairausvakuutus. Pidempää oleskelua varten tai jos passisi ei ole luettelossa, hae ennen matkaa turistien e-viisumia osoitteessa evisa.rop.gov.om. [Omanin maahantulo-opas](oman/entry-oman) kertoo viisumimaksuista, tullista ja lääkkeistä.",
+    "**Paluu.** Yhden maahantulon Omanin-viisumi päättyy, kun poistut maasta: Arabiemiirikuntiin tehdyn sivuretken jälkeen tarvitset uuden viisumin palataksesi. Raja-asemien, poliisin ja sotilaiden valokuvaaminen on kielletty, joten pidä puhelimesi poissa näkyvistä kummallakin asemalla."
+   ]
+  },
+  {
+   "title": "Musandam on erillinen rajanylitys",
+   "paragraphs": [
+    "Musandam, Arabian niemimaan vuoristoinen kärki Hormuzinsalmen rannalla, kuuluu Omanille, mutta Arabiemiirikunnat erottaa sen muusta maasta. Se ei ole Muscatiin vievän matkan varrella, ja se on yksi alueista, joita Ranska ja Saksa kehottavat välttämään, joten tämä opas ei ohjaa sinua sen kautta.",
+    "Säännöt ovat siellä tiukemmat kuin Muscatin tiellä. Musandamiin tullaan Ras Al Khaimahista Al Darahin raja-aseman kautta tai Dibbasta Wamin raja-aseman kautta, ja kumpikin asema perii AED 30, vain pankkikortilla. Rajan yli saa ajaa vain auton oman vakuutuksen haltija, joten yksikään vuokra-auto ei pääse sisään. Matkailija, jolla on Omanin e-viisumi ja joka tulee Musandamiin muualta Omanista, tarvitsee monikertaviisumin. Loput kerrotaan [Musandamin oppaassamme](oman/musandam)."
+   ]
+  },
+  {
+   "title": "Lento vaihtoehtona",
+   "paragraphs": [
+    "Lento kestää noin 1 tunnin 10 minuuttia Dubain kansainväliseltä lentoasemalta (DXB) Muscatin kansainväliselle lentoasemalle (MCT). Muun muassa Oman Air ja flydubai lentävät reitin suoraan, ja Etihad lentää suoraan Abu Dhabista (AUH). KAYAKissa halvin löytynyt yhdensuuntainen hinta Dubaista oli USD 83.",
+    "Lento sopii matkalle, joka alkaa vuokra-autolla Muscatin lentoasemalta, kuten Omanin-reittimme, ja se välttää kysymyksen auton viemisestä rajan yli. Bussi maksaa vähemmän ja näyttää sinulle maan kahden pääkaupungin välillä. Alueelliset jännitteet sulkivat ilmatilan keväällä 2026, joten varaa kummassakin suunnitelmassa hinta, jota voit muuttaa."
+   ]
+  },
+  {
+   "title": "Mitä ylitys maksaa kahdelta",
+   "paragraphs": [
+    "**Noin OMR 240 kahdelta, OMR 120 hengeltä (noin AED 2 280 kahdelta)** kolmesta päivästä bussilla Al Ghubaiban bussiasemalta: molemmat huoneet, kaikki ateriat, kaksi bussilippua, poistumismaksu, taksit Al Ainissa ja Muscatissa, suuri moskeija ja 10 %:n puskuri välipaloihin, juomarahoihin ja SIM-korttiin.",
+    "| Erä | Kahdelta |\n| --- | ---: |\n| Bussi E201, Dubaista Al Ainiin | AED 60 |\n| Mwasalatin linja 202, Al Ainista Muscatiin | noin AED 162 |\n| Arabiemiirikuntien poistumismaksu | AED 70 |\n| Danat Al Ain Resort, yksi yö | alkaen AED 260 |\n| Ruoka Al Ainissa, päivän 2 bussiin asti | noin AED 360 |\n| Taksit Al Ainissa, Jebel Hafeet mukaan lukien | noin AED 200 |\n| **Arabiemiirikunnissa** | **noin AED 1 110 (OMR 117)** |\n| Crowne Plaza Muscat, yksi yö | noin OMR 22 (alkaen USD 58) |\n| Ruoka Muscatissa, päivän 2 illasta alkaen | noin OMR 36 |\n| Taksit Muscatissa, päivät 2 ja 3 | noin OMR 29 |\n| Suuri moskeija | OMR 16 |\n| **Omanissa** | **noin OMR 103** |\n| 10 %:n puskuri | noin OMR 22 |\n| **Yhteensä** | **noin OMR 240** |",
+    "Mallina on kaksi aikuista, jotka jakavat huoneen tavallisena talven arkipäivänä. Dirhamihinnat on muunnettu kurssilla noin AED 9,5 rialia kohden. Mwasalatin hinta on se AED 80,75, jonka Gulf News ilmoitti kesäkuussa 2026. Huonehinnat ovat halvimpia yöhintoja, jotka KAYAK listasi kullekin hotellille. Ruoka Al Ainissa on hinnoiteltu Al Fanarin ruokalistan mukaan: regag ja karak-tee lounaaksi, noin AED 80 kahdelta, ja kaksi kana-machboosia ja kaksi teetä illalliseksi, noin AED 160. Taatelit, vesi, aamiainen ja välipala ennen päivän 2 bussia lisäävät noin AED 120. Ruoka Muscatissa on noin OMR 12 päivässä hengeltä, arviomme kahvila-aamiaisesta, paikallisesta lounaasta ja pöytiin tarjoillusta illallisesta, kuten Omanin-reiteissämme.",
+    "Al Ainin taksit ovat arviomme Abu Dhabin taksamittarilla, joka veloittaa AED 1,82 kilometriltä: neljä lyhyttä kyytiä, kyyti Jebel Hafeetille ja takaisin sekä AED 73 vuoristotiestä tunnin odotuksineen. Muscatin taksit ovat arviomme lentoasemasovellusten taksalla, joka on OMR 1,5 ja lisäksi 250 baisaa kilometriltä: yksi pitkä kyyti Al Mabelahista kaupunkiin ja kolme kyytiä kaupungissa päivänä 3.",
+    "Vertailun vuoksi: Sharjahin bussi, jonka hinnaksi ilmoitettiin AED 95, säästää Al Ainin yön, ja halvin yhdensuuntainen lento Dubaista oli KAYAKissa USD 83 hengeltä. Omalla autolla ajava maksaa poistumismaksun jokaisesta henkilöstä ja, jos vakuutus ei kata Omania, noin AED 106 Orange Cardista."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Onko Dubaista Muscatiin suoraa bussia?",
+   "a": "Julkista ei ole. Mwasalatin bussit lähtevät Al Jubail Bus Stationilta Sharjahista (linja 203, kolme kertaa päivässä) ja Al Ain Central Bus Stationilta (linja 202). Kesäkuussa 2026 Gulf News ilmoitti paikkojen hinnoiksi AED 95 ja AED 80,75. Itse Dubaista lähtee yksityinen Al Khanjry Transportin linja-auto Deirasta; sen liput myydään paikan päällä."
+  },
+  {
+   "q": "Mitä rajanylityspaikkaa käytän Dubaista Muscatiin?",
+   "a": "Autolla Al Wajajahia, E44-tiellä Hattan takana. Myös Khatmat Milaha Fujairahin rannikkotiellä vie Sohariin ja Muscatiin, ja Al Ainilla on kaksi omaa asemaa. Al Darahin ja Wamin asemat vievät vain Musandamiin, joka ei ole matkan varrella."
+  },
+  {
+   "q": "Tarvitsenko viisumin, kun tulen Omaniin maanteitse?",
+   "a": "Säännöt ovat samat kuin lentoasemalla: yli 100 maan kansalaiset, muun muassa Ison-Britannian, Yhdysvaltain, Kanadan ja useimpien Euroopan maiden kansalaiset, voivat oleskella 14 päivää ilman viisumia. Tarvitset kuusi kuukautta voimassa olevan passin, jatkolipun, hotellivarauksen ja sairausvakuutuksen. Tarkista passisi tilanne [Omanin maahantulo-oppaastamme](oman/entry-oman)."
+  },
+  {
+   "q": "Peritäänkö Arabiemiirikunnista maitse poistuttaessa maksu?",
+   "a": "Kyllä. Maksat AED 35:n poistumismaksun hengeltä Arabiemiirikuntien raja-asemalla, autolla tai bussilla."
+  },
+  {
+   "q": "Voinko ajaa vuokra-autolla Dubaista Omaniin?",
+   "a": "Et Europcarin autolla, sillä se kieltää ylityksen sekä Dubain että Omanin ehdoissaan. Yritys, joka sallii sen, veloittaa lisämaksun rajat ylittävästä vakuutuksesta. Yksinkertainen suunnitelma on yksi vuokra-auto kummassakin maassa ja bussi tai lento niiden välillä."
+  },
+  {
+   "q": "Kauanko matka Dubaista Muscatiin kestää?",
+   "a": "Autolla noin 450 km ja neljästä viiteen tuntia ajoa, lisäksi raja. Mwasalatin bussi Sharjahista kestää noin kahdeksan tuntia ja bussi Al Ainista suurimman osan päivästä. Lento kestää noin 1 tunnin 10 minuuttia."
+  }
+ ],
+ "food": [
+  {
+   "name": "Regag",
+   "description": "Rapea, paperinohut emiraattilainen leipä, joka tarjoillaan kananmunan, juuston tai muiden täytteiden kanssa.",
+   "whereToLook": "Al Fanar Restaurant & Cafe, Al Jimi, Al Ain, auki päivittäin kello 09:00–22:00; alkaen AED 24.",
+   "mealPlan": "Lounas päivänä 1, kun saavut Dubaista."
+  },
+  {
+   "name": "Kana-machboos",
+   "description": "Maustetussa liemessä kanan, kuivatun limetin ja sipulin kanssa keitetty riisi, emiraattilainen arkinen riisiruoka.",
+   "whereToLook": "Al Fanar Restaurant & Cafe, Al Jimi, Al Ain; AED 65 sen ruokalistalla.",
+   "mealPlan": "Illallinen päivänä 1, Jebel Hafeetin jälkeen."
+  },
+  {
+   "name": "Mishkak",
+   "description": "Hiilillä grillattuja vartaita marinoidusta lihasta tai merenelävistä, syödään tamarindi- tai chilikastikkeen kanssa.",
+   "whereToLook": "Grillikojut Qurumin rantakadulla Muscatissa iltaisin.",
+   "mealPlan": "Myöhäinen illallinen päivänä 2, bussimatkan jälkeen."
+  },
+  {
+   "name": "Shuwa",
+   "description": "Maanalaisessa tulikuopassa hitaasti paahdettu marinoitu liha, joka tarjoillaan qabuli-riisin kanssa; Omanin juhlaruoka.",
+   "whereToLook": "Bait Al Luban, Al Mina Street, Mutrahin rantakatu, Muscat, auki keskipäivästä alkaen.",
+   "mealPlan": "Lounas päivänä 3, souqin jälkeen."
+  },
+  {
+   "name": "Kahwa ja taatelit",
+   "description": "Kevyt, kardemummalla maustettu omanilainen kahvi, joka kaadetaan pieniin kuppeihin ja tarjoillaan taatelien kanssa; maan vieraanvaraisuuden merkki.",
+   "whereToLook": "Kahvilat Mutrahin souqin kujilla.",
+   "mealPlan": "Tauko souqissa päivänä 3."
+  }
+ ],
+ "hotelBases": [
+  {
+   "name": "Danat Al Ain Resort",
+   "note": "Yö 1: kolmen uima-altaan resort viiden minuutin päässä Al Ainin keskustasta. KAYAK listasi sen alkaen AED 260 yöltä."
+  },
+  {
+   "name": "Crowne Plaza Muscat",
+   "note": "Yö 2: neljän tähden hotelli, jolla on oma ranta, saapumisiltaasi ja seuraavan aamun suurta moskeijaa varten. KAYAK listasi sen alkaen USD 58 yöltä maksuineen."
+  }
+ ],
+ "offers": [
+  {
+   "title": "Puolen päivän kaupunkikierros Muscatissa",
+   "location": "Muscat",
+   "fit": "Päivä 3: puolen päivän opastettu kierros Muscatin päänähtävyyksille taksien sijasta. Se ei sisälly budjettiin."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Sharjah24 (Sharjahin hallituksen mediatoimisto): SRTA päivittää Omanin-bussin aikataulun (9. kesäkuuta 2026)",
+   "supports": "SRTA:n tarkistetut ajat linjalle 203 (Sharjahista Sohariin ja Muscatiin): Al Jubail Bus Stationilta Muscatiin kolme kertaa päivässä kello 06:30, 15:30 ja 20:30; Soharista Sharjahiin kello 07:00 ja 13:30; Muscatista Sharjahiin kello 15:00."
+  },
+  {
+   "label": "Oman Observer: Mwasalatin Muscatin ja Sharjahin välinen bussiyhteys alkoi (28. helmikuuta 2024)",
+   "supports": "Linja 203 Muscatista Sharjahiin aloitti helmikuussa 2024, noin 450 km Shinasin kautta; avausvaiheen pysäkit Azaiban bussiasema, Muscatin kansainvälinen lentoasema, Burj Al Sahwa, Al Mawaleh, Sohar, Shinas, Kalba, Fujairah ja Al Jubailin bussiasema Sharjahissa."
+  },
+  {
+   "label": "Oman Observer: Mwasalat ilmoittaa Muscatin ja Abu Dhabin välisestä bussiyhteydestä (26. syyskuuta 2023)",
+   "supports": "Linja aloitti 1. lokakuuta 2023 Buraimin ja Al Ainin kautta; avausaikataulussa bussi lähti Azaibasta kello 06:30 ja saapui Buraimiin kello 11:00 ja Al Ainiin kello 13:00."
+  },
+  {
+   "label": "Oman Observer: Yli 7 tuhatta matkustajaa käyttää Mwasalatin Abu Dhabin -yhteyttä (19. joulukuuta 2023)",
+   "supports": "Linja 202 Muscat–Buraimi–Abu Dhabi Al Ainin kautta, aloitti lokakuussa 2023; 23 kg ruumaan menevää matkatavaraa ja 7 kg käsimatkatavaraa; paluubussi lähti Abu Dhabin bussiasemalta kello 10:45 ja saapui Azaibaan kello 20:35 (vuoden 2023 aikataulu)."
+  },
+  {
+   "label": "Gulf News: Miten matkustaa Arabiemiirikunnista Omaniin bussilla (päivitetty 10. kesäkuuta 2026)",
+   "supports": "Linja 202 Al Ain Central Bus Stationilta Al Mabelahin kävelysillalle Muscatiin, yhdensuuntainen hinta Dh80,75; linja 203 yhdessä SRTA:n kanssa Al Jubail Bus Stationilta kello 06:30, 15:30 ja 20:30, yhdensuuntainen hinta Dh95; yksi enintään 23 kg:n ruumaan menevä laukku ja 7 kg käsimatkatavaraa; varaus osoitteessa mwasalat.om; Arabiemiirikuntien poistumismaksu noin Dh35."
+  },
+  {
+   "label": "Khaleej Times: Haluatko matkustaa Arabiemiirikunnista Omaniin bussilla? (2024)",
+   "supports": "Mwasalat lakkautti Dubain-linjansa covid-19-pandemian aikana; Al Khanjry Transport ajaa päivittäistä Dubai–Muscat-vuoroa toimistoltaan Dubaissa."
+  },
+  {
+   "label": "The National: Kaikki, mitä sinun tarvitsee tietää Omaniin ajamisesta (4. marraskuuta 2025)",
+   "supports": "Dubaista Muscatiin noin 450 km, neljästä viiteen tuntia; Dh35:n poistumismaksu maksetaan Hatta–Al Wajajah -rajan Arabiemiirikuntien puolella; ajoneuvon tarkastus Omanin puolella; ei valokuvia rajanylityspaikoilla; Al Khanjry Transportin linja-auto Abu Hailista, kolme lähtöä päivässä, noin kuusi tuntia, liput ostetaan paikan päältä; rajanylityspaikkoja ovat Hatta/Al Wajajah, Khatm Al Shikla (Al Ain), Mezyad ja Khatmat Malaha (Kalba)."
+  },
+  {
+   "label": "Gulf News: Arabiemiirikunnista Omaniin maanteitse, viisumi, autovakuutus ja rajasäännöt (päivitetty 20. toukokuuta 2026)",
+   "supports": "Dh35:n poistumismaksu maksetaan Arabiemiirikuntien raja-asemalla; Al Wajajahin rajanylityspaikka tiellä E44 Muscatiin; tie E99 Fujairahin läpi Sohariin ja Muscatiin; Mezyadin asema Al Ainissa; Orange Card -vastuuvakuutusta myydään rajalla itsepalvelukioskeista, vähintään viideksi päiväksi, noin Dh106; tulli tarkastaa auton; notaarin vahvistama suostumuskirje lainatusta autosta; vuokraamot veloittavat enemmän rajat ylittävästä vakuutuksesta."
+  },
+  {
+   "label": "Europcar Dubai: sopimusehdot",
+   "supports": "”Emme salli autojemme ajamista Arabiemiirikuntien ulkopuolelle. Omaniin ajaminen ei ole sallittua.”"
+  },
+  {
+   "label": "Europcar Oman: sopimusehdot",
+   "supports": "Kansainväliset yhdensuuntaiset vuokraukset eivät ole sallittuja; ”Omanin rajojen ylittäminen vuokra-autoilla on ehdottomasti kielletty.”"
+  },
+  {
+   "label": "Omanin ulkoministeriö: maahantuloviisumit",
+   "supports": "Yli 100 maan ja alueen vierailijat, heidän joukossaan Ison-Britannian kansalaiset, on vapautettu maahantuloviisumista enintään 14 päivän oleskelua varten, eikä oleskelua voi pidentää; paluulippu, vahvistettu hotellivaraus, sairausvakuutus ja riittävästi rahaa oleskelua varten."
+  },
+  {
+   "label": "Britannian ulkoministeriö (FCDO): Omanin maahantulovaatimukset",
+   "supports": "Passi voimassa vähintään kuusi kuukautta saapumisen jälkeen; enintään 14 päivää ilman viisumia; todiste matkasairausvakuutuksesta rajatarkastuksessa; sponsoroimaton vierailuviisumi verkosta pidempiä oleskeluja varten."
+  },
+  {
+   "label": "Britannian ulkoministeriö (FCDO): Yhdistyneiden arabiemiirikuntien maahantulovaatimukset",
+   "supports": "Maksuton vierailijaviisumi saapuessa, voimassa enintään 90 päivää 180 päivän jakson aikana ensimmäisestä maahantulosta, yhtäjaksoisesti tai useammalle käynnille jaettuna."
+  },
+  {
+   "label": "Saksan ulkoministeriö: Omanin matkustus- ja turvallisuustiedote (saksaksi)",
+   "supports": "Kehotus välttää matkustamista Musandamin eksklaaviin ja Jemenin rajan välittömään lähialueeseen; Arabiemiirikunnista tulevalle viisumi myönnetään maarajalla; yhden maahantulon Omanin-viisumi ei salli paluuta sen jälkeen, kun on poistuttu Arabiemiirikuntiin; vuokra-auton vakuutuksen on oltava voimassa myös Arabiemiirikunnissa sinne suuntautuvilla matkoilla; raja-asemia ei saa valokuvata."
+  },
+  {
+   "label": "France Diplomatie: Omanin maahantulo ja oleskelu (ranskaksi)",
+   "supports": "Musandamin Wamin raja-asema, 10 minuuttia Dibban satamasta, ja Al Daran raja-asema Ras Al Khaimahista tultaessa: kuljettajan on oltava ajoneuvon vakuutuksen haltija, vuokra-autoja ei enää päästetä Musandamiin, ja AED 30:n maksu maksetaan vain pankkikortilla; e-viisumin haltija, joka tulee Musandamiin maanteitse Omanin alueelta, tarvitsee monikertaviisumin, muuten rajalla annetaan uusi 14 päivän leima."
+  },
+  {
+   "label": "France Diplomatie: Omanin viimeisimmät ohjeet (ranskaksi)",
+   "supports": "Päivitetty 29. lokakuuta 2026: matkustamista Salalahin, Duqmin ja Musandamin alueille sekä Jemenin rajalle kehotetaan välttämään, ellei siihen ole pakottavaa syytä."
+  },
+  {
+   "label": "Kanadan hallitus: Omanin matkustusohjeet",
+   "supports": "Vältä muuta kuin välttämätöntä matkustamista Omaniin alueen epävakaan turvallisuustilanteen vuoksi (päivitetty viimeksi 6. elokuuta 2026)."
+  },
+  {
+   "label": "Kanadan hallitus: Yhdistyneiden arabiemiirikuntien matkustusohjeet",
+   "supports": "Noudata erityistä varovaisuutta Arabiemiirikunnissa (päivitetty viimeksi 14. lokakuuta 2026)."
+  },
+  {
+   "label": "Saksan ulkoministeriö: Arabiemiirikuntien matkustus- ja turvallisuustiedote (saksaksi)",
+   "supports": "Kehotus välttää muuta kuin välttämätöntä matkustamista Arabiemiirikuntiin."
+  },
+  {
+   "label": "Britannian ulkoministeriö (FCDO): Omanin matkustusohjeet",
+   "supports": "Alueellisia jännitteitä; lentoasemat ja ilmatila voidaan sulkea lyhyellä varoitusajalla."
+  },
+  {
+   "label": "RTA Wojhati: reittisuunnittelija (kaupunkienväliset bussit)",
+   "supports": "E201 Al Ghubaiba Bus Stationilta Al Ain Central Bus Stationille, 2 t 15 min, AED 30."
+  },
+  {
+   "label": "Abu Dhabi Mobility: kaupunkienväliset yhteydet",
+   "supports": "Al Ain: normaali hinta AED 30; päivittäisiä vuoroja tunnin välein Abu Dhabista."
+  },
+  {
+   "label": "Experience Abu Dhabi: Al Ainin keidas",
+   "supports": "1 200 hehtaaria; 147 000 taatelipalmua; noin 3 000 vuotta vanha falaj-kastelu; ilmainen sisäänpääsy."
+  },
+  {
+   "label": "Abu Dhabi Culture (DCT): Al Ainin keitaat",
+   "supports": "Vierailuajat kello 09:00–19:00; ilmainen sisäänpääsy."
+  },
+  {
+   "label": "Abu Dhabi Culture (DCT): Al Jahilin linnake",
+   "supports": "Aukioloajat kello 09:00–19:00; ilmainen sisäänpääsy."
+  },
+  {
+   "label": "Experience Abu Dhabi: Al Jahilin linnake",
+   "supports": "Rakennettu 1890-luvulla, rakennuttajana Sheikh Zayed bin Khalifa Al Nahyan (Zayed I), hallitsijasuvun kodiksi; savitiiliarkkitehtuuria; ilmainen sisäänpääsy."
+  },
+  {
+   "label": "Experience Abu Dhabi: Jebel Hafit",
+   "supports": "1 249 m, Omanin rajalla; Jebel Hafit Mountain Road, 11,7 km, kokonaan päällystetty ja hyvin valaistu."
+  },
+  {
+   "label": "Abu Dhabi Mobility: taksihinnat",
+   "supports": "Perusmaksu AED 5, AED 1,82 kilometriltä ja AED 0,50 odotusminuutilta päivällä."
+  },
+  {
+   "label": "Visit Abu Dhabi: Danat Al Ain Resort",
+   "supports": "Resort Nyadat Streetillä, viiden minuutin päässä Al Ainin keskustasta, kolme uima-allasta."
+  },
+  {
+   "label": "KAYAK: Danat Al Ain Resort",
+   "supports": "Tarjoukset alkaen AED 260, halvin hinta yöltä."
+  },
+  {
+   "label": "Al Fanar Restaurant & Cafe: Al Ainin ruokalista",
+   "supports": "Kana-machboos AED 65; reqaq-leipä alkaen AED 24; karak-tee AED 14."
+  },
+  {
+   "label": "KAYAK: Crowne Plaza Muscat",
+   "supports": "Tarjoukset alkaen USD 58 yöltä, yöhinta maksuineen; 4 tähteä, oma ranta."
+  },
+  {
+   "label": "KAYAK: lennot Dubaista Muscatiin",
+   "supports": "Suorat lennot keskimäärin 1 t 11 min; Oman Air, flydubai ja yksi muu lentoyhtiö lentävät suoraan; halvin viiden viime päivän aikana löytynyt yhdensuuntainen hinta USD 83."
+  },
+  {
+   "label": "KAYAK: lennot Abu Dhabista Muscatiin",
+   "supports": "Etihad Airways lentää suoraan, keskimäärin 1 t 10 min."
+  },
+  {
+   "label": "Khaleej Times: Oman temporarily caps fuel top-up near border crossings (29. lokakuuta 2026)",
+   "supports": "Väliaikainen 30 litran rajoitus huoltoasemilla, jotka ovat enintään 50 km:n päässä rajanylityspaikoista."
+  },
+  {
+   "label": "Experience Oman (kulttuuriperintö- ja matkailuministeriö): saapuminen",
+   "supports": "Lukuisia rajanylityspaikkoja Arabiemiirikunnista Omaniin, valitaan määränpään mukaan; Oman Taxi, Otaxi ja Mwasalat jatkokuljetuksiin rajan jälkeen."
+  },
+  {
+   "label": "Experience Oman (kulttuuriperintö- ja matkailuministeriö): Pohjois-Al Batinah",
+   "supports": "Soharin linnoitus, historiallinen linnoitus ja kaupungin merenkulkuperinnön museo, Batinahin rannikolla."
+  },
+  {
+   "label": "Experience Oman (kulttuuriperintö- ja matkailuministeriö): Sultan Qaboosin suuri moskeija",
+   "supports": "50 metrin kupoli; maailman toiseksi suurin käsin solmittu persialaismatto, yhtenä kappaleena tehty 4 200 neliömetrin matto, jonka valmistus kesti noin 27 kuukautta; pääsymaksu OMR 8; peittävä pukeutuminen."
+  },
+  {
+   "label": "Kuninkaallisen hovin diwan: Sulttaani Qaboosin suuri moskeija",
+   "supports": "Ei-muslimit voivat vierailla joka päivä paitsi perjantaisin, kello 08:30–11:00; naiset peittävät hiuksensa."
+  },
+  {
+   "label": "Muscatin kansainvälinen lentoasema: lentoasemalle ja sieltä pois",
+   "supports": "Lentoaseman taksitoimisto yleisessä tuloaulassa; autonvuokraus lentoasemalla."
+  },
+  {
+   "label": "Oman Observer: Taxi fares from Muscat Airport slashed (4. lokakuuta 2023)",
+   "supports": "Luvalliset OTaxi- ja Oman Taxi -sovellukset ilmoittavat kiinteät hinnat ennen matkaa, alkaen RO 1,5 ja lisäksi 250 baisaa kilometriltä."
+  },
+  {
+   "label": "Bait Al Luban: ruokalista",
+   "supports": "Omanilainen ravintola Al Mina Streetillä Mutrahin rantakadulla, auki keskipäivästä kello 23:00:een; ruokalistalla shuwa qabuli-riisin kanssa."
+  },
+  {
+   "label": "Visit Hatta (Dubai Holding): suunnittele vierailusi",
+   "supports": "Hatta sijaitsee Dubain emiraatin itäosassa, noin 90 minuutin ajomatkan päässä Dubain lentoasemalta, Hattan vuorten keskellä; Hatta Kayak sen aktiviteettien joukossa."
+  },
+  {
+   "label": "Dubai Municipality: Hatta Heritage Village",
+   "supports": "Noin 30 savella ja oljella entisöityä rakennusta."
+  },
+  {
+   "label": "Gulf News: Arabiemiirikunnista Omaniin alle Dh100:lla? (päivitetty 23. huhtikuuta 2025)",
+   "supports": "Varaus osoitteessa mwasalat.om: valitse matka sekä nousu- ja poistumispysäkit, katso hinta, anna henkilötiedot passitietoineen ja maksa kortilla; linjan 203 matkan arvioitu kesto kahdeksan tuntia; OMR 10 ilmoitettu Dh95:nä."
+  },
+  {
+   "label": "Experience Abu Dhabi: Qasr Al Muwaiji",
+   "supports": "Rakennettu 1900-luvun alussa; sheikki Zayed bin Sultan Al Nahyanin asuinpaikka vuodesta 1946; avattu uudelleen vuonna 2015 lasipaviljongin kera; ilmainen sisäänpääsy, noin tunti."
+  },
+  {
+   "label": "Abu Dhabi Culture (DCT): Qasr Al Muwaiji",
+   "supports": "Aukioloajat kello 09:00–19:00; ilmainen sisäänpääsy."
+  },
+  {
+   "label": "Oman Observer: 5 street foods to try when in Oman",
+   "supports": "Mishkakia myyvät kauppiaat rantojen varrella ja puistoissa leivän ja tulisen kastikkeen kanssa."
+  },
+  {
+   "label": "Experience Abu Dhabi: Al Ainin muinainen maailma",
+   "supports": "Al Jahilin linnake ja Wilfred Thesigerin valokuvat, ilmainen, noin tunti."
+  },
+  {
+   "label": "Oman Observer: Life at Muttrah Souq is slowly returning to normalcy (29. maaliskuuta 2026)",
+   "supports": "Historiallinen kauppapaikka Intian, Kiinan ja Euroopan kanssa käydyssä kaupassa; myy tekstiilejä, mausteita, suitsuketta ja omanilaista hopeaa."
+  },
+  {
+   "label": "Oman Observer: A complete guide to Muttrah Souq",
+   "supports": "Samanlaiset kaupat ryhmitelty yhteen; Dhofarin suitsuke; omanilainen hopea; khanjar-tikarit."
+  },
+  {
+   "label": "RTA: bussilinjaluettelo (PDF, marraskuu 2026)",
+   "supports": "Linjat E201 Al Ghubaiba–Al Ain; E306 Ghubaiba–Al Jubail; E308 Stadium–Al Jubail."
+  },
+  {
+   "label": "RTA: uusi bussilinja Dubain ja Sharjahin välille (uutinen, 2025)",
+   "supports": "Linja E308 Stadium Bus Stationilta Sharjahin Al Jubail Bus Stationille 2. toukokuuta 2025 alkaen; hinta yhteen suuntaan AED 12."
+  },
+  {
+   "label": "RTA: taksit Dubaissa",
+   "supports": "AED 20 lisää, kun taksi ajaa Sharjahin kautta."
+  },
+  {
+   "label": "Oman Observer: Mwasalat suspends bus routes due to weather conditions (25. maaliskuuta 2026)",
+   "supports": "Kaupunki- ja kaukoliikenteen linjat keskeytetty säävaroitusten vuoksi, mukaan lukien linja 53 Muscat–Ibri–Buraimi."
+  },
+  {
+   "label": "Britannian ulkoministeriö (FCDO): Omanin turvallisuus",
+   "supports": "Wadit ovat alttiita äkkitulville rankkasateiden jälkeen lokakuusta maaliskuuhun; tarkista sääennuste ennen wadiin lähtöä."
+  },
+  {
+   "label": "Ison-Britannian FCDO: Arabiemiirikuntien matkustusohjeet",
+   "supports": "Mihinkään Arabiemiirikuntien osaan ei kehoteta välttämään matkustamista; alueellisia jännitteitä, mahdollisia lentojen peruutuksia ja ilmatilan sulkemisia."
+  },
+  {
+   "label": "Experience Oman (kulttuuriperintö- ja matkailuministeriö): sää",
+   "supports": "Talvi kestää marraskuusta maaliskuun alkuun, ja sää on silloin leudompi ja kuivempi."
+  },
+  {
+   "label": "Al Fanar Restaurant & Cafe: Al Ainin toimipiste",
+   "supports": "Al Jimi, lähellä Souq Al Zafaranaa, Al Ain; auki päivittäin kello 9.00–22.00."
+  }
+ ],
+ "airport": {
+  "name": "Muscatin kansainvälinen lentoasema",
+  "onward": "Jos lennät sen sijaan, matka Dubaista (DXB) MCT:lle kestää noin 1 tunnin 10 minuuttia. Mwasalatin linja 203 Sharjahista avattiin niin, että sillä oli pysäkki lentoasemalla."
+ },
+ "photos": {
+  "dubai-to-muscat-overland-1": {
+   "alt": "Soharin linnoitus palmujen ja liikenneympyrän takana sinisen taivaan alla",
+   "caption": "Soharin linnoitus Batinahin rannikolla, rajalta Muscatiin vievän rannikkotien varrella."
+  },
+  "dubai-to-muscat-overland-2": {
+   "alt": "Tyhjä tie Hattan padon harjalla, taustalla paljaita punaisia vuoria",
+   "caption": "Hattan padon yli kulkeva tie, muutama kilometri ennen Al Wajajahin raja-asemaa."
+  },
+  "dubai-to-muscat-overland-3": {
+   "alt": "Vihreä tienviitta, joka toivottaa autoilijat tervetulleiksi Wilayat Mahdhaan, tyhjän aavikkotien vieressä",
+   "caption": "Omanin Mahdhan piirikunta alkaa Hattan vierestä: tervetulokyltti tien varrella lähellä rajaa."
+  },
+  "dubai-to-muscat-overland-4": {
+   "alt": "Pyöreä savitiilinen vartiotorni sakaraharjaisten muurien välissä Mezyadin linnakkeessa",
+   "caption": "Mezyadin linnakkeen vartiotorni Al Ainin lähellä, lähellä Mezyadin raja-asemaa."
+  }
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-28",
+  "translator": "Claude"
+ }
+}
