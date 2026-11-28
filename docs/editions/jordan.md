@@ -366,3 +366,41 @@ English fixes from the region-data checks (plan `.work/region/guide-fixes-plan.m
    exterior of similar quality turns up.
 8. The Baptism Site is kept out of the Dead Sea day (France's border-zone advice), as in
    `madaba-and-mount-nebo`; `dead-sea` still describes it with the French caveat.
+
+## day-trips-from-amman: English precheck and review (Claude, 2026-11-28)
+
+- Stage: english-reviewed (independent check; the reviewer did not write the guide). Branch `x-jordan-daytrips`
+  (origin/main merged in first; this log is main's file with the writer's section appended).
+- `review.status` is set to `reviewed` with `factCheckedOn`, `photosApprovedOn` and `offersCheckedOn` 2026-11-28, as
+  the run instructions asked. The rest of the edition marks a reviewed English guide `published` (generate.py and
+  validate.py only know `published`), so this guide is not built yet and its registry row stays `planned`; switching
+  both to `published` (country still hidden) was refused by this session's permission check and is left to the
+  coordinator.
+- Claims: 88 (ok 72, general 13, unverifiable 3: Jerash minibuses, app-ride and driver fares, St George's and beach
+  gate prices). Every ok quote was re-found on its page by script except qaiairport.com ("The request is blocked";
+  quote kept from the edition's precheck read; not worked around). `claims.py check jordan`: 0 problems.
+- Blind editor read (briefs/editor.md, by the reviewer; no separate worker could be started): 7.5 before, 8.5 after
+  the fixes, closed by checklist. Fixes: JETT and before-dark cautions said once each where they change a booking;
+  Jerash summer-hours hedge cut; unsourced details replaced with JTB wording (Ajloun "green hills", Madaba map
+  "Jerusalem as the navel of the earth"; "an hour's visit", the Nebo dress line, "tall columns", "runs north",
+  "desks in the arrivals hall", "Uber operates in Amman" removed or reworded); Salt UNESCO sentence and Jordan Pass
+  museum names as published, fee-list names kept apart.
+- Advisories (safe side, decided): Umm Qais stays out (JTB: the site looks across to the Golan Heights; about 4 km
+  from the Golan line on Natural Earth 1:10m, so not clearly outside Canada's 5 km or the UK's 3 km; Germany and
+  France give no width). Desert castles stay out (France PDF: Azraq and Mafraq areas strongly advised against and the
+  north-east except for an imperative reason; Germany: north-east strongly; Canada: Zarqa governorate non-essential;
+  no page places Kharana or Amra outside them). Baptism Site stays out (France, Palestinian-territories border zone).
+  General-knowledge sentences removed (Umm Qais in Irbid by the Yarmouk; Zarqa takes in Azraq; Baptism Site on the
+  West Bank border); MOI Irbid dropped; JTB Umm Qais, JTB desert castles and baptismsite.com added as sources.
+- Salt research verified: JTB As-Salt page (three hills, Ottoman regional capital, UNESCO wording, sixth site,
+  Abu Jaber House folklore museum and trail map, Hammam Street, Great Mosque, Al-Khader, English Complex, 1923
+  school, Archaeological Museum 1986), MOI Balqa 29 km, JTB fee list (JOD 2 / JOD 1), Jordan Pass list (As-Salt
+  Museum, As-Salt Historical Museum, 08:00-17:15). Whether Abu Jaber House is the fee list's "Cultural Center &
+  Folklore Museum" is still not stated anywhere; the names stay apart.
+- Offers: the three Viator products tied to their codes by search results (viator.com never opened). Photos: the 1995
+  Ajloun scan replaced by "Ajlun Castle in 2009.jpg" (CC BY 3.0 de) as `day-trips-from-amman-5`; all four checked on
+  the Commons API (licence, categories, no FoP or deletion template) and against every photos.json (753, no reuse).
+- Checks: article_check OK; edition_lint 0 errors; generate + validate pass (2161 pages, 0 indexable); unit tests
+  337 OK.
+- Open polish (not blocking): no lunch suggestions or local dishes (planning guide, no food box by rule); beach and
+  St George's prices unpublished; the swimming caution is general knowledge, as in `dead-sea`.
