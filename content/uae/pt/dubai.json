@@ -71,7 +71,7 @@
   {
    "title": "O aeroporto, o metro e como se deslocar",
    "paragraphs": [
-    "O **Aeroporto Internacional do Dubai (DXB)** fica na Linha Vermelha do metro, com estações nos Terminais 1 e 3, onde as bilheteiras e as máquinas vendem bilhetes vermelhos e cartões nol. Os comboios circulam das 05:00 à meia-noite de segunda a quinta-feira e ao sábado, das 05:00 à 01:00 à sexta-feira e das 08:00 à meia-noite ao domingo. Leve no máximo duas peças de bagagem, incluindo a bagagem de mão. Os táxis esperam nas praças de táxis à saída de cada terminal, 24 horas por dia. Os táxis do aeroporto começam em AED 20 (AED 25 para uma carrinha) mais a distância, e a Uber, a Careem e a Bolt fazem a recolha em pontos sinalizados.",
+    "O **Aeroporto Internacional do Dubai (DXB)** fica na Linha Vermelha do metro, com estações nos Terminais 1 e 3, onde as bilheteiras e as máquinas vendem bilhetes vermelhos e cartões nol. Os comboios circulam das 05:00 à meia-noite de segunda a quinta-feira e ao sábado, das 05:00 à 01:00 à sexta-feira e das 08:00 à meia-noite ao domingo. Leve no máximo duas peças de bagagem, incluindo a bagagem de mão. Os táxis esperam nas praças de táxis à saída de cada terminal, 24 horas por dia. Os táxis do aeroporto começam em AED 20 (AED 25 para uma carrinha) mais a tarifa por quilómetro, e a Uber, a Careem e a Bolt fazem a recolha em pontos sinalizados.",
     "A Linha Vermelha segue pela Sheikh Zayed Road desde o aeroporto até Downtown e à Dubai Marina; a Linha Verde serve o Creek, com Union e BurJuman como estações de correspondência, e o Dubai Tram cruza-se com a Linha Vermelha em Sobha Realty e DMCC, para JBR. As tarifas dependem das zonas que atravessa. Um bilhete vermelho de papel custa AED 2 e dá para até 10 viagens, cada uma a AED 4 dentro de uma zona, AED 6 entre duas e AED 8,50 para mais de duas. Um cartão nol Silver custa AED 25, incluindo AED 19 de saldo, e baixa as viagens para AED 3, AED 5 e AED 7,50; também funciona nos barcos-autocarro da RTA. Mantenha pelo menos AED 7,50 no cartão para passar a barreira e encoste o cartão ao leitor à saída no fim de cada viagem. As carruagens Gold class custam o dobro, e algumas carruagens são só para mulheres e crianças.",
     "Dentro do Dubai antigo, ande a pé e apanhe a abra. Entre as zonas, apanhe o metro, e use um táxi para a praia ou tarde da noite. Desde 30 de setembro de 2026, os comboios de passageiros da Etihad Rail ligam a Dubai Station a Abu Dhabi e a Fujairah, com tarifas a partir de AED 39 em Comfort Class e AED 109 em Premium Class. A estação está ligada por uma ponte pedonal à estação de metro Jumeirah Golf Estates, e o nosso [guia de transportes](uae/transport-uae) aborda os comboios e os autocarros para os outros emirados. Desde o conflito regional que começou no início de 2026, a Alemanha desaconselha viagens não essenciais para os EAU, e os voos podem ser cancelados com pouca antecedência; o nosso [guia de saúde e segurança](uae/health-and-safety-uae) compara os conselhos de cada governo."
    ]
@@ -117,7 +117,7 @@
   },
   {
    "q": "Como vou do aeroporto do Dubai para a cidade?",
-   "a": "Apanhe a Linha Vermelha do metro no Terminal 1 ou 3, com no máximo duas peças de bagagem, ou um táxi na praça de táxis, que começa em AED 20 (AED 25 para uma carrinha) mais a distância."
+   "a": "Apanhe a Linha Vermelha do metro no Terminal 1 ou 3, com no máximo duas peças de bagagem, ou um táxi na praça de táxis, que começa em AED 20 (AED 25 para uma carrinha) mais a tarifa por quilómetro."
   },
   {
    "q": "O Museum of the Future está aberto?",
@@ -282,7 +282,7 @@
   },
   {
    "label": "RTA: tarifas de táxi",
-   "supports": "Tarifa inicial nos aeroportos do Dubai AED 20 (normal) e AED 25 (carrinha), mais a distância."
+   "supports": "Tarifa inicial nos aeroportos do Dubai AED 20 (normal) e AED 25 (carrinha), mais a tarifa por quilómetro."
   },
   {
    "label": "Government of Dubai Media Office: abre a Dubai Station da Etihad Rail, 28 de setembro de 2026",
@@ -331,7 +331,7 @@
  ],
  "airport": {
   "name": "Aeroporto Internacional do Dubai",
-  "onward": "Apanhe a Linha Vermelha do metro no Terminal 1 ou 3, ou um táxi na praça de táxis, a partir de AED 20 (AED 25 para uma carrinha) mais a distância; a secção do aeroporto tem o horário e as tarifas do metro."
+  "onward": "Apanhe a Linha Vermelha do metro no Terminal 1 ou 3, ou um táxi na praça de táxis, a partir de AED 20 (AED 25 para uma carrinha) mais a tarifa por quilómetro; a secção do aeroporto tem o horário e as tarifas do metro."
  },
  "photos": {
   "dubai-1": {
