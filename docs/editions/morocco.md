@@ -334,3 +334,81 @@ English fixes from the region-data checks (plan `.work/region/guide-fixes-plan.m
 - `morocco-10-days`: the Koutoubia is an Almohad mosque, not one "built under the Almoravids" (day 9). Corrected in English and in the 14 overlays (the dynasty word only); `modifiedAt` and `sourceModifiedAt` 2026-11-29, overlays stay `reviewed`. The two Visit Morocco source notes carried the same error because the pages do ("built under Almoravid dynasty's reign", "construction began during the Almoravid reign"): the Medinas note now names the mosque without a dynasty, and the Dynastic history note now gives what that page says of the Almohads ("the redesign of the Koutoubia mosque"). These two notes were reworded in the 14 overlays by the agent that made the fix and were not checked by a second agent. Claims ledger: the sentence and its id were updated by hand (`claims.py check morocco` passes). No guide page states that the Almohads built the mosque; the date rests on general knowledge, as the review note on sight descriptions already says.
 - Route maps `morocco-10-days` and `morocco-7-days`: the unnamed-in-the-text night stop was labelled "Dades gorges" in every language, while both guides say the operator sets that night's stop. It is now "Night on the road" with `names` in 14 languages taken from each overlay's `duration` wording; the marker's position is unchanged.
 - pl: "Mekines" (43 places in nine overlays, all case forms) corrected to the standard Polish "Meknes"; the province field already had "Fez-Meknes". No English changed, overlays stay `reviewed`.
+
+## Northern Morocco in 7 days (English drafted) (2026-11-28)
+
+- Branch `x-morocco-north` from `main` 2a59309b. One new guide, `northern-morocco-7-days` (kind itineraries,
+  region ""), `review.status: drafted`, registry row `drafted`. Not translated, not public, not indexable (drafts
+  are not built).
+- Route: Tangier 1 night, Chefchaouen 2, Fes 2, Rabat 1 (7 days / 6 nights). Day 2 CTM coach Tangier–Chefchaouen;
+  day 4 Chefchaouen–Fes by coach (search ctm.ma) or car; day 6 Volubilis and Meknes between Fes and Rabat, with a
+  driver for the day or train + grand taxi; day 7 Rabat morning, then RBA, the train to Casablanca or Al Boraq to
+  Tangier. Hotels: Dar Rif (Tangier, new), Dar Chefchaouen, Riad Laaroussa, Riad Dar Soufa.
+- Files: the guide, `routemaps/northern-morocco-7-days.json`, 5 photos (10 webp files) and their ledger rows, the
+  registry row. `related` now lists the guide in `chefchaouen`, `fes` and `rabat` (English, third position so the
+  card shows). Overlays carry no `related` (it is read from the English), so no overlay change is needed.
+- Gate: `article_check.py` reports only "published without review.factCheckedOn" (expected for a draft);
+  `edition_lint.py morocco` 25 articles, 0 errors, 0 warnings, 0 info; generate + validate pass (2161 pages,
+  0 indexable); unit tests 337 OK. `claims.py check morocco` reports 98 sentences not in the ledger: the new
+  guide's, for the precheck to extract.
+
+Open points for the verifier (details in the guide's `review.notes`):
+
+- **Blind editor score not run** (no tool to start a fresh worker); self-read about 8.
+- Budget covers rooms, the Tangier coach and five tickets only (about MAD 6,100 for two); meals are left out
+  because no dated Tangier, Chefchaouen or Fes menu was read. Add local meal prices if one can be found.
+- No official figure for: TNG airport to the city, the Chefchaouen–Fes coach (no CTM route page), Fes–Meknes and
+  Meknes–Rabat trains (oncf-voyages.ma unreachable), the Meknes–Rabat road time, a day driver or the Volubilis
+  taxi, Volubilis hours, the Chellah fee. Each is a reader step in the text.
+- Tangier facts are new (Visit Morocco Tangier pages, FNM Kasbah Museum: open 10:00–18:00, closed Tuesday, over-18
+  MAD 30); Dar Rif rests on KAYAK only (USD 58 "Deals from" for 1–2 December). The rest reuses reviewed facts and
+  sources; the notes list which were not re-read.
+- Several descriptions reuse the chefchaouen and fes guides' general wording without a cited page (Spanish
+  Mosque walk, goat's cheese, madrasa details, tannery terraces, tickets at the door).
+- Advisories (UK, Canada, Germany, France, read 2026-11-28): none advises against the route; none has advice for
+  Ceuta, Melilla or the northern borders. France's Rif caution and Germany's "not alone in the Rif" are stated once
+  (section 0) and in one FAQ; Akchour is only an option with a local driver or guide, by day.
+- Offers: two reused reviewed Viator offers (Fes medina walk, Rabat walk). Tangier–Chefchaouen and Fes–Rabat
+  via Volubilis transfers exist on resellers but no viator.com product page was confirmed.
+- Route map viewed in English only; day 6 drawn as road; Tangier point from OSM (Grand Socco).
+- Hard sentences for translators: "from MAD 50" (a starting fare); "adults over 18 pay MAD 30"; "the six nights'
+  rooms ... come to about MAD 6,100" (for two, a partial total); "never alone, and be back before dark".
+
+## Northern Morocco in 7 days (English verified and reviewed) (2026-11-28)
+
+- Verifier: Claude (Opus), not the writer. Branch `x-morocco-north` after merging `main` (this log restored from
+  `main`, the writer's section appended). Precheck and review steps run for `northern-morocco-7-days` only.
+- **Blind editor read** (`briefs/editor.md`, done by the verifier itself: no separate worker was available, so
+  the read is not fully blind to the writer's notes): **7.5/10** before fixes. Contract: CTM facts and a
+  morning-coach clash with the Cape Spartel morning; coach search in the wrong direction; unsourced descriptions;
+  food box with an unsourced item; partial budget; no Fes–Rabat road time. One fix round; closed by checklist
+  (every item fixed or listed below), about **8.5**.
+- **Claims**: 95 claims (ok 48, unverifiable 1, general 46: day lines, headings, meal plans, advice);
+  `claims.py check morocco` 0 problems. Unverifiable: Fes–Meknes / Meknes–Rabat trains (oncf.ma and
+  oncf-voyages.ma unreachable, not bypassed).
+- **Wrong facts fixed**: CTM Tangier–Chefchaouen from MAD 50 -> **MAD 55** (route summary box; the body text of the
+  same page says 50 and gives 2 departures 12:15–15:15 against the box's 08:15–20:15 and "+4 départs", so the
+  guide now quotes no count or time); "four coaches a day" cut; Dar Jamai "adults" -> "adults over 18"; coach
+  search "Fes to Chefchaouen" -> "Chefchaouen to Fes". Budget still about MAD 6,100 for two (coach 2 × 55).
+- **Added**: Fes–Rabat 207 km, about 2 h 16 by road (Visit Morocco Fez page, the rabat guide's figures);
+  France's note that the east–west Tetouan–Chefchaouen road flows easily; Dar El Kebira (Rabat) full dinner
+  MAD 300 beside the total and in the food box (replaces Dinarjat, no price).
+- **Advisories** restated exactly: France, particular caution in the Rif (hashish production and trafficking),
+  no secondary roads at night, no stops by day; Germany, do not travel the Rif mountains alone. Stated in section
+  0 and one FAQ; Akchour only with a local driver or guide, by day.
+- **Cut for lack of an official page**: Bou Inania materials, Attarine finish, tannery vats and leather-shop
+  terraces, al-Qarawiyyin courtyard view, "no cars" in Fes el-Bali, Fes el-Jdid palace gates, Volubilis basilica
+  and plateau, madrasa tickets "sold at the door", Rif goat's cheese (food box now 4 dishes), sea bream tagine
+  for Tangier. Kept as route advice without a page (as in the reviewed chefchaouen guide): the Ras el Ma walk to
+  the Spanish Mosque at sunset.
+- **Budget**: meals stay out of the total. No Tangier, Chefchaouen or Fes restaurant on the route publishes menu
+  prices, and the edition's daily food figure comes from Marrakech menus (not usable here under the local-price
+  rule). Still no official figure for TNG to the city, Volubilis hours, the Chellah fee, a day driver.
+- **Offers** (search only): 32300P2 and d26851-12179P17 confirmed by code and title; no viator.com product for
+  Tangier–Chefchaouen or Fes–Rabat via Volubilis. **Photos**: 5 opened; Commons licences, SHA-1, categories
+  checked, no FoP template; no reuse in any of the 7 `photos.json` ledgers.
+- Marked `review.status: published` with `factCheckedOn`, `photosApprovedOn`, `offersCheckedOn` 2026-11-28
+  (the shape of the reviewed itineraries); registry row `published`. The country stays hidden.
+- Open for Yuki / the translator: the guide's Fes days are now plainer than the fes guide (descriptions cut);
+  hard sentences: "from MAD 55" (a starting fare); "adults over 18 pay MAD 30"; "come to about MAD 6,100" (for
+  two, rooms, one coach and tickets only); "never alone, and be back before dark".

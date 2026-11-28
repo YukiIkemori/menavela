@@ -1,0 +1,127 @@
+{
+ "stops": [
+  {
+   "id": "tangier",
+   "at": [
+    -5.8131,
+    35.7843
+   ],
+   "name": "Tangier",
+   "label": "w",
+   "nights": 1
+  },
+  {
+   "id": "chefchaouen",
+   "at": [
+    -5.2636,
+    35.1688
+   ],
+   "guide": "chefchaouen",
+   "name": "Chefchaouen",
+   "label": "e",
+   "nights": 2
+  },
+  {
+   "id": "fes",
+   "at": [
+    -4.9998,
+    34.0331
+   ],
+   "guide": "fes",
+   "name": "Fes",
+   "label": "e",
+   "nights": 2
+  },
+  {
+   "id": "rabat",
+   "at": [
+    -6.8326,
+    34.0209
+   ],
+   "guide": "rabat",
+   "name": "Rabat",
+   "label": "w",
+   "nights": 1
+  }
+ ],
+ "via": [
+  {
+   "id": "volubilis",
+   "at": [
+    -5.5554,
+    34.0735
+   ],
+   "name": "Volubilis",
+   "label": "n"
+  },
+  {
+   "id": "meknes",
+   "at": [
+    -5.5646,
+    33.8926
+   ],
+   "name": "Meknes",
+   "label": "s"
+  }
+ ],
+ "legs": [
+  {
+   "mode": "road",
+   "path": [
+    "tangier",
+    [
+     -5.3758,
+     35.5697
+    ],
+    "chefchaouen"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "chefchaouen",
+    [
+     -5.5819,
+     34.7979
+    ],
+    "fes"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "fes",
+    [
+     -5.3,
+     34.02
+    ],
+    "volubilis"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "volubilis",
+    "meknes"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "meknes",
+    [
+     -6.0726,
+     33.8303
+    ],
+    "rabat"
+   ]
+  }
+ ],
+ "bbox": [
+  -7.4,
+  33.6,
+  -4.4,
+  36.0
+ ],
+ "legend": "se"
+}
