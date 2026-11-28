@@ -83,3 +83,59 @@
   fares (55 / 50).
 - For Yuki: Viator offers were confirmed by search snippets only; hotel rates are dated KAYAK snapshots.
 - Scratch (not committed): `.work/review/morocco/`.
+
+## Translation (Claude, 2026-11-28)
+
+- Stage: **translated** in all 14 languages (de fr it es nl pt pl sv da no cs fi hu ro). 21 overlays per language
+  plus country.json, stamped `translated` (translator "Claude") with `translation_check.py --stamp`. Started from
+  the English on `main` 3dbc362 (the merge of the English review). No translation service was used.
+- Bulk by stable IDs: `translation_batch.py` split each language into 3 chunks (A: chefchaouen, entry, festivals,
+  health-and-safety, merzouga, money, trip-cost, 849 strings; B: country.json, fes, first-trip, imlil, marrakech,
+  ouarzazate, transport, where-to-stay, 950; C: best-time, essaouira, 10-days, 7-days, morocco-food, rabat,
+  solo-female, 977), one translator per chunk; then `translation_numbers.py` and `translation_check.py` per language.
+- Morocco stays **hidden**; nothing was published and no status is above `translated`.
+
+## Translation precheck (Claude, 2026-11-28)
+
+- Stage: **translation-prechecked** (every language passed two residual samples). Skill
+  `menavela-precheck-translation`: mechanical checks; local number formats; a full fidelity review of every string by
+  3 fresh workers per language (groups A/B/C), none of whom translated it; cross-language checks of every pattern
+  found (`.work/fid-patterns.md`, not committed), one sweep worker per language; residual samples of 150 long strings
+  by workers that did not fix that language.
+- Seeds used: **101** (after the full review) and **202** (after the sweeps). The reviewer draws with another seed.
+- `translation_check.py morocco <lang>`: 0 errors in every language. Warnings left are known false positives
+  ("IVA"/"VIH" read as Roman numerals; negation cues the checker does not know in cs, fi, hu, nl, da; years added
+  for clarity).
+
+| lang | full review fixes (real / booking) | sweep fixes (real / booking) | sample 101 | sample 202 |
+|---|---|---|---|---|
+| de | 26 / 0 | 18 / 5 | 1/150, 0 | 0/150, 0 |
+| fr | 35 / 4 | 44 / 17 | 0/150, 0 | 2/150, 0 |
+| it | 40 / 4 | 38 / 16 | 5/150, 1 | 2/150, 0 |
+| es | 51 / 6 | 16 / 5 | 1/150, 0 | 1/150, 0 |
+| nl | 63 / 4 | 41 / 13 | 2/150, 0 | 2/150, 0 |
+| pt | 49 / 6 | 51 / 10 | 2/150, 0 | 1/150, 0 |
+| pl | 45 / 6 | 17 / 5 | 3/150, 0 | 3/150, 0 |
+| sv | 60 / 2 | 89 / 13 | 4/150, 0 | 4/150, 0 |
+| da | 60 / 5 | 20 / 13 | 3/150, 0 | 2/150, 0 |
+| no | 108 / 14 | 17 / 3 | 2/150, 0 | 5/150, 0 |
+| cs | 84 / 16 | 20 / 6 | 4/150, 0 | 0/150, 0 |
+| fi | 115 / 19 | 7 / 3 | 3/150, 0 | 1/150, 0 |
+| hu | 191 / 11 (92 English source labels) | 55 / 6 | 1/150, 0 | 2/150, 0 |
+| ro | 126 / 24 | 3 / 1 | 3/150, 0 | 202: 3/150 (10 counting the bare "medina" case slips, fixed in 62 strings); 303: 9/150, 0 bc, FAIL (grammar) -> second full review (3 fresh workers); 404: pending |
+
+- Patterns found in many languages (check these first in review): "leave" = leave Morocco (passport validity,
+  MAD 100,000 declaration, VAT refund); UK Western Sahara advice "and south and east of it" = the whole territory;
+  Germany "recommends trekking ... only in a group" is a condition; "medical evacuation" is not repatriation;
+  "changeable up to 12 hours before departure" is a deadline; "starts at about X to Y" are starting prices; answers
+  that begin "No, not for..." keep both negations; "its Errachidia-Midelt-Merzouga region" is Visit Morocco's;
+  "X replace Y" word order (Supratours/trains, porters/mules); ride-hailing is not carpooling; "by road" is not
+  "on the way"; "the stop the operator sets" is a night stop, not a bus stop; open-jaw, twin, sit-down meals and
+  agency names left in English; "off <street>" is a side lane; prunes are dried; tfaya is one topping.
+- House forms decided per language (airport names, Fès/Fez, kasba, souk, tajine) are applied across all 21 guides.
+  Style points left for the reviewer: cs "tajine"/"tažín", sv and no "suk"/"souk", sv "myntate"/"mynta-te",
+  pl "z lat 1960–1969" for "1960s".
+- English issues found while translating, for the English owner: money-morocco sections[7].p0 "original, two
+  copies" (the source may say three); solo-female-travel-morocco sections[0].p0 "interested and insistent" reads as
+  "curious" in English (meant: self-interested, from the French "intéressée"); all translations use the
+  self-interested sense.
