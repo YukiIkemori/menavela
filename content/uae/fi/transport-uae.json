@@ -5,7 +5,7 @@
  "name": "Liikkuminen Arabiemiirikunnissa",
  "province": "Dubai, Abu Dhabi, Sharjah ja Ras Al Khaimah",
  "title": "Emiraattien liikenne: Dubain metro, Etihad Rail, bussit, taksit ja vuokra-autot",
- "description": "Dubain metro ja nol-kortit, uudet Etihad Railin junat, AED 25 maksavat bussit Dubain ja Abu Dhabin välillä, lentokenttätaksit ja mitä tietää ennen auton vuokraamista.",
+ "description": "Dubain metro ja nol-kortit, uudet Etihad Railin junat, AED 25:n bussit Dubain ja Abu Dhabin välillä, lentokenttätaksit ja mitä kannattaa tietää ennen auton vuokraamista.",
  "searchIntent": "miten liikkua Arabiemiirikunnissa: Dubain metron nol-kortin hinnat, bussi Dubaista Abu Dhabiin E101 E100, Etihad Railin henkilöjuna Dubai Abu Dhabi Fujairah liput, bussi Dubaista Sharjahiin, bussi Dubaista Ras Al Khaimahiin, bussi Abu Dhabista Al Ainiin, Hattan bussi H02, Dubain lentokentän metro ja taksi, Abu Dhabin lentokentän taksi, auton vuokraus Arabiemiirikunnissa, Salik- ja Darb-tietullit",
  "intro": "Arabiemiirikunnat on niin pieni maa, että jokainen klassinen matka mahtuu yhden tien varrelle: Dubai ja Sharjah vierekkäin Persianlahden rannalla, Abu Dhabi rannikkoa pitkin etelämpänä, Al Ain ja Hatta sisämaassa sekä Ras Al Khaimah ja Fujairah pohjoisessa ja idässä. Dubain sisällä metro hoitaa suurimman osan liikkumisesta, ja emiraattien välillä voit valita julkisten bussien, jotka maksavat AED 12–AED 50, vuonna 2026 liikennöinnin aloittaneiden Etihad Railin henkilöjunien, taksien ja vuokra-auton välillä. Tämä opas käy jokaisen vaihtoehdon läpi vuorollaan ja päättyy varausjärjestykseen seitsemän ja kymmenen päivän reiteille.",
  "answer": "Dubain sisällä kannattaa ostaa Silver-nol-kortti ja kulkea metrolla. Kortti maksaa AED 25, ja siinä on AED 19 saldoa; matka maksaa matkan pituuden mukaan AED 3, AED 5 tai AED 7,50. Dubain ja Abu Dhabin välillä voit ottaa kaupunkienvälisen bussin E101 Ibn Battutasta Abu Dhabi Main Bus Stationille, AED 25 suuntaansa ja noin 1 tunti 45 minuuttia, tai 57 minuuttia kestävän Etihad Railin junan, jonka liput alkavat AED 39:stä Comfort Classissa. Sharjahiin pääsee Dubain Stadium-bussiasemalta AED 12 maksavalla bussilla. Ras Al Khaimahiin kulkee RAKTAn bussi Dubain Union Bus Stationilta hintaan AED 30 (takaisin Dubaihin AED 27), ja Al Ainiin pääsee Abu Dhabista kerran tunnissa kulkevalla AED 30 maksavalla bussilla. Vuokraa auto vain vuoristoon, itärannikolle tai Liwan aavikolle. Varaa Etihad Railin istumapaikat ensimmäisenä: sen sovellus ja verkkosivusto myyvät lippuja enintään neljä viikkoa etukäteen.",
@@ -83,7 +83,7 @@
   {
    "title": "Varausjärjestys seitsemän ja kymmenen päivän reiteille",
    "paragraphs": [
-    "[Seitsemän päivän reitillä](uae/uae-7-days) vietetään neljä yötä Dubaissa, josta tehdään päiväretki Sharjahiin, ja kaksi yötä Abu Dhabissa; [kymmenen päivän reitti](uae/uae-10-days) lisää mukaan Ras Al Khaimahin ja Al Ainin. Jos kuljet junalla, varaa se ensimmäisenä, sitten huoneet, ja osta kaikki muu samana päivänä."
+    "[Seitsemän päivän reitillä](uae/uae-7-days) vietetään neljä yötä Dubaissa, josta tehdään päiväretki Sharjahiin, ja kaksi yötä Abu Dhabissa; [kymmenen päivän reitti](uae/uae-10-days) lisää mukaan Ras Al Khaimahin ja Al Ainin. Jos kuljet junalla, varaa se ensimmäisenä, sitten huoneet, ja osta kaikki muu vasta matkapäivänä."
    ],
    "bullets": [
     "**Saapuminen DXB:lle:** osta Silver-nol-kortti metroasemalta ja ota punainen linja tai taksi, joka maksaa alkaen AED 20 plus matka.",
@@ -256,7 +256,7 @@
   },
   {
    "label": "RTA: valitse oikea nol-kortti",
-   "supports": "Silver- ja Gold-kortit AED 25 sisältäen AED 19 saldoa; Gold-kortilla pääsee Gold Class -vaunuun kaksinkertaiseen tavalliseen hintaan; Red-lippu AED 2, ladattavissa enintään 10 matkalle tai 5 vuorokausilipulle."
+   "supports": "Silver- ja Gold-kortit AED 25 sisältäen AED 19 saldoa; Gold-kortilla pääsee Gold Class -vaunuun tavalliseen hintaan verrattuna kaksinkertaisella hinnalla; Red-lippu AED 2, ladattavissa enintään 10 matkalle tai 5 vuorokausilipulle."
   },
   {
    "label": "RTA Wojhati: reittisuunnittelija (kaupunkienväliset bussit)",
