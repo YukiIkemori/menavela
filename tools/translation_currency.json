@@ -1,0 +1,407 @@
+{
+ "note": "Explicit codes come from the English monetary text and costSummary currencies. Aliases reflect notation used in those guides; a bare dollar sign remains ambiguous. Symbols are matched longest first so HK$ and NT$ are never counted as a second dollar sign. No ISO-code inference from arbitrary capitals. MenaVela added AED, OMR, JOD, EGP, MAD and TRY (with QAR, BHD, ILS for cross-border mentions) on 2026-11-28; aliases are those common in English travel writing and must be checked against the first guides.",
+ "currencies": {
+  "AED": [
+   "Dh",
+   "Dhs"
+  ],
+  "AUD": [],
+  "BHD": [],
+  "BND": [
+   "B$"
+  ],
+  "BTN": [
+   "Nu.",
+   "Nu"
+  ],
+  "CAD": [],
+  "CHF": [],
+  "CNY": [
+   "RMB"
+  ],
+  "DKK": [],
+  "EGP": [
+   "LE"
+  ],
+  "EUR": [
+   "€"
+  ],
+  "GBP": [
+   "£"
+  ],
+  "HKD": [
+   "HKD$",
+   "HK$"
+  ],
+  "IDR": [
+   "Rp"
+  ],
+  "ILS": [
+   "₪"
+  ],
+  "INR": [],
+  "JOD": [
+   "JD"
+  ],
+  "JPY": [
+   "¥"
+  ],
+  "KGS": [],
+  "KHR": [],
+  "KRW": [
+   "₩"
+  ],
+  "KWD": [],
+  "KZT": [
+   "₸"
+  ],
+  "LAK": [],
+  "LKR": [],
+  "MAD": [],
+  "MNT": [],
+  "MOP": [
+   "MOP$"
+  ],
+  "MVR": [],
+  "MYR": [
+   "RM"
+  ],
+  "NOK": [],
+  "NPR": [],
+  "OMR": [],
+  "PHP": [
+   "₱"
+  ],
+  "QAR": [],
+  "RUB": [],
+  "SAR": [],
+  "SEK": [],
+  "SGD": [
+   "S$"
+  ],
+  "THB": [
+   "฿"
+  ],
+  "TRY": [
+   "₺"
+  ],
+  "TWD": [
+   "NT$",
+   "NTD"
+  ],
+  "USD": [
+   "USD$",
+   "US$"
+  ],
+  "UZS": [],
+  "VND": [],
+  "$": []
+ },
+ "range_words": {
+  "en": [
+   "to"
+  ],
+  "cs": [
+   "až",
+   "do",
+   "na"
+  ],
+  "da": [
+   "til"
+  ],
+  "de": [
+   "bis",
+   "auf"
+  ],
+  "es": [
+   "a",
+   "hasta"
+  ],
+  "fi": [],
+  "fr": [
+   "à"
+  ],
+  "hu": [
+   "-tól",
+   "-től",
+   "tól",
+   "től"
+  ],
+  "it": [
+   "a",
+   "fino a"
+  ],
+  "nl": [
+   "tot"
+  ],
+  "no": [
+   "til"
+  ],
+  "pl": [
+   "do"
+  ],
+  "pt": [
+   "a",
+   "até"
+  ],
+  "ro": [
+   "până la"
+  ],
+  "sv": [
+   "till"
+  ]
+ },
+ "list_words": {
+  "en": [
+   "and",
+   "or"
+  ],
+  "cs": [
+   "a",
+   "nebo"
+  ],
+  "da": [
+   "og",
+   "eller"
+  ],
+  "de": [
+   "und",
+   "oder"
+  ],
+  "es": [
+   "y",
+   "o"
+  ],
+  "fi": [
+   "ja",
+   "tai"
+  ],
+  "fr": [
+   "et",
+   "ou"
+  ],
+  "hu": [
+   "és",
+   "vagy",
+   "illetve"
+  ],
+  "it": [
+   "e",
+   "o"
+  ],
+  "nl": [
+   "en",
+   "of"
+  ],
+  "no": [
+   "og",
+   "eller"
+  ],
+  "pl": [
+   "i",
+   "lub"
+  ],
+  "pt": [
+   "e",
+   "ou"
+  ],
+  "ro": [
+   "și",
+   "sau"
+  ],
+  "sv": [
+   "och",
+   "eller"
+  ]
+ },
+ "word_alias_note": "Word equivalents are recognized only for currencies explicitly present in the English source, with word boundaries and these observed inflections. Bare translated names fill English mention deficits; extra names in prose do not add spurious monetary units. Attached prices always retain their full value and multiplicity. Each attached amount in a range/list contributes a monetary unit: USD100 or200 and100USD or200USD both preserve two units; USD10 plusUSD10 becomingUSD10 still loses one. Bare definitions retain literal mention multiplicity.",
+ "context_word_aliases": [
+  {
+   "currencies": [
+    "JPY"
+   ],
+   "forms": {
+    "en": [
+     "yen"
+    ]
+   }
+  },
+  {
+   "currencies": [
+    "INR",
+    "LKR",
+    "NPR"
+   ],
+   "forms": {
+    "en": [
+     "Rs.",
+     "Rs"
+    ],
+    "fi": [
+     "rupioina"
+    ],
+    "fr": [
+     "roupies",
+     "roupie"
+    ],
+    "it": [
+     "rupie"
+    ],
+    "pl": [
+     "rupii"
+    ]
+   }
+  },
+  {
+   "currencies": [
+    "USD",
+    "SGD",
+    "BND",
+    "HKD",
+    "TWD"
+   ],
+   "forms": {
+    "fi": [
+     "dollareina",
+     "dollareissa",
+     "dollarilta",
+     "dollaria"
+    ]
+   }
+  }
+ ],
+ "context_alias_note": "Generic rupee/dollar words resolve only when exactly one currency from that family is explicit in the English string. This covers published Sri Lanka dollar/rupioina passages and Rs.40 quotations beside INR600. A bare $ never resolves through this rule.",
+ "word_aliases": {
+  "de": {
+   "USD": [
+    "US-Dollar"
+   ],
+   "JPY": [
+    "Yen"
+   ]
+  },
+  "fi": {
+   "JPY": [
+    "jenin",
+    "jeniä",
+    "jeniksi",
+    "jeniin",
+    "jenillä",
+    "jenejä",
+    "jeneihin",
+    "jeneinä",
+    "jeni",
+    "jenit"
+   ],
+   "CNY": [
+    "renminbi",
+    "renminbin"
+   ],
+   "USD": [
+    "Yhdysvaltain dollareina",
+    "Yhdysvaltain dollarin"
+   ]
+  },
+  "fr": {
+   "CNY": [
+    "renminbi"
+   ],
+   "JPY": [
+    "yen",
+    "yens"
+   ]
+  },
+  "hu": {
+   "JPY": [
+    "jen",
+    "jenben",
+    "jenes",
+    "jenbe",
+    "jenre",
+    "jentől",
+    "jenért",
+    "jennel",
+    "jent",
+    "jenig"
+   ],
+   "THB": [
+    "baht"
+   ]
+  },
+  "cs": {
+   "JPY": [
+    "jeny",
+    "jenů",
+    "jenech"
+   ]
+  },
+  "da": {
+   "JPY": [
+    "yen"
+   ]
+  },
+  "es": {
+   "JPY": [
+    "yen",
+    "yenes"
+   ]
+  },
+  "it": {
+   "JPY": [
+    "yen"
+   ]
+  },
+  "nl": {
+   "JPY": [
+    "yen",
+    "yenwinkels"
+   ]
+  },
+  "no": {
+   "USD": [
+    "US-dollar"
+   ],
+   "JPY": [
+    "yen"
+   ]
+  },
+  "pl": {
+   "JPY": [
+    "jen",
+    "jeny",
+    "jenów",
+    "jenach"
+   ]
+  },
+  "pt": {
+   "USD": [
+    "dólares americanos"
+   ],
+   "JPY": [
+    "iene",
+    "ienes"
+   ]
+  },
+  "ro": {
+   "USD": [
+    "dolari americani",
+    "dolar american",
+    "dolarii americani",
+    "dolarului american"
+   ],
+   "JPY": [
+    "yeni",
+    "yenul",
+    "yenii"
+   ]
+  },
+  "sv": {
+   "USD": [
+    "US-dollar"
+   ],
+   "JPY": [
+    "yen"
+   ]
+  }
+ }
+}

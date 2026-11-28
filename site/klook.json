@@ -1,0 +1,4 @@
+{
+  "_about": "Klook ticket buttons (Yuki, 3 November 2026; Klook is the fourth affiliate partner, ID in generate.py). Each entry puts one small 'tickets on Klook' box after the guide's section that tells the reader to buy that ticket or pass (section = 0-based index). 'item' is the product's own name, shown on the button and used as the Klook search. Only add a product Klook sells; never an official-only product (park passes, e-visas, the Angkor pass). An entry with \"kind\": \"esim\" is a travel eSIM for the guide's country (label klookEsim), only after a section that tells the reader to buy one. An entry with \"partner\": \"gyg\" is a GetYourGuide search box instead (label gygItem), for tours the section describes.",
+  "items": []
+}

@@ -1,0 +1,997 @@
+{
+ "_note": "Terms of use page (/<lang>/terms/), linked from every footer. English is the reference text. Change updatedOn when the wording changes.",
+ "path": "terms",
+ "updatedOn": "2026-11-04",
+ "langs": {
+  "en": {
+   "nav": "Terms of use",
+   "title": "Terms of use",
+   "description": "The terms for using MenaVela: what the guides are and are not, checking official sources, external bookings, liability and governing law.",
+   "intro": "MenaVela is free to read. These terms say what you can expect from it, and what you should check yourself before you rely on it.",
+   "updated": "Last updated",
+   "sections": [
+    {
+     "id": "about",
+     "title": "What MenaVela is",
+     "paragraphs": [
+      "MenaVela publishes free, general travel information researched and written by AI (Claude and Codex) from public sources, as described in our editorial policy. It is not legal, immigration, medical, financial or safety advice for your personal situation, and it does not replace the official pages of governments, health authorities and transport or venue operators."
+     ]
+    },
+    {
+     "id": "check",
+     "title": "Check before you rely on it",
+     "paragraphs": [
+      "Entry rules, health advice, safety warnings, prices, timetables and opening hours change, sometimes without notice. Each guide shows the date its facts were last checked. Before you book or travel, confirm anything important with the official sources linked in the guide and with your airline or operator; for health questions, ask a doctor or travel clinic. Where a guide and a current official source differ, the official source applies."
+     ]
+    },
+    {
+     "id": "translations",
+     "title": "Translations",
+     "paragraphs": [
+      "Guides are written in English and translated by AI (Claude and Codex). If a translation differs from the English version, the English version is the reference."
+     ]
+    },
+    {
+     "id": "bookings",
+     "title": "Bookings and external services",
+     "paragraphs": [
+      "Links to Stay22, Viator, GetYourGuide, Klook, 12Go, airlines and other websites take you to services that MenaVela does not operate. A booking is a contract between you and that provider, on its own terms; the provider sets prices, availability, requirements and cancellation conditions. Links that may earn us a commission are marked as advertising."
+     ]
+    },
+    {
+     "id": "liability",
+     "title": "Our responsibility",
+     "paragraphs": [
+      "We take care to keep the guides accurate, but we cannot guarantee that every detail is complete, correct or current. To the extent permitted by law, MenaVela and tsam Inc. are not liable for loss or damage arising from reliance on the content of this site, from changes made after a guide was checked, or from external services and websites.",
+      "Nothing in these terms excludes or limits liability that cannot be excluded or limited by law, including liability for death or personal injury caused by negligence, for intent or gross negligence, or your statutory rights as a consumer."
+     ]
+    },
+    {
+     "id": "content",
+     "title": "Content and copyright",
+     "paragraphs": [
+      "The text and design of MenaVela belong to tsam Inc. You may quote short passages with a link to the page you quote. Photographs and map data belong to their authors and are used under the licences named in each guide."
+     ]
+    },
+    {
+     "id": "corrections",
+     "title": "Corrections",
+     "paragraphs": [
+      "If you find an error or an outdated detail, please tell us through the contact form. Reports are checked by AI (Claude and Codex) against the official sources, and confirmed errors are corrected."
+     ]
+    },
+    {
+     "id": "law",
+     "title": "Changes and governing law",
+     "paragraphs": [
+      "We may update these terms; the date at the top shows the current version. These terms are governed by the law of Japan. If you use MenaVela as a consumer, this choice does not deprive you of the protection of the mandatory laws of the country where you live."
+     ]
+    }
+   ]
+  },
+  "de": {
+   "nav": "Nutzungsbedingungen",
+   "title": "Nutzungsbedingungen",
+   "description": "Die Bedingungen für die Nutzung von MenaVela: was die Ratgeber sind und was nicht, amtliche Quellen, externe Buchungen, Haftung und anwendbares Recht.",
+   "intro": "MenaVela ist kostenlos. Diese Bedingungen sagen, was Sie von der Website erwarten können und was Sie selbst prüfen sollten, bevor Sie sich darauf verlassen.",
+   "updated": "Zuletzt aktualisiert",
+   "sections": [
+    {
+     "id": "about",
+     "title": "Was MenaVela ist",
+     "paragraphs": [
+      "MenaVela veröffentlicht kostenlose, allgemeine Reiseinformationen, die von KI (Claude und Codex) aus öffentlichen Quellen recherchiert und geschrieben werden, wie in unseren Redaktionsgrundsätzen beschrieben. Sie sind keine rechtliche, aufenthaltsrechtliche, medizinische, finanzielle oder sicherheitsbezogene Beratung für Ihre persönliche Situation und ersetzen nicht die amtlichen Seiten von Regierungen, Gesundheitsbehörden, Verkehrsunternehmen und Betreibern von Sehenswürdigkeiten."
+     ]
+    },
+    {
+     "id": "check",
+     "title": "Prüfen Sie, bevor Sie sich darauf verlassen",
+     "paragraphs": [
+      "Einreiseregeln, Gesundheitshinweise, Sicherheitswarnungen, Preise, Fahrpläne und Öffnungszeiten ändern sich, manchmal ohne Ankündigung. Jeder Ratgeber nennt das Datum, an dem seine Angaben zuletzt geprüft wurden. Bestätigen Sie vor der Buchung oder Reise alles Wichtige bei den im Ratgeber verlinkten amtlichen Quellen und bei Ihrer Fluggesellschaft oder Ihrem Anbieter; mit Gesundheitsfragen wenden Sie sich an eine Ärztin, einen Arzt oder eine reisemedizinische Beratungsstelle. Weichen ein Ratgeber und eine aktuelle amtliche Quelle voneinander ab, gilt die amtliche Quelle."
+     ]
+    },
+    {
+     "id": "translations",
+     "title": "Übersetzungen",
+     "paragraphs": [
+      "Die Ratgeber werden auf Englisch geschrieben und von KI (Claude und Codex) übersetzt. Weicht eine Übersetzung von der englischen Fassung ab, ist die englische Fassung maßgeblich."
+     ]
+    },
+    {
+     "id": "bookings",
+     "title": "Buchungen und externe Dienste",
+     "paragraphs": [
+      "Links zu Stay22, Viator, GetYourGuide, Klook, 12Go, Fluggesellschaften und anderen Websites führen zu Diensten, die MenaVela nicht betreibt. Eine Buchung ist ein Vertrag zwischen Ihnen und diesem Anbieter zu dessen Bedingungen; der Anbieter legt Preise, Verfügbarkeit, Voraussetzungen und Stornierungsbedingungen fest. Links, für die wir eine Provision erhalten können, sind als Werbung gekennzeichnet."
+     ]
+    },
+    {
+     "id": "liability",
+     "title": "Unsere Verantwortung",
+     "paragraphs": [
+      "Wir bemühen uns um genaue Ratgeber, können aber nicht garantieren, dass jede Angabe vollständig, richtig und aktuell ist. Soweit gesetzlich zulässig, haften MenaVela und tsam Inc. nicht für Verluste oder Schäden, die daraus entstehen, dass Sie sich auf die Inhalte dieser Website verlassen, aus Änderungen nach der Prüfung eines Ratgebers oder aus externen Diensten und Websites.",
+      "Nichts in diesen Bedingungen schließt eine Haftung aus oder beschränkt sie, die gesetzlich nicht ausgeschlossen oder beschränkt werden kann, insbesondere die Haftung für Tod oder Körperverletzung durch Fahrlässigkeit, für Vorsatz oder grobe Fahrlässigkeit sowie Ihre gesetzlichen Rechte als Verbraucherin oder Verbraucher."
+     ]
+    },
+    {
+     "id": "content",
+     "title": "Inhalte und Urheberrecht",
+     "paragraphs": [
+      "Texte und Gestaltung von MenaVela gehören tsam Inc. Sie dürfen kurze Passagen mit einem Link auf die zitierte Seite zitieren. Fotos und Kartendaten gehören ihren Urheberinnen und Urhebern und werden unter den in jedem Ratgeber genannten Lizenzen verwendet."
+     ]
+    },
+    {
+     "id": "corrections",
+     "title": "Korrekturen",
+     "paragraphs": [
+      "Wenn Sie einen Fehler oder eine veraltete Angabe finden, teilen Sie uns dies bitte über das Kontaktformular mit. Hinweise werden von KI (Claude und Codex) anhand der offiziellen Quellen geprüft, bestätigte Fehler werden korrigiert."
+     ]
+    },
+    {
+     "id": "law",
+     "title": "Änderungen und anwendbares Recht",
+     "paragraphs": [
+      "Wir können diese Bedingungen aktualisieren; das Datum oben zeigt die geltende Fassung. Für diese Bedingungen gilt japanisches Recht. Nutzen Sie MenaVela als Verbraucherin oder Verbraucher, wird Ihnen dadurch nicht der Schutz der zwingenden Vorschriften des Landes entzogen, in dem Sie leben."
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "nav": "Conditions d’utilisation",
+   "title": "Conditions d’utilisation",
+   "description": "Les conditions d’utilisation d’MenaVela : ce que sont les guides et ce qu’ils ne sont pas, sources officielles, réservations externes, responsabilité et droit applicable.",
+   "intro": "MenaVela est gratuit. Ces conditions indiquent ce que vous pouvez en attendre et ce que vous devez vérifier vous-même avant de vous y fier.",
+   "updated": "Dernière mise à jour",
+   "sections": [
+    {
+     "id": "about",
+     "title": "Ce qu’est MenaVela",
+     "paragraphs": [
+      "MenaVela publie des informations de voyage générales et gratuites, recherchées et rédigées par l’IA (Claude et Codex) à partir de sources publiques, comme l’explique notre politique éditoriale. Il ne s’agit pas de conseils juridiques, migratoires, médicaux, financiers ou de sécurité adaptés à votre situation personnelle, et elles ne remplacent pas les pages officielles des gouvernements, des autorités sanitaires, des transporteurs et des gestionnaires de sites."
+     ]
+    },
+    {
+     "id": "check",
+     "title": "Vérifiez avant de vous y fier",
+     "paragraphs": [
+      "Les règles d’entrée, les conseils sanitaires, les alertes de sécurité, les prix, les horaires et les heures d’ouverture changent, parfois sans préavis. Chaque guide indique la date de la dernière vérification de ses informations. Avant de réserver ou de partir, confirmez tout point important auprès des sources officielles indiquées dans le guide et de votre compagnie aérienne ou de votre prestataire ; pour les questions de santé, consultez un médecin ou un centre de vaccinations internationales. Lorsqu’un guide diffère d’une source officielle à jour, c’est la source officielle qui s’applique."
+     ]
+    },
+    {
+     "id": "translations",
+     "title": "Traductions",
+     "paragraphs": [
+      "Les guides sont rédigés en anglais et traduits par l’IA (Claude et Codex). Si une traduction diffère de la version anglaise, la version anglaise fait foi."
+     ]
+    },
+    {
+     "id": "bookings",
+     "title": "Réservations et services externes",
+     "paragraphs": [
+      "Les liens vers Stay22, Viator, GetYourGuide, Klook, 12Go, des compagnies aériennes et d’autres sites mènent à des services qu’MenaVela n’exploite pas. Une réservation est un contrat entre vous et ce prestataire, selon ses propres conditions ; le prestataire fixe les prix, la disponibilité, les exigences et les conditions d’annulation. Les liens susceptibles de nous rapporter une commission sont signalés comme publicité."
+     ]
+    },
+    {
+     "id": "liability",
+     "title": "Notre responsabilité",
+     "paragraphs": [
+      "Nous veillons à l’exactitude des guides, mais nous ne pouvons pas garantir que chaque information est complète, exacte ou à jour. Dans la mesure permise par la loi, MenaVela et tsam Inc. ne sont pas responsables des pertes ou dommages résultant de la confiance accordée au contenu de ce site, de changements survenus après la vérification d’un guide, ou de services et sites externes.",
+      "Rien dans ces conditions n’exclut ni ne limite une responsabilité qui ne peut l’être en vertu de la loi, notamment la responsabilité en cas de décès ou de dommage corporel causé par une négligence, en cas de faute intentionnelle ou de faute lourde, ni vos droits légaux de consommateur."
+     ]
+    },
+    {
+     "id": "content",
+     "title": "Contenu et droits d’auteur",
+     "paragraphs": [
+      "Les textes et la conception d’MenaVela appartiennent à tsam Inc. Vous pouvez citer de courts passages avec un lien vers la page citée. Les photographies et les données cartographiques appartiennent à leurs auteurs et sont utilisées sous les licences indiquées dans chaque guide."
+     ]
+    },
+    {
+     "id": "corrections",
+     "title": "Corrections",
+     "paragraphs": [
+      "Si vous trouvez une erreur ou une information dépassée, signalez-la-nous via le formulaire de contact. Les signalements sont vérifiés par l’IA (Claude et Codex) sur les sources officielles, et les erreurs confirmées sont corrigées."
+     ]
+    },
+    {
+     "id": "law",
+     "title": "Modifications et droit applicable",
+     "paragraphs": [
+      "Nous pouvons mettre à jour ces conditions ; la date en haut de la page indique la version en vigueur. Ces conditions sont régies par le droit japonais. Si vous utilisez MenaVela en tant que consommateur, ce choix ne vous prive pas de la protection des dispositions impératives du pays où vous résidez."
+     ]
+    }
+   ]
+  },
+  "it": {
+   "nav": "Condizioni d’uso",
+   "title": "Condizioni d’uso",
+   "description": "Le condizioni d’uso di MenaVela: cosa sono e cosa non sono le guide, fonti ufficiali, prenotazioni esterne, responsabilità e legge applicabile.",
+   "intro": "MenaVela è gratuito. Queste condizioni spiegano cosa potete aspettarvi dal sito e cosa dovete verificare voi prima di farvi affidamento.",
+   "updated": "Ultimo aggiornamento",
+   "sections": [
+    {
+     "id": "about",
+     "title": "Che cos’è MenaVela",
+     "paragraphs": [
+      "MenaVela pubblica informazioni di viaggio generali e gratuite, ricercate e scritte dall’IA (Claude e Codex) a partire da fonti pubbliche, come descritto nella nostra politica editoriale. Non si tratta di consulenza legale, sull’immigrazione, medica, finanziaria o sulla sicurezza per la vostra situazione personale, e non sostituisce le pagine ufficiali di governi, autorità sanitarie, operatori dei trasporti e gestori dei luoghi di visita."
+     ]
+    },
+    {
+     "id": "check",
+     "title": "Verificate prima di farvi affidamento",
+     "paragraphs": [
+      "Regole d’ingresso, indicazioni sanitarie, avvisi di sicurezza, prezzi, orari e aperture cambiano, a volte senza preavviso. Ogni guida indica la data dell’ultima verifica delle sue informazioni. Prima di prenotare o partire, confermate ogni aspetto importante con le fonti ufficiali indicate nella guida e con la vostra compagnia aerea o il vostro operatore; per le questioni di salute rivolgetevi a un medico o a un ambulatorio di medicina dei viaggi. Se una guida e una fonte ufficiale aggiornata differiscono, vale la fonte ufficiale."
+     ]
+    },
+    {
+     "id": "translations",
+     "title": "Traduzioni",
+     "paragraphs": [
+      "Le guide sono scritte in inglese e tradotte dall’IA (Claude e Codex). Se una traduzione differisce dalla versione inglese, fa fede la versione inglese."
+     ]
+    },
+    {
+     "id": "bookings",
+     "title": "Prenotazioni e servizi esterni",
+     "paragraphs": [
+      "I link a Stay22, Viator, GetYourGuide, Klook, 12Go, compagnie aeree e altri siti portano a servizi che MenaVela non gestisce. Una prenotazione è un contratto tra voi e quel fornitore, alle sue condizioni; il fornitore stabilisce prezzi, disponibilità, requisiti e condizioni di cancellazione. I link che possono farci guadagnare una commissione sono indicati come pubblicità."
+     ]
+    },
+    {
+     "id": "liability",
+     "title": "La nostra responsabilità",
+     "paragraphs": [
+      "Curiamo l’accuratezza delle guide, ma non possiamo garantire che ogni informazione sia completa, corretta o aggiornata. Nei limiti consentiti dalla legge, MenaVela e tsam Inc. non rispondono di perdite o danni derivanti dall’affidamento sui contenuti di questo sito, da cambiamenti avvenuti dopo la verifica di una guida o da servizi e siti esterni.",
+      "Nulla in queste condizioni esclude o limita una responsabilità che per legge non può essere esclusa o limitata, compresa la responsabilità per morte o lesioni personali causate da negligenza, per dolo o colpa grave, né i vostri diritti di consumatori previsti dalla legge."
+     ]
+    },
+    {
+     "id": "content",
+     "title": "Contenuti e diritto d’autore",
+     "paragraphs": [
+      "I testi e la grafica di MenaVela appartengono a tsam Inc. Potete citare brevi passaggi con un link alla pagina citata. Le fotografie e i dati cartografici appartengono ai rispettivi autori e sono usati secondo le licenze indicate in ogni guida."
+     ]
+    },
+    {
+     "id": "corrections",
+     "title": "Correzioni",
+     "paragraphs": [
+      "Se trovate un errore o un’informazione superata, segnalatecelo tramite il modulo di contatto. Le segnalazioni vengono verificate dall’IA (Claude e Codex) sulle fonti ufficiali e gli errori confermati vengono corretti."
+     ]
+    },
+    {
+     "id": "law",
+     "title": "Modifiche e legge applicabile",
+     "paragraphs": [
+      "Possiamo aggiornare queste condizioni; la data in alto indica la versione in vigore. Queste condizioni sono regolate dalla legge giapponese. Se usate MenaVela come consumatori, questa scelta non vi priva della tutela delle norme imperative del paese in cui vivete."
+     ]
+    }
+   ]
+  },
+  "es": {
+   "nav": "Condiciones de uso",
+   "title": "Condiciones de uso",
+   "description": "Las condiciones de uso de MenaVela: qué son y qué no son las guías, fuentes oficiales, reservas externas, responsabilidad y ley aplicable.",
+   "intro": "MenaVela es gratuito. Estas condiciones explican qué puedes esperar del sitio y qué debes comprobar tú antes de confiar en él.",
+   "updated": "Última actualización",
+   "sections": [
+    {
+     "id": "about",
+     "title": "Qué es MenaVela",
+     "paragraphs": [
+      "MenaVela publica información de viaje general y gratuita, investigada y redactada por la IA (Claude y Codex) a partir de fuentes públicas, como se describe en nuestra política editorial. No es asesoramiento jurídico, migratorio, médico, financiero ni de seguridad para tu situación personal, y no sustituye las páginas oficiales de gobiernos, autoridades sanitarias, operadores de transporte y gestores de los lugares de visita."
+     ]
+    },
+    {
+     "id": "check",
+     "title": "Compruébalo antes de confiar en ello",
+     "paragraphs": [
+      "Las normas de entrada, las recomendaciones sanitarias, las alertas de seguridad, los precios, los horarios y las aperturas cambian, a veces sin aviso. Cada guía indica la fecha en que se comprobaron por última vez sus datos. Antes de reservar o viajar, confirma todo lo importante con las fuentes oficiales enlazadas en la guía y con tu aerolínea u operador; para cuestiones de salud, consulta a un médico o a un centro de vacunación internacional. Si una guía y una fuente oficial actual no coinciden, prevalece la fuente oficial."
+     ]
+    },
+    {
+     "id": "translations",
+     "title": "Traducciones",
+     "paragraphs": [
+      "Las guías se escriben en inglés y las traduce la IA (Claude y Codex). Si una traducción difiere de la versión inglesa, la versión inglesa es la de referencia."
+     ]
+    },
+    {
+     "id": "bookings",
+     "title": "Reservas y servicios externos",
+     "paragraphs": [
+      "Los enlaces a Stay22, Viator, GetYourGuide, Klook, 12Go, aerolíneas y otros sitios llevan a servicios que MenaVela no gestiona. Una reserva es un contrato entre tú y ese proveedor, según sus propias condiciones; el proveedor fija los precios, la disponibilidad, los requisitos y las condiciones de cancelación. Los enlaces que pueden generarnos una comisión están marcados como publicidad."
+     ]
+    },
+    {
+     "id": "liability",
+     "title": "Nuestra responsabilidad",
+     "paragraphs": [
+      "Cuidamos la exactitud de las guías, pero no podemos garantizar que cada dato sea completo, correcto o actual. En la medida en que lo permita la ley, MenaVela y tsam Inc. no responden de pérdidas o daños derivados de confiar en el contenido de este sitio, de cambios posteriores a la comprobación de una guía o de servicios y sitios externos.",
+      "Nada en estas condiciones excluye ni limita una responsabilidad que la ley no permite excluir ni limitar, incluida la responsabilidad por muerte o lesiones personales causadas por negligencia, por dolo o culpa grave, ni tus derechos legales como consumidor."
+     ]
+    },
+    {
+     "id": "content",
+     "title": "Contenido y derechos de autor",
+     "paragraphs": [
+      "Los textos y el diseño de MenaVela pertenecen a tsam Inc. Puedes citar pasajes breves con un enlace a la página citada. Las fotografías y los datos cartográficos pertenecen a sus autores y se usan con las licencias indicadas en cada guía."
+     ]
+    },
+    {
+     "id": "corrections",
+     "title": "Correcciones",
+     "paragraphs": [
+      "Si encuentras un error o un dato desactualizado, avísanos mediante el formulario de contacto. La IA (Claude y Codex) contrasta los avisos con las fuentes oficiales y se corrigen los errores confirmados."
+     ]
+    },
+    {
+     "id": "law",
+     "title": "Cambios y ley aplicable",
+     "paragraphs": [
+      "Podemos actualizar estas condiciones; la fecha de arriba indica la versión vigente. Estas condiciones se rigen por la ley de Japón. Si usas MenaVela como consumidor, esta elección no te priva de la protección de las normas imperativas del país en el que vives."
+     ]
+    }
+   ]
+  },
+  "sv": {
+   "nav": "Användarvillkor",
+   "title": "Användarvillkor",
+   "description": "Villkoren för att använda MenaVela: vad guiderna är och inte är, officiella källor, externa bokningar, ansvar och tillämplig lag.",
+   "intro": "MenaVela är gratis att läsa. Villkoren beskriver vad du kan förvänta dig av webbplatsen och vad du själv bör kontrollera innan du förlitar dig på den.",
+   "updated": "Senast uppdaterad",
+   "sections": [
+    {
+     "id": "about",
+     "title": "Vad MenaVela är",
+     "paragraphs": [
+      "MenaVela publicerar kostnadsfri, allmän reseinformation som researchas och skrivs av AI (Claude och Codex) utifrån offentliga källor, så som det beskrivs i vår redaktionella policy. Det är inte juridisk, migrationsrättslig, medicinsk, ekonomisk eller säkerhetsmässig rådgivning för din personliga situation, och det ersätter inte de officiella sidorna från regeringar, hälsomyndigheter, trafikbolag och besöksmål."
+     ]
+    },
+    {
+     "id": "check",
+     "title": "Kontrollera innan du förlitar dig på det",
+     "paragraphs": [
+      "Inreseregler, hälsoråd, säkerhetsvarningar, priser, tidtabeller och öppettider ändras, ibland utan förvarning. Varje guide visar när uppgifterna senast kontrollerades. Bekräfta allt viktigt med de officiella källor som guiden länkar till och med ditt flygbolag eller din arrangör innan du bokar eller reser; vid hälsofrågor, vänd dig till en läkare eller en vaccinationsmottagning. Om en guide och en aktuell officiell källa skiljer sig åt gäller den officiella källan."
+     ]
+    },
+    {
+     "id": "translations",
+     "title": "Översättningar",
+     "paragraphs": [
+      "Guiderna skrivs på engelska och översätts av AI (Claude och Codex). Om en översättning skiljer sig från den engelska versionen är det den engelska versionen som gäller."
+     ]
+    },
+    {
+     "id": "bookings",
+     "title": "Bokningar och externa tjänster",
+     "paragraphs": [
+      "Länkar till Stay22, Viator, GetYourGuide, Klook, 12Go, flygbolag och andra webbplatser leder till tjänster som MenaVela inte driver. En bokning är ett avtal mellan dig och den leverantören, på dess egna villkor; leverantören bestämmer priser, tillgänglighet, krav och avbokningsvillkor. Länkar som kan ge oss provision är märkta som reklam."
+     ]
+    },
+    {
+     "id": "liability",
+     "title": "Vårt ansvar",
+     "paragraphs": [
+      "Vi är noga med att guiderna ska vara korrekta, men vi kan inte garantera att varje uppgift är fullständig, riktig eller aktuell. I den utsträckning lagen tillåter ansvarar MenaVela och tsam Inc. inte för förlust eller skada som uppstår för att du förlitar dig på innehållet på webbplatsen, genom ändringar efter att en guide kontrollerades eller genom externa tjänster och webbplatser.",
+      "Inget i dessa villkor utesluter eller begränsar ansvar som enligt lag inte kan uteslutas eller begränsas, däribland ansvar för dödsfall eller personskada som orsakats av vårdslöshet, för uppsåt eller grov vårdslöshet, eller dina lagstadgade rättigheter som konsument."
+     ]
+    },
+    {
+     "id": "content",
+     "title": "Innehåll och upphovsrätt",
+     "paragraphs": [
+      "Texterna och formgivningen på MenaVela tillhör tsam Inc. Du får citera korta avsnitt med en länk till sidan du citerar. Fotografier och kartdata tillhör sina upphovspersoner och används enligt de licenser som anges i varje guide."
+     ]
+    },
+    {
+     "id": "corrections",
+     "title": "Rättelser",
+     "paragraphs": [
+      "Om du hittar ett fel eller en inaktuell uppgift, berätta det för oss via kontaktformuläret. Tipsen kontrolleras av AI (Claude och Codex) mot de officiella källorna, och bekräftade fel rättas."
+     ]
+    },
+    {
+     "id": "law",
+     "title": "Ändringar och tillämplig lag",
+     "paragraphs": [
+      "Vi kan uppdatera villkoren; datumet överst visar vilken version som gäller. Villkoren lyder under japansk lag. Om du använder MenaVela som konsument berövar detta val dig inte det skydd som tvingande lagar i ditt bosättningsland ger."
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "nav": "Gebruiksvoorwaarden",
+   "title": "Gebruiksvoorwaarden",
+   "description": "De voorwaarden voor het gebruik van MenaVela: wat de gidsen wel en niet zijn, officiële bronnen, externe boekingen, aansprakelijkheid en toepasselijk recht.",
+   "intro": "MenaVela is gratis. Deze voorwaarden zeggen wat je van de site kunt verwachten en wat je zelf moet controleren voordat je erop vertrouwt.",
+   "updated": "Laatst bijgewerkt",
+   "sections": [
+    {
+     "id": "about",
+     "title": "Wat MenaVela is",
+     "paragraphs": [
+      "MenaVela publiceert gratis, algemene reisinformatie die door AI (Claude en Codex) uit openbare bronnen wordt onderzocht en geschreven, zoals beschreven in ons redactiebeleid. Het is geen juridisch, migratie-, medisch, financieel of veiligheidsadvies voor jouw persoonlijke situatie en het vervangt niet de officiële pagina’s van overheden, gezondheidsinstanties, vervoerders en beheerders van bezienswaardigheden."
+     ]
+    },
+    {
+     "id": "check",
+     "title": "Controleer het voordat je erop vertrouwt",
+     "paragraphs": [
+      "Inreisregels, gezondheidsadvies, veiligheidswaarschuwingen, prijzen, dienstregelingen en openingstijden veranderen, soms zonder aankondiging. Elke gids vermeldt de datum waarop de gegevens het laatst zijn gecontroleerd. Controleer vóór je boekt of vertrekt alles wat belangrijk is bij de officiële bronnen waarnaar de gids linkt en bij je luchtvaartmaatschappij of aanbieder; met gezondheidsvragen ga je naar een arts of een reizigersvaccinatiebureau. Als een gids en een actuele officiële bron verschillen, geldt de officiële bron."
+     ]
+    },
+    {
+     "id": "translations",
+     "title": "Vertalingen",
+     "paragraphs": [
+      "De gidsen worden in het Engels geschreven en door AI (Claude en Codex) vertaald. Als een vertaling afwijkt van de Engelse versie, is de Engelse versie leidend."
+     ]
+    },
+    {
+     "id": "bookings",
+     "title": "Boekingen en externe diensten",
+     "paragraphs": [
+      "Links naar Stay22, Viator, GetYourGuide, Klook, 12Go, luchtvaartmaatschappijen en andere websites leiden naar diensten die MenaVela niet beheert. Een boeking is een overeenkomst tussen jou en die aanbieder, op diens eigen voorwaarden; de aanbieder bepaalt prijzen, beschikbaarheid, vereisten en annuleringsvoorwaarden. Links waarmee we een commissie kunnen verdienen, zijn gemarkeerd als advertentie."
+     ]
+    },
+    {
+     "id": "liability",
+     "title": "Onze verantwoordelijkheid",
+     "paragraphs": [
+      "We doen ons best om de gidsen juist te houden, maar we kunnen niet garanderen dat elk gegeven volledig, juist of actueel is. Voor zover de wet dat toestaat, zijn MenaVela en tsam Inc. niet aansprakelijk voor verlies of schade die ontstaat doordat je vertrouwt op de inhoud van deze site, door wijzigingen na de controle van een gids, of door externe diensten en websites.",
+      "Niets in deze voorwaarden sluit aansprakelijkheid uit of beperkt die, voor zover dat wettelijk niet mogelijk is, waaronder aansprakelijkheid voor overlijden of letsel door nalatigheid, voor opzet of grove nalatigheid, of je wettelijke rechten als consument."
+     ]
+    },
+    {
+     "id": "content",
+     "title": "Inhoud en auteursrecht",
+     "paragraphs": [
+      "De teksten en het ontwerp van MenaVela zijn van tsam Inc. Je mag korte passages citeren met een link naar de geciteerde pagina. Foto’s en kaartgegevens zijn van hun makers en worden gebruikt onder de licenties die in elke gids staan."
+     ]
+    },
+    {
+     "id": "corrections",
+     "title": "Correcties",
+     "paragraphs": [
+      "Vind je een fout of een verouderd gegeven, laat het ons dan weten via het contactformulier. Meldingen worden door AI (Claude en Codex) aan de officiële bronnen getoetst en bevestigde fouten worden gecorrigeerd."
+     ]
+    },
+    {
+     "id": "law",
+     "title": "Wijzigingen en toepasselijk recht",
+     "paragraphs": [
+      "We kunnen deze voorwaarden bijwerken; de datum bovenaan toont de geldende versie. Op deze voorwaarden is Japans recht van toepassing. Gebruik je MenaVela als consument, dan ontneemt deze keuze je niet de bescherming van de dwingende regels van het land waar je woont."
+     ]
+    }
+   ]
+  },
+  "da": {
+   "nav": "Brugsvilkår",
+   "title": "Brugsvilkår",
+   "description": "Vilkårene for brug af MenaVela: hvad guiderne er og ikke er, officielle kilder, eksterne bookinger, ansvar og lovvalg.",
+   "intro": "MenaVela er gratis at læse. Vilkårene fortæller, hvad du kan forvente af sitet, og hvad du selv bør kontrollere, før du stoler på det.",
+   "updated": "Senest opdateret",
+   "sections": [
+    {
+     "id": "about",
+     "title": "Hvad MenaVela er",
+     "paragraphs": [
+      "MenaVela udgiver gratis, generel rejseinformation, som researches og skrives af AI (Claude og Codex) ud fra offentlige kilder, som beskrevet i vores redaktionelle politik. Det er ikke juridisk, udlændingeretlig, medicinsk, økonomisk eller sikkerhedsmæssig rådgivning til din personlige situation, og det erstatter ikke de officielle sider fra regeringer, sundhedsmyndigheder, trafikselskaber og seværdigheder."
+     ]
+    },
+    {
+     "id": "check",
+     "title": "Tjek, før du stoler på det",
+     "paragraphs": [
+      "Indrejseregler, sundhedsråd, sikkerhedsadvarsler, priser, køreplaner og åbningstider ændrer sig, nogle gange uden varsel. Hver guide viser, hvornår oplysningerne sidst blev kontrolleret. Bekræft alt vigtigt hos de officielle kilder, guiden linker til, og hos dit flyselskab eller din udbyder, før du booker eller rejser; spørg en læge eller en vaccinationsklinik om helbredsspørgsmål. Hvis en guide og en aktuel officiel kilde er forskellige, gælder den officielle kilde."
+     ]
+    },
+    {
+     "id": "translations",
+     "title": "Oversættelser",
+     "paragraphs": [
+      "Guiderne skrives på engelsk og oversættes af AI (Claude og Codex). Hvis en oversættelse afviger fra den engelske version, er den engelske version gældende."
+     ]
+    },
+    {
+     "id": "bookings",
+     "title": "Bookinger og eksterne tjenester",
+     "paragraphs": [
+      "Links til Stay22, Viator, GetYourGuide, Klook, 12Go, flyselskaber og andre websites fører til tjenester, som MenaVela ikke driver. En booking er en aftale mellem dig og udbyderen på dennes egne vilkår; udbyderen fastsætter priser, tilgængelighed, krav og afbestillingsvilkår. Links, der kan give os provision, er markeret som reklame."
+     ]
+    },
+    {
+     "id": "liability",
+     "title": "Vores ansvar",
+     "paragraphs": [
+      "Vi gør os umage med at holde guiderne korrekte, men vi kan ikke garantere, at hver oplysning er fuldstændig, rigtig eller aktuel. I det omfang loven tillader det, er MenaVela og tsam Inc. ikke ansvarlige for tab eller skade, der opstår, fordi du stoler på indholdet på sitet, på grund af ændringer efter en guide blev kontrolleret, eller på grund af eksterne tjenester og websites.",
+      "Intet i disse vilkår udelukker eller begrænser ansvar, som ifølge loven ikke kan udelukkes eller begrænses, herunder ansvar for død eller personskade forårsaget af uagtsomhed, for forsæt eller grov uagtsomhed, eller dine lovbestemte rettigheder som forbruger."
+     ]
+    },
+    {
+     "id": "content",
+     "title": "Indhold og ophavsret",
+     "paragraphs": [
+      "Tekster og design på MenaVela tilhører tsam Inc. Du må citere korte uddrag med et link til den side, du citerer. Fotos og kortdata tilhører deres ophavspersoner og bruges under de licenser, der er angivet i hver guide."
+     ]
+    },
+    {
+     "id": "corrections",
+     "title": "Rettelser",
+     "paragraphs": [
+      "Hvis du finder en fejl eller en forældet oplysning, så fortæl os det via kontaktformularen. Henvendelserne tjekkes af AI (Claude og Codex) mod de officielle kilder, og bekræftede fejl rettes."
+     ]
+    },
+    {
+     "id": "law",
+     "title": "Ændringer og lovvalg",
+     "paragraphs": [
+      "Vi kan opdatere vilkårene; datoen øverst viser den gældende version. Vilkårene er underlagt japansk ret. Bruger du MenaVela som forbruger, fratager dette valg dig ikke den beskyttelse, som ufravigelige regler i dit bopælsland giver."
+     ]
+    }
+   ]
+  },
+  "no": {
+   "nav": "Bruksvilkår",
+   "title": "Bruksvilkår",
+   "description": "Vilkårene for bruk av MenaVela: hva guidene er og ikke er, offisielle kilder, eksterne bestillinger, ansvar og lovvalg.",
+   "intro": "MenaVela er gratis å lese. Vilkårene sier hva du kan forvente av nettstedet, og hva du selv bør sjekke før du stoler på det.",
+   "updated": "Sist oppdatert",
+   "sections": [
+    {
+     "id": "about",
+     "title": "Hva MenaVela er",
+     "paragraphs": [
+      "MenaVela publiserer gratis, generell reiseinformasjon som researches og skrives av AI (Claude og Codex) ut fra offentlige kilder, slik det er beskrevet i de redaksjonelle retningslinjene våre. Det er ikke juridisk, utlendingsrettslig, medisinsk, økonomisk eller sikkerhetsmessig rådgivning for din personlige situasjon, og det erstatter ikke de offisielle sidene til myndigheter, helsemyndigheter, transportselskaper og severdigheter."
+     ]
+    },
+    {
+     "id": "check",
+     "title": "Sjekk før du stoler på det",
+     "paragraphs": [
+      "Innreiseregler, helseråd, sikkerhetsvarsler, priser, rutetider og åpningstider endres, noen ganger uten varsel. Hver guide viser når opplysningene sist ble kontrollert. Bekreft alt viktig hos de offisielle kildene guiden lenker til og hos flyselskapet eller arrangøren før du bestiller eller reiser; spør en lege eller en vaksinasjonsklinikk om helsespørsmål. Hvis en guide og en gjeldende offisiell kilde er ulike, gjelder den offisielle kilden."
+     ]
+    },
+    {
+     "id": "translations",
+     "title": "Oversettelser",
+     "paragraphs": [
+      "Guidene skrives på engelsk og oversettes av AI (Claude og Codex). Hvis en oversettelse avviker fra den engelske versjonen, er det den engelske versjonen som gjelder."
+     ]
+    },
+    {
+     "id": "bookings",
+     "title": "Bestillinger og eksterne tjenester",
+     "paragraphs": [
+      "Lenker til Stay22, Viator, GetYourGuide, Klook, 12Go, flyselskaper og andre nettsteder fører til tjenester som MenaVela ikke driver. En bestilling er en avtale mellom deg og leverandøren på leverandørens egne vilkår; leverandøren fastsetter priser, tilgjengelighet, krav og avbestillingsvilkår. Lenker som kan gi oss provisjon, er merket som reklame."
+     ]
+    },
+    {
+     "id": "liability",
+     "title": "Vårt ansvar",
+     "paragraphs": [
+      "Vi legger vekt på at guidene skal være riktige, men vi kan ikke garantere at hver opplysning er fullstendig, korrekt eller oppdatert. I den grad loven tillater det, er MenaVela og tsam Inc. ikke ansvarlige for tap eller skade som oppstår fordi du stoler på innholdet på nettstedet, på grunn av endringer etter at en guide ble kontrollert, eller på grunn av eksterne tjenester og nettsteder.",
+      "Ingenting i disse vilkårene utelukker eller begrenser ansvar som etter loven ikke kan utelukkes eller begrenses, blant annet ansvar for død eller personskade forårsaket av uaktsomhet, for forsett eller grov uaktsomhet, eller dine lovfestede rettigheter som forbruker."
+     ]
+    },
+    {
+     "id": "content",
+     "title": "Innhold og opphavsrett",
+     "paragraphs": [
+      "Tekstene og designet på MenaVela tilhører tsam Inc. Du kan sitere korte utdrag med lenke til siden du siterer. Bilder og kartdata tilhører opphavspersonene og brukes under lisensene som er oppgitt i hver guide."
+     ]
+    },
+    {
+     "id": "corrections",
+     "title": "Rettelser",
+     "paragraphs": [
+      "Hvis du finner en feil eller en utdatert opplysning, si fra via kontaktskjemaet. Henvendelsene kontrolleres av AI (Claude og Codex) mot de offisielle kildene, og bekreftede feil rettes."
+     ]
+    },
+    {
+     "id": "law",
+     "title": "Endringer og lovvalg",
+     "paragraphs": [
+      "Vi kan oppdatere vilkårene; datoen øverst viser gjeldende versjon. Vilkårene er underlagt japansk rett. Bruker du MenaVela som forbruker, frarøver dette valget deg ikke vernet i ufravikelige regler i landet der du bor."
+     ]
+    }
+   ]
+  },
+  "fi": {
+   "nav": "Käyttöehdot",
+   "title": "Käyttöehdot",
+   "description": "MenaVelan käyttöehdot: mitä oppaat ovat ja mitä ne eivät ole, viralliset lähteet, ulkoiset varaukset, vastuu ja sovellettava laki.",
+   "intro": "MenaVelan lukeminen on maksutonta. Käyttöehdoissa kerrotaan, mitä sivustolta voit odottaa ja mitä sinun kannattaa tarkistaa itse ennen kuin luotat siihen.",
+   "updated": "Päivitetty viimeksi",
+   "sections": [
+    {
+     "id": "about",
+     "title": "Mikä MenaVela on",
+     "paragraphs": [
+      "MenaVela julkaisee maksutonta, yleistä matkatietoa, jonka tutkii ja kirjoittaa julkisten lähteiden pohjalta tekoäly (Claude ja Codex), kuten toimitusperiaatteissamme kerrotaan. Se ei ole henkilökohtaiseen tilanteeseesi annettua oikeudellista, maahanmuuttoon liittyvää, lääketieteellistä, taloudellista tai turvallisuusneuvontaa, eikä se korvaa hallitusten, terveysviranomaisten, liikennöitsijöiden ja nähtävyyksien virallisia sivuja."
+     ]
+    },
+    {
+     "id": "check",
+     "title": "Tarkista ennen kuin luotat siihen",
+     "paragraphs": [
+      "Maahantulosäännöt, terveysohjeet, turvallisuusvaroitukset, hinnat, aikataulut ja aukioloajat muuttuvat, joskus ilman ennakkoilmoitusta. Jokaisessa oppaassa näkyy päivä, jolloin sen tiedot on viimeksi tarkistettu. Varmista kaikki tärkeä oppaan linkittämistä virallisista lähteistä sekä lentoyhtiöltäsi tai palveluntarjoajaltasi ennen kuin varaat tai matkustat; terveyskysymyksissä käänny lääkärin tai matkailijoiden rokotuspalvelun puoleen. Jos opas ja ajantasainen virallinen lähde eroavat, sovelletaan virallista lähdettä."
+     ]
+    },
+    {
+     "id": "translations",
+     "title": "Käännökset",
+     "paragraphs": [
+      "Oppaat kirjoitetaan englanniksi, ja tekoäly (Claude ja Codex) kääntää ne. Jos käännös poikkeaa englanninkielisestä versiosta, englanninkielinen versio on määräävä."
+     ]
+    },
+    {
+     "id": "bookings",
+     "title": "Varaukset ja ulkoiset palvelut",
+     "paragraphs": [
+      "Linkit Stay22:een, Viatoriin, GetYourGuideen, Klookiin, 12Go:hon, lentoyhtiöihin ja muille sivustoille vievät palveluihin, joita MenaVela ei ylläpidä. Varaus on sinun ja palveluntarjoajan välinen sopimus tämän omin ehdoin; palveluntarjoaja päättää hinnoista, saatavuudesta, vaatimuksista ja peruutusehdoista. Linkit, joista voimme saada palkkion, on merkitty mainoksiksi."
+     ]
+    },
+    {
+     "id": "liability",
+     "title": "Vastuumme",
+     "paragraphs": [
+      "Pyrimme pitämään oppaat täsmällisinä, mutta emme voi taata, että jokainen tieto on täydellinen, oikea tai ajantasainen. Lain sallimissa rajoissa MenaVela ja tsam Inc. eivät vastaa menetyksistä tai vahingoista, jotka johtuvat sivuston sisältöön luottamisesta, oppaan tarkistamisen jälkeen tapahtuneista muutoksista tai ulkoisista palveluista ja sivustoista.",
+      "Mikään näissä ehdoissa ei sulje pois tai rajoita vastuuta, jota ei lain mukaan voi sulkea pois tai rajoittaa, kuten vastuuta huolimattomuudesta aiheutuneesta kuolemasta tai henkilövahingosta, tahallisuudesta tai törkeästä huolimattomuudesta, eikä kuluttajan lakisääteisiä oikeuksiasi."
+     ]
+    },
+    {
+     "id": "content",
+     "title": "Sisältö ja tekijänoikeus",
+     "paragraphs": [
+      "MenaVelan tekstit ja ulkoasu kuuluvat tsam Inc.:lle. Voit lainata lyhyitä katkelmia, kun linkität lainaamaasi sivuun. Valokuvat ja karttatiedot kuuluvat tekijöilleen, ja niitä käytetään kussakin oppaassa mainittujen lisenssien mukaisesti."
+     ]
+    },
+    {
+     "id": "corrections",
+     "title": "Korjaukset",
+     "paragraphs": [
+      "Jos löydät virheen tai vanhentuneen tiedon, kerro siitä yhteydenottolomakkeella. Tekoäly (Claude ja Codex) tarkistaa ilmoitukset virallisista lähteistä, ja vahvistetut virheet korjataan."
+     ]
+    },
+    {
+     "id": "law",
+     "title": "Muutokset ja sovellettava laki",
+     "paragraphs": [
+      "Voimme päivittää näitä ehtoja; ylhäällä oleva päivämäärä kertoo voimassa olevan version. Näihin ehtoihin sovelletaan Japanin lakia. Jos käytät MenaVelaa kuluttajana, tämä valinta ei vie sinulta asuinmaasi pakottavan lainsäädännön suojaa."
+     ]
+    }
+   ]
+  },
+  "pl": {
+   "nav": "Warunki korzystania",
+   "title": "Warunki korzystania",
+   "description": "Warunki korzystania z MenaVela: czym są przewodniki, a czym nie są, oficjalne źródła, zewnętrzne rezerwacje, odpowiedzialność i prawo właściwe.",
+   "intro": "MenaVela jest bezpłatna. Te warunki mówią, czego możesz oczekiwać od serwisu i co warto sprawdzić samodzielnie, zanim na nim polegasz.",
+   "updated": "Ostatnia aktualizacja",
+   "sections": [
+    {
+     "id": "about",
+     "title": "Czym jest MenaVela",
+     "paragraphs": [
+      "MenaVela publikuje bezpłatne, ogólne informacje dla podróżnych, które na podstawie publicznych źródeł przygotowuje i pisze AI (Claude i Codex), jak opisano w naszej polityce redakcyjnej. Nie są to porady prawne, imigracyjne, medyczne, finansowe ani dotyczące bezpieczeństwa w Twojej osobistej sytuacji i nie zastępują one oficjalnych stron rządów, władz sanitarnych, przewoźników i zarządców atrakcji."
+     ]
+    },
+    {
+     "id": "check",
+     "title": "Sprawdź, zanim na tym polegasz",
+     "paragraphs": [
+      "Zasady wjazdu, zalecenia zdrowotne, ostrzeżenia dotyczące bezpieczeństwa, ceny, rozkłady i godziny otwarcia się zmieniają, czasem bez zapowiedzi. Każdy przewodnik podaje datę ostatniego sprawdzenia informacji. Przed rezerwacją lub podróżą potwierdź wszystko, co ważne, w oficjalnych źródłach podlinkowanych w przewodniku oraz u przewoźnika lub organizatora; w sprawach zdrowia zwróć się do lekarza lub poradni medycyny podróży. Jeśli przewodnik i aktualne oficjalne źródło się różnią, obowiązuje źródło oficjalne."
+     ]
+    },
+    {
+     "id": "translations",
+     "title": "Tłumaczenia",
+     "paragraphs": [
+      "Przewodniki są pisane po angielsku i tłumaczone przez AI (Claude i Codex). Jeśli tłumaczenie różni się od wersji angielskiej, rozstrzyga wersja angielska."
+     ]
+    },
+    {
+     "id": "bookings",
+     "title": "Rezerwacje i usługi zewnętrzne",
+     "paragraphs": [
+      "Linki do Stay22, Viatora, GetYourGuide, Klook, 12Go, linii lotniczych i innych serwisów prowadzą do usług, których MenaVela nie prowadzi. Rezerwacja jest umową między Tobą a tym dostawcą na jego warunkach; dostawca ustala ceny, dostępność, wymagania i warunki anulowania. Linki, za które możemy otrzymać prowizję, są oznaczone jako reklama."
+     ]
+    },
+    {
+     "id": "liability",
+     "title": "Nasza odpowiedzialność",
+     "paragraphs": [
+      "Dbamy o rzetelność przewodników, ale nie możemy zagwarantować, że każda informacja jest pełna, poprawna i aktualna. W zakresie dozwolonym przez prawo MenaVela i tsam Inc. nie odpowiadają za straty ani szkody wynikające z polegania na treściach serwisu, ze zmian po sprawdzeniu przewodnika ani z usług i serwisów zewnętrznych.",
+      "Nic w tych warunkach nie wyłącza ani nie ogranicza odpowiedzialności, której zgodnie z prawem nie można wyłączyć ani ograniczyć, w tym odpowiedzialności za śmierć lub uszkodzenie ciała spowodowane zaniedbaniem, za winę umyślną lub rażące niedbalstwo, ani Twoich ustawowych praw konsumenta."
+     ]
+    },
+    {
+     "id": "content",
+     "title": "Treści i prawa autorskie",
+     "paragraphs": [
+      "Teksty i projekt graficzny MenaVela należą do tsam Inc. Możesz cytować krótkie fragmenty z linkiem do cytowanej strony. Zdjęcia i dane kartograficzne należą do ich autorów i są wykorzystywane na licencjach podanych w każdym przewodniku."
+     ]
+    },
+    {
+     "id": "corrections",
+     "title": "Poprawki",
+     "paragraphs": [
+      "Jeśli znajdziesz błąd lub nieaktualną informację, daj nam znać przez formularz kontaktowy. Zgłoszenia sprawdza AI (Claude i Codex) w oficjalnych źródłach, a potwierdzone błędy są poprawiane."
+     ]
+    },
+    {
+     "id": "law",
+     "title": "Zmiany i prawo właściwe",
+     "paragraphs": [
+      "Możemy aktualizować te warunki; data u góry wskazuje obowiązującą wersję. Warunki podlegają prawu Japonii. Jeśli korzystasz z MenaVela jako konsument, ten wybór nie pozbawia Cię ochrony bezwzględnie obowiązujących przepisów kraju, w którym mieszkasz."
+     ]
+    }
+   ]
+  },
+  "pt": {
+   "nav": "Termos de utilização",
+   "title": "Termos de utilização",
+   "description": "Os termos de utilização da MenaVela: o que os guias são e não são, fontes oficiais, reservas externas, responsabilidade e lei aplicável.",
+   "intro": "A MenaVela é gratuita. Estes termos explicam o que pode esperar do site e o que deve verificar por si antes de confiar nele.",
+   "updated": "Última atualização",
+   "sections": [
+    {
+     "id": "about",
+     "title": "O que é a MenaVela",
+     "paragraphs": [
+      "A MenaVela publica informação de viagem geral e gratuita, pesquisada e escrita por IA (Claude e Codex) a partir de fontes públicas, como descrito na nossa política editorial. Não constitui aconselhamento jurídico, de imigração, médico, financeiro ou de segurança para a sua situação pessoal, nem substitui as páginas oficiais de governos, autoridades de saúde, operadores de transportes e gestores de locais de visita."
+     ]
+    },
+    {
+     "id": "check",
+     "title": "Verifique antes de confiar",
+     "paragraphs": [
+      "As regras de entrada, as recomendações de saúde, os alertas de segurança, os preços, os horários e os períodos de abertura mudam, por vezes sem aviso. Cada guia indica a data em que as suas informações foram verificadas pela última vez. Antes de reservar ou viajar, confirme tudo o que for importante nas fontes oficiais indicadas no guia e junto da sua companhia aérea ou operador; para questões de saúde, consulte um médico ou uma consulta do viajante. Se um guia e uma fonte oficial atual diferirem, prevalece a fonte oficial."
+     ]
+    },
+    {
+     "id": "translations",
+     "title": "Traduções",
+     "paragraphs": [
+      "Os guias são escritos em inglês e traduzidos por IA (Claude e Codex). Se uma tradução diferir da versão inglesa, a versão inglesa é a de referência."
+     ]
+    },
+    {
+     "id": "bookings",
+     "title": "Reservas e serviços externos",
+     "paragraphs": [
+      "As ligações para a Stay22, a Viator, a GetYourGuide, a Klook, a 12Go, companhias aéreas e outros sites levam a serviços que a MenaVela não gere. Uma reserva é um contrato entre si e esse fornecedor, nos termos deste; o fornecedor define os preços, a disponibilidade, os requisitos e as condições de cancelamento. As ligações que nos podem render uma comissão estão assinaladas como publicidade."
+     ]
+    },
+    {
+     "id": "liability",
+     "title": "A nossa responsabilidade",
+     "paragraphs": [
+      "Procuramos manter os guias exatos, mas não podemos garantir que cada informação esteja completa, correta ou atualizada. Na medida permitida por lei, a MenaVela e a tsam Inc. não são responsáveis por perdas ou danos resultantes da confiança no conteúdo deste site, de alterações posteriores à verificação de um guia ou de serviços e sites externos.",
+      "Nada nestes termos exclui ou limita uma responsabilidade que a lei não permita excluir ou limitar, incluindo a responsabilidade por morte ou danos pessoais causados por negligência, por dolo ou negligência grave, nem os seus direitos legais enquanto consumidor."
+     ]
+    },
+    {
+     "id": "content",
+     "title": "Conteúdo e direitos de autor",
+     "paragraphs": [
+      "Os textos e o design da MenaVela pertencem à tsam Inc. Pode citar passagens curtas com uma ligação para a página citada. As fotografias e os dados cartográficos pertencem aos respetivos autores e são usados ao abrigo das licenças indicadas em cada guia."
+     ]
+    },
+    {
+     "id": "corrections",
+     "title": "Correções",
+     "paragraphs": [
+      "Se encontrar um erro ou uma informação desatualizada, informe-nos através do formulário de contacto. As comunicações são verificadas por IA (Claude e Codex) nas fontes oficiais, e os erros confirmados são corrigidos."
+     ]
+    },
+    {
+     "id": "law",
+     "title": "Alterações e lei aplicável",
+     "paragraphs": [
+      "Podemos atualizar estes termos; a data no topo indica a versão em vigor. Estes termos regem-se pela lei do Japão. Se utilizar a MenaVela como consumidor, esta escolha não o priva da proteção das normas imperativas do país onde reside."
+     ]
+    }
+   ]
+  },
+  "cs": {
+   "nav": "Podmínky užívání",
+   "title": "Podmínky užívání",
+   "description": "Podmínky užívání MenaVela: co průvodci jsou a co nejsou, oficiální zdroje, externí rezervace, odpovědnost a rozhodné právo.",
+   "intro": "MenaVela je zdarma. Tyto podmínky říkají, co od webu můžete čekat a co si máte sami ověřit, než se na něj spolehnete.",
+   "updated": "Naposledy aktualizováno",
+   "sections": [
+    {
+     "id": "about",
+     "title": "Co je MenaVela",
+     "paragraphs": [
+      "MenaVela zveřejňuje bezplatné obecné cestovní informace, které z veřejných zdrojů připravuje a píše AI (Claude a Codex), jak popisují naše redakční zásady. Nejde o právní, imigrační, lékařské, finanční ani bezpečnostní poradenství pro vaši osobní situaci a nenahrazuje oficiální stránky vlád, zdravotních úřadů, dopravců a provozovatelů památek."
+     ]
+    },
+    {
+     "id": "check",
+     "title": "Ověřte si to, než se na to spolehnete",
+     "paragraphs": [
+      "Pravidla vstupu, zdravotní doporučení, bezpečnostní varování, ceny, jízdní řády a otevírací doby se mění, někdy bez ohlášení. Každý průvodce uvádí datum, kdy byly jeho údaje naposledy ověřeny. Před rezervací nebo cestou si vše důležité potvrďte u oficiálních zdrojů, na které průvodce odkazuje, a u své letecké společnosti nebo poskytovatele; se zdravotními otázkami se obraťte na lékaře nebo centrum cestovní medicíny. Pokud se průvodce liší od aktuálního oficiálního zdroje, platí oficiální zdroj."
+     ]
+    },
+    {
+     "id": "translations",
+     "title": "Překlady",
+     "paragraphs": [
+      "Průvodci se píší v angličtině a překládá je AI (Claude a Codex). Pokud se překlad liší od anglické verze, rozhoduje anglická verze."
+     ]
+    },
+    {
+     "id": "bookings",
+     "title": "Rezervace a externí služby",
+     "paragraphs": [
+      "Odkazy na Stay22, Viator, GetYourGuide, Klook, 12Go, letecké společnosti a jiné weby vedou ke službám, které MenaVela neprovozuje. Rezervace je smlouva mezi vámi a daným poskytovatelem podle jeho podmínek; poskytovatel určuje ceny, dostupnost, požadavky a storno podmínky. Odkazy, za které můžeme získat provizi, jsou označeny jako reklama."
+     ]
+    },
+    {
+     "id": "liability",
+     "title": "Naše odpovědnost",
+     "paragraphs": [
+      "Dbáme na přesnost průvodců, ale nemůžeme zaručit, že každý údaj je úplný, správný a aktuální. V rozsahu, který zákon připouští, MenaVela a tsam Inc. neodpovídají za ztráty ani škody vzniklé spoléháním na obsah tohoto webu, změnami po ověření průvodce ani externími službami a weby.",
+      "Nic v těchto podmínkách nevylučuje ani neomezuje odpovědnost, kterou podle zákona vyloučit ani omezit nelze, včetně odpovědnosti za smrt nebo újmu na zdraví způsobenou nedbalostí, za úmysl nebo hrubou nedbalost, ani vaše zákonná práva spotřebitele."
+     ]
+    },
+    {
+     "id": "content",
+     "title": "Obsah a autorská práva",
+     "paragraphs": [
+      "Texty a design MenaVela patří společnosti tsam Inc. Krátké pasáže můžete citovat s odkazem na citovanou stránku. Fotografie a mapová data patří jejich autorům a používají se podle licencí uvedených v každém průvodci."
+     ]
+    },
+    {
+     "id": "corrections",
+     "title": "Opravy",
+     "paragraphs": [
+      "Pokud najdete chybu nebo zastaralý údaj, dejte nám vědět přes kontaktní formulář. Hlášení ověřuje AI (Claude a Codex) podle oficiálních zdrojů a potvrzené chyby se opravují."
+     ]
+    },
+    {
+     "id": "law",
+     "title": "Změny a rozhodné právo",
+     "paragraphs": [
+      "Tyto podmínky můžeme aktualizovat; datum nahoře ukazuje platnou verzi. Podmínky se řídí japonským právem. Pokud MenaVela používáte jako spotřebitel, tato volba vás nezbavuje ochrany kogentních předpisů země, kde žijete."
+     ]
+    }
+   ]
+  },
+  "hu": {
+   "nav": "Felhasználási feltételek",
+   "title": "Felhasználási feltételek",
+   "description": "Az MenaVela felhasználási feltételei: mik az útikalauzok és mik nem, hivatalos források, külső foglalások, felelősség és irányadó jog.",
+   "intro": "Az MenaVela ingyenes. A feltételek leírják, mit várhat az oldaltól, és mit érdemes saját maga ellenőriznie, mielőtt rá hagyatkozik.",
+   "updated": "Utolsó frissítés",
+   "sections": [
+    {
+     "id": "about",
+     "title": "Mi az MenaVela",
+     "paragraphs": [
+      "Az MenaVela ingyenes, általános utazási információkat közöl, amelyeket nyilvános források alapján MI (Claude és Codex) kutat és ír, ahogy szerkesztési irányelveink leírják. Ez nem jogi, bevándorlási, orvosi, pénzügyi vagy biztonsági tanácsadás az Ön személyes helyzetére, és nem helyettesíti a kormányok, egészségügyi hatóságok, közlekedési vállalatok és látnivalók üzemeltetőinek hivatalos oldalait."
+     ]
+    },
+    {
+     "id": "check",
+     "title": "Ellenőrizze, mielőtt rá hagyatkozik",
+     "paragraphs": [
+      "A beutazási szabályok, az egészségügyi tanácsok, a biztonsági figyelmeztetések, az árak, a menetrendek és a nyitvatartások változnak, olykor előzetes bejelentés nélkül. Minden útikalauz feltünteti, mikor ellenőriztük utoljára az adatait. Foglalás vagy utazás előtt minden fontosat erősítsen meg az útikalauzban hivatkozott hivatalos forrásoknál és a légitársaságánál vagy szolgáltatójánál; egészségügyi kérdésekben forduljon orvoshoz vagy utazási tanácsadó rendelőhöz. Ha egy útikalauz eltér egy hatályos hivatalos forrástól, a hivatalos forrás az irányadó."
+     ]
+    },
+    {
+     "id": "translations",
+     "title": "Fordítások",
+     "paragraphs": [
+      "Az útikalauzok angolul készülnek, és MI (Claude és Codex) fordítja őket. Ha egy fordítás eltér az angol változattól, az angol változat az irányadó."
+     ]
+    },
+    {
+     "id": "bookings",
+     "title": "Foglalások és külső szolgáltatások",
+     "paragraphs": [
+      "A Stay22-re, a Viatorra, a GetYourGuide-ra, a Klookra, a 12Go-ra, légitársaságokra és más oldalakra mutató linkek olyan szolgáltatásokhoz vezetnek, amelyeket nem az MenaVela üzemeltet. A foglalás az Ön és az adott szolgáltató közötti szerződés, a szolgáltató saját feltételei szerint; az árakat, az elérhetőséget, a követelményeket és a lemondási feltételeket a szolgáltató határozza meg. A jutalékot hozó linkeket hirdetésként jelöljük."
+     ]
+    },
+    {
+     "id": "liability",
+     "title": "Felelősségünk",
+     "paragraphs": [
+      "Igyekszünk pontosan tartani az útikalauzokat, de nem tudjuk garantálni, hogy minden adat teljes, helyes és naprakész. A jogszabályok által megengedett mértékben az MenaVela és a tsam Inc. nem felel azokért a veszteségekért vagy károkért, amelyek az oldal tartalmára való hagyatkozásból, egy útikalauz ellenőrzése utáni változásokból, illetve külső szolgáltatásokból és oldalakból erednek.",
+      "E feltételek semmi olyan felelősséget nem zárnak ki és nem korlátoznak, amelyet jogszabály szerint nem lehet kizárni vagy korlátozni, ideértve a gondatlanságból eredő halálért vagy személyi sérülésért, a szándékosságért vagy súlyos gondatlanságért való felelősséget, valamint az Ön fogyasztói törvényes jogait."
+     ]
+    },
+    {
+     "id": "content",
+     "title": "Tartalom és szerzői jog",
+     "paragraphs": [
+      "Az MenaVela szövegei és arculata a tsam Inc. tulajdona. Rövid részleteket idézhet, ha linkel az idézett oldalra. A fényképek és a térképadatok szerzőik tulajdonát képezik, és az egyes útikalauzokban megnevezett licencek szerint használjuk őket."
+     ]
+    },
+    {
+     "id": "corrections",
+     "title": "Javítások",
+     "paragraphs": [
+      "Ha hibát vagy elavult adatot talál, kérjük, jelezze a kapcsolatfelvételi űrlapon. A bejelentéseket MI (Claude és Codex) ellenőrzi a hivatalos források alapján, és a megerősített hibákat kijavítja."
+     ]
+    },
+    {
+     "id": "law",
+     "title": "Módosítások és irányadó jog",
+     "paragraphs": [
+      "A feltételeket frissíthetjük; a fent látható dátum a hatályos változatot jelzi. A feltételekre a japán jog az irányadó. Ha fogyasztóként használja az AsiaVelát, ez a jogválasztás nem fosztja meg lakóhelye országa kógens jogszabályainak védelmétől."
+     ]
+    }
+   ]
+  },
+  "ro": {
+   "nav": "Condiții de utilizare",
+   "title": "Condiții de utilizare",
+   "description": "Condițiile de utilizare MenaVela: ce sunt și ce nu sunt ghidurile, surse oficiale, rezervări externe, răspundere și legea aplicabilă.",
+   "intro": "MenaVela este gratuit. Aceste condiții arată ce puteți aștepta de la site și ce trebuie să verificați singuri înainte să vă bazați pe el.",
+   "updated": "Ultima actualizare",
+   "sections": [
+    {
+     "id": "about",
+     "title": "Ce este MenaVela",
+     "paragraphs": [
+      "MenaVela publică informații de călătorie generale și gratuite, documentate și scrise de AI (Claude și Codex) din surse publice, așa cum descrie politica noastră editorială. Nu reprezintă consultanță juridică, de imigrare, medicală, financiară sau de siguranță pentru situația dumneavoastră personală și nu înlocuiește paginile oficiale ale guvernelor, autorităților sanitare, operatorilor de transport și administratorilor obiectivelor turistice."
+     ]
+    },
+    {
+     "id": "check",
+     "title": "Verificați înainte să vă bazați pe ele",
+     "paragraphs": [
+      "Regulile de intrare, recomandările medicale, avertismentele de siguranță, prețurile, orarele și programul de vizitare se schimbă, uneori fără anunț. Fiecare ghid arată data la care informațiile au fost verificate ultima dată. Înainte de rezervare sau de călătorie, confirmați tot ce este important la sursele oficiale indicate în ghid și la compania aeriană sau la furnizor; pentru întrebări medicale, adresați-vă unui medic sau unui cabinet de medicina călătoriilor. Dacă un ghid diferă de o sursă oficială actuală, se aplică sursa oficială."
+     ]
+    },
+    {
+     "id": "translations",
+     "title": "Traduceri",
+     "paragraphs": [
+      "Ghidurile sunt scrise în engleză și traduse de AI (Claude și Codex). Dacă o traducere diferă de versiunea în engleză, versiunea în engleză este cea de referință."
+     ]
+    },
+    {
+     "id": "bookings",
+     "title": "Rezervări și servicii externe",
+     "paragraphs": [
+      "Linkurile către Stay22, Viator, GetYourGuide, Klook, 12Go, companii aeriene și alte site-uri duc la servicii pe care MenaVela nu le administrează. O rezervare este un contract între dumneavoastră și acel furnizor, în condițiile acestuia; furnizorul stabilește prețurile, disponibilitatea, cerințele și condițiile de anulare. Linkurile care ne pot aduce un comision sunt marcate ca publicitate."
+     ]
+    },
+    {
+     "id": "liability",
+     "title": "Răspunderea noastră",
+     "paragraphs": [
+      "Avem grijă ca ghidurile să fie exacte, dar nu putem garanta că fiecare informație este completă, corectă sau actuală. În măsura permisă de lege, MenaVela și tsam Inc. nu răspund pentru pierderi sau daune rezultate din încrederea în conținutul acestui site, din schimbări apărute după verificarea unui ghid sau din servicii și site-uri externe.",
+      "Nimic din aceste condiții nu exclude și nu limitează răspunderea care, potrivit legii, nu poate fi exclusă sau limitată, inclusiv răspunderea pentru deces sau vătămare corporală cauzate din neglijență, pentru intenție sau culpă gravă, și nici drepturile legale pe care le aveți în calitate de consumator."
+     ]
+    },
+    {
+     "id": "content",
+     "title": "Conținut și drepturi de autor",
+     "paragraphs": [
+      "Textele și designul MenaVela aparțin tsam Inc. Puteți cita pasaje scurte cu un link către pagina citată. Fotografiile și datele cartografice aparțin autorilor lor și sunt folosite conform licențelor indicate în fiecare ghid."
+     ]
+    },
+    {
+     "id": "corrections",
+     "title": "Corecturi",
+     "paragraphs": [
+      "Dacă găsiți o eroare sau o informație depășită, anunțați-ne prin formularul de contact. Sesizările sunt verificate de AI (Claude și Codex) pe baza surselor oficiale, iar erorile confirmate sunt corectate."
+     ]
+    },
+    {
+     "id": "law",
+     "title": "Modificări și legea aplicabilă",
+     "paragraphs": [
+      "Putem actualiza aceste condiții; data din partea de sus arată versiunea în vigoare. Aceste condiții sunt guvernate de legea Japoniei. Dacă folosiți MenaVela în calitate de consumator, această alegere nu vă lipsește de protecția normelor imperative din țara în care locuiți."
+     ]
+    }
+   ]
+  }
+ }
+}

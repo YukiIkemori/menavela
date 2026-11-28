@@ -1,0 +1,1362 @@
+{
+  "updatedOn": "2026-11-21",
+  "companyAddress": "KS Floor, 5F, Resona Kudan Building, 1-5-6 Kudanminami, Chiyoda-ku, Tokyo 102-0074, Japan",
+  "sources": [
+    {
+      "id": "google-consent",
+      "url": "https://developers.google.com/tag-platform/security/concepts/consent-mode",
+      "checkedOn": "2026-10-24",
+      "method": "tools/readpage.py",
+      "quotes": [
+        "When consent is denied , consent state and measurements without cookies are sent.",
+        "Won't read or write first-party analytics cookies or app identifiers."
+      ],
+      "label": "Google Consent Mode documentation",
+      "fields": [
+        "langs.*.sections[id=analytics].paragraphs[0]",
+        "langs.*.sections[id=analytics].paragraphs[1]",
+        "langs.*.consentText"
+      ],
+      "providerPolicy": false
+    },
+    {
+      "id": "google-privacy",
+      "url": "https://policies.google.com/privacy?hl=en",
+      "checkedOn": "2026-10-24",
+      "method": "tools/readpage.py",
+      "quotes": [
+        "We also collect information about the interaction of your apps, browsers, and devices with our services, including IP address , crash reports, system activity, and the date, time, and referrer URL of your request."
+      ],
+      "limit": "General Google policy; not a verified font-specific cookie or retention guarantee.",
+      "label": "Google privacy policy",
+      "fields": [
+        "langs.*.sections[id=hosting].paragraphs[0]"
+      ],
+      "providerPolicy": true,
+      "providerName": "Google"
+    },
+    {
+      "id": "formsubmit-home",
+      "url": "https://formsubmit.co/",
+      "checkedOn": "2026-10-24",
+      "method": "tools/readpage.py",
+      "quotes": [
+        "Connect your form to our form endpoint and we’ll email you the submissions."
+      ],
+      "label": "FormSubmit form delivery documentation",
+      "fields": [
+        "langs.*.sections[id=contact].paragraphs[0]"
+      ],
+      "providerPolicy": false
+    },
+    {
+      "id": "formsubmit-privacy",
+      "url": "https://formsubmit.co/privacy.pdf",
+      "checkedOn": "2026-10-24",
+      "method": "Official homepage links this PDF; initial tools/readpage.py output was binary, followed by ordinary curl download and pdftotext -layout; no bypass",
+      "effectiveDate": "2019-01-17",
+      "quotes": [
+        "Even though FormSubmit sends out the information over email, the user is responsible and the rightful owner of said information.",
+        "FormSubmit is committed to processing some of the information with the only purpose of managing the platform and to fulfill the request from the users."
+      ],
+      "limit": "No fixed retention or no-storage promise.",
+      "label": "FormSubmit privacy notice (PDF)",
+      "fields": [
+        "langs.*.sections[id=contact].paragraphs[0]"
+      ],
+      "providerPolicy": true,
+      "providerName": "FormSubmit"
+    },
+    {
+      "id": "stay22-privacy",
+      "url": "https://www.stay22.com/privacy",
+      "checkedOn": "2026-10-24",
+      "method": "tools/readpage.py; actual homepage footer link",
+      "effectiveDate": "2025-11-11",
+      "quotes": [
+        "Information we automatically collect on behalf of Clients about the visitors of Clients websites",
+        "Information relating to your use of our Client websites , including technical details such as your IP address, browser type, device type, operating system, and time zone which allow us to understand, for example, if you are a new or returning visitor, or if you have been presented with a certain promotion already.",
+        "We will retain your personal information for as long as necessary to fulfill the purposes for which the information was collected."
+      ],
+      "limit": "The separate https://www.stay22.com/cookies notice says it covers stay22.com; it does not establish the precise cookies or behavior on MenaVela.",
+      "label": "Stay22 privacy policy",
+      "fields": [
+        "langs.*.sections[id=partners].paragraphs[0]",
+        "langs.*.sections[id=basis].paragraphs[0]"
+      ],
+      "providerPolicy": true,
+      "providerName": "Stay22"
+    },
+    {
+      "id": "viator-privacy",
+      "url": "https://www.viator.com/support/privacyPolicy",
+      "checkedOn": "2026-10-24",
+      "method": "tools/readpage.py; readable official privacy notice, no product-page bypass",
+      "effectiveDate": "2026-06-30",
+      "quotes": [
+        "Viator, Inc. owns and operates a service that enables users to research, find, and book travel experiences worldwide.",
+        "Some information we collect passively; for example, with our servers or with cookies or other similar tracking technologies."
+      ],
+      "limit": "Describes Viator services, not cookies established on MenaVela before a click.",
+      "label": "Viator privacy and cookies statement",
+      "fields": [
+        "langs.*.sections[id=partners].paragraphs[0]"
+      ],
+      "providerPolicy": true,
+      "providerName": "Viator"
+    },
+    {
+      "id": "firebase-privacy",
+      "url": "https://firebase.google.com/support/privacy",
+      "checkedOn": "2026-10-24",
+      "method": "tools/readpage.py, Firebase Hosting row",
+      "quotes": [
+        "Hosting uses IP addresses of incoming requests to detect abuse and provide customers with detailed analysis of usage data.",
+        "Retention: Hosting retains IP data for a few months."
+      ],
+      "limit": "Approximate provider statement; not proof of operator-enabled HTTP logs or owner retention settings.",
+      "label": "Firebase privacy and security information",
+      "fields": [
+        "langs.*.sections[id=hosting].paragraphs[0]"
+      ],
+      "providerPolicy": true,
+      "providerName": "Firebase Hosting"
+    },
+    {
+      "id": "tsam-company",
+      "url": "https://tsam.co.jp/pages/transaction",
+      "supportingPublicUrl": "https://tsam.co.jp/wp-json/tsam/lp-page",
+      "checkedOn": "2026-10-24",
+      "method": "tools/readpage.py on published page returned JS shell; public app asset explicitly fetches the public supporting URL; readpage plus ordinary curl JSON post_content extraction of transaction page",
+      "quotes": [
+        "株式会社tsam (ツァム)",
+        "〒102-0074 東京都千代田区九段南一丁目5番6号 りそな九段ビル5F"
+      ],
+      "limit": "Only public company/address used. Corporate site does not independently prove it is MenaVela's operator. Operator, and the full address with KS Floor (〒102-0074 東京都千代田区九段南一丁目5番6号 りそな九段ビル5F KSフロア), confirmed by Yuki Ikemori on 2026-10-24.",
+      "label": "tsam published business details",
+      "fields": [
+        "companyAddress",
+        "companyAddressJapanese",
+        "langs.*.sections[id=controller].paragraphs[0]",
+        "langs.*.operatorText"
+      ],
+      "providerPolicy": false
+    },
+    {
+      "id": "ec-rights",
+      "url": "https://commission.europa.eu/law/law-topic/data-protection/information-individuals_en",
+      "checkedOn": "2026-10-24",
+      "method": "tools/readpage.py",
+      "quotes": [
+        "The right to erasure is not an absolute right.",
+        "If a company or organisation is processing your personal data by automated means, on the basis of your consent or a contract, you can ask the company to transmit your personal data to you.",
+        "the right to withdraw your consent at any time",
+        "lodge a complaint with your national Data Protection Authority (DPA)"
+      ],
+      "limit": "Guidance verifies rights and conditions; this audit does not decide territorial applicability or legal sufficiency.",
+      "label": "European Commission: data-protection rights",
+      "fields": [
+        "langs.*.sections[id=rights].paragraphs[0]"
+      ],
+      "providerPolicy": false
+    },
+    {
+      "id": "eu-adequacy",
+      "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en",
+      "checkedOn": "2026-10-24",
+      "method": "curl",
+      "quotes": [
+        "The European Commission has so far recognised: Andorra , Argentina , Brazil , Canada (commercial organisations), Faroe Islands , Guernsey , Israel , Isle of Man , Japan"
+      ],
+      "label": "European Commission: adequacy decisions",
+      "fields": [
+        "langs.*.sections[id=basis].paragraphs[0]"
+      ],
+      "providerPolicy": false
+    }
+  ],
+  "langs": {
+    "en": {
+      "nav": "Privacy",
+      "title": "Privacy policy",
+      "description": "How MenaVela handles browsing data, cookie choices, contact messages and affiliate services, and how to exercise your privacy rights.",
+      "intro": "This policy explains the data used when you browse MenaVela, choose cookies, follow booking links or contact us.",
+      "updated": "Last updated",
+      "sections": [
+        {
+          "id": "controller",
+          "title": "Who is responsible",
+          "paragraphs": [
+            "The controller is tsam Inc., Tokyo, Japan. Founder Yuki Ikemori is the responsible person. Please use our contact page for privacy questions or requests."
+          ]
+        },
+        {
+          "id": "browsing",
+          "title": "Browsing the site",
+          "paragraphs": [
+            "MenaVela has no user accounts or newsletter subscription. You can read the guides without giving us a name or email address. We do not take bookings or payments on this site."
+          ]
+        },
+        {
+          "id": "analytics",
+          "title": "Google Analytics and your cookie choice",
+          "paragraphs": [
+            "The Google Analytics tag loads only after you accept. Before that, and after you reject, the page sends no Analytics requests. Accepting permits Analytics cookies to measure visits and which pages are read. Advertising storage and personalisation remain denied.",
+            "Accept or Reject is saved in your browser's local storage as av-consent. Rejecting keeps analytics storage denied and tries to remove this site's first-party Analytics cookies. Your choice remains until you change it or clear your browser storage. Use Cookie settings in the footer to change it at any time.",
+            "The hosting requests described below are needed to deliver the pages and do not depend on this choice."
+          ]
+        },
+        {
+          "id": "contact",
+          "title": "Messages through the contact form",
+          "paragraphs": [
+            "The form sends your subject, name, email address and message, any company and page URL you provide, and the form's language and page address through FormSubmit to the operator by email. The related page may be filled in from the previous MenaVela page you visited. We use the message to handle your enquiry; FormSubmit processes the delivery under its own privacy policy."
+          ]
+        },
+        {
+          "id": "partners",
+          "title": "Stay22, Viator, GetYourGuide, Klook and 12Go",
+          "paragraphs": [
+            "Accommodation and flight buttons open Stay22 links; experience buttons open Viator, GetYourGuide or Klook. Our pages do not load scripts from Stay22, Viator, GetYourGuide or Klook; these providers receive data when you open one of their links. Affiliate links include identifiers for the article, language and link position. These providers apply their own privacy and booking terms. We may earn a commission when you book through a marked link. Route buttons for buses, trains and ferries open 12Go, which also receives data when you open its links and applies its own terms."
+          ]
+        },
+        {
+          "id": "hosting",
+          "title": "Hosting and fonts",
+          "paragraphs": [
+            "Google Firebase Hosting serves the site and processes incoming request data, including IP addresses, to deliver and protect the service. Fonts are served from our own site, so the pages do not contact Google Fonts. See Google's provider information below for its processing and retention practices."
+          ]
+        },
+        {
+          "id": "basis",
+          "title": "Purposes, storage and international processing",
+          "paragraphs": [
+            "Legal bases under Art. 6(1) GDPR: Google Analytics runs only with your consent (point a), which you can withdraw at any time through Cookie settings. Hosting request data are processed for our legitimate interest in delivering and securing the site (point f). Contact messages are processed to answer your enquiry (point f). We keep contact e-mails only as long as the enquiry needs them; Analytics data are kept for the retention period set in our Google Analytics account; Google sets the retention of hosting logs as described in its provider information. We are based in Japan, for which the European Commission has adopted an adequacy decision; external providers may process data in other countries under the arrangements described in their policies."
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "Your rights",
+          "paragraphs": [
+            "Where the GDPR applies, you may request access to or correction of your personal data and, where the relevant conditions are met, erasure, restriction or portability. You may object to processing based on legitimate interests, withdraw consent without affecting earlier lawful processing, and complain to a data protection authority. In the EU, this is usually the authority of the country where you live or work, or where the alleged infringement took place (Art. 77 GDPR). Contact us to exercise these rights."
+          ]
+        }
+      ],
+      "contactLink": "Contact MenaVela",
+      "providerLinks": "Provider privacy information",
+      "operatorTitle": "About MenaVela / Impressum",
+      "operatorText": "MenaVela is operated by tsam Inc., Tokyo, Japan. Founder Yuki Ikemori is the responsible person.",
+      "companyWebsite": "Company website",
+      "addressLabel": "Postal address",
+      "correctionsTitle": "Corrections and contact",
+      "correctionsText": "If you find an error or an outdated detail, please tell us through our contact form. When a factual correction is checked and made, we update the article's facts-checked date. We cannot answer individual travel-planning questions.",
+      "policyPrivacy": "Our privacy policy explains cookie choices, contact messages, external services and your privacy rights.",
+      "consentText": "We use Google Analytics cookies to count visits only if you accept. Until then, nothing is sent to Google.",
+      "emailLabel": "E-mail"
+    },
+    "de": {
+      "nav": "Datenschutz",
+      "title": "Datenschutzerklärung",
+      "description": "Wie MenaVela mit Besuchsdaten, Ihrer Cookie-Auswahl, Kontaktanfragen und Affiliate-Diensten umgeht und wie Sie Ihre Datenschutzrechte ausüben können.",
+      "intro": "Diese Erklärung erläutert, welche Daten verwendet werden, wenn Sie MenaVela besuchen, Cookies auswählen, Buchungslinks folgen oder uns kontaktieren.",
+      "updated": "Zuletzt aktualisiert",
+      "sections": [
+        {
+          "id": "controller",
+          "title": "Wer verantwortlich ist",
+          "paragraphs": [
+            "Verantwortlicher für die Datenverarbeitung ist tsam Inc., Tokio, Japan. Zuständige Person ist der Gründer Yuki Ikemori. Bei Fragen oder Anliegen zum Datenschutz nutzen Sie bitte unsere Kontaktseite."
+          ]
+        },
+        {
+          "id": "browsing",
+          "title": "Die Website besuchen",
+          "paragraphs": [
+            "MenaVela hat weder Benutzerkonten noch ein Newsletter-Abonnement. Sie können die Reiseführer lesen, ohne uns Ihren Namen oder Ihre E-Mail-Adresse mitzuteilen. Wir nehmen auf dieser Website keine Buchungen oder Zahlungen entgegen."
+          ]
+        },
+        {
+          "id": "analytics",
+          "title": "Google Analytics und Ihre Cookie-Auswahl",
+          "paragraphs": [
+            "Das Google-Analytics-Tag wird erst geladen, nachdem Sie zugestimmt haben. Davor und nach einer Ablehnung sendet die Seite keine Analytics-Anfragen. Mit Ihrer Zustimmung erlauben Sie Analytics-Cookies, um Besuche und gelesene Seiten zu erfassen. Die Speicherung zu Werbezwecken und die Personalisierung bleiben untersagt.",
+            "Ihre Auswahl von Akzeptieren oder Ablehnen wird im lokalen Speicher Ihres Browsers als av-consent gespeichert. Wenn Sie ablehnen, bleibt die Speicherung zu Analysezwecken untersagt und die Website versucht, ihre Erstanbieter-Cookies für Analytics zu entfernen. Ihre Auswahl bleibt bestehen, bis Sie sie ändern oder den Browserspeicher löschen. Über Cookie-Einstellungen im Seitenfuß können Sie sie jederzeit ändern.",
+            "Die unten beschriebenen Hosting-Anfragen sind für die Auslieferung der Seiten nötig und hängen nicht von dieser Wahl ab."
+          ]
+        },
+        {
+          "id": "contact",
+          "title": "Nachrichten über das Kontaktformular",
+          "paragraphs": [
+            "Das Formular übermittelt Ihren Betreff, Namen, Ihre E-Mail-Adresse und Nachricht, gegebenenfalls die von Ihnen angegebene Firma und Seiten-URL sowie die Sprache und Seitenadresse des Formulars über FormSubmit per E-Mail an den Betreiber. Als zugehörige Seite kann die zuvor von Ihnen besuchte MenaVela-Seite eingetragen werden. Wir verwenden die Nachricht, um Ihre Anfrage zu bearbeiten; FormSubmit verarbeitet die Zustellung nach seiner eigenen Datenschutzerklärung."
+          ]
+        },
+        {
+          "id": "partners",
+          "title": "Stay22, Viator, GetYourGuide, Klook und 12Go",
+          "paragraphs": [
+            "Die Schaltflächen für Unterkünfte und Flüge öffnen Stay22-Links, die Schaltflächen für Erlebnisse öffnen Viator, GetYourGuide oder Klook. Unsere Seiten laden keine Skripte von Stay22, Viator, GetYourGuide oder Klook; diese Anbieter erhalten Daten, wenn Sie einen ihrer Links öffnen. Affiliate-Links enthalten Kennungen für Artikel, Sprache und Linkposition. Diese Anbieter wenden ihre eigenen Datenschutz- und Buchungsbedingungen an. Wenn Sie über einen gekennzeichneten Link buchen, erhalten wir möglicherweise eine Provision. Schaltflächen für Bus-, Zug- und Fährstrecken öffnen 12Go; auch 12Go erhält Daten, wenn Sie einen seiner Links öffnen, und wendet eigene Bedingungen an."
+          ]
+        },
+        {
+          "id": "hosting",
+          "title": "Hosting und Schriftarten",
+          "paragraphs": [
+            "Google Firebase Hosting stellt die Website bereit und verarbeitet eingehende Anfragedaten einschließlich IP-Adressen, um den Dienst auszuliefern und zu schützen. Schriftarten werden von unserer eigenen Website geladen; die Seiten kontaktieren Google Fonts nicht. Angaben zur Verarbeitung und Speicherdauer finden Sie in den unten verlinkten Informationen von Google."
+          ]
+        },
+        {
+          "id": "basis",
+          "title": "Zwecke, Speicherung und internationale Verarbeitung",
+          "paragraphs": [
+            "Rechtsgrundlagen nach Art. 6 Abs. 1 DSGVO: Google Analytics läuft nur mit Ihrer Einwilligung (lit. a), die Sie jederzeit über die Cookie-Einstellungen widerrufen können. Hosting-Anfragedaten verarbeiten wir aufgrund unseres berechtigten Interesses, die Website auszuliefern und abzusichern (lit. f). Kontaktnachrichten verarbeiten wir, um Ihre Anfrage zu beantworten (lit. f). Kontakt-E-Mails bewahren wir nur so lange auf, wie die Anfrage es erfordert; Analytics-Daten werden für die in unserem Google-Analytics-Konto eingestellte Aufbewahrungsdauer gespeichert; die Speicherdauer der Hosting-Protokolle legt Google fest, wie in seinen Anbieterinformationen beschrieben. Wir haben unseren Sitz in Japan, für das die Europäische Kommission einen Angemessenheitsbeschluss erlassen hat; externe Anbieter können Daten in anderen Ländern nach den in ihren Richtlinien beschriebenen Regelungen verarbeiten."
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "Ihre Rechte",
+          "paragraphs": [
+            "Soweit die DSGVO gilt, können Sie Auskunft über Ihre personenbezogenen Daten oder deren Berichtigung sowie bei Vorliegen der jeweiligen Voraussetzungen Löschung, Einschränkung der Verarbeitung oder Datenübertragbarkeit verlangen. Sie können einer Verarbeitung auf Grundlage berechtigter Interessen widersprechen, Ihre Einwilligung widerrufen, ohne die Rechtmäßigkeit der vorherigen Verarbeitung zu berühren, und sich bei einer Datenschutzaufsichtsbehörde beschweren. In der EU ist das in der Regel die Aufsichtsbehörde des Landes, in dem Sie wohnen oder arbeiten oder in dem der mutmaßliche Verstoß stattfand (Art. 77 DSGVO). Kontaktieren Sie uns, um diese Rechte auszuüben."
+          ]
+        }
+      ],
+      "contactLink": "MenaVela kontaktieren",
+      "providerLinks": "Datenschutzinformationen der Anbieter",
+      "operatorTitle": "Über MenaVela / Impressum",
+      "operatorText": "MenaVela wird von tsam Inc., Tokio, Japan, betrieben. Zuständige Person ist der Gründer Yuki Ikemori.",
+      "companyWebsite": "Website des Unternehmens",
+      "addressLabel": "Postanschrift",
+      "correctionsTitle": "Korrekturen und Kontakt",
+      "correctionsText": "Wenn Sie einen Fehler oder eine veraltete Angabe finden, teilen Sie es uns bitte über unser Kontaktformular mit. Wenn eine sachliche Korrektur geprüft und vorgenommen wurde, aktualisieren wir das Datum der Faktenprüfung des Artikels. Individuelle Fragen zur Reiseplanung können wir nicht beantworten.",
+      "policyPrivacy": "Unsere Datenschutzerklärung erläutert Ihre Cookie-Auswahl, Kontaktanfragen, externe Dienste und Ihre Datenschutzrechte.",
+      "consentText": "Google-Analytics-Cookies zum Zählen von Besuchen setzen wir nur ein, wenn Sie zustimmen. Bis dahin wird nichts an Google gesendet.",
+      "emailLabel": "E-Mail"
+    },
+    "fr": {
+      "nav": "Confidentialité",
+      "title": "Politique de confidentialité",
+      "description": "Comment MenaVela traite les données de navigation, les choix de cookies, les messages et les services affiliés, et comment exercer vos droits à la protection des données.",
+      "intro": "Cette politique explique quelles données sont utilisées lorsque vous consultez MenaVela, choisissez les cookies, suivez des liens de réservation ou nous contactez.",
+      "updated": "Dernière mise à jour",
+      "sections": [
+        {
+          "id": "controller",
+          "title": "Qui est responsable",
+          "paragraphs": [
+            "Le responsable du traitement est tsam Inc., à Tokyo, au Japon. Le fondateur Yuki Ikemori est la personne responsable. Pour toute question ou demande concernant vos données personnelles, veuillez utiliser notre page de contact."
+          ]
+        },
+        {
+          "id": "browsing",
+          "title": "Consulter le site",
+          "paragraphs": [
+            "MenaVela ne propose ni compte utilisateur ni abonnement à une lettre d’information. Vous pouvez lire les guides sans nous communiquer de nom ou d’adresse e-mail. Nous ne prenons ni réservations ni paiements sur ce site."
+          ]
+        },
+        {
+          "id": "analytics",
+          "title": "Google Analytics et votre choix de cookies",
+          "paragraphs": [
+            "La balise Google Analytics ne se charge qu’après votre acceptation. Avant cela, et après un refus, la page n’envoie aucune requête Analytics. Votre acceptation autorise les cookies Analytics pour mesurer les visites et les pages lues. Le stockage publicitaire et la personnalisation restent refusés.",
+            "Votre choix entre Accepter et Refuser est enregistré dans le stockage local de votre navigateur sous le nom av-consent. En cas de refus, le stockage d’analyse reste refusé et le site tente de supprimer ses propres cookies Analytics. Votre choix est conservé jusqu’à ce que vous le modifiiez ou effaciez le stockage de votre navigateur. Utilisez Paramètres des cookies dans le pied de page pour le modifier à tout moment.",
+            "Les requêtes d’hébergement décrites ci-dessous sont nécessaires pour afficher les pages et ne dépendent pas de ce choix."
+          ]
+        },
+        {
+          "id": "contact",
+          "title": "Messages envoyés par le formulaire de contact",
+          "paragraphs": [
+            "Le formulaire transmet à l’exploitant par e-mail, via FormSubmit, votre sujet, votre nom, votre adresse e-mail et votre message, l’entreprise et l’URL de page que vous indiquez éventuellement, ainsi que la langue et l’adresse de la page du formulaire. La page concernée peut être préremplie à partir de la page MenaVela que vous avez consultée juste avant. Nous utilisons le message pour traiter votre demande ; FormSubmit en assure la transmission selon sa propre politique de confidentialité."
+          ]
+        },
+        {
+          "id": "partners",
+          "title": "Stay22, Viator, GetYourGuide, Klook et 12Go",
+          "paragraphs": [
+            "Les boutons d’hébergement et de vol ouvrent des liens Stay22 ; les boutons d’activités ouvrent Viator, GetYourGuide ou Klook. Nos pages ne chargent aucun script de Stay22, de Viator, de GetYourGuide ni de Klook ; ces prestataires reçoivent des données lorsque vous ouvrez l’un de leurs liens. Les liens affiliés contiennent des identifiants pour l’article, la langue et la position du lien. Ces prestataires appliquent leurs propres conditions de confidentialité et de réservation. Nous pouvons percevoir une commission lorsque vous réservez via un lien signalé. Les boutons de trajets en bus, train et ferry ouvrent 12Go, qui reçoit aussi des données lorsque vous ouvrez l’un de ses liens et applique ses propres conditions."
+          ]
+        },
+        {
+          "id": "hosting",
+          "title": "Hébergement et polices de caractères",
+          "paragraphs": [
+            "Google Firebase Hosting diffuse le site et traite les données des requêtes entrantes, y compris les adresses IP, pour fournir et protéger le service. Les polices sont servies depuis notre propre site : les pages ne contactent pas Google Fonts. Consultez les informations de Google ci-dessous sur ses traitements et ses durées de conservation."
+          ]
+        },
+        {
+          "id": "basis",
+          "title": "Finalités, conservation et traitement international",
+          "paragraphs": [
+            "Bases juridiques au titre de l’article 6, paragraphe 1, du RGPD : Google Analytics ne fonctionne qu’avec votre consentement (point a), que vous pouvez retirer à tout moment via les paramètres des cookies. Les données des requêtes d’hébergement sont traitées sur la base de notre intérêt légitime à fournir et sécuriser le site (point f). Les messages de contact sont traités pour répondre à votre demande (point f). Nous conservons les e-mails de contact uniquement le temps nécessaire au traitement de la demande ; les données Analytics sont conservées pendant la durée définie dans notre compte Google Analytics ; Google fixe la durée de conservation des journaux d’hébergement comme indiqué dans ses informations. Nous sommes établis au Japon, pour lequel la Commission européenne a adopté une décision d’adéquation ; des prestataires externes peuvent traiter des données dans d’autres pays selon les modalités décrites dans leurs politiques."
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "Vos droits",
+          "paragraphs": [
+            "Lorsque le RGPD s’applique, vous pouvez demander l’accès à vos données personnelles ou leur rectification et, lorsque les conditions requises sont réunies, leur effacement, la limitation du traitement ou leur portabilité. Vous pouvez vous opposer au traitement fondé sur des intérêts légitimes, retirer votre consentement sans remettre en cause la licéité du traitement antérieur et déposer une réclamation auprès d’une autorité de protection des données. Dans l’UE, il s’agit en général de l’autorité du pays où vous résidez ou travaillez, ou de celui où la violation présumée a eu lieu (art. 77 RGPD). Contactez-nous pour exercer ces droits."
+          ]
+        }
+      ],
+      "contactLink": "Contacter MenaVela",
+      "providerLinks": "Informations des prestataires sur la confidentialité",
+      "operatorTitle": "À propos d’MenaVela / Mentions légales",
+      "operatorText": "MenaVela est exploité par tsam Inc., à Tokyo, au Japon. Le fondateur Yuki Ikemori est la personne responsable.",
+      "companyWebsite": "Site de l’entreprise",
+      "addressLabel": "Adresse postale",
+      "correctionsTitle": "Corrections et contact",
+      "correctionsText": "Si vous constatez une erreur ou une information dépassée, signalez-la-nous via notre formulaire de contact. Lorsqu’une correction factuelle est vérifiée et effectuée, nous mettons à jour la date de vérification des faits de l’article. Nous ne pouvons pas répondre aux questions individuelles d’organisation de voyage.",
+      "policyPrivacy": "Notre politique de confidentialité explique les choix de cookies, les messages de contact, les services externes et vos droits à la protection des données.",
+      "consentText": "Nous utilisons les cookies Google Analytics pour compter les visites uniquement si vous acceptez. D’ici là, rien n’est envoyé à Google.",
+      "emailLabel": "E-mail"
+    },
+    "it": {
+      "nav": "Privacy",
+      "title": "Informativa sulla privacy",
+      "description": "Come MenaVela gestisce i dati di navigazione, le scelte sui cookie, i messaggi e i servizi di affiliazione, e come esercitare i vostri diritti sui dati personali.",
+      "intro": "Questa informativa spiega quali dati vengono usati quando navigate su MenaVela, scegliete i cookie, seguite i link di prenotazione o ci contattate.",
+      "updated": "Ultimo aggiornamento",
+      "sections": [
+        {
+          "id": "controller",
+          "title": "Chi è responsabile",
+          "paragraphs": [
+            "Il titolare del trattamento è tsam Inc., Tokyo, Giappone. Il fondatore Yuki Ikemori è la persona responsabile. Per domande o richieste sulla privacy, usate la nostra pagina di contatto."
+          ]
+        },
+        {
+          "id": "browsing",
+          "title": "Navigare sul sito",
+          "paragraphs": [
+            "MenaVela non prevede account utente né iscrizioni a una newsletter. Potete leggere le guide senza comunicarci un nome o un indirizzo e-mail. Non raccogliamo prenotazioni né pagamenti su questo sito."
+          ]
+        },
+        {
+          "id": "analytics",
+          "title": "Google Analytics e la vostra scelta sui cookie",
+          "paragraphs": [
+            "Il tag di Google Analytics viene caricato solo dopo che avete accettato. Prima di allora, e dopo un rifiuto, la pagina non invia richieste ad Analytics. Accettando, consentite i cookie di Analytics per misurare le visite e le pagine lette. La memorizzazione per fini pubblicitari e la personalizzazione restano negate.",
+            "La scelta tra Accetta e Rifiuta viene salvata nella memoria locale del vostro browser come av-consent. Se rifiutate, la memorizzazione per l’analisi resta negata e il sito tenta di eliminare i propri cookie di Analytics di prima parte. La scelta rimane finché non la cambiate o cancellate la memoria del browser. Usate Impostazioni cookie nel piè di pagina per cambiarla in qualsiasi momento.",
+            "Le richieste di hosting descritte sotto servono a fornire le pagine e non dipendono da questa scelta."
+          ]
+        },
+        {
+          "id": "contact",
+          "title": "Messaggi tramite il modulo di contatto",
+          "paragraphs": [
+            "Il modulo invia al gestore per e-mail, tramite FormSubmit, l’oggetto, il vostro nome, l’indirizzo e-mail e il messaggio, l’eventuale azienda e URL della pagina che indicate, nonché la lingua e l’indirizzo della pagina del modulo. Il campo della pagina interessata può essere compilato a partire dalla pagina di MenaVela visitata in precedenza. Usiamo il messaggio per gestire la vostra richiesta; FormSubmit ne cura l’invio secondo la propria informativa sulla privacy."
+          ]
+        },
+        {
+          "id": "partners",
+          "title": "Stay22, Viator, GetYourGuide, Klook e 12Go",
+          "paragraphs": [
+            "I pulsanti per alloggi e voli aprono link di Stay22; quelli per le esperienze aprono Viator, GetYourGuide o Klook. Le nostre pagine non caricano script di Stay22, di Viator, di GetYourGuide o di Klook; questi fornitori ricevono dati quando aprite uno dei loro link. I link di affiliazione contengono identificativi per articolo, lingua e posizione del link. Questi fornitori applicano le proprie condizioni di privacy e di prenotazione. Possiamo ricevere una commissione quando prenotate tramite un link contrassegnato. I pulsanti per tratte in autobus, treno e traghetto aprono 12Go, che riceve anch’esso dati quando aprite uno dei suoi link e applica le proprie condizioni."
+          ]
+        },
+        {
+          "id": "hosting",
+          "title": "Hosting e caratteri",
+          "paragraphs": [
+            "Google Firebase Hosting distribuisce il sito e tratta i dati delle richieste in arrivo, compresi gli indirizzi IP, per fornire e proteggere il servizio. I caratteri sono serviti dal nostro sito, quindi le pagine non contattano Google Fonts. Per i trattamenti e i tempi di conservazione, consultate le informazioni di Google indicate sotto."
+          ]
+        },
+        {
+          "id": "basis",
+          "title": "Finalità, conservazione e trattamento internazionale",
+          "paragraphs": [
+            "Basi giuridiche ai sensi dell’art. 6, par. 1, GDPR: Google Analytics funziona solo con il vostro consenso (lett. a), che potete revocare in qualsiasi momento dalle impostazioni cookie. I dati delle richieste di hosting sono trattati per il nostro legittimo interesse a fornire e proteggere il sito (lett. f). I messaggi di contatto sono trattati per rispondere alla vostra richiesta (lett. f). Conserviamo le e-mail di contatto solo per il tempo necessario alla richiesta; i dati di Analytics sono conservati per il periodo impostato nel nostro account Google Analytics; Google stabilisce la conservazione dei log di hosting come descritto nelle sue informazioni. Abbiamo sede in Giappone, per il quale la Commissione europea ha adottato una decisione di adeguatezza; i fornitori esterni possono trattare dati in altri paesi secondo quanto descritto nelle loro informative."
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "I vostri diritti",
+          "paragraphs": [
+            "Dove si applica il GDPR, potete richiedere l’accesso ai vostri dati personali o la loro rettifica e, quando ricorrono le condizioni previste, la cancellazione, la limitazione del trattamento o la portabilità. Potete opporvi al trattamento basato su legittimi interessi, revocare il consenso senza pregiudicare la liceità del trattamento precedente e presentare un reclamo a un’autorità per la protezione dei dati. Nell’UE si tratta di norma dell’autorità del paese in cui vivete o lavorate, o in cui è avvenuta la presunta violazione (art. 77 GDPR). Contattateci per esercitare questi diritti."
+          ]
+        }
+      ],
+      "contactLink": "Contattare MenaVela",
+      "providerLinks": "Informative sulla privacy dei fornitori",
+      "operatorTitle": "Informazioni su MenaVela / Note legali",
+      "operatorText": "MenaVela è gestito da tsam Inc., Tokyo, Giappone. Il fondatore Yuki Ikemori è la persona responsabile.",
+      "companyWebsite": "Sito dell’azienda",
+      "addressLabel": "Indirizzo postale",
+      "correctionsTitle": "Correzioni e contatti",
+      "correctionsText": "Se trovate un errore o un’informazione superata, segnalatecelo tramite il nostro modulo di contatto. Quando una correzione dei fatti viene verificata ed effettuata, aggiorniamo la data di verifica dei fatti dell’articolo. Non possiamo rispondere a domande individuali sull’organizzazione del viaggio.",
+      "policyPrivacy": "La nostra informativa sulla privacy spiega le scelte sui cookie, i messaggi di contatto, i servizi esterni e i vostri diritti sui dati personali.",
+      "consentText": "Usiamo i cookie di Google Analytics per contare le visite solo se accettate. Fino ad allora, a Google non viene inviato nulla.",
+      "emailLabel": "E-mail"
+    },
+    "es": {
+      "nav": "Privacidad",
+      "title": "Política de privacidad",
+      "description": "Cómo trata MenaVela los datos de navegación, las preferencias de cookies, los mensajes y los servicios de afiliación, y cómo ejercer tus derechos de privacidad.",
+      "intro": "Esta política explica qué datos se usan cuando visitas MenaVela, eliges las cookies, sigues enlaces de reserva o te pones en contacto con nosotros.",
+      "updated": "Última actualización",
+      "sections": [
+        {
+          "id": "controller",
+          "title": "Quién es responsable",
+          "paragraphs": [
+            "El responsable del tratamiento es tsam Inc., Tokio, Japón. El fundador Yuki Ikemori es la persona responsable. Utiliza nuestra página de contacto para plantear preguntas o solicitudes sobre privacidad."
+          ]
+        },
+        {
+          "id": "browsing",
+          "title": "Navegar por el sitio",
+          "paragraphs": [
+            "MenaVela no tiene cuentas de usuario ni suscripción a un boletín. Puedes leer las guías sin darnos un nombre ni una dirección de correo electrónico. No gestionamos reservas ni pagos en este sitio."
+          ]
+        },
+        {
+          "id": "analytics",
+          "title": "Google Analytics y tu elección de cookies",
+          "paragraphs": [
+            "La etiqueta de Google Analytics solo se carga después de que aceptes. Antes de eso, y después de rechazar, la página no envía solicitudes a Analytics. Al aceptar, permites las cookies de Analytics para medir las visitas y las páginas que se leen. El almacenamiento publicitario y la personalización siguen denegados.",
+            "Tu elección entre Aceptar y Rechazar se guarda en el almacenamiento local del navegador como av-consent. Al rechazar, el almacenamiento para análisis sigue denegado y el sitio intenta eliminar sus cookies propias de Analytics. Tu elección se conserva hasta que la cambies o borres el almacenamiento del navegador. Usa Configuración de cookies en el pie de página para cambiarla en cualquier momento.",
+            "Las solicitudes de alojamiento descritas abajo son necesarias para servir las páginas y no dependen de esta elección."
+          ]
+        },
+        {
+          "id": "contact",
+          "title": "Mensajes mediante el formulario de contacto",
+          "paragraphs": [
+            "El formulario envía al operador por correo electrónico, a través de FormSubmit, el asunto, tu nombre, tu dirección de correo y tu mensaje, la empresa y la URL de página que indiques, si las facilitas, y el idioma y la dirección de la página del formulario. La página relacionada puede rellenarse con la página de MenaVela que visitaste antes. Usamos el mensaje para atender tu consulta; FormSubmit tramita el envío conforme a su propia política de privacidad."
+          ]
+        },
+        {
+          "id": "partners",
+          "title": "Stay22, Viator, GetYourGuide, Klook y 12Go",
+          "paragraphs": [
+            "Los botones de alojamiento y vuelos abren enlaces de Stay22; los de experiencias abren Viator, GetYourGuide o Klook. Nuestras páginas no cargan scripts de Stay22, de Viator, de GetYourGuide ni de Klook; estos proveedores reciben datos cuando abres uno de sus enlaces. Los enlaces de afiliado incluyen identificadores del artículo, el idioma y la posición del enlace. Estos proveedores aplican sus propias condiciones de privacidad y reserva. Podemos recibir una comisión cuando reservas a través de un enlace señalado. Los botones de rutas en autobús, tren y ferri abren 12Go, que también recibe datos cuando abres uno de sus enlaces y aplica sus propias condiciones."
+          ]
+        },
+        {
+          "id": "hosting",
+          "title": "Alojamiento y fuentes",
+          "paragraphs": [
+            "Google Firebase Hosting sirve el sitio y trata los datos de las solicitudes entrantes, incluidas las direcciones IP, para prestar y proteger el servicio. Las fuentes se sirven desde nuestro propio sitio, así que las páginas no contactan con Google Fonts. Consulta abajo la información de Google sobre su tratamiento y plazos de conservación."
+          ]
+        },
+        {
+          "id": "basis",
+          "title": "Finalidades, conservación y tratamiento internacional",
+          "paragraphs": [
+            "Bases jurídicas según el art. 6.1 del RGPD: Google Analytics solo funciona con tu consentimiento (letra a), que puedes retirar en cualquier momento desde la configuración de cookies. Los datos de las solicitudes de alojamiento se tratan por nuestro interés legítimo en servir y proteger el sitio (letra f). Los mensajes de contacto se tratan para responder a tu consulta (letra f). Conservamos los correos de contacto solo el tiempo que requiera la consulta; los datos de Analytics se conservan durante el plazo configurado en nuestra cuenta de Google Analytics; Google fija la conservación de los registros de alojamiento según su información como proveedor. Tenemos sede en Japón, país para el que la Comisión Europea ha adoptado una decisión de adecuación; los proveedores externos pueden tratar datos en otros países según lo descrito en sus políticas."
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "Tus derechos",
+          "paragraphs": [
+            "Cuando se aplica el RGPD, puedes solicitar el acceso a tus datos personales o su rectificación y, cuando se cumplan las condiciones correspondientes, su supresión, la limitación del tratamiento o su portabilidad. Puedes oponerte al tratamiento basado en intereses legítimos, retirar el consentimiento sin afectar a la licitud del tratamiento anterior y presentar una reclamación ante una autoridad de protección de datos. En la UE suele ser la autoridad del país donde vives o trabajas, o donde se produjo la supuesta infracción (art. 77 RGPD). Ponte en contacto con nosotros para ejercer estos derechos."
+          ]
+        }
+      ],
+      "contactLink": "Contactar con MenaVela",
+      "providerLinks": "Información de privacidad de los proveedores",
+      "operatorTitle": "Acerca de MenaVela / Aviso legal",
+      "operatorText": "MenaVela está gestionado por tsam Inc., Tokio, Japón. El fundador Yuki Ikemori es la persona responsable.",
+      "companyWebsite": "Sitio web de la empresa",
+      "addressLabel": "Dirección postal",
+      "correctionsTitle": "Correcciones y contacto",
+      "correctionsText": "Si encuentras un error o un dato desactualizado, comunícanoslo a través de nuestro formulario de contacto. Cuando se comprueba y realiza una corrección de los datos, actualizamos la fecha de comprobación de los hechos del artículo. No podemos responder a consultas individuales de planificación de viajes.",
+      "policyPrivacy": "Nuestra política de privacidad explica las preferencias de cookies, los mensajes de contacto, los servicios externos y tus derechos de privacidad.",
+      "consentText": "Usamos cookies de Google Analytics para contar las visitas solo si aceptas. Hasta entonces, no se envía nada a Google.",
+      "emailLabel": "Correo electrónico"
+    },
+    "sv": {
+      "nav": "Integritet",
+      "title": "Integritetspolicy",
+      "description": "Så hanterar MenaVela surfdata, val av cookies, kontaktmeddelanden och affiliatetjänster, och så utövar du dina rättigheter när det gäller personuppgifter.",
+      "intro": "Den här policyn förklarar vilka uppgifter som används när du besöker MenaVela, väljer cookies, följer bokningslänkar eller kontaktar oss.",
+      "updated": "Senast uppdaterad",
+      "sections": [
+        {
+          "id": "controller",
+          "title": "Vem som är ansvarig",
+          "paragraphs": [
+            "Personuppgiftsansvarig är tsam Inc., Tokyo, Japan. Grundaren Yuki Ikemori är ansvarig person. Använd vår kontaktsida för frågor eller begäranden om personuppgifter."
+          ]
+        },
+        {
+          "id": "browsing",
+          "title": "Besöka webbplatsen",
+          "paragraphs": [
+            "MenaVela har inga användarkonton eller någon prenumeration på nyhetsbrev. Du kan läsa guiderna utan att ge oss ett namn eller en e-postadress. Vi tar inte emot bokningar eller betalningar på den här webbplatsen."
+          ]
+        },
+        {
+          "id": "analytics",
+          "title": "Google Analytics och ditt val av cookies",
+          "paragraphs": [
+            "Taggen för Google Analytics laddas först när du har godkänt. Innan dess, och efter att du har avvisat, skickar sidan inga förfrågningar till Analytics. När du godkänner tillåter du Analytics-cookies för att mäta besök och vilka sidor som läses. Lagring för annonsering och anpassning förblir nekad.",
+            "Ditt val av Godkänn eller Avvisa sparas i webbläsarens lokala lagring som av-consent. Om du avvisar förblir analyslagring nekad och webbplatsen försöker ta bort sina egna förstapartscookies för Analytics. Ditt val finns kvar tills du ändrar det eller rensar webbläsarens lagring. Använd Cookie-inställningar i sidfoten för att ändra det när som helst.",
+            "Förfrågningarna till webbhotellet som beskrivs nedan behövs för att leverera sidorna och påverkas inte av ditt val."
+          ]
+        },
+        {
+          "id": "contact",
+          "title": "Meddelanden via kontaktformuläret",
+          "paragraphs": [
+            "Formuläret skickar ditt ämne, namn, din e-postadress och ditt meddelande, eventuellt företag och sidans URL som du anger samt formulärets språk och sidadress via FormSubmit till operatören med e-post. Den berörda sidan kan fyllas i från den MenaVela-sida du besökte tidigare. Vi använder meddelandet för att hantera din förfrågan; FormSubmit sköter leveransen enligt sin egen integritetspolicy."
+          ]
+        },
+        {
+          "id": "partners",
+          "title": "Stay22, Viator, GetYourGuide, Klook och 12Go",
+          "paragraphs": [
+            "Knapparna för boende och flyg öppnar Stay22-länkar; knapparna för upplevelser öppnar Viator, GetYourGuide eller Klook. Våra sidor laddar inga skript från Stay22, Viator, GetYourGuide eller Klook; leverantörerna tar emot uppgifter när du öppnar någon av deras länkar. Affiliatelänkar innehåller identifierare för artikel, språk och länkens placering. Leverantörerna tillämpar sina egna villkor för integritet och bokning. Vi kan få provision när du bokar via en märkt länk. Knapparna för buss-, tåg- och färjesträckor öppnar 12Go, som också tar emot uppgifter när du öppnar någon av dess länkar och tillämpar sina egna villkor."
+          ]
+        },
+        {
+          "id": "hosting",
+          "title": "Webbhotell och typsnitt",
+          "paragraphs": [
+            "Google Firebase Hosting levererar webbplatsen och behandlar uppgifter i inkommande förfrågningar, inklusive IP-adresser, för att leverera och skydda tjänsten. Typsnitten levereras från vår egen webbplats, så sidorna kontaktar inte Google Fonts. Se Googles information nedan om behandling och lagringstider."
+          ]
+        },
+        {
+          "id": "basis",
+          "title": "Ändamål, lagring och internationell behandling",
+          "paragraphs": [
+            "Rättsliga grunder enligt artikel 6.1 i dataskyddsförordningen (GDPR): Google Analytics körs bara med ditt samtycke (led a), som du när som helst kan återkalla via cookie-inställningarna. Uppgifter i förfrågningar till webbhotellet behandlas på grund av vårt berättigade intresse av att leverera och skydda webbplatsen (led f). Kontaktmeddelanden behandlas för att besvara din fråga (led f). Vi sparar kontaktmejl bara så länge ärendet kräver det; Analytics-data sparas under den lagringstid som är inställd i vårt Google Analytics-konto; Google bestämmer lagringstiden för webbhotellets loggar enligt sin leverantörsinformation. Vi har vårt säte i Japan, som Europeiska kommissionen har fattat ett beslut om adekvat skyddsnivå för; externa leverantörer kan behandla uppgifter i andra länder enligt villkoren i sina policyer."
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "Dina rättigheter",
+          "paragraphs": [
+            "Där GDPR gäller kan du begära tillgång till eller rättelse av dina personuppgifter och, när de relevanta villkoren är uppfyllda, radering, begränsning av behandlingen eller dataportabilitet. Du kan invända mot behandling som grundas på berättigade intressen, återkalla samtycke utan att det påverkar tidigare laglig behandling och klaga hos en dataskyddsmyndighet. Inom EU är det oftast myndigheten i det land där du bor eller arbetar eller där den påstådda överträdelsen skedde (artikel 77 i GDPR). Kontakta oss för att utöva dessa rättigheter."
+          ]
+        }
+      ],
+      "contactLink": "Kontakta MenaVela",
+      "providerLinks": "Leverantörernas integritetsinformation",
+      "operatorTitle": "Om MenaVela / Juridisk information",
+      "operatorText": "MenaVela drivs av tsam Inc., Tokyo, Japan. Grundaren Yuki Ikemori är ansvarig person.",
+      "companyWebsite": "Företagets webbplats",
+      "addressLabel": "Postadress",
+      "correctionsTitle": "Rättelser och kontakt",
+      "correctionsText": "Om du hittar ett fel eller en inaktuell uppgift, meddela oss via vårt kontaktformulär. När en rättelse av fakta har kontrollerats och genomförts uppdaterar vi artikelns datum för faktakontroll. Vi kan inte svara på enskilda frågor om reseplanering.",
+      "policyPrivacy": "Vår integritetspolicy förklarar val av cookies, kontaktmeddelanden, externa tjänster och dina rättigheter när det gäller personuppgifter.",
+      "consentText": "Vi använder Google Analytics-cookies för att räkna besök bara om du godkänner. Innan dess skickas inget till Google.",
+      "emailLabel": "E-post"
+    },
+    "nl": {
+      "nav": "Privacy",
+      "title": "Privacybeleid",
+      "description": "Hoe MenaVela omgaat met browsegegevens, cookiekeuzes, contactberichten en affiliatiediensten, en hoe je je privacyrechten kunt uitoefenen.",
+      "intro": "Dit beleid legt uit welke gegevens worden gebruikt wanneer je MenaVela bezoekt, cookies kiest, boekingslinks volgt of contact met ons opneemt.",
+      "updated": "Laatst bijgewerkt",
+      "sections": [
+        {
+          "id": "controller",
+          "title": "Wie verantwoordelijk is",
+          "paragraphs": [
+            "De verwerkingsverantwoordelijke is tsam Inc., Tokio, Japan. Oprichter Yuki Ikemori is de verantwoordelijke persoon. Gebruik onze contactpagina voor vragen of verzoeken over privacy."
+          ]
+        },
+        {
+          "id": "browsing",
+          "title": "De website bezoeken",
+          "paragraphs": [
+            "MenaVela heeft geen gebruikersaccounts of nieuwsbriefabonnement. Je kunt de gidsen lezen zonder ons een naam of e-mailadres te geven. We nemen op deze website geen boekingen of betalingen aan."
+          ]
+        },
+        {
+          "id": "analytics",
+          "title": "Google Analytics en je cookiekeuze",
+          "paragraphs": [
+            "De Google Analytics-tag wordt pas geladen nadat je hebt geaccepteerd. Daarvoor, en nadat je hebt geweigerd, stuurt de pagina geen Analytics-verzoeken. Door te accepteren sta je Analytics-cookies toe om bezoeken en gelezen pagina’s te meten. Opslag voor advertenties en personalisatie blijven geweigerd.",
+            "Je keuze voor Accepteren of Weigeren wordt in de lokale opslag van je browser bewaard als av-consent. Bij weigeren blijft opslag voor analyse geweigerd en probeert de site zijn eigen first-party Analytics-cookies te verwijderen. Je keuze blijft bewaard totdat je die wijzigt of de opslag van je browser wist. Via Cookie-instellingen in de voettekst kun je de keuze op elk moment wijzigen.",
+            "De hostingverzoeken die hieronder staan beschreven zijn nodig om de pagina’s te leveren en hangen niet af van deze keuze."
+          ]
+        },
+        {
+          "id": "contact",
+          "title": "Berichten via het contactformulier",
+          "paragraphs": [
+            "Het formulier stuurt via FormSubmit per e-mail je onderwerp, naam, e-mailadres en bericht naar de beheerder, samen met een eventueel opgegeven bedrijf en pagina-URL en de taal en het pagina-adres van het formulier. De bijbehorende pagina kan worden ingevuld op basis van de MenaVela-pagina die je daarvoor bezocht. We gebruiken het bericht om je vraag af te handelen; FormSubmit verwerkt de bezorging volgens zijn eigen privacybeleid."
+          ]
+        },
+        {
+          "id": "partners",
+          "title": "Stay22, Viator, GetYourGuide, Klook en 12Go",
+          "paragraphs": [
+            "Knoppen voor accommodatie en vluchten openen Stay22-links; knoppen voor ervaringen openen Viator, GetYourGuide of Klook. Onze pagina’s laden geen scripts van Stay22, Viator, GetYourGuide of Klook; deze aanbieders ontvangen gegevens wanneer je een van hun links opent. Affiliatelinks bevatten kenmerken voor het artikel, de taal en de positie van de link. Deze aanbieders hanteren hun eigen privacy- en boekingsvoorwaarden. We kunnen een commissie ontvangen als je via een gemarkeerde link boekt. Knoppen voor bus-, trein- en veerbootroutes openen 12Go, dat ook gegevens ontvangt wanneer je een van zijn links opent en zijn eigen voorwaarden hanteert."
+          ]
+        },
+        {
+          "id": "hosting",
+          "title": "Hosting en lettertypen",
+          "paragraphs": [
+            "Google Firebase Hosting levert de site en verwerkt gegevens van binnenkomende verzoeken, waaronder IP-adressen, om de dienst te leveren en te beschermen. Lettertypen komen van onze eigen site, dus de pagina’s maken geen contact met Google Fonts. Zie de informatie van Google hieronder voor de verwerking en bewaartermijnen."
+          ]
+        },
+        {
+          "id": "basis",
+          "title": "Doeleinden, opslag en internationale verwerking",
+          "paragraphs": [
+            "Rechtsgronden volgens artikel 6, lid 1, AVG: Google Analytics werkt alleen met je toestemming (onder a), die je op elk moment kunt intrekken via de cookie-instellingen. Gegevens van hostingverzoeken verwerken we op grond van ons gerechtvaardigd belang om de site te leveren en te beveiligen (onder f). Contactberichten verwerken we om je vraag te beantwoorden (onder f). We bewaren contactmails alleen zo lang als de vraag dat vereist; Analytics-gegevens worden bewaard gedurende de termijn die in ons Google Analytics-account is ingesteld; Google bepaalt de bewaartermijn van hostinglogs zoals beschreven in zijn informatie. We zijn gevestigd in Japan, waarvoor de Europese Commissie een adequaatheidsbesluit heeft genomen; externe aanbieders kunnen gegevens in andere landen verwerken volgens de regelingen in hun beleid."
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "Je rechten",
+          "paragraphs": [
+            "Waar de AVG van toepassing is, kun je vragen om inzage in of rectificatie van je persoonsgegevens en, als aan de betreffende voorwaarden is voldaan, om wissing, beperking van de verwerking of overdraagbaarheid. Je kunt bezwaar maken tegen verwerking op basis van gerechtvaardigde belangen, je toestemming intrekken zonder dat dit afbreuk doet aan eerdere rechtmatige verwerking en een klacht indienen bij een gegevensbeschermingsautoriteit. In de EU is dat meestal de autoriteit van het land waar je woont of werkt, of waar de vermeende inbreuk plaatsvond (art. 77 AVG). Neem contact met ons op om deze rechten uit te oefenen."
+          ]
+        }
+      ],
+      "contactLink": "Contact opnemen met MenaVela",
+      "providerLinks": "Privacyinformatie van aanbieders",
+      "operatorTitle": "Over MenaVela / Juridische informatie",
+      "operatorText": "MenaVela wordt beheerd door tsam Inc., Tokio, Japan. Oprichter Yuki Ikemori is de verantwoordelijke persoon.",
+      "companyWebsite": "Bedrijfswebsite",
+      "addressLabel": "Postadres",
+      "correctionsTitle": "Correcties en contact",
+      "correctionsText": "Als je een fout of een verouderd detail vindt, laat het ons dan weten via ons contactformulier. Wanneer een feitelijke correctie is gecontroleerd en doorgevoerd, werken we de datum van de feitencontrole van het artikel bij. Individuele vragen over reisplanning kunnen we niet beantwoorden.",
+      "policyPrivacy": "Ons privacybeleid legt cookiekeuzes, contactberichten, externe diensten en je privacyrechten uit.",
+      "consentText": "We gebruiken Google Analytics-cookies om bezoeken te tellen alleen als je dat accepteert. Tot die tijd wordt er niets naar Google gestuurd.",
+      "emailLabel": "E-mail"
+    },
+    "da": {
+      "nav": "Privatliv",
+      "title": "Privatlivspolitik",
+      "description": "Sådan håndterer MenaVela browserdata, cookievalg, kontaktbeskeder og affiliatetjenester, og sådan udøver du dine rettigheder vedrørende personoplysninger.",
+      "intro": "Denne politik forklarer, hvilke data der bruges, når du læser MenaVela, vælger cookies, følger bookinglinks eller kontakter os.",
+      "updated": "Senest opdateret",
+      "sections": [
+        {
+          "id": "controller",
+          "title": "Hvem er ansvarlig",
+          "paragraphs": [
+            "Den dataansvarlige er tsam Inc., Tokyo, Japan. Grundlæggeren Yuki Ikemori er den ansvarlige person. Brug vores kontaktside til spørgsmål eller anmodninger vedrørende databeskyttelse."
+          ]
+        },
+        {
+          "id": "browsing",
+          "title": "Når du bruger hjemmesiden",
+          "paragraphs": [
+            "MenaVela har hverken brugerkonti eller tilmelding til nyhedsbreve. Du kan læse guiderne uden at oplyse navn eller e-mailadresse. Vi modtager ikke bookinger eller betalinger på denne hjemmeside."
+          ]
+        },
+        {
+          "id": "analytics",
+          "title": "Google Analytics og dit cookievalg",
+          "paragraphs": [
+            "Google Analytics-tagget indlæses først, når du har accepteret. Før det, og efter at du har afvist, sender siden ingen forespørgsler til Analytics. Hvis du accepterer, tillades Analytics-cookies til at måle besøg og se, hvilke sider der læses. Lagring til annoncering og personalisering forbliver afvist.",
+            "Dit valg af Accepter eller Afvis gemmes i browserens lokale lager som av-consent. Hvis du afviser, forbliver lagring til analyse afvist, og hjemmesiden forsøger at fjerne sine egne førstepartscookies fra Analytics. Dit valg gælder, indtil du ændrer det eller rydder browserens lager. Du kan til enhver tid ændre det under Cookieindstillinger nederst på siden.",
+            "Hostingforespørgslerne, der er beskrevet nedenfor, er nødvendige for at levere siderne og afhænger ikke af dit valg."
+          ]
+        },
+        {
+          "id": "contact",
+          "title": "Beskeder via kontaktformularen",
+          "paragraphs": [
+            "Formularen sender dit emne, navn, din e-mailadresse og besked, eventuelt firmanavn og side-URL, som du oplyser, samt formularens sprog og sideadresse via FormSubmit til operatøren pr. e-mail. Feltet for den relevante side kan være udfyldt med den foregående MenaVela-side, du besøgte. Vi bruger beskeden til at behandle din henvendelse; FormSubmit håndterer leveringen efter sin egen privatlivspolitik."
+          ]
+        },
+        {
+          "id": "partners",
+          "title": "Stay22, Viator, GetYourGuide, Klook og 12Go",
+          "paragraphs": [
+            "Knapperne til overnatning og fly åbner Stay22-links; knapperne til oplevelser åbner Viator, GetYourGuide eller Klook. Vores sider indlæser ingen scripts fra Stay22, Viator, GetYourGuide eller Klook; udbyderne modtager data, når du åbner et af deres links. Affiliatelinks indeholder id’er for artikel, sprog og linkets placering. Udbyderne anvender deres egne privatlivs- og bookingvilkår. Vi kan modtage provision, når du booker via et markeret link. Knapperne til bus-, tog- og færgeruter åbner 12Go, som også modtager data, når du åbner et af dets links, og anvender sine egne vilkår."
+          ]
+        },
+        {
+          "id": "hosting",
+          "title": "Hosting og skrifttyper",
+          "paragraphs": [
+            "Google Firebase Hosting leverer webstedet og behandler data i indgående forespørgsler, herunder IP-adresser, for at levere og beskytte tjenesten. Skrifttyperne leveres fra vores eget websted, så siderne kontakter ikke Google Fonts. Se Googles oplysninger nedenfor om behandling og opbevaringsperioder."
+          ]
+        },
+        {
+          "id": "basis",
+          "title": "Formål, opbevaring og international behandling",
+          "paragraphs": [
+            "Retsgrundlag efter artikel 6, stk. 1, i GDPR: Google Analytics kører kun med dit samtykke (litra a), som du til enhver tid kan trække tilbage via cookieindstillingerne. Data i hostingforespørgsler behandles på grundlag af vores legitime interesse i at levere og sikre webstedet (litra f). Kontaktbeskeder behandles for at besvare din henvendelse (litra f). Vi gemmer kontaktmails, så længe henvendelsen kræver det; Analytics-data gemmes i den periode, der er indstillet i vores Google Analytics-konto; Google fastsætter opbevaringen af hostinglogs som beskrevet i sine oplysninger. Vi har hjemsted i Japan, som Europa-Kommissionen har vedtaget en tilstrækkelighedsafgørelse for; eksterne udbydere kan behandle data i andre lande efter de ordninger, der er beskrevet i deres politikker."
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "Dine rettigheder",
+          "paragraphs": [
+            "Hvor GDPR finder anvendelse, kan du anmode om indsigt i eller berigtigelse af dine personoplysninger og, når de relevante betingelser er opfyldt, om sletning, begrænsning eller dataportabilitet. Du kan gøre indsigelse mod behandling baseret på legitime interesser, trække dit samtykke tilbage uden at påvirke tidligere lovlig behandling og klage til en databeskyttelsesmyndighed. I EU er det som regel myndigheden i det land, hvor du bor eller arbejder, eller hvor den påståede overtrædelse fandt sted (artikel 77 i GDPR). Kontakt os for at udøve disse rettigheder."
+          ]
+        }
+      ],
+      "contactLink": "Kontakt MenaVela",
+      "providerLinks": "Udbydernes oplysninger om privatliv",
+      "operatorTitle": "Om MenaVela / Oplysninger om udgiveren",
+      "operatorText": "MenaVela drives af tsam Inc., Tokyo, Japan. Grundlæggeren Yuki Ikemori er den ansvarlige person.",
+      "companyWebsite": "Virksomhedens hjemmeside",
+      "addressLabel": "Postadresse",
+      "correctionsTitle": "Rettelser og kontakt",
+      "correctionsText": "Hvis du finder en fejl eller en forældet oplysning, så giv os besked via vores kontaktformular. Når en faktuel rettelse er kontrolleret og foretaget, opdaterer vi artiklens dato for faktatjek. Vi kan ikke besvare individuelle spørgsmål om rejseplanlægning.",
+      "policyPrivacy": "Vores privatlivspolitik forklarer cookievalg, kontaktbeskeder, eksterne tjenester og dine rettigheder vedrørende personoplysninger.",
+      "consentText": "Vi bruger Google Analytics-cookies til at tælle besøg, kun hvis du accepterer. Indtil da sendes intet til Google.",
+      "emailLabel": "E-mail"
+    },
+    "no": {
+      "nav": "Personvern",
+      "title": "Personvernerklæring",
+      "description": "Slik håndterer MenaVela nettleserdata, valg av informasjonskapsler, kontaktmeldinger og affiliatetjenester, og slik bruker du personvernrettighetene dine.",
+      "intro": "Denne erklæringen forklarer hvilke data som brukes når du leser MenaVela, velger informasjonskapsler, følger bestillingslenker eller kontakter oss.",
+      "updated": "Sist oppdatert",
+      "sections": [
+        {
+          "id": "controller",
+          "title": "Hvem er ansvarlig",
+          "paragraphs": [
+            "Den behandlingsansvarlige er tsam Inc., Tokyo, Japan. Grunnlegger Yuki Ikemori er ansvarlig person. Bruk kontaktsiden vår for spørsmål eller forespørsler om personvern."
+          ]
+        },
+        {
+          "id": "browsing",
+          "title": "Bruk av nettstedet",
+          "paragraphs": [
+            "MenaVela har verken brukerkontoer eller abonnement på nyhetsbrev. Du kan lese guidene uten å oppgi navn eller e-postadresse. Vi tar ikke imot bestillinger eller betalinger på dette nettstedet."
+          ]
+        },
+        {
+          "id": "analytics",
+          "title": "Google Analytics og ditt valg av informasjonskapsler",
+          "paragraphs": [
+            "Google Analytics-taggen lastes først inn etter at du har godtatt. Før det, og etter at du har avslått, sender siden ingen forespørsler til Analytics. Hvis du godtar, tillates Analytics-informasjonskapsler for å måle besøk og se hvilke sider som leses. Lagring for annonsering og personlig tilpasning forblir avslått.",
+            "Valget Godta eller Avslå lagres i nettleserens lokale lagring som av-consent. Hvis du avslår, forblir lagring for analyse avslått, og nettstedet forsøker å fjerne sine egne førstepartsinformasjonskapsler fra Analytics. Valget gjelder til du endrer det eller tømmer nettleserens lagring. Du kan når som helst endre det under Innstillinger for informasjonskapsler nederst på siden.",
+            "Forespørslene til vertstjenesten som er beskrevet nedenfor, trengs for å levere sidene og avhenger ikke av valget ditt."
+          ]
+        },
+        {
+          "id": "contact",
+          "title": "Meldinger gjennom kontaktskjemaet",
+          "paragraphs": [
+            "Skjemaet sender emne, navn, e-postadresse og melding, eventuelt firmanavn og sideadresse du oppgir, samt skjemaets språk og sideadresse gjennom FormSubmit til operatøren på e-post. Feltet for den aktuelle siden kan være utfylt med den forrige MenaVela-siden du besøkte. Vi bruker meldingen til å behandle henvendelsen din; FormSubmit håndterer leveringen etter sin egen personvernerklæring."
+          ]
+        },
+        {
+          "id": "partners",
+          "title": "Stay22, Viator, GetYourGuide, Klook og 12Go",
+          "paragraphs": [
+            "Knappene for overnatting og fly åpner Stay22-lenker; knappene for opplevelser åpner Viator, GetYourGuide eller Klook. Sidene våre laster ikke inn skript fra Stay22, Viator, GetYourGuide eller Klook; leverandørene mottar data når du åpner en av lenkene deres. Affiliatelenker inneholder identifikatorer for artikkel, språk og lenkens plassering. Leverandørene bruker sine egne personvern- og bestillingsvilkår. Vi kan få provisjon når du bestiller via en merket lenke. Knappene for buss-, tog- og fergeruter åpner 12Go, som også mottar data når du åpner en av lenkene, og bruker sine egne vilkår."
+          ]
+        },
+        {
+          "id": "hosting",
+          "title": "Vertstjeneste og skrifttyper",
+          "paragraphs": [
+            "Google Firebase Hosting leverer nettstedet og behandler data i innkommende forespørsler, inkludert IP-adresser, for å levere og beskytte tjenesten. Skrifttypene leveres fra vårt eget nettsted, så sidene kontakter ikke Google Fonts. Se Googles informasjon nedenfor om behandling og lagringstid."
+          ]
+        },
+        {
+          "id": "basis",
+          "title": "Formål, lagring og internasjonal behandling",
+          "paragraphs": [
+            "Behandlingsgrunnlag etter personvernforordningen (GDPR) artikkel 6 nr. 1: Google Analytics kjører bare med ditt samtykke (bokstav a), som du når som helst kan trekke tilbake via innstillingene for informasjonskapsler. Data i forespørsler til vertstjenesten behandles på grunnlag av vår berettigede interesse i å levere og sikre nettstedet (bokstav f). Kontaktmeldinger behandles for å svare på henvendelsen din (bokstav f). Vi lagrer kontakt-e-poster bare så lenge henvendelsen krever det; Analytics-data lagres i perioden som er satt i vår Google Analytics-konto; Google fastsetter lagringstiden for vertstjenestens logger som beskrevet i sin informasjon. Vi holder til i Japan, som EU-kommisjonen har vedtatt en beslutning om tilstrekkelig beskyttelsesnivå for; eksterne leverandører kan behandle data i andre land etter ordningene som er beskrevet i deres retningslinjer."
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "Dine rettigheter",
+          "paragraphs": [
+            "Der GDPR gjelder, kan du be om innsyn i eller retting av personopplysningene dine og, når de aktuelle vilkårene er oppfylt, sletting, begrensning eller dataportabilitet. Du kan protestere mot behandling basert på berettigede interesser, trekke tilbake samtykke uten at det påvirker tidligere lovlig behandling, og klage til en personvernmyndighet. I EØS er det vanligvis myndigheten i landet der du bor eller arbeider, eller der det påståtte bruddet skjedde (artikkel 77 i GDPR). Kontakt oss for å bruke disse rettighetene."
+          ]
+        }
+      ],
+      "contactLink": "Kontakt MenaVela",
+      "providerLinks": "Leverandørenes personverninformasjon",
+      "operatorTitle": "Om MenaVela / Utgiverinformasjon",
+      "operatorText": "MenaVela drives av tsam Inc., Tokyo, Japan. Grunnlegger Yuki Ikemori er ansvarlig person.",
+      "companyWebsite": "Selskapets nettsted",
+      "addressLabel": "Postadresse",
+      "correctionsTitle": "Rettelser og kontakt",
+      "correctionsText": "Hvis du finner en feil eller en utdatert opplysning, gi oss beskjed via kontaktskjemaet vårt. Når en faktarettelse er kontrollert og utført, oppdaterer vi artikkelens dato for faktasjekk. Vi kan ikke svare på individuelle spørsmål om reiseplanlegging.",
+      "policyPrivacy": "Personvernerklæringen vår forklarer valg av informasjonskapsler, kontaktmeldinger, eksterne tjenester og personvernrettighetene dine.",
+      "consentText": "Vi bruker informasjonskapsler fra Google Analytics til å telle besøk bare hvis du godtar. Inntil da sendes ingenting til Google.",
+      "emailLabel": "E-post"
+    },
+    "fi": {
+      "nav": "Tietosuoja",
+      "title": "Tietosuojakäytäntö",
+      "description": "Miten MenaVela käsittelee selaustietoja, evästevalintoja, yhteydenottoja ja kumppanipalveluja sekä miten voit käyttää tietosuojaoikeuksiasi.",
+      "intro": "Tässä käytännössä selitetään, mitä tietoja käytetään, kun selaat MenaVelaa, valitset evästeet, seuraat varauslinkkejä tai otat meihin yhteyttä.",
+      "updated": "Päivitetty viimeksi",
+      "sections": [
+        {
+          "id": "controller",
+          "title": "Kuka vastaa tietojen käsittelystä",
+          "paragraphs": [
+            "Rekisterinpitäjä on tsam Inc., Tokio, Japani. Vastuuhenkilö on perustaja Yuki Ikemori. Käytä yhteydenottosivuamme tietosuojaa koskeviin kysymyksiin tai pyyntöihin."
+          ]
+        },
+        {
+          "id": "browsing",
+          "title": "Sivuston selaaminen",
+          "paragraphs": [
+            "MenaVelassa ei ole käyttäjätilejä eikä uutiskirjeen tilausta. Voit lukea oppaita antamatta meille nimeä tai sähköpostiosoitetta. Emme vastaanota varauksia tai maksuja tällä sivustolla."
+          ]
+        },
+        {
+          "id": "analytics",
+          "title": "Google Analytics ja evästevalintasi",
+          "paragraphs": [
+            "Google Analytics -tagi latautuu vasta, kun olet hyväksynyt evästeet. Sitä ennen ja hylkäämisen jälkeen sivu ei lähetä Analytics-pyyntöjä. Hyväksyminen sallii Analytics-evästeet käyntien ja luettujen sivujen mittaamiseen. Mainontaan liittyvä tallennus ja personointi pysyvät estettyinä.",
+            "Valinta Hyväksy tai Hylkää tallennetaan selaimesi paikalliseen tallennustilaan nimellä av-consent. Jos hylkäät, analytiikan tallennus pysyy estettynä ja sivusto yrittää poistaa omat ensimmäisen osapuolen Analytics-evästeensä. Valinta pysyy voimassa, kunnes muutat sitä tai tyhjennät selaimesi tallennustilan. Voit muuttaa sitä milloin tahansa sivun alareunan kohdassa Evästeasetukset.",
+            "Alla kuvatut ylläpitopalvelun pyynnöt tarvitaan sivujen toimittamiseen, eivätkä ne riipu valinnastasi."
+          ]
+        },
+        {
+          "id": "contact",
+          "title": "Viestit yhteydenottolomakkeella",
+          "paragraphs": [
+            "Lomake lähettää aiheen, nimesi, sähköpostiosoitteesi ja viestisi, mahdollisesti antamasi yrityksen ja sivun URL-osoitteen sekä lomakkeen kielen ja sivun osoitteen FormSubmitin kautta ylläpitäjälle sähköpostitse. Aiheeseen liittyvän sivun kenttä voidaan täyttää edellisen vierailemasi MenaVela-sivun perusteella. Käytämme viestiä yhteydenottosi käsittelyyn; FormSubmit hoitaa toimittamisen oman tietosuojakäytäntönsä mukaisesti."
+          ]
+        },
+        {
+          "id": "partners",
+          "title": "Stay22, Viator, GetYourGuide, Klook ja 12Go",
+          "paragraphs": [
+            "Majoitus- ja lentopainikkeet avaavat Stay22-linkkejä ja elämyspainikkeet Viatorin, GetYourGuiden tai Klookin. Sivumme eivät lataa Stay22:n, Viatorin, GetYourGuiden tai Klookin skriptejä; nämä palveluntarjoajat saavat tietoja, kun avaat jonkin niiden linkeistä. Kumppanilinkit sisältävät tunnisteet artikkelille, kielelle ja linkin sijainnille. Palveluntarjoajat noudattavat omia tietosuoja- ja varausehtojaan. Voimme saada palkkion, kun varaat merkityn linkin kautta. Bussi-, juna- ja lauttareittien painikkeet avaavat 12Gon, joka myös saa tietoja, kun avaat sen linkin, ja noudattaa omia ehtojaan."
+          ]
+        },
+        {
+          "id": "hosting",
+          "title": "Sivuston ylläpitopalvelu ja fontit",
+          "paragraphs": [
+            "Google Firebase Hosting toimittaa sivuston ja käsittelee saapuvien pyyntöjen tietoja, myös IP-osoitteita, palvelun toimittamiseksi ja suojaamiseksi. Fontit toimitetaan omalta sivustoltamme, joten sivut eivät ota yhteyttä Google Fontsiin. Katso Googlen käsittelyä ja säilytysaikoja koskevat tiedot alta."
+          ]
+        },
+        {
+          "id": "basis",
+          "title": "Tarkoitukset, säilytys ja kansainvälinen käsittely",
+          "paragraphs": [
+            "Oikeusperusteet tietosuoja-asetuksen (GDPR) 6 artiklan 1 kohdan mukaan: Google Analytics toimii vain suostumuksellasi (a alakohta), jonka voit perua milloin tahansa evästeasetuksista. Ylläpitopalvelun pyyntötietoja käsitellään oikeutetun etumme perusteella sivuston toimittamiseksi ja suojaamiseksi (f alakohta). Yhteydenottoviestejä käsitellään kysymykseesi vastaamiseksi (f alakohta). Säilytämme yhteydenottoviestit vain niin kauan kuin asian hoitaminen edellyttää; Analytics-tietoja säilytetään Google Analytics -tilillämme asetetun ajan; Google määrittää ylläpitopalvelun lokien säilytyksen tietojensa mukaisesti. Toimimme Japanissa, josta Euroopan komissio on tehnyt tietosuojan riittävyyttä koskevan päätöksen; ulkopuoliset palveluntarjoajat voivat käsitellä tietoja muissa maissa käytäntöjensä mukaisin järjestelyin."
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "Oikeutesi",
+          "paragraphs": [
+            "Kun GDPR soveltuu, voit pyytää pääsyä henkilötietoihisi tai niiden oikaisemista ja asiaankuuluvien edellytysten täyttyessä niiden poistamista, käsittelyn rajoittamista tai tietojen siirtämistä järjestelmästä toiseen. Voit vastustaa oikeutettuihin etuihin perustuvaa käsittelyä, peruuttaa suostumuksesi vaikuttamatta aiemman käsittelyn lainmukaisuuteen ja tehdä valituksen tietosuojaviranomaiselle. EU:ssa se on yleensä sen maan viranomainen, jossa asut tai työskentelet tai jossa väitetty rikkomus tapahtui (tietosuoja-asetuksen 77 artikla). Ota meihin yhteyttä käyttääksesi näitä oikeuksia."
+          ]
+        }
+      ],
+      "contactLink": "Ota yhteyttä MenaVelaan",
+      "providerLinks": "Palveluntarjoajien tietosuojatiedot",
+      "operatorTitle": "Tietoa MenaVelasta / Julkaisijan tiedot",
+      "operatorText": "MenaVelaa ylläpitää tsam Inc., Tokio, Japani. Vastuuhenkilö on perustaja Yuki Ikemori.",
+      "companyWebsite": "Yrityksen verkkosivusto",
+      "addressLabel": "Postiosoite",
+      "correctionsTitle": "Korjaukset ja yhteydenotot",
+      "correctionsText": "Jos huomaat virheen tai vanhentuneen tiedon, kerro siitä meille yhteydenottolomakkeemme kautta. Kun asiavirheen korjaus on tarkistettu ja tehty, päivitämme artikkelin tietojen tarkistuspäivän. Emme voi vastata yksittäisiin matkasuunnittelukysymyksiin.",
+      "policyPrivacy": "Tietosuojakäytäntömme selittää evästevalinnat, yhteydenottoviestit, ulkoiset palvelut ja tietosuojaoikeutesi.",
+      "consentText": "Käytämme Google Analytics -evästeitä käyntien laskemiseen vain, jos hyväksyt. Sitä ennen Googlelle ei lähetetä mitään.",
+      "emailLabel": "Sähköposti"
+    },
+    "pl": {
+      "nav": "Prywatność",
+      "title": "Polityka prywatności",
+      "description": "Jak MenaVela traktuje dane przeglądania, wybór plików cookie, wiadomości i usługi partnerskie oraz jak korzystać z praw do prywatności.",
+      "intro": "Ta polityka wyjaśnia, jakie dane są używane, gdy przeglądasz MenaVela, wybierasz pliki cookie, korzystasz z linków do rezerwacji lub kontaktujesz się z nami.",
+      "updated": "Ostatnia aktualizacja",
+      "sections": [
+        {
+          "id": "controller",
+          "title": "Kto odpowiada za dane",
+          "paragraphs": [
+            "Administratorem danych jest tsam Inc., Tokio, Japonia. Osobą odpowiedzialną jest założyciel Yuki Ikemori. Pytania i żądania dotyczące prywatności kieruj przez naszą stronę kontaktową."
+          ]
+        },
+        {
+          "id": "browsing",
+          "title": "Przeglądanie strony",
+          "paragraphs": [
+            "MenaVela nie ma kont użytkowników ani subskrypcji newslettera. Możesz czytać przewodniki bez podawania nam imienia i nazwiska ani adresu e-mail. Na tej stronie nie przyjmujemy rezerwacji ani płatności."
+          ]
+        },
+        {
+          "id": "analytics",
+          "title": "Google Analytics i Twój wybór plików cookie",
+          "paragraphs": [
+            "Tag Google Analytics ładuje się dopiero po wyrażeniu przez Ciebie zgody. Wcześniej, a także po odmowie, strona nie wysyła żadnych żądań do Analytics. Zgoda pozwala używać plików cookie Analytics do mierzenia wizyt i sprawdzania, które strony są czytane. Przechowywanie danych reklamowych i personalizacja pozostają zablokowane.",
+            "Wybór Akceptuj lub Odrzuć zapisuje się w pamięci lokalnej przeglądarki jako av-consent. Po odrzuceniu przechowywanie danych analitycznych pozostaje zablokowane, a nasza strona próbuje usunąć własne pliki cookie Analytics. Wybór pozostaje w mocy, dopóki go nie zmienisz lub nie wyczyścisz pamięci przeglądarki. Możesz go zmienić w każdej chwili przez Ustawienia plików cookie w stopce.",
+            "Opisane niżej żądania do usługi hostingu są potrzebne do dostarczenia stron i nie zależą od tego wyboru."
+          ]
+        },
+        {
+          "id": "contact",
+          "title": "Wiadomości przez formularz kontaktowy",
+          "paragraphs": [
+            "Formularz wysyła operatorowi e-mailem przez FormSubmit temat, imię i nazwisko, adres e-mail i wiadomość, podaną ewentualnie firmę i adres URL strony oraz język formularza i adres strony formularza. Pole dotyczące powiązanej strony może zostać uzupełnione adresem poprzedniej odwiedzonej przez Ciebie strony MenaVela. Używamy wiadomości do obsługi Twojego zapytania; FormSubmit realizuje jej dostarczenie zgodnie z własną polityką prywatności."
+          ]
+        },
+        {
+          "id": "partners",
+          "title": "Stay22, Viator, GetYourGuide, Klook i 12Go",
+          "paragraphs": [
+            "Przyciski noclegów i lotów otwierają linki Stay22, a przyciski atrakcji otwierają Viator, GetYourGuide lub Klook. Nasze strony nie ładują skryptów Stay22, Viator, GetYourGuide ani Klooku; ci dostawcy otrzymują dane, gdy otworzysz jeden z ich linków. Linki partnerskie zawierają identyfikatory artykułu, języka i pozycji linku. Dostawcy stosują własne zasady prywatności i warunki rezerwacji. Możemy otrzymać prowizję, gdy dokonasz rezerwacji przez oznaczony link. Przyciski tras autobusowych, kolejowych i promowych otwierają 12Go, który również otrzymuje dane, gdy otworzysz jego link, i stosuje własne warunki."
+          ]
+        },
+        {
+          "id": "hosting",
+          "title": "Hosting i czcionki",
+          "paragraphs": [
+            "Google Firebase Hosting udostępnia witrynę i przetwarza dane przychodzących żądań, w tym adresy IP, aby dostarczać i chronić usługę. Czcionki są udostępniane z naszej własnej witryny, więc strony nie łączą się z Google Fonts. Informacje Google o przetwarzaniu i okresach przechowywania znajdziesz poniżej."
+          ]
+        },
+        {
+          "id": "basis",
+          "title": "Cele, przechowywanie i przetwarzanie międzynarodowe",
+          "paragraphs": [
+            "Podstawy prawne zgodnie z art. 6 ust. 1 RODO: Google Analytics działa tylko za Twoją zgodą (lit. a), którą możesz w każdej chwili wycofać w ustawieniach plików cookie. Dane żądań do usługi hostingu przetwarzamy na podstawie naszego prawnie uzasadnionego interesu w dostarczaniu i zabezpieczaniu witryny (lit. f). Wiadomości kontaktowe przetwarzamy, aby odpowiedzieć na Twoje zapytanie (lit. f). Wiadomości e-mail z formularza przechowujemy tylko tak długo, jak wymaga tego sprawa; dane Analytics są przechowywane przez okres ustawiony na naszym koncie Google Analytics; okres przechowywania logów hostingu określa Google zgodnie ze swoimi informacjami. Mamy siedzibę w Japonii, wobec której Komisja Europejska wydała decyzję stwierdzającą odpowiedni stopień ochrony; zewnętrzni dostawcy mogą przetwarzać dane w innych krajach na zasadach opisanych w ich politykach."
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "Twoje prawa",
+          "paragraphs": [
+            "Gdy ma zastosowanie GDPR, możesz żądać dostępu do swoich danych osobowych lub ich sprostowania, a po spełnieniu odpowiednich warunków także ich usunięcia, ograniczenia przetwarzania lub przeniesienia. Możesz sprzeciwić się przetwarzaniu na podstawie prawnie uzasadnionych interesów, wycofać zgodę bez wpływu na zgodność z prawem wcześniejszego przetwarzania oraz złożyć skargę do organu ochrony danych. W UE jest to zwykle organ państwa, w którym mieszkasz lub pracujesz albo w którym doszło do domniemanego naruszenia (art. 77 RODO). Skontaktuj się z nami, aby skorzystać z tych praw."
+          ]
+        }
+      ],
+      "contactLink": "Kontakt z MenaVela",
+      "providerLinks": "Informacje dostawców o prywatności",
+      "operatorTitle": "O MenaVela / Dane wydawcy",
+      "operatorText": "Operatorem MenaVela jest tsam Inc., Tokio, Japonia. Osobą odpowiedzialną jest założyciel Yuki Ikemori.",
+      "companyWebsite": "Strona firmy",
+      "addressLabel": "Adres pocztowy",
+      "correctionsTitle": "Poprawki i kontakt",
+      "correctionsText": "Jeśli znajdziesz błąd lub nieaktualną informację, daj nam znać przez nasz formularz kontaktowy. Gdy poprawka dotycząca faktów zostanie sprawdzona i wprowadzona, aktualizujemy datę sprawdzenia faktów w artykule. Nie odpowiadamy na indywidualne pytania dotyczące planowania podróży.",
+      "policyPrivacy": "Nasza polityka prywatności wyjaśnia wybór plików cookie, wiadomości kontaktowe, usługi zewnętrzne i Twoje prawa do prywatności.",
+      "consentText": "Pliki cookie Google Analytics do liczenia wizyt stosujemy tylko wtedy, gdy wyrazisz zgodę. Do tego czasu nic nie jest wysyłane do Google.",
+      "emailLabel": "E-mail"
+    },
+    "pt": {
+      "nav": "Privacidade",
+      "title": "Política de privacidade",
+      "description": "Como a MenaVela trata os dados de navegação, as escolhas de cookies, as mensagens e os serviços de afiliados, e como exercer os seus direitos de privacidade.",
+      "intro": "Esta política explica os dados usados quando navega na MenaVela, escolhe os cookies, segue ligações de reserva ou nos contacta.",
+      "updated": "Última atualização",
+      "sections": [
+        {
+          "id": "controller",
+          "title": "Quem é responsável",
+          "paragraphs": [
+            "O responsável pelo tratamento é a tsam Inc., Tóquio, Japão. O fundador Yuki Ikemori é a pessoa responsável. Para questões ou pedidos relativos à privacidade, use a nossa página de contacto."
+          ]
+        },
+        {
+          "id": "browsing",
+          "title": "Navegar no site",
+          "paragraphs": [
+            "A MenaVela não tem contas de utilizador nem subscrição de newsletter. Pode ler os guias sem nos indicar um nome ou endereço de e-mail. Não recebemos reservas nem pagamentos neste site."
+          ]
+        },
+        {
+          "id": "analytics",
+          "title": "Google Analytics e a sua escolha de cookies",
+          "paragraphs": [
+            "A etiqueta do Google Analytics só é carregada depois de aceitar. Antes disso, e depois de recusar, a página não envia pedidos ao Analytics. Ao aceitar, permite cookies do Analytics para medir as visitas e as páginas lidas. O armazenamento para publicidade e a personalização continuam recusados.",
+            "A sua escolha entre Aceitar e Recusar é guardada no armazenamento local do navegador como av-consent. Ao recusar, o armazenamento para análise continua recusado e o site tenta eliminar os seus próprios cookies do Analytics. A escolha mantém-se até a alterar ou limpar o armazenamento do navegador. Use Definições de cookies no rodapé para a alterar a qualquer momento.",
+            "Os pedidos de alojamento descritos abaixo são necessários para entregar as páginas e não dependem desta escolha."
+          ]
+        },
+        {
+          "id": "contact",
+          "title": "Mensagens através do formulário de contacto",
+          "paragraphs": [
+            "O formulário envia ao operador por e-mail, através do FormSubmit, o assunto, o seu nome, o endereço de e-mail e a mensagem, a empresa e o URL da página que eventualmente indique, bem como a língua e o endereço da página do formulário. A página relacionada pode ser preenchida a partir da página da MenaVela que visitou anteriormente. Usamos a mensagem para tratar do seu pedido; o FormSubmit processa o envio segundo a sua própria política de privacidade."
+          ]
+        },
+        {
+          "id": "partners",
+          "title": "Stay22, Viator, GetYourGuide, Klook e 12Go",
+          "paragraphs": [
+            "Os botões de alojamento e voos abrem ligações da Stay22; os botões de experiências abrem a Viator, a GetYourGuide ou a Klook. As nossas páginas não carregam scripts da Stay22, da Viator, da GetYourGuide nem da Klook; estes fornecedores recebem dados quando abre uma das suas ligações. As ligações de afiliado incluem identificadores do artigo, do idioma e da posição da ligação. Estes fornecedores aplicam as suas próprias condições de privacidade e de reserva. Podemos receber uma comissão quando reserva através de uma ligação assinalada. Os botões de trajetos de autocarro, comboio e ferry abrem a 12Go, que também recebe dados quando abre uma das suas ligações e aplica as suas próprias condições."
+          ]
+        },
+        {
+          "id": "hosting",
+          "title": "Alojamento do site e tipos de letra",
+          "paragraphs": [
+            "O Google Firebase Hosting disponibiliza o site e trata os dados dos pedidos recebidos, incluindo endereços IP, para prestar e proteger o serviço. Os tipos de letra são servidos a partir do nosso próprio site, pelo que as páginas não contactam o Google Fonts. Consulte abaixo as informações da Google sobre o tratamento e os prazos de conservação."
+          ]
+        },
+        {
+          "id": "basis",
+          "title": "Finalidades, armazenamento e tratamento internacional",
+          "paragraphs": [
+            "Fundamentos jurídicos ao abrigo do artigo 6.º, n.º 1, do RGPD: o Google Analytics só funciona com o seu consentimento (alínea a), que pode retirar a qualquer momento nas definições de cookies. Os dados dos pedidos de alojamento são tratados com base no nosso interesse legítimo em disponibilizar e proteger o site (alínea f). As mensagens de contacto são tratadas para responder ao seu pedido (alínea f). Conservamos os e-mails de contacto apenas durante o tempo que o pedido exigir; os dados do Analytics são conservados pelo prazo definido na nossa conta do Google Analytics; a Google define a conservação dos registos de alojamento conforme as suas informações. Estamos sediados no Japão, para o qual a Comissão Europeia adotou uma decisão de adequação; os fornecedores externos podem tratar dados noutros países nos termos descritos nas suas políticas."
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "Os seus direitos",
+          "paragraphs": [
+            "Quando o RGPD é aplicável, pode pedir acesso aos seus dados pessoais ou a sua retificação e, quando estiverem reunidas as condições pertinentes, o apagamento, a limitação do tratamento ou a portabilidade. Pode opor-se ao tratamento baseado em interesses legítimos, retirar o consentimento sem afetar a licitude do tratamento anterior e apresentar uma reclamação a uma autoridade de proteção de dados. Na UE, é normalmente a autoridade do país onde vive ou trabalha, ou onde ocorreu a alegada infração (art.º 77.º do RGPD). Contacte-nos para exercer estes direitos."
+          ]
+        }
+      ],
+      "contactLink": "Contactar a MenaVela",
+      "providerLinks": "Informações de privacidade dos fornecedores",
+      "operatorTitle": "Sobre a MenaVela / Informação legal",
+      "operatorText": "A MenaVela é gerida pela tsam Inc., Tóquio, Japão. O fundador Yuki Ikemori é a pessoa responsável.",
+      "companyWebsite": "Site da empresa",
+      "addressLabel": "Morada postal",
+      "correctionsTitle": "Correções e contacto",
+      "correctionsText": "Se encontrar um erro ou um dado desatualizado, informe-nos através do nosso formulário de contacto. Quando uma correção factual é verificada e efetuada, atualizamos a data de verificação dos factos do artigo. Não podemos responder a pedidos individuais de planeamento de viagem.",
+      "policyPrivacy": "A nossa política de privacidade explica as escolhas de cookies, as mensagens de contacto, os serviços externos e os seus direitos de privacidade.",
+      "consentText": "Só usamos cookies do Google Analytics para contar visitas se aceitar. Até lá, nada é enviado à Google.",
+      "emailLabel": "E-mail"
+    },
+    "cs": {
+      "nav": "Ochrana soukromí",
+      "title": "Zásady ochrany soukromí",
+      "description": "Jak MenaVela nakládá s údaji o prohlížení, volbou cookies, zprávami a partnerskými službami a jak uplatnit práva na ochranu osobních údajů.",
+      "intro": "Tyto zásady vysvětlují, jaké údaje se používají, když prohlížíte MenaVela, volíte cookies, otevíráte rezervační odkazy nebo nás kontaktujete.",
+      "updated": "Naposledy aktualizováno",
+      "sections": [
+        {
+          "id": "controller",
+          "title": "Kdo nese odpovědnost",
+          "paragraphs": [
+            "Správcem osobních údajů je tsam Inc., Tokio, Japonsko. Odpovědnou osobou je zakladatel Yuki Ikemori. S dotazy nebo žádostmi týkajícími se ochrany soukromí se na nás obraťte prostřednictvím kontaktní stránky."
+          ]
+        },
+        {
+          "id": "browsing",
+          "title": "Prohlížení webu",
+          "paragraphs": [
+            "MenaVela nemá uživatelské účty ani odběr newsletteru. Průvodce si můžete číst, aniž byste nám sdělili jméno nebo e-mailovou adresu. Na tomto webu nepřijímáme rezervace ani platby."
+          ]
+        },
+        {
+          "id": "analytics",
+          "title": "Google Analytics a vaše volba cookies",
+          "paragraphs": [
+            "Značka Google Analytics se načte až poté, co udělíte souhlas. Předtím a po odmítnutí stránka neodesílá žádné požadavky do Analytics. Souhlas umožní používat cookies Analytics k měření návštěv a zjišťování, které stránky se čtou. Ukládání pro reklamu a personalizace zůstávají zamítnuty.",
+            "Volba Přijmout nebo Odmítnout se uloží do místního úložiště prohlížeče jako av-consent. Při odmítnutí zůstane analytické ukládání zamítnuto a web se pokusí odstranit své vlastní cookies Analytics první strany. Vaše volba platí, dokud ji nezměníte nebo nevymažete úložiště prohlížeče. Kdykoli ji můžete změnit přes Nastavení cookies v zápatí.",
+            "Níže popsané požadavky na hosting jsou nutné k doručení stránek a na této volbě nezávisí."
+          ]
+        },
+        {
+          "id": "contact",
+          "title": "Zprávy přes kontaktní formulář",
+          "paragraphs": [
+            "Formulář odešle předmět, vaše jméno, e-mailovou adresu a zprávu, případnou společnost a URL stránky, které uvedete, a jazyk a adresu stránky formuláře přes FormSubmit provozovateli e-mailem. Pole pro související stránku může být vyplněno podle předchozí stránky MenaVela, kterou jste navštívili. Zprávu používáme k vyřízení vašeho dotazu; FormSubmit zpracovává její doručení podle vlastních zásad ochrany soukromí."
+          ]
+        },
+        {
+          "id": "partners",
+          "title": "Stay22, Viator, GetYourGuide, Klook a 12Go",
+          "paragraphs": [
+            "Tlačítka ubytování a letů otevírají odkazy Stay22, tlačítka zážitků otevírají Viator, GetYourGuide nebo Klook. Naše stránky nenačítají skripty Stay22, Viatoru, GetYourGuide ani Klooku; tito poskytovatelé získají údaje, když otevřete některý z jejich odkazů. Affiliate odkazy obsahují identifikátory článku, jazyka a pozice odkazu. Poskytovatelé uplatňují vlastní podmínky ochrany soukromí a rezervací. Za rezervaci přes označený odkaz můžeme získat provizi. Tlačítka tras autobusem, vlakem a trajektem otevírají 12Go, které také dostává údaje, když otevřete jeho odkaz, a uplatňuje vlastní podmínky."
+          ]
+        },
+        {
+          "id": "hosting",
+          "title": "Hosting a písma",
+          "paragraphs": [
+            "Google Firebase Hosting doručuje web a zpracovává údaje příchozích požadavků včetně IP adres, aby službu poskytoval a chránil. Písma se načítají z našeho vlastního webu, takže stránky nekontaktují Google Fonts. Informace Googlu o zpracování a době uchování najdete níže."
+          ]
+        },
+        {
+          "id": "basis",
+          "title": "Účely, uchovávání a mezinárodní zpracování",
+          "paragraphs": [
+            "Právní základy podle čl. 6 odst. 1 GDPR: Google Analytics funguje jen s vaším souhlasem (písm. a), který můžete kdykoli odvolat v nastavení cookies. Údaje z požadavků na hosting zpracováváme na základě našeho oprávněného zájmu na doručení a zabezpečení webu (písm. f). Zprávy z kontaktního formuláře zpracováváme, abychom odpověděli na váš dotaz (písm. f). Kontaktní e-maily uchováváme jen po dobu, kterou dotaz vyžaduje; data Analytics se uchovávají po dobu nastavenou v našem účtu Google Analytics; dobu uchování protokolů hostingu určuje Google podle svých informací. Sídlíme v Japonsku, pro které Evropská komise přijala rozhodnutí o odpovídající ochraně; externí poskytovatelé mohou zpracovávat údaje v jiných zemích podle pravidel popsaných v jejich zásadách."
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "Vaše práva",
+          "paragraphs": [
+            "Pokud se použije GDPR, můžete požádat o přístup ke svým osobním údajům nebo o jejich opravu a při splnění příslušných podmínek o výmaz, omezení zpracování či přenositelnost. Můžete vznést námitku proti zpracování založenému na oprávněných zájmech, odvolat souhlas bez dopadu na dřívější zákonné zpracování a podat stížnost u úřadu pro ochranu osobních údajů. V EU je to obvykle úřad státu, kde žijete nebo pracujete nebo kde k údajnému porušení došlo (čl. 77 GDPR). Chcete-li tato práva uplatnit, kontaktujte nás."
+          ]
+        }
+      ],
+      "contactLink": "Kontaktovat MenaVela",
+      "providerLinks": "Informace poskytovatelů o ochraně soukromí",
+      "operatorTitle": "O MenaVela / Údaje o provozovateli",
+      "operatorText": "MenaVela provozuje společnost tsam Inc., Tokio, Japonsko. Odpovědnou osobou je zakladatel Yuki Ikemori.",
+      "companyWebsite": "Web společnosti",
+      "addressLabel": "Poštovní adresa",
+      "correctionsTitle": "Opravy a kontakt",
+      "correctionsText": "Pokud najdete chybu nebo zastaralý údaj, dejte nám prosím vědět přes náš kontaktní formulář. Jakmile je věcná oprava ověřena a provedena, aktualizujeme u článku datum ověření faktů. Na individuální dotazy k plánování cesty odpovídat nemůžeme.",
+      "policyPrivacy": "Naše zásady ochrany soukromí vysvětlují volbu cookies, zprávy z kontaktního formuláře, externí služby a vaše práva na ochranu osobních údajů.",
+      "consentText": "Cookies Google Analytics k počítání návštěv používáme jen tehdy, když udělíte souhlas. Do té doby se Googlu nic neodesílá.",
+      "emailLabel": "E-mail"
+    },
+    "hu": {
+      "nav": "Adatvédelem",
+      "title": "Adatvédelmi tájékoztató",
+      "description": "Hogyan kezeli az MenaVela a böngészési adatokat, a sütiválasztásokat, az üzeneteket és a partneri szolgáltatásokat, és hogyan élhet adatvédelmi jogaival.",
+      "intro": "Ez a tájékoztató ismerteti, milyen adatokat használunk, amikor Ön az AsiaVelát böngészi, sütikről dönt, foglalási linkeket követ, vagy kapcsolatba lép velünk.",
+      "updated": "Utolsó frissítés",
+      "sections": [
+        {
+          "id": "controller",
+          "title": "Ki a felelős",
+          "paragraphs": [
+            "Az adatkezelő a tsam Inc., Tokió, Japán. A felelős személy Yuki Ikemori alapító. Adatvédelmi kérdéseivel vagy kérelmeivel kérjük, a kapcsolatfelvételi oldalunkon keressen minket."
+          ]
+        },
+        {
+          "id": "browsing",
+          "title": "A webhely böngészése",
+          "paragraphs": [
+            "Az AsiaVelán nincsenek felhasználói fiókok, és hírlevélre sem lehet feliratkozni. Az útikalauzokat neve vagy e-mail-címe megadása nélkül is olvashatja. Ezen a webhelyen nem fogadunk foglalásokat vagy fizetéseket."
+          ]
+        },
+        {
+          "id": "analytics",
+          "title": "Google Analytics és az Ön sütiválasztása",
+          "paragraphs": [
+            "A Google Analytics címkéje csak azután töltődik be, hogy Ön elfogadta a sütiket. Előtte és elutasítás után az oldal nem küld kérést az Analyticsnek. Az elfogadás engedélyezi az Analytics sütijeit a látogatások és az olvasott oldalak mérésére. A hirdetési célú tárolás és a személyre szabás továbbra is tiltott marad.",
+            "Az Elfogadom vagy Elutasítom választás av-consent néven kerül a böngésző helyi tárhelyére. Elutasítás esetén az analitikai tárolás tiltott marad, és a webhely megpróbálja törölni saját, első féltől származó Analytics-sütijeit. Választása addig marad érvényben, amíg meg nem változtatja, vagy nem törli a böngésző tárhelyét. Az oldalak láblécében található Sütibeállítások segítségével bármikor megváltoztathatja.",
+            "Az alább leírt tárhelykérések az oldalak kiszolgálásához szükségesek, és nem függenek ettől a választástól."
+          ]
+        },
+        {
+          "id": "contact",
+          "title": "Üzenetek a kapcsolatfelvételi űrlapon",
+          "paragraphs": [
+            "Az űrlap a tárgyat, az Ön nevét, e-mail-címét és üzenetét, az esetleg megadott vállalatot és oldal-URL-t, valamint az űrlap nyelvét és oldalának címét a FormSubmiten keresztül, e-mailben küldi el az üzemeltetőnek. A kapcsolódó oldal mezője kitöltődhet a korábban felkeresett MenaVela-oldal alapján. Az üzenetet megkeresése kezelésére használjuk; a FormSubmit a saját adatvédelmi tájékoztatója szerint végzi a kézbesítést."
+          ]
+        },
+        {
+          "id": "partners",
+          "title": "Stay22, Viator, GetYourGuide, Klook és 12Go",
+          "paragraphs": [
+            "A szállás- és repülőjegygombok Stay22-linkeket, az élménygombok a Viatort, a GetYourGuide-ot vagy a Klookot nyitják meg. Oldalaink nem töltenek be szkriptet a Stay22-től, a Viatortól, a GetYourGuide-tól vagy a Klooktól; ezek a szolgáltatók akkor kapnak adatot, amikor Ön megnyitja valamelyik linkjüket. A partnerlinkek a cikkre, a nyelvre és a link helyére utaló azonosítókat tartalmaznak. A szolgáltatók saját adatvédelmi és foglalási feltételeiket alkalmazzák. Ha jelölt linken keresztül foglal, jutalékot kaphatunk. A busz-, vonat- és kompútvonalak gombjai a 12Go-t nyitják meg, amely szintén adatokat kap, amikor megnyitja valamelyik linkjét, és saját feltételeit alkalmazza."
+          ]
+        },
+        {
+          "id": "hosting",
+          "title": "Tárhely és betűtípusok",
+          "paragraphs": [
+            "A Google Firebase Hosting szolgálja ki a webhelyet, és a szolgáltatás nyújtása és védelme érdekében kezeli a beérkező kérések adatait, köztük az IP-címeket. A betűtípusokat saját webhelyünkről szolgáljuk ki, így az oldalak nem kapcsolódnak a Google Fontshoz. Az adatkezelésről és a megőrzési időkről a Google alább linkelt tájékoztatója szól."
+          ]
+        },
+        {
+          "id": "basis",
+          "title": "Célok, tárolás és nemzetközi adatkezelés",
+          "paragraphs": [
+            "Jogalapok a GDPR 6. cikk (1) bekezdése szerint: a Google Analytics csak az Ön hozzájárulásával működik (a) pont), amelyet a sütibeállításokban bármikor visszavonhat. A tárhelykérések adatait a webhely kiszolgálásához és védelméhez fűződő jogos érdekünk alapján kezeljük (f) pont). A kapcsolatfelvételi üzeneteket a megkeresés megválaszolása érdekében kezeljük (f) pont). A kapcsolatfelvételi e-maileket csak addig őrizzük meg, amíg a megkeresés megkívánja; az Analytics-adatokat a Google Analytics-fiókunkban beállított ideig őrizzük; a tárhelynaplók megőrzési idejét a Google határozza meg tájékoztatója szerint. Székhelyünk Japánban van, amelyről az Európai Bizottság megfelelőségi határozatot fogadott el; külső szolgáltatók más országokban is kezelhetnek adatokat a szabályzataikban leírt feltételek szerint."
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "Az Ön jogai",
+          "paragraphs": [
+            "Ahol a GDPR alkalmazandó, kérhet hozzáférést személyes adataihoz vagy azok helyesbítését, és a vonatkozó feltételek teljesülése esetén törlést, az adatkezelés korlátozását vagy adathordozhatóságot. Tiltakozhat a jogos érdeken alapuló adatkezelés ellen, visszavonhatja hozzájárulását a korábbi jogszerű adatkezelés érintése nélkül, és panaszt tehet egy adatvédelmi hatóságnál. Az EU-ban ez általában annak az országnak a hatósága, ahol él vagy dolgozik, vagy ahol az állítólagos jogsértés történt (GDPR 77. cikk). E jogok gyakorlásához lépjen kapcsolatba velünk."
+          ]
+        }
+      ],
+      "contactLink": "Kapcsolatfelvétel az AsiaVelával",
+      "providerLinks": "A szolgáltatók adatvédelmi tájékoztatói",
+      "operatorTitle": "Az AsiaVeláról / Impresszum",
+      "operatorText": "Az MenaVela üzemeltetője a tsam Inc., Tokió, Japán. A felelős személy Yuki Ikemori alapító.",
+      "companyWebsite": "A vállalat webhelye",
+      "addressLabel": "Postacím",
+      "correctionsTitle": "Javítások és kapcsolat",
+      "correctionsText": "Ha hibát vagy elavult adatot talál, kérjük, jelezze kapcsolatfelvételi űrlapunkon. Amikor egy ténybeli javítást ellenőriztünk és elvégeztünk, frissítjük a cikk tényellenőrzési dátumát. Egyéni utazástervezési kérdésekre nem tudunk válaszolni.",
+      "policyPrivacy": "Adatvédelmi tájékoztatónk ismerteti a sütiválasztásokat, a kapcsolatfelvételi üzeneteket, a külső szolgáltatásokat és az Ön adatvédelmi jogait.",
+      "consentText": "A látogatások számlálására szolgáló Google Analytics sütiket csak az Ön hozzájárulásával használjuk. Addig semmi sem jut el a Google-hoz.",
+      "emailLabel": "E-mail"
+    },
+    "ro": {
+      "nav": "Confidențialitate",
+      "title": "Politica de confidențialitate",
+      "description": "Cum gestionează MenaVela datele de navigare, alegerea cookie-urilor, mesajele și serviciile afiliate și cum vă puteți exercita drepturile privind datele personale.",
+      "intro": "Această politică explică datele folosite când navigați pe MenaVela, alegeți cookie-urile, urmați linkuri de rezervare sau ne contactați.",
+      "updated": "Ultima actualizare",
+      "sections": [
+        {
+          "id": "controller",
+          "title": "Cine este responsabil",
+          "paragraphs": [
+            "Operatorul de date este tsam Inc., Tokyo, Japonia. Fondatorul Yuki Ikemori este persoana responsabilă. Pentru întrebări sau cereri privind confidențialitatea, vă rugăm să folosiți pagina noastră de contact."
+          ]
+        },
+        {
+          "id": "browsing",
+          "title": "Navigarea pe site",
+          "paragraphs": [
+            "MenaVela nu are conturi de utilizator sau abonamente la newsletter. Puteți citi ghidurile fără să ne dați un nume sau o adresă de e-mail. Nu primim rezervări sau plăți pe acest site."
+          ]
+        },
+        {
+          "id": "analytics",
+          "title": "Google Analytics și alegerea cookie-urilor",
+          "paragraphs": [
+            "Eticheta Google Analytics se încarcă doar după ce acceptați. Înainte de aceasta și după un refuz, pagina nu trimite nicio solicitare către Analytics. Acceptarea permite cookie-urile Analytics pentru a măsura vizitele și a vedea ce pagini sunt citite. Stocarea pentru publicitate și personalizarea rămân refuzate.",
+            "Alegerea Accept sau Refuz este salvată în stocarea locală a browserului ca av-consent. Dacă refuzați, stocarea pentru analiză rămâne refuzată, iar acest site încearcă să elimine propriile cookie-uri Analytics. Alegerea rămâne valabilă până când o schimbați sau ștergeți stocarea browserului. Folosiți Setări cookie-uri din subsol pentru a o schimba oricând.",
+            "Solicitările de găzduire descrise mai jos sunt necesare pentru livrarea paginilor și nu depind de această alegere."
+          ]
+        },
+        {
+          "id": "contact",
+          "title": "Mesaje prin formularul de contact",
+          "paragraphs": [
+            "Formularul trimite operatorului prin e-mail, prin FormSubmit, subiectul, numele, adresa de e-mail și mesajul dumneavoastră, orice companie și adresă URL de pagină pe care le furnizați, precum și limba formularului și adresa paginii acestuia. Câmpul paginii asociate poate fi completat pornind de la pagina MenaVela vizitată anterior. Folosim mesajul pentru a vă gestiona solicitarea; FormSubmit asigură transmiterea conform propriei politici de confidențialitate."
+          ]
+        },
+        {
+          "id": "partners",
+          "title": "Stay22, Viator, GetYourGuide, Klook și 12Go",
+          "paragraphs": [
+            "Butoanele pentru cazare și zboruri deschid linkuri Stay22, iar cele pentru experiențe deschid Viator, GetYourGuide sau Klook. Paginile noastre nu încarcă scripturi de la Stay22, Viator, GetYourGuide sau Klook; acești furnizori primesc date atunci când deschideți unul dintre linkurile lor. Linkurile afiliate conțin identificatori pentru articol, limbă și poziția linkului. Furnizorii aplică propriile condiții de confidențialitate și de rezervare. Putem primi un comision atunci când rezervați printr-un link marcat. Butoanele pentru rute cu autobuzul, trenul și feribotul deschid 12Go, care primește și el date când deschideți unul dintre linkurile sale și aplică propriile condiții."
+          ]
+        },
+        {
+          "id": "hosting",
+          "title": "Găzduire și fonturi",
+          "paragraphs": [
+            "Google Firebase Hosting livrează site-ul și prelucrează datele solicitărilor primite, inclusiv adresele IP, pentru a furniza și proteja serviciul. Fonturile sunt livrate de pe propriul nostru site, așa că paginile nu contactează Google Fonts. Consultați mai jos informațiile Google despre prelucrare și perioadele de păstrare."
+          ]
+        },
+        {
+          "id": "basis",
+          "title": "Scopuri, stocare și prelucrare internațională",
+          "paragraphs": [
+            "Temeiuri juridice conform art. 6 alin. (1) din RGPD: Google Analytics funcționează doar cu consimțământul dumneavoastră (lit. a), pe care îl puteți retrage oricând din setările cookie-urilor. Datele solicitărilor de găzduire sunt prelucrate pe baza interesului nostru legitim de a livra și a securiza site-ul (lit. f). Mesajele de contact sunt prelucrate pentru a răspunde solicitării dumneavoastră (lit. f). Păstrăm e-mailurile de contact doar cât timp este necesar pentru solicitare; datele Analytics sunt păstrate pe perioada setată în contul nostru Google Analytics; Google stabilește păstrarea jurnalelor de găzduire conform informațiilor sale. Avem sediul în Japonia, pentru care Comisia Europeană a adoptat o decizie privind caracterul adecvat; furnizorii externi pot prelucra date în alte țări conform condițiilor descrise în politicile lor."
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "Drepturile dumneavoastră",
+          "paragraphs": [
+            "Acolo unde se aplică GDPR, puteți solicita accesul la datele dumneavoastră personale sau rectificarea lor și, atunci când sunt îndeplinite condițiile relevante, ștergerea, restricționarea prelucrării sau portabilitatea. Vă puteți opune prelucrării bazate pe interese legitime, vă puteți retrage consimțământul fără a afecta prelucrarea legală anterioară și puteți depune o plângere la o autoritate de protecție a datelor. În UE, aceasta este de regulă autoritatea din țara în care locuiți sau lucrați ori în care a avut loc presupusa încălcare (art. 77 GDPR). Contactați-ne pentru a vă exercita aceste drepturi."
+          ]
+        }
+      ],
+      "contactLink": "Contactați MenaVela",
+      "providerLinks": "Informațiile furnizorilor privind confidențialitatea",
+      "operatorTitle": "Despre MenaVela / Datele operatorului",
+      "operatorText": "MenaVela este administrat de tsam Inc., Tokyo, Japonia. Fondatorul Yuki Ikemori este persoana responsabilă.",
+      "companyWebsite": "Site-ul companiei",
+      "addressLabel": "Adresă poștală",
+      "correctionsTitle": "Corecturi și contact",
+      "correctionsText": "Dacă găsiți o eroare sau o informație depășită, vă rugăm să ne anunțați prin formularul nostru de contact. Când o corectură factuală este verificată și efectuată, actualizăm data verificării faptelor din articol. Nu putem răspunde la întrebări individuale de planificare a călătoriei.",
+      "policyPrivacy": "Politica noastră de confidențialitate explică alegerea cookie-urilor, mesajele de contact, serviciile externe și drepturile dumneavoastră privind datele personale.",
+      "consentText": "Folosim cookie-uri Google Analytics pentru a număra vizitele doar dacă acceptați. Până atunci, nu se trimite nimic către Google.",
+      "emailLabel": "E-mail"
+    }
+  },
+  "operatorBasis": "Company name and postal address from the published company page; MenaVela operation and responsible person supplied by the site owner.",
+  "implementationCheckedOn": "2026-10-24",
+  "implementationSources": [
+    "site/generate.py",
+    "site/assets/site.js",
+    "site/assets/style.css",
+    "site/contact.json",
+    "site/firebase.json"
+  ],
+  "translationBy": "Codex (review 2026-10-24)",
+  "email": "ikemori@tsam.co.jp",
+  "emailBasis": "Address for privacy requests and the Impressum supplied by the site owner (Yuki, 2026-10-24)."
+}

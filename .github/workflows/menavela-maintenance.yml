@@ -1,0 +1,51 @@
+name: MenaVela maintenance report
+# Monthly read-only check of links, prices and dated facts (tools/maintenance.py).
+# Runs late on the 27th so the report is ready for the monthly freshness review on the 1st; it never changes content.
+# Reports go to the menavela-maintenance-reports branch (folder reports/), so main and the deploy are untouched.
+on:
+  schedule:
+    - cron: '0 21 27 * *'   # 27th 21:00 UTC; AsiaVela's runs on the 28th at 18:00 UTC (shared Actions minutes)
+  workflow_dispatch:
+    inputs:
+      links:
+        description: 'Check external links (takes 20-60 minutes)'
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: menavela-maintenance
+  cancel-in-progress: false
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch earlier reports (for "repeat" broken links)
+        run: |
+          if git fetch --depth 1 origin menavela-maintenance-reports; then
+            git worktree add -B menavela-maintenance-reports reports-branch FETCH_HEAD
+          else
+            git worktree add --orphan -b menavela-maintenance-reports reports-branch
+          fi
+          git -C reports-branch sparse-checkout disable 2>/dev/null || true
+          mkdir -p reports-branch/reports
+      - name: Run the checks
+        working-directory: .
+        env:
+          LINKS: ${{ github.event_name == 'schedule' || inputs.links }}
+        run: |
+          today=$(date -u +%F)
+          echo "TODAY=$today" >> "$GITHUB_ENV"
+          flag=""; [ "$LINKS" = "true" ] || flag="--no-links"
+          python3 tools/maintenance.py --out ../reports-branch/reports --today "$today" $flag
+          cat "../reports-branch/reports/$today.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Push the report to menavela-maintenance-reports
+        working-directory: reports-branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898333+github-actions[bot]@users.noreply.github.com'
+          git add reports
+          git commit -q -m "MenaVela maintenance report $TODAY" || { echo 'No change'; exit 0; }
+          git push origin menavela-maintenance-reports

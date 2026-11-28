@@ -1,0 +1,12 @@
+{
+  "_about": "Generated Stay22 boxes on practical guides (Yuki, 3 November 2026; affiliate clicks are the site's one KPI). 'events': festival and event guides get a 'rooms for the festival dates' box right after the short answer. Each item names a row of calendar.json; 'where' overrides the row's place with a guide ('country/slug', whose first hotel base is searched) or a town (searched as 'town, country'). Confirmed day-precise dates are passed to Stay22 as check-in on the first day and up to two nights; an item's 'nightsBefore' (nights before the first day) and 'nights' override that when the guide says to arrive earlier (affiliate-fit audit, November 2026). 'arrival': entry, first-trip, best-time, money and payment guides get a 'rooms for your first nights' box after their first section, from the first two hotel bases of the country's gateway guide. 'hold': guides in the title test (judged 9-10 November) get neither box until 'until'.",
+  "events": {},
+  "arrival": {},
+  "placeNames": {
+    "_about": "Short place shown in the boxes instead of a guide's title: a literal name, or 'country' for the country's name in the page language."
+  },
+  "hold": {
+    "until": "2026-11-08",
+    "guides": []
+  }
+}

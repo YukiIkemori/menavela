@@ -1,0 +1,4 @@
+{
+  "_about": "12Go route buttons (Yuki, 4 November 2026; 12Go is the fifth affiliate partner, ID in generate.py). Each entry puts one small 'buses, trains and ferries on 12Go' box after the guide's section that describes that journey (section = 0-based index; at most two routes per box, three boxes per guide). 'from' and 'to' are English place names that must be in TWELVEGO_PLACES in generate.py (the 12Go route slug); an unknown place fails the build. Never in entry guides. Only journeys 12Go sells (bus, train, ferry, minivan).",
+  "items": []
+}
