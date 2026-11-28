@@ -1,0 +1,43 @@
+{
+ "title": "Marokko-Reiseführer: Marrakesch, Fès, Chefchaouen und die Sahara | MenaVela",
+ "description": "Marokko-Führer zu Marrakesch, Fès, Chefchaouen, Rabat, Essaouira, dem Hohen Atlas und der Sahara bei Merzouga, mit Einreise, Zügen und Bussen, Kosten, Reisezeit, Ramadan, Essen und Routen für sieben und zehn Tage.",
+ "heading": "Marokko",
+ "intro": "Marokko bringt sehr unterschiedliche Reisen auf wenige Tage zusammen: die ummauerten Medinas von Fès und Marrakesch, die blaue Stadt Chefchaouen im Rif, die Hauptstadt Rabat am Atlantik, die windige Hafenstadt Essaouira, die Dörfer unterhalb des Toubkal im Hohen Atlas und die Kasbahs und Dünen des Südens bei Ait Ben Haddou und Merzouga. Diese Führer behandeln die Einreise, wie Züge, Busse und Fahrer die Städte verbinden, was eine Reise insgesamt kostet, die besten Monate, den Ramadan und die Feiertage, was man isst, die Sicherheit und Routen für sieben und zehn Tage.",
+ "regions": [
+  {
+   "slug": "north-and-imperial-cities",
+   "name": "Rabat, Fès und der Norden",
+   "intro": "Die Hauptstadt am Atlantik, die alte Medina von Fès und die blaue Stadt Chefchaouen im Rif."
+  },
+  {
+   "slug": "marrakech-atlas-and-coast",
+   "name": "Marrakesch, der Hohe Atlas und Essaouira",
+   "intro": "Die rote Stadt, die Berberdörfer unterhalb des Toubkal und die Atlantikhafenstadt Essaouira."
+  },
+  {
+   "slug": "south-and-sahara",
+   "name": "Der Süden und die Sahara",
+   "intro": "Ouarzazate, das befestigte Dorf Ait Ben Haddou und die Dünen des Erg Chebbi bei Merzouga."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Reiseziele",
+   "title": "Wohin in Marokko",
+   "description": "Wählen Sie Ihre Städte, die Nächte, die jede braucht, und die Züge, Busse und Straßen, die sie verbinden."
+  },
+  {
+   "slug": "planning",
+   "name": "Reise planen",
+   "title": "Treffen Sie zuerst die wichtigen Entscheidungen",
+   "description": "Einreise, Reisezeit, Verkehr, Kosten, Ramadan und Feiertage, Essen, Geld und Sicherheit."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reiserouten",
+   "title": "Routen mit Zeit zum Bleiben",
+   "description": "Pläne für sieben und zehn Tage mit ihren Nächten und Transfertagen."
+  }
+ ]
+}
