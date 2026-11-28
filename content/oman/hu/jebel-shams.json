@@ -3,7 +3,7 @@
  "source": "jebel-shams",
  "sourceModifiedAt": "2026-11-28",
  "name": "Jebel Shams",
- "province": "Ad Dakhiliyah",
+ "province": "Ad-Dakhiliyah",
  "title": "Jebel Shams: a kanyon pereme, a Balcony Walk és Al Hamra",
  "description": "Jebel Shams Nizwából: autóút a kanyon pereméig, a Balcony Walk As Sabig, Al Hamra és Misfat al Abriyeen, egynapos kirándulás vagy egy éjszaka a hegyen.",
  "searchIntent": "Egynapos kirándulás vagy egy éjszaka a Jebel Shamson: autóút Nizwából, a Balcony Walk As Sabig, Al Hamra, Misfat al Abriyeen és hol aludjunk",
@@ -13,7 +13,7 @@
  "base": "Nizwa, vagy egy üdülőszálló vagy vendégház Al Khitaym közelében, a kanyon peremén",
  "season": "A hegyen télen hideg van, nyáron enyhe, ilyenkor a látogatók a kanyon szélén táboroznak, hogy elmeneküljenek a hőség elől; minden évszakban a nap korai szakában túrázzon, mert az ösvényen erős a déli nap.",
  "cta": "Legkésőbb 06:30-kor induljon el Nizwából vízzel és tele tankkal, a Balcony Walkot délelőtt járja végig, és Misfat al Abriyeenen és Al Hamrán át jöjjön le.",
- "stayText": "Hasonlítsa össze a szállásokat ezeken a helyeken: {places}. A naplemente és egy korai túra kedvéért aludjon a peremen, egynapos kiránduláshoz pedig Nizwában.",
+ "stayText": "Hasonlítsa össze a szállásokat ezeken a helyeken: {places}. A naplemente és egy korai túra kedvéért aludjon a peremen, vagy egynapos kiránduláshoz Nizwában.",
  "keywords": [
   "Jebel Shams Balcony Walk",
   "Jebel Shams egynapos kirándulás Nizwából",
@@ -171,7 +171,7 @@
    "supports": "A Jebel Shams-ösvény és a Jebel Shams megmászása Omán túraútvonalai között; a Jebel Shams sziklamászásra és ereszkedésre; figyelje az időjárást."
   },
   {
-   "label": "UK FCDO: biztonság Ománban",
+   "label": "Brit Külügyminisztérium (FCDO): biztonság Ománban",
    "supports": "Jól felszerelt négykerék-meghajtású (4WD) jármű sivatagi és hegyi utakra, vízzel és telefonnal; kövesse a jelzett túraútvonalakat; kóborló tevék és kecskék az utakon; a vádikban heves esőzés után októbertől márciusig hirtelen áradások lehetnek, utána legalább egy napig kerülje őket."
   },
   {
@@ -195,7 +195,7 @@
    "supports": "Nizwa 1,5 órás autóútra van Muscattól."
   },
   {
-   "label": "UK FCDO: utazási tanácsok Ománhoz",
+   "label": "Brit Külügyminisztérium (FCDO): utazási tanácsok Ománhoz",
    "supports": "Regionális feszültségek a 2026 elején kezdődött konfliktus óta; a repülőterek és a légtér rövid időn belül lezárhatók."
   },
   {
