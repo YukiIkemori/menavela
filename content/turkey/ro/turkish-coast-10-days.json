@@ -144,7 +144,7 @@
  "food": [
   {
    "name": "Köfte la Selçuk Köftecisi",
-   "description": "Chifteluțe mici de vită la grătar, picante sau dulci, servite cu pâine, ceapă și ardei la grătar, cu o farfurie de şakşuka, vinete și ardei prăjiți în sos de roșii, din vitrina cu meze.",
+   "description": "Chifteluțe mici de vită la grătar, picante sau nepicante, servite cu pâine, ceapă și ardei la grătar, cu o farfurie de şakşuka, vinete și ardei prăjiți în sos de roșii, din vitrina cu meze.",
    "whereToLook": "Selçuk Köftecisi, în centrul orașului, între șoseaua principală și calea ferată.",
    "mealPlan": "Prânz în ziua 2, după plimbarea prin Efes."
   },
@@ -495,8 +495,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }
