@@ -1,0 +1,124 @@
+{
+ "stops": [
+  {
+   "id": "dubai",
+   "at": [
+    55.2985,
+    25.2634
+   ],
+   "guide": "dubai",
+   "name": "Dubai",
+   "nights": 3,
+   "label": "n"
+  },
+  {
+   "id": "abu-dhabi",
+   "at": [
+    54.356,
+    24.487
+   ],
+   "guide": "abu-dhabi",
+   "name": "Abu Dhabi",
+   "nights": 2,
+   "label": "s"
+  },
+  {
+   "id": "muscat",
+   "at": [
+    58.488,
+    23.615
+   ],
+   "guide": "oman/muscat",
+   "name": "Muscat",
+   "nights": 2,
+   "label": "n"
+  },
+  {
+   "id": "nizwa",
+   "at": [
+    57.53,
+    22.933
+   ],
+   "guide": "oman/nizwa",
+   "name": "Nizwa",
+   "nights": 2,
+   "label": "s"
+  }
+ ],
+ "via": [
+  {
+   "id": "jebelshams",
+   "at": [
+    57.26,
+    23.237
+   ],
+   "name": "Jebel Shams",
+   "label": "n"
+  }
+ ],
+ "legs": [
+  {
+   "mode": "road",
+   "path": [
+    "dubai",
+    [
+     55.13,
+     25.07
+    ],
+    [
+     54.85,
+     24.85
+    ],
+    [
+     54.6,
+     24.6
+    ],
+    "abu-dhabi"
+   ]
+  },
+  {
+   "mode": "flight",
+   "path": [
+    "abu-dhabi",
+    "muscat"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "muscat",
+    [
+     58.15,
+     23.45
+    ],
+    [
+     57.98,
+     23.2
+    ],
+    [
+     57.77,
+     22.94
+    ],
+    "nizwa"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "nizwa",
+    [
+     57.29,
+     23.12
+    ],
+    "jebelshams"
+   ],
+   "daytrip": true
+  }
+ ],
+ "bbox": [
+  53.7,
+  22.2,
+  59.3,
+  26.0
+ ]
+}

@@ -168,6 +168,163 @@
 | hu | 31128513 | 0 / 0 | PASS | 5 |
 | ro | 31128514 | 0 / 0 | PASS | 4 |
 
+
+## Cross-country and theme guides (English drafted) (2026-11-28)
+
+- Branch `x32-turkey`. Three new English guides, `review.status: drafted`, registry `drafted`, no `factCheckedOn`,
+  not translated; Turkey stays hidden. The 21 reviewed guides were not edited (no links added to them).
+- `turkey-14-days` (itineraries): 13 nights = the reviewed ten-day route's first nine days word for word, then
+  Fethiye 2, Kaş 2, Antalya 1, home from Antalya (AYT). All coast legs and prices come from the fethiye, kas and
+  antalya guides. Budget TRY 256,000 for two (ledger in review.notes). Route map `routemaps/turkey-14-days.json`,
+  checked visually. Çanakkale and Troy offered as a swap, not routed.
+- `istanbul-stopover` (planning): entry rule for leaving the airport, Turkish Airlines' Touristanbul (6–24 h) and
+  Stopover hotel (20 h–7 days) from the airline's own pages, left luggage at IST (prices) and SAW (no price
+  published), plans for under 6 h, 8–12 h, one night, two nights, and the SAW differences.
+- `day-trips-from-istanbul` (planning): Princes' Islands (TRY 151.23, 1 h 45 from Kabataş), Bosphorus shore
+  (Rumeli Hisarı €6, Beylerbeyi TRY 800), Bursa (BUDO 1 h 50 from Kabataş; bus from TRY 729), Edirne (about
+  3 h 15 by coach); Troy, Gallipoli, Cappadocia and Ephesus explained as too far for a day.
+- Gate: `article_check` reports only "published without review.factCheckedOn" for each (a draft has none);
+  `edition_lint turkey` 0 errors (1 old warning in best-time-turkey); generate + validate pass (1981 pages, 0 indexable).
+  Photos: 5 + 4 + 5 approved, each converted file looked at.
+- Open items:
+  - No blind editor score: the writer session had no tool to start a scoring worker. Score all three blind first.
+  - Turkish Airlines, Istanbul Airport service pages, yotel.com, the UNESCO pages and the İBB tariff PDF were read
+    through a fetch tool that returns a summary with quotes; confirm every figure in a browser.
+  - Advisory: turkey-14-days names the US "reconsider travel" provinces (Mersin, Adana, Hatay) to explain why the
+    route ends at Antalya; the precheck had removed that sentence from turkey-10-days. Reviewer decides.
+  - turkey-14-days: Kaş→Antalya bus facts are the Antalya→Kaş direction's; coast hotel rates are KAYAK medians, not
+    May–October quotes; no Kaş or Antalya menu priced; 81 sources (most inherited from turkey-10-days).
+  - istanbul-stopover: no M11 or Havaist journey time or M11 hours (no operator page states one); the 8-hour
+    minimum is a rule of thumb; no rule stated about airside transit without a visa; no SAW luggage price.
+  - day-trips-from-istanbul: islands timetable and Edirne duration rest on third-party copies / a booking site;
+    no BUDO fare or timetable (script pages); Mudanya–Bursa time is an estimate; Grand Mosque and Ortaköy
+    descriptions have no official source; no Bosphorus bus line numbers.
+  - Related links from istanbul, turkey-10-days and canakkale-and-troy to the new guides are for the publish step.
+- Blocked or unreadable, never got around: evisa.gov.tr (403), sehirhatlari.istanbul (403), viator.com (403),
+  metro.istanbul (no answer), budo.burulas.com.tr price and timetable pages (script), istairport.com transfer guide
+  (robots unreadable), tuhim.ibb.gov.tr PDF by curl (connection reset; read by fetch), TCDD (script).
+- Scratch (not committed): `.work/x32/`, `.work/photos/`.
+
+## Cross-country and theme guides (English reviewed) (2026-11-28)
+
+- Branch `x32-turkey`. Independent verification of the three new English guides by an agent that did not write
+  them (skills `menavela-precheck-english` and `menavela-review-english`, applied to these three slugs only). All
+  three are marked reviewed (`review.factCheckedOn`, `photosApprovedOn`, `offersCheckedOn` 2026-11-28;
+  `review.status` and registry `published`). Turkey stays **hidden**; nothing is translated or published. The 21
+  reviewed guides were not edited.
+- Ledger `docs/precheck/turkey/english-claims.json` (`claims.py check turkey`: 0 problems):
+
+| Guide | Claims | ok | general | unverifiable | fixed | softened | removed | Self-score |
+|---|---|---|---|---|---|---|---|---|
+| turkey-14-days | 188 | 109 | 79 | 0 | 9 | 3 | 0 | 8.5 |
+| istanbul-stopover | 89 | 59 | 30 | 0 | 7 | 4 | 1 | 8.5 |
+| day-trips-from-istanbul | 59 | 44 | 12 | 3 | 14 | 16 | 2 | 8.5 |
+
+  101 sentences of turkey-14-days are word for word those of turkey-10-days and carry its verdicts. The scores are
+  the verifier's own read against `briefs/editor.md`: no separate blind scorer was available in this run.
+- Important fixes:
+  - istanbul-stopover: Istanbul Airport left luggage to the airport's 2026 tariff (cabin bag TRY 270, large case
+    TRY 550; the draft had the 2025 figures TRY 200 and 400); e-Visa sentence to the MFA list; no implied
+    airside-transit rule (none is stated: no official page read gives one); the 8-hour minimum, the 4-hour return
+    margin and the Sabiha Gökçen hour counts are marked in the text as the guide's own estimates; the canon taxi
+    tariff added; unsourced airline share at Sabiha Gökçen and the köfte steer removed.
+  - day-trips-from-istanbul: islands timetable reduced to "about 1 h 45 / 1 h 20", attributed to a republished copy
+    with a step to read the operator's board (sehirhatlari.istanbul is 403); the Mudanya–Bursa hour removed and the
+    Bursa totals rebuilt from sourced times; Edirne time and fare attributed to the booking site obilet with a
+    reader step; bus 139's TRY 282.35 said for Üsküdar–Ağva, as the tariff has it; Çanakkale "about 4 hours";
+    Rumeli Hisarı season dates in full; Beylerbeyi box office 09:00–17:00 and sea pavilions closed to visitors;
+    Ortaköy and Bursa's Grand Mosque described from official pages (Go Türkiye, Kültür Portalı).
+  - turkey-14-days: the US "reconsider travel" sentence and source removed (edition decision); the advisory now
+    states the UK, Germany, France and Canada pages as read on 2026-11-28 and no stop is in or near a warned area;
+    London fares re-read on obilet (the draft's upper Antalya fare left from Gazipaşa) and the totals with the
+    flight corrected; Kaş–Antalya bus stated from the Antalya–Kaş direction, said so, with a step to ask at Kaş bus
+    station; the budget says its room rates are low-season rates read in late November and that coast rooms cost
+    more from June to September; budget arithmetic recomputed (TRY 255,823 for two).
+- Pages read through the fetch tool with verbatim quotes (the sites refuse curl/readpage; never got around):
+  turkishairlines.com Stopover and Touristanbul, whc.unesco.org (403), the İBB tariff PDF (connection reset). Quotes
+  are saved in `.work/precheck/turkey/pages/` and each ledger note says so.
+- Advisories read 2026-11-28: UK (all travel within 10 km of the Syrian border; a "regional tensions" notice on
+  possible airspace closures), Germany (non-essential travel to the border areas with Syria and Iraq), France
+  (border surroundings formally advised against; Hatay, Kilis, Gaziantep, Şanlıurfa, Mardin, Diyarbakır, Batman
+  unless essential), Canada (within 10 km of both borders; Hakkari and Şırnak non-essential).
+- Photos: 14, each converted file opened, licences confirmed through the Commons API, none reused in the country.
+  Route map `routemaps/turkey-14-days.json` rendered and checked. Offers: five reviewed products reused; codes
+  tied to titles by search snippets (viator.com 403); the Kekova product only by its title and supplier.
+- Gate: `article_check` OK for the three; `edition_lint turkey` 0 errors (1 old warning in best-time-turkey);
+  generate + validate pass (1984 pages, 0 indexable); unit tests 320 OK.
+- Open items:
+  - Pamukkale Turizm's Fethiye–Kaş page showed "about 110 km, about 2 hours" in this read; the reviewed kas and
+    fethiye guides (and turkey-14-days, kept consistent) say 111 km and about 2 h 15, read earlier the same day.
+  - Kamil Koç's Istanbul–Çanakkale page now reads "usually about 4 hours"; the reviewed guides say "4 hours at the
+    quickest". The new guides say "about 4 hours".
+  - turkey-14-days: no summer room quotes for Fethiye, Kaş and Antalya (the budget models low-season rooms and says
+    so); no Kaş or Antalya menu priced; Kaş departure times unpublished; 78 sources (guideline about 40) because
+    days 1–9 carry turkey-10-days' sources; turkey-10-days quotes other London fares from the same obilet page.
+  - istanbul-stopover: no Havaist or M11 journey time, frequency or hours; no Sabiha Gökçen luggage price; the UK
+    page's regional-tensions notice (airspace closures at short notice) is not mentioned in any Turkey guide.
+  - day-trips-from-istanbul: no BUDO fare or timetable, no Bosphorus bus line numbers, no island electric-bus
+    fare; Edirne rests on a booking site; the Otogar M1A stop is unverifiable (edition canon).
+  - Related links from istanbul, turkey-10-days and canakkale-and-troy to the new guides remain for the publish
+    step; `docs/turkey-routes-draft.json` is unchanged.
+- Hard sentences for the translation precheck: "the return from Kaş follows the same road"; "the room line models
+  the low season"; "these are a booking site's figures, not a coach company's"; "which is our own estimate";
+  "ask your airline what the connection itself requires".
+- Scratch (not committed): `.work/verify/`, `.work/precheck/turkey/pages/`.
+
+## Cross-country and theme guides (translation prechecked) (2026-11-28)
+
+### de nl sv da no fi pl
+
+- Slugs turkey-14-days, istanbul-stopover, day-trips-from-istanbul. Checkers did not translate them. Statuses stay `translated`.
+- English fix: turkey-14-days sections[9].paragraphs[0] "ask at Kaş bus station on day 11 for the morning buses on day 13"
+  (modifiedAt unchanged, same day; overlays stay current; string updated in all languages).
+- Mechanical: translation_check 0 errors in 14 languages; qa short none; translation_numbers 0 conversions.
+- Fidelity read in two passes: a first checker read all new strings of turkey-14-days and istanbul-stopover and the first
+  half of day-trips-from-istanbul; two further checkers read the rest of day-trips and the `sources` strings (see below).
+- First pass fixes: de 4, nl 6, sv 4, da 6, no 4, fi 6, pl 7 (37 strings; 4 booking-critical: Ephesus minibus TRY 100 is each way, de nl sv da).
+- Patterns: each-way fare lost in a new string although the reviewed ten-day string had it; "sea bus" literal in de nl sv da
+  (kept, glossed as fast ferry at first use); "Khans Area" as the ruler's title in fi (and ambiguous in pl) -> han;
+  bare "utenriksdepartementet" for the Turkish ministry in no; duplicate stopover/layover keywords in no fi pl;
+  "left luggage" dropped from descriptions in da no pl (restored).
+- Kept: e-Visa forms as in entry-turkey; no "Red Island / Dockyard Island" as in the reviewed fethiye overlay;
+  nl/da "airside/landside" with a gloss.
+- Route-map stop labels render in English until overlays are published (English fallback).
+
+### fr it es pt ro cs hu
+
+- Mechanical: translation_check.py 0 errors, no stale warnings; translation_qa.py short: none;
+  translation_numbers.py: 0 to change; lang hits (it 1, ro 4) are false positives; hu register hits (39)
+  are regex false positives, all forms are Ön.
+- Full read of every new string (turkey-14-days 95, istanbul-stopover 106, day-trips-from-istanbul 104);
+  strings reused verbatim from reviewed guides were glanced at only.
+- Fixed 44 strings in 17 overlay files (approx. fr 2, it 5, es 4, pt 13, ro 7, cs 11, hu 4).
+- Error patterns: relative day reference ("next morning") where English names day 13 for the Kaş buses
+  (pt ro cs hu, booking-critical, fixed in all seven); hu intro meaning reversed; calqued airport jargon in
+  pt ("lado ar / lado terra" -> "zona de trânsito / zona pública"); "Khan" kept for han in it es pt cs
+  (-> caravanserai word); cs strings retranslated instead of reusing the reviewed wording (6 restored);
+  French source title translated in pt ro hu (restored); pt and ro stopover descriptions had dropped
+  "left luggage"; cs duplicate keywords.
+- Sample: 25 of 132 long strings per language, seeds fr 41128621, it 41128622, es 41128623, pt 41128624,
+  ro 41128625, cs 41128626, hu 41128627. 0 errors found. fr and it read fully side by side; es 10 rows side by side;
+  for the rest of es and for pt ro cs hu only the reused rows were re-read, the new-string rows having been covered
+  in the full read.
+- Kept on purpose: "sea bus" as fr "bus de mer", it "autobus del mare", es "autobús marítimo", pt "barco
+  rápido", ro "feribot rapid", cs "rychlá loď", hu "gyorshajó"; fr "quartier des khans", ro "Zona
+  Hanurilor", hu "Hánok negyede"; hu names Szinán, I. Bajazid, II. Szelim, Justinianus.
+- Open for the reviewer: it/es "sea bus" wording; currency position differs by language as in the reviewed
+  overlays; it/pt one word for "sightseeing tour" and "panoramic tour"; hu "Isztambuli átszállás" for
+  "stopover"; hu "megállók száma" for metro stations.
+- English notes (not edited): "Orhan Ghazi" / "Orhan Gazi Park" spelled two ways in
+  day-trips-from-istanbul; "Khans Area" and "sea bus" unglossed; "one bus goes there" is ambiguous.
+
+### Second pass, no fi pl
+
+Read the part of `day-trips-from-istanbul` the first checker had not (name, title, searchIntent, keywords, sections[3] to end, FAQs, offers, photos) and the 98 new `sources` strings of the three guides; 159 source strings reused verbatim from reviewed overlays were not re-read. 9 strings fixed (no 5, fi 0, pl 4), 0 booking-critical. Patterns: name spelling drift (no Mehmet/Mehmed), term drift between a source note and the body (no gallerinivået/gallerietasjen), masculine past forms addressed to the reader in pl (2, made neutral as in the reviewed overlays), an over-literal table cell in pl. Residual sample restricted to the three slugs, first 20 rows each: no seed 71128105 0/20, fi seed 71128106 0/20, pl seed 71128107 0/20, 0 booking-critical.
+English notes (not edited): "Orhan Ghazi" / "Orhan Gazi Park"; "built between 1396 and 1400 by Orhan Gazi Park" can be misread; "outside holidays" in the cost model is ambiguous; "sorts the Princes' Islands and the Bosphorus shore" is an unclear verb.
+
+### Second pass, de nl sv da
+
+Remaining scope of the three new guides (day-trips-from-istanbul from name to keywords and sections[3] to the end, FAQs, offer, airport, photos; new sources strings of the three guides): 123 new rows per language read against the English by an independent checker; 7 strings fixed (de 0, nl 1, sv 4, da 1 string with 2 edits), none booking-critical. Patterns: sv Mehmet/Mehmed spelling, sv passive 'avråds' with a place as subject, da superlative for a comparative, nl 'per enkele reis' for a flight each way. Residual sample restricted to the three slugs, 20 rows each, seeds 71128101 (de), 71128102 (nl), 71128103 (sv), 71128104 (da): 0 errors, 0 booking-critical in all four.
 ## Founder travel notes (2026-11-28)
 
 5 guides carry a first-hand note by Yuki Ikemori (`experience`), taken from Yuki's own trip diary (WordPress

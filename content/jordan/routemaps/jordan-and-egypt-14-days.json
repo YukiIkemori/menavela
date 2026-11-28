@@ -1,0 +1,303 @@
+{
+ "stops": [
+  {
+   "id": "cairo",
+   "at": [
+    31.19,
+    30.01
+   ],
+   "name": "Giza and Cairo",
+   "label": "sw",
+   "nights": [
+    2,
+    1
+   ],
+   "names": {
+    "de": "Gizeh und Kairo",
+    "fr": "Gizeh et Le Caire",
+    "it": "Giza e Il Cairo",
+    "es": "Guiza y El Cairo",
+    "sv": "Giza och Kairo",
+    "nl": "Gizeh en Caïro",
+    "da": "Giza og Kairo",
+    "no": "Giza og Kairo",
+    "fi": "Giza ja Kairo",
+    "pl": "Giza i Kair",
+    "pt": "Gizé e Cairo",
+    "cs": "Gíza a Káhira",
+    "hu": "Gíza és Kairó",
+    "ro": "Giza și Cairo"
+   }
+  },
+  {
+   "id": "luxor",
+   "at": [
+    32.639,
+    25.699
+   ],
+   "guide": "egypt/luxor",
+   "name": "Luxor",
+   "label": "w",
+   "nights": 2,
+   "names": {
+    "de": "Luxor",
+    "fr": "Louxor",
+    "it": "Luxor",
+    "es": "Luxor",
+    "sv": "Luxor",
+    "nl": "Luxor",
+    "da": "Luxor",
+    "no": "Luxor",
+    "fi": "Luxor",
+    "pl": "Luksor",
+    "pt": "Luxor",
+    "cs": "Luxor",
+    "hu": "Luxor",
+    "ro": "Luxor"
+   }
+  },
+  {
+   "id": "aswan",
+   "at": [
+    32.899,
+    24.089
+   ],
+   "guide": "egypt/aswan",
+   "name": "Aswan",
+   "label": "w",
+   "nights": 2,
+   "names": {
+    "de": "Assuan",
+    "fr": "Assouan",
+    "it": "Assuan",
+    "es": "Asuán",
+    "sv": "Assuan",
+    "nl": "Aswan",
+    "da": "Aswan",
+    "no": "Aswan",
+    "fi": "Assuan",
+    "pl": "Asuan",
+    "pt": "Assuão",
+    "cs": "Asuán",
+    "hu": "Asszuán",
+    "ro": "Assuan"
+   }
+  },
+  {
+   "id": "amman",
+   "at": [
+    35.934,
+    31.953
+   ],
+   "guide": "amman",
+   "name": "Amman",
+   "label": "ne",
+   "nights": 2
+  },
+  {
+   "id": "petra",
+   "at": [
+    35.468,
+    30.321
+   ],
+   "guide": "petra",
+   "name": "Petra",
+   "label": "e",
+   "nights": 2
+  },
+  {
+   "id": "wadi-rum",
+   "at": [
+    35.42,
+    29.576
+   ],
+   "guide": "wadi-rum",
+   "name": "Wadi Rum",
+   "label": "se",
+   "nights": 1
+  },
+  {
+   "id": "dead-sea",
+   "at": [
+    35.588,
+    31.718
+   ],
+   "guide": "dead-sea",
+   "name": "Dead Sea",
+   "label": "sw",
+   "nights": 1,
+   "names": {
+    "de": "Totes Meer",
+    "fr": "Mer Morte",
+    "it": "Mar Morto",
+    "es": "Mar Muerto",
+    "sv": "Döda havet",
+    "nl": "Dode Zee",
+    "da": "Det Døde Hav",
+    "no": "Dødehavet",
+    "fi": "Kuollutmeri",
+    "pl": "Morze Martwe",
+    "pt": "Mar Morto",
+    "cs": "Mrtvé moře",
+    "hu": "Holt-tenger",
+    "ro": "Marea Moartă"
+   }
+  }
+ ],
+ "via": [],
+ "legs": [
+  {
+   "mode": "flight",
+   "path": [
+    "cairo",
+    "luxor"
+   ]
+  },
+  {
+   "mode": "train",
+   "path": [
+    "luxor",
+    [
+     32.55,
+     25.29
+    ],
+    [
+     32.87,
+     24.98
+    ],
+    [
+     32.93,
+     24.47
+    ],
+    "aswan"
+   ]
+  },
+  {
+   "mode": "flight",
+   "path": [
+    "aswan",
+    "cairo"
+   ],
+   "bend": -1
+  },
+  {
+   "mode": "flight",
+   "path": [
+    "cairo",
+    "amman"
+   ],
+   "bend": -1
+  },
+  {
+   "mode": "road",
+   "path": [
+    "amman",
+    [
+     35.794,
+     31.716
+    ],
+    [
+     35.78,
+     31.5
+    ],
+    [
+     35.702,
+     31.181
+    ],
+    [
+     35.605,
+     30.84
+    ],
+    [
+     35.555,
+     30.52
+    ],
+    "petra"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "petra",
+    [
+     35.6,
+     30.18
+    ],
+    [
+     35.5,
+     29.99
+    ],
+    [
+     35.36,
+     29.8
+    ],
+    [
+     35.4,
+     29.65
+    ],
+    "wadi-rum"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "wadi-rum",
+    [
+     35.3,
+     29.68
+    ],
+    [
+     35.27,
+     29.86
+    ],
+    [
+     35.38,
+     30.05
+    ],
+    [
+     35.4,
+     30.3
+    ],
+    [
+     35.3,
+     30.55
+    ],
+    [
+     35.4,
+     30.85
+    ],
+    [
+     35.48,
+     31.05
+    ],
+    [
+     35.53,
+     31.26
+    ],
+    [
+     35.56,
+     31.5
+    ],
+    "dead-sea"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "dead-sea",
+    [
+     35.8,
+     31.76
+    ],
+    "amman"
+   ]
+  }
+ ],
+ "bbox": [
+  29.6,
+  23.4,
+  37.6,
+  32.7
+ ],
+ "legend": "se"
+}

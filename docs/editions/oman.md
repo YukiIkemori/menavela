@@ -146,6 +146,46 @@ The reviewer must draw new seeds (not the ones above).
 | hu | 31128213 | 3 / 1 | PASS | 10 |
 | ro | 31128214 | 0 / 0 | PASS | 3 |
 
+
+## Cross-country and theme guides (English drafted) (Claude, 2026-11-28)
+
+- Stage for these two guides only: **english-drafted** (`review.status: "drafted"`, no `factCheckedOn`, registry status
+  `drafted`, not translated, not built into pages). The rest of the edition is unchanged; the country stays **hidden**.
+- Slugs (both kind `itineraries`, region empty):
+  - `dubai-to-muscat-overland`: 3 days / 2 nights (Al Ain 1, Muscat 1). Mwasalat routes 202 (Al Ain) and 203 (Sharjah),
+    the Al Khanjry coach, border posts, hire-car and Orange Card rules, both countries' entry rules, the UAE exit fee,
+    Musandam as a separate, advised-against crossing, the flight. Hotel in the UAE carries `"country": "uae"`.
+  - `oman-14-days`: 13 nights (Muscat 2, Jebel Akhdar 2, Jebel Shams 1, Nizwa 2, Wahiba Sands 1, Sur 1, Ras al Jinz 1,
+    Muscat 3). Extends `oman-10-days` with what the reviewed guides verify; Salalah and Musandam are left out.
+- Route maps: `content/oman/routemaps/<slug>.json`, both rendered and looked at as PNG. Photos: 4 and 5 new Commons
+  photos (none used by another Oman or UAE guide, no NoFoP template on their Commons pages, each opened after approval).
+- Gate: `article_check.py` reports only "published without review.factCheckedOn" for each (expected for a draft);
+  `edition_lint.py oman` 0 errors, 2 warnings (both in `transport-oman`, older); generate + validate pass (1981 pages,
+  0 indexable).
+- Blind editor score (`briefs/editor.md`, a fresh read-only worker each round, guide and rubric only):
+  overland 7.5 -> 8.0 -> 8.2 -> 8.3 -> 8.3 -> 8.3; 14 days 8.0 -> 8.2 -> 8.3 -> 8.3 -> 8.3 -> 8.3. **Neither reached 8.5.**
+  Every round's fix list was worked through except the items below, which need a page that could not be read.
+- Open items for the checker:
+  - Route 202 (the spine of the overland plan) has no 2026 departure time from Al Ain and no operator duration: the
+    text prints the 2023 launch timetable (Abu Dhabi 10:45, Muscat 20:35) and "about seven hours". Fares are Gulf News
+    of 10 June 2026 (Dh80.75 from Al Ain, Dh95 from Sharjah), not operator pages. Whether route 202 still starts in
+    Abu Dhabi, where it ends in Muscat (Al Mabelah per Gulf News, Azaiba per the 2023 timetable) and which border post
+    the buses use are unconfirmed. Route 203's 06:30, 15:30 and 20:30 are SRTA's announcement of 9 June 2026 via Sharjah24.
+  - UAE exit fee AED 35 and Orange Card about AED 106 rest on Gulf News and The National, as in `entry-oman`; how the
+    fee is paid and whether Oman charges anything on exit are not on any official page read (no Omani fee is stated).
+  - Hire cars: only Europcar's Dubai and Oman terms were read (both forbid crossing).
+  - 14 days: the budget prices the same intermediate SUV as `oman-10-days` (USD 42 a day); no 4x4 day rate is readable
+    as text on Discover Cars. Jebel Shams Resort is at KAYAK's lowest listed USD 121 (USD 163 and 192 were shown for
+    recent dates). The driving total (about 1,100 km with the climb) is not reconciled with the ten-day guide's 1,060 km.
+    How Oman counts the 14 visa-free days is not stated on fm.gov.om. Clock times in the day plans are planning advice.
+  - Taxi distances behind the Muscat estimates in the overland budget are the writer's map estimates.
+  - Facts shared with reviewed Oman and UAE guides were reused with their source entries and not all re-read.
+  - Source lists are long (about 57 and 86); pruning is left to the checker.
+  - No link to the two drafts was added to existing guides (`related`, inline), because a link to an unpublished
+    guide fails the link check; add them when the drafts are published. `transport-oman` does not mention routes 202/203.
+- Blocked or unreadable pages (not got around): mwasalat.om (empty response), srta.gov.ae (client error), RTA Wojhati
+  (empty), emirates.com, omanair.com, flydubai.com, sixt, viator.com (403), travel.state.gov (403), kayak.ae for Danat.
+- Scratch (not committed): `.work/build/`, `.work/photos/oman/`, `.work/maps/`, `.work/score/`.
 ## Corrections 2026-11-29
 
 English fixes from the region-data checks (plan `.work/region/guide-fixes-plan.md`), applied by Claude on the branch `local-guide-fixes`. Guides changed (6): `best-time-oman`, `festivals-and-events-oman`, `oman-10-days`, `oman-food`, `oman-trip-cost`, `sur-and-ras-al-jinz`. Each has `modifiedAt` 2026-11-29 and a `review.notes` line; the claims ledger was re-extracted and `claims.py check oman` passes.
