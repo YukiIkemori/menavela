@@ -40,7 +40,7 @@
    "title": "Mutrah: promenada, suk i fort",
    "paragraphs": [
     "**Mutrah Corniche** okrąża łukiem stary port, z bielonymi domami i meczetami po jednej stronie, falochronem po drugiej i brązowymi górami w tle. To miejsce na spacer o zmierzchu, kiedy upał odpuszcza, a rodziny wychodzą na promenadę.",
-    "**Suk Mutrah** zaczyna się od promenady: to kryty labirynt uliczek, w którym sklepy tego samego rodzaju skupiają się obok siebie. W epoce żaglowców był punktem handlowym między Muscatem, Indiami, Chinami i Europą. Dziś sprzedaje się tu tkaniny, przyprawy, omańskie srebro, sztylety khanjar i kadzidło z Zufaru, którego używa się w omańskich domach.",
+    "**Suk Mutrah** zaczyna się od promenady: to kryty labirynt uliczek, w którym sklepy tego samego rodzaju skupiają się obok siebie. W epoce żaglowców był punktem handlowym między Muscatem, Indiami, Chinami i Europą. Dziś sprzedaje się tu tkaniny, przyprawy, omańskie srebro, sztylety khanjar i kadzidło z Dhofaru, którego używa się w omańskich domach.",
     "**Fort Mutrah** stoi na skale nad promenadą. Zbudowali go Portugalczycy w latach 80. XVI wieku, a władcy z dynastii Ya'arubah przebudowali go w latach 1624–1742. Szczyt wieńczy duża okrągła wieża, a na zachodzie i północy stoją dwie mniejsze. Z murów patrzysz prosto w dół na port i suk. Fort jest otwarty codziennie od 08:00 do 23:00; dorośli niebędący rezydentami płacą OMR 3, a dzieci niebędące rezydentami OMR 2."
    ]
   },
@@ -115,7 +115,7 @@
   },
   {
    "name": "Omańska chałwa",
-   "description": "Gęsty, lśniący słodycz gotowany ze skrobi, cukru, ghee, wody różanej, szafranu, kardamonu i orzechów, podawany gościom do kawy i sprzedawany w wersji ciemnej, daktylowej i kadzidłowej.",
+   "description": "Gęsty, lśniący przysmak gotowany ze skrobi, cukru, ghee, wody różanej, szafranu, kardamonu i orzechów, podawany gościom do kawy i sprzedawany w wersji ciemnej, daktylowej i kadzidłowej.",
    "whereToLook": "Sklepy z chałwą w całym Muscacie; najwięcej ludzi jest w nich w dniach przed Id.",
    "mealPlan": "Kup małe pudełko na drogę do Nizwy albo Suru.",
    "caution": "Chałwa zawiera orzechy i ghee."
@@ -171,7 +171,7 @@
    "supports": "Ponad 7 000 obiektów, w tym instrumenty żeglarskie i wczesne rękopisy islamskie; 14 galerii (według opisu w wykazie); aplikacja OTaxi."
   },
   {
-   "label": "Experience Oman: fort Muttrah",
+   "label": "Experience Oman: fort Mutrah",
    "supports": "Zbudowany przez Portugalczyków w latach 80. XVI wieku, przebudowany przez władców z dynastii Al Ya'arubah w latach 1624–1742; centralna wieża i dwie mniejsze wieże na zachodzie i północy; otwarty codziennie w godzinach 08:00–23:00; dorośli niebędący rezydentami OMR 3, dzieci niebędące rezydentami OMR 2."
   },
   {
@@ -196,11 +196,11 @@
   },
   {
    "label": "Oman Observer: A complete guide to Muttrah Souq",
-   "supports": "Sklepy tego samego rodzaju zgrupowane razem; kadzidło z Zufaru; omańskie srebro; sztylety khanjar."
+   "supports": "Sklepy tego samego rodzaju zgrupowane razem; kadzidło z Dhofaru; omańskie srebro; sztylety khanjar."
   },
   {
    "label": "Bait Al Luban: karta dań",
-   "supports": "Omańska restauracja na Muttrah Corniche; karta wymienia shuwę (marynowane mięso pieczone w podziemnym palenisku, podawane z ryżem qabuli), zupę rybną papllo z pomidorami i kurkumą oraz mini mishkaki."
+   "supports": "Omańska restauracja na Mutrah Corniche; karta wymienia shuwę (marynowane mięso pieczone w podziemnym palenisku, podawane z ryżem qabuli), zupę rybną papllo z pomidorami i kurkumą oraz mini mishkaki."
   },
   {
    "label": "Oman Observer: 6 foods to try in Oman",
@@ -231,7 +231,7 @@
    "supports": "Ceremonialny pałac sułtana Kabusa, znany z niebiesko-złotej fasady."
   },
   {
-   "label": "Auswärtiges Amt: Oman, Reise- und Sicherheitshinweise",
+   "label": "Niemieckie Federalne Ministerstwo Spraw Zagranicznych (Auswärtiges Amt): Oman, Reise- und Sicherheitshinweise",
    "supports": "Niemcy odradzają podróże do eksklawy Musandam nad Cieśniną Ormuz i do bezpośredniego regionu przygranicznego z Jemenem (stan na 28.11.2026)."
   },
   {
@@ -280,7 +280,7 @@
   }
  ],
  "airport": {
-  "name": "Międzynarodowy port lotniczy Muscat",
+  "name": "Międzynarodowe lotnisko w Muscacie",
   "onward": "Pojedź taksówką lotniskową do hotelu albo autobusem Mwasalat linii 1B, a potem linii 4 w stronę Starego Muscatu. Przewodnik po transporcie omawia wynajem samochodu."
  },
  "photos": {
@@ -297,8 +297,8 @@
    "caption": "Droga wzdłuż promenady w Mutrah"
   },
   "muscat-4": {
-   "alt": "Kryta uliczka suku Muttrah ze sklepami pod zdobionym sufitem",
-   "caption": "Wnętrze suku Muttrah"
+   "alt": "Kryta uliczka suku Mutrah ze sklepami pod zdobionym sufitem",
+   "caption": "Wnętrze suku Mutrah"
   },
   "muscat-5": {
    "alt": "Niebiesko-złota fasada pałacu Al Alam za bramą w Starym Muscacie",

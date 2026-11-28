@@ -12,7 +12,7 @@
  "duration": "Pięć baz: Muscat 2 noce, Nizwa 2, Wahiba Sands 1, Sur 1; przy dziesięciu dniach dodaj Jebel Akhdar 1 i jeszcze 2 noce w Muscacie",
  "base": "Mutrah lub Qurum w Muscacie; Nizwa w pobliżu fortu; Saiq na Jebel Akhdar; obóz w pobliżu Al Wasil i Bidiyah na Wahiba Sands; Sur lub Ras al Jinz",
  "season": "Ta pętla to podróż zimowa: Experience Oman podaje, że zima w Omanie trwa od listopada do początku marca i jest idealna na trekking i biwakowanie. Na Jebel Akhdar i Jebel Shams jest nawet o 15°C chłodniej niż na nizinach.",
- "stayText": "Trzy hotele w każdej bazie, od tanich po droższe. Rezerwuj je w kolejności trasy, a potem porównaj łączną cenę dla swoich dat w {places}.",
+ "stayText": "Trzy hotele w każdej bazie, od tanich po droższe. Rezerwuj je w kolejności trasy, a potem porównaj łączną cenę dla swoich dat: {places}.",
  "keywords": [
   "gdzie spać w Omanie",
   "gdzie spać w Muscacie",
@@ -36,7 +36,7 @@
   {
    "title": "Muscat: port w Mutrah albo plaża w Qurum",
    "paragraphs": [
-    "Muscat to długie miasto rozciągnięte wzdłuż wybrzeża między górami a morzem, więc wybierz, na którym jego końcu chcesz mieszkać. Mutrah to dawny port: nadmorska promenada okrąża zatokę portową, odchodzi od niej Mutrah Souq, a na skale powyżej stoi fort Mutrah. Stary Muscat z pałacem Al Alam i fortem Al Mirani leży około 4 km dalej na wschód. Śpij tutaj, jeśli chcesz wieczorem wyjść pieszo na suk i zobaczyć port o wschodzie słońca. Qurum i Shatti al Qurum, na zachodzie, to plażowy koniec miasta z długą piaszczystą plażą; leżą też bliżej lotniska i Wielkiego Meczetu Sułtana Kabusa.",
+    "Muscat to długie miasto rozciągnięte wzdłuż wybrzeża między górami a morzem, więc wybierz, na którym jego końcu chcesz mieszkać. Mutrah to dawny port: nadmorska promenada okrąża zatokę portową, odchodzi od niej suk w Mutrah, a na skale powyżej stoi fort Mutrah. Stary Muscat z pałacem Al Alam i fortem Al Mirani leży około 4 km dalej na wschód. Śpij tutaj, jeśli chcesz wieczorem wyjść pieszo na suk i zobaczyć port o wschodzie słońca. Qurum i Shatti al Qurum, na zachodzie, to plażowy koniec miasta z długą piaszczystą plażą; leżą też bliżej lotniska i Wielkiego Meczetu Sułtana Kabusa.",
     "W Mutrah **Mutrah Hotel** to prosty tani wybór, a **Marina Hotel** to stopień wyżej, w średniej klasie. Jeśli chcesz pokoju z wyższej półki za Starym Muscatem, **Al Bustan Palace, A Ritz-Carlton Hotel** ma własną plażę u stóp gór.",
     "Na końcu od strony Qurum **Qurum Beach Hotel** to tani wybór, a **Crowne Plaza Muscat** to wybór średniej klasy. **InterContinental Muscat** w Shatti al Qurum to wybór z wyższej półki. [Przewodnik po Muscacie](oman/muscat) opisuje zabytki miasta, plaże i całodniowy rejs na wyspy Daymaniyat.",
     "Z lotniska weź taksówkę albo odbierz wynajęte auto zaraz po przylocie; [przewodnik po transporcie](oman/transport-oman) opisuje wynajem aut, autobusy Mwasalat i przepisy drogowe."
@@ -69,7 +69,7 @@
   {
    "title": "Sur i Ras al Jinz: miasto dau albo plaża żółwi",
    "paragraphs": [
-    "Sur to dawne miasto stoczniowe wschodniego wybrzeża: stocznia dau z galerią poświęconą temu rzemiosłu oraz uliczki i latarnia morska Al Ayjah. Noc tutaj spędza się dla żółwi zielonych, które składają jaja w Ras al Jinz, za Ras al Hadd; według Experience Oman to około 35 km od centrum Suru, więc wybierz między pokojem w mieście a pokojem w samym rezerwacie.",
+    "Sur to dawne miasto stoczniowe wschodniego wybrzeża: stocznia dau z galerią poświęconą temu rzemiosłu oraz uliczki i latarnia morska Al Ayjah. Noc tutaj spędza się dla żółwi zielonych, które składają jaja w Ras al Jinz, za Ras al Hadd, które według Experience Oman leży około 35 km od centrum Suru, więc wybierz między pokojem w mieście a pokojem w samym rezerwacie.",
     "W mieście **Sur Hotel** to tani wybór, a **Best Western Sur** (dawny Sur Plaza Hotel) to wybór średniej klasy. **Ras Al Jinz Turtle Reserve** ma własne pokoje w rezerwacie, więc po wieczornej wycieczce wracasz pieszo do łóżka, zamiast jechać po ciemku z powrotem do Suru. Jego cena obejmuje śniadanie w formie bufetu, wyjścia do żółwi wieczorem i o świcie oraz centrum dla zwiedzających, więc pokój w rezerwacie od USD 84 za noc dla dwóch osób wypada korzystnie w porównaniu z pokojem w Surze plus wyjście do żółwi za OMR 12 od dorosłego turysty. [Przewodnik po Surze i Ras al Jinz](oman/sur-and-ras-al-jinz) opisuje oglądanie żółwi, bilety i godziny.",
     "7. dnia nadmorska droga prowadzi cię z Suru z powrotem do Muscatu obok Wadi Shab i zapadliska Bimmah, więc nie potrzebujesz noclegu między nimi."
    ]
@@ -77,8 +77,8 @@
   {
    "title": "Salalah i Musandam: osobne podróże objęte ostrzeżeniami",
    "paragraphs": [
-    "Do Salalah w Dhofarze na południowym wybrzeżu i do Musandamu, półwyspu nad Cieśniną Ormuz, dociera się samolotem z Muscatu; leżą one z dala od północnej pętli. Żadne z nich nie jest bazą na naszych trasach z powodu ostrzeżeń dla podróżnych dotyczących obu. Stanowiska rządów się różnią: Kanada odradza wszelkie podróże do całego Omanu, które nie są niezbędne; Francja odradza podróże do regionu Salalah, do Duqm, na Musandam i w rejon granicy z Jemenem, chyba że z bezwzględnie ważnego powodu; Niemcy odradzają podróże na Musandam i w bezpośredni rejon przygraniczny z Jemenem; Wielka Brytania ostrzega przed napięciami w regionie, które mogą w krótkim czasie doprowadzić do zamknięcia przestrzeni powietrznej. Przed rezerwacją przeczytaj [zdrowie i bezpieczeństwo](oman/health-and-safety-oman) oraz ostrzeżenia własnego rządu.",
-    "Jeśli jedziesz tam z bezwzględnie ważnego powodu, [przewodnik po Salalah](oman/salalah) i [przewodnik po Musandamie](oman/musandam) opisują bazy i sezon."
+    "Do Salalah w Dhofarze na południowym wybrzeżu i do Musandamu, półwyspu nad Cieśniną Ormuz, dociera się samolotem z Muscatu; leżą one z dala od północnej pętli. Żadne z nich nie jest bazą na naszych trasach z powodu ostrzeżeń dla podróżnych dotyczących obu. Stanowiska rządów się różnią: Kanada odradza wszelkie podróże do całego Omanu, które nie są niezbędne; Francja odradza podróże do regionu Salalah, do Duqm, na Musandam i w rejon granicy z Jemenem, chyba że z ważnego, nieodzownego powodu; Niemcy odradzają podróże na Musandam i w bezpośredni rejon przygraniczny z Jemenem; Wielka Brytania ostrzega przed napięciami w regionie, które mogą w krótkim czasie doprowadzić do zamknięcia przestrzeni powietrznej. Przed rezerwacją przeczytaj [zdrowie i bezpieczeństwo](oman/health-and-safety-oman) oraz ostrzeżenia własnego rządu.",
+    "Jeśli jedziesz tam z ważnego, nieodzownego powodu, [przewodnik po Salalah](oman/salalah) i [przewodnik po Musandamie](oman/musandam) opisują bazy i sezon."
    ]
   }
  ],
@@ -105,7 +105,7 @@
   },
   {
    "q": "Czy Salalah i Musandam są na pętli dla pierwszej podróży?",
-   "a": "Nie. Dociera się do nich samolotem z Muscatu; Francja odradza podróże do regionu Salalah i na Musandam, chyba że z bezwzględnie ważnego powodu, a Niemcy odradzają podróże na Musandam."
+   "a": "Nie. Dociera się do nich samolotem z Muscatu; Francja odradza podróże do regionu Salalah i na Musandam, chyba że z ważnego, nieodzownego powodu, a Niemcy odradzają podróże na Musandam."
   }
  ],
  "food": [],
@@ -223,18 +223,18 @@
  "sources": [
   {
    "label": "France Diplomatie: Oman, ostatnie informacje i alerty (Dernières minutes et alertes)",
-   "supports": "Aktualizacja z 29 października 2026: podróże do regionów Salalah, Duqm i Musandam oraz w rejon granicy z Jemenem odradzane, chyba że z bezwzględnie ważnego powodu"
+   "supports": "Aktualizacja z 29 października 2026: podróże do regionów Salalah, Duqm i Musandam oraz w rejon granicy z Jemenem odradzane, chyba że z ważnego, nieodzownego powodu"
   },
   {
    "label": "Rząd Kanady: ostrzeżenia dla podróżnych do Omanu",
    "supports": "Unikaj podróży do Omanu, które nie są niezbędne, z powodu niestabilnej sytuacji bezpieczeństwa w regionie; nie zbliżaj się do granicy z Jemenem; ostatnia aktualizacja 6 sierpnia 2026"
   },
   {
-   "label": "UK FCDO: porady dla podróżnych do Omanu",
+   "label": "Brytyjskie Ministerstwo Spraw Zagranicznych (FCDO): porady dla podróżnych do Omanu",
    "supports": "Napięcia w regionie: możliwe odwołania lotów, zamknięcia przestrzeni powietrznej i zakłócenia w podróży; lotniska i przestrzeń powietrzna mogą zostać zamknięte w krótkim czasie"
   },
   {
-   "label": "Auswärtiges Amt: Oman, wskazówki dotyczące podróży i bezpieczeństwa (Reise- und Sicherheitshinweise)",
+   "label": "Niemieckie Federalne Ministerstwo Spraw Zagranicznych (Auswärtiges Amt): Oman, wskazówki dotyczące podróży i bezpieczeństwa (Reise- und Sicherheitshinweise)",
    "supports": "Stan na 28 listopada 2026: odradza się podróże do eksklawy Musandam nad Cieśniną Ormuz i w bezpośredni rejon przygraniczny z Jemenem; droga Muscat–Salalah ma 1000 km długości"
   },
   {
@@ -318,11 +318,11 @@
    "supports": "Zima w Omanie trwa od listopada do początku marca i jest idealna na trekking i biwakowanie; na Jabal Akhdar i Jabal Shams jest nawet o 15°C chłodniej niż na nizinach"
   },
   {
-   "label": "Ras Al Jinz Turtle Reserve: zakwaterowanie",
+   "label": "Rezerwat żółwi Ras Al Jinz: zakwaterowanie",
    "supports": "31 kwater, pokoje Carapace i ekonamioty na pobliskim wzgórzu; ceny obejmują śniadanie w formie bufetu, oglądanie żółwi wieczorem i o świcie oraz wstęp do centrum dla zwiedzających; ceny zależą od sezonu i dnia tygodnia"
   },
   {
-   "label": "Ras Al Jinz Turtle Reserve: o nas",
+   "label": "Rezerwat żółwi Ras Al Jinz: o nas",
    "supports": "Ras Al Jinz w Ras Al Hadd na wschodnim wybrzeżu Półwyspu Arabskiego; plaża znana z gniazd zagrożonego żółwia zielonego; jedyne oficjalne miejsce, w którym publiczność może oglądać składanie jaj"
   },
   {
@@ -342,7 +342,7 @@
    "supports": "Stoczniowe dziedzictwo Suru; galeria stoczni dau (Dhow Factory); uliczki i latarnia morska Al Ayjah"
   },
   {
-   "label": "UK FCDO: Oman, bezpieczeństwo",
+   "label": "Brytyjskie Ministerstwo Spraw Zagranicznych (FCDO): Oman, bezpieczeństwo",
    "supports": "Wyjazdy na pustynię i w góry mogą być niebezpieczne, chyba że jedziesz dobrze wyposażonym pojazdem z napędem na cztery koła"
   },
   {
@@ -358,7 +358,7 @@
    "supports": "W dystrykcie Ras Al Hadd, około 35 kilometrów od centrum Suru."
   },
   {
-   "label": "Ras Al Jinz Turtle Reserve: oglądanie żółwi",
+   "label": "Rezerwat żółwi Ras Al Jinz: oglądanie żółwi",
    "supports": "Dorosły turysta (od 12 lat) OMR 12; nocne oglądanie od 21:00; rezerwacje przez dział rezerwacji."
   },
   {
@@ -371,7 +371,7 @@
   },
   {
    "label": "KAYAK: Al Bustan Palace, A Ritz-Carlton Hotel",
-   "supports": "Oferty od USD 237 za noc, cena za noc z opłatami, 2 gości, 1 pokój; 5 gwiazdek; u stóp gór Al Hajar, z widokiem na Zatokę Omańską, na ponad pół mili plaży; 250 pokoi i apartamentów; w pobliżu m.in. Muzeum Narodowe i Bait Al Zubair."
+   "supports": "Oferty od USD 237 za noc, cena za noc z opłatami, 2 gości, 1 pokój; 5 gwiazdek; u stóp gór Al Hajar, z widokiem na Morze Omańskie, na ponad pół mili plaży; 250 pokoi i apartamentów; w pobliżu m.in. Muzeum Narodowe i Bait Al Zubair."
   }
  ],
  "airport": {

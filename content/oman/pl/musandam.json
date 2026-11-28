@@ -13,13 +13,13 @@
  "base": "Khasab, w pobliżu portu",
  "season": "Musandam to cel na zimę: omańska zima trwa od listopada do początku marca, a najbardziej ruchliwe miesiące National Ferries Company na Musandamie to okres od listopada do lutego. Latem, od czerwca do sierpnia, na nizinach jest 35–45°C.",
  "cta": "Najpierw przeczytaj zalecenia swojego rządu; jeśli jedziesz, zarezerwuj lot lub prom do Khasabu, potem dwie noce w mieście i dzień na łodzi dau.",
- "stayText": "Porównaj noclegi w {places}. Obie noce spędź w Khasabie, w pobliżu portu, z którego wypływają łodzie dau.",
+ "stayText": "Porównaj noclegi: {places}. Obie noce spędź w Khasabie, w pobliżu portu, z którego wypływają łodzie dau.",
  "keywords": [
   "Musandam zalecenia dla podróżnych",
   "Khasab rejs łodzią dau",
   "Khor Ash Sham",
   "Wyspa Telegraficzna Musandam",
-  "fort Khasab",
+  "zamek Khasab",
   "gdzie spać w Khasabie"
  ],
  "sections": [
@@ -91,7 +91,7 @@
    "mealPlan": "Iftar w czasie ramadanu albo świąteczny obiad."
   },
   {
-   "name": "Omańska halwa",
+   "name": "Omańska chałwa",
    "description": "Lepki deser z cukru, szafranu i wody różanej, ulubiony przez Omańczyków i często podawany na deser po wieczornym posiłku.",
    "whereToLook": "Cukiernie w Khasabie.",
    "mealPlan": "Po kolacji."
@@ -122,7 +122,7 @@
    "supports": "Aktualizacja z 29 października 2026: odradza podróże do regionów Salalah, Duqm i Musandam oraz na pogranicze z Jemenem, chyba że z ważnego, nieodzownego powodu"
   },
   {
-   "label": "Auswärtiges Amt: Oman, Reise- und Sicherheitshinweise",
+   "label": "Niemieckie Federalne Ministerstwo Spraw Zagranicznych (Auswärtiges Amt): Oman, wskazówki dotyczące podróży i bezpieczeństwa (Reise- und Sicherheitshinweise)",
    "supports": "Stan na 28 listopada 2026: odradza się podróże do eksklawy Musandam nad Cieśniną Ormuz i do bezpośredniego pogranicza z Jemenem"
   },
   {
@@ -130,7 +130,7 @@
    "supports": "Unikaj podróży do Omanu, które nie są niezbędne, z powodu niestabilnej sytuacji bezpieczeństwa w regionie; ostatnia aktualizacja 6 sierpnia 2026"
   },
   {
-   "label": "UK FCDO: porady dla podróżnych do Omanu",
+   "label": "Brytyjskie Ministerstwo Spraw Zagranicznych (FCDO): porady dla podróżnych do Omanu",
    "supports": "Napięcia w regionie: możliwe odwołania lotów, zamknięcia przestrzeni powietrznej i zakłócenia w podróży; lotniska i przestrzeń powietrzna mogą zostać zamknięte w krótkim czasie"
   },
   {
@@ -143,7 +143,7 @@
   },
   {
    "label": "Oman Observer: Różnorodna kuchnia odzwierciedla bogatą historię i dziedzictwo Omanu (11 kwietnia 2023)",
-   "supports": "Tradycyjna kuchnia omańska korzysta z lokalnych składników, takich jak ryby, ryż i daktyle; harees z łamanej pszenicy i mięsa gotowane przez kilka godzin, doprawiane ghee, cynamonem i kardamonem, podawane z daktylami; halwa z cukru, szafranu i wody różanej, ulubiony deser często podawany po wieczornym posiłku; luqaimat, smażone kulki z ciasta polane syropem"
+   "supports": "Tradycyjna kuchnia omańska korzysta z lokalnych składników, takich jak ryby, ryż i daktyle; harees z łamanej pszenicy i mięsa gotowane przez kilka godzin, doprawiane ghee, cynamonem i kardamonem, podawane z daktylami; chałwa z cukru, szafranu i wody różanej, ulubiony deser często podawany po wieczornym posiłku; luqaimat, smażone kulki z ciasta polane syropem"
   },
   {
    "label": "Khasab Tours: wycieczki na Musandamie",
@@ -171,7 +171,7 @@
   },
   {
    "label": "Khasab Tours: rejs łodzią dau, łódź wspólna (cały dzień)",
-   "supports": "Miejsce wypłynięcia port w Khasabie; przybycie o 09:00, wypłynięcie o 09:30, powrót o 16:00; obserwacja delfinów; pływanie i snorkeling przy wyspach Telegraph i Seebi; obiad w formie bufetu, owoce, napoje bezalkoholowe, herbata i kawa; sprzęt do snorkelingu (maska i płetwy), kamizelki ratunkowe i ręczniki; odbiór z hotelu na życzenie; od 20 OMR od osoby dorosłej."
+   "supports": "Miejsce wypłynięcia port w Khasabie; przybycie o 09:00, wypłynięcie o 09:30, powrót o 16:00; obserwacja delfinów; pływanie i snorkeling przy Wyspie Telegraficznej i wyspie Seebi; obiad w formie bufetu, owoce, napoje bezalkoholowe, herbata i kawa; sprzęt do snorkelingu (maska i płetwy), kamizelki ratunkowe i ręczniki; odbiór z hotelu na życzenie; od OMR 20 od osoby dorosłej."
   },
   {
    "label": "Khasab Tours: rejs łodzią dau, pół dnia",
@@ -194,7 +194,7 @@
    "supports": "Przejazd klimatyzowanym autobusem z Ras al-Chajma do Khasabu z pomocą na granicy; kopie paszportów co najmniej 24 godziny przed wycieczką."
   },
   {
-   "label": "Experience Oman (Ministerstwo Dziedzictwa i Turystyki): fort w Khasabie",
+   "label": "Experience Oman (Ministerstwo Dziedzictwa i Turystyki): zamek w Khasabie",
    "supports": "Zbudowany na początku XVII wieku za imama Nasira bin Murshida Al-Ya’rubiego; na wybrzeżu Khasabu z widokiem na Cieśninę Ormuz; kwadratowy, cztery narożne wieże, dwie kondygnacje, jedno główne wejście; masywna wieża centralna niegdyś używana na armaty, najstarsza część; bait al-qufl i letni domek z liści palmowych; armaty i łodzie; otwarty codziennie od 08:00 do 18:00; bilety w recepcji na miejscu."
   },
   {
@@ -224,8 +224,8 @@
    "caption": "Khor Ash Sham, zatoka, do której płynie się łodzią dau z Khasabu"
   },
   "musandam-2": {
-   "alt": "Okrągła wieża fortu w Khasabie z palmami na pierwszym planie",
-   "caption": "Fort w Khasabie"
+   "alt": "Okrągła wieża zamku w Khasabie z palmami na pierwszym planie",
+   "caption": "Zamek w Khasabie"
   },
   "musandam-3": {
    "alt": "Delfiny płynące tuż pod powierzchnią w przejrzystej wodzie Khor Ash Sham",

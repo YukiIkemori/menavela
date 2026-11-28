@@ -13,7 +13,7 @@
  "base": "Własne pokoje rezerwatu żółwi Ras al Jinz albo miasto Sur i dojazd za Ras al Hadd",
  "season": "Rezerwat organizuje wyjścia do żółwi z przewodnikiem każdej nocy. Jego kierownik przewodników podaje, że sezon gniazdowania trwa od czerwca do października, a zimą na brzeg wychodzi mniej żółwi. Rezerwat wskazuje okres od maja do września jako najlepszy na oglądanie wykluwających się młodych i nazywa pogodę w Ras al Hadd przyjemną przez cały rok, ze średnią od 25 °C do 36 °C latem.",
  "cta": "Zarezerwuj pokój w rezerwacie żółwi Ras al Jinz albo wieczorne wyjście z pokojem w Surze, a potem zaplanuj wokół tego popołudnie w Surze i nadmorską drogę powrotną.",
- "stayText": "Porównaj pokoje w {places}. Śpij w Ras al Jinz, żeby mieć oba wyjścia do żółwi, albo w Surze, żeby mieć miasto i wieczorne wyjście.",
+ "stayText": "Porównaj pokoje: {places}. Śpij w Ras al Jinz, żeby mieć oba wyjścia do żółwi, albo w Surze, żeby mieć miasto i wieczorne wyjście.",
  "keywords": [
   "rezerwat żółwi Ras al Jinz",
   "Ras al Jinz bilety",
@@ -156,23 +156,23 @@
  ],
  "sources": [
   {
-   "label": "Ras Al Jinz Turtle Reserve: oglądanie żółwi",
+   "label": "Rezerwat żółwi Ras Al Jinz: oglądanie żółwi",
    "supports": "Opłaty dla osób nienocujących w rezerwacie (dorosły turysta od 12 lat OMR 12, dziecko 6–12 lat OMR 6, poniżej 6 lat bezpłatnie; mieszkańcy OMR 8/4; obywatele Omanu OMR 3/1 z dokumentem tożsamości); goście rezerwatu mają oglądanie o świcie i wieczorem w cenie; oglądanie nocne od 21:00 z przyjazdem najpóźniej o 20:30, oglądanie o świcie od 05:00 z przyjazdem najpóźniej o 04:45; godziny mogą się zmieniać w zależności od sezonu i należy je potwierdzić; najlepszy czas na wylęg od maja do września; w Ras al Hadd latem średnio od 25 do 36 °C; jedyne legalne miejsce oglądania żółwi w Omanie; w Omanie żyją cztery gatunki żółwi."
   },
   {
-   "label": "Ras Al Jinz Turtle Reserve: o Ras Al Jinz",
+   "label": "Rezerwat żółwi Ras Al Jinz: o Ras Al Jinz",
    "supports": "Prawdopodobnie najważniejsze skupisko gniazd żółwia zielonego na Oceanie Indyjskim; rezerwat ustanowiony dekretem królewskim w 1996 roku; Turtle Centre od 2008 roku; wyjścia z przewodnikiem każdej nocy; fotografowanie z lampą błyskową i światła samochodów wśród zagrożeń; zarządzany przez Omran."
   },
   {
-   "label": "Ras Al Jinz Turtle Reserve: zakwaterowanie",
+   "label": "Rezerwat żółwi Ras Al Jinz: zakwaterowanie",
    "supports": "31 kwater: 17 pokoi Carapace z dwoma pojedynczymi łóżkami lub łóżkiem małżeńskim, 2 pokoje z łóżkami piętrowymi i 15 ekonamiotów na wzgórzu, wszystkie klimatyzowane i z łazienką; ceny obejmują śniadanie w formie bufetu, oglądanie żółwi wieczorem i o świcie, centrum dla zwiedzających, podatek i obsługę; ceny zależą od sezonu i dnia tygodnia."
   },
   {
-   "label": "Ras Al Jinz Turtle Reserve: udogodnienia",
+   "label": "Rezerwat żółwi Ras Al Jinz: udogodnienia",
    "supports": "Centrum dla zwiedzających o cyklu życia żółwia i archeologii Ras al Jinz, otwarte codziennie od 09:00 do 20:30, wstęp płatny; plaża zamknięta od 17:00 do 08:00, wstęp tylko za zgodą rezerwatu i po uiszczeniu opłaty; biwakowanie od Ras al Hadd do Ruwais tylko 200 m od plaży, obserwowanie żółwi z obozowisk zabronione."
   },
   {
-   "label": "OMRAN Group: Ras Al Jinz Turtle Reserve",
+   "label": "OMRAN Group: Rezerwat żółwi Ras Al Jinz",
    "supports": "Rezerwat w Ras al Hadd, ustanowiony dekretem królewskim w 1996 roku, z Turtle Centre założonym w 2008 roku i wyjściami z przewodnikiem każdego wieczoru."
   },
   {
@@ -237,7 +237,7 @@
   },
   {
    "label": "France Diplomatie: Oman, porady dla podróżnych (conseils aux voyageurs)",
-   "supports": "Podróże do regionu Salalah, do Duqm, na Musandam i w rejon granicy z Jemenem odradzane, chyba że z bezwzględnie ważnego powodu."
+   "supports": "Podróże do regionu Salalah, do Duqm, na Musandam i w rejon granicy z Jemenem odradzane, chyba że z ważnego, nieodzownego powodu."
   },
   {
    "label": "Niemieckie Federalne Ministerstwo Spraw Zagranicznych: Oman, wskazówki dotyczące podróży i bezpieczeństwa (po niemiecku)",
@@ -253,7 +253,7 @@
   },
   {
    "label": "Oman Observer: obszar turystyczny Wadi Shab, czego mogą się teraz spodziewać zwiedzający (25 października 2023)",
-   "supports": "W zależności od poziomu wody zwiedzający przeprawiają się łodzią na drugą stronę od parkingu za symboliczną opłatą, która obejmuje drogę powrotną."
+   "supports": "W zależności od poziomu wody zwiedzający przeprawiają się łodzią od parkingu na drugi brzeg za symboliczną opłatą, która obejmuje drogę powrotną."
   },
   {
    "label": "Experience Oman (Ministerstwo Dziedzictwa i Turystyki): cuda miast, plaż, pustyń i gór (plan podróży własnym autem)",

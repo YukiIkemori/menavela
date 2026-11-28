@@ -13,7 +13,7 @@
  "base": "Obóz na północnym skraju pustyni, na południe od Al Wasil i Bidiyah",
  "season": "Najlepszy czas na odwiedzenie pustyni to okres od września do kwietnia. Latem dni są skrajnie gorące, a Wielka Brytania ostrzega, że ekstremalny upał powodował w Omanie zgony. Latem zostaw wydmy na wczesny poranek i wieczór.",
  "cta": "Zarezerwuj jedną noc w obozie w pobliżu Al Wasil lub Bidiyah, a potem wyjedź wcześnie z Nizwy, żeby po drodze zatrzymać się w Wadi Bani Khalid.",
- "stayText": "Porównaj obozy w pobliżu {places}. Jedna noc na skraju pustyni wystarczy na zachód słońca, gwiazdy i wschód słońca.",
+ "stayText": "Porównaj obozy: {places}. Jedna noc na skraju pustyni wystarczy na zachód słońca, gwiazdy i wschód słońca.",
  "keywords": [
   "Wahiba Sands obóz na pustyni",
   "Sharqiyah Sands",
@@ -33,7 +33,7 @@
   {
    "title": "Gdzie na pustyni spać",
    "paragraphs": [
-    "Obozy leżą przy zjazdach z drogi między Al Wasil a Bidiyah, na północnym skraju pustyni. Obóz blisko drogi oznacza krótki dojazd i łatwy wyjazd następnego ranka. Obóz dalej wśród wydm jest cichszy, ale transfer po piasku trwa dłużej.",
+    "Drogi do obozów odbijają od szosy między Al Wasil a Bidiyah w głąb północnego skraju pustyni. Obóz blisko drogi oznacza krótki dojazd i łatwy wyjazd następnego ranka. Obóz dalej wśród wydm jest cichszy, ale transfer po piasku trwa dłużej.",
     "To, co obejmuje cena, różni się w zależności od obozu. Sand Delight Camp ma namioty beduińskie z herbatą i kawą przez cały dzień oraz bufety śniadaniowy i kolacyjny. Arabian Oryx Camp ma 112 klimatyzowanych pokoi z balkonami i śniadanie w formie bufetu, a 1000 Nights Camp ma 65 klimatyzowanych jednostek z prysznicami, basen i pełne śniadanie; KAYAK nie wymienia kolacji w cenie tych dwóch obozów, więc zaplanuj w budżecie kolację w obozie. Wszystkie trzy oferują bezpłatny parking. Nasz [przewodnik po noclegach](oman/where-to-stay-oman) wymienia obozy na każdym poziomie wraz z cenami."
    ]
   },
@@ -41,7 +41,7 @@
    "title": "Dojazd: Al Wasil, Bidiyah i piaszczysty szlak",
    "paragraphs": [
     "Al Wasil i Bidiyah leżą przy autostradzie między Ibrą a Surem, a do obozów zjeżdża się z niej na piaszczyste szlaki. Na przykład Sand Delight Camp leży 10 minut jazdy od Al Wasil i 180 km od międzynarodowego lotniska w Muscacie. Nie wjeżdżaj sam na otwarte wydmy: Wielka Brytania zaleca, by w miarę możliwości podróżować w konwoju, mieć ze sobą wodę i telefon oraz zostawić komuś informację o swoich planach.",
-    "Według Experience Oman przejazd między Nizwą a Wahiba Sands to około 231 km i 4 godziny 44 minuty, bez postoju w Wadi Bani Khalid, więc wyjedź z Nizwy wcześnie. Niemcy odradzają jazdę poza Muscatem po zmroku, więc planuj dotrzeć do obozu za dnia. Następnego ranka Sur leży dalej przy tej samej autostradzie, w drodze do żółwi w [Ras al Jinz](oman/sur-and-ras-al-jinz), które według Experience Oman leży około 194 km i 4 godziny 41 minut jazdy od pustyni. [Przewodnik po transporcie](oman/transport-oman) omawia wynajem samochodów i drogi.",
+    "Według Experience Oman przejazd między Nizwą a Wahiba Sands to około 231 km i 4 godziny 44 minuty, bez postoju w Wadi Bani Khalid, więc wyjedź z Nizwy wcześnie. Niemcy odradzają jazdę poza Muscatem po zmroku, więc planuj dotrzeć do obozu za dnia. Następnego ranka Sur leży dalej przy tej samej autostradzie, w drodze do żółwi w [Ras al Jinz](oman/sur-and-ras-al-jinz); według Experience Oman Ras al Jinz leży około 194 km i 4 godziny 41 minut jazdy od pustyni. [Przewodnik po transporcie](oman/transport-oman) omawia wynajem samochodów i drogi.",
     "Przed rezerwacją przeczytaj nasz [przewodnik po zdrowiu i bezpieczeństwie](oman/health-and-safety-oman) oraz zalecenia własnego rządu."
    ]
   },
@@ -107,7 +107,7 @@
   {
    "name": "Shuwa",
    "description": "Mięso marynowane w omańskich przyprawach, zawijane w liście palmowe lub bananowe i pieczone powoli w podziemnym piaskowym piecu nawet do 48 godzin, a potem podawane z ryżem; danie na szczególne okazje, takie jak Id.",
-   "whereToLook": "Bait Al Luban na promenadzie Corniche w Mutrah w Muscacie serwuje je przez cały rok, z ryżem qabuli.",
+   "whereToLook": "Bait Al Luban na Mutrah Corniche w Muscacie serwuje je przez cały rok, z ryżem qabuli.",
    "mealPlan": "Kolacja w Muscacie przed nocą na pustyni lub po niej."
   },
   {
@@ -173,7 +173,7 @@
   },
   {
    "label": "Oman Observer: Omańska qahwa, esencja omańskiej gościnności",
-   "supports": "Qahwa podawana gościom z daktylami, owocami i omańską halwą; przyprawiana szafranem, wodą różaną i kardamonem."
+   "supports": "Qahwa podawana gościom z daktylami, owocami i omańską chałwą; przyprawiana szafranem, wodą różaną i kardamonem."
   },
   {
    "label": "Oman Observer: 6 potraw, których warto spróbować w Omanie",
@@ -184,7 +184,7 @@
    "supports": "Łódź dau Fath Al Khair w Surze (Muzeum Morskie); autostrady Qurayyat–Sur i Bidbid–Sur."
   },
   {
-   "label": "Ras Al Jinz Turtle Reserve: obserwacja żółwi",
+   "label": "Rezerwat żółwi Ras Al Jinz: obserwacja żółwi",
    "supports": "Nocna obserwacja żółwi od 21:00; goście, którzy nie nocują na miejscu, muszą być w rezerwacie najpóźniej o 20:30."
   },
   {
@@ -209,7 +209,7 @@
   },
   {
    "label": "Bait Al Luban: menu",
-   "supports": "Omańska restauracja na promenadzie Corniche w Mutrah; jej menu obejmuje shuwę z ryżem qabuli i qabouli laham."
+   "supports": "Omańska restauracja na Mutrah Corniche; jej menu obejmuje shuwę z ryżem qabuli i qabouli laham."
   }
  ],
  "airport": {
