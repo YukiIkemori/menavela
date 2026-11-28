@@ -3,14 +3,14 @@
  "source": "first-trip-uae",
  "sourceModifiedAt": "2026-11-28",
  "name": "Ensimmäinen matka Arabiemiirikuntiin",
- "province": "Dubai, Sharjah, Abu Dhabi ja Ras al-Khaimah",
+ "province": "Dubai, Sharjah, Abu Dhabi ja Ras Al Khaimah",
  "title": "Ensimmäinen matka Arabiemiirikuntiin: viikko tai kymmenen päivää emiraateissa",
- "description": "Seitsemän vai kymmenen päivää: Dubai, Sharjah, Abu Dhabi, Ras al-Khaimah ja Al Ain – yöt, bussit ja metro, sesonki, maahantulo, lääkkeet, pukeutuminen ja tiedote.",
- "searchIntent": "Valitse, montako päivää vietät Arabiemiirikunnissa, Dubain, Sharjahin, Abu Dhabin, Ras al-Khaimahin ja Al Ainin järjestys, niiden väliset bussit, sesonki, maahantulo- ja lääkesäännöt sekä ajankohtainen matkustustiedote",
- "intro": "Ensimmäinen matka Yhdistyneisiin arabiemiirikuntiin ratkeaa sen mukaan, monessako emiraatissa haluat yöpyä. Dubai ja Abu Dhabi sekä Sharjah päiväretkenä mahtuvat viikkoon; Ras al-Khaimahin vuoret ja Al Ainin keidaskaupunki tekevät siitä kymmenen päivää. Etäisyydet ovat lyhyitä, bussit yhdistävät kaikki pysähdyspaikat molemmilla reiteillä, ja tärkeät päätökset koskevat sesonkia, öitä kussakin kaupungissa ja muutamia lääkkeitä, pukeutumista ja alkoholia koskevia sääntöjä, jotka poikkeavat kotimaan säännöistä.",
- "answer": "Viikon matkalla vietä kuusi yötä (Dubai 4 ja päiväretki Sharjahiin, sitten Abu Dhabi 2); kymmenen päivän matkalla yhdeksän (Dubai 4, Ras al-Khaimah 2, Abu Dhabi 2, Al Ain 1) lokakuun ja maaliskuun välillä. Varaa ensin lennot ja ensimmäisen yön hotelli. Varaa sitten Sheikh Zayed Grand Mosquen verkkokulkulupa, iltainen aavikkosafari Dubai Desert Conservation Reserven hyväksymän järjestäjän kanssa ja, jos käytät valvottua lääkettä, lupa sen tuomiseen maahan; lupa käsitellään yleensä 5 arkipäivässä. Moskeija maksaa AED 10 Arabiemiirikuntien ulkopuolelta tuleville vierailijoille, ja bussi E101 Dubaista Abu Dhabiin maksaa AED 25.",
- "duration": "7 päivää / 6 yötä (Dubai 4, Abu Dhabi 2) tai 10 päivää / 9 yötä (Dubai 4, Ras al-Khaimah 2, Abu Dhabi 2, Al Ain 1)",
- "base": "Dubai ja Abu Dhabi; kymmenen päivän matkalla lisäksi Ras al-Khaimah ja Al Ain, ja Sharjah päiväretkenä Dubaista",
+ "description": "Seitsemän vai kymmenen päivää: Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah ja Al Ain – yöt, bussit ja metro, sesonki, maahantulo, lääkkeet, pukeutuminen ja matkustustiedote.",
+ "searchIntent": "Valitse, montako päivää vietät Arabiemiirikunnissa, Dubain, Sharjahin, Abu Dhabin, Ras Al Khaimahin ja Al Ainin järjestys, niiden väliset bussit, sesonki, maahantulo- ja lääkesäännöt sekä ajankohtainen matkustustiedote",
+ "intro": "Ensimmäinen matka Yhdistyneisiin arabiemiirikuntiin ratkeaa sen mukaan, monessako emiraatissa haluat yöpyä. Dubai ja Abu Dhabi sekä Sharjah päiväretkenä mahtuvat viikkoon; Ras Al Khaimahin vuoret ja Al Ainin keidaskaupunki tekevät siitä kymmenen päivää. Etäisyydet ovat lyhyitä, bussit yhdistävät kaikki pysähdyspaikat molemmilla reiteillä, ja tärkeät päätökset koskevat sesonkia, öitä kussakin kaupungissa ja muutamia lääkkeitä, pukeutumista ja alkoholia koskevia sääntöjä, jotka poikkeavat kotimaan säännöistä.",
+ "answer": "Viikon matkalla vietä kuusi yötä (Dubai 4 ja päiväretki Sharjahiin, sitten Abu Dhabi 2); kymmenen päivän matkalla yhdeksän (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1) lokakuun ja maaliskuun välillä. Varaa ensin lennot ja ensimmäisen yön hotelli. Varaa sitten Sheikh Zayed Grand Mosquen verkkokulkulupa, iltainen aavikkosafari Dubai Desert Conservation Reserven hyväksymän järjestäjän kanssa ja, jos käytät valvottua lääkettä, lupa sen tuomiseen maahan; lupa käsitellään yleensä 5 arkipäivässä. Moskeija maksaa AED 10 Arabiemiirikuntien ulkopuolelta tuleville vierailijoille, ja bussi E101 Dubaista Abu Dhabiin maksaa AED 25.",
+ "duration": "7 päivää / 6 yötä (Dubai 4, Abu Dhabi 2) tai 10 päivää / 9 yötä (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1)",
+ "base": "Dubai ja Abu Dhabi; kymmenen päivän matkalla lisäksi Ras Al Khaimah ja Al Ain, ja Sharjah päiväretkenä Dubaista",
  "season": "Marraskuusta maaliskuuhun; loka- ja huhtikuu ovat lämpimiä, ja toukokuusta syyskuuhun on kesä",
  "cta": "Valitse seitsemän tai kymmenen päivää, lyö päivämäärät lukkoon lokakuun ja maaliskuun väliltä ja varaa sitten ensimmäisen yön hotelli, Grand Mosquen kulkulupa, aavikkosafari ja tarvittaessa lääkelupa.",
  "keywords": [
@@ -25,11 +25,11 @@
   {
    "title": "Seitsemän vai kymmenen päivää: mitä kumpikin pituus antaa",
    "paragraphs": [
-    "Molemmat reitit alkavat Dubaista, tärkeimmästä tuloportista, ja päättyvät Abu Dhabiin tai Al Ainiin. Kysymys on siitä, ovatko Ras al-Khaimahin vuoret ja Al Ainin keitaat kolmen lisäyön arvoisia. Reittikartta näyttää kymmenen päivän reitin; seitsemän päivän reitti jättää Ras al-Khaimahin ja Al Ainin pois ja kulkee suoraan Dubaista Abu Dhabiin."
+    "Molemmat reitit alkavat Dubaista, tärkeimmästä tuloportista, ja päättyvät Abu Dhabiin tai Al Ainiin. Kysymys on siitä, ovatko Ras Al Khaimahin vuoret ja Al Ainin keitaat kolmen lisäyön arvoisia. Reittikartta näyttää kymmenen päivän reitin; seitsemän päivän reitti jättää Ras Al Khaimahin ja Al Ainin pois ja kulkee suoraan Dubaista Abu Dhabiin."
    ],
    "bullets": [
     "**7 päivää / 6 yötä:** Dubai 4, Abu Dhabi 2. [Seitsemän päivän reittiehdotus](uae/uae-7-days) tarjoaa lahden ja souqit, Downtownin ja rannan, päiväretken Sharjahin museoihin ja sitten Grand Mosquen ja Louvren Abu Dhabissa. Lennä kotiin Abu Dhabista (AUH) tai palaa Dubaihin ja lennä DXB:ltä.",
-    "**10 päivää / 9 yötä:** Dubai 4, Ras al-Khaimah 2, Abu Dhabi 2, Al Ain 1. [Kymmenen päivän reittiehdotus](uae/uae-10-days) lisää Jebel Jaisin, maan korkeimman huipun, ja Ras al-Khaimahin rannikon ja päättyy Al Ainin keitaiden ja muinaisten hautojen keskelle. Valitse se, jos haluat vuoret ja keitaat kahden suurkaupungin lisäksi.",
+    "**10 päivää / 9 yötä:** Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1. [Kymmenen päivän reittiehdotus](uae/uae-10-days) lisää Jebel Jaisin, maan korkeimman huipun, ja Ras Al Khaimahin rannikon ja päättyy Al Ainin keitaiden ja muinaisten hautojen keskelle. Valitse se, jos haluat vuoret ja keitaat kahden suurkaupungin lisäksi.",
     "**Alle viikko:** yövy Dubaissa ja tee Sharjahiin ja Abu Dhabiin päiväretket tai jaa neljä tai viisi yötä Dubain ja Abu Dhabin kesken."
    ]
   },
@@ -38,16 +38,16 @@
    "paragraphs": [
     "[Dubai](uae/dubai) on saapumiskaupunki ja pisin oleskelu. Puiset abrat ylittävät lahden Bur Dubaista Deiran souqeille hintaan AED 1. At The Top, Burj Khalifa: näköalatasanteiden liput kerroksiin 124 ja 125 alkavat AED 199:stä. Dubai Desert Conservation Reserven, Arabiemiirikuntien ensimmäisen kansallispuiston, dyynit ovat illan retkikohde aavikolla.",
     "[Sharjah](uae/sharjah) on aivan naapurissa, ja päiväretki keskittyy museoihin ja Heart of Sharjahin vanhaan kaupunkiin. Sharjah Museum of Islamic Civilization Al Majarrahin rannalla Heart of Sharjahissa esittelee yli viisituhatta esinettä eri puolilta islamilaista maailmaa aikakausittain järjestetyissä gallerioissa. Alkoholin juominen tai kuljettaminen on emiraatissa laitonta, joten jätä mahdolliset tax free -pullot Dubain huoneeseesi.",
-    "Kaukana pohjoisessa olevalla [Ras al-Khaimahilla](uae/ras-al-khaimah) on 68 km hiekkaista Persianlahden rannikkoa ja sen takana Hajarvuoret. Jebel Jais kohoaa 1,934 metriin ja on Arabiemiirikuntien korkein huippu. Vuorella on yleensä 10 °C viileämpää kuin emiraatin muissa osissa, joten talviaamuna siellä tarvitset takin.",
+    "Kaukana pohjoisessa olevalla [Ras Al Khaimahilla](uae/ras-al-khaimah) on 68 km hiekkaista Persianlahden rannikkoa ja sen takana Hajarvuoret. Jebel Jais kohoaa 1,934 metriin ja on Arabiemiirikuntien korkein huippu. Vuorella on yleensä 10 °C viileämpää kuin emiraatin muissa osissa, joten talviaamuna siellä tarvitset takin.",
     "[Abu Dhabi](uae/abu-dhabi) on pääkaupunki. Valkoisesta marmorista rakennettu Sheikh Zayed Grand Mosque, jonka rakentaminen aloitettiin vuonna 1996 ja joka avattiin rukoilijoille vuonna 2007, on käynti, jonka ympärille päivä suunnitellaan; varaa sen verkkokulkulupa ja mene myöhään iltapäivällä, jotta voit jäädä auringonlaskun jälkeen. Sisäänpääsy maksaa AED 10 Arabiemiirikuntien ulkopuolelta tuleville vierailijoille. Lauantaista torstaihin moskeija on auki klo 09:00:sta 20:30:een. Perjantaisin se on auki klo 09:00:sta 11:30:een ja klo 14:30:sta 20:30:een, ja ramadanina on omat aukioloajat. Saadiyatin saarella oleva Louvre Abu Dhabi on toinen käyntikohde: Jean Nouvelin 180 metriä leveän kupolin alla muinaiset ja nykyaikaiset teokset monista kulttuureista ovat rinnakkain, ja mukana on lainoja Musée du Louvresta, Musée d'Orsaysta ja Centre Pompidousta. Louvreen alle 18-vuotiaat pääsevät ilmaiseksi; aikuisten kannattaa varata lippu osoitteesta louvreabudhabi.ae ja tarkistaa hinta sieltä. Louvre on suljettu maanantaisin. Muina päivinä se avautuu klo 10:00 ja sulkeutuu klo 20:00 lauantaina, sunnuntaina, tiistaina ja keskiviikkona sekä klo 22:00 torstaina ja perjantaina.",
-    "Sisämaassa oleva [Al Ain](uae/al-ain) on vihreä emiraattikaupunki. Sen keitaita kastelee falaj, kanavat, jotka kuljettavat vettä vuorilta painovoiman avulla; Al Ain Oasisissa falaj on virrannut noin 3,000 vuotta. Vuoden 2011 Unesco-listaus kattaa myös Hilin pronssikautisen Grand Tombin ja noin 500 mehiläispesähautaa Jebel Hafitilla, noin 5,000 vuotta vanhoja."
+    "Sisämaassa oleva [Al Ain](uae/al-ain) on kohteista vihrein. Sen keitaita kastelee falaj, kanavat, jotka kuljettavat vettä vuorilta painovoiman avulla; Al Ain Oasisissa falaj on virrannut noin 3,000 vuotta. Vuoden 2011 Unesco-listaus kattaa myös Hilin pronssikautisen Grand Tombin ja noin 500 mehiläispesähautaa Jebel Hafeetilla, noin 5,000 vuotta vanhoja."
    ]
   },
   {
    "title": "Lentokentät, metro ja emiraattien väliset bussit",
    "paragraphs": [
     "Kaksi tärkeintä kansainvälistä lentokenttää ovat Dubai International (DXB) ja Zayed International Abu Dhabissa (AUH). DXB:llä metron punainen linja pysähtyy terminaaleissa 1 ja 3 ja kulkee maanantaista torstaihin ja lauantaina klo 05:00:sta 00:00:aan, perjantaina klo 05:00:sta 01:00:een ja sunnuntaina klo 08:00:sta 00:00:aan. Osta nol-kortti terminaalista: Silver-kortilla matka maksaa AED 3 yhden vyöhykkeen sisällä, AED 5 kahden vyöhykkeen yli ja AED 7.50 useamman yli. [Liikenneopas](uae/transport-uae) kertoo takseista, kyytisovelluksista ja auton vuokraamisesta.",
-    "Kaukobussit yhdistävät kaikki pysähdyspaikat molemmilla reiteillä. Dubain RTA liikennöi linjaa E101 Ibn Battutan bussiasemalta Abu Dhabi Main Bus Stationille AED 25:llä noin 1 tunnissa 45 minuutissa, ja lippuja myydään verkossa sekä asemalla. Dubain Unionin bussiasemalta Ras al-Khaimahin bussit kulkevat päivittäin klo 07:30 ja 23:30 välillä AED 30:llä, ja matka kestää noin kahdesta kahteen ja puoleen tuntiin; paluu Ras al-Khaimahista maksaa AED 27, ja Ras al-Khaimahin ja Abu Dhabin välinen bussi maksaa AED 50 ja kestää noin 2.5–3 tuntia. Abu Dhabista kerran tunnissa kulkeva Capital Express -bussi noin 160 km:n päässä olevaan Al Ainiin maksaa AED 30, ja Abu Dhabi Mobilityn aikataulu varaa matkaan 2 tuntia 5 minuuttia – 2 tuntia 45 minuuttia. Kymmenen päivän reitin lopuksi E201 kulkee Al Ain Main Bus Stationilta Al Ghubaibaan Dubaissa AED 25:llä noin 2 tunnissa 15 minuutissa, ja metro vie sinut siitä DXB:lle.",
+    "Kaukobussit yhdistävät kaikki pysähdyspaikat molemmilla reiteillä. Dubain RTA liikennöi linjaa E101 Ibn Battutan bussiasemalta Abu Dhabi Main Bus Stationille AED 25:llä noin 1 tunnissa 45 minuutissa, ja lippuja myydään verkossa sekä asemalla. Dubain Unionin bussiasemalta Ras Al Khaimahin bussit kulkevat päivittäin klo 07:30 ja 23:30 välillä AED 30:llä, ja matka kestää noin kahdesta kahteen ja puoleen tuntiin; paluu Ras Al Khaimahista maksaa AED 27, ja Ras Al Khaimahin ja Abu Dhabin välinen bussi maksaa AED 50 ja kestää noin 2.5–3 tuntia. Abu Dhabista kerran tunnissa kulkeva Capital Express -bussi noin 160 km:n päässä olevaan Al Ainiin maksaa AED 30, ja Abu Dhabi Mobilityn aikataulu varaa matkaan 2 tuntia 5 minuuttia – 2 tuntia 45 minuuttia. Kymmenen päivän reitin lopuksi E201 kulkee Al Ain Main Bus Stationilta Al Ghubaibaan Dubaissa AED 25:llä noin 2 tunnissa 15 minuutissa, ja metro vie sinut siitä DXB:lle.",
     "Etihad Railin matkustajajunat ovat kulkeneet Abu Dhabin ja Fujairahin välillä 30. kesäkuuta 2026 lähtien ja Dubaihin 30. syyskuuta 2026 lähtien. Abu Dhabista Dubaihin matka kestää noin 57 minuuttia, mutta Abu Dhabin asema on Mohammed Bin Zayed Cityssä, Dalma Mallia vastapäätä ja Musaffahin bussiaseman vieressä, joten lisää siihen päähän siirtymäaika. Hinnat alkavat AED 39:stä Comfort Classissa ja AED 109:stä Premium Classissa.",
     "Dubaissa luvalliset taksit ovat kermanvärisiä värillisin katoin, ja vaaleanpunakattoisissa on naiskuljettaja; Abu Dhabissa ne ovat hopeanvärisiä. Careem, Uber ja Abu Dhabi Taxi ovat sovellukset, jotka Britannian hallitus mainitsee tunnustettuina vaihtoehtoina."
    ]
@@ -63,7 +63,7 @@
    "title": "Valitse vuodenaika",
    "paragraphs": [
     "Viileä kausi ratkaisee useimmat matkat. Matkusta marraskuun ja maaliskuun välillä, jolloin Dubain keskimääräiset ylimmät lämpötilat vaihtelevat tammikuun 24 °C:sta marraskuun 30.5 °C:seen; Abu Dhabin matkailuviranomainen nimeää joulukuun parhaaksi kuukaudeksi, ja suurin osa vuoden sateista sataa tammikuun ja maaliskuun välillä. Loka- ja huhtikuussa on jo keskipäivällä kuuma, ja keskimääräiset ylimmät lämpötilat ovat 35.1 °C ja 32.4 °C. Kesät ovat äärimmäisen kuumia ja kosteita: Dubain keskimääräiset ylimmät lämpötilat nousevat kesäkuusta syyskuuhun 38.8 °C:sta 40.6 °C:seen, ja yöt pysyvät heinä- ja elokuussa noin 29 °C:ssa. 15. kesäkuuta – 15. syyskuuta ulkotyöt keskeytetään lain mukaan klo 12:30 ja 15:00 välillä, mikä kertoo, kuinka raskas keskipäivä on. Kesällä suunnittele nähtävyydet varhaisaamuun ja iltaan ja vietä iltapäivä museoissa, ostoskeskuksissa tai meressä.",
-    "Ramadan seuraa kuukalenteria ja alkaa joka vuosi aiemmin. Vuonna 2027 sen odotetaan alkavan 7. helmikuuta tai sen tienoilla, ja eid al-fitrin odotetaan olevan noin 9. maaliskuuta. Syöminen, juominen tai purukumin pureskelu julkisesti päiväsaikaan voi loukata kuukauden aikana, ja aukioloajat muuttuvat. [Parhaan matka-ajan opas](uae/best-time-uae) käy läpi kuukausi kuukaudelta, ja [juhlaopas](uae/festivals-and-events-uae) luettelee pyhät ja tapahtumat, jotka vaikuttavat hintoihin."
+    "Ramadan seuraa kuukalenteria ja alkaa joka vuosi aiemmin. Vuonna 2027 sen odotetaan alkavan 7. helmikuuta tai sen tienoilla, ja eid al-fitrin odotetaan olevan noin 9. maaliskuuta. Syöminen, juominen tai purukumin pureskelu julkisesti päiväsaikaan voidaan ramadankuukauden aikana kokea loukkaavana, ja aukioloajat muuttuvat. [Parhaan matka-ajan opas](uae/best-time-uae) käy läpi kuukausi kuukaudelta, ja [juhlaopas](uae/festivals-and-events-uae) luettelee pyhät ja tapahtumat, jotka vaikuttavat hintoihin."
    ]
   },
   {
@@ -99,7 +99,7 @@
  "faqs": [
   {
    "q": "Riittääkö viikko ensimmäiseen käyntiin Arabiemiirikunnissa?",
-   "a": "Kyllä Dubaihin, Sharjahiin päiväretkenä ja Abu Dhabiin, kuten [seitsemän päivän reittiehdotuksessa](uae/uae-7-days). Ras al-Khaimahin vuoriin ja Al Ainin keitaisiin tarvitset [kymmenen päivän reitin](uae/uae-10-days)."
+   "a": "Kyllä Dubaihin, Sharjahiin päiväretkenä ja Abu Dhabiin, kuten [seitsemän päivän reittiehdotuksessa](uae/uae-7-days). Ras Al Khaimahin vuoriin ja Al Ainin keitaisiin tarvitset [kymmenen päivän reitin](uae/uae-10-days)."
   },
   {
    "q": "Tarvitsenko viisumin Arabiemiirikuntiin?",
@@ -132,7 +132,7 @@
   },
   {
    "label": "Britannian ulkoministeriö (FCDO): Arabiemiirikuntien turvallisuus",
-   "supports": "Käytös ramadanin aikana (syöminen, juominen, tupakointi tai purukumin pureskelu julkisesti päiväsaikaan voi loukata) ja muuttuneet aukioloajat; pukeutumissäännöt julkisilla alueilla, kuten ostoskeskuksissa (naiset peittävät olkapäät ja polvet; uima-asu vain rannoilla tai uima-altailla); kiroilu ja epäkohteliaat eleet, myös verkossa, laittomia; pidätys julkisesta suutelusta; alkoholi laitonta Sharjahissa; juominen tai päihtyneenä oleminen julkisella paikalla laitonta koko Arabiemiirikunnissa; alkoholin ikäraja 21; muut kuin maassa asuvat eivät tarvitse lupaa anniskeluoikeudellisissa paikoissa; huumerangaistukset, mm. vähintään 3 kuukauden vankeus tai AED 20,000–100,000 sakko, ja verestä löytyvät huumeet lasketaan hallussapidoksi; CBD-öljy ihonhoitotuotteissa ja sähkösavukkeiden täytöissä; ihmisten valokuvaaminen ilman lupaa ja pidätykset naisten valokuvaamisesta rannoilla; luvalliset taksit, Careem, Uber ja Abu Dhabi Taxi; Dubain taksit kermanvärisiä, vaaleanpunakattoisissa naiskuljettaja, Abu Dhabin taksit hopeanvärisiä."
+   "supports": "Käytös ramadanin aikana (syöminen, juominen, tupakointi tai purukumin pureskelu julkisesti päiväsaikaan voidaan kokea loukkaavana) ja muuttuneet aukioloajat; pukeutumissäännöt julkisilla alueilla, kuten ostoskeskuksissa (naiset peittävät olkapäät ja polvet; uima-asu vain rannoilla tai uima-altailla); kiroilu ja epäkohteliaat eleet, myös verkossa, laittomia; pidätys julkisesta suutelusta; alkoholi laitonta Sharjahissa; juominen tai päihtyneenä oleminen julkisella paikalla laitonta koko Arabiemiirikunnissa; alkoholin ikäraja 21; muut kuin maassa asuvat eivät tarvitse lupaa anniskeluoikeudellisissa paikoissa; huumerangaistukset, mm. vähintään 3 kuukauden vankeus tai AED 20,000–100,000 sakko, ja verestä löytyvät huumeet lasketaan hallussapidoksi; CBD-öljy ihonhoitotuotteissa ja sähkösavukkeiden täytöissä; ihmisten valokuvaaminen ilman lupaa ja pidätykset naisten valokuvaamisesta rannoilla; luvalliset taksit, Careem, Uber ja Abu Dhabi Taxi; Dubain taksit kermanvärisiä, vaaleanpunakattoisissa naiskuljettaja, Abu Dhabin taksit hopeanvärisiä."
   },
   {
    "label": "Britannian ulkoministeriö (FCDO): Arabiemiirikuntien varoitukset ja vakuutus",
@@ -212,7 +212,7 @@
   },
   {
    "label": "RAKTA: joukkoliikenne (kaukobussit)",
-   "supports": "Dubai Union – Ras al-Khaimah joka päivä 07:30–23:30, AED 30; Ras al-Khaimah – Dubai Union Bus Station AED 27; Ras al-Khaimah – Abu Dhabi AED 50."
+   "supports": "Dubai Union – Ras Al Khaimah joka päivä 07:30–23:30, AED 30; Ras Al Khaimah – Dubai Union Bus Station AED 27; Ras Al Khaimah – Abu Dhabi AED 50."
   },
   {
    "label": "Sheikh Zayed Grand Mosque Centre: moskeija ja sen perustaja",
@@ -232,7 +232,7 @@
   },
   {
    "label": "Experience Abu Dhabi: Al Ainin muinainen maailma",
-   "supports": "Unesco merkitsi Al Ainin kulttuurikohteet (Hafit, Hili, Bidaa Bint Saud ja keitaat) luetteloonsa vuonna 2011; Hilin pronssikautinen Grand Tomb; noin 500 mehiläispesähautaa Jebel Hafitilla, noin 5,000 vuotta vanhoja; falaj kuljettaa vuoriston vettä painovoiman avulla, ja Al Ain Oasisissa se on virrannut noin 3,000 vuotta."
+   "supports": "Unesco merkitsi Al Ainin kulttuurikohteet (Hafit, Hili, Bidaa Bint Saud ja keitaat) luetteloonsa vuonna 2011; Hilin pronssikautinen Grand Tomb; noin 500 mehiläispesähautaa Jebel Hafeetilla, noin 5,000 vuotta vanhoja; falaj kuljettaa vuoriston vettä painovoiman avulla, ja Al Ain Oasisissa se on virrannut noin 3,000 vuotta."
   },
   {
    "label": "Dubai Media Office: Arabiemiirikuntien presidentti matkustaa Etihad Raililla Dubaihin (28. syyskuuta 2026)",
@@ -280,7 +280,7 @@
   },
   {
    "label": "Visit Ras Al Khaimah: matkatietoa",
-   "supports": "Bussi Dubaista (Union) Ras al-Khaimahiin kerran tunnissa 07:30-23:30, noin 2-2.5 tuntia, AED 30; bussi Ras al-Khaimahista Abu Dhabiin noin 2.5–3 tuntia."
+   "supports": "Bussi Dubaista (Union) Ras Al Khaimahiin kerran tunnissa 07:30-23:30, noin 2-2.5 tuntia, AED 30; bussi Ras Al Khaimahista Abu Dhabiin noin 2.5–3 tuntia."
   },
   {
    "label": "Abu Dhabi Mobility: Capital Expressin aikataulu (PDF)",
@@ -302,7 +302,7 @@
   },
   "first-trip-uae-3": {
    "alt": "Auringonnousu Hajarvuorten yllä Jebel Jaisille kiemurtelevan tien yläpuolella",
-   "caption": "Varhainen aamu Jebel Jaisin tiellä Ras al-Khaimahissa"
+   "caption": "Varhainen aamu Jebel Jaisin tiellä Ras Al Khaimahissa"
   },
   "first-trip-uae-6": {
    "alt": "Abroja ylittämässä Dubai Creekiä matalan, minareettien täplittämän rantanäkymän edessä puolipilvisen taivaan alla",
