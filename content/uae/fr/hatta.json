@@ -8,11 +8,11 @@
  "description": "Hatta en excursion ou une nuit depuis Dubaï : bus express H02, kayak sur le lac du barrage, village patrimonial, Wadi Hub, lodges de montagne et coût de la journée.",
  "searchIntent": "Préparer une excursion ou une nuit à Hatta depuis Dubaï avec le bus Hatta Express, le kayak sur le barrage de Hatta, le Hatta Heritage Village, Hatta Wadi Hub, la randonnée et les coûts",
  "intro": "Hatta est la ville de montagne de Dubaï, une enclave dans les monts Hajar près de la frontière avec Oman, à environ 90 minutes de la ville. Des sommets bruns et nus se referment autour d'un lac de barrage vert où vous pouvez pagayer en kayak entre les falaises, et en contrebas du barrage, un village restauré en brique crue, avec un fort et deux tours sur les collines, montre comment on vivait ici avant les années du pétrole. Hatta se visite en une journée complète depuis [Dubaï](uae/dubai), en bus ou en voiture ; une nuit dans un lodge de montagne ajoute la lumière du soir, une matinée tranquille et les sentiers de randonnée.",
- "answer": "Faites de Hatta une excursion à la journée depuis Dubaï entre octobre et début mai : le bus Hatta Express de la RTA (H02) part de la Dubai Mall Bus Station pour AED 25 par trajet, et un kayak double sur le barrage coûte AED 150. Le village patrimonial est gratuit. Tout compris, la journée revient à environ AED 410 pour deux. N'ajoutez une nuit que si vous voulez randonner ; c'est d'abord un lodge de Hatta Wadi Hub qu'il faut réserver.",
+ "answer": "Faites de Hatta une excursion à la journée depuis Dubaï entre octobre et début mai : le bus Hatta Express de la RTA (H02) part de la gare routière du Dubai Mall pour AED 25 par trajet, et un kayak double sur le barrage coûte AED 150. Le village patrimonial est gratuit. Tout compris, la journée revient à environ AED 410 pour deux. N'ajoutez une nuit que si vous voulez randonner ; c'est d'abord un lodge de Hatta Wadi Hub qu'il faut réserver.",
  "duration": "1 jour depuis Dubaï, ou 1 nuit (2 jours)",
  "base": "Votre hôtel à Dubaï, ou une nuit dans un lodge près de Hatta Wadi Hub",
  "season": "Hatta est une excursion de saison fraîche : Hatta Wadi Hub est ouvert du 1er octobre au 5 mai, et les complexes de glamping ouvrent leur saison fin septembre et ferment une partie de leurs hébergements en été. Les montagnes sont plus fraîches que la côte, mais le soleil d'été sur la roche nue reste féroce.",
- "cta": "Prenez un H02 matinal à la Dubai Mall Bus Station, ou réservez un lodge à Hatta Wadi Hub pour une nuit avec une randonnée le matin.",
+ "cta": "Prenez un H02 matinal à la gare routière du Dubai Mall, ou réservez un lodge à Hatta Wadi Hub pour une nuit avec une randonnée le matin.",
  "stayText": "Comparez les hébergements à {places}. Une nuit suffit pour une randonnée et une matinée sur le lac.",
  "keywords": [
   "excursion Hatta depuis Dubaï",
@@ -40,7 +40,7 @@
   {
    "title": "Y aller : le bus Hatta Express ou la voiture",
    "paragraphs": [
-    "**En bus.** Le Hatta Express de la RTA, ligne H02, relie la Dubai Mall Bus Station à la Hatta Bus Station toutes les deux heures entre 07:00 et 19:00. Le tarif est de AED 25 par personne et par trajet, payé avec une carte nol. Le trajet dure environ 90 minutes. À Hatta, le bus circulaire H04 Hop On Hop Off part de la Hatta Bus Station et y revient, en desservant Hatta Wadi Hub, Hatta Hill Park, le barrage de Hatta et le Heritage Village ; il circule toutes les 30 minutes de 07:00 à 21:00 et coûte AED 2 par personne pour chaque arrêt. Prenez un H02 matinal pour profiter d'une journée complète. Pour le retour, consultez les départs du H02 depuis la Hatta Bus Station dans l'application S'hail de la RTA dès votre arrivée, et organisez la journée en fonction du dernier. Le E16 relie aussi Union à Hatta ; vérifiez son tarif et ses horaires dans la même application. Notre [guide des transports](uae/transport-uae) explique les cartes nol et les tarifs.",
+    "**En bus.** Le Hatta Express de la RTA, ligne H02, relie la gare routière du Dubai Mall à la gare routière de Hatta toutes les deux heures entre 07:00 et 19:00. Le tarif est de AED 25 par personne et par trajet, payé avec une carte nol. Le trajet dure environ 90 minutes. À Hatta, le bus circulaire H04 Hop On Hop Off part de la gare routière de Hatta et y revient, en desservant Hatta Wadi Hub, Hatta Hill Park, le barrage de Hatta et le Heritage Village ; il circule toutes les 30 minutes de 07:00 à 21:00 et coûte AED 2 par personne pour chaque arrêt. Prenez un H02 matinal pour profiter d'une journée complète. Pour le retour, consultez les départs du H02 depuis la gare routière de Hatta dans l'application S'hail de la RTA dès votre arrivée, et organisez la journée en fonction du dernier. Le E16 relie aussi Union à Hatta ; vérifiez son tarif et ses horaires dans la même application. Notre [guide des transports](uae/transport-uae) explique les cartes nol et les tarifs.",
     "**En voiture.** Le trajet depuis Dubaï dure environ 90 minutes ; le plus rapide est généralement la E102, la route Sharjah–Kalba, à travers le désert de Sharjah puis dans les montagnes ; depuis Abou Dhabi, comptez environ deux heures et demie. Toutes les routes menant au barrage sont goudronnées : une voiture ordinaire suffit donc. Une voiture vous permet aussi de combiner Hatta avec les plages de la côte est, à [Fujairah](uae/fujairah-and-east-coast).",
     "**En excursion organisée.** Une excursion d'une journée depuis Dubaï vous épargne les correspondances de bus ; avant de réserver, demandez à l'opérateur si elle comprend la prise en charge à l'hôtel et la location du kayak."
    ]
@@ -50,7 +50,7 @@
    "paragraphs": [
     "**Hatta Wadi Hub**, à 3 km du grand rond-point du fort de Hatta, est la base des activités de plein air de Hatta. Du 1er octobre au 5 mai, il est ouvert tous les jours de 08:00 à 19:00. Son parc d'aventure aérien, avec tyroliennes, balançoire géante et parcours de cordes, est ouvert du dimanche au jeudi de 10:00 à 19:00, et le vendredi et le samedi jusqu'à 21:00 ; les toboggans Drop In plongent dans une piscine, et un accès au bord de la piscine coûte AED 25 par personne. Les activités se réservent uniquement sur place, et la plupart sont ouvertes à partir de 6 ans, certaines à partir de 16 ans. Des VTT et des équipements de protection peuvent être loués au hub. Tout près, le Swan Lake, près du Heritage Village, propose des pédalos en forme de cygne à AED 60 les 15 minutes.",
     "Les **sentiers de Hatta** balisés couvrent 32,6 km sur cinq itinéraires à code couleur, classés selon différents niveaux, à travers des wadis et sur des rochers acérés au pied des montagnes ; des toilettes et des douches sont réservées aux randonneurs. Emportez une carte des sentiers, de l'eau et un téléphone chargé, et dites à quelqu'un où vous allez. C'est à cela que sert une nuit à Hatta : marchez dans la fraîcheur du matin, puis passez l'après-midi sur le lac.",
-    "**Où dormir.** Les Hatta Resorts de Wadi Hub, gérés par Dubai Holding, proposent des lodges (à partir d'un lodge standard de 18 m² pour deux adultes avec vue sur les montagnes), des caravanes et des dômes avec bassin, chacun avec un barbecue et un foyer. Les complexes ouvrent pour la saison fin septembre, et les dômes ferment en été. Ne réservez les complexes que sur leur propre site ou sur les pages de Visit Hatta, qui mettent en garde contre les sites de réservation non autorisés. Les hôtels de Dubaï pour les nuits d'avant et d'après se trouvent dans notre [guide sur où dormir](uae/where-to-stay-uae)."
+    "**Où dormir.** Les Hatta Resorts de Wadi Hub, gérés par Dubai Holding, proposent des lodges (à partir d'un lodge standard de 18 m² pour deux adultes avec vue sur les montagnes), des caravanes et des dômes avec bassin, chacun avec un barbecue et un foyer. Les complexes ouvrent pour la saison fin septembre, et les dômes ferment en été. Ne réservez les complexes que sur leur propre site ou sur les pages de Visit Hatta, qui mettent en garde contre les sites de réservation non autorisés. Les hôtels de Dubaï pour les nuits d'avant et d'après se trouvent dans notre [guide où dormir](uae/where-to-stay-uae)."
    ]
   },
   {
@@ -59,12 +59,12 @@
     "Ce programme utilise le bus ; en voiture, vous pouvez commencer et terminer quand vous le souhaitez."
    ],
    "bullets": [
-    "**07:00, Dubai Mall Bus Station :** le premier H02 pour Hatta, arrivée vers 08:30.",
+    "**07:00, la gare routière du Dubai Mall :** le premier H02 pour Hatta, arrivée vers 08:30.",
     "**Vers 09:00, barrage de Hatta :** prenez le H04 jusqu'au barrage et pagayez pendant que le lac est calme et que le soleil est encore derrière les crêtes.",
     "**Vers 11:30, déjeuner :** l'aire de restauration du barrage, ou les food trucks de Hatta Wadi Hub.",
     "**Vers 13:00, Hatta Heritage Village :** le fort, les maisons et le chemin du falaj, puis la montée jusqu'à la tour de guet. Le vendredi, le village n'ouvre qu'à 14:30 : inversez alors cette étape avec la suivante.",
     "**Vers 15:00, Hatta Honey Bee Discovery Centre** (de 09:00 à 17:00) ou Hatta Wadi Hub, selon que vous préférez les abeilles ou les tyroliennes.",
-    "**Fin d'après-midi :** retour à la Hatta Bus Station pour le H02 vers Dubaï que vous avez choisi dans l'application S'hail, un trajet d'environ 90 minutes."
+    "**Fin d'après-midi :** retour à la gare routière de Hatta pour le H02 vers Dubaï que vous avez choisi dans l'application S'hail, un trajet d'environ 90 minutes."
    ]
   },
   {
@@ -82,7 +82,7 @@
   },
   {
    "q": "Comment aller de Dubaï à Hatta en bus ?",
-   "a": "Prenez le Hatta Express de la RTA, ligne H02, à la Dubai Mall Bus Station. Il circule toutes les deux heures entre 07:00 et 19:00, met environ 90 minutes et coûte AED 25 par trajet avec une carte nol."
+   "a": "Prenez le Hatta Express de la RTA, ligne H02, à la gare routière du Dubai Mall. Il circule toutes les deux heures entre 07:00 et 19:00, met environ 90 minutes et coûte AED 25 par trajet avec une carte nol."
   },
   {
    "q": "Combien coûte le kayak au barrage de Hatta ?",
@@ -155,11 +155,11 @@
  "sources": [
   {
    "label": "RTA : horaires des bus de Dubaï, bus de Hatta",
-   "supports": "H02 Hatta Express de la Dubai Mall Bus Station à la Hatta Bus Station, de 07:00 à 19:00 tous les jours, toutes les deux heures, autocars de luxe, AED 25 par personne et par trajet ; H04 Hatta Hop on Hop off, circulaire depuis la Hatta Bus Station via Hatta Wadi Hub, Hatta Hill Park, le barrage de Hatta et le Heritage Village, de 07:00 à 21:00 tous les jours, toutes les 30 minutes, AED 2 par personne et par arrêt."
+   "supports": "H02 Hatta Express de la gare routière du Dubai Mall à la gare routière de Hatta, de 07:00 à 19:00 tous les jours, toutes les deux heures, autocars de luxe, AED 25 par personne et par trajet ; H04 Hatta Hop on Hop off, circulaire depuis la gare routière de Hatta via Hatta Wadi Hub, Hatta Hill Park, le barrage de Hatta et le Heritage Village, de 07:00 à 21:00 tous les jours, toutes les 30 minutes, AED 2 par personne et par arrêt."
   },
   {
    "label": "Dubai Media Office : la RTA lance des lignes de bus express et touristiques vers Hatta (4 janvier 2023)",
-   "supports": "Lancement du H02 Hatta Express (de la Dubai Mall Bus Station à la Hatta Bus Station, toutes les deux heures, AED 25) et du H04 Hop on Hop off (quatre sites, toutes les 30 minutes, AED 2 par arrêt)."
+   "supports": "Lancement du H02 Hatta Express (de la gare routière du Dubai Mall à la gare routière de Hatta, toutes les deux heures, AED 25) et du H04 Hop on Hop off (quatre sites, toutes les 30 minutes, AED 2 par arrêt)."
   },
   {
    "label": "Visit Hatta (Dubai Holding) : préparer votre visite",
@@ -216,7 +216,7 @@
  ],
  "airport": {
   "name": "Aéroport international de Dubaï",
-  "onward": "Hatta est à environ 90 minutes de route de DXB ; en transports publics, prenez le métro jusqu'au quartier du Dubai Mall, puis le bus H02 à la Dubai Mall Bus Station."
+  "onward": "Hatta est à environ 90 minutes de route de DXB ; en transports publics, prenez le métro jusqu'au quartier du Dubai Mall, puis le bus H02 à la gare routière du Dubai Mall."
  },
  "photos": {
   "hatta-1": {

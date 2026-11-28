@@ -5,7 +5,7 @@
  "name": "Beste tid å besøke Emiratene",
  "province": "De forente arabiske emirater",
  "title": "Beste tid å besøke Emiratene: varme, ramadan og skoleferier måned for måned",
- "description": "Datoer for Emiratene måned for måned: makstemperaturer i Dubai, kjølige måneder fra november til mars, sommervarme, ramadan og id i 2027, skoleferier og fjellene.",
+ "description": "Velg datoer måned for måned: gjennomsnittlig makstemperatur i Dubai, kjølige måneder fra november til mars, sommervarme, ramadan og id i 2027, skoleferier og fjellene.",
  "searchIntent": "Beste måneder å besøke Emiratene: været i den kjølige årstiden, sommervarmen, ramadan og id i 2027, skoleferier og sjøtemperaturen",
  "intro": "I Emiratene handler spørsmålet om været om varme, ikke regn, og spørsmålet om kalenderen koker ned til ramadan, de to id-høytidene og skoleferiene. Denne guiden gir hver måned en karakter for en sjudagersreise til Dubai og Abu Dhabi eller tidagersruten som legger til Ras Al Khaimah og Al Ain, og forteller hva hver årstid betyr på stranden, i byene og i fjellene.",
  "answer": "Reis mellom november og mars, når de gjennomsnittlige maksimumstemperaturene i Dubai ligger fra 24 °C i januar til 30,5 °C i november; turistmyndighetene i Abu Dhabi utpeker desember som den beste måneden. Bestill seks netter (Dubai 4, Abu Dhabi 2), eller ni med Ras Al Khaimah og Al Ain i tillegg, og bestill fly og rom først rundt nasjonaldagen, nyttår og id-høytidene. Oktober og april er allerede varme midt på dagen, med gjennomsnittlige maksimumstemperaturer på 35,1 °C og 32,4 °C. Unngå mai til september: de gjennomsnittlige maksimumstemperaturene i Dubai når 38,8 °C til 40,6 °C fra juni til september, og fra 15. juni til 15. september stanser utendørs arbeid ved lov fra 12:30 til 15:00. Ramadan 2027 ventes å begynne 7. februar eller rundt den datoen. Den store moskeen koster AED 10 for besøkende fra utenfor Emiratene, og bussen mellom Dubai og Ras Al Khaimah koster AED 30.",
@@ -23,7 +23,7 @@
  ],
  "sections": [
   {
-   "title": "November til mars: den kjølige årstiden, og de varme ytterkantene",
+   "title": "November til mars: den kjølige årstiden, og de varme månedene på hver side",
    "paragraphs": [
     "Turistmyndighetene i Abu Dhabi kaller oktober til mars høst- og vintersesongen, med temperaturer fra 18 °C til 28 °C, og utpeker desember som den beste måneden; strender, ørkenturer og dager i fjellet er på sitt beste om vinteren. De langsiktige gjennomsnittene fra National Center of Meteorology for Dubai viser månedene mer nøyaktig: gjennomsnittlige maksimumstemperaturer på 24 °C i januar, 24,6 °C i februar, 27,9 °C i mars, 30,5 °C i november og 26,2 °C i desember, med netter mellom 13,7 °C og 18,3 °C. Oktober, med 35,1 °C, og april, med 32,4 °C, har strandvær, men er varme for å gå midt på dagen. Pakk et lett lag til vinterkveldene og ørkenen. Mesteparten av årets regn faller mellom januar og mars.",
     "Nord i landet er det litt kjøligere. I Ras Al Khaimah ligger dagene i januar fra 18 °C til 25 °C, og sjøen holder rundt 19 °C. Opptil 12 mm regn faller i desember og januar. På [Jebel Jais](uae/ras-al-khaimah) er toppen på 1 934 meter vanligvis rundt 10 °C kjøligere enn resten av emiratet, så en vintermorgen der oppe krever en varm jakke. Kraftig regn er sjeldent, men fra desember til mars kan det gi plutselige flommer i tørre elveleier og kløfter, så sjekk værmeldingen før en dag i en wadi ved Hatta eller kjøreturen opp Jebel Jais. Tåke om vinteren kan også forsinke trafikken på veiene og flyene tidlig om morgenen.",
@@ -148,8 +148,8 @@
    "supports": "Besøkende forhåndsbestiller et adgangskort på nett; åpent til 21:00 med siste innslipp 20:30; egne besøkstider under ramadan."
   },
   {
-   "label": "RTA: e-billetter til regionbusser",
-   "supports": "E-billetter på nett til regionbusser, blant annet E101 fra Ibn Battuta til Abu Dhabi Main Bus Station."
+   "label": "RTA: e-billetter til langdistansebusser",
+   "supports": "E-billetter på nett til langdistansebusser, blant annet E101 fra Ibn Battuta til Abu Dhabi Main Bus Station."
   },
   {
    "label": "Etihad Rail: Emiratenes president reiser med Etihad Rail fra Abu Dhabi til Dubai",
@@ -160,7 +160,7 @@
    "supports": "Reisetider Abu Dhabi–Dubai 57 minutter, Dubai–Fujairah 69 minutter, Abu Dhabi–Fujairah 105 minutter; priser Abu Dhabi–Fujairah fra AED 55 i Comfort Class og AED 120 i Premium Class; stasjonen i Abu Dhabi ligger i Mohamed Bin Zayed City overfor Dalma Mall, ved siden av bussterminalen i Musaffah; billetter på nettstedet til Etihad Rail."
   },
   {
-   "label": "Visit Ras Al Khaimah: regionbusser",
+   "label": "Visit Ras Al Khaimah: langdistansebusser",
    "supports": "Dubai til Ras Al Khaimah hver dag 07:30–23:30, AED 30."
   },
   {
