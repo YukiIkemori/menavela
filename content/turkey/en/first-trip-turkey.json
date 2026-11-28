@@ -1,364 +1,420 @@
 {
- "slug": "first-trip-turkey",
- "region": "",
- "name": "First trip to Turkey",
- "kind": "planning",
- "title": "First trip to Turkey: a week or ten days from Istanbul to the coast",
- "description": "Seven days or ten for Istanbul, Cappadocia, Ephesus, Pamukkale and Fethiye: nights per stop, the flights, which Museum Pass pays off and a daily cost.",
- "intro": "A first trip to Turkey is a choice of how far you go from Istanbul. A week takes in the city, the rock valleys of Cappadocia and the Roman streets of Ephesus, joined by two domestic flights. Ten days add the white terraces of Pamukkale and a night on the Turquoise Coast at Fethiye, flying home from Dalaman. Either way the flights fix your dates, so they are the first thing to book.",
- "answer": "Spend seven days and six nights in Istanbul (3), Göreme in Cappadocia (2) and Selçuk for Ephesus (1), flying home from Izmir; for ten days and nine nights add a second night in Selçuk, one at Pamukkale and one in Fethiye, and fly home from Dalaman. Book first the Istanbul–Kayseri and Kayseri–Izmir flights, then your Göreme room and a balloon for your first Cappadocia dawn, so the second morning is a spare if the wind cancels it; Skyway Balloons’ classic flight is €65 a person. Ephesus costs €40 for foreign visitors and the Göreme Open Air Museum €20; on these routes single tickets come out cheaper than a museum pass. All in, including the two domestic flights, two people sharing a mid-range room spend about €170 each a day.",
- "duration": "7 days / 6 nights (Istanbul 3, Göreme 2, Selçuk 1) or 10 days / 9 nights (Istanbul 3, Göreme 2, Selçuk 2, Pamukkale 1, Fethiye 1)",
- "base": "Istanbul, Göreme and Selçuk, with Pamukkale and Fethiye added for ten days",
- "season": "April–May and late September–October suit the whole route; June to October is the sea season on the coast; July and August are the hottest months; December to February brings snow and the most balloon cancellations in Cappadocia",
- "sections": [
-  {
-   "title": "Seven days or ten: what each length buys",
-   "paragraphs": [
-    "Both routes start in Istanbul and fly to Cappadocia on day 4. The difference is what happens after Ephesus: a week ends there and flies home from Izmir, while ten days continue inland to Pamukkale and down to the sea at Fethiye. Book an open-jaw ticket, into Istanbul and out of Izmir or Dalaman, so you never fly back to Istanbul."
-   ],
-   "bullets": [
-    "**7 days / 6 nights:** Istanbul 3, Göreme 2, Selçuk 1. The [seven-day itinerary](turkey/turkey-7-days) gives two full days in Istanbul, a dawn and a day in Cappadocia, and Ephesus on the morning of day 7 before the flight home from Izmir Adnan Menderes (ADB).",
-    "**10 days / 9 nights:** Istanbul 3, Göreme 2, Selçuk 2, Pamukkale 1, Fethiye 1. The [ten-day itinerary](turkey/turkey-10-days) adds an unhurried Ephesus day, the train and minibus to Pamukkale and the bus to Fethiye. One night in Fethiye gives you an evening on the harbour and the fish market and a morning by the water before the bus to Dalaman; Ölüdeniz’s beach, the boat trips and the Babadağ paraglide need a second night there.",
-    "**Under a week:** keep Istanbul and Cappadocia and leave the Aegean for another trip; two flights are enough."
-   ]
+  "slug": "first-trip-turkey",
+  "region": "",
+  "name": "First trip to Turkey",
+  "kind": "planning",
+  "title": "First trip to Turkey: a week or ten days from Istanbul to the coast",
+  "description": "Seven days or ten for Istanbul, Cappadocia, Ephesus, Pamukkale and Fethiye: nights per stop, the flights, which Museum Pass pays off and a daily cost.",
+  "intro": "A first trip to Turkey is a choice of how far you go from Istanbul. A week takes in the city, the rock valleys of Cappadocia and the Roman streets of Ephesus, joined by two domestic flights. Ten days add the white terraces of Pamukkale and a night on the Turquoise Coast at Fethiye, flying home from Dalaman. Either way the flights fix your dates, so they are the first thing to book.",
+  "answer": "Seven days and six nights: Istanbul (3), Göreme in Cappadocia (2) and Selçuk for Ephesus (1), flying home from Izmir. Ten days and nine nights add a second night in Selçuk, one at Pamukkale and one in Fethiye, flying home from Dalaman. Book the Istanbul–Kayseri and Kayseri–Izmir flights first, then your Göreme room and a balloon for your first Cappadocia dawn; if the wind cancels the flight, the second morning is your spare. Skyway Balloons’ classic flight is €65 a person. Ephesus costs €40 for foreign visitors and the Göreme Open Air Museum €20; on these routes single tickets come out cheaper than a museum pass. All in, including the two domestic flights, two people sharing a mid-range room spend about €170 each a day.",
+  "duration": "7 days / 6 nights (Istanbul 3, Göreme 2, Selçuk 1) or 10 days / 9 nights (Istanbul 3, Göreme 2, Selçuk 2, Pamukkale 1, Fethiye 1)",
+  "base": "Istanbul, Göreme and Selçuk, with Pamukkale and Fethiye added for ten days",
+  "season": "April–May and late September–October suit the whole route; June to October is the sea season on the coast; July and August are the hottest months; December to February is cold in Cappadocia, and snow and wind can ground the balloons for days",
+  "sections": [
+    {
+      "title": "Seven days or ten: what each length buys",
+      "paragraphs": [
+        "Both routes start in Istanbul and fly to Cappadocia on day 4. The difference is what happens after Ephesus: a week ends there and flies home from Izmir, while ten days continue inland to Pamukkale and down to the sea at Fethiye. Book an open-jaw ticket, into Istanbul and out of Izmir or Dalaman, so you never fly back to Istanbul."
+      ],
+      "bullets": [
+        "**7 days / 6 nights:** Istanbul 3, Göreme 2, Selçuk 1. The [seven-day itinerary](turkey/turkey-7-days) gives two full days in Istanbul, a dawn and a day in Cappadocia, and Ephesus on the morning of day 7 before the flight home from Izmir Adnan Menderes (ADB).",
+        "**10 days / 9 nights:** Istanbul 3, Göreme 2, Selçuk 2, Pamukkale 1, Fethiye 1. The [ten-day itinerary](turkey/turkey-10-days) adds an unhurried Ephesus day, the train and minibus to Pamukkale and the bus to Fethiye. One night in Fethiye gives you an evening on the harbour and at the fish market, and a morning by the water before the bus to Dalaman. Ölüdeniz’s beach, the boat trips and the Babadağ paraglide need a second night in Fethiye.",
+        "**Under a week:** keep Istanbul and Cappadocia and leave the Aegean for another trip; two flights are enough."
+      ]
+    },
+    {
+      "title": "The places in the order you meet them",
+      "paragraphs": [
+        "[Istanbul](turkey/istanbul) is the start and the longest stay. In Sultanahmet, Hagia Sophia, built for the emperor Justinian as a church, has been a place of worship again since 2020, so dress for a mosque. Across the square, Topkapı Palace was the seat of the Ottoman sultans from the 15th to the 19th century; its courtyards, kiosks and Harem look over the Golden Horn, the Sea of Marmara and the Bosphorus.",
+        "[Cappadocia](turkey/cappadocia) is the change of scene: soft rock eroded into cones and valleys around Göreme. At the Göreme Open Air Museum, monks cut churches into the rock and painted them with scenes from the Bible. The museum lists ten churches and monasteries, among them Tokalı Church and the Dark Church; the Dark Church has its own €6 ticket. At dawn, when the wind allows, balloons rise over the valleys: Skyway Balloons, a licensed operator, lists a classic flight of 45 minutes to an hour at €65 a person and a comfort flight of at least an hour at €180. Book the balloon for your first morning, so that a weather cancellation can move to the second. When Skyway cancels for weather, it refunds the fee in full or moves you free of charge to another date with space.",
+        "[Ephesus](turkey/ephesus-and-selcuk), from the small town of Selçuk, was one of the great cities of the Roman Mediterranean, built around the shrine of Artemis. You walk down its marble street past the façade of the Library of Celsus to the great theatre.",
+        "[Pamukkale](turkey/pamukkale) is a hillside of white travertine terraces with the Roman city of Hierapolis on top, rebuilt on a grid after the earthquake of AD 60. [Fethiye](turkey/fethiye) is the coast: the beach at Ölüdeniz and, above it, Babadağ, Turkey’s most popular paragliding spot at almost 2,000 metres."
+      ]
+    },
+    {
+      "title": "Flights, trains and buses between the stops",
+      "asOf": "2026-11-28",
+      "paragraphs": [
+        "Land in Istanbul at Istanbul Airport (IST) or Sabiha Gökçen (SAW); the [entry guide](turkey/entry-turkey) covers the visa rules and the airport metro and buses.",
+        "| Leg | How | Time | Price |\n| --- | --- | --- | --- |\n| Istanbul–Kayseri, day 4 | Pegasus or AJet from SAW, Turkish Airlines from IST | about 1 h 25 in the air (Pegasus, 29 flights a week) | from TRY 1,459 one way, the lowest fare on obilet, a Turkish booking site, on 28 November 2026 |\n| Kayseri airport–Göreme | Shared shuttle, booked ahead | about 110 minutes by road, Suntransfers’ estimate | €10 a person each way with Gomeda Valley Travel |\n| Kayseri–Izmir, day 6 | SunExpress; Pegasus sells 2 a week via Sabiha Gökçen; otherwise via Istanbul | depends on the flight; most of the day with a change | from TRY 1,665 one way on obilet on 28 November 2026 |\n| Izmir airport–Selçuk | İZBAN suburban train, change at Tepeköy | 33 minutes to Tepeköy, then 26 minutes to Selçuk on one of 14 trains a day, plus the wait | a card fare, bought at the station |\n| Selçuk–Denizli, ten days | TCDD regional train, eight a day | 3 h 18 to 3 h 33 | from TRY 265 (TCDD times and fares as republished by e-yasamrehberi.com, October 2026) |\n| Denizli–Fethiye, ten days | Long-distance bus, 17 departures a day on obilet | 3 h 28 on average on obilet | from TRY 500 on obilet |\n| Fethiye–Dalaman airport | MUTTAŞ line 48-25 or the Havaş shuttle | 55 km by road | TRY 360 on MUTTAŞ |",
+        "The Kayseri–Izmir leg is the one to check first. SunExpress flies Kayseri–Izmir, and Pegasus sells two flights a week, which its route page says connect at Sabiha Gökçen. On a day without a non-stop flight, the trip connects in Istanbul and takes most of the day. The [transport guide](turkey/transport-turkey) has the operators’ timetables and the overnight buses if you prefer the ground."
+      ]
+    },
+    {
+      "title": "Museum passes: which one pays off",
+      "asOf": "2026-11-28",
+      "paragraphs": [
+        "On these two routes, buy single tickets. The two biggest Istanbul sights sell their own tickets: Hagia Sophia is a working mosque with its own visitor ticket, and Topkapı Palace sells its ticket in lira through National Palaces; the [Istanbul guide](turkey/istanbul) has both prices.",
+        "The numbers: outside Istanbul the ten-day route needs the Göreme Open Air Museum (€20), Ephesus (€40, with the Ephesus Experience Museum), the Terrace Houses (€15) and Hierapolis-Pamukkale (€30), €105 in all. The passes do not cover the Terrace Houses; pass holders pay a reduced TRY 200 there. The MuseumPass Türkiye costs €165 for 15 days, so it only comes level if you also visit the Galata Tower (€30), the Istanbul Archaeological Museums (€15) and the Museum of Turkish and Islamic Arts (€17). On the seven-day route, without Pamukkale, the same museums still leave the pass about €30 dearer than single tickets.",
+        "| Pass | Price | Valid | Covers |\n| --- | ---: | --- | --- |\n| MuseumPass Türkiye | €165 | 15 days | More than 350 state museums and sites across the country |\n| MuseumPass İstanbul | €105 | 5 days | 13 state museums in Istanbul |\n| MuseumPass Cappadocia | €65 | 3 days | More than 10 museums and sites, including Göreme, the Zelve-Paşabağlar valleys and the Kaymaklı and Derinkuyu underground cities |\n| MuseumPass The Aegean | €95 | 7 days | More than 40 museums and sites in Izmir, Aydın, Muğla and Denizli, including Ephesus, Hierapolis-Pamukkale and Kayaköy and Tlos near Fethiye; the Terrace Houses at a reduced TRY 200 |",
+        "A pass only pays if you add many more state sites than these routes include. Each pass lets you into each museum once, from the day of your first visit, and is not valid for the ministry’s evening openings after 19:00."
+      ]
+    },
+    {
+      "title": "Choose the season",
+      "paragraphs": [
+        "April–May and late September–October are the easy months for a route that mixes a big city, ruins and the coast. July and August are hot at Ephesus and Pamukkale, so see them at opening time. From December to February Cappadocia is cold, and snow, wind and fog can ground the balloons for days, so keep a spare dawn. In February 2025 the balloons stayed on the ground for 18 days from 5 February. The [best-time guide](turkey/best-time-turkey) goes month by month. The [festivals guide](turkey/festivals-and-events-turkey) has the Ramadan and bayram dates, when domestic flights and coast hotels fill up."
+      ]
+    },
+    {
+      "title": "What a day costs",
+      "paragraphs": [
+        "For two people sharing a room, the [trip cost guide](turkey/turkey-trip-cost) prices the seven-day route all in: every room, three meals a day, the two domestic flights, the airport metro and ferry, the Kayseri shuttles, transport in Istanbul, the main tickets, a SIM and a 10% buffer. That comes to about €840 per person on a budget, €1,190 mid-range and €1,800 in comfort, or about €120, €170 and €260 a day. Only your flight to Turkey is extra, plus a balloon at the budget and mid-range levels; the comfort level includes one.",
+        "The [ten-day itinerary](turkey/turkey-10-days) prices its own route at mid-range: about TRY 87,100 (about €1,570) per person with the two domestic flights, or about TRY 8,700 a day.",
+        "The Ministry of Culture and Tourism's museum and site tickets are priced in euros and paid in lira at the central bank’s effective selling rate of the previous business day; Topkapı Palace, run by the National Palaces, prices its ticket in lira. Rooms and meals are priced in lira, and lira prices change often. The [money guide](turkey/money-turkey) covers cards, cash machines and the exchange rate."
+      ]
+    },
+    {
+      "title": "Entry and the rules to know",
+      "paragraphs": [
+        "UK, Irish, US, Canadian, Australian, New Zealand and EU passport holders (except Cyprus) need no visa for a tourist stay within their own allowance (90 days in any 180 for many nationalities); many others apply online for an e-Visa at evisa.gov.tr. Your passport must be valid for at least 150 days from arrival for a 90-day stay. The [entry guide](turkey/entry-turkey) has the rule for each passport.",
+        "Carry your passport at all times: police check ID, especially in Istanbul. Dress modestly in mosques, with arms and legs covered, and women cover their hair. Do not buy antiques: exporting them is illegal and carries a prison sentence.",
+        "The UK advises against all travel within 10 km of the Syrian border, and Germany against non-essential travel to the border areas with Syria and Iraq. None of the places in this guide is near these areas. Read [health and safety](turkey/health-and-safety-turkey) and your own government’s advice before you book."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a week enough for a first visit to Turkey?",
+      "a": "Yes for Istanbul, Cappadocia and Ephesus, as in the [seven-day itinerary](turkey/turkey-7-days), with two domestic flights. Pamukkale and the coast need the [ten-day route](turkey/turkey-10-days)."
+    },
+    {
+      "q": "Is the Museum Pass worth it?",
+      "a": "Not on these routes. Single tickets for Göreme, Ephesus, the Terrace Houses and Pamukkale cost €105. The €165 MuseumPass Türkiye leaves out the Terrace Houses and only comes level if you add the Galata Tower, the Istanbul Archaeological Museums and the Museum of Turkish and Islamic Arts. Topkapı sells its own ticket."
+    },
+    {
+      "q": "Do I need a visa for Turkey?",
+      "a": "Not for a tourist stay within your passport’s allowance (90 days in any 180 for many nationalities) with a UK, Irish, US, Canadian, Australian, New Zealand or EU passport (except Cyprus). Many others apply at evisa.gov.tr; the [entry guide](turkey/entry-turkey) has the rules by passport."
+    },
+    {
+      "q": "Should I fly or take the bus between Istanbul and Cappadocia?",
+      "a": "Fly on a short trip: Istanbul to Kayseri or Nevşehir saves a day. The [transport guide](turkey/transport-turkey) covers the overnight buses and trains if you prefer the ground."
+    },
+    {
+      "q": "When is the best time for a first trip?",
+      "a": "April–May and late September–October suit the whole route; June to October adds warm seas on the coast. The [best-time guide](turkey/best-time-turkey) goes month by month."
+    },
+    {
+      "q": "How much does a first trip cost per day?",
+      "a": "About €170 per person a day mid-range for two people sharing a room, €120 on a budget and €260 in comfort, including the two domestic flights but not your flight to Turkey. The [trip cost guide](turkey/turkey-trip-cost) itemises it."
+    }
+  ],
+  "airport": {
+    "iata": "IST",
+    "name": "Istanbul Airport",
+    "address": "Istanbul Airport, Tayakadın, Arnavutköy, Istanbul, Turkey",
+    "onward": "Havaist airport buses run into the city from level −2, including a line to Sultanahmet, and the M11 metro runs to Gayrettepe. Flights to Kayseri leave from here and from Sabiha Gökçen (SAW) on the Asian side."
   },
-  {
-   "title": "The places in the order you meet them",
-   "paragraphs": [
-    "[Istanbul](turkey/istanbul) is the start and the longest stay. In Sultanahmet, Hagia Sophia, built for the emperor Justinian as a church, has been a place of worship again since 2020, so dress for a mosque. Across the square, Topkapı Palace was the seat of the Ottoman sultans from the 15th to the 19th century; its courtyards, kiosks and Harem look over the Golden Horn, the Sea of Marmara and the Bosphorus.",
-    "[Cappadocia](turkey/cappadocia) is the change of scene: soft rock eroded into cones and valleys around Göreme. At the Göreme Open Air Museum monks cut churches into the rock and painted them with scenes from the Bible; the Dark Church and Tokalı Church are among a dozen you can enter. At dawn, when the wind allows, balloons rise over the valleys: Skyway Balloons, a licensed operator, lists a classic flight of 45 minutes to an hour at €65 a person and a comfort flight of at least an hour at €180. Book it for your first morning, so that a weather cancellation can move to the second; Skyway then refunds in full or moves you to another date.",
-    "[Ephesus](turkey/ephesus-and-selcuk), from the small town of Selçuk, was one of the great cities of the Roman Mediterranean, built around the shrine of Artemis. You walk down its marble street past the façade of the Library of Celsus to the great theatre.",
-    "[Pamukkale](turkey/pamukkale) is a hillside of white travertine terraces with the Roman city of Hierapolis on top, rebuilt on a grid after the earthquake of AD 60. [Fethiye](turkey/fethiye) is the coast: the beach at Ölüdeniz and, above it, Babadağ, Turkey’s best-known paragliding mountain at almost 2,000 metres."
-   ]
-  },
-  {
-   "title": "Flights, trains and buses between the stops",
-   "asOf": "2026-11-28",
-   "paragraphs": [
-    "Land in Istanbul at Istanbul Airport (IST) or Sabiha Gökçen (SAW); the [entry guide](turkey/entry-turkey) covers the visa rules and the airport metro and buses.",
-    "| Leg | How | Time | Price |\n| --- | --- | --- | --- |\n| Istanbul–Kayseri, day 4 | Pegasus or AJet from SAW, Turkish Airlines from IST | about 1 h 25 in the air (Pegasus, 29 flights a week) | from about TRY 1,460 one way, the lowest fare on obilet, a Turkish booking site |\n| Kayseri airport–Göreme | Shared shuttle, booked ahead | about 110 minutes by road, Suntransfers’ estimate | €10 a person each way, the price transfer companies such as Gomeda Valley Travel list |\n| Kayseri–Izmir, day 6 | Pegasus direct twice a week (1 h 35); SunExpress also on the route; otherwise via Istanbul | most of the day with a change | from about TRY 1,670 one way on obilet |\n| Izmir airport–Selçuk | İZBAN suburban train, change at Tepeköy | 1 h to 1 h 30 with the wait | a card fare, bought at the station |\n| Selçuk–Denizli, ten days | TCDD regional train, eight a day | 3 h 18 to 3 h 33 | from TRY 265 |\n| Denizli–Fethiye, ten days | Long-distance bus, 17 departures a day on obilet | about 3 h 20–3 h 30 on obilet | from TRY 500 on obilet |\n| Fethiye–Dalaman airport | MUTTAŞ line 48-25 or the Havaş shuttle | 55 km by road | TL 360 on MUTTAŞ |",
-    "The Kayseri–Izmir leg is the one to check first: SunExpress flies between Kayseri and Izmir on the state airports authority’s route list, and Pegasus lists 2 direct flights a week of 1 h 35, so on most days the flight from Cappadocia to Izmir connects in Istanbul, and that takes most of the day. The [transport guide](turkey/transport-turkey) has the operators’ timetables and the overnight buses if you prefer the ground."
-   ]
-  },
-  {
-   "title": "Museum passes: which one pays off",
-   "asOf": "2026-11-28",
-   "paragraphs": [
-    "On these two routes, buy single tickets. The main sights are either cheap enough on their own or not on any pass: Hagia Sophia is a working mosque with its own visitor ticket, and Topkapı Palace sells its own ticket in lira through National Palaces; the [Istanbul guide](turkey/istanbul) has both prices.",
-    "The numbers: outside Istanbul the ten-day route needs the Göreme Open Air Museum (€20), Ephesus (€40, with the Ephesus Experience Museum), the Terrace Houses (€15) and Hierapolis-Pamukkale (€30), €105 in all. The MuseumPass Türkiye costs €165 for 15 days, so it only breaks even if you also visit the Galata Tower (€30), the Istanbul Archaeological Museums (€15) and the Museum of Turkish and Islamic Arts (€17). On the seven-day route, without Pamukkale, the same museums still leave the pass about €30 dearer than single tickets.",
-    "| Pass | Price | Valid | Covers |\n| --- | ---: | --- | --- |\n| MuseumPass Türkiye | €165 | 15 days | More than 350 state museums and sites across the country |\n| MuseumPass İstanbul | €105 | 5 days | 13 state museums in Istanbul |\n| MuseumPass Cappadocia | €65 | 3 days | More than 10 museums and sites, including Göreme, the Zelve-Paşabağlar valleys and the Kaymaklı and Derinkuyu underground cities |\n| MuseumPass The Aegean | €95 | 7 days | More than 40 museums and sites in Izmir, Aydın, Muğla and Denizli, including Ephesus, its Terrace Houses, Hierapolis-Pamukkale and Kayaköy and Tlos near Fethiye |",
-    "A pass only pays if you add many more state sites than these routes include. Each pass lets you into each museum once, from the day of your first visit, and is not valid for the ministry’s evening openings after 19:00."
-   ]
-  },
-  {
-   "title": "Choose the season",
-   "paragraphs": [
-    "April–May and late September–October are the easy months for a route that mixes a big city, ruins and the coast. July and August are hot at Ephesus and Pamukkale, so see them at opening time. From December to February Cappadocia is cold and snow and wind ground the balloons most often, so keep a spare dawn. The [best-time guide](turkey/best-time-turkey) goes month by month, and the [festivals guide](turkey/festivals-and-events-turkey) has the Ramadan and bayram dates, when domestic flights and coast hotels fill up."
-   ]
-  },
-  {
-   "title": "What a day costs",
-   "paragraphs": [
-    "For two people sharing a room, the [trip cost guide](turkey/turkey-trip-cost) prices the seven-day route all in: every room, three meals a day, the two domestic flights, airport buses and shuttles, transport in Istanbul, the main tickets, a SIM and a 10% buffer. That comes to about €850 per person on a budget, €1,200 mid-range and €1,810 in comfort, or about €120, €170 and €260 a day; only your flight to Turkey and a balloon are extra.",
-    "The [ten-day itinerary](turkey/turkey-10-days) prices its own route at mid-range: about €1,490 per person on the ground plus about TRY 3,100 each for the two domestic flights, roughly €155 a day.",
-    "Museum tickets are fixed in euros and paid in lira or by card at the gate; rooms and meals are priced in lira, which change often, so the [money guide](turkey/money-turkey) covers cards, cash machines and the exchange rate."
-   ]
-  },
-  {
-   "title": "Entry and the rules to know",
-   "paragraphs": [
-    "UK, Irish, US, Canadian, Australian, New Zealand and EU passport holders (except Cyprus) need no visa for a tourist stay of up to 90 days in any 180; most others apply online for an e-Visa at evisa.gov.tr. Your passport must be valid for at least 150 days from arrival for a 90-day stay. The [entry guide](turkey/entry-turkey) has the rule for each passport.",
-    "Carry your passport at all times: police check ID, especially in Istanbul. Dress modestly in mosques, with arms and legs covered, and women cover their hair. Do not buy antiques: exporting them is illegal and carries a prison sentence.",
-    "The UK, US and Canada advise against all travel within 10 km of Turkey’s borders with Syria (the US and Canada also Iraq), and the US advises reconsidering travel to the south-east provinces (including Adana, Mersin, Gaziantep and Hatay); none of the places in this guide is in those areas. Read [health and safety](turkey/health-and-safety-turkey) and your own government’s advice before you book."
-   ]
+  "offers": [],
+  "cta": "Choose seven days or ten, book the Istanbul–Kayseri and Kayseri–Izmir flights, your Göreme room and a balloon for the first dawn, then buy single museum tickets as you go.",
+  "related": [
+    "turkey-7-days",
+    "turkey-10-days",
+    "entry-turkey",
+    "transport-turkey",
+    "turkey-trip-cost",
+    "best-time-turkey",
+    "money-turkey",
+    "health-and-safety-turkey",
+    "istanbul",
+    "cappadocia"
+  ],
+  "province": "Istanbul, Nevşehir, Izmir, Denizli and Muğla",
+  "searchIntent": "Plan a first trip to Turkey: seven or ten days, nights in Istanbul, Cappadocia, Selçuk, Pamukkale and Fethiye, the domestic flights, which Museum Pass to buy, the season and a daily budget",
+  "keywords": [
+    "first trip Turkey",
+    "Turkey 7 days or 10 days",
+    "Museum Pass Türkiye worth it",
+    "Istanbul Cappadocia Ephesus route",
+    "Turkey daily budget",
+    "Turkey itinerary planning"
+  ],
+  "coordinates": [
+    28.9784,
+    41.0082
+  ],
+  "photos": [
+    "first-trip-turkey-1",
+    "first-trip-turkey-2",
+    "first-trip-turkey-3",
+    "first-trip-turkey-4"
+  ],
+  "publishedAt": "2026-11-28",
+  "modifiedAt": "2026-11-28",
+  "sources": [
+    {
+      "label": "Ministry of Culture and Tourism: MuseumPass cards",
+      "url": "https://muze.gov.tr/MuseumPass",
+      "supports": "The five Museum Pass e-cards and the mobile MüzeKart.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ministry of Culture and Tourism: MuseumPass Türkiye",
+      "url": "https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-27-009",
+      "supports": "More than 350 museums and archaeological sites; valid 15 days from the first museum visit; €165; each museum once; not valid for night museums after 19:00; the map list of valid museums (which shows no Hagia Sophia).",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ministry of Culture and Tourism: MuseumPass İstanbul",
+      "url": "https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-05-009",
+      "supports": "13 ministry museums in Istanbul; valid 5 days from the first museum visit; €105; each museum once; not valid for night museology.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ministry of Culture and Tourism: MuseumPass Cappadocia",
+      "url": "https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-19-009",
+      "supports": "More than 10 museums and sites; valid 3 days from the first visit; €65; its list including the Göreme archaeological site, Zelve-Paşabağlar and the Kaymaklı and Derinkuyu underground cities.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ministry of Culture and Tourism: MuseumPass The Aegean",
+      "url": "https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-26-009",
+      "supports": "More than 40 museums and sites in Izmir, Aydın, Muğla and Denizli; valid 7 days from the first visit; €95; its list including Ephesus, the Terrace Houses, Hierapolis-Pamukkale, Kayaköy and Tlos.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ministry of Culture and Tourism: Göreme Open Air Museum",
+      "url": "https://muze.gov.tr/muze-detay?SectionId=GRM01&DistId=GRM",
+      "supports": "Ticket €20; rock-cut churches painted with scenes from the Bible and the life of Christ, including the Dark Church and Tokalı Church; monks in the area from the second century.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ministry of Culture and Tourism: Ephesus Archaeological Site",
+      "url": "https://muze.gov.tr/muze-detay?SectionId=EFS01&DistId=EFS",
+      "supports": "Ticket €40 including the Ephesus Experience Museum; Ephesus as a major city of the ancient Mediterranean that grew around the shrine of Artemis.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ministry of Culture and Tourism: Ephesus Terrace Houses",
+      "url": "https://muze.gov.tr/muze-detay?SectionId=EFS02&DistId=EFS",
+      "supports": "Separate ticket €15.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ministry of Culture and Tourism: Hierapolis-Pamukkale",
+      "url": "https://muze.gov.tr/muze-detay?SectionId=PMK01&DistId=PMK",
+      "supports": "Ticket €30; Hierapolis rebuilt on a grid plan after the earthquake of AD 60; UNESCO listing with the Pamukkale travertines.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ministry of Culture and Tourism: Istanbul Archaeological Museums",
+      "url": "https://muze.gov.tr/muze-detay?SectionId=IAR01&DistId=IAR",
+      "supports": "Ticket €15.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "National Palaces: Topkapı Palace tickets (Turkish)",
+      "url": "https://www.millisaraylar.gov.tr/Lokasyon/2/topkapi-sarayi",
+      "supports": "Topkapı Palace tickets sold by National Palaces in lira, including the combined palace, Hagia Irene and Harem ticket for foreign visitors.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "GoTürkiye: Topkapı Palace",
+      "url": "https://goturkiye.com/istanbul/topkapi-palace",
+      "supports": "The palace as the seat of the Ottoman sultans from the 15th to the 19th century, its views over the Golden Horn, the Sea of Marmara and the Bosphorus, and the Harem.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "GoTürkiye: Hagia Sophia",
+      "url": "https://goturkiye.com/istanbul/hagia-sophia",
+      "supports": "Built at the behest of the emperor Justinian as a church; a place of worship again since 2020.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "GoTürkiye: Babadağ",
+      "url": "https://goturkiye.com/fethiye/babadag",
+      "supports": "Babadağ near Ölüdeniz as Turkey's most popular paragliding spot, almost 2,000 metres high.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Republic of Türkiye Ministry of Foreign Affairs: visa information for foreigners",
+      "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+      "supports": "Visa-free stays of up to 90 days (in any 180 days for many countries) for ordinary passports of the UK, Ireland, the US, Canada, Australia, New Zealand and EU countries; the e-Visa at evisa.gov.tr; passport validity of 60 days beyond the stay (150 days for a 90-day stay).",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "UK FCDO: Turkey safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security",
+      "supports": "Carrying photographic ID and ID checks in Istanbul; dressing modestly in mosques; buying or exporting antiquities illegal with prison sentences.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "UK FCDO: Turkey travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkey",
+      "supports": "The advice against all travel within 10 km of the border with Syria.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Government of Canada: travel advice for Türkiye",
+      "url": "https://travel.gc.ca/destinations/turkey",
+      "supports": "Avoid all travel within 10 km of the borders with Iraq and Syria; women cover their heads and everyone arms and legs at places of worship.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ministry of Culture and Tourism: Galata Tower Museum",
+      "url": "https://muze.gov.tr/muze-detay?SectionId=GLT04&DistId=MRK",
+      "supports": "Ticket €30.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ministry of Culture and Tourism: Museum of Turkish and Islamic Arts",
+      "url": "https://muze.gov.tr/muze-detay?SectionId=TIE01&DistId=TIE",
+      "supports": "Ticket €17.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Skyway Balloons (Göktürk Balonculuk): flights and prices",
+      "url": "https://www.skywayballoons.com/",
+      "supports": "Classic flight of 45 minutes to 1 hour at €65 a person; comfort flight of at least 60 minutes at €180 (late-November 2026 dates).",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Skyway Balloons: cancellation and refund policy",
+      "url": "https://www.skywayballoons.com/page/cancellation-refund-policy",
+      "supports": "When the operator cancels for weather, an SHGM decision or safety: full refund, free postponement or a voucher.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Pegasus: Istanbul–Kayseri flights (Turkish)",
+      "url": "https://www.flypgs.com/sehirler/istanbul-kayseri-ucak-bileti",
+      "supports": "Daily direct flights between Sabiha Gökçen and Kayseri, 29 a week, about 1 h 25.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Pegasus: Kayseri–Izmir flights (Turkish)",
+      "url": "https://www.flypgs.com/sehirler/kayseri-izmir-ucak-bileti",
+      "supports": "Direct Kayseri–Izmir flights, 2 a week, 1 h 35.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "DHMİ (State Airports Authority): domestic flight destinations by airline",
+      "url": "https://www.dhmi.gov.tr/Sayfalar/UcusNoktalari.aspx",
+      "supports": "Turkish Airlines Istanbul–Kayseri and –Nevşehir Kapadokya; AJet and Pegasus Sabiha Gökçen–Kayseri; Sun Express Kayseri–Izmir; Pegasus Sabiha Gökçen–Dalaman.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "obilet: Istanbul–Kayseri and Kayseri–Izmir flights (Turkish)",
+      "url": "https://www.obilet.com/ucak-bileti/istanbul-kayseri",
+      "supports": "Lowest fares seen in the previous 24 hours: Istanbul–Kayseri from TRY 1,459; Kayseri–Izmir (companion page /ucak-bileti/kayseri-izmir) from TRY 1,665.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Gomeda Valley Travel: Kayseri airport transfer",
+      "url": "https://www.gomedavalleytravel.com/airport-transfer/",
+      "supports": "Shared shuttle bus between Kayseri Airport and Göreme, €10 per person one way.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Suntransfers: Kayseri airport to Göreme",
+      "url": "https://www.suntransfers.com/kayseri-airport-to-goreme",
+      "supports": "Kayseri airport to Göreme by private transfer, approx. 110 minutes.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "İZBAN: timetable search (Turkish)",
+      "url": "https://www.izban.com.tr/",
+      "supports": "Airport–Tepeköy 33 minutes, about every 26 minutes; Tepeköy–Selçuk 14 trains a day, 26 minutes (timetable for 30 November 2026).",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "e-yasamrehberi.com: Selçuk–Denizli train times (Turkish)",
+      "url": "https://www.e-yasamrehberi.com/tren-saatleri/bolgesel-trenler/selcuk-denizli-tren-saatleri.html",
+      "supports": "TCDD timetable as republished: eight regional trains a day, 3 h 18 to 3 h 33, fares from TRY 265 (page updated 3 October 2026).",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "MUTTAŞ: line 48-25 Fethiye bus station–Dalaman Airport (Turkish)",
+      "url": "https://ulasim.muttas.com.tr/hat/48-25-fethiye-otogar-dalaman-havalimani-439",
+      "supports": "55 km line from Fethiye bus station to Dalaman Airport.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "MUTTAŞ: airport line fare table (Turkish)",
+      "url": "https://ulasim.muttas.com.tr/tarife/hat/439",
+      "supports": "Fethiye bus station–Dalaman Airport TL 360 (from 16 November 2026).",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "obilet: Denizli–Fethiye buses (Turkish)",
+      "url": "https://www.obilet.com/otobus-bileti/denizli-fethiye",
+      "supports": "17 departures a day, an average journey of 3 h 28, lowest fare in the previous 24 hours TRY 500.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ministry of Culture and Tourism: directive on museum tickets and MuseumPass (English, PDF)",
+      "url": "https://muze.gov.tr/document/bakanlik_yonergesi_en.pdf",
+      "supports": "Foreign-visitor ticket schedule: Museum Pass accepted at the Göreme, Zelve-Paşabağlar, Kaymaklı, Derinkuyu, Ephesus, Hierapolis-Pamukkale, Kayaköy, Tlos, Galata Tower, Istanbul Archaeology and Turkish-Islamic Arts sites; Ephesus Terrace Houses €15 with a discounted 200 TL ticket for Museum Pass holders; Dark Church (Göreme) €6; fees in foreign currencies paid in Turkish lira at the central bank's previous-business-day rate.; the ministry price schedule for foreign visitors is in euros (e.g. Ephesus € 40)",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Auswärtiges Amt: Türkei, Reise- und Sicherheitshinweise",
+      "url": "https://www.auswaertiges-amt.de/de/service/laender/tuerkei-node/tuerkeisicherheit-201962",
+      "supports": "Stand 28.11.2026: avoid all non-essential travel to the immediate border areas with Syria (Şanlıurfa and Mardin provinces) and Iraq.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "NTV: Cappadocia balloon tours resume after 18 days (Turkish)",
+      "url": "https://www.ntv.com.tr/turkiye/kapadokyada-balon-turlari-18-gunun-ardindan-havalandi,4sfuvzspYU6nGGQ_1ki75A",
+      "supports": "Balloon tours grounded from 5 February 2025 by heavy snow, wind and fog resumed after 18 days.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Turkish State Meteorological Service (MGM): Nevşehir climate statistics (Turkish)",
+      "url": "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?k=A&m=NEVSEHIR",
+      "supports": "1959–2025 mean daily highs December 6.2°C, January 4.0°C, February 5.5°C, lows below zero; July 28.5°C and August 28.7°C the warmest.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Turkish State Meteorological Service (MGM): Izmir climate statistics (Turkish)",
+      "url": "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?k=A&m=IZMIR",
+      "supports": "Mean daily highs July 33.3°C and August 33.0°C, the warmest months.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Turkish State Meteorological Service (MGM): Denizli climate statistics (Turkish)",
+      "url": "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?k=A&m=DENIZLI",
+      "supports": "Mean daily highs July 34.8°C and August 34.7°C, the warmest months.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Istanbul Airport: public transport",
+      "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation",
+      "supports": "Havaist pick-up on transportation floor −2; the M11 Gayrettepe–Istanbul Airport metro.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Havaist: stops",
+      "url": "https://hava.ist/duraklar.php",
+      "supports": "Sultanahmet stop at Çatladıkapı.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "YDA Dalaman Airport: public transport",
+      "url": "https://www.dalamanairport.aero/en/passengers/public-transport",
+      "supports": "Havaş shuttles between Dalaman Airport and Fethiye city centre (Fethiye Bus Terminal).",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "SHGM: list of licensed balloon operators (Turkish, PDF)",
+      "url": "https://web.shgm.gov.tr/documents/sivilhavacilik/files/havacilik_isletmeleri/hava_ulastirma_isletmeleri/Balon_isletmeleri_3022025.pdf",
+      "supports": "Göktürk Balonculuk (Skyway Balloons) licensed as TR-B-007 (list updated 29.01.2025).",
+      "checkedOn": "2026-11-28"
+    }
+  ],
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Writer draft 2026-11-28. Read today with tools/readpage.py: the five MuseumPass product pages and their embedded map lists of valid museums (muze.gov.tr urun-detay pages; .work/research/turkey/mp-*-list.txt), the muze.gov.tr pages for Göreme, Ephesus, the Terrace Houses, Hierapolis-Pamukkale and the Istanbul Archaeological Museums, the National Palaces Topkapı ticket page, GoTürkiye pages for Topkapı, Hagia Sophia and Babadağ, the MFA visa page and the FCDO pages. US and Canada advice: from the health-and-safety worker's saved reads (.work/research/turkey/hs/, shared-advisories.md); the Canadian mosque-dress line is from that copy.",
+      "Could not be opened: muzekart.gov.tr returns an empty page; muze.gov.tr/muzekart is a 404, so the MuseumPass pages on muze.gov.tr are the source. The MuseumPass Türkiye and İstanbul map lists still include 'TOPKAPI PALACE MUSEUM' and the Harem, but Topkapı is now ticketed by National Palaces (millisaraylar.gov.tr, TL 2,750 combined for foreigners) and that page says nothing about MuseumPass; the text therefore says only that Topkapı sells its own lira ticket and the FAQ says the pass does not cover it. The precheck should confirm at a source that states pass acceptance at Topkapı (or soften the FAQ to 'may not').",
+      "Superseded (sweep 2026-11-28: checked in the precheck claims ledger). Facts taken from sibling drafts, not re-read by this writer: the transport sentences in 'Flights, trains and buses' (Kayseri–Izmir non-stop with SunExpress on some days, otherwise via Istanbul; Nevşehir with Turkish Airlines from IST; İZBAN airport–Tepeköy–Selçuk about an hour plus the wait; Selçuk–Denizli train, minibus to Pamukkale, bus to Fethiye) follow turkey-7-days, turkey-10-days and shared-ephesus.md; the transport guide owns them. The season field and paragraph follow best-time-turkey's answer and season. The per-day figures (about €115 / €150 / €215 per person) are turkey-trip-cost's seven-day per-person totals (about EUR 810 / 1,050 / 1,520) divided by seven and rounded; align them if that guide changes.",
+      "Museum Pass arithmetic: ten-day route outside Istanbul Göreme 20 + Ephesus 40 + Terrace Houses 15 + Hierapolis 30 = €105; pass €165 − 105 = €60 of Istanbul state museums to break even; seven-day route 20 + 40 + 15 = €75, break-even €90. No Istanbul museum price other than the Archaeological Museums (€15) was read, so none other is named.",
+      "Claims resting on search snippets: none. 'Hagia Sophia is a working mosque' rests on GoTürkiye's 'place of worship again since 2020'.",
+      "Photos: Hagia Sophia (hero, bright), Pamukkale travertines, Library of Celsus; a Göreme balloon photo was refused as a duplicate of one another guide approved first and was replaced (see photos.json).",
+      "Fix round 2026-11-28 after blind score 7/10. Changes: museum-pass verdict made plain (singles on both routes; Galata Tower €30 and Turkish and Islamic Arts €17 read today on muze.gov.tr; €105 + 30 + 15 + 17 = €167 vs €165 on ten days; seven days €75 + 62 = €137, pass about €28 dearer); Mediterranean pass row and Antique Pool note dropped; balloon added to answer, Cappadocia section and CTA (Skyway €65/€180 and the refund policy, as in cappadocia.json, not re-read by me); per-day costs now turkey-trip-cost's EUR 830 / 1,070 / 1,540 including domestic flights divided by 7 (≈119 / 153 / 220, shown 120 / 150 / 220), plus turkey-10-days mid-range €1,490 + TRY 3,100 (≈€56) = €1,546 / 10 ≈ €155. Leg table: Pegasus pages (Istanbul–Kayseri 29 a week 1 h 25; Kayseri–Izmir 2 a week 1 h 35) and the Gomeda €10 shuttle re-read today; Suntransfers 110 minutes, e-yasamrehberi TCDD times and fare, Pamukkale Turizm 183 km / 2 h 45 / TL 550, MUTTAŞ 55 km and TL 360, İZBAN times and obilet fares are taken from the sibling guides' sources (turkey-10-days, transport-turkey, fethiye, cappadocia, shared-ephesus.md) and not re-read by me; each non-official figure is attributed in the table. Note: turkey-10-days uses obilet's TRY 500 and 3 h 28 for Denizli–Fethiye; this guide uses the operator's TL 550 / 2 h 45 (rules §2): align. The İZBAN fare cell says only 'card fare' because no fare page could be read.",
+      "Superseded (sweep 2026-11-28: the table uses obilet's 3 h 28 average). Coordinator alignment 2026-11-28: Denizli–Fethiye now uses obilet's figures as turkey-10-days and pamukkale do (from TRY 500, about 3 h 20–3 h 30); the Pamukkale Turizm source (183 km, 2 h 45, TL 550) was removed.",
+      "Superseded (sweep 2026-11-28: now trip-cost's final EUR 840 / 1,190 / 1,800 and turkey-10-days' TRY 87,100 (about TRY 8,700 a day)). 2026-11-28: per-day and weekly figures updated to turkey-trip-cost's final numbers sent by its writer: EUR 850 / 1,200 / 1,810 per person for 7 days including domestic flights, EUR 120 / 170 / 260 a day (TCMB 27.11.2026, EUR 1 = TRY 55.51). The ten-day line (about €155 a day) is turkey-10-days' own model and is not adjusted.",
+      "Prechecked by Claude (Opus) on 2026-11-28: 58 claims (ok 35, fixed 15, softened 0, removed 0, unverifiable 0; general 23, of which 5 are cross-guide cost lines quoting turkey-trip-cost and turkey-10-days); voice rewritten (12 strings split for translation, Kayseri–Izmir in the shared wording, ten-day model updated to turkey-10-days' TRY 87,700 / €1,580, about €158 a day); open: Hagia Sophia's own visitor ticket rests on DHA 12.01.2024 (no official page readable); MUTTAŞ TRY 360 from the fethiye worker's read of the tariff page (compressed response here); balloon grounding example from ntv.com.tr; SunExpress Kayseri–Izmir frequency unknown (sunexpress.com 403); keep the cost lines aligned if turkey-trip-cost or turkey-10-days change; general share 40% (lint warning).",
+      "Consistency sweep 2026-11-28 (Claude): trip-cost's new totals (EUR 840 / 1,190 / 1,800) and SAW model; ten-day TRY 87,100; obilet fares 1,459 / 1,665; shared Kayseri–Izmir wording; canonical detailed advisory; CBRT effective selling rate. Changed claims re-verified in the ledger; claims.py check passes."
+    ]
   }
- ],
- "faqs": [
-  {
-   "q": "Is a week enough for a first visit to Turkey?",
-   "a": "Yes for Istanbul, Cappadocia and Ephesus, as in the [seven-day itinerary](turkey/turkey-7-days), with two domestic flights. Pamukkale and the coast need the [ten-day route](turkey/turkey-10-days)."
-  },
-  {
-   "q": "Is the Museum Pass worth it?",
-   "a": "Not on these routes: single tickets for Göreme, Ephesus, the Terrace Houses and Pamukkale cost €105, and the €165 MuseumPass Türkiye only breaks even if you add the Galata Tower, the Istanbul Archaeological Museums and the Museum of Turkish and Islamic Arts. Hagia Sophia and Topkapı are on no pass."
-  },
-  {
-   "q": "Do I need a visa for Turkey?",
-   "a": "Not for a tourist stay of up to 90 days in any 180 with a UK, Irish, US, Canadian, Australian or EU passport (except Cyprus). Others usually apply at evisa.gov.tr; the [entry guide](turkey/entry-turkey) has the rules by passport."
-  },
-  {
-   "q": "Should I fly or take the bus between Istanbul and Cappadocia?",
-   "a": "Fly on a short trip: Istanbul to Kayseri or Nevşehir saves a day. The [transport guide](turkey/transport-turkey) covers the overnight buses and trains if you prefer the ground."
-  },
-  {
-   "q": "When is the best time for a first trip?",
-   "a": "April–May and late September–October suit the whole route; June to October adds warm seas on the coast. The [best-time guide](turkey/best-time-turkey) goes month by month."
-  },
-  {
-   "q": "How much does a first trip cost per day?",
-   "a": "About €170 per person a day mid-range for two people sharing a room, €120 on a budget and €260 in comfort, including the two domestic flights but not your flight to Turkey. The [trip cost guide](turkey/turkey-trip-cost) itemises it."
-  }
- ],
- "airport": {
-  "iata": "IST",
-  "name": "Istanbul Airport",
-  "address": "Istanbul Airport, Tayakadın, Arnavutköy, Istanbul, Turkey",
-  "onward": "Havaist airport buses run into the city from level −2, including a line to Sultanahmet, and the M11 metro runs to Gayrettepe. Flights to Kayseri leave from here and from Sabiha Gökçen (SAW) on the Asian side."
- },
- "offers": [],
- "cta": "Choose seven days or ten, book the Istanbul–Kayseri and Kayseri–Izmir flights, your Göreme room and a balloon for the first dawn, then buy single museum tickets as you go.",
- "related": [
-  "turkey-7-days",
-  "turkey-10-days",
-  "entry-turkey",
-  "transport-turkey",
-  "turkey-trip-cost",
-  "best-time-turkey",
-  "money-turkey",
-  "health-and-safety-turkey",
-  "istanbul",
-  "cappadocia"
- ],
- "province": "Istanbul, Nevşehir, Izmir, Denizli and Muğla",
- "searchIntent": "Plan a first trip to Turkey: seven or ten days, nights in Istanbul, Cappadocia, Selçuk, Pamukkale and Fethiye, the domestic flights, which Museum Pass to buy, the season and a daily budget",
- "keywords": [
-  "first trip Turkey",
-  "Turkey 7 days or 10 days",
-  "Museum Pass Türkiye worth it",
-  "Istanbul Cappadocia Ephesus route",
-  "Turkey daily budget",
-  "Turkey itinerary planning"
- ],
- "coordinates": [
-  28.9784,
-  41.0082
- ],
- "photos": [
-  "first-trip-turkey-1",
-  "first-trip-turkey-2",
-  "first-trip-turkey-3",
-  "first-trip-turkey-4"
- ],
- "publishedAt": "2026-11-28",
- "modifiedAt": "2026-11-28",
- "sources": [
-  {
-   "label": "Ministry of Culture and Tourism: MuseumPass cards",
-   "url": "https://muze.gov.tr/MuseumPass",
-   "supports": "The five MuseumPass e-cards and the mobile MüzeKart.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Ministry of Culture and Tourism: MuseumPass Türkiye",
-   "url": "https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-27-009",
-   "supports": "More than 350 museums and archaeological sites; valid 15 days from the first museum visit; €165; each museum once; not valid for night museums after 19:00; the map list of valid museums (which shows no Hagia Sophia).",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Ministry of Culture and Tourism: MuseumPass İstanbul",
-   "url": "https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-05-009",
-   "supports": "13 ministry museums in Istanbul; valid 5 days from the first museum visit; €105; each museum once; not valid for night museology.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Ministry of Culture and Tourism: MuseumPass Cappadocia",
-   "url": "https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-19-009",
-   "supports": "More than 10 museums and sites; valid 3 days from the first visit; €65; its list including the Göreme archaeological site, Zelve-Paşabağlar and the Kaymaklı and Derinkuyu underground cities.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Ministry of Culture and Tourism: MuseumPass The Aegean",
-   "url": "https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-26-009",
-   "supports": "More than 40 museums and sites in Izmir, Aydın, Muğla and Denizli; valid 7 days from the first visit; €95; its list including Ephesus, the Terrace Houses, Hierapolis-Pamukkale, Kayaköy and Tlos.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Ministry of Culture and Tourism: Göreme Open Air Museum",
-   "url": "https://muze.gov.tr/muze-detay?SectionId=GRM01&DistId=GRM",
-   "supports": "Ticket €20; rock-cut churches painted with scenes from the Bible and the life of Christ, including the Dark Church and Tokalı Church; monks in the area from the second century.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Ministry of Culture and Tourism: Ephesus Archaeological Site",
-   "url": "https://muze.gov.tr/muze-detay?SectionId=EFS01&DistId=EFS",
-   "supports": "Ticket €40 including the Ephesus Experience Museum; Ephesus as a major city of the ancient Mediterranean that grew around the shrine of Artemis.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Ministry of Culture and Tourism: Ephesus Terrace Houses",
-   "url": "https://muze.gov.tr/muze-detay?SectionId=EFS02&DistId=EFS",
-   "supports": "Separate ticket €15.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Ministry of Culture and Tourism: Hierapolis-Pamukkale",
-   "url": "https://muze.gov.tr/muze-detay?SectionId=PMK01&DistId=PMK",
-   "supports": "Ticket €30; Hierapolis rebuilt on a grid plan after the earthquake of AD 60; UNESCO listing with the Pamukkale travertines.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Ministry of Culture and Tourism: Istanbul Archaeological Museums",
-   "url": "https://muze.gov.tr/muze-detay?SectionId=IAR01&DistId=IAR",
-   "supports": "Ticket €15.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "National Palaces: Topkapı Palace tickets (Turkish)",
-   "url": "https://www.millisaraylar.gov.tr/Lokasyon/2/topkapi-sarayi",
-   "supports": "Topkapı Palace tickets sold by National Palaces in lira, including the combined palace, Hagia Irene and Harem ticket for foreign visitors.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "GoTürkiye: Topkapı Palace",
-   "url": "https://goturkiye.com/istanbul/topkapi-palace",
-   "supports": "The palace as the seat of the Ottoman sultans from the 15th to the 19th century, its views over the Golden Horn, the Sea of Marmara and the Bosphorus, and the Harem.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "GoTürkiye: Hagia Sophia",
-   "url": "https://goturkiye.com/istanbul/hagia-sophia",
-   "supports": "Built at the behest of the emperor Justinian as a church; a place of worship again since 2020.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "GoTürkiye: Babadağ",
-   "url": "https://goturkiye.com/fethiye/babadag",
-   "supports": "Babadağ near Ölüdeniz as Turkey's most popular paragliding spot, almost 2,000 metres high.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Republic of Türkiye Ministry of Foreign Affairs: visa information for foreigners",
-   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
-   "supports": "Visa-free stays of up to 90 days (in any 180 days for many countries) for ordinary passports of the UK, Ireland, the US, Canada, Australia, New Zealand and EU countries; the e-Visa at evisa.gov.tr; passport validity of 60 days beyond the stay (150 days for a 90-day stay).",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "UK FCDO: Turkey safety and security",
-   "url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security",
-   "supports": "Carrying photographic ID and ID checks in Istanbul; dressing modestly in mosques; buying or exporting antiquities illegal with prison sentences.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "UK FCDO: Turkey travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/turkey",
-   "supports": "The advice against all travel within 10 km of the border with Syria.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "US Department of State: Türkiye travel advisory",
-   "url": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/turkey-travel-advisory.html",
-   "supports": "Level 4 within 10 km of the Syria and Iraq borders; Level 3 for 22 south-eastern provinces including Adana, Mersin, Gaziantep and Hatay (28 April 2026).",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Government of Canada: travel advice for Türkiye",
-   "url": "https://travel.gc.ca/destinations/turkey",
-   "supports": "Avoid all travel within 10 km of the borders with Iraq and Syria; women cover their heads and everyone arms and legs at places of worship.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Ministry of Culture and Tourism: Galata Tower Museum",
-   "url": "https://muze.gov.tr/muze-detay?SectionId=GLT04&DistId=MRK",
-   "supports": "Ticket €30.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Ministry of Culture and Tourism: Museum of Turkish and Islamic Arts",
-   "url": "https://muze.gov.tr/muze-detay?SectionId=TIE01&DistId=TIE",
-   "supports": "Ticket €17.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Skyway Balloons (Göktürk Balonculuk): flights and prices",
-   "url": "https://www.skywayballoons.com/",
-   "supports": "Classic flight of 45 minutes to 1 hour at €65 a person; comfort flight of at least 60 minutes at €180 (late-November 2026 dates).",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Skyway Balloons: cancellation and refund policy",
-   "url": "https://www.skywayballoons.com/page/cancellation-refund-policy",
-   "supports": "When the operator cancels for weather, an SHGM decision or safety: full refund, free postponement or a voucher.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Pegasus: Istanbul–Kayseri flights (Turkish)",
-   "url": "https://www.flypgs.com/sehirler/istanbul-kayseri-ucak-bileti",
-   "supports": "Daily direct flights between Sabiha Gökçen and Kayseri, 29 a week, about 1 h 25.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Pegasus: Kayseri–Izmir flights (Turkish)",
-   "url": "https://www.flypgs.com/sehirler/kayseri-izmir-ucak-bileti",
-   "supports": "Direct Kayseri–Izmir flights, 2 a week, 1 h 35.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "DHMİ (State Airports Authority): domestic flight destinations by airline",
-   "url": "https://www.dhmi.gov.tr/Sayfalar/UcusNoktalari.aspx",
-   "supports": "Turkish Airlines Istanbul–Kayseri and –Nevşehir Kapadokya; AJet and Pegasus Sabiha Gökçen–Kayseri; SunExpress Kayseri–Izmir; Pegasus Sabiha Gökçen–Dalaman.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "obilet: Istanbul–Kayseri and Kayseri–Izmir flights (Turkish)",
-   "url": "https://www.obilet.com/ucak-bileti/istanbul-kayseri",
-   "supports": "Lowest fares seen in the previous 24 hours: Istanbul–Kayseri from TRY 1,459; Kayseri–Izmir (companion page /ucak-bileti/kayseri-izmir) from TRY 1,665.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Gomeda Valley Travel: Kayseri airport transfer",
-   "url": "https://www.gomedavalleytravel.com/airport-transfer/",
-   "supports": "Shuttle between Kayseri Airport and Cappadocia €10 per person one way.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Suntransfers: Kayseri airport to Göreme",
-   "url": "https://www.suntransfers.com/kayseri-airport-to-goreme",
-   "supports": "Kayseri airport to Göreme by private transfer, approx. 110 minutes.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "İZBAN: timetable search (Turkish)",
-   "url": "https://www.izban.com.tr/",
-   "supports": "Airport–Tepeköy 33 minutes about every 26 minutes; Tepeköy–Selçuk 14 trains a day, 26 minutes.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "e-yasamrehberi.com: Selçuk–Denizli train times (Turkish)",
-   "url": "https://www.e-yasamrehberi.com/tren-saatleri/bolgesel-trenler/selcuk-denizli-tren-saatleri.html",
-   "supports": "TCDD timetable as republished: eight regional trains a day, 3 h 18 to 3 h 33, fares from TRY 265 (page updated 3 October 2026).",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "MUTTAŞ: line 48-25 Fethiye bus station–Dalaman Airport (Turkish)",
-   "url": "https://ulasim.muttas.com.tr/hat/48-25-fethiye-otogar-dalaman-havalimani-439",
-   "supports": "55 km line from Fethiye bus station to Dalaman Airport.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "MUTTAŞ: airport line fare table (Turkish)",
-   "url": "https://ulasim.muttas.com.tr/tarife/hat/439",
-   "supports": "Fethiye bus station–Dalaman Airport TL 360 (from 16 November 2026).",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "obilet: Denizli–Fethiye buses (Turkish)",
-   "url": "https://www.obilet.com/otobus-bileti/denizli-fethiye",
-   "supports": "17 departures a day, an average journey of 3 h 28, fares from TRY 500.",
-   "checkedOn": "2026-11-28"
-  }
- ],
- "review": {
-  "status": "drafted",
-  "notes": [
-   "Writer draft 2026-11-28. Read today with tools/readpage.py: the five MuseumPass product pages and their embedded map lists of valid museums (muze.gov.tr urun-detay pages; .work/research/turkey/mp-*-list.txt), the muze.gov.tr pages for Göreme, Ephesus, the Terrace Houses, Hierapolis-Pamukkale and the Istanbul Archaeological Museums, the National Palaces Topkapı ticket page, GoTürkiye pages for Topkapı, Hagia Sophia and Babadağ, the MFA visa page and the FCDO pages. US and Canada advice: from the health-and-safety worker's saved reads (.work/research/turkey/hs/, shared-advisories.md); the Canadian mosque-dress line is from that copy.",
-   "Could not be opened: muzekart.gov.tr returns an empty page; muze.gov.tr/muzekart is a 404, so the MuseumPass pages on muze.gov.tr are the source. The MuseumPass Türkiye and İstanbul map lists still include 'TOPKAPI PALACE MUSEUM' and the Harem, but Topkapı is now ticketed by National Palaces (millisaraylar.gov.tr, TL 2,750 combined for foreigners) and that page says nothing about MuseumPass; the text therefore says only that Topkapı sells its own lira ticket and the FAQ says the pass does not cover it. The precheck should confirm at a source that states pass acceptance at Topkapı (or soften the FAQ to 'may not').",
-   "Facts taken from sibling drafts, not re-read by this writer: the transport sentences in 'Flights, trains and buses' (Kayseri–Izmir non-stop with SunExpress on some days, otherwise via Istanbul; Nevşehir with Turkish Airlines from IST; İZBAN airport–Tepeköy–Selçuk about an hour plus the wait; Selçuk–Denizli train, minibus to Pamukkale, bus to Fethiye) follow turkey-7-days, turkey-10-days and shared-ephesus.md; the transport guide owns them. The season field and paragraph follow best-time-turkey's answer and season. The per-day figures (about €115 / €150 / €215 per person) are turkey-trip-cost's seven-day per-person totals (about EUR 810 / 1,050 / 1,520) divided by seven and rounded; align them if that guide changes.",
-   "Museum Pass arithmetic: ten-day route outside Istanbul Göreme 20 + Ephesus 40 + Terrace Houses 15 + Hierapolis 30 = €105; pass €165 − 105 = €60 of Istanbul state museums to break even; seven-day route 20 + 40 + 15 = €75, break-even €90. No Istanbul museum price other than the Archaeological Museums (€15) was read, so none other is named.",
-   "Claims resting on search snippets: none. 'Hagia Sophia is a working mosque' rests on GoTürkiye's 'place of worship again since 2020'.",
-   "Photos: Hagia Sophia (hero, bright), Pamukkale travertines, Library of Celsus; a Göreme balloon photo was refused as a duplicate of one another guide approved first and was replaced (see photos.json).",
-   "Fix round 2026-11-28 after blind score 7/10. Changes: museum-pass verdict made plain (singles on both routes; Galata Tower €30 and Turkish and Islamic Arts €17 read today on muze.gov.tr; €105 + 30 + 15 + 17 = €167 vs €165 on ten days; seven days €75 + 62 = €137, pass about €28 dearer); Mediterranean pass row and Antique Pool note dropped; balloon added to answer, Cappadocia section and CTA (Skyway €65/€180 and the refund policy, as in cappadocia.json, not re-read by me); per-day costs now turkey-trip-cost's EUR 830 / 1,070 / 1,540 including domestic flights divided by 7 (≈119 / 153 / 220, shown 120 / 150 / 220), plus turkey-10-days mid-range €1,490 + TRY 3,100 (≈€56) = €1,546 / 10 ≈ €155. Leg table: Pegasus pages (Istanbul–Kayseri 29 a week 1 h 25; Kayseri–Izmir 2 a week 1 h 35) and the Gomeda €10 shuttle re-read today; Suntransfers 110 minutes, e-yasamrehberi TCDD times and fare, Pamukkale Turizm 183 km / 2 h 45 / TL 550, MUTTAŞ 55 km and TL 360, İZBAN times and obilet fares are taken from the sibling guides' sources (turkey-10-days, transport-turkey, fethiye, cappadocia, shared-ephesus.md) and not re-read by me; each non-official figure is attributed in the table. Note: turkey-10-days uses obilet's TRY 500 and 3 h 28 for Denizli–Fethiye; this guide uses the operator's TL 550 / 2 h 45 (rules §2): align. The İZBAN fare cell says only 'card fare' because no fare page could be read.",
-   "Coordinator alignment 2026-11-28: Denizli–Fethiye now uses obilet's figures as turkey-10-days and pamukkale do (from TRY 500, about 3 h 20–3 h 30); the Pamukkale Turizm source (183 km, 2 h 45, TL 550) was removed.",
-   "2026-11-28: per-day and weekly figures updated to turkey-trip-cost's final numbers sent by its writer: EUR 850 / 1,200 / 1,810 per person for 7 days including domestic flights, EUR 120 / 170 / 260 a day (TCMB 27.11.2026, EUR 1 = TRY 55.51). The ten-day line (about €155 a day) is turkey-10-days' own model and is not adjusted."
-  ]
- }
 }

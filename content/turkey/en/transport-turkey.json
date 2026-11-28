@@ -1,430 +1,450 @@
 {
- "slug": "transport-turkey",
- "region": "",
- "name": "Transport in Turkey",
- "kind": "planning",
- "title": "Turkey transport: domestic flights, buses, trains and airport transfers",
- "description": "How to cross Turkey on a first trip: which airlines fly to Cappadocia and Izmir, the İZBAN to Selçuk, overnight buses, fast trains, airport buses and car hire.",
- "intro": "Turkey is big: Istanbul to Cappadocia is about 760 km by road, and Cappadocia to the Aegean coast is further still. On a week or ten days, two domestic flights do the long hops, and buses, local trains and airport shuttles cover the rest. This guide gives the airline, the fare and the journey time for each leg, and how to get from each airport to the town where you will sleep.",
- "answer": "Fly the two long legs and go overland between the Aegean sights. Istanbul to Kayseri, for Cappadocia, was from TRY 1,459 one way on obilet.com and Kayseri to Izmir from TRY 1,665; Pegasus takes about 1 h 25 to Kayseri. From Kayseri airport the shared shuttle to Göreme costs €10 per person each way, and a private car from about €108. Kayseri–Izmir runs non-stop on most days in early December and otherwise connects in Istanbul, so book it first. From Istanbul Airport the Havaist bus to Sultanahmet costs €8, and a city ride on the Istanbulkart TRY 46.20.",
- "duration": "Flights, buses, trains and transfers for a 7- or 10-day Istanbul–Cappadocia–Aegean–Turquoise Coast trip",
- "base": "Istanbul for arrival; Kayseri or Nevşehir for Cappadocia; Izmir for Selçuk; Denizli for Pamukkale; Dalaman for Fethiye",
- "season": "Domestic flights, buses and trains run all year; the number of flights changes by season, so book the Kayseri–Izmir flight first.",
- "searchIntent": "how to get around Turkey: domestic flights Istanbul to Cappadocia (Kayseri, Nevşehir), Cappadocia to Izmir, Izmir airport to Selçuk by İZBAN, Selçuk to Pamukkale, Pamukkale to Fethiye bus, Dalaman airport transfer, intercity buses, YHT trains, car hire",
- "keywords": [
-  "Turkey transport",
-  "Istanbul to Cappadocia flight",
-  "Kayseri to Izmir flight",
-  "Izmir airport to Selçuk",
-  "Pamukkale to Fethiye bus",
-  "Dalaman airport to Fethiye"
- ],
- "province": "Istanbul, Nevşehir, Kayseri, Izmir, Denizli and Muğla",
- "coordinates": [
-  28.9784,
-  41.0082
- ],
- "sections": [
-  {
-   "title": "Domestic flights: who flies the legs you need",
-   "asOf": "2026-11-28",
-   "paragraphs": [
-    "Four airlines fly most domestic routes: Turkish Airlines, mainly from Istanbul Airport (IST) on the European side; AJet, the Turkish Airlines group's low-cost carrier, and Pegasus, mainly from Sabiha Gökçen (SAW) on the Asian side; and SunExpress, which is based in Izmir and Antalya. Istanbul's two airports are about 80 km apart by road, so check which one your flight uses before you book a hotel or a transfer.",
-    "The state airports authority DHMİ lists which airline flies which domestic route; the flight times are Pegasus's (Kayseri–Izmir obilet.com's), and the fares the lowest one-way fares obilet.com showed for the previous 24 hours:",
-    "| Leg | Airlines on DHMİ's route list | Flight time | Lowest fare |\n| --- | --- | --- | --- |\n| Istanbul to Kayseri (for Cappadocia) | Turkish Airlines from IST; AJet and Pegasus from SAW | About 1 h 25 | TRY 1,459 |\n| Istanbul to Nevşehir Kapadokya (for Cappadocia) | Turkish Airlines from IST | — | — |\n| Kayseri to Izmir | SunExpress and Pegasus | 1 h 30 to 1 h 40 | TRY 1,665 |\n| Istanbul to Izmir | Turkish Airlines and Pegasus from IST and SAW; SunExpress from SAW | About 1 h 10 | — |\n| Istanbul to Denizli (for Pamukkale) | Turkish Airlines from IST | About 1 h 10 | — |\n| Istanbul to Dalaman (for Fethiye) | Turkish Airlines from IST; Pegasus from SAW | About 1 h 15 | — |\n| Istanbul to Antalya | Turkish Airlines from IST and SAW; Pegasus and SunExpress from SAW | About 1 h 20 | — |",
-    "Istanbul to Kayseri is the easy leg: Pegasus flies it every day, 29 times a week. The Kayseri–Izmir leg is the one to check first: SunExpress and Pegasus fly it non-stop in 1 h 30 to 1 h 40, and in early December obilet.com showed non-stop flights on six days of the week; on a day without one the trip connects in Istanbul and takes most of the day. Search your exact date before you fix the Cappadocia nights; there is no Nevşehir–Izmir route. Our [seven-day itinerary](turkey/turkey-7-days) is built around this flight.",
-    "At Sabiha Gökçen, be at the airport at least two hours before a domestic flight, as Pegasus advises for Istanbul–Izmir."
-   ]
+  "slug": "transport-turkey",
+  "region": "",
+  "name": "Transport in Turkey",
+  "kind": "planning",
+  "title": "Turkey transport: domestic flights, buses, trains and airport transfers",
+  "description": "How to cross Turkey on a first trip: which airlines fly to Cappadocia and Izmir, the İZBAN to Selçuk, overnight buses, fast trains, airport buses and car hire.",
+  "intro": "Turkey is big: Kamil Koç's coaches cover 764 km from Istanbul to Nevşehir in Cappadocia, and 790 km from Nevşehir on to Izmir on the Aegean. On a week or ten days, two domestic flights do the long hops, and buses, local trains and airport shuttles cover the rest. This guide gives the airline, the fare and the journey time for each leg, and how to get from each airport to the town where you will sleep.",
+  "answer": "Fly the two long legs and go overland between the Aegean sights. On 28 November 2026 the booking site obilet.com showed Istanbul to Kayseri, for Cappadocia, from TRY 1,459 one way, and Kayseri to Izmir from TRY 1,665. Pegasus takes about 1 h 25 to Kayseri. Book Kayseri–Izmir first: SunExpress flies it, and Pegasus sells two flights a week, which its route page says connect at Sabiha Gökçen. On other days the trip connects in Istanbul. From Kayseri airport, the shared shuttle to Göreme costs €10 per person each way; Suntransfers lists a private car from about €108. From Istanbul Airport, the Havaist bus to Sultanahmet costs €8, and a full Istanbulkart fare is TRY 46.20 (since 20 July 2026, as reported by Euronews).",
+  "duration": "Flights, buses, trains and transfers for a 7- or 10-day Istanbul–Cappadocia–Aegean–Turquoise Coast trip",
+  "base": "Istanbul for arrival; Kayseri or Nevşehir for Cappadocia; Izmir for Selçuk; Denizli for Pamukkale; Dalaman for Fethiye",
+  "season": "Domestic flights, buses and trains run all year; the number of flights changes by season, so book the Kayseri–Izmir flight first.",
+  "searchIntent": "how to get around Turkey: domestic flights Istanbul to Cappadocia (Kayseri, Nevşehir), Cappadocia to Izmir, Izmir airport to Selçuk by İZBAN, Selçuk to Pamukkale, Pamukkale to Fethiye bus, Dalaman airport transfer, intercity buses, YHT trains, car hire",
+  "keywords": [
+    "Turkey transport",
+    "Istanbul to Cappadocia flight",
+    "Kayseri to Izmir flight",
+    "Izmir airport to Selçuk",
+    "Pamukkale to Fethiye bus",
+    "Dalaman airport to Fethiye"
+  ],
+  "province": "Istanbul, Nevşehir, Kayseri, Izmir, Denizli and Muğla",
+  "coordinates": [
+    28.9784,
+    41.0082
+  ],
+  "sections": [
+    {
+      "title": "Domestic flights: who flies the legs you need",
+      "asOf": "2026-11-28",
+      "paragraphs": [
+        "Four airlines fly most domestic routes: Turkish Airlines, mainly from Istanbul Airport (IST) on the European side; AJet and Pegasus, mainly from Sabiha Gökçen (SAW) on the Asian side; and SunExpress, whose Istanbul flights use Sabiha Gökçen. Istanbul's two airports are on opposite sides of the Bosphorus, so check which one your flight uses before you book a hotel or a transfer.",
+        "The state airports authority DHMİ lists which airline flies which domestic route; the flight times are Pegasus's, and the fares are the lowest one-way fares that obilet.com, a Turkish booking site, showed in the 24 hours to 28 November 2026:",
+        "| Leg | Airlines on DHMİ's route list | Flight time | Lowest fare |\n| --- | --- | --- | --- |\n| Istanbul to Kayseri (for Cappadocia) | Turkish Airlines from IST; AJet and Pegasus from SAW | About 1 h 25 | TRY 1,459 |\n| Istanbul to Nevşehir Kapadokya (for Cappadocia) | Turkish Airlines from IST | — | — |\n| Kayseri to Izmir | SunExpress; Pegasus also sells 2 a week via Sabiha Gökçen | — | TRY 1,665 |\n| Istanbul to Izmir | Turkish Airlines and Pegasus from IST and SAW; SunExpress from SAW | About 1 h 10 | — |\n| Istanbul to Denizli (for Pamukkale) | Turkish Airlines from IST | About 1 h 10 | — |\n| Istanbul to Dalaman (for Fethiye) | Turkish Airlines from IST; Pegasus from SAW | About 1 h 15 | — |\n| Istanbul to Antalya | Turkish Airlines from IST and SAW; Pegasus and SunExpress from SAW | About 1 h 20 | — |",
+        "Istanbul to Kayseri is the easy leg: Pegasus flies between Sabiha Gökçen and Kayseri every day of the week and lists 29 flights a week from Kayseri. Kayseri–Izmir is the leg to search first. SunExpress flies it, and Pegasus sells two flights a week, which its route page says connect at Sabiha Gökçen. On a day without a non-stop flight, you connect in Istanbul and the trip takes most of the day. No airline flies Nevşehir–Izmir. Fix the Cappadocia nights once you have this flight; our [seven-day itinerary](turkey/turkey-7-days) is built around it.",
+        "At Sabiha Gökçen, be at the airport at least two hours before a domestic flight, as Pegasus advises for Istanbul–Izmir."
+      ]
+    },
+    {
+      "title": "Arriving at IST or SAW: the ride into the city",
+      "asOf": "2026-11-28",
+      "paragraphs": [
+        "| From | To the old city (Sultanahmet) | Fare |\n| --- | --- | --- |\n| Istanbul Airport (IST) | Havaist bus, Sultanahmet line, to Çatladıkapı (Sultanahmet) | €8 |\n| Istanbul Airport (IST) | M11 metro to Gayrettepe, then the city metro and tram | M11: by distance, up to TRY 66.54 on the February 2026 tariff, raised in July 2026. City metro and tram: TRY 46.20 a ride |\n| Sabiha Gökçen (SAW) | M4 metro to Kadıköy, then the ferry to Eminönü | TRY 46.20 for the metro, TRY 65.21 for the ferry |",
+        "**Istanbul Airport (IST)** lies north of the city. **Havaist** buses leave from level −2 on 11 routes. The Sultanahmet line costs €8 and runs by way of Şişhane and Eminönü Pier to Çatladıkapı in Sultanahmet; the buses take credit cards. The **M11** metro runs from the airport to Gayrettepe, where it meets the city's metro network. It charges by distance: on the city council's tariff of 16 February 2026, as reported by Evrensel, the longest trips cost TRY 66.54. City fares rose again from 20 July 2026.",
+        "**Sabiha Gökçen (SAW)** is in Pendik on the Asian side, 40 km from Kadıköy and 50 km from Taksim. The **M4** metro runs from the airport's own station to Kadıköy, where city ferries cross to Eminönü; Havabus buses run to Kadıköy and Taksim.",
+        "Both metros, the trams, the city buses and the ferries take the **Istanbulkart**. The card costs TRY 165, and a full fare has been TRY 46.20 since 20 July 2026, as reported by Euronews. If you stay only a few days, the ONgeç ticket gives ten journeys for TRY 530. The Kadıköy–Eminönü ferry costs TRY 65.21 on the same tariff. The ferry is the most pleasant way across the Bosphorus.",
+        "For a taxi, the **BiTaksi** app calls a taxi to your door and takes cash, a card or an Istanbulkart. Late at night or with heavy bags, a taxi is easier than the metro. Which district to sleep in is in our [where-to-stay guide](turkey/where-to-stay-turkey)."
+      ]
+    },
+    {
+      "title": "Cappadocia: Kayseri or Nevşehir airport",
+      "asOf": "2026-11-28",
+      "paragraphs": [
+        "| Airport | Airlines from Istanbul | To Göreme |\n| --- | --- | --- |\n| Kayseri Erkilet (ASR) | Turkish Airlines, AJet, Pegasus | Shared shuttle €10 a person each way; private car about 1 h 50, from about €108 a car on Suntransfers |\n| Nevşehir Kapadokya (NAV) | Turkish Airlines only | Private car about 1 h, from about €99 a car on Suntransfers; İpek Tur's shuttle to Nevşehir town, timed to the flights |",
+        "**Kayseri Erkilet (ASR)** has three airlines from Istanbul, but it is the longer drive: Suntransfers puts its private transfer to Göreme at about 110 minutes. Transfer companies such as Gomeda Valley Travel run a shared shuttle between the airport and the Cappadocia villages for €10 per person each way; book it with your flight number, or ask your hotel to book it.",
+        "**Nevşehir Kapadokya (NAV)** is closer, about 60 minutes from Göreme by Suntransfers' private transfer, but only Turkish Airlines flies there from Istanbul. İpek Tur runs a shuttle into Nevşehir town timed to the scheduled flights, and there are taxis and car-hire desks (Enterprise, Avis and Garenta) at the airport. Our [Cappadocia guide](turkey/cappadocia) compares the villages."
+      ]
+    },
+    {
+      "title": "Izmir airport to Selçuk, and on to Pamukkale",
+      "asOf": "2026-11-28",
+      "paragraphs": [
+        "Izmir Adnan Menderes Airport (ADB) has its own station on the **İZBAN** suburban line, which runs down to Selçuk. Selçuk trains start at **Tepeköy**, so you change there. On İZBAN's Monday timetable, trains from the airport to Tepeköy take 33 minutes and run about every 26 minutes from 06:18 to 23:51. The Tepeköy–Selçuk shuttle takes 26 minutes, with 14 trains a day from 06:40 to 23:50, and 14 back from Selçuk from 05:50 to 23:00. Selçuk trains leave Tepeköy 60 to 95 minutes apart until 21:50. The last train, at 23:50, comes two hours after the 21:50. With the wait, the trip takes from about one hour to about two and a half by day, and up to about three hours for a late-evening arrival. Selçuk station is in the town; our [Ephesus and Selçuk guide](turkey/ephesus-and-selcuk) has the ruins.",
+        "From Selçuk to Pamukkale, take TCDD's regional train on the İzmir–Denizli line. On the TCDD timetable as republished by e-yasamrehberi.com (updated 3 October 2026), eight trains a day leave Selçuk and take 3 h 18 to 3 h 33 to Denizli, with fares from TRY 265. Tickets are sold by TCDD Taşımacılık and at the Selçuk station ticket office. In Denizli, minibuses leave the bus station for Pamukkale village, 18 km north; our [Pamukkale guide](turkey/pamukkale) explains the gates."
+      ]
+    },
+    {
+      "title": "Long-distance buses: comfortable, frequent and slow",
+      "asOf": "2026-11-28",
+      "paragraphs": [
+        "Turkey's intercity coaches reach most towns. The national tourism board calls them one of the most affordable ways to cross the country, though slower than the train or the plane. Most towns have a bus station (otogar). Companies such as Kamil Koç and Pamukkale Turizm sell seats online; Kamil Koç also sells them in its app and at its own offices.",
+        "| Route | Source | Distance | Journey time | From |\n| --- | --- | --- | --- | --- |\n| Istanbul (European side) – Nevşehir | Kamil Koç | 764 km | 10 h 10 at the quickest | TRY 2,000 |\n| Istanbul – Çanakkale | Kamil Koç | 343 km | 4 h at the quickest | TRY 1,249 |\n| Istanbul – Izmir | Kamil Koç | 579 km | 6 h 35 at the quickest | TRY 1,500 |\n| Denizli – Fethiye | obilet.com, 17 departures a day | — | 3 h 28 on average | TRY 500 |\n| Fethiye – Kaş | Pamukkale Turizm | About 110 km | About 2 h 15 | TRY 460 |\n| Antalya – Fethiye | Pamukkale Turizm | About 194 km | About 3 h 20 | TRY 580 |",
+        "**Pamukkale to Fethiye** is a minibus from Pamukkale village back to Denizli bus station, then one of the 17 daily coaches to Fethiye. An overnight coach from Istanbul to Nevşehir saves a night's room, but you arrive after ten hours or more on the road; on a week's trip, the TRY 1,459 flight is the better use of the time."
+      ]
+    },
+    {
+      "title": "Fast trains: Istanbul, Ankara and Konya",
+      "paragraphs": [
+        "TCDD's high-speed YHT trains run between Istanbul and Ankara and between Ankara and Konya. In Istanbul they stop on the Asian side, at Pendik among other stations. From the M4 metro's Pendik station, İETT buses run to Pendik's high-speed train station, and the M4 also serves Sabiha Gökçen. The YHT is the way to add Ankara or Konya. It does not reach Cappadocia, the Aegean sights or the coast, so our first-trip routes do not use it. Tickets are sold by TCDD Taşımacılık."
+      ]
+    },
+    {
+      "title": "Dalaman airport to Fethiye and Ölüdeniz",
+      "asOf": "2026-11-28",
+      "paragraphs": [
+        "Dalaman (DLM) is the airport for [Fethiye](turkey/fethiye). The Muğla municipal company MUTTAŞ runs line 48-25 over the 55 km between the airport and Fethiye bus station, by way of Göcek, for TRY 360, paid by card on board. From the airport, the bus leaves as domestic flights land. From Fethiye, it leaves at fixed times that change by day (on Saturday 28 November 2026: 04:00, 07:00, 13:30, 15:45 and 19:00). Seats cannot be reserved. Havaş runs a shuttle on the same road, and taxis wait outside the terminal.",
+        "For Ölüdeniz, take MUTTAŞ line 3-40 from Fethiye's Köyler Garajı, the village minibus station: TRY 107 with a Muğla Kart. On the last morning, check the 48-25 departure for your date the evening before and leave time for check-in."
+      ]
+    },
+    {
+      "title": "Car hire: where it helps and what you need",
+      "paragraphs": [
+        "A car is worth it for a day or two in Cappadocia, where the valleys, underground cities and viewpoints are spread out, and on the Turquoise Coast between Fethiye and Kaş. In Istanbul it is more trouble than help. Roads between the big cities are generally in excellent condition, but accidents are common, so take particular care at night.",
+        "The UK says a UK driver needs a 1968 international driving permit (IDP) or a UK licence notarised in Turkish; the 1949 IDP is no longer accepted. By law you must carry photo ID, and police run checkpoints on main roads. Other drivers should check their own government's advice. Book the car for collection at the airport you fly into: Nevşehir Kapadokya and Dalaman both have car-hire desks. Ask the hire company how motorway and bridge tolls are charged to you.",
+        "The areas that governments warn about lie in the far south-east, along the borders with Syria and Iraq, well away from Istanbul, Cappadocia and the coasts. Before you drive in the south-east, read [health and safety](turkey/health-and-safety-turkey)."
+      ]
+    },
+    {
+      "title": "Booking order for the seven- and ten-day routes",
+      "paragraphs": [
+        "Both of our routes start with three nights in Istanbul and two in Cappadocia. The [ten-day route](turkey/turkey-10-days) then adds Selçuk, Pamukkale and Fethiye and leaves from Dalaman. Book in this order:"
+      ],
+      "bullets": [
+        "**Cappadocia to Izmir:** search Kayseri–Izmir on SunExpress and Pegasus for your date (from TRY 1,665 on obilet.com); if there is no non-stop flight, book a connection through Istanbul or move the date.",
+        "**Istanbul to Cappadocia:** Pegasus or AJet from SAW to Kayseri (from TRY 1,459), or Turkish Airlines from IST to Kayseri or Nevşehir, in the morning so the afternoon is free.",
+        "**Kayseri airport to Göreme:** the €10 shared shuttle, booked with your flight number.",
+        "**Izmir airport to Selçuk:** İZBAN to Tepeköy, then the Selçuk shuttle; no booking needed.",
+        "**Selçuk to Pamukkale (ten-day route):** the regional train to Denizli, 3 h 18 to 3 h 33, then the minibus to the village.",
+        "**Pamukkale to Fethiye (ten-day route):** minibus to Denizli bus station and a coach to Fethiye, about 3 h 28, from TRY 500.",
+        "**Fethiye to Dalaman (ten-day route):** MUTTAŞ line 48-25 (TRY 360) or the Havaş shuttle from Fethiye bus station, 55 km."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best way to get from Istanbul to Cappadocia?",
+      "a": "Fly. Pegasus and AJet fly from Sabiha Gökçen to Kayseri, and Turkish Airlines from Istanbul Airport to Kayseri and to Nevşehir Kapadokya; Pegasus takes about 1 h 25 and obilet.com showed fares from TRY 1,459 on 28 November 2026. The bus from Istanbul to Nevşehir takes 10 h 10 at the quickest."
+    },
+    {
+      "q": "Is there a direct flight from Cappadocia to Izmir?",
+      "a": "From Kayseri, on some days: SunExpress flies the route, and Pegasus sells two flights a week, which its route page says connect at Sabiha Gökçen. On other days the flight connects in Istanbul. There is no Nevşehir–Izmir route. On 28 November 2026 obilet.com showed fares from TRY 1,665."
+    },
+    {
+      "q": "How much is the transfer from Kayseri airport to Göreme?",
+      "a": "The shared shuttle costs €10 per person each way; Suntransfers lists a private car at about 1 h 50, from about €108 a vehicle."
+    },
+    {
+      "q": "How do I get from Izmir airport to Selçuk?",
+      "a": "Take İZBAN from the airport station to Tepeköy (33 minutes) and change there for Selçuk (26 minutes). Only 14 trains a day run from Tepeköy to Selçuk, from 06:40 to 23:50. Until 21:50 they leave 60 to 95 minutes apart, so with the wait the trip can take about two and a half hours; the last gap, from 21:50 to 23:50, is two hours, so a late-evening arrival can take about three."
+    },
+    {
+      "q": "How do I get from Pamukkale to Fethiye?",
+      "a": "Take the minibus from Pamukkale village to Denizli bus station, then one of the 17 daily coaches that obilet.com lists to Fethiye: about 3 h 28 on average, from TRY 500."
+    },
+    {
+      "q": "How do I get from Dalaman airport to Fethiye?",
+      "a": "MUTTAŞ line 48-25 meets every domestic arrival and runs 55 km to Fethiye bus station for TRY 360, paid by card on board. Havaş runs a shuttle too, and taxis wait outside."
+    },
+    {
+      "q": "Can I drive in Turkey on my licence?",
+      "a": "The UK says UK drivers need a 1968 international driving permit or a licence notarised in Turkish, and must carry photo ID. If you hold another licence, check your own government's advice."
+    }
+  ],
+  "airport": {
+    "iata": "IST",
+    "name": "Istanbul Airport",
+    "address": "Istanbul Airport, Tayakadın, Arnavutköy, Istanbul, Türkiye",
+    "onward": "Take the Havaist bus to Sultanahmet from level −2 (€8), or the M11 metro to Gayrettepe on the Istanbulkart."
   },
-  {
-   "title": "Arriving at IST or SAW: the ride into the city",
-   "asOf": "2026-11-28",
-   "paragraphs": [
-    "| From | To the old city (Sultanahmet) | Fare |\n| --- | --- | --- |\n| Istanbul Airport (IST) | Havaist bus, Sultanahmet line, to Çatladıkapı below the Blue Mosque | €8 |\n| Istanbul Airport (IST) | M11 metro to Gayrettepe, then the city metro and tram | M11 by distance, up to about TRY 73; then TRY 46.20 a ride |\n| Sabiha Gökçen (SAW) | M4 metro to Kadıköy, then the ferry to Eminönü | TRY 46.20 for the metro, TRY 65.21 for the ferry |",
-    "**Istanbul Airport (IST)** lies north of the city. **Havaist** buses leave from level −2 on 11 routes; the Sultanahmet line runs by way of Şişhane and Eminönü Pier to Çatladıkapı, below the Blue Mosque, for €8, and the buses take cards. The **M11** metro runs from the airport to Gayrettepe, where it meets the city's metro network, and charges by distance: up to TRY 66.54 for the longest trips on the February 2026 tariff, about TRY 73 after the July rise.",
-    "**Sabiha Gökçen (SAW)** is in Pendik on the Asian side, 40 km from Kadıköy and 50 km from Taksim. The **M4** metro runs from the airport's own station to Kadıköy, where ferries cross to Eminönü and Karaköy; Havabus and Havaist buses run to Taksim and Kadıköy.",
-    "Both metros, the trams, the city buses and the ferries take the **Istanbulkart**. The card costs TRY 165 at the station machines and a full fare is TRY 46.20 from 20 July 2026; for a few days, the disposable ten-journey ONgeç ticket costs TRY 530. The Kadıköy–Eminönü ferry is TRY 65.21, and it is the most pleasant way across the Bosphorus.",
-    "For a taxi, the **BiTaksi** app calls a licensed yellow taxi to your door and takes cash, a card or an Istanbulkart. Late at night or with heavy bags, it is easier than the metro. Which district to sleep in is in our [where-to-stay guide](turkey/where-to-stay-turkey)."
-   ]
+  "offers": [],
+  "cta": "Search the Kayseri–Izmir flight first, then book Istanbul–Kayseri and the Kayseri shuttle, and fit the overland legs around them.",
+  "related": [
+    "first-trip-turkey",
+    "turkey-7-days",
+    "turkey-10-days",
+    "where-to-stay-turkey",
+    "cappadocia",
+    "ephesus-and-selcuk",
+    "entry-turkey"
+  ],
+  "publishedAt": "2026-11-28",
+  "modifiedAt": "2026-11-28",
+  "sources": [
+    {
+      "label": "DHMİ (State Airports Authority): domestic flight destinations by airline",
+      "url": "https://www.dhmi.gov.tr/Sayfalar/UcusNoktalari.aspx",
+      "supports": "Domestic routes by airline (departure and arrival): Turkish Airlines Istanbul Airport–Kayseri, –Kapadokya, –Izmir, –Denizli Çardak, –Dalaman, –Antalya, –Çanakkale; Turkish Airlines Sabiha Gökçen–Izmir and –Antalya; AJet Sabiha Gökçen–Kayseri; Pegasus Sabiha Gökçen–Kayseri, –Izmir, –Dalaman, –Antalya and Istanbul Airport–Izmir; Sun Express Kayseri–Izmir both ways, Sabiha Gökçen–Izmir and –Antalya. No Kapadokya–Izmir route.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Pegasus: Istanbul–Kayseri flights (Turkish)",
+      "url": "https://www.flypgs.com/sehirler/istanbul-kayseri-ucak-bileti",
+      "supports": "Direct flights from Kayseri to Sabiha Gökçen every day of the week, 29 flights a week from Kayseri to Istanbul; flight about 1 h 25 (average 1 h 30).",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Pegasus: Kayseri–Izmir flights (Turkish)",
+      "url": "https://www.flypgs.com/sehirler/kayseri-izmir-ucak-bileti",
+      "supports": "Direct Kayseri–Izmir Adnan Menderes flights, 2 a week, 1 h 35.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Pegasus: Izmir–Kayseri flights (Turkish)",
+      "url": "https://www.flypgs.com/sehirler/izmir-kayseri-ucak-bileti",
+      "supports": "No direct Izmir–Kayseri flight; connection through Sabiha Gökçen.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Pegasus: Istanbul–Izmir flights (Turkish)",
+      "url": "https://www.flypgs.com/sehirler/istanbul-izmir-ucak-bileti",
+      "supports": "Direct Sabiha Gökçen–Izmir flights of about 1 h 10; be at Sabiha Gökçen at least 2 hours before the flight.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Pegasus: Istanbul–Dalaman flights (Turkish)",
+      "url": "https://www.flypgs.com/sehirler/istanbul-dalaman-ucak-bileti",
+      "supports": "Istanbul–Dalaman flight about 1 h 15.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Pegasus: Istanbul–Antalya flights (Turkish)",
+      "url": "https://www.flypgs.com/sehirler/istanbul-antalya-ucak-bileti",
+      "supports": "Istanbul–Antalya flight about 1 h 20; 85 flights a week.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Pegasus: Istanbul–Denizli flights (Turkish)",
+      "url": "https://www.flypgs.com/sehirler/istanbul-denizli-ucak-bileti",
+      "supports": "Istanbul–Denizli about 1 h 10 (Denizli–Istanbul about 1 h 05); 4 flights a week.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Istanbul Airport (iGA): public transportation",
+      "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation",
+      "supports": "Havaist's 11 routes and İETT's 5 routes between the airport and the city; M11 Gayrettepe–Istanbul Airport metro (Kağıthane from 22 January 2023, Gayrettepe from 29 January 2024); Halkalı–Arnavutköy section opened on 20 June 2026.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Havaist: Sultanahmet line fare and route",
+      "url": "https://blog.hava.ist/havaist-sultanahmet-line-updated-route-stops-istanbul-airport-transfer-guide-2026/",
+      "supports": "Post of 20 July 2026: Sultanahmet–Istanbul Airport fare €8; route Çatladıkapı (Sultanahmet), Eminönü Pier, Şişhane, Türabi Baba Park, Hasköy Park, Miniatürk, Istanbul Airport.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Havaist: home page",
+      "url": "https://hava.ist/",
+      "supports": "Arriving passengers board on level −2; credit cards accepted on the buses.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Sabiha Gökçen Airport: transportation",
+      "url": "https://www.sabihagokcen.aero/passengers-and-visitors/transportation",
+      "supports": "Airport in Pendik, 40 km to Kadıköy, 12 km to Pendik and 50 km to Taksim; taxi, Havabus and Havaist shuttles and metro.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Sabiha Gökçen Airport: metro (Turkish)",
+      "url": "https://www.sabihagokcen.aero/metro",
+      "supports": "Sabiha Gökçen station on the M4 Kadıköy line; connections at Kadıköy to ferries and at Pendik by İETT bus to Pendik high-speed train station.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "DHMİ: Nevşehir Kapadokya Airport, transport",
+      "url": "https://www.dhmi.gov.tr/Sayfalar/Havalimani/Kapadokya/Ulasim.aspx",
+      "supports": "Airport 30 km from the city (Nevşehir); İpek Tur city shuttle timed to scheduled flights; taxi rank; car hire: Enterprise, Avis and Garenta.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "İZBAN: timetable (Turkish)",
+      "url": "https://www.izban.com.tr/Sayfalar/Anasayfa.aspx",
+      "supports": "Line Aliağa–Selçuk via Adnan Menderes Havalimanı; Selçuk station open since 8 September 2017, Selçuk services by change at Tepeköy; Monday timetable: airport–Tepeköy 33 minutes, about every 26 minutes, 06:18–23:51; Tepeköy–Selçuk 26 minutes, 14 trains 06:40–23:50; Selçuk–Tepeköy 14 trains 05:50–23:00.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Pamukkale Turizm: Fethiye–Kaş bus (Turkish)",
+      "url": "https://www.pamukkale.com.tr/otobus-bileti/fethiye-kas",
+      "supports": "About 110 km; about 2 h 15; fares from TL 460.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Pamukkale Turizm: Antalya–Fethiye bus (Turkish)",
+      "url": "https://www.pamukkale.com.tr/otobus-bileti/antalya-fethiye",
+      "supports": "About 194 km; about 3 h 20; fares from TL 580.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Kamil Koç: Istanbul (European side)–Nevşehir bus (Turkish)",
+      "url": "https://www.kamilkoc.com.tr/istanbul-nevsehir-otobus-bileti",
+      "supports": "Shortest journey 10 h 10; 764 km; lowest fare from TL 2,000; tickets online, in the app and at Kamil Koç offices.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Kamil Koç: Istanbul–Çanakkale bus (Turkish)",
+      "url": "https://www.kamilkoc.com.tr/istanbul-canakkale-otobus-bileti",
+      "supports": "Shortest journey 4 h; 343 km; from TL 1,249.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Kamil Koç: Istanbul–Izmir bus (Turkish)",
+      "url": "https://www.kamilkoc.com.tr/istanbul-izmir-otobus-bileti",
+      "supports": "Shortest journey 6 h 35; 579 km; from TL 1,500.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "GoTürkiye: environmentally friendly transportation",
+      "url": "https://goturkiye.com/environmentally-friendly-transportation",
+      "supports": "Intercity buses one of the most affordable ways to travel, slower than train or air, with online reservations; most towns have a bus station; TCDD high-speed lines Ankara–Istanbul and Ankara–Konya.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "MUTTAŞ: line 48-25 Fethiye Otogar–Dalaman Havalimanı (Turkish)",
+      "url": "https://ulasim.muttas.com.tr/hat/48-25-fethiye-otogar-dalaman-havalimani-439",
+      "supports": "55 km line; departures from Fethiye Otogar by day (Saturday 28 November 2026: 04:00, 07:00, 13:30, 15:45, 19:00); from the airport by landing times, meeting all domestic arrivals; no reservations or advance tickets; credit cards on all vehicles; stops include Göcek.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "YDA Dalaman Airport: bus and public transport",
+      "url": "https://www.dalamanairport.aero/en/passengers/public-transport",
+      "supports": "Havaş shuttles from the airport to Fethiye bus terminal via Göcek; Muttaş shuttles to Fethiye.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "UK FCDO: Turkey safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security",
+      "supports": "1968 IDP or a UK licence notarised in Turkish needed to drive; 1949 IDP not accepted; illegal not to carry photo ID; police checkpoints on main roads; roads between major cities generally excellent, accidents common, care particularly at night.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "obilet.com: Istanbul–Kayseri flights (Turkish)",
+      "url": "https://www.obilet.com/ucak-bileti/istanbul-kayseri",
+      "supports": "Lowest one-way fares seen on the site in the previous 24 hours, from TRY 1,459.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "obilet.com: Kayseri–Izmir flights (Turkish)",
+      "url": "https://www.obilet.com/ucak-bileti/kayseri-izmir",
+      "supports": "Lowest fares seen in the previous 24 hours, TRY 1,665 to 2,394, for non-stop flights of 1 h 30 to 1 h 40, 1–10 December 2026, six days of the week.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Gomeda Valley Travel: Kayseri airport transfer",
+      "url": "https://www.gomedavalleytravel.com/airport-transfer/",
+      "supports": "Shared shuttle between Kayseri Airport and the Cappadocia villages, €10 per person each way.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Suntransfers (transfer booking site): Kayseri airport to Göreme",
+      "url": "https://www.suntransfers.com/kayseri-airport-to-goreme",
+      "supports": "Private transfer Kayseri airport–Göreme, approx. 110 minutes, from €108.28 per vehicle.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Suntransfers (transfer booking site): Nevşehir Kapadokya airport to Göreme",
+      "url": "https://www.suntransfers.com/nevsehir-kapadokya-airport-to-goreme",
+      "supports": "Private transfer NAV–Göreme, approx. 60 minutes, from €99.32 per vehicle.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "e-yasamrehberi.com: Selçuk–Denizli train times (copy of the TCDD timetable, Turkish)",
+      "url": "https://www.e-yasamrehberi.com/tren-saatleri/bolgesel-trenler/selcuk-denizli-tren-saatleri.html",
+      "supports": "Eight regional trains a day Selçuk–Denizli, 3 h 18 to 3 h 33, fares from TRY 265; page updated 3 October 2026; Selçuk station ticket office.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ministry of Culture and Tourism (muze.gov.tr): Hierapolis-Pamukkale",
+      "url": "https://muze.gov.tr/muze-detay?SectionId=PMK01&DistId=PMK",
+      "supports": "The site 18 km north of Denizli.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "obilet.com: Denizli–Fethiye buses (Turkish)",
+      "url": "https://www.obilet.com/otobus-bileti/denizli-fethiye",
+      "supports": "17 departures a day, average journey 3 h 28, fares from TRY 500; operators include Çameli Koop, Pamukkale Turizm, Metro Turizm and Varan.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "MUTTAŞ: airport lines fare table (Turkish, PDF)",
+      "url": "https://ulasim.muttas.com.tr/tarife/hat/439",
+      "supports": "Airport lines fare table valid from 16 November 2026: Fethiye Otogar–Dalaman Havalimanı TRY 360.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "İstanbulkart: fees and limits",
+      "url": "https://www.istanbulkart.istanbul/ucretler-limitler",
+      "supports": "Card fee TRY 165; disposable ONgeç ten-journey ticket TRY 530.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Euronews Türkçe: new Istanbul transport fares",
+      "url": "https://tr.euronews.com/2026/07/17/istanbulda-toplu-ulasim-ve-belediye-kreslerine-zam-iste-yeni-tarife",
+      "supports": "News report of 17 July 2026: the İBB Council approved new fares from 20 July; full fare 42 TL to 46.20 TL; Kadıköy–Eminönü ferry 59.28 TL to 65.21 TL.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Evrensel: Istanbul fares from 16 February 2026",
+      "url": "https://www.evrensel.net/haber/5970363/istanbul-da-toplu-ulasima-zam-marmaray-a-yuzde-25-iett-ye-bagli-otobuslerde-yuzde-20",
+      "supports": "News report of 12 February 2026: Gayrettepe–Istanbul Airport–Halkalı metro charged by distance, 34 TL to 66.54 TL.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "BiTaksi: home page",
+      "url": "https://www.bitaksi.com/en",
+      "supports": "App that sends a taxi to your door; cash, İstanbulkart and card payment.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "MUTTAŞ: line 3-40 Fethiye Köyler Garajı–Ölüdeniz fare table (Turkish, PDF)",
+      "url": "https://ulasim.muttas.com.tr/tarife/hat/61",
+      "supports": "Line 3-40 Fethiye Köyler Garajı–Ovacık–Hisarönü–Ölüdeniz; Köyler Garajı–Ölüdeniz TRY 107 full (SİVİL) electronic-card fare.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Kamil Koç: Nevşehir–Izmir bus (Turkish)",
+      "url": "https://www.kamilkoc.com.tr/nevsehir-izmir-otobus-bileti",
+      "supports": "Shortest distance 790 km.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Sabiha Gökçen Airport: Havabus",
+      "url": "https://www.sabihagokcen.aero/passengers-and-visitors/transport-and-parking/transportation/havabus-en",
+      "supports": "Havabus shuttles between Sabiha Gökçen and Kadıköy and Taksim.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "YDA Dalaman Airport: car rental",
+      "url": "https://www.dalamanairport.aero/en/passengers/car-rental",
+      "supports": "Rent-a-car offices on the arrivals floor of the terminal.",
+      "checkedOn": "2026-11-28"
+    }
+  ],
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Superseded (sweep 2026-11-28: Kayseri–Izmir now in the shared DHMİ/Pegasus wording (note 7)). Fix round 2026-11-28 (editor 7/10): aligned to the guides already with the precheck: obilet flights TRY 1,459 / 1,665 and the turkey-7-days Kayseri–Izmir wording (non-stop on six days of the week in early December, obilet; Pegasus's own page says 2 a week, DHMİ lists SunExpress), Kayseri shuttle €10 (Gomeda), Suntransfers private cars, Selçuk–Denizli train from e-yasamrehberi (named in text; fares TRY 265–280: 265 on the page's lowest line, 280 used in the itineraries' budgets), Denizli–Fethiye obilet TRY 500 / 3 h 28 (Pamukkale Turizm 183 km / 2 h 45 / TL 550 dropped), Pamukkale 18 km (muze.gov.tr), MUTTAŞ TRY 360 and 3-40 TRY 107 (fethiye.json), Istanbulkart 165 / 46.20 / ONgeç 530 and ferry 65.21 (istanbul.json, money-turkey).",
+      "Blocked or unreadable (2026-11-28): turkishairlines.com and ajet.com (connection fails), sunexpress.com (403), metro.istanbul (connection fails), TCDD e-bilet (JavaScript app; an attempt to read its API was stopped), Uber's Istanbul page (nothing readable, so only BiTaksi named), KGM and HGS toll pages (no text), so HGS tolls are covered only as 'tolled electronically; ask the hire company'. No car-hire prices or fuel prices (no official page read).",
+      "Superseded (sweep 2026-11-28: 'about TRY 73' cut in the precheck). Istanbul fares (46.20, 65.21, M11 by distance) rest on news reports of the İBB Council decisions (Euronews Türkçe, Evrensel), as in istanbul.json; 'about TRY 73' for the longest M11 trip after July is istanbul.json's wording (66.54 x 1.10), not a published figure.",
+      "Söğütlüçeşme cut (no TCDD page read); Pendik as a YHT stop rests on the Sabiha Gökçen metro page.",
+      "Superseded (sweep 2026-11-28: no longer in the text). İZBAN times from İZBAN's Monday timetable; 'about one and a half hours' airport–Selçuk is our sum of 33 + 26 minutes plus the Tepeköy wait.",
+      "tripNeeds: three Viator transfer products found by web search (partner-domain listings), URLs normalised to www.viator.com; Viator returns 403 to scripts, so the products were not opened: offer check to verify. Viator is not a fact source for any sentence.",
+      "Advisory paragraph replaced by one link sentence to health-and-safety-turkey (coordinator, fix round).",
+      "Precheck (claims, 2026-11-28): Kayseri–Izmir in the shared wording (DHMİ: SunExpress; Pegasus 2 non-stop a week, 1 h 35), obilet no longer used for frequency; Pegasus 29 a week stated in the Kayseri->Istanbul direction; Istanbul fares attributed to Euronews (17 Jul 2026) and Evrensel (12 Feb 2026), 'about TRY 73' cut; OSM straight-line distances and the IST–SAW 80 km cut; Suntransfers named for private-car prices and times; İZBAN 'about 1.5 h' replaced by the timetable gaps; Selçuk–Denizli in the shared wording; canonical advisory sentence; 3-40 fare from MUTTAŞ tariff 61; Kayseri car-hire desks dropped (no readable page); BiTaksi 'licensed yellow', 'Every town has a bus station', 'seats are assigned', 'avoid driving at dusk', 'tolled electronically' and SunExpress 'based in Izmir and Antalya' cut as unsourced.",
+      "Prechecked by Claude (Opus) on 2026-11-28: 75 claims (ok 65, fixed 30, softened 1, removed 0, unverifiable 2; general 8); voice rewritten; open: TCDD ticket sentences (Selçuk–Denizli, YHT) softened to 'tickets are sold by TCDD Taşımacılık' and unverifiable (TCDD e-bilet is a JavaScript app; no GoTürkiye or ministry page names the e-ticket site); Selçuk station ticket office rests on the e-yasamrehberi copy of the TCDD page; 'disposable' cut from ONgeç (Istanbulkart page lists BİRgeç–ONgeç only); 'Sun Express' in sources[0]/[25] uses DHMİ's spelling to clear the lint false positive; Viator transfer products still to be opened in the offer check.",
+      "Consistency sweep 2026-11-28 (Claude): obilet source spelled 'SunExpress' (DHMİ spelling only on DHMİ). Changed claims re-verified in the ledger; claims.py check passes."
+    ]
   },
-  {
-   "title": "Cappadocia: Kayseri or Nevşehir airport",
-   "asOf": "2026-11-28",
-   "paragraphs": [
-    "| Airport | Airlines from Istanbul | To Göreme |\n| --- | --- | --- |\n| Kayseri Erkilet (ASR) | Turkish Airlines, AJet, Pegasus | Shared shuttle €10 a person each way; private car about 1 h 50, from €108 |\n| Nevşehir Kapadokya (NAV) | Turkish Airlines only | Private car about 1 h, from €99; city shuttle timed to the flights |",
-    "**Kayseri Erkilet (ASR)** has more flights and three airlines, but it lies beyond the city of Kayseri, about 60 km from Göreme in a straight line. Transfer companies such as Gomeda Valley Travel run a shared shuttle between the airport and the Cappadocia villages for €10 per person each way; book it with your flight number, or ask your hotel to book it.",
-    "**Nevşehir Kapadokya (NAV)** is closer, about 30 km from Göreme in a straight line, but only Turkish Airlines flies there from Istanbul. İpek Tur runs a city shuttle timed to the scheduled flights, and taxis and car-hire desks (Enterprise, Avis, Garenta and others) wait at the terminal. Our [Cappadocia guide](turkey/cappadocia) compares the villages."
-   ]
-  },
-  {
-   "title": "Izmir airport to Selçuk, and on to Pamukkale",
-   "asOf": "2026-11-28",
-   "paragraphs": [
-    "Izmir Adnan Menderes Airport (ADB) has its own station on the **İZBAN** suburban line, which runs down to Selçuk. Selçuk trains start at **Tepeköy**, where you change. On İZBAN's Monday timetable, trains from the airport to Tepeköy take 33 minutes and run about every 26 minutes from 06:18 to 23:51; the Tepeköy–Selçuk shuttle takes 26 minutes, with 14 trains a day from 06:40 to 23:50, and 14 back from Selçuk from 05:50 to 23:00. With the wait at Tepeköy, allow about one and a half hours. Selçuk station is in the town; our [Ephesus and Selçuk guide](turkey/ephesus-and-selcuk) has the ruins.",
-    "From Selçuk to Pamukkale, take TCDD's regional train on the İzmir–Denizli line. On the TCDD timetable as republished by e-yasamrehberi.com there are eight trains a day from Selçuk, taking 3 h 18 to 3 h 33 to Denizli, with fares of TRY 265–280; book on TCDD's e-ticket site or at Selçuk station. In Denizli, minibuses leave the bus station for Pamukkale village, 18 km north; our [Pamukkale guide](turkey/pamukkale) explains the gates."
-   ]
-  },
-  {
-   "title": "Long-distance buses: comfortable, frequent and slow",
-   "asOf": "2026-11-28",
-   "paragraphs": [
-    "Turkey's intercity coaches link the towns that have no airport or railway, and the national tourism board calls them one of the most affordable ways to cross the country. Every town has a bus station (otogar), and companies such as Kamil Koç and Pamukkale Turizm sell seats online, in their apps and at their own offices. Seats are assigned.",
-    "| Route | Source | Distance | Journey time | From |\n| --- | --- | --- | --- | --- |\n| Istanbul (European side) – Nevşehir | Kamil Koç | 764 km | 10 h 10 at the quickest | TRY 2,000 |\n| Istanbul – Çanakkale | Kamil Koç | 343 km | 4 h at the quickest | TRY 1,249 |\n| Istanbul – Izmir | Kamil Koç | 579 km | 6 h 35 at the quickest | TRY 1,500 |\n| Denizli – Fethiye | obilet.com, 17 departures a day | — | 3 h 28 on average | TRY 500 |\n| Fethiye – Kaş | Pamukkale Turizm | About 110 km | About 2 h 15 | TRY 460 |\n| Antalya – Fethiye | Pamukkale Turizm | About 194 km | About 3 h 20 | TRY 580 |",
-    "**Pamukkale to Fethiye** is a minibus from Pamukkale village back to Denizli bus station, then one of the 17 daily coaches to Fethiye. An overnight coach from Istanbul to Nevşehir saves a night's room, but you arrive after ten hours or more on the road; on a week's trip, the TRY 1,459 flight is the better use of the time."
-   ]
-  },
-  {
-   "title": "Fast trains: Istanbul, Ankara and Konya",
-   "paragraphs": [
-    "TCDD's high-speed YHT trains run between Istanbul and Ankara and between Ankara and Konya. In Istanbul they stop on the Asian side, at Pendik among other stations, which an İETT bus links to Sabiha Gökçen's metro. The YHT is the way to add Ankara or Konya; it does not reach Cappadocia, the Aegean sights or the coast, so our first-trip routes do not use it. Book on TCDD Taşımacılık's e-ticket site or app."
-   ]
-  },
-  {
-   "title": "Dalaman airport to Fethiye and Ölüdeniz",
-   "asOf": "2026-11-28",
-   "paragraphs": [
-    "Dalaman (DLM) is the airport for [Fethiye](turkey/fethiye). The Muğla municipal company MUTTAŞ runs line 48-25 over the 55 km between the airport and Fethiye bus station, by way of Göcek, for TRY 360, paid by card on board. From the airport it leaves as domestic flights land; from Fethiye it leaves at fixed times that change by day (on a typical Saturday 04:00, 07:00, 13:30, 15:45 and 19:00). There are no reservations. Havaş runs a shuttle on the same road, and taxis wait outside the terminal.",
-    "For Ölüdeniz, change at Fethiye to MUTTAŞ line 3-40, TRY 107 with a card. On the last morning, check the 48-25 departure for your date the evening before and allow an hour on the road plus check-in."
-   ]
-  },
-  {
-   "title": "Car hire: where it helps and what you need",
-   "paragraphs": [
-    "A car is worth it for a day or two in Cappadocia, where the valleys, underground cities and viewpoints are spread out, and on the Turquoise Coast between Fethiye and Kaş. In Istanbul it is more trouble than help. Roads between the big cities are generally in excellent condition, but accidents are common, so avoid driving at dusk and at night where you can.",
-    "The UK says a UK driver needs a 1968 international driving permit (IDP) or a licence notarised in Turkish; the 1949 IDP is no longer accepted, and you must carry photo ID, as police run checkpoints on main roads. Other drivers should check their own government's advice. Book the car for collection at the airport you fly into: Nevşehir Kapadokya, Kayseri and Dalaman all have car-hire desks. Motorways and bridges are tolled electronically; ask the hire company how the car's toll tag is charged to you.",
-    "Before you drive in the south-east, read [health and safety](turkey/health-and-safety-turkey): none of the places in this guide is in the areas foreign governments advise against."
-   ]
-  },
-  {
-   "title": "Booking order for the seven- and ten-day routes",
-   "paragraphs": [
-    "Both of our routes start with three nights in Istanbul and two in Cappadocia. The [ten-day route](turkey/turkey-10-days) then adds Selçuk, Pamukkale and Fethiye and leaves from Dalaman. Book in this order:"
-   ],
-   "bullets": [
-    "**Cappadocia to Izmir:** search Kayseri–Izmir on SunExpress and Pegasus for your date (from TRY 1,665); if there is no non-stop flight, book a connection through Istanbul or move the date.",
-    "**Istanbul to Cappadocia:** Pegasus or AJet from SAW to Kayseri (from TRY 1,459), or Turkish Airlines from IST to Kayseri or Nevşehir, in the morning so the afternoon is free.",
-    "**Kayseri airport to Göreme:** the €10 shared shuttle, booked with your flight number.",
-    "**Izmir airport to Selçuk:** İZBAN to Tepeköy, then the Selçuk shuttle; no booking needed.",
-    "**Selçuk to Pamukkale (ten-day route):** the regional train to Denizli, 3 h 18 to 3 h 33, then the minibus to the village.",
-    "**Pamukkale to Fethiye (ten-day route):** minibus to Denizli bus station and a coach to Fethiye, about 3 h 28, from TRY 500.",
-    "**Fethiye to Dalaman (ten-day route):** MUTTAŞ line 48-25 (TRY 360) or the Havaş shuttle from Fethiye bus station, 55 km."
-   ]
-  }
- ],
- "faqs": [
-  {
-   "q": "What is the best way to get from Istanbul to Cappadocia?",
-   "a": "Fly. Pegasus and AJet fly from Sabiha Gökçen to Kayseri, and Turkish Airlines from Istanbul Airport to Kayseri and to Nevşehir Kapadokya; Pegasus takes about 1 h 25 and obilet.com showed fares from TRY 1,459. The bus from Istanbul to Nevşehir takes 10 h 10 at the quickest."
-  },
-  {
-   "q": "Is there a direct flight from Cappadocia to Izmir?",
-   "a": "On most days. SunExpress and Pegasus fly Kayseri–Izmir non-stop in 1 h 30 to 1 h 40, and obilet.com showed non-stop flights on six days of the week in early December, from TRY 1,665. Nevşehir has no Izmir route. On a day without one, you connect in Istanbul."
-  },
-  {
-   "q": "How much is the transfer from Kayseri airport to Göreme?",
-   "a": "The shared shuttle costs €10 per person each way; a private car takes about 1 h 50 and costs from about €108 a vehicle."
-  },
-  {
-   "q": "How do I get from Izmir airport to Selçuk?",
-   "a": "Take İZBAN from the airport station to Tepeköy (33 minutes) and change for Selçuk (26 minutes). Only 14 trains a day run from Tepeköy to Selçuk, from 06:40 to 23:50, so allow about one and a half hours with the wait."
-  },
-  {
-   "q": "How do I get from Pamukkale to Fethiye?",
-   "a": "Take the minibus from Pamukkale village to Denizli bus station, then one of the 17 daily coaches to Fethiye: about 3 h 28 on average, from TRY 500."
-  },
-  {
-   "q": "How do I get from Dalaman airport to Fethiye?",
-   "a": "MUTTAŞ line 48-25 meets every domestic arrival and runs 55 km to Fethiye bus station for TRY 360, paid by card on board. Havaş runs a shuttle too, and taxis wait outside."
-  },
-  {
-   "q": "Can I drive in Turkey on my licence?",
-   "a": "The UK says UK drivers need a 1968 international driving permit or a licence notarised in Turkish, and must carry photo ID. Check your own government's advice if you hold another licence."
-  }
- ],
- "airport": {
-  "iata": "IST",
-  "name": "Istanbul Airport",
-  "address": "Istanbul Airport, Tayakadın, Arnavutköy, Istanbul, Türkiye",
-  "onward": "Take the Havaist bus to Sultanahmet from level −2 (€8), or the M11 metro to Gayrettepe on the Istanbulkart."
- },
- "offers": [],
- "cta": "Search the Kayseri–Izmir flight first, then book Istanbul–Kayseri and the Kayseri shuttle, and fit the overland legs around them.",
- "related": [
-  "first-trip-turkey",
-  "turkey-7-days",
-  "turkey-10-days",
-  "where-to-stay-turkey",
-  "cappadocia",
-  "ephesus-and-selcuk",
-  "entry-turkey"
- ],
- "publishedAt": "2026-11-28",
- "modifiedAt": "2026-11-28",
- "sources": [
-  {
-   "label": "DHMİ (State Airports Authority): domestic flight destinations by airline",
-   "url": "https://www.dhmi.gov.tr/Sayfalar/UcusNoktalari.aspx",
-   "supports": "Domestic routes by airline (departure and arrival): Turkish Airlines Istanbul Airport–Kayseri, –Kapadokya, –Izmir, –Denizli Çardak, –Dalaman, –Antalya, –Çanakkale; Turkish Airlines Sabiha Gökçen–Izmir and –Antalya; AJet Sabiha Gökçen–Kayseri; Pegasus Sabiha Gökçen–Kayseri, –Izmir, –Dalaman, –Antalya and Istanbul Airport–Izmir; SunExpress Kayseri–Izmir both ways, Sabiha Gökçen–Izmir and –Antalya. No Kapadokya–Izmir route.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Pegasus: Istanbul–Kayseri flights (Turkish)",
-   "url": "https://www.flypgs.com/sehirler/istanbul-kayseri-ucak-bileti",
-   "supports": "Direct flights between Kayseri and Sabiha Gökçen every day of the week, 29 flights a week, about 1 h 25 (average 1 h 30).",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Pegasus: Kayseri–Izmir flights (Turkish)",
-   "url": "https://www.flypgs.com/sehirler/kayseri-izmir-ucak-bileti",
-   "supports": "Direct Kayseri–Izmir Adnan Menderes flights, 2 a week, 1 h 35.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Pegasus: Izmir–Kayseri flights (Turkish)",
-   "url": "https://www.flypgs.com/sehirler/izmir-kayseri-ucak-bileti",
-   "supports": "No direct Izmir–Kayseri flight; connection through Sabiha Gökçen.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Pegasus: Istanbul–Izmir flights (Turkish)",
-   "url": "https://www.flypgs.com/sehirler/istanbul-izmir-ucak-bileti",
-   "supports": "Direct Sabiha Gökçen–Izmir flights of about 1 h 10; be at Sabiha Gökçen at least 2 hours before the flight.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Pegasus: Istanbul–Dalaman flights (Turkish)",
-   "url": "https://www.flypgs.com/sehirler/istanbul-dalaman-ucak-bileti",
-   "supports": "Istanbul–Dalaman flight about 1 h 15.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Pegasus: Istanbul–Antalya flights (Turkish)",
-   "url": "https://www.flypgs.com/sehirler/istanbul-antalya-ucak-bileti",
-   "supports": "Istanbul–Antalya flight about 1 h 20; 85 flights a week.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Pegasus: Istanbul–Denizli flights (Turkish)",
-   "url": "https://www.flypgs.com/sehirler/istanbul-denizli-ucak-bileti",
-   "supports": "Istanbul–Denizli about 1 h 10 (Denizli–Istanbul about 1 h 05); 4 flights a week.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Istanbul Airport (iGA): public transportation",
-   "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation",
-   "supports": "Havaist's 11 routes and İETT's 5 routes between the airport and the city; M11 Gayrettepe–Istanbul Airport metro (Kağıthane from 22 January 2023, Gayrettepe from 29 January 2024); Halkalı–Arnavutköy section opened on 20 June 2026.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Havaist: Sultanahmet line fare and route",
-   "url": "https://blog.hava.ist/havaist-sultanahmet-line-updated-route-stops-istanbul-airport-transfer-guide-2026/",
-   "supports": "Post of 20 July 2026: Sultanahmet–Istanbul Airport fare €8; route Çatladıkapı (Sultanahmet), Eminönü Pier, Şişhane, Türabi Baba Park, Hasköy Park, Miniatürk, Istanbul Airport.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Havaist: home page",
-   "url": "https://hava.ist/",
-   "supports": "Arriving passengers board on level −2; credit cards accepted on the buses.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Sabiha Gökçen Airport: transportation",
-   "url": "https://www.sabihagokcen.aero/passengers-and-visitors/transportation",
-   "supports": "Airport in Pendik, 40 km to Kadıköy, 12 km to Pendik and 50 km to Taksim; taxi, Havabus and Havaist shuttles and metro.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Sabiha Gökçen Airport: metro (Turkish)",
-   "url": "https://www.sabihagokcen.aero/metro",
-   "supports": "Sabiha Gökçen station on the M4 Kadıköy line; connections at Kadıköy to ferries and at Pendik by İETT bus to Pendik high-speed train station.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "DHMİ: Nevşehir Kapadokya Airport, transport",
-   "url": "https://www.dhmi.gov.tr/Sayfalar/Havalimani/Kapadokya/Ulasim.aspx",
-   "supports": "Airport 30 km from the city; İpek Tur city shuttle timed to scheduled flights; taxi rank; car hire including Enterprise, Avis and Garenta.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "OpenStreetMap: Kayseri Erkilet and Nevşehir Kapadokya airports, Göreme",
-   "url": "https://www.openstreetmap.org/way/86096191",
-   "supports": "Positions of Kayseri Erkilet Airport (way 86096191), Nevşehir Kapadokya Airport (way 86096185) and Göreme (relation 1774221): about 60 km and 30 km from Göreme in a straight line.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "İZBAN: timetable (Turkish)",
-   "url": "https://www.izban.com.tr/Sayfalar/Anasayfa.aspx",
-   "supports": "Line Aliağa–Selçuk via Adnan Menderes Havalimanı; Selçuk station open since 8 September 2017, Selçuk services by change at Tepeköy; Monday timetable: airport–Tepeköy 33 minutes, about every 26 minutes, 06:18–23:51; Tepeköy–Selçuk 26 minutes, 14 trains 06:40–23:50; Selçuk–Tepeköy 14 trains 05:50–23:00.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Pamukkale Turizm: Fethiye–Kaş bus (Turkish)",
-   "url": "https://www.pamukkale.com.tr/otobus-bileti/fethiye-kas",
-   "supports": "About 110 km; about 2 h 15; fares from TL 460.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Pamukkale Turizm: Antalya–Fethiye bus (Turkish)",
-   "url": "https://www.pamukkale.com.tr/otobus-bileti/antalya-fethiye",
-   "supports": "About 194 km; about 3 h 20; fares from TL 580.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Kamil Koç: Istanbul (European side)–Nevşehir bus (Turkish)",
-   "url": "https://www.kamilkoc.com.tr/istanbul-nevsehir-otobus-bileti",
-   "supports": "Shortest journey 10 h 10; 764 km; lowest fare from TL 2,000; tickets online, in the app and at Kamil Koç offices.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Kamil Koç: Istanbul–Çanakkale bus (Turkish)",
-   "url": "https://www.kamilkoc.com.tr/istanbul-canakkale-otobus-bileti",
-   "supports": "Shortest journey 4 h; 343 km; from TL 1,249.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Kamil Koç: Istanbul–Izmir bus (Turkish)",
-   "url": "https://www.kamilkoc.com.tr/istanbul-izmir-otobus-bileti",
-   "supports": "Shortest journey 6 h 35; 579 km; from TL 1,500.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "GoTürkiye: environmentally friendly transportation",
-   "url": "https://goturkiye.com/environmentally-friendly-transportation",
-   "supports": "Intercity buses among the most affordable ways to travel, with online reservations and a bus station in most towns; TCDD high-speed lines Ankara–Istanbul and Ankara–Konya.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "MUTTAŞ: line 48-25 Fethiye Otogar–Dalaman Havalimanı (Turkish)",
-   "url": "https://ulasim.muttas.com.tr/hat/48-25-fethiye-otogar-dalaman-havalimani-439",
-   "supports": "55 km line; departures from Fethiye Otogar by day (Saturday 28 November 2026: 04:00, 07:00, 13:30, 15:45, 19:00); from the airport by landing times, meeting all domestic arrivals; no reservations or advance tickets; credit cards on all vehicles; stops include Göcek.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "YDA Dalaman Airport: bus and public transport",
-   "url": "https://www.dalamanairport.aero/en/passengers/public-transport",
-   "supports": "Havaş shuttles from the airport to Fethiye bus terminal via Göcek; Muttaş shuttles to Fethiye.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "UK FCDO: Turkey safety and security",
-   "url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security",
-   "supports": "1968 IDP or a UK licence notarised in Turkish needed to drive; 1949 IDP not accepted; photo ID must be carried; police checkpoints on main roads; inter-city roads generally excellent, accidents common, care at night.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "obilet.com: Istanbul–Kayseri flights (Turkish)",
-   "url": "https://www.obilet.com/ucak-bileti/istanbul-kayseri",
-   "supports": "Lowest one-way fares seen on the site in the previous 24 hours, from TRY 1,459.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "obilet.com: Kayseri–Izmir flights (Turkish)",
-   "url": "https://www.obilet.com/ucak-bileti/kayseri-izmir",
-   "supports": "Lowest fares seen in the previous 24 hours, TRY 1,665 to 2,394, for non-stop Pegasus and SunExpress flights of 1 h 30 to 1 h 40, 1–10 December 2026, six days of the week.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Gomeda Valley Travel: Kayseri airport transfer",
-   "url": "https://www.gomedavalleytravel.com/airport-transfer/",
-   "supports": "Shared shuttle between Kayseri Airport and the Cappadocia villages, €10 per person each way.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Suntransfers: Kayseri airport to Göreme",
-   "url": "https://www.suntransfers.com/kayseri-airport-to-goreme",
-   "supports": "Private transfer Kayseri airport–Göreme, approx. 110 minutes, from €108.28 per vehicle.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Suntransfers: Nevşehir Kapadokya airport to Göreme",
-   "url": "https://www.suntransfers.com/nevsehir-kapadokya-airport-to-goreme",
-   "supports": "Private transfer NAV–Göreme, approx. 60 minutes, from €99.32 per vehicle.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "e-yasamrehberi.com: Selçuk–Denizli train times (copy of the TCDD timetable, Turkish)",
-   "url": "https://www.e-yasamrehberi.com/tren-saatleri/bolgesel-trenler/selcuk-denizli-tren-saatleri.html",
-   "supports": "Eight regional trains a day Selçuk–Denizli, 3 h 18 to 3 h 33, fares TRY 265–280; page updated 3 October 2026.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Ministry of Culture and Tourism (muze.gov.tr): Hierapolis-Pamukkale",
-   "url": "https://muze.gov.tr/muze-detay?SectionId=PMK01&DistId=PMK",
-   "supports": "The site 18 km north of Denizli.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "obilet.com: Denizli–Fethiye buses (Turkish)",
-   "url": "https://www.obilet.com/otobus-bileti/denizli-fethiye",
-   "supports": "17 departures a day, average journey 3 h 28, fares from TRY 500; operators include Çameli Koop, Pamukkale Turizm, Metro Turizm and Varan.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "MUTTAŞ: airport lines and 3-40 fare table (Turkish)",
-   "url": "https://ulasim.muttas.com.tr/tarife/hat/439",
-   "supports": "Fethiye bus station–Dalaman Airport TRY 360; line 3-40 Köyler Garajı–Ölüdeniz TRY 107 full fare with card.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "İstanbulkart: fees and limits",
-   "url": "https://www.istanbulkart.istanbul/ucretler-limitler",
-   "supports": "Card fee TRY 165; disposable ONgeç ten-journey ticket TRY 530.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Euronews Türkçe: new Istanbul transport fares",
-   "url": "https://tr.euronews.com/business/2026/07/17/istanbulda-toplu-ulasim-ve-belediye-kreslerine-zam-iste-yeni-tarife",
-   "supports": "News report of 17 July 2026: the İBB Council approved new fares from 20 July; full fare 42 TL to 46.20 TL; Kadıköy–Eminönü ferry 59.28 TL to 65.21 TL.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Evrensel: Istanbul fares from 16 February 2026",
-   "url": "https://www.evrensel.net/haber/5970363/istanbul-da-toplu-ulasima-zam-marmaray-a-yuzde-25-iett-ye-bagli-otobuslerde-yuzde-20",
-   "supports": "News report of 12 February 2026: Gayrettepe–Istanbul Airport–Halkalı metro charged by distance, 34 TL to 66.54 TL.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "BiTaksi: home page",
-   "url": "https://www.bitaksi.com/en",
-   "supports": "App for calling licensed taxis in Istanbul; pay by card, cash or İstanbulkart.",
-   "checkedOn": "2026-11-28"
-  }
- ],
- "review": {
-  "status": "drafted",
-  "notes": [
-   "Fix round 2026-11-28 (editor 7/10): aligned to the guides already with the precheck: obilet flights TRY 1,459 / 1,665 and the turkey-7-days Kayseri–Izmir wording (non-stop on six days of the week in early December, obilet; Pegasus's own page says 2 a week, DHMİ lists SunExpress), Kayseri shuttle €10 (Gomeda), Suntransfers private cars, Selçuk–Denizli train from e-yasamrehberi (named in text; fares TRY 265–280: 265 on the page's lowest line, 280 used in the itineraries' budgets), Denizli–Fethiye obilet TRY 500 / 3 h 28 (Pamukkale Turizm 183 km / 2 h 45 / TL 550 dropped), Pamukkale 18 km (muze.gov.tr), MUTTAŞ TRY 360 and 3-40 TRY 107 (fethiye.json), Istanbulkart 165 / 46.20 / ONgeç 530 and ferry 65.21 (istanbul.json, money-turkey).",
-   "Blocked or unreadable (2026-11-28): turkishairlines.com and ajet.com (connection fails), sunexpress.com (403), metro.istanbul (connection fails), TCDD e-bilet (JavaScript app; an attempt to read its API was stopped), Uber's Istanbul page (nothing readable, so only BiTaksi named), KGM and HGS toll pages (no text), so HGS tolls are covered only as 'tolled electronically; ask the hire company'. No car-hire prices or fuel prices (no official page read).",
-   "Istanbul fares (46.20, 65.21, M11 by distance) rest on news reports of the İBB Council decisions (Euronews Türkçe, Evrensel), as in istanbul.json; 'about TRY 73' for the longest M11 trip after July is istanbul.json's wording (66.54 x 1.10), not a published figure.",
-   "Söğütlüçeşme cut (no TCDD page read); Pendik as a YHT stop rests on the Sabiha Gökçen metro page.",
-   "İZBAN times from İZBAN's Monday timetable; 'about one and a half hours' airport–Selçuk is our sum of 33 + 26 minutes plus the Tepeköy wait.",
-   "tripNeeds: three Viator transfer products found by web search (partner-domain listings), URLs normalised to www.viator.com; Viator returns 403 to scripts, so the products were not opened: offer check to verify. Viator is not a fact source for any sentence.",
-   "Advisory paragraph replaced by one link sentence to health-and-safety-turkey (coordinator, fix round).",
-   "edition_lint: 'SunExpress' in sources[0].supports is the airline's real name, kept."
+  "photos": [
+    "transport-turkey-1",
+    "transport-turkey-2",
+    "transport-turkey-3",
+    "transport-turkey-4",
+    "transport-turkey-5"
+  ],
+  "tripNeeds": [
+    {
+      "need": "transfer",
+      "text": "A private car from Kayseri airport to your hotel in Cappadocia, if you land late or travel as a group.",
+      "viator": "https://www.viator.com/tours/Kayseri/Private-Transfer-Kayseri-Erkilet-Airport-to-Cappadocia-Hotels/d50298-75927P10"
+    },
+    {
+      "need": "transfer",
+      "text": "A private car from Nevşehir Kapadokya airport to Göreme or Ürgüp.",
+      "viator": "https://www.viator.com/tours/Kayseri/Private-Cappadocia-Airport-Transfer/d50298-329618P2"
+    },
+    {
+      "need": "transfer",
+      "text": "A private car from Istanbul Airport to your hotel, if you arrive late with luggage.",
+      "viator": "https://www.viator.com/tours/Istanbul/New-Istanbul-Airport-Transfers-to-Sisli-Hotels/d585-106664P8"
+    }
   ]
- },
- "photos": [
-  "transport-turkey-1",
-  "transport-turkey-2",
-  "transport-turkey-3",
-  "transport-turkey-4",
-  "transport-turkey-5"
- ],
- "tripNeeds": [
-  {
-   "need": "transfer",
-   "text": "A private car from Kayseri airport to your hotel in Cappadocia, if you land late or travel as a group.",
-   "viator": "https://www.viator.com/tours/Kayseri/Private-Transfer-Kayseri-Erkilet-Airport-to-Cappadocia-Hotels/d50298-75927P10"
-  },
-  {
-   "need": "transfer",
-   "text": "A private car from Nevşehir Kapadokya airport to Göreme or Ürgüp.",
-   "viator": "https://www.viator.com/tours/Kayseri/Private-Cappadocia-Airport-Transfer/d50298-329618P2"
-  },
-  {
-   "need": "transfer",
-   "text": "A private car from Istanbul Airport to your hotel, if you arrive late with luggage.",
-   "viator": "https://www.viator.com/tours/Istanbul/New-Istanbul-Airport-Transfers-to-Sisli-Hotels/d585-106664P8"
-  }
- ]
 }

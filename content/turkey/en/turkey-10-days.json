@@ -1,586 +1,637 @@
 {
- "slug": "turkey-10-days",
- "region": "",
- "name": "Turkey in ten days",
- "kind": "itineraries",
- "title": "Turkey in 10 days: Istanbul, Cappadocia, Ephesus, Pamukkale and Fethiye",
- "description": "A ten-day Turkey route: three nights in Istanbul, two in Göreme, two in Selçuk, one at Pamukkale and one in Fethiye, home from Dalaman, with an all-in cost.",
- "intro": "Ten days let you keep the classic first week of Istanbul, [Cappadocia](turkey/cappadocia) and Ephesus and then carry on overland, which is where Turkey gets its rhythm: a regional train inland to the white travertines of [Pamukkale](turkey/pamukkale), a bus over the mountains to the Mediterranean at Fethiye, and a short ride to Dalaman airport for the flight home. Two flights cover the long distances in the first half; trains and buses take over in the second.",
- "answer": "Book nine nights: three in Istanbul, two in Göreme, two in Selçuk, one at Pamukkale and one in Fethiye, then fly home from Dalaman (DLM) on day 10. Book the flights first: Istanbul to Kayseri on day 4, Kayseri to Izmir on day 6 (non-stop on most days, otherwise through Istanbul) and your flight home from Dalaman. Ephesus costs 40 euros for foreign visitors and Hierapolis-Pamukkale 30 euros. All in, two adults sharing a mid-range room spend about TRY 174,500 (about €3,140), TRY 87,300 each, with the domestic flights included and only the international flight on top.",
- "duration": "10 days / 9 nights: Istanbul 3, Göreme 2, Selçuk 2, Pamukkale 1, Fethiye 1",
- "base": "Nights 1–3 in Sultanahmet, Istanbul; nights 4–5 in Göreme; nights 6–7 in Selçuk; night 8 in Pamukkale village; night 9 in Fethiye",
- "season": "Spring and autumn suit every stop. In summer the Aegean and Pamukkale are hot, so see Ephesus and the travertines early or late; in winter Cappadocia can be snowy and Fethiye's boat trips mostly stop.",
- "searchIntent": "Ten days in Turkey itinerary, Istanbul Cappadocia Ephesus Pamukkale Fethiye, nine nights, Kayseri to Izmir flight, train Selçuk to Denizli, bus to Fethiye, fly home from Dalaman, cost for two",
- "sections": [
-  {
-   "title": "Book the nine nights in order",
-   "paragraphs": [
-    "Use one hotel per stop: **Istanbul for nights 1–3**, **Göreme for nights 4–5**, **Selçuk for nights 6–7**, **Pamukkale for night 8** and **Fethiye for night 9**. Days 4 and 6 are flight days, days 8 and 9 overland days, and day 10 ends at Dalaman airport. An open-jaw ticket, into Istanbul and home from Dalaman, saves doubling back; Pegasus flies Sabiha Gökçen–Dalaman and Turkish Airlines Istanbul Airport–Dalaman if your flight home connects in Istanbul.",
-    "**Hotel Amira**, on Mustafa Paşa Sokak in the quiet lanes below the Blue Mosque, has 34 rooms and a rooftop restaurant; KAYAK listed its rooms at about €107 a night in the middle of its range. **Kelebek Special Cave Hotel**, on Yavuz Sokak on the slope above Göreme, has rooms cut into the rock and is the splurge of the week at about €210 a night. **Akay Hotel**, on 1054 Sokak in central Selçuk, lists a standard double from 66 euros a night on its own site. **Melrose House Hotel**, on Vali Vekfi Ertürk Caddesi in Pamukkale village, a walk from the south gate, is about €58 a night, and **Yacht Classic Hotel**, on Fevzi Çakmak Caddesi by the water in Fethiye, about €130, both the middle of KAYAK's listed rates.",
-    "Book the domestic flights before the hotels, since they fix days 4 and 6. The Kayseri–Izmir leg is the one to check first: SunExpress and Pegasus fly it non-stop in 1 h 30 to 1 h 40, and in early December the booking site obilet.com showed non-stop flights on six days of the week; on a day without one the trip connects in Istanbul and takes most of the day. Search your exact date before you fix the Göreme nights; there is no Nevşehir–Izmir route. The [transport guide](turkey/transport-turkey) compares the airlines and airports; the [entry guide](turkey/entry-turkey) covers e-Visas.",
-    "The UK, US and Canada warn against travel near Turkey's borders with Syria and Iraq, and the US also against the south-east provinces; nothing on this route is near them. Read [health and safety](turkey/health-and-safety-turkey) and your own government's advice before you book."
-   ],
-   "asOf": "2026-11-28"
+  "slug": "turkey-10-days",
+  "region": "",
+  "name": "Turkey in ten days",
+  "kind": "itineraries",
+  "title": "Turkey in 10 days: Istanbul, Cappadocia, Ephesus, Pamukkale and Fethiye",
+  "description": "A ten-day Turkey route: three nights in Istanbul, two in Göreme, two in Selçuk, one at Pamukkale and one in Fethiye, home from Dalaman, with an all-in cost.",
+  "intro": "Ten days let you keep the classic first week of Istanbul, [Cappadocia](turkey/cappadocia) and Ephesus and then carry on overland, which is where Turkey gets its rhythm: a regional train inland to the white travertines of [Pamukkale](turkey/pamukkale), a bus over the mountains to the Mediterranean at Fethiye, and a short ride to Dalaman airport for the flight home. Two flights cover the long distances in the first half; trains and buses take over in the second.",
+  "answer": "Book nine nights: three in Istanbul, two in Göreme, two in Selçuk, one at Pamukkale and one in Fethiye, then fly home from Dalaman (DLM) on day 10. Book the flights first: Sabiha Gökçen to Kayseri on day 4, Kayseri to Izmir on day 6 and your flight home from Dalaman. SunExpress flies Kayseri–Izmir, and Pegasus sells two flights a week via Sabiha Gökçen; on days without a SunExpress flight you change in Istanbul. Ephesus costs 40 euros for foreign visitors and Hierapolis-Pamukkale 30 euros. All in, two adults sharing a mid-range room spend about TRY 174,200 (about €3,140), or TRY 87,100 each. That includes the domestic flights; only the international flight is extra.",
+  "duration": "10 days / 9 nights: Istanbul 3, Göreme 2, Selçuk 2, Pamukkale 1, Fethiye 1",
+  "base": "Nights 1–3 in Sultanahmet, Istanbul; nights 4–5 in Göreme; nights 6–7 in Selçuk; night 8 in Pamukkale village; night 9 in Fethiye",
+  "season": "Spring and autumn suit every stop. In summer the Aegean and Pamukkale are hot, so see Ephesus and the travertines early or late; in winter Cappadocia can be snowy and Fethiye's boat trips mostly stop.",
+  "searchIntent": "Ten days in Turkey itinerary, Istanbul Cappadocia Ephesus Pamukkale Fethiye, nine nights, Kayseri to Izmir flight, train Selçuk to Denizli, bus to Fethiye, fly home from Dalaman, cost for two",
+  "sections": [
+    {
+      "title": "Book the nine nights in order",
+      "paragraphs": [
+        "Use one hotel per stop: **Istanbul for nights 1–3**, **Göreme for nights 4–5**, **Selçuk for nights 6–7**, **Pamukkale for night 8** and **Fethiye for night 9**. Days 4 and 6 are flight days, days 8 and 9 overland days, and day 10 ends at Dalaman airport. An open-jaw ticket, into Istanbul and home from Dalaman, saves doubling back. If your flight home connects in Istanbul, Pegasus flies Sabiha Gökçen–Dalaman and Turkish Airlines Istanbul Airport–Dalaman.",
+        "**Hotel Amira**, on Mustafa Paşa Sokak in Sultanahmet, is steps from Hagia Sophia and the Blue Mosque, with 34 rooms and a rooftop restaurant, at about €107 a night. **Kelebek Special Cave Hotel**, on Yavuz Sokak on the slope above Göreme, has rooms cut into the rock and is the splurge of the week at about €210 a night. **Akay Hotel**, on 1054 Sokak in central Selçuk, lists a standard double from 66 euros a night on its own site, an anniversary rate valid until 25 December 2026 (110 euros otherwise). **Melrose House Hotel**, on Vali Vekfi Ertürk Caddesi in Pamukkale village, is about €58 a night. **Yacht Classic Hotel**, on Fevzi Çakmak Caddesi in Fethiye, is about €130 a night. Apart from Akay's, each rate is the median of the nightly rates, with VAT or fees, that KAYAK's page for the hotel listed on 28 November 2026. These rates cover several room types and dates, so they are not a quote for your dates.",
+        "Book the domestic flights before the hotels, since they fix days 4 and 6. Book the Kayseri–Izmir leg first. SunExpress flies Kayseri–Izmir, and Pegasus sells two flights a week, which its route page says connect at Sabiha Gökçen. On a day without a non-stop flight, the trip connects in Istanbul and takes most of the day. Nevşehir Kapadokya airport has no Izmir flights, so fix the Göreme nights once you have your Kayseri flight. The [transport guide](turkey/transport-turkey) compares the airlines and airports; the [entry guide](turkey/entry-turkey) covers e-Visas.",
+        "The UK advises against all travel within 10 km of the Syrian border, and Germany against non-essential travel to the border areas with Syria and Iraq. None of the places on this route is near those areas. Read [health and safety](turkey/health-and-safety-turkey) and your own government's advice before you book."
+      ],
+      "asOf": "2026-11-28"
+    },
+    {
+      "title": "Days 1–3: Hagia Sophia, Topkapı, the cistern and the Bosphorus",
+      "paragraphs": [
+        "**Day 1: arrive in Istanbul.** Fly into Sabiha Gökçen (SAW), on the Asian side, and buy an Istanbulkart each: the card costs TRY 165. Take the M4 metro from the airport station to Kadıköy, then the city ferry across the Bosphorus to Eminönü, and walk up to Sultanahmet. The metro costs TRY 46.20 and the ferry TRY 65.21, the city council's fares since 20 July 2026 as reported by Euronews. If you land at Istanbul Airport (IST) instead, Havaist's Sultanahmet line costs €8 and ends at Çatladıkapı, a few minutes' walk from Hotel Amira. Walk down to the Sultanahmet gardens at dusk, between Hagia Sophia and the Blue Mosque, and sleep in Istanbul, night 1.",
+        "**Day 2: Sultanahmet.** Start at the **Blue Mosque** (Sultan Ahmed Mosque) before noon: six minarets over a cascade of domes, and blue İznik tiles inside. It is still an active place of worship. Cross the gardens to **Hagia Sophia**, finished for the Emperor Justinian in 537, a mosque after 1453, a museum from 1935 and a mosque again since 2020. Foreign visitors pay €25 for the visitor route through the galleries, where the Byzantine mosaics are. The Ministry of Culture and Tourism introduced this fee on 15 January 2024, as reported by Daily Sabah. Dress for a mosque, and women cover their hair. Finish underground in the **Basilica Cistern**, a sixth-century reservoir where more than 300 marble columns rise from the water and two Roman-era columns carry carved Medusa heads. The cistern passed from the municipality to the General Directorate of Foundations in June 2026, and its new foreign-visitor price is not published online. Sleep in Istanbul, night 2.",
+        "**Day 3: Topkapı and the water.** **Topkapı Palace**, the palace of the Ottoman sultans, has been a museum since 3 April 1924. Its courtyards, colonnades and pavilions spread over nearly 350,000 m² above the Bosphorus. The combined ticket for the palace, the Harem and Hagia Irene costs foreign visitors TRY 2,750, and the box office is open 09:00–17:00. The palace is closed on Tuesdays, so swap days 2 and 3 if day 3 falls on one. In the afternoon walk down to Eminönü, past the Spice Bazaar, and take a city ferry on the Bosphorus for the view back to the domes and minarets. Each site here sells its own ticket, so this plan needs no museum pass; [first trip](turkey/first-trip-turkey) explains the passes. The [Istanbul guide](turkey/istanbul) covers prayer times and the Grand Bazaar. Sleep in Istanbul, night 3."
+      ],
+      "asOf": "2026-11-28"
+    },
+    {
+      "title": "Days 4–5: Göreme, the rock churches and the valleys",
+      "paragraphs": [
+        "**Day 4: fly to Cappadocia.** Take the ferry back to Kadıköy and the M4 to Sabiha Gökçen for a morning flight to Kayseri. Pegasus flies Sabiha Gökçen–Kayseri in about 1 h 25 and lists 29 flights a week back from Kayseri, every day of the week. AJet flies the same route, and Turkish Airlines flies from Istanbul Airport. Helios Transfer lists the shared shuttle from Kayseri airport to Göreme at €10 per person each way and a private car at €75. Pegasus puts Nevşehir town, just past Göreme, about 90 km and 1 h 40 by road from the airport. Turkish Airlines also flies Istanbul Airport–Nevşehir Kapadokya, 30 km from Nevşehir, with a shuttle timed to the flights. In the late afternoon walk up behind the village for the sunset over the rock cones. Sleep in Göreme, night 4.",
+        "**Day 5: the Open Air Museum and Uçhisar.** If you want a balloon flight, book it for this dawn, so that a flight cancelled for wind can move to day 6. Skyway Balloons' homepage showed its classic flight of 45 minutes to an hour at €65 per person for late-November and early-December 2026 dates, and its flights page gives a starting price of €100, so the price depends on the date. Then walk to the **Göreme Open Air Museum**, the monastic settlement where monks lived and prayed from the 4th to the 13th century in churches and monasteries cut into the rock. The museum is open 08:00–17:00 in winter (last tickets 16:15) and 08:00–19:00 from 1 April to 1 October (last tickets 18:15), and foreign visitors pay 20 euros. In the afternoon walk one of the valleys towards **Uçhisar** and its honeycombed rock castle. The [Cappadocia guide](turkey/cappadocia) covers the balloon operators, the valleys and the underground cities. Sleep in Göreme, night 5."
+      ],
+      "asOf": "2026-11-28"
+    },
+    {
+      "title": "Day 6: Kayseri to Izmir, then the train to Selçuk",
+      "paragraphs": [
+        "Take the morning shuttle back to Kayseri airport and fly to Izmir Adnan Menderes. SunExpress flies the route, and Pegasus sells two flights a week, which its route page says connect at Sabiha Gökçen. On other days you change in Istanbul, which takes most of the day; Pegasus's Sabiha Gökçen–Izmir leg takes about 1 h 10.",
+        "From the airport station take İZBAN, Izmir's suburban railway, and change at Tepeköy for Selçuk. Trains from the airport to Tepeköy take 33 minutes and run about every 26 minutes. From Tepeköy, 14 trains a day run on to Selçuk in 26 minutes, 60 to 95 minutes apart in the daytime and two hours apart late in the evening (21:50, then 23:50), so with the wait the trip takes from about 1 h to about 2 h 30 by day and up to about 3 h for a late-evening arrival. Check İZBAN's timetable for the Tepeköy connection before you choose your flight. In the evening walk through the town past the Byzantine aqueduct to the Isa Bey Mosque below the castle hill. Sleep in Selçuk, night 6."
+      ],
+      "asOf": "2026-11-28"
+    },
+    {
+      "title": "Day 7: Ephesus, the Terrace Houses and Ayasuluk Hill",
+      "paragraphs": [
+        "With a second night in Selçuk there is no rush. **Ephesus** opens at 08:00, or at 08:30 in winter (31 October to 1 April, in the ministry's Ephesus brochure). Selçuk–Pamucak minibuses stop at the lower gate for TRY 100, the 2026 fare given by Ephesian Tourism, a Selçuk travel agency. You can also take a taxi to the upper gate and walk downhill through the city. The ticket is 40 euros and includes the Ephesus Experience Museum. The **Terrace Houses** have their own ticket of 15 euros (09:00–17:00): they are the seven Roman houses of the city's leading families, with their frescoes and mosaics. Walk down the marble street past the Library of Celsus to the great theatre and Arcadiane Street, the colonnaded road that once ran to the harbour. The [Ephesus and Selçuk guide](turkey/ephesus-and-selcuk) covers the site, the museum in town and Şirince.",
+        "Back in town by early afternoon, climb to the **Basilica of St John** on Ayasuluk Hill (6 euros, 08:00–18:00, last tickets 17:30), with the Isa Bey Mosque below it, and keep the evening for Selçuk's grill restaurants. Sleep in Selçuk, night 7."
+      ],
+      "asOf": "2026-11-28"
+    },
+    {
+      "title": "Day 8: the train to Denizli and Pamukkale's travertines",
+      "paragraphs": [
+        "TCDD's regional trains on the İzmir–Denizli line stop at Selçuk. On the TCDD timetable as republished by e-yasamrehberi.com (updated 3 October 2026), eight trains a day take 3 h 18 to 3 h 33 to Denizli, with fares from TRY 265. Its morning departures leave Selçuk at 08:40 and 10:07. Book on TCDD's e-ticket site or at Selçuk station. From Denizli station walk or take a taxi to the bus station, where minibuses leave for Pamukkale village, 18 km to the north.",
+        "Leave your bags at Melrose House and walk up through the **Hierapolis-Pamukkale** site. You walk barefoot on the white travertine terraces, where warm, mineral-laden water has left pools and frozen cascades on the hillside, then on to the ruins of the Roman spa city of Hierapolis above them. The ticket is 30 euros. From October to April the site is open 08:00–18:00 and the box office closes at 17:00, and from May it stays open later, so the 08:40 train still leaves you the afternoon. The Antique Pool, where you swim among fallen marble columns, charges its own fee on top. The [Pamukkale guide](turkey/pamukkale) covers the gates and the light at sunset. Sleep in Pamukkale, night 8."
+      ],
+      "asOf": "2026-11-28"
+    },
+    {
+      "title": "Day 9: over the mountains to Fethiye",
+      "paragraphs": [
+        "Take the minibus back to Denizli bus station for a bus to Fethiye. The booking site obilet.com lists 17 departures a day, an average journey of 3 h 28 and fares from TRY 500; Çameli Koop runs the most, and Pamukkale Turizm, Metro Turizm and Varan are among the other companies. A late-morning bus reaches the coast by mid-afternoon.",
+        "Fethiye sits on a bay of the Mediterranean, with its harbour, fish market and rock-cut Lycian tombs above the town. Walk up towards the **Tomb of Amyntas**, cut into the cliff in the 4th century BC like the front of a small temple, for the late light over the bay, then eat at the fish market (see below). The [Fethiye guide](turkey/fethiye) covers the boat trips, Ölüdeniz and Kayaköy. To add the classic 12-island boat day, book a second night at Yacht Classic and fly home on day 11. Sleep in Fethiye, night 9."
+      ],
+      "asOf": "2026-11-28"
+    },
+    {
+      "title": "Day 10: MUTTAŞ bus to Dalaman and home",
+      "paragraphs": [
+        "MUTTAŞ, the Muğla municipal transport company, runs line 48-25 from Fethiye bus station to Dalaman Airport, 55 km, with stops including Çalış junction and Göcek. The fare is TRY 360 (from 16 November 2026), paid on board; credit cards are accepted and there are no advance tickets. Departures change from day to day: on Saturday 28 November 2026 they were 04:00, 07:00, 13:30, 15:45 and 19:00. Look up your day's times on the MUTTAŞ page and take the bus before the one you need. Havaş runs a shuttle on the same road. With the morning on Fethiye's waterfront, an afternoon or evening flight home works best."
+      ],
+      "asOf": "2026-11-28"
+    },
+    {
+      "title": "What ten days cost for two, all in",
+      "paragraphs": [
+        "**About TRY 174,200 for two (about €3,140), TRY 87,100 (€1,570) each**, or about TRY 8,700 per person a day. That covers nine hotel nights, three meals a day, the two domestic flights, the airport metro, ferry and buses, the Kayseri shuttles, the trains, Istanbul transport, the tickets, two SIMs and a 10% buffer. Only the international flight comes on top. A day costs less than the TRY 9,400 of the seven-day model in our [trip cost guide](turkey/turkey-trip-cost), because the three extra nights cost less than the week's average night and the two flights are spread over more days.",
+        "| Item | For two |\n| --- | ---: |\n| Rooms: Amira 3, Kelebek 2, Akay 2, Melrose House 1, Yacht Classic 1 night | TRY 58,900 |\n| Food and drinks, 10 days | TRY 62,000 |\n| Getting around: two domestic flights, Istanbulkart, M4 metro and ferry, Kayseri shuttles, İZBAN, Ephesus minibus, train, bus, MUTTAŞ | TRY 13,300 |\n| Sights: Topkapı, Hagia Sophia, Göreme, Ephesus, Terrace Houses, St John, Pamukkale | TRY 20,600 |\n| Two Turkcell tourist SIMs | TRY 3,600 |\n| 10% buffer | TRY 15,800 |\n| Total | TRY 174,200 |",
+        "The model is two adults sharing a double for nine nights outside holidays, with prices read on 28 November 2026 and euros converted at the central bank's buying rate of TRY 55.5058. Rooms are €1,061 in all, at the rates given above. Food is about TRY 3,100 a day each, our estimate from menus on the route, such as Meşhur Sultanahmet Köftecisi's köfte at TRY 620 and Gurme Kebab's testi kebabı at TRY 1,100.",
+        "The two domestic flights cost about TRY 3,100 per person for both, from the lowest fares the booking site obilet.com showed (TRY 1,459 Sabiha Gökçen–Kayseri, from TRY 1,665 Kayseri–Izmir). Istanbul transport is an Istanbulkart each (TRY 165), the M4 metro and the Kadıköy–Eminönü ferry on days 1 and 4 (TRY 46.20 and TRY 65.21 a ride) and ten more city rides each at TRY 46.20. İZBAN to Selçuk is counted at TRY 214, the highest full fare on the 136-km line under the tariff from 1 April 2026 reported by Evrensel. The rest is the Kayseri shuttle at €10 each way per person, the TRY 100 minibus to and from Ephesus, the 08:40 Selçuk–Denizli train at TRY 280 each, the Denizli–Fethiye bus at TRY 500 each and the MUTTAŞ bus to Dalaman at TRY 360 each. Sights are TRY 2,750 each for Topkapı with the Harem and Hagia Irene, plus €25 for Hagia Sophia's visitor route, €20 for Göreme, €40 for Ephesus, €15 for the Terrace Houses, €6 for St John and €30 for Hierapolis-Pamukkale. The SIMs are Turkcell's Tourist Welcome Pack at TRY 1,800 each. The buffer also covers the Denizli–Pamukkale minibus, the Basilica Cistern and the Antique Pool, which publish no current price. A balloon flight adds about TRY 7,200 for two at Skyway's €65 each, the price its homepage showed for late-November and early-December dates; other dates can cost more.",
+        "**International flight:** an open-jaw from London, into Sabiha Gökçen and home from Dalaman, adds about TRY 9,700–11,700 per person (about €170–210). That is the sum of the lowest one-way fares obilet.com showed for early December: TRY 4,579–6,229 from London Stansted to Sabiha Gökçen and TRY 5,125–5,494 from Dalaman to Stansted. With it, the trip costs about TRY 96,800–98,800 per person. Other dates and cities cost more or less."
+      ],
+      "asOf": "2026-11-28"
+    },
+    {
+      "title": "The ten days at a glance",
+      "paragraphs": [
+        "One line per day, with where you sleep."
+      ],
+      "bullets": [
+        "**Day 1 — Arrive in Istanbul:** M4 metro and ferry to Sultanahmet. Night: Istanbul.",
+        "**Day 2 — Sultanahmet:** the Blue Mosque, Hagia Sophia and the Basilica Cistern. Night: Istanbul.",
+        "**Day 3 — Topkapı Palace** and a Bosphorus ferry. Night: Istanbul.",
+        "**Day 4 — Fly Sabiha Gökçen to Kayseri:** shuttle to Göreme. Night: Göreme.",
+        "**Day 5 — Göreme:** balloon at dawn if booked, the Open Air Museum, Uçhisar. Night: Göreme.",
+        "**Day 6 — Fly Kayseri to Izmir:** İZBAN to Selçuk via Tepeköy. Night: Selçuk.",
+        "**Day 7 — Ephesus and Ayasuluk Hill.** Night: Selçuk.",
+        "**Day 8 — Train to Denizli:** minibus to Pamukkale, the travertines and Hierapolis. Night: Pamukkale.",
+        "**Day 9 — Bus to Fethiye:** the Tomb of Amyntas and the fish market. Night: Fethiye.",
+        "**Day 10 — MUTTAŞ bus to Dalaman Airport** and the flight home."
+      ]
+    }
+  ],
+  "staySection": 0,
+  "foodSection": 7,
+  "food": [
+    {
+      "name": "Köfte",
+      "description": "Grilled meatballs served with bean salad and bread, the classic lunch of the old city; Meşhur Sultanahmet Köftecisi on Divan Yolu lists a portion at TRY 620.",
+      "whereToLook": "Meşhur Sultanahmet Köftecisi, Divan Yolu, Sultanahmet.",
+      "mealPlan": "Lunch on day 2, between Hagia Sophia and the cistern."
+    },
+    {
+      "name": "Balık ekmek",
+      "description": "A grilled fish sandwich sold by the harbour, the street food of Karaköy and Kadıköy.",
+      "whereToLook": "The stalls by the water in Karaköy, across the Galata Bridge from Eminönü.",
+      "mealPlan": "Day 3, before the Bosphorus ferry."
+    },
+    {
+      "name": "Testi kebabı (pottery kebab)",
+      "description": "Meat and vegetables slow-cooked in a sealed clay jug, which is cracked open at the table; Gurme Kebab in Göreme lists it at TRY 1,100.",
+      "whereToLook": "Gurme Kebab and other restaurants in Göreme.",
+      "mealPlan": "Dinner on day 4."
+    },
+    {
+      "name": "Denizli kebabı",
+      "description": "Lamb roasted in a wood-fired oven and served on bread, the Denizli area's own kebab.",
+      "whereToLook": "Kebab restaurants near Denizli bus station and some restaurants in Pamukkale village.",
+      "mealPlan": "Dinner on day 8 in Pamukkale, or lunch at Denizli bus station on day 9."
+    },
+    {
+      "name": "Fish from Fethiye's fish market",
+      "description": "Fresh fish from the gulf, grilled or fried and served with salad, meze and bread at the restaurants around Fethiye's covered fish market.",
+      "whereToLook": "Fethiye's fish market in the town centre.",
+      "mealPlan": "Dinner on day 9 in Fethiye."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does ten days mean nine nights?",
+      "a": "Yes: three in Istanbul, two in Göreme, two in Selçuk, one at Pamukkale and one in Fethiye. Day 10 ends with the flight home from Dalaman."
+    },
+    {
+      "q": "Is there a direct flight from Cappadocia to Izmir?",
+      "a": "From Kayseri, on some days: SunExpress flies the route, and Pegasus sells two flights a week, which its route page says connect at Sabiha Gökçen. On other days the flight connects in Istanbul. There is no Nevşehir–Izmir route."
+    },
+    {
+      "q": "How long are the train and the bus?",
+      "a": "The Selçuk–Denizli train takes 3 h 18 to 3 h 33 on TCDD's timetable as republished by e-yasamrehberi.com (updated 3 October 2026), and the Denizli–Fethiye bus averages 3 h 28 on obilet.com, plus the minibus between Denizli and Pamukkale."
+    },
+    {
+      "q": "Can I add a boat day in Fethiye?",
+      "a": "Yes, with a tenth night: book two nights at Yacht Classic, take the 12-island boat on day 10 and fly home from Dalaman on day 11."
+    },
+    {
+      "q": "What do the ten days cost?",
+      "a": "About TRY 174,200 for two (about €3,140) at mid-range, or TRY 87,100 each, with the domestic flights included. Only the international flight is extra."
+    }
+  ],
+  "hotelBases": [
+    {
+      "hotel": true,
+      "name": "Hotel Amira, Istanbul",
+      "address": "Küçük Ayasofya Mahallesi, Mustafa Paşa Sokak No:43, Fatih, Istanbul, Türkiye",
+      "nights": 3,
+      "note": "Nights 1–3, steps from the Blue Mosque; KAYAK listed rates of €73–263, median about €107."
+    },
+    {
+      "hotel": true,
+      "name": "Kelebek Special Cave Hotel, Göreme",
+      "address": "Aydınlı Mahallesi, Yavuz Sokak No:1, Göreme, Nevşehir, Türkiye",
+      "nights": 2,
+      "note": "Nights 4–5, the cave-room splurge of the week; KAYAK listed rates of €150–402, median about €210."
+    },
+    {
+      "hotel": true,
+      "name": "Akay Hotel, Selçuk",
+      "address": "Atatürk Mahallesi, 1054 Sokak No:3, Selçuk, İzmir, Türkiye",
+      "nights": 2,
+      "note": "Nights 6–7; the hotel's own site lists a standard double from 66 euros a night, an anniversary rate until 25 December 2026."
+    },
+    {
+      "hotel": true,
+      "name": "Melrose House Hotel, Pamukkale",
+      "address": "Pamuk Mahallesi, Vali Vekfi Ertürk Caddesi, 20280 Pamukkale, Denizli, Türkiye",
+      "nights": 1,
+      "note": "Night 8, in Pamukkale village; KAYAK listed rates of €44–86, median €58."
+    },
+    {
+      "hotel": true,
+      "name": "Yacht Classic Hotel, Fethiye",
+      "address": "Fevzi Çakmak Caddesi No:24, 48300 Fethiye, Muğla, Türkiye",
+      "nights": 1,
+      "note": "Night 9, in Fethiye; KAYAK listed rates of €96–180, median about €130."
+    }
+  ],
+  "airport": {
+    "iata": "SAW",
+    "name": "Sabiha Gökçen Airport",
+    "address": "Sabiha Gökçen Airport, Pendik, Istanbul, Türkiye",
+    "onward": "Arrive at Sabiha Gökçen on day 1 and take the M4 metro to Kadıköy (TRY 46.20) and the ferry to Eminönü (TRY 65.21). Nine nights; day 10 ends with the flight home from Dalaman (DLM)."
   },
-  {
-   "title": "Days 1–3: Hagia Sophia, Topkapı, the cistern and the Bosphorus",
-   "paragraphs": [
-    "**Day 1: arrive in Istanbul.** From Istanbul Airport, Havaist's Sultanahmet line runs to the old city by way of Şişhane and Eminönü Pier and ends at Çatladıkapı on the edge of Sultanahmet, a few minutes' walk from Hotel Amira; the fare is €8. Walk down to the Sultanahmet gardens at dusk, between Hagia Sophia and the Blue Mosque, and sleep in Istanbul, night 1.",
-    "**Day 2: Sultanahmet.** Start at the **Blue Mosque** (Sultan Ahmed Mosque) before noon: six minarets over a cascade of domes, and blue İznik tiles inside. It is a working mosque with no ticket, closed to visitors at prayer times. Cross the gardens to **Hagia Sophia**, finished for the Emperor Justinian in 537, a mosque after 1453, a museum from 1935 and a mosque again since 2020. Foreign visitors pay €25 for the visitor route through the galleries, where the Byzantine mosaics are; dress for a mosque, and women cover their hair. Finish underground in the **Basilica Cistern**, a sixth-century reservoir where more than 300 marble columns rise from the water and two Medusa heads lie at the far end; its ticket is sold at the door. Sleep in Istanbul, night 2.",
-    "**Day 3: Topkapı and the water.** **Topkapı Palace**, the Ottoman sultans' palace and a museum since 3 April 1924, spreads its courtyards, colonnades and pavilions over nearly 350,000 m² above the Bosphorus; the combined ticket for the palace, the Harem and Hagia Irene costs foreign visitors TL 2,750, and the box office is open 09:00–17:00. It is closed on Tuesdays, so swap days 2 and 3 if day 3 falls on one. In the afternoon walk down to Eminönü, past the Spice Bazaar, and take a city ferry on the Bosphorus for the view back to the domes and minarets. Each site here sells its own ticket, so this plan needs no museum pass; [first trip](turkey/first-trip-turkey) explains the passes. The [Istanbul guide](turkey/istanbul) covers prayer times and the Grand Bazaar. Sleep in Istanbul, night 3."
-   ],
-   "asOf": "2026-11-28"
+  "offers": [
+    {
+      "id": "affiliate-ephesus-selcuk",
+      "title": "Ephesus Small Group Day Tour from Selcuk",
+      "url": "https://www.viator.com/tours/Selcuk/Ephesus-Small-Group-Day-Tour-from-Selcuk/d25618-18658P5",
+      "location": "Selçuk",
+      "fit": "Day 7: a small-group guided tour of Ephesus that starts in Selçuk, in place of the self-guided visit. It is not in the cost table.",
+      "type": "tour",
+      "section": 4
+    },
+    {
+      "id": "affiliate-fethiye-12-islands",
+      "title": "12 Island Boat Trip from Fethiye",
+      "url": "https://www.viator.com/tours/Fethiye/12-Island-Boat-Trip/d5290-9398P278",
+      "location": "Fethiye",
+      "fit": "For a tenth night only: a full-day boat trip around the islands of the Gulf of Fethiye, leaving the harbour in the morning, taken on day 10 with the flight home moved to day 11. It is not in the cost table.",
+      "type": "tour",
+      "section": 6
+    }
+  ],
+  "related": [
+    "turkey-7-days",
+    "istanbul",
+    "cappadocia",
+    "ephesus-and-selcuk",
+    "pamukkale",
+    "fethiye",
+    "transport-turkey"
+  ],
+  "province": "Istanbul, Nevşehir, Kayseri, İzmir, Denizli and Muğla",
+  "coordinates": [
+    28.977,
+    41.008
+  ],
+  "stayProfile": "route",
+  "stayText": "Book {places} as five stays in order, then match each flight, train and bus to the hotel's address.",
+  "publishedAt": "2026-11-28",
+  "modifiedAt": "2026-11-28",
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Kayseri–Izmir (day 6): sunexpress.com 403, ajet.com and turkishairlines.com did not connect. DHMİ's route list names Sun Express Kayseri–Izmir; Pegasus's Kayseri->Izmir page says 2 direct a week, 1 h 35. Text uses the shared airline wording of turkey-trip-cost (no 'most days' claim). Reviewer: confirm SunExpress days in a browser.",
+      "Fix round (2026-11-28, after the blind editor score): own all-in budget per itinerary; Blue Mosque and Basilica Cistern added; no museum pass, as in trip-cost; Hotel Amira (istanbul's address) and Kelebek at KAYAK medians as trip-cost uses them. Round 2: arrival moved to Sabiha Gökçen (M4 + ferry), Havaist only as the IST alternative, as in turkey-trip-cost.",
+      "Superseded (sweep 2026-11-28: ledger recomputed in the precheck (note 12)). Budget ledger round 2 (TRY for two, EUR 55.5058): rooms €1,061 = 58,892; food 3,100 x 2 x 10 = 62,000; getting around 6,248 (obilet 1,459 + 1,665 pp) + Istanbul 1,700 (2 x (165 + 2 x (46.20 + 65.21) + 10 x 46.20)) + İZBAN 428 (2 x 214) + Kayseri shuttles 2,220 (EUR 40) + Ephesus minibus 400 + train 560 (2 x 280) + bus 1,000 + MUTTAŞ 720 = 13,276; sights 5,500 + EUR 272 (15,098) = 20,598; SIM 3,600; subtotal 158,365; buffer 15,837; total 174,202 (EUR 3,138); pp 87,101; per day pp 8,710 (EUR 157). London flight pp 9,704–11,723 (obilet SAW 4,579–6,229 + DLM–STN 5,125–5,494, read 28 Nov 2026); with it pp 96,805–98,824. Unit prices as turkey-trip-cost OWNER TOTALS.",
+      "Food for the whole route uses trip-cost's mid-range daily figure, built from Sultanahmet, Göreme and Selçuk menus; no Pamukkale or Fethiye menu was read, so those days reuse the same daily figure (open item for the precheck).",
+      "Superseded (sweep 2026-11-28: private car now €75 (Helios), as turkey-trip-cost). Kayseri airport–Göreme: shuttle €10 per person each way and private car €70–75 from Helios Transfer and Gomeda Valley Travel (transfer companies' own prices). Road distance: Pegasus's Nevşehir page gives Nevşehir town about 90 km and 1 h 40 from Kayseri airport; Göreme lies short of Nevşehir on that road.",
+      "Superseded (sweep 2026-11-28: seasonal hours now given from the ministry's portal). Göreme Open Air Museum 08:00–17:00 (box office 16:15) and Hierapolis 08:00–18:00 as shown on muze.gov.tr on 2026-11-28; these may be winter hours.",
+      "Sight descriptions without their own source here (Spice Bazaar, Library of Celsus, great theatre, Terrace Houses' paintings, Uçhisar castle, aqueduct) follow the sibling destination guides.",
+      "Viator offers: product URLs from web search only; viator.com is not opened by scripts. Ephesus tour code 18658P5 from a partner listing, URL normalised with Selçuk destination id d25618 — precheck should confirm it resolves.",
+      "Route map: coordinates from OpenStreetMap via tools/city_geo.py find; the Kayseri–Izmir flight is drawn as one arc although on most days it connects in Istanbul; return legs that retrace the outward line are not drawn.",
+      "Selçuk–Denizli train: TCDD's own timetable is a JavaScript app; times (eight a day, 3 h 18 to 3 h 33, departures 08:40 and 10:07) and fares (TRY 265–280) come from e-yasamrehberi.com, a third-party page that republishes TCDD timetables, updated 3 October 2026; the text names it. Precheck: confirm on TCDD e-bilet in a browser.",
+      "Denizli bus: obilet.com (booking site) for 17 departures a day, average 3 h 28 and fares from TRY 500, named in the text. Denizli bus station–Pamukkale minibus gate 76 every 15–20 minutes from Turkey Travel Planner (as in pamukkale.json); no minibus fare found, so it sits in the buffer. Pamukkale 18 km north of Denizli from muze.gov.tr (pamukkale.json uses 18 km and 17.5 km from the station). Antique Pool fee not published; text says it charges its own fee.",
+      "Fethiye fish market from Fodor's (not an official page). Tomb of Amyntas description follows fethiye.json. MUTTAŞ 48-25 facts from shared-transport (ulasim.muttas.com.tr).",
+      "Precheck (claims, 2026-11-28): Kayseri–Izmir now rests on DHMİ (SunExpress on the route) and Pegasus (2 non-stop a week, 1 h 35), not obilet; MUTTAŞ fare TRY 360 x 2 moved from the buffer into getting around (14,276); new arithmetic: rooms 58,892 + food 62,000 + getting around 14,276 + sights 20,598 + SIM 3,600 = 159,366, buffer 15,937, total 175,302 (EUR 3,158 at 55.5058). Per person per day about EUR 158 vs EUR 171 for the 7-day model: the same unit prices, but the two cheap Selçuk nights, Melrose House and the flights spread over ten days lower the daily average. Open: Son Mühür İZBAN tariff page now returns 404 (TRY 170 kept); Fethiye and Pamukkale meals still use the Istanbul/Göreme/Selçuk daily figure; no Dalaman–London fare read.",
+      "Prechecked by Claude (Opus) on 2026-11-28: 137 claims (ok 88, fixed 23, softened 1, removed 1, unverifiable 0; general 49; the one round-1 unverifiable Blue Mosque sentence was cut in round 2); voice rewritten (34 strings; long sentences split for translation; arrival moved to Sabiha Gökçen with M4 + ferry and Havaist EUR 8 only as the IST alternative, ONgeç and Son Mühür dropped, İZBAN at TRY 214 as turkey-trip-cost; canonical UK + Germany advisory, US 22-province sentence and travel.state.gov source removed; Blue Mosque 'no ticket, closed at prayer times' cut to 'active place of worship'; Akay EUR 66 marked as the anniversary rate to 25 Dec 2026; Ephesus winter opening 08:30 added; Dalaman–Stansted fare read on obilet; totals now TRY 174,200 for two / 87,100 pp, 8,700 pp a day, below trip-cost's 9,400 because the extra nights are cheaper and the flights spread over ten days); open: food for Pamukkale and Fethiye days uses trip-cost's daily estimate (no local menu read); Hagia Sophia EUR 25, Istanbul fares, İZBAN tariff and cistern status rest on named news reports; all flight and bus fares from obilet (booking site); train times and fares from e-yasamrehberi (third-party TCDD copy); Ephesus minibus fare from a travel agency; KAYAK medians are not date quotes; SunExpress Kayseri–Izmir days unread (sunexpress.com 403); Blue Mosque visiting rules have no official page.",
+      "Consistency sweep 2026-11-28 (Claude): seasonal Göreme and Pamukkale hours; KAYAK median wording; TCMB dated XML. Changed claims re-verified in the ledger; claims.py check passes."
+    ]
   },
-  {
-   "title": "Days 4–5: Göreme, the rock churches and the valleys",
-   "paragraphs": [
-    "**Day 4: fly to Cappadocia.** Take a morning flight to Kayseri: Pegasus flies from Sabiha Gökçen every day, 29 times a week, in about 1 h 25, AJet flies the same route and Turkish Airlines flies from Istanbul Airport. From Kayseri airport the shared shuttle to Göreme costs €10 per person each way and a private car €70–75; Pegasus puts Nevşehir town, just past Göreme, about 90 km and 1 h 40 by road from the airport. Turkish Airlines also flies Istanbul Airport–Nevşehir Kapadokya, 30 km from Nevşehir, with a shuttle timed to the flights. In the late afternoon walk up behind the village for the sunset over the rock cones. Sleep in Göreme, night 4.",
-    "**Day 5: the Open Air Museum and Uçhisar.** If you want a balloon flight, book it for this dawn, so a cancellation for wind can move to day 6; Skyway Balloons lists its classic flight of 45 minutes to an hour at €65 per person. Then walk to the **Göreme Open Air Museum**, the monastic settlement where monks lived and prayed from the 4th to the 13th century in churches and refectories cut into the rock; it opens 08:00–17:00 (last tickets 16:15) and costs foreign visitors 20 euros. In the afternoon walk one of the valleys towards **Uçhisar** and its honeycombed rock castle. The [Cappadocia guide](turkey/cappadocia) covers the balloon operators, the valleys and the underground cities. Sleep in Göreme, night 5."
-   ],
-   "asOf": "2026-11-28"
-  },
-  {
-   "title": "Day 6: Kayseri to Izmir, then the train to Selçuk",
-   "paragraphs": [
-    "Take the morning shuttle back to Kayseri airport and fly to Izmir Adnan Menderes: 1 h 30 to 1 h 40 non-stop on the days a direct flight runs, otherwise with a change in Istanbul (Pegasus through Sabiha Gökçen, whose Izmir leg takes about 1 h 10), which takes most of the day.",
-    "From the airport station take İZBAN, Izmir's suburban railway. Selçuk trains need a change at Tepeköy: the airport to Tepeköy takes 33 minutes, with a train about every 26 minutes, and 14 trains a day run on from Tepeköy to Selçuk in 26 minutes, so allow 1 h to 1 h 30 with the wait. In the evening walk through the town past the Byzantine aqueduct to the Isa Bey Mosque below the castle hill. Sleep in Selçuk, night 6."
-   ],
-   "asOf": "2026-11-28"
-  },
-  {
-   "title": "Day 7: Ephesus, the Terrace Houses and Ayasuluk Hill",
-   "paragraphs": [
-    "With a second night in Selçuk there is no rush. Be at **Ephesus** for 08:00, when the site opens; Selçuk–Pamucak minibuses stop at the lower gate for TRY 100, or take a taxi to the upper gate and walk downhill through the city. The ticket is 40 euros and includes the Ephesus Experience Museum, and the separate **Terrace Houses** ticket is 15 euros (09:00–17:00), for the roofed Roman town houses with their wall paintings and mosaics. Walk down the marble street past the Library of Celsus to the great theatre and Arcadiane Street, the colonnaded road that once ran to the harbour. The [Ephesus and Selçuk guide](turkey/ephesus-and-selcuk) covers the site, the museum in town and Şirince.",
-    "Back in town by early afternoon, climb to the **Basilica of St John** on Ayasuluk Hill (6 euros, 08:00–18:00, last tickets 17:30), with the Isa Bey Mosque below it, and keep the evening for Selçuk's grill restaurants. Sleep in Selçuk, night 7."
-   ],
-   "asOf": "2026-11-28"
-  },
-  {
-   "title": "Day 8: the train to Denizli and Pamukkale's travertines",
-   "paragraphs": [
-    "TCDD's regional trains on the İzmir–Denizli line stop at Selçuk. On the TCDD timetable as republished by e-yasamrehberi.com there are eight trains a day, taking 3 h 18 to 3 h 33 to Denizli, with fares from TRY 265; its morning departures leave Selçuk at 08:40 and 10:07. Book on TCDD's e-ticket site or at Selçuk station. From Denizli station walk or take a taxi to the bus station, where minibuses to Pamukkale leave from gate 76 on the lower level every 15 to 20 minutes for the village, 18 km to the north; pay the driver.",
-    "Leave your bags at Melrose House and walk up through the **Hierapolis-Pamukkale** site: barefoot on the white travertine terraces, where warm, mineral-laden water has left pools and frozen cascades on the hillside, then on to the ruins of the Roman spa city of Hierapolis above them. The ticket is 30 euros, the site is open 08:00–18:00 and the box office closes at 17:00, so the 08:40 train still leaves you the afternoon. The Antique Pool, where you swim among fallen marble columns, charges its own fee on top. The [Pamukkale guide](turkey/pamukkale) covers the gates and the light at sunset. Sleep in Pamukkale, night 8."
-   ],
-   "asOf": "2026-11-28"
-  },
-  {
-   "title": "Day 9: over the mountains to Fethiye",
-   "paragraphs": [
-    "Take the minibus back to Denizli bus station for a bus to Fethiye. The booking site obilet.com lists 17 departures a day, an average journey of 3 h 28 and fares from TRY 500; Çameli Koop runs the most, and Pamukkale Turizm, Metro Turizm and Varan are among the other companies. A late-morning bus reaches the coast by mid-afternoon.",
-    "Fethiye sits on a bay of the Mediterranean, with its harbour, fish market and rock-cut Lycian tombs above the town. Walk up towards the **Tomb of Amyntas**, cut into the cliff in the 4th century BC like the front of a small temple, for the late light over the bay, then eat at the fish market (see below). The [Fethiye guide](turkey/fethiye) covers the boat trips, Ölüdeniz and Kayaköy. To add the classic 12-island boat day, book a second night at Yacht Classic and fly home on day 11. Sleep in Fethiye, night 9."
-   ],
-   "asOf": "2026-11-28"
-  },
-  {
-   "title": "Day 10: MUTTAŞ bus to Dalaman and home",
-   "paragraphs": [
-    "MUTTAŞ, the Muğla municipal transport company, runs line 48-25 from Fethiye bus station to Dalaman Airport, 55 km, with stops including Çalış junction and Göcek. Departures change from day to day (on one Saturday they were 04:00, 07:00, 13:30, 15:45 and 19:00), there are no advance tickets and bank cards are accepted on board, so look up your day's times on the MUTTAŞ page and take the bus before the one you need; Havaş runs a shuttle on the same road. With the morning on Fethiye's waterfront, an afternoon or evening flight home works best."
-   ],
-   "asOf": "2026-11-28"
-  },
-  {
-   "title": "What ten days cost for two, all in",
-   "paragraphs": [
-    "**About TRY 174,500 for two (about €3,140), TRY 87,300 (€1,570) each**, covers nine hotel nights, three meals a day, the two domestic flights, the airport buses, shuttles, train and bus, Istanbul transport, the tickets, two SIMs and a 10% buffer. Only the international flight comes on top.",
-    "| Item | For two |\n| --- | ---: |\n| Rooms: Amira 3, Kelebek 2, Akay 2, Melrose House 1, Yacht Classic 1 night | TRY 58,900 |\n| Food and drinks, 10 days | TRY 62,000 |\n| Getting around: two domestic flights, Havaist, Istanbulkart, Kayseri shuttles, İZBAN, Ephesus minibus, train, bus | TRY 13,600 |\n| Sights: Topkapı, Hagia Sophia, Göreme, Ephesus, Terrace Houses, St John, Pamukkale | TRY 20,600 |\n| Two Turkcell tourist SIMs | TRY 3,600 |\n| 10% buffer | TRY 15,900 |\n| Total | TRY 174,500 |",
-    "The model is two adults sharing a double for nine nights outside holidays, with prices read on 28 November 2026 and euros converted at the central bank's buying rate of TRY 55.5058. Rooms are €1,061 in all, at the middle of the nightly rates with VAT that KAYAK listed (Amira about €107, Kelebek about €210, Melrose House €58, Yacht Classic about €130) and Akay's own €66. Food is about TRY 3,100 a day each, priced from menus on the route such as Meşhur Sultanahmet Köftecisi's köfte at TRY 620 and Gurme Kebab's testi kebabı at TRY 1,100.",
-    "Getting around is the two domestic flights at about TRY 3,100 each, from the lowest fares obilet.com showed; four Havaist rides at €8; a ten-journey Istanbulkart ticket each at TRY 530; İZBAN to Selçuk at up to TRY 170; the Kayseri shuttle at €10 each way per person; the TRY 100 minibus to and from Ephesus; the Selçuk–Denizli train at TRY 280 each and the Denizli–Fethiye bus at TRY 500 each. Sights are TRY 2,750 each for Topkapı with the Harem and Hagia Irene, plus €25 for Hagia Sophia's visitor route, €20 for Göreme, €40 for Ephesus, €15 for the Terrace Houses, €6 for St John and €30 for Hierapolis-Pamukkale. The SIMs are Turkcell's Tourist Welcome Pack at TRY 1,800 each. The buffer covers the Denizli minibus, the MUTTAŞ bus to Dalaman, the Basilica Cistern and the Antique Pool; a balloon flight adds about TRY 7,200 for two at Skyway's €65 each.",
-    "**International flight:** into Istanbul and home from Dalaman, it depends on where you start; from London, the lowest one-way fare to Sabiha Gökçen that obilet.com showed for early December was about TRY 4,600."
-   ],
-   "asOf": "2026-11-28"
-  },
-  {
-   "title": "The ten days at a glance",
-   "paragraphs": [
-    "One line per day, with where you sleep."
-   ],
-   "bullets": [
-    "**Day 1 — Arrive in Istanbul:** Havaist to Sultanahmet. Night: Istanbul.",
-    "**Day 2 — Sultanahmet:** the Blue Mosque, Hagia Sophia and the Basilica Cistern. Night: Istanbul.",
-    "**Day 3 — Topkapı Palace** and a Bosphorus ferry. Night: Istanbul.",
-    "**Day 4 — Fly to Kayseri:** shuttle to Göreme. Night: Göreme.",
-    "**Day 5 — Göreme:** balloon at dawn if booked, the Open Air Museum, Uçhisar. Night: Göreme.",
-    "**Day 6 — Fly Kayseri to Izmir:** İZBAN to Selçuk via Tepeköy. Night: Selçuk.",
-    "**Day 7 — Ephesus and Ayasuluk Hill.** Night: Selçuk.",
-    "**Day 8 — Train to Denizli:** minibus to Pamukkale, the travertines and Hierapolis. Night: Pamukkale.",
-    "**Day 9 — Bus to Fethiye:** the Tomb of Amyntas and the fish market. Night: Fethiye.",
-    "**Day 10 — MUTTAŞ bus to Dalaman Airport** and the flight home."
-   ]
-  }
- ],
- "staySection": 0,
- "foodSection": 7,
- "food": [
-  {
-   "name": "Köfte",
-   "description": "Grilled meatballs served with bean salad and bread, the classic lunch of the old city; Meşhur Sultanahmet Köftecisi on Divan Yolu lists a portion at TRY 620.",
-   "whereToLook": "Meşhur Sultanahmet Köftecisi, Divan Yolu, Sultanahmet.",
-   "mealPlan": "Lunch on day 2, between Hagia Sophia and the cistern."
-  },
-  {
-   "name": "Balık ekmek",
-   "description": "A grilled fish sandwich sold by the waterfront, the street food of Eminönü.",
-   "whereToLook": "The stalls and boats by the Eminönü piers and in Karaköy.",
-   "mealPlan": "Day 3, before the Bosphorus ferry."
-  },
-  {
-   "name": "Testi kebabı (pottery kebab)",
-   "description": "Meat and vegetables slow-cooked in a sealed clay jug, which is cracked open at the table; Gurme Kebab in Göreme lists it at TRY 1,100.",
-   "whereToLook": "Gurme Kebab and other restaurants in Göreme; many ask you to order it a few hours ahead.",
-   "mealPlan": "Dinner on day 4, ordered when you arrive."
-  },
-  {
-   "name": "Denizli kebabı",
-   "description": "Lamb roasted in a wood-fired oven and served on bread, the Denizli area's own kebab.",
-   "whereToLook": "Kebab restaurants near Denizli bus station and some restaurants in Pamukkale village.",
-   "mealPlan": "Dinner on day 8 in Pamukkale, or lunch at Denizli bus station on day 9."
-  },
-  {
-   "name": "Fish from Fethiye's fish market",
-   "description": "Choose fish and seafood at the stalls in the middle of the market, then have one of the restaurants around it cook it for you.",
-   "whereToLook": "Fethiye's fish market in the town centre.",
-   "mealPlan": "Dinner on day 9 in Fethiye."
-  }
- ],
- "faqs": [
-  {
-   "q": "Does ten days mean nine nights?",
-   "a": "Yes: three in Istanbul, two in Göreme, two in Selçuk, one at Pamukkale and one in Fethiye. Day 10 ends with the flight home from Dalaman."
-  },
-  {
-   "q": "Is there a direct flight from Cappadocia to Izmir?",
-   "a": "From Kayseri, yes: SunExpress and Pegasus fly it non-stop in 1 h 30 to 1 h 40 on most days of the week. On a day without one the flight connects in Istanbul. There is no Nevşehir–Izmir route."
-  },
-  {
-   "q": "How long are the train and the bus?",
-   "a": "The Selçuk–Denizli train takes 3 h 18 to 3 h 33 on TCDD's timetable as republished by e-yasamrehberi.com, and the Denizli–Fethiye bus averages 3 h 28 on obilet.com, plus the minibus between Denizli and Pamukkale."
-  },
-  {
-   "q": "Can I add a boat day in Fethiye?",
-   "a": "Yes, with a tenth night: book two nights at Yacht Classic, take the 12-island boat on day 10 and fly home from Dalaman on day 11."
-  },
-  {
-   "q": "What do the ten days cost?",
-   "a": "About TRY 174,500 for two (about €3,140) at mid-range, domestic flights included; only the international flight comes on top."
-  }
- ],
- "hotelBases": [
-  {
-   "hotel": true,
-   "name": "Hotel Amira, Istanbul",
-   "address": "Küçük Ayasofya Mahallesi, Mustafa Paşa Sokak No:43, Fatih, Istanbul, Türkiye",
-   "nights": 3,
-   "note": "Nights 1–3, below the Blue Mosque; KAYAK listed rates of €73–263, about €107 in the middle."
-  },
-  {
-   "hotel": true,
-   "name": "Kelebek Special Cave Hotel, Göreme",
-   "address": "Aydınlı Mahallesi, Yavuz Sokak No:1, Göreme, Nevşehir, Türkiye",
-   "nights": 2,
-   "note": "Nights 4–5, the cave-room splurge of the week; KAYAK listed rates of €150–402, about €210 in the middle."
-  },
-  {
-   "hotel": true,
-   "name": "Akay Hotel, Selçuk",
-   "address": "Atatürk Mahallesi, 1054 Sokak No:3, Selçuk, İzmir, Türkiye",
-   "nights": 2,
-   "note": "Nights 6–7; the hotel's own site lists a standard double from 66 euros a night."
-  },
-  {
-   "hotel": true,
-   "name": "Melrose House Hotel, Pamukkale",
-   "address": "Pamuk Mahallesi, Vali Vekfi Ertürk Caddesi, 20280 Pamukkale, Denizli, Türkiye",
-   "nights": 1,
-   "note": "Night 8, in Pamukkale village; KAYAK listed rates of €44–86, €58 in the middle."
-  },
-  {
-   "hotel": true,
-   "name": "Yacht Classic Hotel, Fethiye",
-   "address": "Fevzi Çakmak Caddesi No:24, 48300 Fethiye, Muğla, Türkiye",
-   "nights": 1,
-   "note": "Night 9, by the water; KAYAK listed rates of €96–180, about €130 in the middle."
-  }
- ],
- "airport": {
-  "iata": "IST",
-  "name": "Istanbul Airport",
-  "address": "Istanbul Airport, Arnavutköy, Istanbul, Türkiye",
-  "onward": "Arrive at IST on day 1 and take Havaist's Sultanahmet line (€8) to Çatladıkapı. Nine nights; day 10 ends with the flight home from Dalaman (DLM)."
- },
- "offers": [
-  {
-   "id": "affiliate-ephesus-selcuk",
-   "title": "Ephesus Small Group Day Tour from Selcuk",
-   "url": "https://www.viator.com/tours/Selcuk/Ephesus-Small-Group-Day-Tour-from-Selcuk/d25618-18658P5",
-   "location": "Selçuk",
-   "fit": "Day 7: a small-group guided tour of Ephesus that starts in Selçuk, in place of the self-guided visit. It is not in the cost table.",
-   "type": "tour",
-   "section": 4
-  },
-  {
-   "id": "affiliate-fethiye-12-islands",
-   "title": "12 Island Boat Trip from Fethiye",
-   "url": "https://www.viator.com/tours/Fethiye/12-Island-Boat-Trip/d5290-9398P278",
-   "location": "Fethiye",
-   "fit": "For a tenth night only: a full-day boat trip around the islands of the Gulf of Fethiye, leaving the harbour in the morning, taken on day 10 with the flight home moved to day 11. It is not in the cost table.",
-   "type": "tour",
-   "section": 6
-  }
- ],
- "related": [
-  "turkey-7-days",
-  "istanbul",
-  "cappadocia",
-  "ephesus-and-selcuk",
-  "pamukkale",
-  "fethiye",
-  "transport-turkey"
- ],
- "province": "Istanbul, Nevşehir, Kayseri, İzmir, Denizli and Muğla",
- "coordinates": [
-  28.977,
-  41.008
- ],
- "stayProfile": "route",
- "stayText": "Book {places} as five stays in order, then match each flight, train and bus to the hotel's address.",
- "publishedAt": "2026-11-28",
- "modifiedAt": "2026-11-28",
- "review": {
-  "status": "drafted",
-  "notes": [
-   "Kayseri–Izmir (day 6): no non-stop could be read on an airline's own schedule (sunexpress.com 403; ajet.com and turkishairlines.com did not connect). DHMİ's route list names SunExpress Kayseri–Izmir; Pegasus's Kayseri->Izmir page says 2 direct a week, 1 h 35 (its reverse page says no direct). Text follows trip-cost: obilet.com (booking site) showed non-stop Pegasus and SunExpress flights of 1 h 30 to 1 h 40 on six weekdays, 1–10 December 2026, so the text says non-stop on most days. Precheck: confirm SunExpress days in a browser.",
-   "Fix round (2026-11-28, after the blind editor score): own all-in budget per itinerary; Havaist €8 to Çatladıkapı (20 July 2026 post); Hagia Sophia wording aligned with istanbul.json ('visitor route', €25, resting on a Daily Sabah report of the ministry's 2024 announcement, as in istanbul); Blue Mosque and Basilica Cistern added; no museum pass, as in trip-cost; hotels changed to Hotel Amira (istanbul's address) and Kelebek at KAYAK middle rates as trip-cost uses them.",
-   "Budget arithmetic (TRY, two people, EUR at 55.5058). 7 days, matching turkey-trip-cost's mid-range word for word: rooms 44,800 (€807); food 43,400; getting around 12,300 (domestic flights 6,200 from obilet lowest fares + Havaist 4 x €8 x... per trip-cost: 4 rides incl. the day-4 airport ride, ONgeç 2 x 530, İZBAN up to 170 x 4, Kayseri shuttle €10 x 4, Ephesus minibus 100 x 4); sights 16,600; SIM 3,600; buffer 12,100; total 132,800. 10 days: rooms 58,893 (€1,061); food 62,000; getting around 6,200 + 1,776 (Havaist €32) + 1,060 + 340 (İZBAN 2 x 170) + 2,220 + 400 + 560 (train 2 x 280) + 1,000 (bus 2 x 500) = 13,556; sights 20,598; SIM 3,600; subtotal 158,647; buffer 15,865; total 174,512 (€3,144). İZBAN fare rests on a Son Mühür news report of the 2026 tariff; the Ephesus minibus fare on ephesiantourism.com (a local travel site); international fares on obilet.com lowest one-way fares (Stansted–SAW TRY 4,579–6,229; Izmir–Stansted TRY 4,974–5,715); no Dalaman–London fare read.",
-   "Food for the whole route uses trip-cost's mid-range daily figure, built from Sultanahmet, Göreme and Selçuk menus; no Pamukkale or Fethiye menu was read, so those days reuse the same daily figure (open item for the precheck).",
-   "Kayseri airport–Göreme: shuttle €10 per person each way and private car €70–75 from Helios Transfer and Gomeda Valley Travel (transfer companies' own prices). Road distance: Pegasus's Nevşehir page gives Nevşehir town about 90 km and 1 h 40 from Kayseri airport; Göreme lies short of Nevşehir on that road.",
-   "Göreme Open Air Museum 08:00–17:00 (box office 16:15) and Hierapolis 08:00–18:00 as shown on muze.gov.tr on 2026-11-28; these may be winter hours.",
-   "Sight descriptions without their own source here (Spice Bazaar, Library of Celsus, great theatre, Terrace Houses' paintings, Uçhisar castle, aqueduct) follow the sibling destination guides.",
-   "Viator offers: product URLs from web search only; viator.com is not opened by scripts. Ephesus tour code 18658P5 from a partner listing, URL normalised with Selçuk destination id d25618 — precheck should confirm it resolves.",
-   "Route map: coordinates from OpenStreetMap via tools/city_geo.py find; the Kayseri–Izmir flight is drawn as one arc although on most days it connects in Istanbul; return legs that retrace the outward line are not drawn.",
-   "Selçuk–Denizli train: TCDD's own timetable is a JavaScript app; times (eight a day, 3 h 18 to 3 h 33, departures 08:40 and 10:07) and fares (TRY 265–280) come from e-yasamrehberi.com, a third-party page that republishes TCDD timetables, updated 3 October 2026; the text names it. Precheck: confirm on TCDD e-bilet in a browser.",
-   "Denizli bus: obilet.com (booking site) for 17 departures a day, average 3 h 28 and fares from TRY 500, named in the text. Denizli bus station–Pamukkale minibus gate 76 every 15–20 minutes from Turkey Travel Planner (as in pamukkale.json); no minibus fare found, so it sits in the buffer. Pamukkale 18 km north of Denizli from muze.gov.tr (pamukkale.json uses 18 km and 17.5 km from the station). Antique Pool fee not published; text says it charges its own fee.",
-   "Fethiye fish market from Fodor's (not an official page). Tomb of Amyntas description follows fethiye.json. MUTTAŞ 48-25 facts from shared-transport (ulasim.muttas.com.tr)."
+  "photos": [
+    "turkey-10-days-1",
+    "turkey-10-days-2",
+    "turkey-10-days-3",
+    "turkey-10-days-4",
+    "turkey-10-days-5"
+  ],
+  "sources": [
+    {
+      "label": "DHMİ (State Airports Authority): flight destinations by airline",
+      "url": "https://www.dhmi.gov.tr/Sayfalar/UcusNoktalari.aspx",
+      "supports": "Domestic routes by airline: Turkish Airlines Istanbul–Kayseri and Istanbul–Nevşehir Kapadokya (Kapadokya's only listed route), AJet and Pegasus Sabiha Gökçen–Kayseri, Sun Express Kayseri–Izmir, Pegasus Sabiha Gökçen–Dalaman and Turkish Airlines Istanbul–Dalaman",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Pegasus: Istanbul–Kayseri flights",
+      "url": "https://www.flypgs.com/sehirler/istanbul-kayseri-ucak-bileti",
+      "supports": "Sabiha Gökçen–Kayseri about 1 h 25; Pegasus flies Kayseri–Sabiha Gökçen every day, 29 flights a week from Kayseri; Kayseri airport about 5 km from the city centre",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Pegasus: Kayseri–Izmir flights",
+      "url": "https://www.flypgs.com/sehirler/kayseri-izmir-ucak-bileti",
+      "supports": "Kayseri–Izmir direct, 2 flights a week, flight time 1 h 35",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Pegasus: Nevşehir–Istanbul flights",
+      "url": "https://www.flypgs.com/sehirler/nevsehir-istanbul-ucak-bileti",
+      "supports": "Nevşehir town about 90 km and about 1 h 40 by road from Kayseri airport",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Pegasus: Istanbul–Izmir flights",
+      "url": "https://www.flypgs.com/sehirler/istanbul-izmir-ucak-bileti",
+      "supports": "Direct Pegasus flights from Sabiha Gökçen to Izmir Adnan Menderes, about 1 h 10",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "DHMİ: Nevşehir Kapadokya Airport, transport",
+      "url": "https://www.dhmi.gov.tr/Sayfalar/Havalimani/Kapadokya/Ulasim.aspx",
+      "supports": "Airport 30 km from Nevşehir, a city shuttle timed to flights, taxis and car hire",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Istanbul Airport: public transport",
+      "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation",
+      "supports": "M11 metro to Gayrettepe and Havaist shuttle routes to the city",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Havaist: Sultanahmet line, updated route and fare (20 July 2026)",
+      "url": "https://blog.hava.ist/havaist-sultanahmet-line-updated-route-stops-istanbul-airport-transfer-guide-2026/",
+      "supports": "Sultanahmet (Çatladıkapı)–Istanbul Airport line, fare 8 euro; stops Çatladıkapı, Eminönü Pier, Şişhane and Istanbul Airport",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Helios Transfer: Cappadocia airport transfers",
+      "url": "https://www.heliostransfer.com/",
+      "supports": "Kayseri Airport to Göreme: shuttle EUR 10, private Vito EUR 75",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Gomeda Valley Travel: Kayseri airport transfer",
+      "url": "https://www.gomedavalleytravel.com/airport-transfer/",
+      "supports": "Shuttle between Kayseri Airport and Cappadocia EUR 10 per person each way",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "İZBAN: timetable search",
+      "url": "https://www.izban.com.tr/Sayfalar/SeferSaatleri.aspx?MenuId=22",
+      "supports": "Stations on the line, including Adnan Menderes Havalimanı, Tepeköy and Selçuk; times for Airport–Tepeköy and Tepeköy–Selçuk trains, given as approximate",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Go Türkiye: Hagia Sophia",
+      "url": "https://goturkiye.com/istanbul/hagia-sophia",
+      "supports": "Built for Justinian as the Church of Holy Wisdom in 537; mosque after 1453; museum from 1935; mosque again from 2020",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Daily Sabah: Hagia Sophia visitor system",
+      "url": "https://dailysabah.com/turkiye/istanbul/iconic-hagia-sophia-grand-mosque-adopts-new-visitor-system",
+      "supports": "News report of 14 January 2024: from 15 January 2024 foreign visitors pay €25 for the gallery visit",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Go Türkiye: Blue Mosque",
+      "url": "https://goturkiye.com/istanbul/blue-mosque",
+      "supports": "Six minarets, blue İznik tiles, an active mosque facing Hagia Sophia",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Go Türkiye: Basilica Cistern",
+      "url": "https://goturkiye.com/istanbul/basilica-cistern",
+      "supports": "Sixth-century cistern under Justinian with more than 300 marble columns and two Medusa heads",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "National Palaces: Topkapı Palace",
+      "url": "https://www.millisaraylar.gov.tr/en/museum/topkapi-palace",
+      "supports": "Palace turned museum on 3 April 1924, nearly 350,000 m2 of grounds, courtyards with colonnades and four sections",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "National Palaces: Topkapı Palace visiting information",
+      "url": "https://www.millisaraylar.gov.tr/Lokasyon/2/topkapi-sarayi",
+      "supports": "Closed on Tuesdays, box office 09:00–17:00, and the foreign-visitor combined ticket for the palace, Hagia Irene and the Harem at TL 2,750",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ministry of Culture and Tourism: Göreme Open Air Museum",
+      "url": "https://muze.gov.tr/muze-detay?SectionId=GRM01&DistId=GRM",
+      "supports": "Ticket of 20 euros, opening 08:00–17:00 with the box office closing at 16:15, and the rock-cut churches of the monastic community from the 4th to the 13th century",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ministry of Culture and Tourism: Ephesus Archaeological Site",
+      "url": "https://muze.gov.tr/muze-detay?SectionId=EFS01&DistId=EFS",
+      "supports": "Ticket of 40 euros including the Ephesus Experience Museum, opening 08:00–18:00 and box office closing at 17:30",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ministry of Culture and Tourism: Terrace Houses",
+      "url": "https://muze.gov.tr/muze-detay?SectionId=EFS02&DistId=EFS",
+      "supports": "Separate ticket of 15 euros, 09:00–17:00, box office closing at 16:30",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ministry of Culture and Tourism: Basilica of St John",
+      "url": "https://muze.gov.tr/muze-detay?SectionId=STJ01&DistId=STJ",
+      "supports": "Ticket of 6 euros, 08:00–18:00, address in İsa Bey neighbourhood, Selçuk",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ministry of Culture and Tourism: Hierapolis-Pamukkale",
+      "url": "https://muze.gov.tr/muze-detay?SectionId=PMK01&DistId=PMK",
+      "supports": "Ticket of 30 euros, opening 08:00–18:00, box office closing at 17:00, and the site 18 km north of Denizli",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Museum Pass Türkiye: Museum Pass The Mediterranean",
+      "url": "https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-25-009",
+      "supports": "The Hierapolis Ancient Pool needs a separate ticket",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "e-yasamrehberi.com: Selçuk–Denizli train times",
+      "url": "https://www.e-yasamrehberi.com/tren-saatleri/bolgesel-trenler/selcuk-denizli-tren-saatleri.html",
+      "supports": "Eight regional trains a day, 3 h 18 to 3 h 33, fares from TRY 265, page updated 3 October 2026",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "obilet.com: Denizli–Fethiye buses",
+      "url": "https://www.obilet.com/otobus-bileti/denizli-fethiye",
+      "supports": "17 departures a day, average journey 3 h 28 min, fares from TRY 500; operators include Çameli Koop, Pamukkale Turizm, Metro Turizm and Varan",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Pamukkale Turizm: Denizli–Fethiye bus tickets",
+      "url": "https://www.pamukkale.com.tr/otobus-bileti/denizli-fethiye",
+      "supports": "Ticket search for Denizli–Fethiye buses; Denizli and Fethiye in the company's network",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "MUTTAŞ: line 48-25 Fethiye bus station–Dalaman Airport",
+      "url": "https://ulasim.muttas.com.tr/hat/48-25-fethiye-otogar-dalaman-havalimani-439",
+      "supports": "55 km line from Fethiye bus station to Dalaman Airport, departures that change by day, airport departures timed to landings, no advance tickets and bank cards accepted",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "MUTTAŞ: airport lines fare table (from 16 November 2026)",
+      "url": "https://ulasim.muttas.com.tr/tarife/hat/439",
+      "supports": "Fethiye bus station–Dalaman Airport TRY 360, valid from 16 November 2026",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Dalaman Airport: public transport",
+      "url": "https://www.dalamanairport.aero/en/passengers/public-transport",
+      "supports": "Havaş and Muttaş shuttles between the airport and Fethiye bus station",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Hotel Amira Istanbul",
+      "url": "https://www.hotelamira.com/",
+      "supports": "Address on Mustafa Paşa Sokak in Küçük Ayasofya, 34 rooms, rooftop restaurant",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "KAYAK: Hotel Amira Istanbul",
+      "url": "https://www.kayak.ie/Istanbul-Hotels-Hotel-Amira-Istanbul.338273.ksp",
+      "supports": "Nightly rates listed from €73 to €263; middle about €107",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Kelebek Special Cave Hotel: contact",
+      "url": "https://www.kelebekhotel.com/contact",
+      "supports": "Address on Yavuz Sokak, Aydınlı, Göreme",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "KAYAK: Kelebek Special Cave Hotel",
+      "url": "https://kayak.ie/Goereme-Hotels-Kelebek-Special-Cave-Hotel.208615.ksp",
+      "supports": "Nightly rates with VAT listed from €150 to €402; middle about €210",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Akay Hotel: rooms",
+      "url": "https://www.akayhotel.com/",
+      "supports": "Address on 1054 Sokak, Atatürk neighbourhood, Selçuk, and a standard double room from 66 euros per room per night",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Melrose House Hotel: home page",
+      "url": "https://www.melrosehousehotel.com/",
+      "supports": "Address in Pamuk neighbourhood, Pamukkale",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "KAYAK: Melrose House Hotel",
+      "url": "https://www.kayak.ie/Pamukkale-Hotels-Melrose-House-Hotel.174618.ksp",
+      "supports": "Nightly rates with VAT listed from €44 to €86; middle €58",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Yacht Classic Hotel: home page",
+      "url": "https://yachtclassichotel.com/",
+      "supports": "Address on Fevzi Çakmak Caddesi, Fethiye",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "KAYAK: Yacht Classic Hotel",
+      "url": "https://www.kayak.ie/Fethiye-Hotels-Yacht-Classic-Hotel---Boutique-Class.697755.ksp",
+      "supports": "Nightly rates with VAT listed from €96 to €180; middle about €130",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Meşhur Sultanahmet Köftecisi: menu",
+      "url": "https://www.sultanahmet-koftecisi.com/meals",
+      "supports": "Grilled meatballs TRY 620, bean salad TRY 180, soup TRY 150, water TRY 25",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Gurme Kebab, Göreme: main dishes",
+      "url": "https://gurmekebab.com/kapadokya-ana-yemekler",
+      "supports": "Testi kebabı TRY 1,100, cheese pide TRY 450, lentil soup TRY 280",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Go Türkiye: street food in Istanbul",
+      "url": "https://goturkiye.com/istanbul/street-food",
+      "supports": "Balık ekmek in the harbour districts of Karaköy and Kadıköy; döner around Sultanahmet and Eminönü",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "İstanbulkart: fees and limits",
+      "url": "https://www.istanbulkart.istanbul/ucretler-limitler",
+      "supports": "İstanbulkart card fee TRY 165",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Turkcell: Tourist Welcome Pack",
+      "url": "https://www.turkcell.com.tr/kampanyalar/mobil-hat-data-hatti-kampanyalari/yeni-turkcell-musterisi/tourist-welcome-pack",
+      "supports": "20 GB and 200 local minutes for 28 days at TRY 1,800, campaign valid until 31 December 2026",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "obilet.com: Istanbul–Kayseri flights",
+      "url": "https://www.obilet.com/ucak-bileti/istanbul-kayseri",
+      "supports": "Lowest fares seen on the site in the previous 24 hours, from TRY 1,459",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "obilet.com: Kayseri–Izmir flights",
+      "url": "https://www.obilet.com/ucak-bileti/kayseri-izmir",
+      "supports": "Lowest fares seen in the previous 24 hours (updated 28 November 2026), TRY 1,665 to 2,394, for dates 1–10 December 2026",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ephesian Tourism: Selçuk to Ephesus",
+      "url": "https://ephesiantourism.com/selcuk-to-ephesus/",
+      "supports": "Selçuk–Pamucak minibuses stop at the Ephesus lower gate, TRY 100",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Skyway Balloons: flights and prices",
+      "url": "https://www.skywayballoons.com/",
+      "supports": "Classic flight of 45 minutes to 1 hour at EUR 65 per person on the dates shown (29 November-2 December 2026)",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "obilet.com: London–Istanbul flights",
+      "url": "https://www.obilet.com/ucak-bileti/londra-istanbul",
+      "supports": "Lowest one-way fares London Stansted–Sabiha Gökçen in early December 2026, TRY 4,579 to 6,229",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Central Bank of the Republic of Türkiye: indicative exchange rates",
+      "url": "https://www.tcmb.gov.tr/kurlar/202611/27112026.xml",
+      "supports": "Euro buying rate of TRY 55.5058 in the bulletin of 27 November 2026",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "UK Foreign, Commonwealth & Development Office: Turkey travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkey",
+      "supports": "Advice against all travel within 10 km of the border with Syria",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Government of Canada: Türkiye travel advice",
+      "url": "https://travel.gc.ca/destinations/turkey",
+      "supports": "Avoid all travel to within 10 km of the borders with Iraq and Syria; women cover their heads at places of worship",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Euronews (Turkish): Istanbul public transport fares from 20 July 2026",
+      "url": "https://tr.euronews.com/2026/07/17/istanbulda-toplu-ulasim-ve-belediye-kreslerine-zam-iste-yeni-tarife",
+      "supports": "News report of 17 July 2026 on the city council decision: from 20 July the full electronic fare is TRY 46.20 and the Kadıköy–Eminönü ferry TRY 65.21.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Sabiha Gökçen Airport: metro",
+      "url": "https://www.sabihagokcen.aero/metro",
+      "supports": "The airport station on the M4 Kadıköy–Tavşantepe metro line.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "İZBAN: about the line",
+      "url": "https://www.izban.com.tr/Sayfalar/Single.aspx?MenuId=17",
+      "supports": "The Aliağa–Selçuk suburban line is 136 km long.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Evrensel: Izmir public transport fares from 1 April 2026",
+      "url": "https://www.evrensel.net/haber/5975093/yeni-tarifeler-1-nisan-da-yururluge-girecek-izmir-de-toplu-ulasima-zam",
+      "supports": "News report of 13 March 2026 on the city council decision: from 1 April 2026 the İZBAN full fare is TRY 40, plus TRY 1.50 per km beyond 20 km.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Milliyet: Basilica Cistern transfer and prices",
+      "url": "https://www.milliyet.com.tr/galeri/ibbden-alindi-yerebatan-sarnici-acik-mi-kapali-mi-2026-yerebatan-sarnici-ziyaret-saatleri-son-durum-ne-7598274",
+      "supports": "News report of 4 June 2026: the cistern passed from the municipality to the General Directorate of Foundations; new ticket prices to be set on reopening.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "German Federal Foreign Office: Türkei, Reise- und Sicherheitshinweise",
+      "url": "https://www.auswaertiges-amt.de/de/service/laender/tuerkei-node/tuerkeisicherheit-201962",
+      "supports": "Avoid all non-essential travel to the immediate border areas with Syria and Iraq.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ministry of Culture and Tourism (muze.gov.tr): Ephesus site brochure (PDF)",
+      "url": "https://muze.gov.tr/s3/MysFileLibrary/b50ac9f1-0d2b-44b4-9852-0f30b40cd5d8.pdf",
+      "supports": "Ephesus visiting hours by season: 31 October–1 April opening 08:30.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "obilet.com: Dalaman–London flights",
+      "url": "https://www.obilet.com/ucak-bileti/dalaman-londra",
+      "supports": "Lowest one-way fares seen in the previous 24 hours (updated 28 November 2026), Dalaman–London Stansted, 4–7 December 2026: TRY 5,125 to 5,494 (AJet, Pegasus).",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Skyway Balloons: flights",
+      "url": "https://www.skywayballoons.com/flights",
+      "supports": "Classic flight: starting price EUR 100 per person.",
+      "checkedOn": "2026-11-28"
+    }
   ]
- },
- "photos": [
-  "turkey-10-days-1",
-  "turkey-10-days-2",
-  "turkey-10-days-3",
-  "turkey-10-days-4",
-  "turkey-10-days-5"
- ],
- "sources": [
-  {
-   "label": "DHMİ (State Airports Authority): flight destinations by airline",
-   "url": "https://www.dhmi.gov.tr/Sayfalar/UcusNoktalari.aspx",
-   "supports": "Domestic routes by airline: Turkish Airlines Istanbul–Kayseri and Istanbul–Nevşehir Kapadokya, AJet and Pegasus Sabiha Gökçen–Kayseri, SunExpress Kayseri–Izmir in both directions, Pegasus Sabiha Gökçen–Dalaman and Turkish Airlines Istanbul–Dalaman",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Pegasus: Istanbul–Kayseri flights",
-   "url": "https://www.flypgs.com/sehirler/istanbul-kayseri-ucak-bileti",
-   "supports": "Direct Pegasus flights between Sabiha Gökçen and Kayseri Erkilet every day of the week, 29 a week from Kayseri, about 1 h 25 to 1 h 30; Kayseri airport about 5 km from the city centre",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Pegasus: Kayseri–Izmir flights",
-   "url": "https://www.flypgs.com/sehirler/kayseri-izmir-ucak-bileti",
-   "supports": "Kayseri–Izmir direct, 2 flights a week, flight time 1 h 35",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Pegasus: Nevşehir–Istanbul flights",
-   "url": "https://www.flypgs.com/sehirler/nevsehir-istanbul-ucak-bileti",
-   "supports": "Nevşehir town about 90 km and about 1 h 40 by road from Kayseri airport",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Pegasus: Istanbul–Izmir flights",
-   "url": "https://www.flypgs.com/sehirler/istanbul-izmir-ucak-bileti",
-   "supports": "Direct Pegasus flights from Sabiha Gökçen to Izmir Adnan Menderes, about 1 h 10",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "DHMİ: Nevşehir Kapadokya Airport, transport",
-   "url": "https://www.dhmi.gov.tr/Sayfalar/Havalimani/Kapadokya/Ulasim.aspx",
-   "supports": "Airport 30 km from Nevşehir, a city shuttle timed to flights, taxis and car hire",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Istanbul Airport: public transport",
-   "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation",
-   "supports": "M11 metro to Gayrettepe and Havaist shuttle routes to the city",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Havaist: Sultanahmet line, updated route and fare (20 July 2026)",
-   "url": "https://blog.hava.ist/havaist-sultanahmet-line-updated-route-stops-istanbul-airport-transfer-guide-2026/",
-   "supports": "Sultanahmet (Çatladıkapı)–Istanbul Airport line, fare 8 euro; stops Çatladıkapı, Eminönü Pier, Şişhane and Istanbul Airport",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Helios Transfer: Cappadocia airport transfers",
-   "url": "https://www.heliostransfer.com/",
-   "supports": "Kayseri Airport shuttle EUR 10; private transfers from Kayseri Airport EUR 70-75",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Gomeda Valley Travel: Kayseri airport transfer",
-   "url": "https://www.gomedavalleytravel.com/airport-transfer/",
-   "supports": "Shuttle between Kayseri Airport and Cappadocia EUR 10 per person each way",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "İZBAN: timetable search",
-   "url": "https://www.izban.com.tr/Sayfalar/SeferSaatleri.aspx?MenuId=22",
-   "supports": "Stations on the line, including Adnan Menderes Havalimanı, Tepeköy and Selçuk; times for Airport–Tepeköy and Tepeköy–Selçuk trains, given as approximate",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Go Türkiye: Hagia Sophia",
-   "url": "https://goturkiye.com/istanbul/hagia-sophia",
-   "supports": "Built for Justinian as the Church of Holy Wisdom in 537; mosque after 1453; museum from 1935; mosque again from 2020",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Daily Sabah: Hagia Sophia visitor system",
-   "url": "https://dailysabah.com/turkiye/istanbul/iconic-hagia-sophia-grand-mosque-adopts-new-visitor-system",
-   "supports": "News report of 14 January 2024: from 15 January 2024 foreign visitors pay €25 for the gallery visit",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Go Türkiye: Blue Mosque",
-   "url": "https://goturkiye.com/istanbul/blue-mosque",
-   "supports": "Six minarets, blue İznik tiles, an active mosque facing Hagia Sophia",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Go Türkiye: Basilica Cistern",
-   "url": "https://goturkiye.com/istanbul/basilica-cistern",
-   "supports": "Sixth-century cistern under Justinian with more than 300 marble columns and two Medusa heads",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "National Palaces: Topkapı Palace",
-   "url": "https://www.millisaraylar.gov.tr/en/museum/topkapi-palace",
-   "supports": "Palace turned museum on 3 April 1924, nearly 350,000 m2 of grounds, courtyards with colonnades and four sections",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "National Palaces: Topkapı Palace visiting information",
-   "url": "https://www.millisaraylar.gov.tr/Lokasyon/2/topkapi-sarayi",
-   "supports": "Closed on Tuesdays, box office 09:00–17:00, and the foreign-visitor combined ticket for the palace, Hagia Irene and the Harem at TL 2,750",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Ministry of Culture and Tourism: Göreme Open Air Museum",
-   "url": "https://muze.gov.tr/muze-detay?SectionId=GRM01&DistId=GRM",
-   "supports": "Ticket of 20 euros, opening 08:00–17:00 with the box office closing at 16:15, and the rock-cut churches of the monastic community from the 4th to the 13th century",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Ministry of Culture and Tourism: Ephesus Archaeological Site",
-   "url": "https://muze.gov.tr/muze-detay?SectionId=EFS01&DistId=EFS",
-   "supports": "Ticket of 40 euros including the Ephesus Experience Museum, opening 08:00–18:00 and box office closing at 17:30",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Ministry of Culture and Tourism: Terrace Houses",
-   "url": "https://muze.gov.tr/muze-detay?SectionId=EFS02&DistId=EFS",
-   "supports": "Separate ticket of 15 euros, 09:00–17:00, box office closing at 16:30",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Ministry of Culture and Tourism: Basilica of St John",
-   "url": "https://muze.gov.tr/muze-detay?SectionId=STJ01&DistId=STJ",
-   "supports": "Ticket of 6 euros, 08:00–18:00, address in İsa Bey neighbourhood, Selçuk",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Ministry of Culture and Tourism: Hierapolis-Pamukkale",
-   "url": "https://muze.gov.tr/muze-detay?SectionId=PMK01&DistId=PMK",
-   "supports": "Ticket of 30 euros, opening 08:00–18:00, box office closing at 17:00, and the site 18 km north of Denizli",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "e-yasamrehberi.com: Selçuk–Denizli train times",
-   "url": "https://www.e-yasamrehberi.com/tren-saatleri/bolgesel-trenler/selcuk-denizli-tren-saatleri.html",
-   "supports": "Eight regional trains a day, 3 h 18 to 3 h 33, fares from TRY 265, page updated 3 October 2026",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Turkey Travel Planner: Denizli to Pamukkale",
-   "url": "https://turkeytravelplanner.com/go/Aegean/Pamukkale/trans/denizli_pamukkale.html",
-   "supports": "Minibuses from gate 76 on the lower level of Denizli bus station every 15–20 minutes to Pamukkale",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "obilet.com: Denizli–Fethiye buses",
-   "url": "https://www.obilet.com/otobus-bileti/denizli-fethiye",
-   "supports": "17 departures a day, average journey 3 h 28 min, fares from TRY 500; operators include Çameli Koop, Pamukkale Turizm, Metro Turizm and Varan",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Pamukkale Turizm: Denizli–Fethiye bus tickets",
-   "url": "https://www.pamukkale.com.tr/otobus-bileti/denizli-fethiye",
-   "supports": "Ticket search for Denizli–Fethiye buses; Denizli and Fethiye in the company's network",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "MUTTAŞ: line 48-25 Fethiye bus station–Dalaman Airport",
-   "url": "https://ulasim.muttas.com.tr/hat/48-25-fethiye-otogar-dalaman-havalimani-439",
-   "supports": "55 km line from Fethiye bus station to Dalaman Airport, departures that change by day, airport departures timed to landings, no advance tickets and bank cards accepted",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Dalaman Airport: public transport",
-   "url": "https://www.dalamanairport.aero/en/passengers/public-transport",
-   "supports": "Havaş and Muttaş shuttles between the airport and Fethiye bus station",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Hotel Amira Istanbul",
-   "url": "https://www.hotelamira.com/",
-   "supports": "Address on Mustafa Paşa Sokak in Küçük Ayasofya, 34 rooms, rooftop restaurant",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "KAYAK: Hotel Amira Istanbul",
-   "url": "https://www.kayak.ie/Istanbul-Hotels-Hotel-Amira-Istanbul.338273.ksp",
-   "supports": "Nightly rates listed from €73 to €263; middle about €107",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Kelebek Special Cave Hotel: contact",
-   "url": "https://www.kelebekhotel.com/contact",
-   "supports": "Address on Yavuz Sokak, Aydınlı, Göreme",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "KAYAK: Kelebek Special Cave Hotel",
-   "url": "https://kayak.ie/Goereme-Hotels-Kelebek-Special-Cave-Hotel.208615.ksp",
-   "supports": "Nightly rates with VAT listed from €150 to €402; middle about €210",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Akay Hotel: rooms",
-   "url": "https://www.akayhotel.com/",
-   "supports": "Address on 1054 Sokak, Atatürk neighbourhood, Selçuk, and a standard double room from 66 euros per room per night",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Melrose House Hotel: home page",
-   "url": "https://www.melrosehousehotel.com/",
-   "supports": "Address in Pamuk neighbourhood, Pamukkale",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "KAYAK: Melrose House Hotel",
-   "url": "https://www.kayak.ie/Pamukkale-Hotels-Melrose-House-Hotel.174618.ksp",
-   "supports": "Nightly rates with VAT listed from €44 to €86; middle €58",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Yacht Classic Hotel: home page",
-   "url": "https://yachtclassichotel.com/",
-   "supports": "Address on Fevzi Çakmak Caddesi, Fethiye",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "KAYAK: Yacht Classic Hotel",
-   "url": "https://www.kayak.ie/Fethiye-Hotels-Yacht-Classic-Hotel---Boutique-Class.697755.ksp",
-   "supports": "Nightly rates with VAT listed from €96 to €180; middle about €130",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Meşhur Sultanahmet Köftecisi: menu",
-   "url": "https://www.sultanahmet-koftecisi.com/meals",
-   "supports": "Grilled meatballs TRY 620, bean salad TRY 180, soup TRY 150, water TRY 25",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Gurme Kebab, Göreme: main dishes",
-   "url": "https://gurmekebab.com/kapadokya-ana-yemekler",
-   "supports": "Testi kebabı TRY 1,100, cheese pide TRY 450, lentil soup TRY 280",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Go Türkiye: street food in Istanbul",
-   "url": "https://goturkiye.com/istanbul/street-food",
-   "supports": "Balık ekmek at Eminönü and Karaköy; döner around Sultanahmet and Eminönü; simit",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Fodor's: Fethiye Fish Market",
-   "url": "https://fodors.fodors.com/world/europe/turkey/the-turquoise-coast/restaurants/reviews/fethiye-fish-market-484421",
-   "supports": "Buy fish at the central stalls and have one of the surrounding restaurants cook it",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "İstanbulkart: fees and limits",
-   "url": "https://www.istanbulkart.istanbul/ucretler-limitler",
-   "supports": "Disposable ten-journey card TRY 530; card fee TRY 165",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Turkcell: Tourist Welcome Pack",
-   "url": "https://www.turkcell.com.tr/kampanyalar/mobil-hat-data-hatti-kampanyalari/yeni-turkcell-musterisi/tourist-welcome-pack",
-   "supports": "20 GB and 200 local minutes for 28 days at TRY 1,800, campaign valid until 31 December 2026",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "obilet.com: Istanbul–Kayseri flights",
-   "url": "https://www.obilet.com/ucak-bileti/istanbul-kayseri",
-   "supports": "Lowest fares seen on the site in the previous 24 hours, from TRY 1,459",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "obilet.com: Kayseri–Izmir flights",
-   "url": "https://www.obilet.com/ucak-bileti/kayseri-izmir",
-   "supports": "Lowest fares seen in the previous 24 hours, TRY 1,665 to 2,394, for non-stop Pegasus and SunExpress flights of 1 h 30 to 1 h 40 on dates 1–10 December 2026, Monday to Saturday",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Son Mühür: 2026 İZBAN fare tariff",
-   "url": "https://www.sonmuhur.com/2026-izban-ucret-tarifesi-ne-kadar-tam-ve-ogrenci-bilet-kac-tl",
-   "supports": "News report of the 2026 tariff: boarding at Selçuk needs at least TRY 166.34 on the card",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Ephesian Tourism: Selçuk to Ephesus",
-   "url": "https://ephesiantourism.com/selcuk-to-ephesus/",
-   "supports": "Selçuk–Pamucak minibuses stop at the Ephesus lower gate, TRY 100",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Skyway Balloons: flights and prices",
-   "url": "https://www.skywayballoons.com/",
-   "supports": "Classic flight of 45 minutes to 1 hour at EUR 65 per person",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "obilet.com: London–Istanbul flights",
-   "url": "https://www.obilet.com/ucak-bileti/londra-istanbul",
-   "supports": "Lowest one-way fares London Stansted–Sabiha Gökçen in early December 2026, TRY 4,579 to 6,229",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Central Bank of the Republic of Türkiye: indicative exchange rates",
-   "url": "https://www.tcmb.gov.tr/kurlar/today.xml",
-   "supports": "Euro buying rate of TRY 55.5058 in the bulletin of 27 November 2026",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "UK Foreign, Commonwealth & Development Office: Turkey travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/turkey",
-   "supports": "Advice against all travel within 10 km of the border with Syria",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "US Department of State: Türkiye travel advisory",
-   "url": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/turkey-travel-advisory.html",
-   "supports": "Level 2 overall, do not travel within 10 km of the Syria and Iraq borders, reconsider travel to south-eastern provinces",
-   "checkedOn": "2026-11-28"
-  }
- ]
 }
