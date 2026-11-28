@@ -1,8 +1,8 @@
 # Middle East edition log (region-wide month guides)
 
-- Stage: english-reviewed (2026-11-28), not published. Next: translation into the 14 languages (skill
-  `menavela-translate`): the 12 guides and the hub copy in `country.json` (`title`, `description`, `heading`,
-  `intro`, `label`), starting from the commit that merges this English. Plan: `docs/middle-east-plan.md`.
+- Stage: translation-reviewed (2026-11-28), not published. 14 languages (12 guides + hub `country.json`), all `reviewed`.
+  fi pl hu ro were marked `reviewed` by Yuki's decision (2026-11-28) after the harmonising agents' mark was
+  blocked by the permission classifier. Next: menavela-publish only when all six countries are public.
 - Branch: `claude/project-thread-x7nfjn`. The six countries stay `hidden`; site noindex.
 - Articles: 12 of 12 written and reviewed. Slugs `where-to-go-in-the-middle-east-<month>` (january to december),
   `kind` planning, `region` "". Each guide: `review.status: "reviewed"`, `factCheckedOn` and `photosApprovedOn`
@@ -67,3 +67,28 @@
   Hijri New Year and the Prophet's birthday).
 - Commit budget: 114 new files, 10.8 MB (photos 96 files, 10.2 MB; everything else 18 files, 0.56 MB), above the
   30-file / 2 MB rule; the coordinator decides how to split it.
+
+## Translation (2026-11-28)
+
+- Translated per language in two halves by different agents (half A = august, december, february, may,
+  november, september + country.json; half B = the other six). Then each half was read in full against the
+  English by an independent checker that did not translate it (two checkers per language), then one harmoniser
+  per language aligned recurring terms with the reviewed country overlays. Briefs and checker reports:
+  `.work/translations/middle-east/README*.md`, `check-<lang>-<A|B>.md` (not committed; copies of the first
+  round in project files `menavela/month-guide-review/`).
+- Checker error rates per half: about 0.7-4.3% of strings, mostly grammar and calques; booking-relevant
+  ones were fixed (per-person cost note, "one way" coach fare, Siq Trail age rule, France's "imperative reason",
+  Petra winter opening hours, Ras al Jinz "every night", "a month too early").
+- Cross-language patterns found by the checkers (a)-(gg) are listed in `README-harmonise.md`; three sweeps
+  re-checked the late-found ones in every language (de fr it sv; nl da es no; ro hu).
+- English changed during the round (same meaning made explicit, overlays updated where needed): september
+  UK advice "against all travel, but only within 3 km of the Syrian border"; march Diyanet note (9-11 March is
+  Ramazan Bayramı, not "the first day"); september Biennial source now `bienal.iksv.org` (read 2026-11-28:
+  "19th Istanbul Biennial 18 September - 14 November 2027"); "a climb down into the tombs" (january, december);
+  october "still a month too early"; february Ramadan rule "also applies inside your car"; november costs "per
+  person, for two people sharing".
+- Checks: translation_check 0 ERROR in all 14; translation_qa short 0; edition_lint 0 errors; article_check OK;
+  generate + validate pass (0 indexable); unit tests 337 OK.
+- Open: edition_lint warns that february photo 4 and june photo 3 use the same Commons files as the new
+  `uae/uae-and-oman-10-days` and `turkey/turkey-14-days` (added later by the multi-country thread); one side
+  must replace its photo before publishing.
