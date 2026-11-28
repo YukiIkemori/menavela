@@ -271,3 +271,43 @@ Open items for a reader or Yuki:
 - Hard sentences for the translators: "CTM coaches cost from MAD 205 one way" (a starting price); "each way" /
   "one way" for the Imlil car (EUR 90 per car, not per person); "Establishments were given 24 months to comply";
   "a dar does not necessarily have the garden" (not "has no garden"); the tax table's "per guest, per night".
+
+## Cross-country and theme guides (translation prechecked) — de nl sv da no fi pl
+
+Guides: morocco-14-days, day-trips-from-marrakech, riad-stays-morocco. Checker did not translate them. Date 2026-11-28.
+- Mechanical: translation_check 0 errors (14 languages); translation_numbers 0 changes; translation_qa short/register/dup nothing for these slugs in the 7 languages.
+- Full fidelity read of every new string against the English in 7 languages; reused strings checked for fit only.
+- Fixes: 12 strings in 6 files (no 5, sv 2, pl 2, nl 1, de 2, da 0, fi 0).
+- Error patterns: (1) floor numbering: Norwegian "første etasje" used for ground floor in a section title, Swedish "första våningen" ambiguous, now "bakkeplan" / "en trappa upp"; (2) a quoted English term left untranslated in Norwegian ("mystery visits", 4 strings); (3) Polish region names in `province` exonymised differently from the reviewed overlays (Fez-Meknes, Rabat-Salé-Kénitra); (4) German "Kaiserstadt" and "Königsstadt" mixed inside one guide; (5) one Dutch typo.
+- Hard sentences correct in all 7: MAD 205 one way / MAD 410 day return; EUR 90 per car one way, EUR 180 return; "given 24 months to comply"; "a dar does not necessarily have the garden"; tourist tax per guest per night; London return fares per person; advisory strengths; 14 days = 13 nights.
+- Residual sample seeds (new, restricted to the 3 slugs, 138 long strings each = all of them): de 51128501, nl 51128502, sv 51128503, da 51128504, no 51128505, fi 51128506, pl 51128507. Second read of the first 15 rows per language after fixes: 105 rows, 0 errors, 0 booking-critical. Not independent: same checker as the full read.
+- English: riad-stays-morocco sections[0].paragraphs[2] "thirteen" -> "thirteen rooms" (same day, overlays stay current); claims ledger verdict carried over for the reworded claim.
+- For the reviewer: route map stop "Dades gorges" has no localised names and is not named in the text; pl map name "Meknes" vs text "Mekines", "Volubilis" vs "Wolubilis"; German Kaiserstadt (reviewed fes.json) vs Königsstädte edition-wide.
+- Gate: generate + validate OK; 14-day route map viewed in de and pl (night labels correct).
+
+### Cross-country and theme guides (translation prechecked) — fr it es pt ro cs hu
+
+- Guides: `morocco-14-days`, `day-trips-from-marrakech`, `riad-stays-morocco`. Checker did not translate. Status stays `translated`.
+- Mechanical: `translation_check.py morocco <lang>` 0 errors in fr it es pt ro cs hu; remaining warnings (negation cues,
+  pt "de 5 em 5") checked as false positives. `translation_numbers.py`: 0 changes. `translation_qa.py` short / dup: nothing
+  in the new guides. Descriptions <= 170 characters with night counts kept.
+- Full fidelity read of every new string against the English in the seven languages. Hard sentences correct in all seven:
+  "from MAD 205 one way", EUR 90 per car one way / EUR 180 return, "given 24 months to comply", "a dar does not
+  necessarily have the garden", "per guest, per night".
+- Strings changed: fr 0, pt 0, it 2, es 1, cs 1, hu 4, ro 30 (38 in all). No booking-critical error.
+- Error patterns: ro "tur" used for multi-day and desert tours where the reviewed overlays say "circuit" (28 strings;
+  day and city tours stay "tur" / "excursie"); ro "Skala Orașului" for Skala de la Ville (2); hu tourism promotion tax
+  written as "turizmusfejlesztési adó" (development), now "turisztikai promóciós adó" (4); it "dal 7 all'9" (2);
+  cs Todra "a day trip 2 hours long" instead of "2 hours from" (1); es "El Hedim" vs the source's "El Hedime" (1).
+- es register: tú throughout, as in the reviewed es overlays; no usted forms found.
+- Residual sample: the three guides have 138 long strings per language, so `translation_sample.py ... 150 SEED --skip
+  <all other guides>` returns the whole population. Seeds 61128801 (fr), 61128802 (it), 61128803 (es), 61128804 (pt),
+  61128805 (ro), 61128806 (cs), 61128807 (hu). First 40 rows of each packet re-read after the fixes (280 rows):
+  0 real errors, 0 booking-critical in every language. Same reader as the full read, so the reviewer should draw with
+  other seeds.
+- Left for the reviewer: "licensing" is fr "classement / classés" but licence / authorisation in the other six;
+  "mystery visits" renderings (cs keeps the English; es and ro are literal); pt name of the national tourist office.
+- English notes (not edited): Todra "a day trip of about 2 hours from Errachidia-Merzouga" is ambiguous (distance or
+  duration); the source list in day-trips sections[0].p1 reads as four sources; El Hedim / El Hedime / El-Hdim,
+  el-Fna / el-Fnaa and zellij / zellige vary between body and sources.
+- Not run by this checker: generate + validate and the route-map check (done by the checker of de nl sv da no fi pl).
