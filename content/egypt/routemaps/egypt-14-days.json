@@ -9,7 +9,23 @@
    "guide": "cairo",
    "label": "e",
    "nights": 4,
-   "name": "Cairo"
+   "name": "Cairo",
+   "names": {
+    "de": "Kairo",
+    "fr": "Le Caire",
+    "it": "Il Cairo",
+    "es": "El Cairo",
+    "sv": "Kairo",
+    "nl": "Caïro",
+    "da": "Kairo",
+    "no": "Kairo",
+    "fi": "Kairo",
+    "pl": "Kair",
+    "pt": "Cairo",
+    "cs": "Káhira",
+    "hu": "Kairó",
+    "ro": "Cairo"
+   }
   },
   {
    "id": "aswan",
@@ -20,7 +36,23 @@
    "guide": "aswan",
    "label": "e",
    "nights": 2,
-   "name": "Aswan"
+   "name": "Aswan",
+   "names": {
+    "de": "Assuan",
+    "fr": "Assouan",
+    "it": "Assuan",
+    "es": "Asuán",
+    "sv": "Assuan",
+    "nl": "Aswan",
+    "da": "Aswan",
+    "no": "Aswan",
+    "fi": "Assuan",
+    "pl": "Asuan",
+    "pt": "Assuão",
+    "cs": "Asuán",
+    "hu": "Asszuán",
+    "ro": "Assuan"
+   }
   },
   {
    "id": "cruise",
@@ -58,7 +90,23 @@
    "guide": "luxor",
    "label": "nw",
    "nights": 1,
-   "name": "Luxor"
+   "name": "Luxor",
+   "names": {
+    "de": "Luxor",
+    "fr": "Louxor",
+    "it": "Luxor",
+    "es": "Luxor",
+    "sv": "Luxor",
+    "nl": "Luxor",
+    "da": "Luxor",
+    "no": "Luxor",
+    "fi": "Luxor",
+    "pl": "Luksor",
+    "pt": "Luxor",
+    "cs": "Luxor",
+    "hu": "Luxor",
+    "ro": "Luxor"
+   }
   },
   {
    "id": "hurghada",
@@ -107,7 +155,23 @@
    ],
    "name": "Alexandria",
    "guide": "alexandria",
-   "label": "w"
+   "label": "w",
+   "names": {
+    "de": "Alexandria",
+    "fr": "Alexandrie",
+    "it": "Alessandria",
+    "es": "Alejandría",
+    "sv": "Alexandria",
+    "nl": "Alexandrië",
+    "da": "Alexandria",
+    "no": "Alexandria",
+    "fi": "Aleksandria",
+    "pl": "Aleksandria",
+    "pt": "Alexandria",
+    "cs": "Alexandrie",
+    "hu": "Alexandria",
+    "ro": "Alexandria"
+   }
   },
   {
    "id": "abusimbel",
@@ -117,7 +181,23 @@
    ],
    "name": "Abu Simbel",
    "guide": "abu-simbel",
-   "label": "w"
+   "label": "e",
+   "names": {
+    "de": "Abu Simbel",
+    "fr": "Abou Simbel",
+    "it": "Abu Simbel",
+    "es": "Abu Simbel",
+    "sv": "Abu Simbel",
+    "nl": "Abu Simbel",
+    "da": "Abu Simbel",
+    "no": "Abu Simbel",
+    "fi": "Abu Simbel",
+    "pl": "Abu Simbel",
+    "pt": "Abu Simbel",
+    "cs": "Abú Simbel",
+    "hu": "Abu Szimbel",
+    "ro": "Abu Simbel"
+   }
   },
   {
    "id": "komombo",
