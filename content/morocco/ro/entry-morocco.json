@@ -5,13 +5,13 @@
  "name": "Intrarea în Maroc",
  "province": "Maroc",
  "title": "Intrarea în Maroc: fără viză, reguli de pașaport, limite de numerar și vamă",
- "description": "Cine intră în Maroc fără viză 90 de zile, valabilitatea pașaportului, limita de MAD 2.000 în numerar, ce declarați, drone, vaccinuri, avion sau feribot.",
+ "description": "Cine intră în Maroc fără viză 90 de zile, valabilitatea pașaportului, limita de MAD 2.000 în numerar, ce declarați, drone, vaccinuri, sosirea cu avionul sau feribotul.",
  "searchIntent": "Verificați dacă aveți nevoie de viză pentru Maroc, valabilitatea pașaportului, limitele de numerar și vamale, regulile pentru drone, vaccinurile și cum ajungeți cu avionul sau cu feribotul",
  "intro": "Intrarea în Maroc este simplă pentru majoritatea pașapoartelor occidentale: nu aveți nevoie de viză pentru un sejur turistic de până la 90 de zile, ci doar de o ștampilă la frontieră. Ce îi surprinde pe călători sunt lucrurile mai mărunte: un pașaport prea aproape de data expirării, un pașaport deteriorat, o ștampilă de intrare care lipsește, o dronă în bagaj sau limita de MAD 2.000 pentru numerarul marocan la intrare sau la ieșire. Acest ghid le ia pe rând, în ordinea în care le întâlniți, de la rezervare până la frontieră.",
  "answer": "Titularii de pașapoarte din Regatul Unit, SUA, Canada, Australia și UE pot vizita Marocul în scop turistic fără viză pentru cel mult 90 de zile. Călătoriți cu un pașaport valabil cel puțin șase luni după ziua în care părăsiți Marocul: astfel respectați regulile Regatului Unit, ale SUA, ale Germaniei și ale Canadei. Germania precizează că acei călători care au doar carte de identitate sunt trimiși înapoi, așa că folosiți pașaportul. Puteți intra sau ieși din Maroc cu cel mult MAD 2.000 în bancnote de dirham. Declarați la vamă, la sosire, valuta străină în valoare de MAD 100.000 sau mai mult dacă urmează să scoateți din țară o parte din ea și păstrați formularul pentru plecare. Lăsați drona acasă. Dacă pașaportul dumneavoastră nu figurează pe lista Marocului de țări scutite de viză, verificați portalul de viză electronică înainte de a rezerva orice altceva.",
  "duration": "Planificați intrarea înainte de rezervare; durata sejurului o alegeți în ghidul pentru prima călătorie",
  "base": "Ajungeți cu avionul la Marrakech, Casablanca, Fes sau Tanger, ori cu feribotul din Spania la Tanger",
- "season": "Regulile se aplică tot anul. Ramadanul este așteptat să înceapă pe sau în jurul datei de 7 februarie 2027; în afara centrelor turistice, unele restaurante sunt închise în timpul zilei.",
+ "season": "Regulile se aplică tot anul. Ramadanul ar urma să înceapă pe 7 februarie 2027 sau în jurul acestei date; în afara centrelor turistice, unele restaurante sunt închise în timpul zilei.",
  "cta": "Verificați data de expirare a pașaportului față de regula celor șase luni, rezervați primele nopți în orașul în care aterizați și apoi planificați traseul cu ghidurile pentru prima călătorie și pentru transport.",
  "keywords": [
   "viză Maroc",
@@ -141,7 +141,7 @@
   },
   {
    "label": "Guvernul Canadei: recomandări de călătorie pentru Maroc",
-   "supports": "Pașaport valabil șase luni după plecarea prevăzută; evitați orice călătorie pe o rază de 20 km de frontiera algeriană; frontiera cu Algeria este închisă; evitați călătoriile neesențiale în Sahara Occidentală; mine terestre; Berma; Canada: manifestați un grad ridicat de prudență în Maroc (terorism); evitați orice călătorie pe o distanță de 30 km la vest de Bermă și între Bermă și țările vecine; Casablanca, Marrakech și Rabat au unități medicale private bune; Ramadanul din 2027 este așteptat să înceapă pe sau în jurul datei de 7 februarie; evitați orice călătorie pe o distanță de 30 km la vest de Bermă și între Bermă și țările vecine."
+   "supports": "Pașaport valabil șase luni după plecarea prevăzută; evitați orice călătorie pe o rază de 20 km de frontiera algeriană; frontiera cu Algeria este închisă; evitați călătoriile neesențiale în Sahara Occidentală; mine terestre; Berma; Canada: manifestați un grad ridicat de prudență în Maroc (terorism); evitați orice călătorie pe o distanță de 30 km la vest de Bermă și între Bermă și țările vecine; Casablanca, Marrakech și Rabat au unități medicale private bune; Ramadanul din 2027 ar urma să înceapă pe 7 februarie sau în jurul acestei date; evitați orice călătorie pe o distanță de 30 km la vest de Bermă și între Bermă și țările vecine."
   },
   {
    "label": "Ministerul Federal de Externe al Germaniei: recomandări de călătorie și siguranță pentru Maroc",
@@ -194,7 +194,7 @@
  },
  "photos": {
   "entry-morocco-1": {
-   "alt": "Copertina albă din rețea a Terminalului 1 al Aeroportului Marrakech Menara sub un cer albastru",
+   "alt": "Copertina albă din zăbrele a Terminalului 1 al Aeroportului Marrakech Menara sub un cer albastru",
    "caption": "Terminalul 1 al Aeroportului Marrakech Menara"
   },
   "entry-morocco-2": {

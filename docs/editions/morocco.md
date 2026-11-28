@@ -97,7 +97,7 @@
 
 ## Translation precheck (Claude, 2026-11-28)
 
-- Stage: **translation-prechecked** (every language passed two residual samples). Skill
+- Stage: **translation-prechecked** (13 languages passed two residual samples; Romanian failed seed 303, got a second full review and passed seed 404). Skill
   `menavela-precheck-translation`: mechanical checks; local number formats; a full fidelity review of every string by
   3 fresh workers per language (groups A/B/C), none of whom translated it; cross-language checks of every pattern
   found (`.work/fid-patterns.md`, not committed), one sweep worker per language; residual samples of 150 long strings
@@ -122,7 +122,7 @@
 | cs | 84 / 16 | 20 / 6 | 4/150, 0 | 0/150, 0 |
 | fi | 115 / 19 | 7 / 3 | 3/150, 0 | 1/150, 0 |
 | hu | 191 / 11 (92 English source labels) | 55 / 6 | 1/150, 0 | 2/150, 0 |
-| ro | 126 / 24 | 3 / 1 | 3/150, 0 | 202: 3/150 (10 counting the bare "medina" case slips, fixed in 62 strings); 303: 9/150, 0 bc, FAIL (grammar) -> second full review (3 fresh workers); 404: pending |
+| ro | 126 / 24 | 3 / 1 | 3/150, 0 | 202: 3/150 (10 counting the bare "medina" case slips, fixed in 62 strings); 303: 9/150, 0 bc, FAIL (grammar) -> second full review (3 fresh workers); 404: 5/150, 0 bc, PASS (at the limit; 3 borderline rows fixed but not counted). Second full review: 76 fixes (0 bc) |
 
 - Patterns found in many languages (check these first in review): "leave" = leave Morocco (passport validity,
   MAD 100,000 declaration, VAT refund); UK Western Sahara advice "and south and east of it" = the whole territory;
@@ -139,3 +139,12 @@
   copies" (the source may say three); solo-female-travel-morocco sections[0].p0 "interested and insistent" reads as
   "curious" in English (meant: self-interested, from the French "intéressée"); all translations use the
   self-interested sense.
+
+### After the precheck (Claude, 2026-11-28)
+- English fix b2a2cc3 (verification thread) cherry-picked: money-morocco sections[7].p0 ("original slip and two copies
+  of it") and solo-female-travel-morocco sections[0].p0 ("insistent, sometimes with an eye on your money") updated in
+  all 14 overlays. The France Diplomatie source summary already meant the same in every language and was left.
+- Cross-language check of patterns from the Romanian second review: "most of the day is spent driving" on a day trip
+  (ouarzazate answer, faqs[0].a) said the reader drives in es sv nl da no fi pt hu; 14 strings fixed. "Driving
+  yourself", "self-driver" and the hammam participles were correct in every language.
+- Final: translation_check 0 errors in all 14 languages; edition_lint 0/0/0; build and validate pass (0 indexable).
