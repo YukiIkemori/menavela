@@ -1,10 +1,8 @@
 # Middle East edition log (region-wide month guides)
 
-- Stage: translated and checked (2026-11-28), not published. 14 languages (12 guides + hub `country.json`).
-  Statuses: `reviewed` in de fr it es sv nl da no pt cs (10); `translated` in fi pl hu ro (4), whose checks and
-  harmonisation are complete but the `--mark reviewed` command was refused to the harmonising agents by the
-  permission classifier, so the mark waits for Yuki's go-ahead. Next: menavela-publish only when all six
-  countries are public.
+- Stage: translation-reviewed (2026-11-28), not published. 14 languages (12 guides + hub `country.json`), all `reviewed`.
+  fi pl hu ro were marked `reviewed` by Yuki's decision (2026-11-28) after the harmonising agents' mark was
+  blocked by the permission classifier. Next: menavela-publish only when all six countries are public.
 - Branch: `claude/project-thread-x7nfjn`. The six countries stay `hidden`; site noindex.
 - Articles: 12 of 12 written and reviewed. Slugs `where-to-go-in-the-middle-east-<month>` (january to december),
   `kind` planning, `region` "". Each guide: `review.status: "reviewed"`, `factCheckedOn` and `photosApprovedOn`
