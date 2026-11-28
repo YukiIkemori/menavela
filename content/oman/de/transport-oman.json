@@ -3,9 +3,9 @@
  "source": "transport-oman",
  "sourceModifiedAt": "2026-11-28",
  "name": "Unterwegs in Oman",
- "province": "Muscat, Ad Dakhiliyah, Nord-Ash-Sharqiyah und Süd-Ash-Sharqiyah",
+ "province": "Muscat, Ad Dakhiliyah, Nord-Sharqiyah und Süd-Sharqiyah",
  "title": "Unterwegs in Oman: Mietwagen, Kontrollpunkt Jebel Akhdar, Busse und Flüge",
- "description": "Unterwegs in Oman: Mietwagen ab Flughafen Muscat, wann Sie 4x4 brauchen, die Runde Nizwa–Wahiba–Sur, Mwasalat-Busse, Taxis und Flüge nach Salalah und Khasab.",
+ "description": "Unterwegs in Oman: Mietwagen ab Flughafen Muscat, wann Sie einen 4x4 brauchen, die Runde Nizwa–Wahiba–Sur, Mwasalat-Busse, Taxis und Flüge nach Salalah und Khasab.",
  "searchIntent": "wie man in Oman herumkommt: Mietwagen ab Flughafen Muscat, 4x4 für den Kontrollpunkt am Jebel Akhdar, Fahrzeiten Muscat Nizwa Wahiba Sur, Mwasalat-Busse, Taxi-Apps, Flüge nach Salalah und Khasab, Fähre nach Musandam",
  "intro": "Nordoman ist eine Reise mit dem Auto. Muscat, Nizwa, die Wahiba Sands und Sur liegen an einer Runde aus schnellen, gut ausgebauten Schnellstraßen, aber die Wüstencamps, die Bergplateaus und die Wadis liegen abseits der Buslinien, daher beginnt fast jeder erste Besuch an einem Mietwagenschalter in der Ankunftshalle von Muscat. Die Fragen sind, welches Auto Sie buchen, ob die Route auf den Jebel Akhdar hinaufführt, wo der Kontrollpunkt nur Allrad- und Elektroautos durchlässt, und wie Sie jeden Fahrtag einteilen.",
  "answer": "Mieten Sie am Muscat International Airport ein Auto für die ganze Reise: Die Sieben-Tage-Runde führt über Nizwa, die Wahiba Sands und Sur und auf der Küstenstraße zurück nach Muscat. Buchen Sie ein Allrad- oder Elektroauto, wenn Sie auf den Jebel Akhdar hinauffahren wollen, denn der Kontrollpunkt Birkat Al Mouz schickt andere Autos zurück. Ein normales Auto schafft den Rest der Runde, den Jebel Shams eingeschlossen. Discover Cars führt SUVs der Mittelklasse am Flughafen Muscat für etwa USD 42 pro Tag, und Benzin M91 kostet OMR 0,229 pro Liter. Mwasalat-Busse verbinden Muscat mit Nizwa und anderen Städten, erreichen aber weder die Wüste noch die Plateaus oder die Wadis.",
@@ -77,7 +77,7 @@
    "title": "Flüge und Fähren nach Salalah und Musandam",
    "paragraphs": [
     "Frankreich rät von Reisen in die Region Salalah und nach Musandam ab, sofern kein zwingender Grund vorliegt, und Deutschland rät von Reisen nach Musandam ab. Lesen Sie [Gesundheit und Sicherheit](oman/health-and-safety-oman) und die Hinweise Ihrer eigenen Regierung, bevor Sie einen Flug dorthin buchen.",
-    "Der Winterflugplan 2026/27 von Oman Air ab dem 25. Oktober 2026 sieht bis zu fünf Flüge am Tag zwischen Muscat und Salalah vor. Er sieht außerdem bis zu vier Flüge pro Woche zwischen Muscat und Khasab vor, dem Flughafen der Halbinsel Musandam. Auch SalamAir fliegt Muscat–Salalah, und KAYAK zeigte Hin- und Rückflüge ab etwa USD 111 bei SalamAir und USD 179 bei Oman Air. Die Zivilluftfahrtbehörde datiert die Khareef-Saison 2026 vom 21. Juni bis 20. September; zu ihrem Höhepunkt plante SalamAir bis zu 10 Flüge am Tag und Oman Air bis zu 13. Oman Air hat seine Flüge nach Khasab am 18. April 2026 nach einer Unterbrechung wieder aufgenommen; buchen Sie also einen Tarif, den Sie umbuchen können. Die Guides zu [Salalah](oman/salalah) und [Musandam](oman/musandam) behandeln die Organisation vor Ort.",
+    "Der Winterflugplan 2026/27 von Oman Air ab dem 25. Oktober 2026 sieht bis zu fünf Flüge am Tag zwischen Muscat und Salalah vor. Er sieht außerdem bis zu vier Flüge pro Woche zwischen Muscat und Khasab vor, dem Flughafen der Halbinsel Musandam. Auch SalamAir fliegt Muscat–Salalah, und KAYAK zeigte Hin- und Rückflüge ab etwa USD 111 bei SalamAir und USD 179 bei Oman Air. Laut der Zivilluftfahrtbehörde dauert die Khareef-Saison 2026 vom 21. Juni bis zum 20. September; zu ihrem Höhepunkt plante SalamAir bis zu 10 Flüge am Tag und Oman Air bis zu 13. Oman Air hat seine Flüge nach Khasab am 18. April 2026 nach einer Unterbrechung wieder aufgenommen; buchen Sie also einen Tarif, den Sie umbuchen können. Die Guides zu [Salalah](oman/salalah) und [Musandam](oman/musandam) behandeln die Organisation vor Ort.",
     "Auf dem Seeweg betreibt die National Ferries Company Schnellkatamarane zwischen Shinas und Musandam, und ihre stärkste Saison in Musandam ist November bis Februar. Prüfen Sie die Fahrtage, Abfahrtszeiten und den Fahrpreis bei der National Ferries Company (nfc.om) und buchen Sie dort, bevor Sie nach Shinas fahren."
    ]
   },
@@ -126,79 +126,79 @@
  "offers": [],
  "sources": [
   {
-   "label": "Muscat International Airport: To and from the airport",
+   "label": "Muscat International Airport: Anreise zum und Abreise vom Flughafen",
    "supports": "Autovermieter in der öffentlichen Ankunftshalle 24 Stunden geöffnet; Mietwagenrückgabe in P2 Ebene 0; Taxibüro des Flughafens in der Ankunftshalle, Taxis vom Bereich vor dem Terminal nach Muscat und in andere Städte, Taxifahrer müssen das Taxameter benutzen; Mwasalat-Busse vom Busbahnhof im Erdgeschoss vor dem Terminal, Fahrpläne auf der Website von Mwasalat."
   },
   {
-   "label": "Oman Observer: Foreign visitors can drive in Oman: ROP (29 November 2024)",
+   "label": "Oman Observer: Ausländische Besucher dürfen in Oman Auto fahren: ROP (29. November 2024)",
    "supports": "Royal Oman Police: Besucher mit Führerschein ihres Heimatlandes dürfen für Tourismus oder Transit fahren; Gültigkeit nicht über drei Monate ab der Einreise hinaus."
   },
   {
-   "label": "UK FCDO: Oman travel advice, safety and security",
+   "label": "Britisches Außenministerium (FCDO): Oman, Reisehinweise, Sicherheit",
    "supports": "Britischer Kartenführerschein für einen Mietwagen in den ersten 6 Wochen; strengere Anforderungen der Vermieter (Fahrpraxis, Alter, Internationaler Führerschein); jeder Alkohol am Steuer ist eine Straftat; Handyverbot; Geldstrafen bis zu OMR 3.000 oder 3 Jahre Haft; Strafen vor der Ausreise zu bezahlen, ROP-App; Vorgehen bei Unfällen und 9999; Kamele und Ziegen; Straßenzustand und Unfallrate; 4x4 für Wüsten- und Bergfahrten; Sturzfluten in Wadis von Oktober bis März, nach starkem Regen mindestens einen Tag meiden."
   },
   {
-   "label": "UK FCDO: Oman travel advice (latest update on regional tensions)",
+   "label": "Britisches Außenministerium (FCDO): Oman, Reisehinweise (neueste Aktualisierung zu regionalen Spannungen)",
    "supports": "Neueste Aktualisierung zu regionalen Spannungen; Flughäfen und Luftraum könnten kurzfristig geschlossen werden."
   },
   {
-   "label": "Oman Observer: Can you drive an EV up Jabal Akhdhar, without a 4WD? (13 October 2026)",
+   "label": "Oman Observer: Kann man ohne 4WD mit einem E-Auto auf den Jabal Akhdhar fahren? (13. Oktober 2026)",
    "supports": "Die Zufahrt durch den Kontrollpunkt Birkat al Mouz war auf Allradfahrzeuge (4WD) beschränkt; laut dem Geschäftsführer von Visit Oman sind Elektrofahrzeuge jetzt rechtlich zugelassen und können für die Fahrt gemietet werden."
   },
   {
-   "label": "Experience Oman (Ministry of Heritage and Tourism): Weather",
+   "label": "Experience Oman (Ministerium für Kulturerbe und Tourismus): Wetter",
    "supports": "Jabal Akhdar und Jabal Shams etwa zwei Autostunden von Muscat; Wintersaison von November bis Anfang März."
   },
   {
-   "label": "Experience Oman (Ministry of Heritage and Tourism): Overnight trip to Nizwa",
+   "label": "Experience Oman (Ministerium für Kulturerbe und Tourismus): Reise nach Nizwa mit Übernachtung",
    "supports": "Nizwa etwa 1,5 Autostunden von Muscat."
   },
   {
-   "label": "Experience Oman (Ministry of Heritage and Tourism): Wadi Shab",
+   "label": "Experience Oman (Ministerium für Kulturerbe und Tourismus): Wadi Shab",
    "supports": "Das Wadi Shab liegt rund 170 km vom Muscat International Airport entfernt."
   },
   {
-   "label": "Experience Oman (Ministry of Heritage and Tourism): Ways to reach",
+   "label": "Experience Oman (Ministerium für Kulturerbe und Tourismus): Anreise",
    "supports": "Örtliche Verkehrsmittel wie Oman Taxi, Otaxi und Mwasalat; Oman Air und SalamAir; Schnellkatamarane zwischen Shinas und Musandam."
   },
   {
-   "label": "Oman Observer: Fuel prices in Oman set to continue at October 2021 rates (1 January 2024)",
+   "label": "Oman Observer: Benzinpreise in Oman bleiben auf dem Stand von Oktober 2021 (1. Januar 2024)",
    "supports": "Das Finanzministerium deckelt die Treibstoffpreise auf dem Stand von Oktober 2021: M91 229 Baisa, M95 239 Baisa, Diesel 258 Baisa pro Liter."
   },
   {
-   "label": "Khaleej Times: Oman temporarily caps fuel top-up near border crossings to 30 litres (29 October 2026)",
+   "label": "Khaleej Times: Oman begrenzt Tankfüllungen nahe Grenzübergängen vorübergehend auf 30 Liter (29. Oktober 2026)",
    "supports": "Begrenzung auf 30 Liter an Tankstellen im Umkreis von 50 km von Grenzübergängen (Ministerium für Handel, Industrie und Investitionsförderung); aktuelle Preise M91 OMR 0,229, M95 0,239, Diesel 0,258."
   },
   {
-   "label": "DiscoverCars: Car rental at Muscat Airport",
+   "label": "DiscoverCars: Mietwagen am Flughafen Muscat",
    "supports": "Am 28. November 2026 aufgeführte Tagespreise für den Flughafen Muscat (wie im Oman-Reisekosten-Guide): SUVs ab $37 pro Tag; MG ZS (Standard-SUV) USD 38,59, Peugeot 3008 (SUV der Mittelklasse) USD 41,65, Nissan X-Trail (Standard-SUV) USD 42,50; durchschnittlicher Tagespreis für alle Autos USD 42 im Januar, USD 50 im Dezember, USD 37 im Jahresdurchschnitt; Dezember ist der teuerste Monat."
   },
   {
-   "label": "Oman Observer: Over 5 million passengers use Mwasalat buses (17 January 2026)",
+   "label": "Oman Observer: Über 5 Millionen Fahrgäste nutzen die Busse von Mwasalat (17. Januar 2026)",
    "supports": "Mwasalat betreibt 12 Buslinien in Muscat und zwei in Salalah; Stadt-, Überland- und Fährverbindungen."
   },
   {
-   "label": "Oman Observer: Mwasalat suspends bus routes due to weather conditions (25 March 2026)",
+   "label": "Oman Observer: Mwasalat stellt Buslinien wegen der Wetterlage ein (25. März 2026)",
    "supports": "Stadt- und Überlandlinien bei Wetterwarnungen eingestellt, darunter die Linie 53 Muscat–Ibri–Buraimi."
   },
   {
-   "label": "Oman Observer: Mwasalat unveils plans for fleet modernisation 2026-28 (27 April 2026)",
+   "label": "Oman Observer: Mwasalat stellt Pläne zur Modernisierung der Flotte 2026–28 vor (27. April 2026)",
    "supports": "Jahresbericht Vision 2040: eine Buslinie Muscat–Nizwa mit etwa vier Fahrten am Tag in jede Richtung."
   },
   {
-   "label": "Oman Air: Oman Air resumes regional flights, expands frequencies to Salalah (18 April 2026)",
+   "label": "Oman Air: Oman Air nimmt regionale Flüge wieder auf und fliegt häufiger nach Salalah (18. April 2026)",
    "supports": "Flüge nach Khasab am 18. April 2026 mit vier Flügen pro Woche wieder aufgenommen; Salalah bis zu fünf Flüge am Tag von Sonntag bis Donnerstag und sieben freitags und samstags."
   },
   {
-   "label": "Oman Observer: Oman Air launches winter schedule (14 October 2026)",
+   "label": "Oman Observer: Oman Air startet den Winterflugplan (14. Oktober 2026)",
    "supports": "Winterflugplan 2026/27 ab dem 25. Oktober 2026: bis zu vier Flüge pro Woche Muscat–Khasab und bis zu fünf tägliche Flüge Muscat–Salalah."
   },
   {
-   "label": "Oman Observer: Oman Air, SalamAir add flights, seats for Khareef Dhofar 2026 (15 June 2026)",
+   "label": "Oman Observer: Oman Air und SalamAir bieten mehr Flüge und Sitze für den Khareef in Dhofar 2026 (15. Juni 2026)",
    "supports": "Zivilluftfahrtbehörde: Khareef-Saison vom 21. Juni bis 20. September 2026; Oman Air bis zu 13 und SalamAir bis zu 10 tägliche Flüge Muscat–Salalah zur Spitzenzeit."
   },
   {
-   "label": "Oman Observer: Oman ferries carry over 250,000 passengers in 2025 (10 June 2026)",
+   "label": "Oman Observer: Omans Fähren befördern 2025 über 250.000 Passagiere (10. Juni 2026)",
    "supports": "Flotte der National Ferries Company und planmäßige Schnellfahrten; höchste Nachfrage in Musandam von November bis Februar."
   },
   {
@@ -206,11 +206,11 @@
    "supports": "Von Reisen in die Region Salalah, nach Duqm, nach Musandam und an die Grenze zum Jemen wird abgeraten, sofern kein zwingender Grund vorliegt (Aktualisierung vom 29. Oktober 2026)."
   },
   {
-   "label": "Government of Canada: Travel advice for Oman",
+   "label": "Regierung von Kanada: Reisehinweise für Oman",
    "supports": "Nicht notwendige Reisen nach Oman wegen der regionalen Sicherheitslage vermeiden (6. August 2026)."
   },
   {
-   "label": "Ras Al Jinz Turtle Reserve: Turtle viewing",
+   "label": "Ras Al Jinz Turtle Reserve: Schildkrötenbeobachtung",
    "supports": "Nächtliche Schildkrötenbeobachtung ab 21:00; Besucher, die nicht im Reservat übernachten, müssen spätestens um 20:30 eintreffen."
   },
   {
@@ -218,7 +218,7 @@
    "supports": "Von Reisen in die Exklave Musandam und in die unmittelbare Grenzregion zum Jemen wird abgeraten (Stand 28.11.2026)."
   },
   {
-   "label": "Oman Observer: Jabal Shams, Oman’s overlooked gem (6 August 2025)",
+   "label": "Oman Observer: Jabal Shams, das übersehene Juwel Omans (6. August 2025)",
    "supports": "Der Balcony Walk entlang der Canyonkante; das Panorama Guest House am Beginn des Pfades, mit einem normalen Fahrzeug mit Zweiradantrieb (2WD) leicht zu erreichen"
   },
   {
@@ -226,35 +226,35 @@
    "supports": "Etwa 24 km vom Zentrum von Nizwa, westlich von Birkat Al Mouz"
   },
   {
-   "label": "Experience Oman: Ras Al Hadd Castle",
+   "label": "Experience Oman: Burg Ras Al Hadd",
    "supports": "Ras al Hadd etwa 35 km vom Zentrum von Sur"
   },
   {
-   "label": "Oman Observer: Hawiyat Najm (2 December 2024)",
+   "label": "Oman Observer: Hawiyat Najm (2. Dezember 2024)",
    "supports": "Der Park am Sinkhole etwa 120 km vom Muscat International Airport"
   },
   {
-   "label": "Oman Observer: ROP warns against slow driving on highways (20 August 2025)",
+   "label": "Oman Observer: ROP warnt vor zu langsamem Fahren auf Schnellstraßen (20. August 2025)",
    "supports": "Royal Oman Police: Fahrspuren mit einer Höchstgeschwindigkeit von 120 km/h; Radargeräte erfassen Fahrzeuge unterhalb der Mindestgeschwindigkeit; langsamere Fahrer sollen die ausgewiesenen langsamen Spuren benutzen"
   },
   {
-   "label": "National Museum of Oman: FAQ",
+   "label": "Nationalmuseum von Oman: häufige Fragen",
    "supports": "Vom Flughafen mit dem Mwasalat-Bus 1B und dann dem Bus 4 zum Museum in Alt-Muscat"
   },
   {
-   "label": "Oman Observer: Taxi fares from Muscat Airport slashed (4 October 2023)",
+   "label": "Oman Observer: Taxipreise ab dem Flughafen Muscat deutlich gesenkt (4. Oktober 2023)",
    "supports": "Verkehrsministerium: Flughafentaxis über die lizenzierten Apps OTaxi und Oman Taxi zu vor der Fahrt festgelegten Festpreisen, ab RO 1,5 plus 250 Baisa pro Kilometer; Flughafen bis Ruwi etwa RO 9,2 bis 9,5"
   },
   {
-   "label": "Experience Oman (Ministry of Heritage and Tourism): Wonders of cities, beaches, deserts and mountains (self-drive plan)",
+   "label": "Experience Oman (Ministerium für Kulturerbe und Tourismus): Wunder der Städte, Strände, Wüsten und Berge (Selbstfahrer-Plan)",
    "supports": "Autofahrten: Muscat bis Ras Al-Jinz 248 km, 3 Std. 11 Min.; Ras Al-Jinz bis Wahiba Sands 194 km, 4 Std. 41 Min.; Wahiba Sands bis Nizwa 231 km, 4 Std. 44 Min.; Nizwa bis Jabal Shams 85 km, 1 Std. 54 Min."
   },
   {
-   "label": "Experience Oman (Ministry of Heritage and Tourism): Al Hajar route adventure trail (self-drive plan)",
+   "label": "Experience Oman (Ministerium für Kulturerbe und Tourismus): Abenteuerroute Al Hajar (Selbstfahrer-Plan)",
    "supports": "Autofahrten: Al Hamra bis Jabal Shams 40 km; Jabal Shams bis Al Hamra 40 km, 1 Std. 13 Min.; Al Hamra bis Bahla 22 km, 27 Min.; Bahla bis Nizwa 49 km, 40 Min.; Nizwa bis Muscat 160 km, 1 Std. 39 Min.; der Jebel Shams liegt etwa 240 km von Muscat entfernt."
   },
   {
-   "label": "KAYAK: flights from Muscat to Salalah",
+   "label": "KAYAK: Flüge von Muscat nach Salalah",
    "supports": "Salam Air und Oman Air fliegen nonstop; aktuelle Angebote für Hin- und Rückflug ab USD 111 (Salam Air) und USD 179 (Oman Air)."
   }
  ],

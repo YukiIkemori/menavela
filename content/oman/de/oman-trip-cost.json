@@ -5,7 +5,7 @@
  "name": "Reisekosten im Oman",
  "province": "Oman",
  "title": "Was kosten 7 Tage im Oman? Drei Budgets für zwei Personen",
- "description": "Eine Woche Rundreise im Oman mit Mietwagen: zu zweit etwa OMR 215 pro Person im Budget, OMR 275 mittlere Klasse, OMR 480 Komfort, plus etwa OMR 12 pro Person für Benzin.",
+ "description": "Eine Woche Rundreise im Oman mit Mietwagen: zu zweit etwa OMR 215 pro Person günstig, OMR 275 mittel oder OMR 480 mit Komfort, plus etwa OMR 12 pro Person für Benzin.",
  "searchIntent": "Was eine 7-tägige Reise in den Oman kostet: ein Budget mit allen Kosten für Muscat, Nizwa, die Wahiba Sands und Sur in der Budget-, der mittleren und der Komfortklasse, mit Zimmern, Essen, Mietwagen, Benzin, Eintritten und dem Flug ab London.",
  "intro": "Die meisten ersten Reisen in den Oman sind eine einwöchige Rundreise mit dem Mietwagen ab Muscat: zwei Nächte in der Hauptstadt, zwei in Nizwa unterhalb der Berge, eine Nacht in einem Wüstencamp in den Wahiba Sands und eine Nacht in Sur für die Schildkröten in Ras al Jinz. Zimmer und Auto sind die großen Posten, und das Wüstencamp ist in jeder Preisklasse die teuerste einzelne Nacht. Dieser Ratgeber berechnet diese Rundreise in drei Preisklassen, mit allen Zimmern, Mahlzeiten, dem Auto und den Eintritten, und rechnet dann den Flug ab London hinzu.",
  "answer": "Sieben Tage und sechs Nächte im Oman kosten für zwei Personen im geteilten Zimmer etwa **OMR 215 pro Person im Budget**, **OMR 275 in der mittleren Preisklasse** oder **OMR 480 im Komfort**. Das deckt alle Zimmer, drei Mahlzeiten am Tag, einen Miet-SUV ab dem Flughafen Muscat, die Sehenswürdigkeiten und einen Puffer von 10 %; Benzin für die Rundreise kostet zusätzlich etwa OMR 12 pro Person, bei OMR 0,229 pro Liter Benzin M91. Die Große Sultan-Qaboos-Moschee verlangt einen Eintritt von OMR 8, und die Schildkrötenbeobachtung in Ras al Jinz kostet OMR 12 pro erwachsenem Touristen (ab 12 Jahren). Ein Hin- und Rückflug ab London für etwa GBP 550 kommt mit etwa OMR 280 pro Person hinzu, die Woche in der mittleren Preisklasse kostet mit Benzin und Flug also etwa OMR 567 pro Person. Buchen Sie zuerst das Wüstencamp mit seinem Transfer ab der Schnellstraße, die Schildkrötenbeobachtung in Ras al Jinz (beim Reservierungsbüro des Reservats, telefonisch oder per E-Mail) und das Auto.",
@@ -193,7 +193,7 @@
   },
   {
    "label": "KAYAK: Sand Delight Camp",
-   "supports": "Ab 106 US-Dollar pro Nacht. Angebote ab 106 US-Dollar pro Nacht, Übernachtungspreis mit Gebühren, 2 Gäste, 1 Zimmer; Beduinenzelte; traditionelle Beduinenküche; kostenloser Tee und Kaffee; jeden Tag Frühstücks- und Abendbuffet; Kamelreiten und Wüstensafaris gegen Aufpreis; kostenlose Parkplätze; 10 Autominuten von Al Wasil und 180 km vom Internationalen Flughafen Muscat entfernt."
+   "supports": "Ab 106 US-Dollar pro Nacht. Angebote ab 106 US-Dollar pro Nacht, Übernachtungspreis mit Gebühren, 2 Gäste, 1 Zimmer; Beduinenzelte; traditionelle Beduinenküche; kostenloser Tee und Kaffee; jeden Tag Frühstücks- und Abendbuffet; Kamelreiten und Wüstensafaris gegen Aufpreis; kostenlose Parkplätze; 10 Autominuten von Al Wasil und 180 km vom Muscat International Airport entfernt."
   },
   {
    "label": "KAYAK: Arabian Oryx Camp",
@@ -212,7 +212,7 @@
    "supports": "Angebote ab 61 US-Dollar pro Nacht (als Best Western Sur geführt), Übernachtungspreis mit Gebühren."
   },
   {
-   "label": "GOV.UK (FCDO): Oman, Reisehinweise, Sicherheit",
+   "label": "Britisches Außenministerium (FCDO): Reisehinweise für Oman, Sicherheit",
    "supports": "Regionale Spannungen; Flughäfen und Luftraum könnten kurzfristig geschlossen werden; Fahrten in die Wüste und die Berge können ohne ein gut ausgerüstetes Allradfahrzeug (4x4) gefährlich sein."
   },
   {
@@ -277,11 +277,11 @@
   },
   {
    "label": "Oman Observer: Touristengebiet Wadi Shab, was Besucher jetzt erwartet (25. Oktober 2023)",
-   "supports": "Je nach Wasserstand fahren Besucher für einen symbolischen Fahrpreis, der die Rückfahrt einschließt, mit dem Boot auf die andere Seite des Parkplatzes."
+   "supports": "Je nach Wasserstand fahren Besucher für einen symbolischen Fahrpreis, der die Rückfahrt einschließt, vom Parkplatz mit dem Boot auf die andere Seite des Wassers."
   }
  ],
  "airport": {
-  "name": "Internationaler Flughafen Muscat",
+  "name": "Muscat International Airport",
   "onward": "Die berechnete Reise beginnt und endet am MCT, wo der Mietwagen abgeholt und zurückgegeben wird. Der [Ratgeber zum Verkehr](oman/transport-oman) behandelt Mietwagen und Fahrzeiten."
  },
  "photos": {
@@ -294,8 +294,8 @@
    "caption": "Die Wahiba Sands, wo die berechnete Route ihre Nacht im Wüstencamp verbringt"
   },
   "oman-trip-cost-3": {
-   "alt": "Bemalte Tonvasen zum Verkauf im Souk von Nizwa",
-   "caption": "Töpferwaren im Souk von Nizwa, am 3. Tag der berechneten Route"
+   "alt": "Bemalte Tonvasen zum Verkauf im Souq von Nizwa",
+   "caption": "Töpferwaren im Souq von Nizwa, am 3. Tag der berechneten Route"
   },
   "oman-trip-cost-4": {
    "alt": "Die sandfarbenen Mauern und der Turm der Festung von Ras al Hadd",
