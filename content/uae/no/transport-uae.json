@@ -6,7 +6,7 @@
  "province": "Dubai, Abu Dhabi, Sharjah og Ras Al Khaimah",
  "title": "Transport i Emiratene: Dubai Metro, Etihad Rail, buss, drosje og leiebil",
  "description": "Dubai Metro og nol-kortene, de nye Etihad Rail-togene, bussene til AED 25 mellom Dubai og Abu Dhabi, flyplassdrosjer og hva du bør vite før du leier bil i Emiratene.",
- "searchIntent": "hvordan komme seg rundt i Emiratene: priser på Dubai Metro med nol-kort, buss fra Dubai til Abu Dhabi E101 E100, billetter til Etihad Rails passasjertog Dubai Abu Dhabi Fujairah, buss fra Dubai til Sharjah, buss fra Dubai til Ras Al Khaimah, buss fra Abu Dhabi til Al Ain, Hatta-buss H02, metro og taxi fra flyplassen i Dubai, taxi fra flyplassen i Abu Dhabi, leie bil i Emiratene, bompenger Salik og Darb",
+ "searchIntent": "hvordan komme seg rundt i Emiratene: priser på Dubai Metro med nol-kort, buss fra Dubai til Abu Dhabi E101 E100, billetter til Etihad Rails passasjertog Dubai Abu Dhabi Fujairah, buss fra Dubai til Sharjah, buss fra Dubai til Ras Al Khaimah, buss fra Abu Dhabi til Al Ain, Hatta-buss H02, metro og drosje fra flyplassen i Dubai, drosje fra flyplassen i Abu Dhabi, leie bil i Emiratene, bompenger Salik og Darb",
  "intro": "Emiratene er så små at alle de klassiske reisene får plass langs én vei: Dubai og Sharjah side om side ved Persiabukta, Abu Dhabi lenger ned langs kysten, Al Ain og Hatta inne i landet, og Ras Al Khaimah og Fujairah i nord og øst. Inne i Dubai gjør metroen det meste av jobben, og mellom emiratene velger du mellom offentlige busser som koster fra AED 12 til AED 50, Etihad Rails passasjertog, som begynte å gå i 2026, drosje og leiebil. Denne guiden går gjennom dem én etter én og avslutter med en bestillingsrekkefølge for rutene på sju og ti dager.",
  "answer": "Inne i Dubai kjøper du et Silver nol-kort og tar metroen. Kortet koster AED 25 med AED 19 i saldo, og en tur koster AED 3, AED 5 eller AED 7,50 etter avstand. Mellom Dubai og Abu Dhabi tar du langdistansebussen E101 fra Ibn Battuta til Abu Dhabi Main Bus Station, AED 25 per vei på omtrent 1 time og 45 minutter, eller Etihad Rails tog, som bruker 57 minutter, med priser fra AED 39 i Comfort Class. Sharjah er en busstur til AED 12 fra Dubais busstasjon Stadium. Til Ras Al Khaimah går en RAKTA-buss til AED 30 fra Dubais Union Bus Station (AED 27 tilbake til Dubai), og til Al Ain går det en buss hver time fra Abu Dhabi til AED 30. Lei bil bare til fjellene, østkysten eller Liwa-ørkenen. Bestill plasser på Etihad Rail først: appen og nettsiden selger billetter opptil fire uker i forveien.",
  "duration": "Metro, busser, tog og drosje på en rute på 7 til 10 dager Dubai–Sharjah–Abu Dhabi–Al Ain–Ras Al Khaimah",
@@ -68,7 +68,7 @@
   {
    "title": "Fra flyplassene inn til byen",
    "paragraphs": [
-    "På Dubai International (DXB) stopper den røde linjen ved terminal 1 og 3, og bussene går fra holdeplasser i ankomsthallene i terminal 1, 2 og 3. Hver terminal har en drosjeholdeplass for Dubai Taxi, åpen døgnet rundt. Flyplassdrosjene starter på AED 20 (AED 25 for en minibuss) pluss avstanden, og Uber, Careem og Bolt henter på skiltede steder. Dubai World Central (DWC), den andre flyplassen, når du med RTA-buss eller drosje fra metrostasjonene Ibn Battuta og Expo 2020.",
+    "På Dubai International (DXB) stopper den røde linjen ved terminal 1 og 3, og bussene går fra holdeplasser i ankomsthallene i terminal 1, 2 og 3. Hver terminal har en drosjeholdeplass for Dubai Taxi, åpen døgnet rundt. Flyplassdrosjene starter på AED 20 (AED 25 for en minibuss) pluss kilometerpris, og Uber, Careem og Bolt henter på skiltede steder. Dubai World Central (DWC), den andre flyplassen, når du med RTA-buss eller drosje fra metrostasjonene Ibn Battuta og Expo 2020.",
     "På Zayed International (AUH) i Abu Dhabi koster drosjen inn til byen omtrent AED 70–80 inkludert startavgiften, og luksusdrosjer venter ved terminalene dag og natt; kjøp et Hafilat-kort på flyplassens kundekontor hvis du skal bruke bybussene. Buss E102 forbinder flyplassen med Al Jafiliya i Dubai. Sharjah (SHJ), Ras Al Khaimah (RKT) og Fujairah (FJR) har egne flyplasser; guiden til den første reisen sammenligner dem."
    ]
   },
@@ -86,7 +86,7 @@
     "[Sjudagersruten](uae/uae-7-days) har fire netter i Dubai med en dag i Sharjah, og to netter i Abu Dhabi; [tidagersruten](uae/uae-10-days) legger til Ras Al Khaimah og Al Ain. Bestill toget først hvis du skal ta det, deretter rommene, og kjøp alt annet på reisedagen."
    ],
    "bullets": [
-    "**Ankomst til DXB:** kjøp et Silver nol-kort på metrostasjonen og ta den røde linjen, eller ta en drosje fra AED 20 pluss avstanden.",
+    "**Ankomst til DXB:** kjøp et Silver nol-kort på metrostasjonen og ta den røde linjen, eller ta en drosje fra AED 20 pluss kilometerpris.",
     "**Dubai til Sharjah og tilbake (dagstur):** en buss fra Stadium (E308, AED 12) eller Union (E303) til Al Jubail, eller en drosje med Sharjah-tillegget på AED 20.",
     "**Dubai til Ras Al Khaimah (tidagersruten):** RAKTA-bussen fra Union Bus Station, AED 30, bestilt i appen Sayr.",
     "**Ras Al Khaimah til Abu Dhabi (tidagersruten):** RAKTA-bussen kl. 09:00, 13:00 eller 17:00, AED 50.",
@@ -285,7 +285,7 @@
  ],
  "airport": {
   "name": "Dubai International Airport",
-  "onward": "Den røde linjen på metroen stopper ved terminal 1 og 3; flyplassdrosjene starter på AED 20 (AED 25 for en minibuss) pluss avstanden."
+  "onward": "Den røde linjen på metroen stopper ved terminal 1 og 3; flyplassdrosjene starter på AED 20 (AED 25 for en minibuss) pluss kilometerpris."
  },
  "photos": {
   "transport-uae-1": {
