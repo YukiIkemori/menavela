@@ -1,7 +1,7 @@
 {
  "lang": "pl",
  "source": "entry-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Wjazd do Egiptu",
  "province": "Kair",
  "title": "Wjazd do Egiptu: e-wiza, wiza po przylocie i pieczątka na Synaj",
@@ -63,7 +63,7 @@
    "title": "Drogą lądową lub morską: Izrael, Jordania, Sudan i Libia",
    "paragraphs": [
     "**Z Izraela przez Tabę.** Opłata graniczna na przejściu z Ejlatu zależy od tego, jak daleko jedziesz. Pobyt w samej Tabie kosztuje USD 20 opłaty granicznej za pieczątkę ważną do 15 dni. Wyjazd dalej na Synaj, także do Szarm el-Szejk, kosztuje USD 120 opłaty granicznej za tę samą 15-dniową pieczątkę. Podróż poza Synaj, w tym dalszy lot z Kairu lub Hurghady, wymaga opłaty USD 120, wizy za USD 30 i listu gwarancyjnego od biura podróży za około USD 20 do 25; wszystkie trzy są sprzedawane na przejściu. Samochód to dodatkowo około USD 100 plus parking. Opłaty w Tabie od marca 2026 roku rosły z krótkim wyprzedzeniem, dlatego Wielka Brytania sugeruje mieć przy sobie co najmniej USD 170 w gotówce na osobę oraz zapas na inne koszty. Wszystkie płatności są gotówkowe, a bankomaty na przejściu są zawodne i wypłacają tylko funty egipskie. Przejście może zostać zamknięte z krótkim wyprzedzeniem z powodu konfliktu w Izraelu i Palestynie.",
-    "**Z Jordanii promem.** Arab Bridge Maritime pływa między terminalem pasażerskim w Akabie a portem w Nuweibie według stałego rozkładu tygodniowego; przeprawa trwa od 2,5 do 3,5 godziny w zależności od stanu morza, a armator prosi pasażerów, by byli w porcie trzy godziny przed odpłynięciem. Ceny zależą od kategorii pasażera i rodzaju biletu: sprawdź je i rejs na stronie armatora 24 godziny przed podróżą i uwzględnij jordańską opłatę wyjazdową JOD 10 w Akabie. Promy łączą też Akabę z Taba Heights, na osobnym bilecie. Po przypłynięciu dostajesz albo bezpłatną 15-dniową pieczątkę na Synaj Południowy, albo pełną wizę na resztę Egiptu, sprzedawaną w terminalu portowym: USD 30 w Nuweibie i USD 35 w Taba Heights, często płatne wyłącznie gotówką.",
+    "**Z Jordanii promem.** Arab Bridge Maritime pływa codziennie między terminalem pasażerskim w Akabie a portem w Nuweibie; przeprawa trwa od 2,5 do 3,5 godziny w zależności od stanu morza, a armator prosi pasażerów, by byli w porcie trzy godziny przed odpłynięciem. Ceny zależą od kategorii pasażera i rodzaju biletu: sprawdź je i rejs na stronie armatora 24 godziny przed podróżą i uwzględnij jordańską opłatę wyjazdową JOD 10 w Akabie. Promy łączą też Akabę z Taba Heights, na osobnym bilecie. Po przypłynięciu dostajesz albo bezpłatną 15-dniową pieczątkę na Synaj Południowy, albo pełną wizę na resztę Egiptu, sprzedawaną w terminalu portowym: USD 30 w Nuweibie i USD 35 w Taba Heights, często płatne wyłącznie gotówką.",
     "**Z Sudanu.** Na dwóch przejściach lądowych, Qustul i Argeen, nie ma prawie żadnej infrastruktury i nie sprzedaje się już wiz po przylocie. Wizy wydaje konsulat Egiptu w Wadi Halfa, a na zgodę można czekać sześć miesięcy lub dłużej.",
     "**Z Libii i Strefy Gazy.** Wielka Brytania odradza wszelkie podróże w promieniu 20 km od granicy z Libią, z wyjątkiem miasta El Salloum, do którego odradza wszelkie podróże poza niezbędnymi. Przejście w Rafah ze Strefy Gazy jest zamknięte.",
     "Pieczątka z Taby, Nuweiby lub innego przejścia graniczącego z Izraelem może świadczyć o tym, że przyjechałeś z Izraela. Niektóre kraje arabskie odmawiały wjazdu podróżnym z takimi pieczątkami. Jeśli twoja podróż prowadzi dalej do innych krajów regionu, zaplanuj z tego powodu kolejność przekraczania granic."
@@ -172,6 +172,10 @@
   {
    "label": "Experience Egypt (Egipski Urząd Turystyki): przydatne informacje",
    "supports": "Aplikacje przewozowe powszechnie używane w Wielkim Kairze i Aleksandrii; taksówki z mocy prawa muszą mieć działający taksometr; lista międzynarodowych lotnisk (Kair, Sphinx, Hurghada, Marsa Alam, Szarm el-Szejk, Taba, Luksor, Asuan, Borg al-Arab i inne); infolinia autobusu Cairo Airport Shuttle Bus 19970."
+  },
+  {
+   "label": "AB Maritime (Arab Bridge Maritime): strona główna (po arabsku)",
+   "supports": "Regularne codzienne rejsy pasażerskie między portem w Akabie a portem Nuweiba w Egipcie; pasażerowie w porcie trzy godziny przed odpłynięciem; dodatkowe opłaty za rezerwacje w dniu rejsu; jordańska opłata wyjazdowa nie jest wliczona w bilet; Akaba–Nuweiba odpływa o 23:30, przypływa o 02:30, codziennie; USD 85 w jedną stronę i USD 150 w obie strony powyżej drugiego roku życia."
   }
  ],
  "airport": {

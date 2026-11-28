@@ -8021,15 +8021,15 @@
    "note": ""
   },
   {
-   "id": "best-time-uae:c325b0bb8b40",
+   "id": "best-time-uae:4184c58988e7",
    "slug": "best-time-uae",
    "path": "answer",
-   "sentence": "Ramadan 2027 is expected to begin on or around 7 February.",
+   "sentence": "Ramadan 2027 is expected to begin on or around 8 February.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/united-arab-emirates",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
-   "note": "Edition decision: Ramadan 2027 per Canada; same as first-trip-uae."
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI",
+   "note": "Edition decision: Ramadan 2027 per Canada; same as first-trip-uae. 2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
   },
   {
    "id": "best-time-uae:84e8671933f7",
@@ -8175,10 +8175,10 @@
    "note": ""
   },
   {
-   "id": "best-time-uae:f19b0fe0c215",
+   "id": "best-time-uae:24f4d5cba61e",
    "slug": "best-time-uae",
    "path": "sections[0].paragraphs[2]",
-   "sentence": "Book early for the event weeks, when rooms go first: the Abu Dhabi Grand Prix weekend on Yas Island in early December, National Day, Christmas to New Year and the Eid holidays.",
+   "sentence": "Book early for the event weeks, when rooms go first: the Abu Dhabi Grand Prix weekend on Yas Island in December, National Day, Christmas to New Year and the Eid holidays.",
    "kind": "date",
    "verdict": "general",
    "source": "",
@@ -8340,15 +8340,15 @@
    "note": ""
   },
   {
-   "id": "best-time-uae:c72558929fed",
+   "id": "best-time-uae:a2caa65f2324",
    "slug": "best-time-uae",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "In 2027 it is expected to begin on or around 7 February, with Eid al-Fitr on about 9 March and Eid al-Adha on about 16 May.",
+   "sentence": "In 2027 it is expected to begin on or around 8 February, with Eid al-Fitr on about 9 March and Eid al-Adha on about 16 May.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/united-arab-emirates",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. | Diyanet 2027: 01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI ... 10 ZİLHİCCE 1448 16 MAYIS -2027 PAZAR KURBAN BAYRAMI",
-   "note": ""
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI | Diyanet 2027: 01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI ... 10 ZİLHİCCE 1448 16 MAYIS -2027 PAZAR KURBAN BAYRAMI",
+   "note": "2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
   },
   {
    "id": "best-time-uae:a289cf5030dd",
@@ -8461,15 +8461,15 @@
    "note": ""
   },
   {
-   "id": "best-time-uae:e871dab0d0ae",
+   "id": "best-time-uae:c205b570ce49",
    "slug": "best-time-uae",
    "path": "sections[4].paragraphs[1]",
-   "sentence": "**February (good):** Dubai highs of 24.6°C and the wettest month in Dubai, with Ramadan expected to begin on or around 7 February 2027.",
+   "sentence": "**February (good):** Dubai highs of 24.6°C and the wettest month in Dubai, with Ramadan expected to begin on or around 8 February 2027.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://worldweather.wmo.int/en/json/1190_en.json",
-   "evidence": "\"month\":2,\"maxTemp\":\"24.6\" | (Dubai Media Office) February 31 mm | (travel.gc.ca) Ramadan is expected to begin on or around February 7",
-   "note": ""
+   "evidence": "\"month\":2,\"maxTemp\":\"24.6\" | (Dubai Media Office) February 31 mm | | Diyanet: 01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI",
+   "note": "2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
   },
   {
    "id": "best-time-uae:01aa3a20d708",
@@ -8571,14 +8571,14 @@
    "note": ""
   },
   {
-   "id": "best-time-uae:1e715a42e6a1",
+   "id": "best-time-uae:a988185dfbcb",
    "slug": "best-time-uae",
    "path": "sections[4].paragraphs[11]",
-   "sentence": "**December (best):** highs of 26.2°C and the month Abu Dhabi's tourism department rates best, with National Day on 2 December, the Abu Dhabi Grand Prix in early December and the school winter break from 14 December.",
+   "sentence": "**December (best):** highs of 26.2°C and the month Abu Dhabi's tourism department rates best, with National Day on 2 December, the Abu Dhabi Grand Prix in December and the school winter break from 14 December.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://worldweather.wmo.int/en/json/1190_en.json",
-   "evidence": "\"month\":12,\"maxTemp\":\"26.2\" | DCT: December is the best month to visit | F1 2026: Abu Dhabi 04 - 06 DEC | MOE 14 December - 01 January 2027 Students Winter Break",
+   "evidence": "\"month\":12,\"maxTemp\":\"26.2\" | DCT: December is the best month to visit | F1 2026: Abu Dhabi 04 - 06 DEC | MOE 14 December - 01 January 2027 Students Winter Break | (F1 2027) 10 - 12 Dec",
    "note": ""
   },
   {
@@ -8670,15 +8670,15 @@
    "note": ""
   },
   {
-   "id": "best-time-uae:505f15c5a5c2",
+   "id": "best-time-uae:efb640b6f0b2",
    "slug": "best-time-uae",
    "path": "faqs[0].a",
-   "sentence": "In 2027, Ramadan is expected to begin on or around 7 February, and Eid al-Fitr on about 9 March.",
+   "sentence": "In 2027, Ramadan is expected to begin on or around 8 February, and Eid al-Fitr on about 9 March.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/united-arab-emirates",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. | Diyanet 09 MART-2027 RAMAZAN BAYRAMI",
-   "note": ""
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI | Diyanet 09 MART-2027 RAMAZAN BAYRAMI",
+   "note": "2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
   },
   {
    "id": "best-time-uae:852ed4420978",
@@ -8703,15 +8703,15 @@
    "note": "FAQ question."
   },
   {
-   "id": "best-time-uae:c8d63bd8b0f2",
+   "id": "best-time-uae:f861aea26d3e",
    "slug": "best-time-uae",
    "path": "faqs[2].a",
-   "sentence": "Ramadan is expected to begin on or around 7 February 2027, and Eid al-Fitr on about 9 March.",
+   "sentence": "Ramadan is expected to begin on or around 8 February 2027, and Eid al-Fitr on about 9 March.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/united-arab-emirates",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. | Diyanet 09 MART-2027 RAMAZAN BAYRAMI",
-   "note": ""
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI | Diyanet 09 MART-2027 RAMAZAN BAYRAMI",
+   "note": "2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
   },
   {
    "id": "best-time-uae:f3184f027a60",
@@ -10584,15 +10584,26 @@
    "note": "advice"
   },
   {
-   "id": "festivals-and-events-uae:1c34f9f2f611",
+   "id": "festivals-and-events-uae:0bb3e34b7b53",
    "slug": "festivals-and-events-uae",
    "path": "answer",
-   "sentence": "This winter, the **Abu Dhabi Grand Prix runs on 4–6 December 2026** at Yas Marina, Eid Al Etihad is a public holiday on 2 and 3 December, and the **Dubai Shopping Festival** runs over New Year, from 4 December 2026 to 17 January 2027.",
+   "sentence": "The **Abu Dhabi Grand Prix runs on 4–6 December 2026** at Yas Marina, Eid Al Etihad is a public holiday on 2 and 3 December, and the **Dubai Shopping Festival** runs over New Year, from 4 December 2026 to 17 January 2027.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.formula1.com/en/racing/2026",
    "evidence": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 04 - 06 Dec | MoHRE: 2 and 3 December 2026 official paid holiday | DSF 32nd edition from 4 December 2026 to 17 January 2027",
    "note": ""
+  },
+  {
+   "id": "festivals-and-events-uae:7bdbd0e40822",
+   "slug": "festivals-and-events-uae",
+   "path": "answer",
+   "sentence": "In 2027, Ramadan is expected to begin on or around **8 February 2027**, with Eid al-Fitr on about 9 March and Eid al-Adha on about 16 May, and the Grand Prix returns on 10–12 December 2027.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI | Diyanet 09 MART / 16 MAYIS 2027 | F1 2027 ROUND 24 ABU DHABI GRAND PRIX 2027 10 - 12 Dec",
+   "note": "2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
   },
   {
    "id": "festivals-and-events-uae:7128d79660ce",
@@ -10603,17 +10614,6 @@
    "verdict": "ok",
    "source": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-liwa-international-festival-2027-liwa-2027-to-take-place-in-al-dhafra-region/",
    "evidence": "Liwa International Festival 2027 (Liwa 2027) will take place from 11 December 2026 to 2 January 2027 at Liwa desert in Al Dhafra Region",
-   "note": ""
-  },
-  {
-   "id": "festivals-and-events-uae:227a1dbb95b0",
-   "slug": "festivals-and-events-uae",
-   "path": "answer",
-   "sentence": "In 2027, Ramadan is expected to begin on or around **7 February 2027**, with Eid al-Fitr on about 9 March and Eid al-Adha on about 16 May, and the Grand Prix returns on 10–12 December 2027.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/united-arab-emirates",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. | Diyanet 09 MART / 16 MAYIS 2027 | F1 2027 ROUND 24 ABU DHABI GRAND PRIX 2027 10 - 12 Dec",
    "note": ""
   },
   {
@@ -10760,10 +10760,10 @@
    "note": ""
   },
   {
-   "id": "festivals-and-events-uae:2fee78f85b0a",
+   "id": "festivals-and-events-uae:27ff6b5c9f67",
    "slug": "festivals-and-events-uae",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "The season moves across the emirate: Sweihan in late October 2026, Razeen in November, then Madinat Zayed in the Al Dhafra Region for the December stage and the finale.",
+   "sentence": "The season moves across the emirate: Sweihan in late October 2026, Razeen in November, then Madinat Zayed in the Al Dhafra Region from 3 to 10 December, before the finale's rounds.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.mediaoffice.abudhabi/en/arts-culture/under-patronage-of-uae-president-20th-al-dhafra-festival-to-begin-october-27/",
@@ -10793,26 +10793,26 @@
    "note": "Two weeks and 13 locations: sharjah24.ae/en/Articles/2026/02/03/a7 \"will run for two weeks and will cover 13 locations across the Emirate's various regions and cities\"."
   },
   {
-   "id": "festivals-and-events-uae:8444a089fa94",
+   "id": "festivals-and-events-uae:2b9eb4cad8c2",
    "slug": "festivals-and-events-uae",
    "path": "sections[1].paragraphs[3]",
-   "sentence": "**Ramadan** is expected to begin on or around 7 February 2027, and **Eid al-Fitr** to fall on about Tuesday 9 March.",
+   "sentence": "**Ramadan** is expected to begin on or around 8 February 2027, and **Eid al-Fitr** to fall on about Tuesday 9 March.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/united-arab-emirates",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. | Diyanet 01 ŞEVVAL 1448 09 MART-2027 SALI",
-   "note": ""
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI | Diyanet 01 ŞEVVAL 1448 09 MART-2027 SALI",
+   "note": "2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
   },
   {
-   "id": "festivals-and-events-uae:514a2817aab5",
+   "id": "festivals-and-events-uae:abd797da0d7b",
    "slug": "festivals-and-events-uae",
    "path": "sections[1].paragraphs[3]",
-   "sentence": "The public holiday covers the first three days of Shawwal, plus 30 Ramadan if the month runs to 30 days, so with Eid on about 9 March after a 30-day Ramadan, expect four days off, from about 8 to 11 March.",
+   "sentence": "The public holiday covers the first three days of Shawwal, plus 30 Ramadan if the month runs to 30 days: with Eid on about 9 March after a 29-day Ramadan, expect three days off, from about 9 to 11 March, and if Ramadan runs to 30 days, four days off, from 9 to 12 March.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/public-holidays",
    "evidence": "If the month of Ramadan lasts 30 days, day 30 shall be deemed as an official holiday for Eid Al Fitr.",
-   "note": "Read through WebFetch only (curl TLS/proxy failure). Expected Eid date unchanged; the government has not announced 2027 days; span derived from the rule: Ramadan from about 7 Feb, day 30 = 8 March."
+   "note": "Read through WebFetch only (curl TLS/proxy failure). The government has not announced 2027 days; span derived from the rule: Ramadan from about 8 February (Diyanet) with Eid on 9 March is a 29-day month, so 1-3 Shawwal = 9-11 March; a 30-day month gives 9-12 March (Khaleej Times, 11 August 2026, sources[2], not re-opened on 2026-11-29)."
   },
   {
    "id": "festivals-and-events-uae:b08ce0c1a0d3",
@@ -11112,10 +11112,10 @@
    "note": ""
   },
   {
-   "id": "festivals-and-events-uae:b23b40e5e663",
+   "id": "festivals-and-events-uae:415af831a0fd",
    "slug": "festivals-and-events-uae",
    "path": "sections[5].paragraphs[1]",
-   "sentence": "The **Formula 1 Abu Dhabi Grand Prix** closes the season at Yas Marina Circuit: this winter on 4–6 December 2026, and in 2027 on 10–12 December, when it includes a Sprint race for the first time.",
+   "sentence": "The **Formula 1 Abu Dhabi Grand Prix** closes the season at Yas Marina Circuit: in 2026 on 4–6 December, and in 2027 on 10–12 December, when it includes a Sprint race for the first time.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.formula1.com/en/racing/2026",
@@ -11266,15 +11266,15 @@
    "note": "Question; answered in faqs[0].a."
   },
   {
-   "id": "festivals-and-events-uae:18e753b865f5",
+   "id": "festivals-and-events-uae:90928f20b270",
    "slug": "festivals-and-events-uae",
    "path": "faqs[0].a",
-   "sentence": "It is expected to begin on or around 7 February 2027 and end around 8 March, with Eid al-Fitr on about 9 March.",
+   "sentence": "It is expected to begin on or around 8 February 2027 and end around 8 March, with Eid al-Fitr on about 9 March.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/united-arab-emirates",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. | Diyanet 29 RAMAZAN 1448 08 MART-2027 ... 01 ŞEVVAL 1448 09 MART-2027",
-   "note": ""
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI | Diyanet 29 RAMAZAN 1448 08 MART-2027 ... 01 ŞEVVAL 1448 09 MART-2027",
+   "note": "2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
   },
   {
    "id": "festivals-and-events-uae:40df076ceeee",
@@ -11288,21 +11288,21 @@
    "note": "Question; answered in faqs[1].a."
   },
   {
-   "id": "festivals-and-events-uae:99bacedf5369",
+   "id": "festivals-and-events-uae:395205f0dbde",
    "slug": "festivals-and-events-uae",
    "path": "faqs[1].a",
-   "sentence": "New Year's Day on 1 January; Eid al-Fitr, expected on about 9 March, with the holiday likely from 8 to 11 March; Arafat Day and Eid al-Adha, likely 15 to 18 May; Hijri New Year on about 6 June; the Prophet's Birthday on about 14 August; and Eid Al Etihad, usually on 2 and 3 December.",
+   "sentence": "New Year's Day on 1 January; Eid al-Fitr, expected on about 9 March, with the holiday likely from 9 to 11 March; Arafat Day and Eid al-Adha, likely 15 to 18 May; Hijri New Year on about 6 June; the Prophet's Birthday on about 14 August; and Eid Al Etihad, usually on 2 and 3 December.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/public-holidays",
    "evidence": "If the month of Ramadan lasts 30 days, day 30 shall be deemed as an official holiday for Eid Al Fitr.",
-   "note": "Other dates unchanged from earlier verdicts (Diyanet calculation, MOHRE rules)."
+   "note": "Other dates unchanged from earlier verdicts (Diyanet calculation, MOHRE rules). Holiday span 9-11 March derived as in sections[1].paragraphs[3]."
   },
   {
-   "id": "festivals-and-events-uae:8da0bfc7fb84",
+   "id": "festivals-and-events-uae:c1f8a66a92d9",
    "slug": "festivals-and-events-uae",
    "path": "faqs[2].a",
-   "sentence": "This winter's race is on 4–6 December 2026 at Yas Marina Circuit.",
+   "sentence": "The 2026 race is on 4–6 December at Yas Marina Circuit.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.formula1.com/en/racing/2026",
@@ -14104,15 +14104,15 @@
    "note": "\"Which shows how hard the middle of the day is\" is the guide's comment."
   },
   {
-   "id": "first-trip-uae:d8c30f53d972",
+   "id": "first-trip-uae:573c51385967",
    "slug": "first-trip-uae",
    "path": "sections[4].paragraphs[1]",
-   "sentence": "In 2027 it is expected to begin on or around 7 February, and Eid al-Fitr is expected around 9 March.",
+   "sentence": "In 2027 it is expected to begin on or around 8 February, and Eid al-Fitr is expected around 9 March.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/united-arab-emirates",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. | Diyanet 2027: 01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün)",
-   "note": "Eid date from Diyanet's calculated calendar (vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154); the UAE announces its own dates."
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI | Diyanet 2027: 01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün)",
+   "note": "Eid date from Diyanet's calculated calendar (vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154); the UAE announces its own dates. 2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
   },
   {
    "id": "first-trip-uae:fba186e1315a",
@@ -22112,6 +22112,193 @@
    "source": "",
    "evidence": "",
    "note": "Sweep: 'water taxi and ferries' -> 'RTA's water buses' (RTA Nol-Fares names the water bus only; edition decision). (Old ok verdict not kept by extract; reconstructed.)"
+  },
+  {
+   "id": "best-time-uae:c325b0bb8b40",
+   "slug": "best-time-uae",
+   "path": "answer",
+   "sentence": "Ramadan 2027 is expected to begin on or around 7 February.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/united-arab-emirates",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
+   "note": "Edition decision: Ramadan 2027 per Canada; same as first-trip-uae."
+  },
+  {
+   "id": "best-time-uae:f19b0fe0c215",
+   "slug": "best-time-uae",
+   "path": "sections[0].paragraphs[2]",
+   "sentence": "Book early for the event weeks, when rooms go first: the Abu Dhabi Grand Prix weekend on Yas Island in early December, National Day, Christmas to New Year and the Eid holidays.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "booking advice; event dates in festivals guide"
+  },
+  {
+   "id": "best-time-uae:c72558929fed",
+   "slug": "best-time-uae",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "In 2027 it is expected to begin on or around 7 February, with Eid al-Fitr on about 9 March and Eid al-Adha on about 16 May.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/united-arab-emirates",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. | Diyanet 2027: 01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI ... 10 ZİLHİCCE 1448 16 MAYIS -2027 PAZAR KURBAN BAYRAMI",
+   "note": ""
+  },
+  {
+   "id": "best-time-uae:e871dab0d0ae",
+   "slug": "best-time-uae",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "**February (good):** Dubai highs of 24.6°C and the wettest month in Dubai, with Ramadan expected to begin on or around 7 February 2027.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://worldweather.wmo.int/en/json/1190_en.json",
+   "evidence": "\"month\":2,\"maxTemp\":\"24.6\" | (Dubai Media Office) February 31 mm | (travel.gc.ca) Ramadan is expected to begin on or around February 7",
+   "note": ""
+  },
+  {
+   "id": "best-time-uae:1e715a42e6a1",
+   "slug": "best-time-uae",
+   "path": "sections[4].paragraphs[11]",
+   "sentence": "**December (best):** highs of 26.2°C and the month Abu Dhabi's tourism department rates best, with National Day on 2 December, the Abu Dhabi Grand Prix in early December and the school winter break from 14 December.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://worldweather.wmo.int/en/json/1190_en.json",
+   "evidence": "\"month\":12,\"maxTemp\":\"26.2\" | DCT: December is the best month to visit | F1 2026: Abu Dhabi 04 - 06 DEC | MOE 14 December - 01 January 2027 Students Winter Break",
+   "note": ""
+  },
+  {
+   "id": "best-time-uae:505f15c5a5c2",
+   "slug": "best-time-uae",
+   "path": "faqs[0].a",
+   "sentence": "In 2027, Ramadan is expected to begin on or around 7 February, and Eid al-Fitr on about 9 March.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/united-arab-emirates",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. | Diyanet 09 MART-2027 RAMAZAN BAYRAMI",
+   "note": ""
+  },
+  {
+   "id": "best-time-uae:c8d63bd8b0f2",
+   "slug": "best-time-uae",
+   "path": "faqs[2].a",
+   "sentence": "Ramadan is expected to begin on or around 7 February 2027, and Eid al-Fitr on about 9 March.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/united-arab-emirates",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. | Diyanet 09 MART-2027 RAMAZAN BAYRAMI",
+   "note": ""
+  },
+  {
+   "id": "festivals-and-events-uae:1c34f9f2f611",
+   "slug": "festivals-and-events-uae",
+   "path": "answer",
+   "sentence": "This winter, the **Abu Dhabi Grand Prix runs on 4–6 December 2026** at Yas Marina, Eid Al Etihad is a public holiday on 2 and 3 December, and the **Dubai Shopping Festival** runs over New Year, from 4 December 2026 to 17 January 2027.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://www.formula1.com/en/racing/2026",
+   "evidence": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 04 - 06 Dec | MoHRE: 2 and 3 December 2026 official paid holiday | DSF 32nd edition from 4 December 2026 to 17 January 2027",
+   "note": ""
+  },
+  {
+   "id": "festivals-and-events-uae:227a1dbb95b0",
+   "slug": "festivals-and-events-uae",
+   "path": "answer",
+   "sentence": "In 2027, Ramadan is expected to begin on or around **7 February 2027**, with Eid al-Fitr on about 9 March and Eid al-Adha on about 16 May, and the Grand Prix returns on 10–12 December 2027.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/united-arab-emirates",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. | Diyanet 09 MART / 16 MAYIS 2027 | F1 2027 ROUND 24 ABU DHABI GRAND PRIX 2027 10 - 12 Dec",
+   "note": ""
+  },
+  {
+   "id": "festivals-and-events-uae:2fee78f85b0a",
+   "slug": "festivals-and-events-uae",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "The season moves across the emirate: Sweihan in late October 2026, Razeen in November, then Madinat Zayed in the Al Dhafra Region for the December stage and the finale.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://www.mediaoffice.abudhabi/en/arts-culture/under-patronage-of-uae-president-20th-al-dhafra-festival-to-begin-october-27/",
+   "evidence": "the season will open with the Sweihan Camel Mazayna, to be held from 27th October to 3rd November 2026 ... Razeen Camel Mazayna, the second stage, from 15th to 22nd November 2026 ... The third stage will take place in Madinat Zayed from 3rd to 10th December 2026",
+   "note": ""
+  },
+  {
+   "id": "festivals-and-events-uae:8444a089fa94",
+   "slug": "festivals-and-events-uae",
+   "path": "sections[1].paragraphs[3]",
+   "sentence": "**Ramadan** is expected to begin on or around 7 February 2027, and **Eid al-Fitr** to fall on about Tuesday 9 March.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/united-arab-emirates",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. | Diyanet 01 ŞEVVAL 1448 09 MART-2027 SALI",
+   "note": ""
+  },
+  {
+   "id": "festivals-and-events-uae:514a2817aab5",
+   "slug": "festivals-and-events-uae",
+   "path": "sections[1].paragraphs[3]",
+   "sentence": "The public holiday covers the first three days of Shawwal, plus 30 Ramadan if the month runs to 30 days, so with Eid on about 9 March after a 30-day Ramadan, expect four days off, from about 8 to 11 March.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/public-holidays",
+   "evidence": "If the month of Ramadan lasts 30 days, day 30 shall be deemed as an official holiday for Eid Al Fitr.",
+   "note": "Read through WebFetch only (curl TLS/proxy failure). Expected Eid date unchanged; the government has not announced 2027 days; span derived from the rule: Ramadan from about 7 Feb, day 30 = 8 March."
+  },
+  {
+   "id": "festivals-and-events-uae:b23b40e5e663",
+   "slug": "festivals-and-events-uae",
+   "path": "sections[5].paragraphs[1]",
+   "sentence": "The **Formula 1 Abu Dhabi Grand Prix** closes the season at Yas Marina Circuit: this winter on 4–6 December 2026, and in 2027 on 10–12 December, when it includes a Sprint race for the first time.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://www.formula1.com/en/racing/2026",
+   "evidence": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 04 - 06 Dec | (F1 2027) 10 - 12 Dec | (F1 2027 calendar article) Abu Dhabi will host Sprint events for the first time",
+   "note": ""
+  },
+  {
+   "id": "festivals-and-events-uae:18e753b865f5",
+   "slug": "festivals-and-events-uae",
+   "path": "faqs[0].a",
+   "sentence": "It is expected to begin on or around 7 February 2027 and end around 8 March, with Eid al-Fitr on about 9 March.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/united-arab-emirates",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. | Diyanet 29 RAMAZAN 1448 08 MART-2027 ... 01 ŞEVVAL 1448 09 MART-2027",
+   "note": ""
+  },
+  {
+   "id": "festivals-and-events-uae:99bacedf5369",
+   "slug": "festivals-and-events-uae",
+   "path": "faqs[1].a",
+   "sentence": "New Year's Day on 1 January; Eid al-Fitr, expected on about 9 March, with the holiday likely from 8 to 11 March; Arafat Day and Eid al-Adha, likely 15 to 18 May; Hijri New Year on about 6 June; the Prophet's Birthday on about 14 August; and Eid Al Etihad, usually on 2 and 3 December.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/public-holidays",
+   "evidence": "If the month of Ramadan lasts 30 days, day 30 shall be deemed as an official holiday for Eid Al Fitr.",
+   "note": "Other dates unchanged from earlier verdicts (Diyanet calculation, MOHRE rules)."
+  },
+  {
+   "id": "festivals-and-events-uae:8da0bfc7fb84",
+   "slug": "festivals-and-events-uae",
+   "path": "faqs[2].a",
+   "sentence": "This winter's race is on 4–6 December 2026 at Yas Marina Circuit.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://www.formula1.com/en/racing/2026",
+   "evidence": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 04 - 06 Dec",
+   "note": ""
+  },
+  {
+   "id": "first-trip-uae:d8c30f53d972",
+   "slug": "first-trip-uae",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "In 2027 it is expected to begin on or around 7 February, and Eid al-Fitr is expected around 9 March.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/united-arab-emirates",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. | Diyanet 2027: 01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün)",
+   "note": "Eid date from Diyanet's calculated calendar (vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154); the UAE announces its own dates."
   }
  ],
  "updated": "2026-11-28"

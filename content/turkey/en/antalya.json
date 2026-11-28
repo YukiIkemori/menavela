@@ -39,7 +39,7 @@
       "title": "Day two: Perge and Aspendos",
       "paragraphs": [
         "**Perge**, 17 km east of the city centre, is one of the most regular Roman cities to survive. You enter between two towers of the 3rd century BC, once the main gate, and follow a colonnaded street about 500 metres long, with a water channel down its middle that fed four monumental fountains and two baths, the largest in the region. The **stadium**, which held 12,000 people, is one of the best preserved of the ancient world. St Paul stopped in Perge on his travels, and the main street is the start of the St Paul's Way walking route.",
-        "**Aspendos**, further east, is famous for its **theatre**: built by the architect Zenon between AD 138 and 164, it seated 15,000 and survived in remarkably good condition because the Seljuks used it as a palace. Even a coin dropped on the ground can be heard from the top rows, and the theatre still hosts the Aspendos Opera and Ballet Festival every summer. On the hill above it the upper city has an agora, a 100-metre basilica and a monumental fountain, and a kilometre of aqueduct brought the city's water from the mountains to the north.",
+        "**Aspendos**, further east, is famous for its **theatre**: built by the architect Zenon between AD 138 and 164, it seated 15,000 and survived in remarkably good condition because the Seljuks used it as a palace. Even a coin dropped on the ground can be heard from the top rows, and the theatre still hosts the Aspendos Opera and Ballet Festival each September. On the hill above it the upper city has an agora, a 100-metre basilica and a monumental fountain, and a kilometre of aqueduct brought the city's water from the mountains to the north.",
         "Do both in one day: Perge first, when it opens at 08:00, then Aspendos before the heat of the afternoon. A guided day from Antalya, such as the one below, is the easiest way; where a tour leaves out the site tickets, add EUR 26 a person at the gates. Vigo Tours, licensed by the Ministry of Culture and Tourism (Group A, no. 4663), sells a 10-hour Perge, Aspendos and Side day for EUR 75 a person aged 7 and over and EUR 45 for children aged 4–6, through 2027, with hotel pickup, lunch, a waterfall stop and the Perge and Aspendos tickets, while the Side theatre and museum are extra. To go on your own, hire a car or take a taxi for the whole loop: Perge is 17 km east of the centre and Aspendos 48 km, so the round trip is about 100 km, about TRY 5,000 on the city's taxi meter before any waiting time, so agree a day price with the driver before you set off."
       ]
     },
@@ -190,7 +190,7 @@
   "stayProfile": "city",
   "stayText": "Compare stays in {places}. Keep one base for all three nights.",
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "review": {
     "status": "published",
     "notes": [
@@ -207,7 +207,8 @@
       "Gaps: Upper Düden entry fee amount (only a 2020 news figure found, not used); Düden bus numbers (only a 2020 list, not used); Kaleiçi Museum opening hours and fee (AKMED pages render no hours; a 'Dear Kaleiçi Museum Visitors' notice exists, unread); food places from Turkey Travel Planner (unofficial).",
       "Precheck (claims, 2026-11-28): named hotels and rates removed (destination guide, scope rule), hotelBases are now three areas; seasonal hours from turkishmuseums.com (winter 1 Nov-30 Apr 08:00-17:00, summer to 19:00; under-8s free); Viator USD 48 price replaced by Vigo Tours' published EUR 75 (viator.com blocked to scripts); OSRM road distances dropped except official ones (Perge 17 km, airport 20 min by car, bus terminal 4 km); the transit and taxi tariff still rest on Eleman.net (antalya.bel.tr tariff page is JS-only). The Viator offer says site fees are not included, the Vigo tour includes them.",
       "Prechecked by Claude (Opus) on 2026-11-28: 79 claims (ok 40, fixed 28, softened 2, removed 5, unverifiable 2, general 4); voice rewritten (8 strings: answer box, Kesik Minare, museum, day two, tickets, airport, advisory now the health-and-safety shared sentence, airport FAQ; tram fare cut from answer and FAQ, duplicate hours cut from day two; 'Museum Pass Türkiye' and the tram-stop-at-domestic-terminal detail dropped, no official page; transfer-company blog source removed; sources[6] reworded for the AntRay lint); open: taxi and transit fares (TRY 50/50, TRY 42/54) rest only on Eleman.net 31 Aug 2026, attributed in text, unverifiable (antalya.bel.tr JS-only; the article carries a stray AI-assistant sentence); turkishmuseums.com labels the summer 08:00-19:00 schedule '01 Ekim - 31 Ekim' (likely a slip; text says 'in summer'); Viator offer d586-9398P323 fit says site fees not included while the Vigo tour in the text includes them (offer not edited; reviewer to reconcile); no all-in budget by design (destination guide, scope rule); Antalya Museum status to recheck on muze.gov.tr ANT01 before review.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/turkey.md. Unreachable from here, never got around: tcdd.gov.tr / ebilet (script shell), sehirhatlari.istanbul (403), viator.com (403), HavaUlasim and Havas fare pages (connection reset / script)."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/turkey.md. Unreachable from here, never got around: tcdd.gov.tr / ebilet (script shell), sehirhatlari.istanbul (403), viator.com (403), HavaUlasim and Havas fare pages (connection reset / script).",
+      "2026-11-29 corrections: Aspendos festival 'every summer' changed to 'each September' (festivals-and-events-turkey; source copied from there)."
     ],
     "factCheckedOn": "2026-11-28",
     "photosApprovedOn": "2026-11-28",
@@ -358,6 +359,12 @@
       "label": "Central Bank of the Republic of Türkiye: indicative exchange rates of 27 November 2026",
       "url": "https://www.tcmb.gov.tr/kurlar/202611/27112026.xml",
       "supports": "EUR 1 = TRY 55.5058 forex buying.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Habertürk: Aspendos festival opens for the 33rd time, 18 August 2026 (Turkish)",
+      "url": "https://www.haberturk.com/aspendos-ta-festival-perdesi-33-kez-aciliyor-3906446",
+      "supports": "33rd International Aspendos Opera and Ballet Festival by the State Opera and Ballet General Directorate, 12–26 September 2026, at the Aspendos ancient theatre, all performances at 21:00.",
       "checkedOn": "2026-11-28"
     }
   ]

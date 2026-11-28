@@ -1,7 +1,7 @@
 {
  "lang": "pl",
  "source": "first-trip-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Pierwsza podróż do Jordanii",
  "province": "Amman",
  "title": "Pierwsza podróż do Jordanii: siedem dni czy dziesięć, Jordan Pass i trasa",
@@ -55,7 +55,7 @@
    "title": "Wybierz porę roku",
    "paragraphs": [
     "Najlepsze pory roku to wiosna i jesień: Urząd Specjalnej Strefy Ekonomicznej Akaby nazywa je idealnymi porami w Wadi Rum, z ciepłymi, słonecznymi dniami i dzikimi kwiatami. Latem temperatury w dzień w Wadi Rum dochodzą do około 34°C. Od listopada do marca pora deszczowa niesie ryzyko gwałtownych powodzi w wadi, a jordański rząd wydaje czasem ostrzeżenia powodziowe dla Doliny Jordanu. Obfite opady śniegu mogą uwięzić samochody i zablokować górskie drogi, także wokół Petry. W godzinach zimowych, do 1 marca 2027 roku, Petra jest otwarta od 06:30 do 17:00. Petra nie opublikowała jeszcze godzin otwarcia na lato 2027 roku; latem 2026 roku Petra była otwarta od 06:00 do 18:00, więc latem zaczynaj wcześnie.",
-    "W czasie ramadanu jedzenie, picie i palenie w miejscach publicznych za dnia są zakazane, a odwiedzających prosi się, by również się od nich powstrzymali. Alkohol jest wtedy sprzedawany tylko w większych hotelach. Kanada przewiduje, że ramadan w 2027 roku zacznie się 7 lutego lub w okolicach tej daty. [Przewodnik po najlepszej porze](jordan/best-time-jordan) omawia kolejne miesiące, a [przewodnik po świętach](jordan/festivals-and-events-jordan) wymienia dni świąteczne."
+    "W czasie ramadanu jedzenie, picie i palenie w miejscach publicznych za dnia są zakazane, a odwiedzających prosi się, by również się od nich powstrzymali. Alkohol jest wtedy sprzedawany tylko w większych hotelach. Ramadan w 2027 roku ma się zacząć 8 lutego lub w okolicach tej daty. [Przewodnik po najlepszej porze](jordan/best-time-jordan) omawia kolejne miesiące, a [przewodnik po świętach](jordan/festivals-and-events-jordan) wymienia dni świąteczne."
    ]
   },
   {
@@ -257,6 +257,10 @@
   {
    "label": "Jordańska Rada Turystyki: lotniska",
    "supports": "Międzynarodowy Port Lotniczy Queen Alia 35 km na południe od Ammanu; taksówka do centrum Ammanu od około 30 do 45 minut i około JOD 15; autobusy do dworca autobusowego w centrum miasta co pół godziny."
+  },
+  {
+   "label": "Turecki Diyanet: dni religijne 2027 (obliczone)",
+   "supports": "Obliczone daty: 1 ramadanu 8 lutego 2027, pierwszy dzień Id al-Fitr 9 marca, Dzień Arafat 15 maja i pierwszy dzień Id al-Adha 16 maja, 1 muharramu 1449 6 czerwca i 1 rabi al-awwal 3 sierpnia 2027; nie jest to ogłoszenie jordańskie."
   }
  ],
  "airport": {
@@ -288,7 +292,7 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
  }
 }

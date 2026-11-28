@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "first-trip-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "První cesta do Jordánska",
  "province": "Ammán",
  "title": "První cesta do Jordánska: sedm nebo deset dní, Jordan Pass a trasa",
@@ -55,7 +55,7 @@
    "title": "Zvolte roční období",
    "paragraphs": [
     "Nejlepší je jaro a podzim: Úřad zvláštní ekonomické zóny Akaba je označuje za ideální období pro Wadi Rum, s teplými slunečnými dny a divokými květinami. Letní maxima ve Wadi Rum dosahují kolem 34 °C. Od listopadu do března přináší období dešťů riziko bleskových povodní ve vádí a jordánská vláda občas vydává povodňová varování pro údolí Jordánu. Hustý sníh může uvěznit auta a zablokovat horské silnice, i kolem Petry. V zimní otevírací době, do 1. března 2027, Petra otevírá v 06:30 a zavírá v 17:00. Letní otevírací dobu na rok 2027 Petra zatím nezveřejnila; v létě 2026 otevírala v 06:00 a zavírala v 18:00, takže v létě začínejte brzy.",
-    "Během ramadánu je za denního světla zakázáno jíst, pít a kouřit na veřejnosti a návštěvníci jsou žádáni, aby se toho také zdrželi. Alkohol se pak prodává jen ve větších hotelech. Kanada očekává, že ramadán 2027 začne kolem 7. února. [Průvodce nejlepší dobou](jordan/best-time-jordan) postupuje měsíc po měsíci a [průvodce festivaly](jordan/festivals-and-events-jordan) uvádí svátky."
+    "Během ramadánu je za denního světla zakázáno jíst, pít a kouřit na veřejnosti a návštěvníci jsou žádáni, aby se toho také zdrželi. Alkohol se pak prodává jen ve větších hotelech. Ramadán 2027 by měl začít kolem 8. února. [Průvodce nejlepší dobou](jordan/best-time-jordan) postupuje měsíc po měsíci a [průvodce festivaly](jordan/festivals-and-events-jordan) uvádí svátky."
    ]
   },
   {
@@ -257,6 +257,10 @@
   {
    "label": "Jordan Tourism Board: letiště",
    "supports": "Mezinárodní letiště královny Alii 35 km jižně od Ammánu; taxi do centra Ammánu asi 30–45 minut a asi JOD 15; kyvadlové autobusy na autobusové nádraží v centru každou půlhodinu."
+  },
+  {
+   "label": "Turecký Diyanet: náboženské dny roku 2027 (vypočtené)",
+   "supports": "Vypočtená data: 1. ramadán 8. února 2027, první den svátku Íd al-Fitr 9. března, Den Arafátu 15. května a první den svátku Íd al-Adhá 16. května, 1. muharram 1449 dne 6. června a 1. rabí al-awwal 3. srpna 2027; nejde o jordánské oznámení."
   }
  ],
  "airport": {
@@ -288,7 +292,7 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
  }
 }

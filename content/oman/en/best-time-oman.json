@@ -65,7 +65,7 @@
     {
       "title": "Ramadan, Eid and the holidays",
       "paragraphs": [
-        "Ramadan follows the Islamic lunar calendar, so its dates move earlier each year. Canada's travel advice expects it to begin on or around 7 February in 2027, so a February trip falls in Ramadan, inside the best months for the loop. During the holy month, visitors should not eat, drink, smoke or chew gum in public in the daytime, including in a car. The UK advises checking the opening hours of shops and restaurants. Eid and Oman's National Day bring public holidays, and residents use long weekends such as National Day for camping and trekking, so book the desert camp and any plateau hotel early for those dates; the dates are in our [festivals and events guide](oman/festivals-and-events-oman).",
+        "Ramadan follows the Islamic lunar calendar, so its dates move earlier each year. It is expected to begin on or around 8 February in 2027, so a February trip falls in Ramadan, inside the best months for the loop. During the holy month, visitors should not eat, drink, smoke or chew gum in public in the daytime, including in a car. The UK advises checking the opening hours of shops and restaurants. Eid and Oman's National Day bring public holidays, and residents use long weekends such as National Day for camping and trekking, so book the desert camp and any plateau hotel early for those dates; the dates are in our [festivals and events guide](oman/festivals-and-events-oman).",
         "At the Sultan Qaboos Grand Mosque, the mosque's own site admits non-Muslim visitors every day except Friday, from 08:30 to 11:00. Admission is OMR 8."
       ],
       "asOf": "2026-11-28"
@@ -104,7 +104,7 @@
     },
     {
       "q": "When is rose season on Jebel Akhdar?",
-      "a": "From March to May, the rose-water distillation season, when you can walk through the rose fields and visit the old distilleries."
+      "a": "From March to May, the rose-water distillation season, when you can walk through the rose fields and visit the old distilleries; the [Jebel Akhdar guide](oman/jebel-akhdar) gives the weeks of the harvest itself."
     }
   ],
   "airport": {
@@ -126,7 +126,7 @@
     "oman-trip-cost"
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "sources": [
     {
       "label": "Experience Oman (Ministry of Heritage and Tourism): Weather",
@@ -253,6 +253,12 @@
       "url": "https://www.omanobserver.om/ampArticle/1141763",
       "supports": "The reserve's head of guiding: the nesting season is from June to October, and the number of turtles gradually decreases in the winter.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Turkish Diyanet: religious days of 2027 (calculated)",
+      "url": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+      "supports": "Calculated dates: 26 Rajab 1448 (eve of Mi'raj) on 4 January 2027, 1 Ramadan 1448 on 8 February 2027, 29 Ramadan 8 March, 1 Shawwal (Eid al-Fitr) 9 March, 10 Dhu al-Hijja (Eid al-Adha) 16 May, 1 Muharram 1449 (Hijri New Year) 6 June, 11 Rabi al-Awwal 13 August 2027; not an Omani announcement.",
+      "checkedOn": "2026-11-28"
     }
   ],
   "review": {
@@ -266,7 +272,9 @@
       "No region map (brief: skip areamaps). article_check: remaining errors are 'published without review.factCheckedOn' and links to guides other writers had not yet written.",
       "Prechecked by Claude (Opus) on 2026-11-28: 71 claims (ok 58, general 13; earlier sentences resolved: fixed 16, softened 2, removed 0, unverifiable 0); voice rewritten (16 strings split for translation; FAQ repeat of 'timings may change' cut; Mwasalat now attributed to the Oman Observer, 25 March 2026; Grand Mosque 08:00 per Experience Oman with the mosque site's 08:30 named); open: Grand Mosque start time 08:00 vs 08:30 for the reviewer, Mwasalat rests on a newspaper report only, France advisory reading (sources[13]) by the edition coordinator.",
       "Consistency sweep 2026-11-28 (Claude): Germany clause added to the shared advisory sentence (Auswärtiges Amt source added); Grand Mosque now the mosque’s own 08:30–11:00, every day except Friday (sultanqaboosgrandmosque.com, readable on 2026-11-28; edition figure everywhere), fee OMR 8 from Experience Oman; khareef mid-June to September credited to Experience Oman; Ras al Jinz walks worded as guided walks at times that may change with the season, fee dated to the reserve price list (January 2026).",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/oman.md. Unreachable from here, never got around: mwasalat.om (connection reset), nfc.om (proxy 502), rohmuscat.org.om (TLS), visitdubai/Cloudflare-walled pages."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/oman.md. Unreachable from here, never got around: mwasalat.om (connection reset), nfc.om (proxy 502), rohmuscat.org.om (TLS), visitdubai/Cloudflare-walled pages.",
+      "2026-11-29 corrections: Ramadan 2027 start aligned with the site calendar, 'on or around 8 February' (Diyanet calculation, 1 Ramadan 1448 = 8 February 2027); Canada's page says on or around 7 February. This replaces the edition decision of 2026-11-28 for 7 February.",
+      "2026-11-29 corrections: rose FAQ now links the Jebel Akhdar guide for the harvest weeks."
     ],
     "factCheckedOn": "2026-11-28",
     "photosApprovedOn": "2026-11-28",

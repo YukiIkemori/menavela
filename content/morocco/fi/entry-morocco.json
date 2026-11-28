@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "entry-morocco",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Maahantulo Marokkoon",
  "province": "Marokko",
  "title": "Marokon maahantulo: viisumivapaus, passisäännöt, käteisrajat ja tulli",
@@ -11,7 +11,7 @@
  "answer": "Ison-Britannian, Yhdysvaltojen, Kanadan, Australian ja EU-maiden passin haltijat voivat vierailla Marokossa turistina ilman viisumia enintään 90 päivää. Matkusta passilla, joka on voimassa vähintään kuusi kuukautta sen päivän jälkeen, jona lähdet Marokosta: se täyttää Ison-Britannian, Yhdysvaltojen, Saksan ja Kanadan säännöt. Saksan mukaan pelkällä henkilökortilla matkustavat käännytetään, joten matkusta passilla. Dirhamiseteleitä saa tuoda Marokkoon tai viedä sieltä enintään MAD 2 000. Ilmoita saapuessasi tullille ulkomainen valuutta, jonka arvo on MAD 100 000 tai enemmän, jos aiot viedä siitä osankin pois maasta, ja säilytä lomake lähtöäsi varten. Jätä drooni kotiin. Jos passisi ei ole Marokon viisumivapaiden luettelossa, tarkista sähköisen viisumin portaali ennen kuin varaat mitään muuta.",
  "duration": "Maahantulon suunnittelu ennen varaamista; valitse matkan pituus ensimmäisen matkan oppaan avulla",
  "base": "Saavu lentäen Marrakechiin, Casablancaan, Fèsiin tai Tangeriin, tai lautalla Espanjasta Tangeriin",
- "season": "Säännöt pätevät ympäri vuoden. Ramadanin odotetaan alkavan 7. helmikuuta 2027 tai sen tienoilla; matkailukeskusten ulkopuolella jotkin ravintolat ovat päivisin kiinni.",
+ "season": "Säännöt pätevät ympäri vuoden. Ramadanin odotetaan alkavan 8. helmikuuta 2027 tai sen tienoilla; matkailukeskusten ulkopuolella jotkin ravintolat ovat päivisin kiinni.",
  "cta": "Tarkista passisi viimeinen voimassaolopäivä kuuden kuukauden säännön mukaan, varaa ensimmäiset yöt kaupungista, johon lennät, ja suunnittele sitten reitti ensimmäisen matkan ja liikenteen oppaiden avulla.",
  "keywords": [
   "Marokko viisumi",
@@ -186,6 +186,10 @@
   {
    "label": "DFDS: lautta Tarifa–Tanger Ville",
    "supports": "DFDS ei enää liikennöi Tarifa–Tanger Ville -väliä; viimeinen lähtö oli sunnuntaina 4. toukokuuta 2025; Algeciras–Tanger Med ja Algeciras–Ceuta jatkuvat."
+  },
+  {
+   "label": "Diyanet (Turkki): vuoden 2027 uskonnolliset päivät",
+   "supports": "Lasketut päivät: 1. ramadan 1448 on 8. helmikuuta 2027, 29. ramadan 8. maaliskuuta 2027, eid al-fitr 9. maaliskuuta 2027, eid al-adha 16. toukokuuta 2027, hidžran uusivuosi 6. kesäkuuta 2027, 1. rabi al-awwal 1449 on 3. elokuuta 2027 ja 11. rabi al-awwal (Mevlid Kandili) 13. elokuuta 2027, joten 12. rabi al-awwal noin 14. elokuuta 2027; ei Marokon ilmoitus."
   }
  ],
  "airport": {

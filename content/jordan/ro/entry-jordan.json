@@ -1,7 +1,7 @@
 {
  "lang": "ro",
  "source": "entry-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Intrarea în Iordania",
  "province": "Amman",
  "title": "Intrarea în Iordania: viza la sosire, Jordan Pass și granițele terestre",
@@ -64,7 +64,7 @@
     "**Sheikh Hussein (granița de nord):** la aproximativ 90 km de Amman, deschis de duminică până joi 08:30–19:30 și vineri și sâmbătă 10:00–18:00; vizele se eliberează la sosire pentru naționalitățile nerestricționate.",
     "**Wadi Araba (Yitzhak Rabin), între Eilat și Aqaba:** deschis de duminică până joi 07:30–21:00 și vineri și sâmbătă 09:00–21:00, închis de Anul Nou islamic și de Yom Kippur. Pregătiți un Jordan Pass sau o viză înainte de a trece pe aici, pentru că sursele oficiale se contrazic în privința vizelor la această graniță. Site-ul Jordan Pass spune că deținătorii permisului din naționalitățile nerestricționate primesc aici viză la sosire. Mai spune că intrarea și ieșirea pe aici, cu un sejur de cel puțin două nopți, scutesc taxa de viză, cu sau fără permis, și că un deținător de permis care iese pe aici în mai puțin de două nopți plătește JOD 60. Jordan Tourism Board spune că aici nu s-au mai eliberat vize din 1 ianuarie 2016, cu excepția grupurilor de turiști israelieni și a călătorilor cu documente de intrare obținute din timp. Viza gratuită pentru zona Aqaba nu se aplică la acest punct de trecere.",
     "Toate cele trei puncte de trecere cu Israelul și Cisiordania își schimbă programul și se pot închide fără preaviz, inclusiv în weekend. Regatul Unit menționează atacuri la aceste puncte de trecere în 2024 și 2025. Fotografierea nu este permisă la punctele de trecere. Ofițerii iordanieni vă ștampilează pașaportul, cu excepția cazului în care le cereți să nu o facă înainte de a li-l înmâna. Canada notează că unele țări au refuzat intrarea călătorilor al căror pașaport avea o ștampilă iordaniană de la un punct de trecere cu Israelul.",
-    "**Arabia Saudită:** punctele de trecere Umari (155 km de Amman), Mudawara și Durra sunt deschise 24 de ore. **Egipt:** AB Maritime operează feriboturi din Aqaba Passenger Terminal Port până la Nuweiba, o traversare de două ore și jumătate până la trei ore și jumătate, și un feribot rapid de la Marina Tala Bay până la Taba Heights, care durează între 45 de minute și o oră. Ambele circulă după un orar săptămânal. Ajungeți cu trei ore înainte de o plecare spre Nuweiba și cu o oră înainte de o plecare spre Taba și plătiți în numerar taxa de ieșire de JOD 10. Tarifele depind de vârstă și de tipul biletului și sunt afișate pe site-ul de rezervări al AB Maritime. Păstrați ștampilele egiptene de intrare și de ieșire, pe care, potrivit Canadei, ofițerii iordanieni le verifică. **Siria și Irak:** Regatul Unit recomandă evitarea oricărei călătorii în Siria și Irak și pe o rază de 3 km de granița siriană, așa că acest ghid nu acoperă aceste puncte de trecere."
+    "**Arabia Saudită:** punctele de trecere Umari (155 km de Amman), Mudawara și Durra sunt deschise 24 de ore. **Egipt:** AB Maritime operează feriboturi din Aqaba Passenger Terminal Port până la Nuweiba, o traversare de două ore și jumătate până la trei ore și jumătate, și un feribot rapid de la Marina Tala Bay până la Taba Heights, care durează între 45 de minute și o oră. Feribotul spre Nuweiba circulă zilnic, iar cel spre Taba după un orar săptămânal; [ghidul nostru despre Aqaba](jordan/aqaba) are ora plecării și tarifele. Ajungeți cu trei ore înainte de o plecare spre Nuweiba și cu o oră înainte de o plecare spre Taba și plătiți în numerar taxa de ieșire de JOD 10. Tarifele depind de vârstă și de tipul biletului și sunt afișate pe site-ul de rezervări al AB Maritime. Păstrați ștampilele egiptene de intrare și de ieșire, pe care, potrivit Canadei, ofițerii iordanieni le verifică. **Siria și Irak:** Regatul Unit recomandă evitarea oricărei călătorii în Siria și Irak și pe o rază de 3 km de granița siriană, așa că acest ghid nu acoperă aceste puncte de trecere."
    ]
   },
   {
@@ -213,6 +213,10 @@
   {
    "label": "AB Maritime: feribotul rapid Aqaba–Taba",
    "supports": "Feribot rapid de la Marina Tala Bay, Aqaba, până la Taba Heights Marina, după un orar săptămânal regulat; între 45 de minute și 1 oră; prezentare cu cel puțin 1 oră înainte; taxă de ieșire de JOD 10 în numerar (doar JOD); tarife pe grupe de vârstă în lista oficială de tarife."
+  },
+  {
+   "label": "AB Maritime (Arab Bridge Maritime): pagina principală (în arabă)",
+   "supports": "Curse zilnice regulate de pasageri între portul Aqaba și portul Nuweiba din Egipt; pasagerii trebuie să fie în port cu trei ore înainte de plecare; taxe suplimentare pentru rezervările din ziua plecării; taxa iordaniană de ieșire nu este inclusă în bilet; Aqaba-Nuweiba pleacă la 23:30, sosește la 02:30, zilnic; USD 85 dus și USD 150 dus-întors pentru persoanele de peste doi ani."
   }
  ],
  "airport": {
@@ -244,7 +248,7 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
  }
 }

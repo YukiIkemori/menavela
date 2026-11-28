@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "entry-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Jordaniaan saapuminen",
  "province": "Amman",
  "title": "Jordaniaan saapuminen: viisumi rajalta, Jordan Pass ja maarajat",
@@ -64,7 +64,7 @@
     "**Sheikh Hussein (pohjoinen raja):** noin 90 km Ammanista, avoinna sunnuntaista torstaihin klo 08:30–19:30 sekä perjantaina ja lauantaina klo 10:00–18:00; viisumeita myönnetään rajalla muille kuin rajoitetuille kansalaisuuksille.",
     "**Wadi Araba (Jitzhak Rabin), Eilatin ja Akaban välillä:** avoinna sunnuntaista torstaihin klo 07:30–21:00 sekä perjantaina ja lauantaina klo 09:00–21:00, suljettu islamilaisena uutenavuotena ja jom kippurina. Hanki Jordan Pass tai viisumi ennen kuin ylität rajan täällä, koska viralliset lähteet ovat eri mieltä tämän rajan viisumeista. Jordan Passin sivuston mukaan muiden kuin rajoitettujen kansalaisuuksien Jordan Passin haltijat saavat täällä viisumin rajalta. Sivuston mukaan myös saapuminen ja lähteminen täältä vähintään kahden yön oleskelulla poistaa viisumimaksun Jordan Passin kanssa tai ilman, ja Jordan Passin haltija, joka lähtee täältä kahden yön kuluessa, maksaa JOD 60. Jordanian matkailuneuvoston mukaan täällä ei ole myönnetty viisumeita 1. tammikuuta 2016 jälkeen, paitsi israelilaisille matkaryhmille ja matkailijoille, joiden maahantuloasiakirjat on järjestetty etukäteen. Akaban erityisalueen ilmainen viisumi ei ole voimassa tällä rajanylityspaikalla.",
     "Kaikkien kolmen Israelin ja Länsirannan rajanylityspaikan aukioloajat muuttuvat, ja ne voivat sulkeutua varoittamatta, myös viikonloppuisin. Iso-Britannia mainitsee hyökkäykset näillä rajanylityspaikoilla vuosina 2024 ja 2025. Valokuvaaminen rajanylityspaikoilla on kielletty. Jordanian virkailijat leimaavat passisi, ellet pyydä heitä olemaan leimaamatta ennen kuin annat sen heille. Kanada huomauttaa, että jotkin maat ovat evänneet maahantulon matkailijoilta, joiden passissa on Jordanian leima Israelin vastaiselta rajanylityspaikalta.",
-    "**Saudi-Arabia:** Umarin (155 km Ammanista), Mudawaran ja Durran rajanylityspaikat ovat avoinna ympäri vuorokauden (24 tuntia). **Egypti:** AB Maritime liikennöi lauttoja Akaban matkustajaterminaalin satamasta Nuweibaan, ylitys kestää kahdesta ja puolesta kolmeen ja puoleen tuntiin, sekä pikalauttaa Marina Tala Baysta Taba Heightsiin, joka kestää 45 minuutista tuntiin. Molemmat liikennöivät viikoittaisen aikataulun mukaan. Saavu kolme tuntia ennen Nuweiban lähtöä ja tunti ennen Taban lähtöä, ja maksa JOD 10:n maastapoistumisvero käteisellä. Hinnat riippuvat iästä ja lipputyypistä, ja ne löytyvät AB Maritimen varaussivustolta. Säilytä Egyptin maahantulo- ja poistumisleimat, joita Kanadan mukaan Jordanian virkailijat tarkistavat. **Syyria ja Irak:** Iso-Britannia neuvoo välttämään kaikkea matkustamista Syyriaan ja Irakiin sekä 3 km:n säteelle Syyrian rajasta, joten tämä opas ei käsittele näitä rajanylityspaikkoja."
+    "**Saudi-Arabia:** Umarin (155 km Ammanista), Mudawaran ja Durran rajanylityspaikat ovat avoinna ympäri vuorokauden (24 tuntia). **Egypti:** AB Maritime liikennöi lauttoja Akaban matkustajaterminaalin satamasta Nuweibaan, ylitys kestää kahdesta ja puolesta kolmeen ja puoleen tuntiin, sekä pikalauttaa Marina Tala Baysta Taba Heightsiin, joka kestää 45 minuutista tuntiin. Nuweiban lautta kulkee joka päivä ja Taban lautta viikoittaisen aikataulun mukaan; lähtöaika ja hinnat ovat [Akaban oppaassamme](jordan/aqaba). Saavu kolme tuntia ennen Nuweiban lähtöä ja tunti ennen Taban lähtöä, ja maksa JOD 10:n maastapoistumisvero käteisellä. Hinnat riippuvat iästä ja lipputyypistä, ja ne löytyvät AB Maritimen varaussivustolta. Säilytä Egyptin maahantulo- ja poistumisleimat, joita Kanadan mukaan Jordanian virkailijat tarkistavat. **Syyria ja Irak:** Iso-Britannia neuvoo välttämään kaikkea matkustamista Syyriaan ja Irakiin sekä 3 km:n säteelle Syyrian rajasta, joten tämä opas ei käsittele näitä rajanylityspaikkoja."
    ]
   },
   {
@@ -213,6 +213,10 @@
   {
    "label": "AB Maritime: Akaba–Taba-pikalautta",
    "supports": "Pikalautta Marina Tala Baysta Akabasta Taba Heights Marinaan säännöllisen viikkoaikataulun mukaan; 45 minuutista 1 tuntiin; saavu vähintään 1 tunti etukäteen; JOD 10:n maastapoistumisvero käteisellä (vain JOD); hinnat ikäryhmittäin virallisessa hinnastossa."
+  },
+  {
+   "label": "AB Maritime (Arab Bridge Maritime): etusivu (arabiaksi)",
+   "supports": "Säännölliset päivittäiset matkustajavuorot Akaban sataman ja Egyptin Nuweiban sataman välillä; matkustajien oltava satamassa kolme tuntia ennen lähtöä; lisämaksu saman päivän varauksista; Jordanian maastapoistumisvero ei sisälly lippuun; Akaba–Nuweiba lähtee klo 23:30, saapuu klo 02:30, päivittäin; yhdensuuntainen USD 85 ja meno-paluu USD 150 yli kaksivuotiailta."
   }
  ],
  "airport": {
@@ -244,7 +248,7 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
  }
 }

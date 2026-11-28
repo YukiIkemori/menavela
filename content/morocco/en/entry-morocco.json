@@ -9,7 +9,7 @@
   "answer": "UK, US, Canadian, Australian and EU passport holders can visit Morocco for tourism without a visa for up to 90 days. Travel on a passport valid for at least six months after the day you leave Morocco: that meets the UK, US, German and Canadian rules. Germany says travellers with only an identity card are turned back, so travel on your passport. You may carry at most MAD 2,000 in dirham banknotes in or out of Morocco. Declare foreign currency worth MAD 100,000 or more to customs on arrival if you will take any of it out again, and keep the form for your departure. Leave the drone at home. If your passport is not on Morocco's visa-free list, check the e-visa portal before you book anything else.",
   "duration": "Entry planning before you book; choose the length of stay in the first-trip guide",
   "base": "Arrive at Marrakech, Casablanca, Fes or Tangier by air, or at Tangier by ferry from Spain",
-  "season": "The rules apply all year. Ramadan is expected to begin on or around 7 February 2027; outside the tourist centres, some restaurants close in the daytime.",
+  "season": "The rules apply all year. Ramadan is expected to begin on or around 8 February 2027; outside the tourist centres, some restaurants close in the daytime.",
   "sections": [
     {
       "title": "Who can enter without a visa",
@@ -139,7 +139,7 @@
     "entry-morocco-5"
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "sources": [
     {
       "label": "UK FCDO: Morocco entry requirements",
@@ -248,6 +248,12 @@
       "url": "https://www.dfds.com/en/passenger-ferries/ferry-crossings/spain-morocco/tarifa-tanger-ville",
       "supports": "DFDS no longer operates Tarifa–Tanger Ville; the final departure was on Sunday 4 May 2025; Algeciras–Tanger Med and Algeciras–Ceuta continue.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Diyanet (Turkey): 2027 religious days",
+      "url": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+      "supports": "Calculated dates: 1 Ramadan 1448 on 8 February 2027, 29 Ramadan 8 March 2027, Eid al-Fitr 9 March 2027, Eid al-Adha 16 May 2027, Hijri New Year 6 June 2027, 1 Rabi al-Awwal 1449 on 3 August 2027 and 11 Rabi al-Awwal (Mevlid Kandili) 13 August 2027, so 12 Rabi al-Awwal about 14 August 2027; not a Moroccan announcement.",
+      "checkedOn": "2026-11-28"
     }
   ],
   "review": {
@@ -259,7 +265,8 @@
       "Precheck 2026-11-28: travel.state.gov and ma.usembassy.gov blocked (Cloudflare / human verification), so the US passport rules are unverifiable; the US 'export of dirhams prohibited' line was replaced by Moroccan customs' MAD 2,000 tolerance. DFDS left Tarifa–Tanger Ville on 4 May 2025; Baleària (Cloudflare) and Intershipping (empty page) could not be opened, so no Tarifa operator is named. TravelHealthPro URL corrected (155 was Mozambique). Arrival-hall taxi/shuttle line unverifiable (onda.ma blocked).",
       "Prechecked by Claude (Opus) on 2026-11-28: 69 claims (ok 44, fixed 13, softened 0, removed 0, unverifiable 2, general 10); voice rewritten (17 strings split into one idea per sentence; 'the UK, German and Canadian governments each state the 90-day limit' cut from copy as source narrative: the 90 days rests on the UK, DE and CA pages, Morocco's list gives no day count; DFDS Algeciras–Tanger Med crossing time of 1 h 30 added from its timetable); open: US passport rules unverifiable (travel.state.gov blocked), arrivals-hall taxi/shuttle line unverifiable (onda.ma blocked), Tanger Ville arrival formalities and Tarifa operator not on an opened page, douane.gov.ma read from round-1 saved copies.",
       "Consistency sweep 2026-11-28 (Claude): MAD 2,000 now \"in dirham banknotes\" (Office des Changes wording) in the answer, the money section and the FAQ.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/morocco.md. Unreachable from here, never got around: oncf.ma and oncf-voyages.ma (connection reset), supratours.ma, onda.ma (403), whc.unesco.org (403), viator.com (403), balearia (403)."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/morocco.md. Unreachable from here, never got around: oncf.ma and oncf-voyages.ma (connection reset), supratours.ma, onda.ma (403), whc.unesco.org (403), viator.com (403), balearia (403).",
+      "2026-11-29 corrections: Ramadan 2027 start aligned with the site calendar, 'on or around 8 February' (Diyanet calculation, 1 Ramadan 1448 = 8 February 2027); Canada's page says on or around 7 February. This replaces the edition decision of 2026-11-28 for 7 February."
     ],
     "factCheckedOn": "2026-11-28",
     "photosApprovedOn": "2026-11-28",

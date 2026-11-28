@@ -1,7 +1,7 @@
 {
  "lang": "fr",
  "source": "entry-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Entrer en Égypte",
  "province": "Le Caire",
  "title": "Entrer en Égypte : e-visa, visa à l'arrivée et tampon du Sinaï",
@@ -63,7 +63,7 @@
    "title": "Par la terre ou par la mer : Israël, Jordanie, Soudan et Libye",
    "paragraphs": [
     "**Depuis Israël, à Taba.** La taxe frontalière au passage depuis Eilat dépend de la distance que vous parcourez. Rester à Taba coûte une taxe frontalière de USD 20 pour un tampon de 15 jours au plus. Aller plus loin dans le Sinaï, Charm el-Cheikh compris, coûte une taxe frontalière de USD 120 pour le même tampon de 15 jours. Voyager au-delà du Sinaï, y compris pour prendre un vol au départ du Caire ou de Hurghada, exige la taxe de USD 120, un visa à USD 30 et une lettre de garantie d'une agence de voyages pour environ USD 20 à 25 ; ces trois éléments sont vendus au poste-frontière. Une voiture ajoute environ USD 100, plus le stationnement. Les frais à Taba augmentent sans préavis depuis mars 2026 : le Royaume-Uni conseille donc d'avoir sur soi au moins USD 170 en espèces par personne, avec un supplément pour les autres frais. Tous les paiements se font en espèces, et les distributeurs du poste-frontière ne sont pas fiables et ne délivrent que des livres égyptiennes. Le passage peut fermer sans préavis en raison du conflit en Israël et en Palestine.",
-    "**Depuis la Jordanie en ferry.** Arab Bridge Maritime relie le terminal passagers d'Aqaba et le port de Nuweiba selon un horaire hebdomadaire régulier ; la traversée dure de 2,5 à 3,5 heures selon l'état de la mer, et la compagnie demande aux passagers d'être au port trois heures avant le départ. Les tarifs dépendent du type de passager et de billet : vérifiez-les, ainsi que la traversée, sur le site de la compagnie 24 heures avant votre voyage, et prévoyez la taxe de départ jordanienne de JOD 10 à Aqaba. Des ferries relient aussi Aqaba à Taba Heights, avec un billet séparé. À l'arrivée, vous recevez soit le tampon gratuit de 15 jours pour le Sud-Sinaï, soit un visa complet pour le reste de l'Égypte, vendu au terminal du port : USD 30 à Nuweiba et USD 35 à Taba Heights, souvent payable uniquement en espèces.",
+    "**Depuis la Jordanie en ferry.** Arab Bridge Maritime relie tous les jours le terminal passagers d'Aqaba et le port de Nuweiba ; la traversée dure de 2,5 à 3,5 heures selon l'état de la mer, et la compagnie demande aux passagers d'être au port trois heures avant le départ. Les tarifs dépendent du type de passager et de billet : vérifiez-les, ainsi que la traversée, sur le site de la compagnie 24 heures avant votre voyage, et prévoyez la taxe de départ jordanienne de JOD 10 à Aqaba. Des ferries relient aussi Aqaba à Taba Heights, avec un billet séparé. À l'arrivée, vous recevez soit le tampon gratuit de 15 jours pour le Sud-Sinaï, soit un visa complet pour le reste de l'Égypte, vendu au terminal du port : USD 30 à Nuweiba et USD 35 à Taba Heights, souvent payable uniquement en espèces.",
     "**Depuis le Soudan.** Les deux postes-frontières terrestres, Qustul et Argeen, n'offrent presque aucun service et ne vendent plus de visas à l'arrivée. Les visas s'obtiennent au consulat d'Égypte à Wadi Halfa, et l'approbation peut prendre six mois ou plus.",
     "**Depuis la Libye et Gaza.** Le Royaume-Uni déconseille tout voyage à moins de 20 km de la frontière libyenne, sauf dans la ville d'El Salloum, où il déconseille tout voyage non essentiel. Le passage de Rafah depuis Gaza est fermé.",
     "Un tampon de Taba, de Nuweiba ou d'un autre passage frontalier avec Israël peut montrer que vous venez d'Israël. Certains pays arabes ont refusé l'entrée à des voyageurs portant de tels tampons. Si votre voyage se poursuit vers d'autres pays de la région, planifiez l'ordre des frontières en en tenant compte."
@@ -172,6 +172,10 @@
   {
    "label": "Experience Egypt (Office égyptien du tourisme) : informations pratiques",
    "supports": "Applications de VTC très utilisées dans le Grand Caire et à Alexandrie ; taxis tenus par la loi d'avoir un compteur en état de marche ; liste des aéroports internationaux (Le Caire, Sphinx, Hurghada, Marsa Alam, Charm el-Cheikh, Taba, Louxor, Assouan, Borg el-Arab et autres) ; ligne d'assistance du Cairo Airport Shuttle Bus : 19970."
+  },
+  {
+   "label": "AB Maritime (Arab Bridge Maritime) : page d'accueil (en arabe)",
+   "supports": "Traversées quotidiennes régulières de passagers entre le port d'Aqaba et le port de Nuweiba en Égypte ; passagers au port trois heures avant le départ ; frais supplémentaires pour les réservations le jour même ; la taxe de départ jordanienne n'est pas comprise dans le billet ; Aqaba-Nuweiba départ à 23:30, arrivée à 02:30, tous les jours ; USD 85 l'aller simple et USD 150 l'aller-retour pour les plus de deux ans."
   }
  ],
  "airport": {

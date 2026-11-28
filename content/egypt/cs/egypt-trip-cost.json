@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "egypt-trip-cost",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Náklady na cestu do Egypta",
  "province": "Egypt",
  "title": "Kolik stojí 10 dní v Egyptě? Tři rozpočty pro dva",
@@ -97,7 +97,7 @@
   {
    "title": "Abú Simbel a co se platí navíc",
    "paragraphs": [
-    "**Abú Simbel.** Chcete-li ho přidat, náš desetidenní itinerář stráví dvě noci v Asuánu a jen jednu v Hurghadě. Přesun této noci z Hurghady do Asuánu stojí v levné úrovni o 25 USD víc za pokoj, ve střední zhruba stejně a v komfortu o 27 USD méně. Cesta autem z Asuánu měří asi 280 km každým směrem. Soukromý výlet po silnici z Asuánu od Luxor and Aswan Travel, od vyzvednutí v hotelu ve 04:30 po návrat ve 12:30, s egyptologem jako průvodcem a vstupným, stojí 200 USD na dospělého, pokud si ho rezervují dva společně (10 980 EGP), takže den přidá pro dva asi 22 000 EGP. Pokud jedete na vlastní pěst, vstupenka stojí 750 EGP pro dospělého cizince, nebo 1 200 EGP 22. února a 22. října, kdy slunce dosáhne až do vnitřní svatyně. Náš [průvodce Abú Simbelem](egypt/abu-simbel) srovnává cestu po silnici a letadlem.",
+    "**Abú Simbel.** Chcete-li ho přidat, náš desetidenní itinerář stráví dvě noci v Asuánu a jen jednu v Hurghadě. Přesun této noci z Hurghady do Asuánu stojí v levné úrovni o 25 USD víc za pokoj, ve střední zhruba stejně a v komfortu o 27 USD méně. Cesta autem z Asuánu měří asi 280 km každým směrem. Soukromý výlet po silnici z Asuánu od Luxor and Aswan Travel, od vyzvednutí v hotelu ve 04:30 po návrat ve 12:30, s egyptologem jako průvodcem a vstupným, stojí 200 USD na dospělého, pokud si ho rezervují dva společně (10 980 EGP), takže den přidá pro dva asi 22 000 EGP. Pokud jedete na vlastní pěst, vstupenka stojí 750 EGP pro dospělého cizince, nebo 1 200 EGP 22. února a 22. října, kdy slunce dosáhne až do vnitřní svatyně. Tento výlet po silnici začíná za tmy a vlády Spojeného království a Francie nedoporučují cestovat v noci po silnici mimo města; náš [průvodce Abú Simbelem](egypt/abu-simbel) srovnává cestu po silnici a letadlem.",
     "**Jídlo mimo loď.** Jídlo během šesti dnů na pevnině se platí zvlášť v každé úrovni. Pouliční jídlo je levné: porce ful wi ta'amíja stojí 10 EGP u vozíku v centru Káhiry a krabice košari 20 až 40 EGP v restauraci specializované na košari, takže den s pouličním jídlem vyjde asi na 90 EGP na osobu. Na šest dní počítáme v levné úrovni asi 625 EGP na osobu a den, tedy cenu oběda a večeře v egyptské restauraci v Luxoru z našeho průvodce jídlem, se snídaní v hotelu: 3 750 EGP na osobu, čímž se levná úroveň dostane asi na 94 700 EGP na osobu. Střední úroveň počítá s 800 EGP na den, odhadem z našeho sedmidenního itineráře: 4 800 EGP na osobu, tedy asi 103 900 EGP na osobu, stejně jako v našem desetidenním itineráři. V komfortu připočtěte vlastní ceny hotelových restaurací alespoň k oněm 4 800 EGP. Taxíky v Káhiře, například jízda z centra do Gízy a zpět 2. den, v částkách nejsou: Uber a Careem ukážou každé jízdné v aplikaci, než jízdu potvrdíte. Poslední jízda z hotelu v Hurghadě na letiště se také platí zvlášť; cenu auta na letiště vám sdělí hotel.",
     "**Lety a vízum.** Zpáteční letenka Londýn–Káhira stojí na stránce trasy na KAYAKu zhruba od 300 GBP a v průměru asi 400 GBP; s ní vyjde cesta asi na 1 660 GBP na osobu v levné úrovni, 1 780 GBP ve střední a 2 370 GBP v komfortu. Let domů z Hurghady vyžaduje letenku typu open-jaw (přílet a odlet z různých letišť), nebo vnitrostátní let z Hurghady do Káhiry 10. den, obvykle za 72 až 115 USD jedním směrem. Držitelé britských pasů obvykle potřebují vízum: 30 USD v hotovosti u stánků na ostatních letištích, nebo na Mezinárodním letišti Káhira digitální vízum za 36 USD, placené kartou v automatech nebo v hotovosti u bankovních přepážek; [průvodce vstupem do země](egypt/entry-egypt) vysvětluje e-vízum a další možnosti."
    ]
@@ -372,6 +372,14 @@
   {
    "label": "Careem Egypt: jízdy",
    "supports": "Careem je dostupný v Káhiře, Gíze, Alexandrii a dalších velkých městech; jízdné se zobrazí předem, než jízdu potvrdíte."
+  },
+  {
+   "label": "Britské ministerstvo zahraničí (FCDO): Egypt, bezpečnost",
+   "supports": "V noci nejezděte autem mimo hlavní města a letoviska."
+  },
+  {
+   "label": "France Diplomatie: Égypte, sécurité (bezpečnost v Egyptě)",
+   "supports": "Cestování v noci mimo městská centra a turistická místa, soukromým autem nebo autobusem, i když je rezervováno přes renomovanou agenturu, se výslovně nedoporučuje; celé pásmo podél súdánské hranice, včetně silnice směrem k Súdánu jižně od Abú Simbelu, se nedoporučuje."
   }
  ],
  "airport": {

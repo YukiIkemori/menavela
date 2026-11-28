@@ -6,7 +6,7 @@
   "title": "Turkey entry: visa-free stays, the e-Visa and arriving in Istanbul",
   "description": "Which passports enter Turkey visa-free for 90 days in 180, who needs an e-Visa from evisa.gov.tr, the 150-day passport rule, customs and Istanbul arrivals.",
   "intro": "Entry to Turkey turns on three questions: whether your passport is on the visa-free list, whether it is valid for long enough, and whether your trip fits inside 90 days in any 180. This guide answers them in that order, then covers customs, the rules that apply once you are in the country, and the first ride from Istanbul Airport or Sabiha Gökçen into the city.",
-  "answer": "UK, Irish, US, Canadian, Australian, New Zealand and EU passport holders (except Cyprus) need no visa for a tourist stay of up to 90 days; for most of these passports the 90 days count across any 180-day period. Most other travellers apply at evisa.gov.tr, the foreign ministry’s own e-Visa site, and pay the fee for their nationality online. Ordinary passport holders from India, Pakistan and Bangladesh who hold a valid Schengen, US, UK or Irish visa or residence permit may get a one-month, single-entry e-Visa, provided they meet certain conditions. Your passport must be valid for 150 days from arrival for a 90-day stay, and the ministry advises six months. From Istanbul Airport the Havaist bus to Sultanahmet costs €8; from Sabiha Gökçen the M4 metro runs to Kadıköy for a full Istanbulkart fare of TRY 46.20.",
+  "answer": "UK, Irish, US, Canadian, Australian, New Zealand and EU passport holders (except Cyprus) need no visa for a tourist stay of up to 90 days; for most of these passports the 90 days count within a 180-day period. Most other travellers apply at evisa.gov.tr, the foreign ministry’s own e-Visa site, and pay the fee for their nationality online. Ordinary passport holders from India, Pakistan and Bangladesh who hold a valid Schengen, US, UK or Irish visa or residence permit may get a one-month, single-entry e-Visa, provided they meet certain conditions. Your passport must be valid for 150 days from arrival for a 90-day stay, unless your country is on the ministry's national identity card list, and the ministry advises six months. From Istanbul Airport the Havaist bus to Sultanahmet costs €8; from Sabiha Gökçen the M4 metro runs to Kadıköy for a full Istanbulkart fare of TRY 46.20.",
   "duration": "Entry planning before you book; choose the length of your trip in the first-trip guide",
   "base": "Arrive at Istanbul Airport (IST) or Sabiha Gökçen (SAW); both connect to the city by metro and airport bus",
   "season": "The rules apply all year; count your days against the 90-in-180 limit before you choose dates",
@@ -28,7 +28,7 @@
     {
       "title": "Who can enter without a visa",
       "paragraphs": [
-        "Ordinary passports from these countries need no visa for a stay of up to 90 days: the United Kingdom, Ireland, the United States, Canada, Australia, New Zealand, every EU country except Cyprus, Norway, Switzerland, Iceland, Japan, South Korea, Singapore, Malaysia, Argentina, Brazil and Chile. For the UK, Ireland, the US, Canada, Australia and most EU countries the ministry counts those 90 days across any 180-day period. Australian ordinary passports have been visa-free for tourism and transit since 17 April 2026, and Chinese ordinary passports since 2 January 2026.",
+        "Ordinary passports from these countries need no visa for a stay of up to 90 days: the United Kingdom, Ireland, the United States, Canada, Australia, New Zealand, every EU country except Cyprus, Norway, Switzerland, Iceland, Japan, South Korea, Singapore, Malaysia, Argentina, Brazil and Chile. For the UK, Ireland, the US, Canada, Australia and most EU countries the ministry counts those 90 days within a 180-day period; for Germany, France, Italy, Greece, the Czech Republic, Denmark and Luxembourg its list names no period. Australian ordinary passports have been visa-free for tourism and transit since 17 April 2026, and Chinese ordinary passports since 2 January 2026.",
         "The exemption is for tourism; the UK says British citizens can also visit for business. Work and study need a visa from a Turkish embassy or consulate before you travel, and a stay beyond 90 days needs a residence permit.",
         "Three exceptions catch people out. Cypriot passports (the Republic of Cyprus) need a visa, from evisa.gov.tr or a Turkish mission. British passports other than the full British citizen passport, such as British National Overseas, need a visa from a mission. And Indonesian and Thai passports allow 30 days per visit, Russian passports 60."
       ]
@@ -45,7 +45,7 @@
       "title": "Passport validity and the 90-in-180 clock",
       "paragraphs": [
         "Your passport must be valid for at least 60 days beyond the end of the stay your visa or exemption allows: 150 days from the day you arrive for a 90-day visa-free stay, and 90 days for a 30-day e-Visa. The ministry also advises six months from arrival, and the UK asks for at least one blank page, so renew a passport that falls short before you book.",
-        "Citizens of countries that may enter with a national identity card under the Council of Europe agreement are exempt from the 60-day rule. The ministry’s visa list names identity cards for Bulgarian and Romanian citizens.",
+        "Citizens of countries that may enter with a national identity card under the Council of Europe agreement are exempt from the 60-day rule. The ministry’s list of those countries has 21 names, among them Germany, France, Italy, Spain, the Netherlands, Belgium, Switzerland, Portugal, Greece, Poland, Hungary, Bulgaria and Romania; the UK and Ireland are not on it.",
         "Where the ministry’s list gives 90 days in any 180, the days are counted across that period and are not reset by each new entry. Canada notes that after 90 days in the country you must stay out for 90 days before you can enter visa-free again. Make sure the officer stamps your passport on arrival."
       ]
     },
@@ -96,7 +96,7 @@
   "faqs": [
     {
       "q": "Do I need a visa for Turkey as a British, American or EU citizen?",
-      "a": "No, not for a tourist stay of up to 90 days. For British, American and most EU passports the ministry counts the 90 days across any 180-day period. The UK, the US, Canada, Ireland, Australia and every EU country except Cyprus are on the Turkish foreign ministry’s visa-free list."
+      "a": "No, not for a tourist stay of up to 90 days. For British, American and most EU passports the ministry counts the 90 days within a 180-day period. The UK, the US, Canada, Ireland, Australia and every EU country except Cyprus are on the Turkish foreign ministry’s visa-free list."
     },
     {
       "q": "Where do I apply for a Turkish e-Visa?",
@@ -104,7 +104,7 @@
     },
     {
       "q": "How long must my passport be valid for Turkey?",
-      "a": "At least 60 days beyond the end of your permitted stay: 150 days from arrival for a 90-day visa-free stay. The ministry advises six months, and the UK asks for one blank page."
+      "a": "At least 60 days beyond the end of your permitted stay: 150 days from arrival for a 90-day visa-free stay. Citizens of the 21 countries on the ministry's national identity card list, such as Germany, France and Italy, are exempt from this rule. The ministry advises six months, and the UK asks for one blank page."
     },
     {
       "q": "Can I enter Turkey with an Indian passport?",
@@ -140,7 +140,7 @@
     "turkey-7-days"
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "review": {
     "status": "published",
     "notes": [
@@ -154,9 +154,10 @@
       "Fix round 2026-11-28 after blind score 7/10: visa list merged into one list with Cyprus named as the EU exception (MFA: Greek Cypriot passports need a visa; border visas ended 2 January 2026); UK 'business' attributed to the FCDO; the visa-on-arrival comparison cut (no fee table could be read); customs now one rule from the Ministry of Trade customs FAQ (25,000 TL / EUR 10,000, not cumulative) and the FCDO and German figures dropped from reader copy; Greece-days inference and 'most Pegasus and AJet flights' cut. Arrival: Istanbulkart 165 TL (istanbulkart.istanbul), full fare 46.20 TL and taxi 71.94 TL + 47.92 TL/km (Euronews report of the İBB decision, read with WebFetch because readpage returned no text), M11 66.54 TL longest trip on the February tariff (Evrensel) raised by the 10% July rise to about 73 TL, as in istanbul.json (the July rise covering the TCDD-run M11 is the istanbul writer's assumption too). SAW–Kadıköy taxi about 2,000 TL = 71.94 + 40 km x 47.92, without waiting time. No official journey time or distance IST–Sultanahmet/Taksim exists on the pages read (Havaist publishes none; metro.istanbul unreachable), so none is given. The M2 direction wording (north for Taksim, south to Şişhane) is from network knowledge, not a page read today: precheck should confirm.",
       "Prechecked by Claude (Opus) on 2026-11-28: 75 claims (ok 64, general 11; resolved on the way: fixed 16, softened 5, removed 1, unverifiable 0 — the 5 round-1 unverifiable fares are now attributed in the text to Euronews 17 Jul 2026, Evrensel and Habertürk 17 Jul 2026, and the SAW taxi figure is labelled as our estimate from that tariff); voice rewritten (17 strings; advisory set to the canonical UK/Germany wording, US advisory source removed, Auswärtiges Amt added; Norway ID-card entry dropped, MFA says it ran until 31 December 2022; 'by card' fee payment softened to 'online'; M2 named nowhere, Gayrettepe described as the change to the city metro); open: Istanbul fares rest on news reports (İBB tariff PDFs and metro.istanbul unreachable), M4 assumed on the flat full fare, the arrival-card FAQ rests on absence on the MFA, FCDO and Canada pages, no e-Visa fee given (evisa.gov.tr script-only), no IST journey time or distance published on a reachable page.",
       "Consistency sweep 2026-11-28 (Claude): SAW: Havabus only, taxi estimate attributed to Habertürk 17 Jul 2026. Changed claims re-verified in the ledger; claims.py check passes.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/turkey.md. Unreachable from here, never got around: tcdd.gov.tr / ebilet (script shell), sehirhatlari.istanbul (403), viator.com (403), HavaUlasim and Havas fare pages (connection reset / script)."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/turkey.md. Unreachable from here, never got around: tcdd.gov.tr / ebilet (script shell), sehirhatlari.istanbul (403), viator.com (403), HavaUlasim and Havas fare pages (connection reset / script).",
+      "2026-11-29 corrections: '90 days in any 180-day period' changed to 'within a 180-day period', with the seven EU countries for which the MFA list names no period; the national-ID exemption from the 60-day passport rule now names the MFA list (21 countries, page read 2026-11-29 by the region-data verifier; the earlier note that it redirected no longer holds); source added."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   },
@@ -274,6 +275,12 @@
       "url": "https://www.mfa.gov.tr/relations-between-turkiye-and-australia.en.mfa",
       "supports": "Effective 17 April 2026, visa-free entry for ordinary Australian passport holders for tourism and transit, up to 90 days within any 180-day period.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Republic of Türkiye Ministry of Foreign Affairs: countries whose citizens may enter Türkiye with their national identity cards",
+      "url": "https://www.mfa.gov.tr/countries-whose-citizens-are-allowed-to-enter-T%C3%BCrkiye-with-their-national-id_s.en.mfa",
+      "supports": "The 21 countries: Germany, Belgium, France, Georgia, the Netherlands, Spain, Switzerland, Italy, the Turkish Republic of Northern Cyprus, Liechtenstein, Luxembourg, Malta, Portugal, Ukraine, Greece, Poland, Bulgaria, Hungary, Moldova, Azerbaijan and Romania.",
+      "checkedOn": "2026-11-29"
     }
   ],
   "photos": [

@@ -1,7 +1,7 @@
 {
  "lang": "fr",
  "source": "jordan-food",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "La cuisine jordanienne",
  "province": "Jordanie",
  "title": "Cuisine jordanienne : mansaf, falafels et houmous, maqluba, zarb et knafeh",
@@ -11,7 +11,7 @@
  "answer": "Passez deux nuits à Amman pour la cuisine de rue et le mansaf, puis goûtez la cuisine bédouine dans le sud. Dans le centre-ville d'Amman, mangez des falafels et du houmous chez Hashem et du knafeh chez Habibah tout près, et prenez un mansaf au déjeuner chez Jabri, sur Wasfi Al Tal Street. Réservez un cours l'après-midi chez **Beit Sitti**, à Jabal al-Weibdeh, pour cuisiner une maqluba ou un musakhan : il coûte de **JOD 35 à 50** par personne selon la taille du groupe et se termine par un repas de quatre plats. À Wadi Musa, le cours du soir de **Petra Kitchen** coûte **JOD 35** avec le dîner. Une nuit dans un camp du Wadi Rum comprend un dîner bédouin, parfois un zarb sorti du four enterré.",
  "duration": "Deux nuits à Amman, puis les soirées à Wadi Musa et dans le Wadi Rum en descendant vers le sud",
  "base": "Le centre-ville d'Amman et Jabal al-Weibdeh pour la cuisine de rue et un cours de cuisine ; Wadi Musa et le Wadi Rum pour les repas du soir",
- "season": "En 2027, le ramadan devrait commencer le 7 février ou aux alentours de cette date. Pendant le ramadan, ne mangez pas, ne buvez pas et ne fumez pas en public entre le lever et le coucher du soleil. L'iftar, le repas du soir qui rompt le jeûne, suit le coucher du soleil.",
+ "season": "En 2027, le ramadan devrait commencer le 8 février ou aux alentours de cette date. Pendant le ramadan, ne mangez pas, ne buvez pas et ne fumez pas en public entre le lever et le coucher du soleil. L'iftar, le repas du soir qui rompt le jeûne, suit le coucher du soleil.",
  "cta": "Réservez le cours de l'après-midi chez Beit Sitti pour votre deuxième journée à Amman et Petra Kitchen pour une soirée à Wadi Musa.",
  "keywords": [
   "cuisine jordanienne",
@@ -197,6 +197,10 @@
   {
    "label": "France Diplomatie : Jordanie, conseils aux voyageurs (fiche complète, PDF, en français)",
    "supports": "Voyages déconseillés sauf raison impérative dans la ville de Ma'an, la bande voisine de la zone rouge, la zone frontalière avec les territoires palestiniens, le nord-est ainsi que la ville d'Aqaba et ses environs (tirs de missiles et de drones depuis le 17 juillet) ; conduite de nuit déconseillée sauf raison impérative, notamment sur l'autoroute du Désert, la route de la mer Morte et la route Amman–Trebil."
+  },
+  {
+   "label": "Diyanet (Turquie) : jours religieux de 2027 (calculés)",
+   "supports": "Dates calculées : 1er ramadan le 8 février 2027, premier jour de l'Aïd al-Fitr le 9 mars, jour d'Arafat le 15 mai et premier jour de l'Aïd al-Adha le 16 mai, 1er mouharram 1449 le 6 juin et 1er rabi al-awwal le 3 août 2027 ; il ne s'agit pas d'une annonce jordanienne."
   }
  ],
  "airport": {
@@ -228,7 +232,7 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
  },
  "experience": {

@@ -38,7 +38,7 @@ from inline_links import strip_valid_links  # noqa: E402
 # never fetched by verify (antaranews.com forbids AI crawling; viator.com is an affiliate page, not a fact source)
 NO_FETCH = ('antaranews.com', 'viator.com')
 VERDICTS = ('ok', 'fixed', 'softened', 'removed', 'unverifiable', 'general')
-SKIP = ('sources', 'photos', 'keywords', 'related', 'offers', 'searchIntent')
+SKIP = ('sources', 'photos', 'keywords', 'related', 'offers', 'searchIntent', 'experience')   # experience: Yuki's own travel note
 MONTHS = r'January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec'
 DAYS = r'Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|weekdays?|weekends?|daily'
 KINDS = [

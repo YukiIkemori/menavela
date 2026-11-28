@@ -51,7 +51,7 @@
       "title": "Choose the season",
       "paragraphs": [
         "March to May and September to November are the months for a first trip: the medinas are comfortable to walk and the desert is at its best in spring and autumn. Summer is very hot inland and in the Sahara, so keep the middle of the day for the riad. Winter days are mild in Marrakech and Fes, but the evenings are cool and the desert nights are cold, and snow can close the High Atlas passes for a time.",
-        "Ramadan is expected to begin on or around 7 February 2027, and its dates move each year. Outside the tourist centres, some restaurants close in the daytime and offices keep shorter hours. The [best-time guide](morocco/best-time-morocco) goes month by month, and the [festivals guide](morocco/festivals-and-events-morocco) lists the holidays that move."
+        "Ramadan is expected to begin on or around 8 February 2027, and its dates move each year. Outside the tourist centres, some restaurants close in the daytime and offices keep shorter hours. The [best-time guide](morocco/best-time-morocco) goes month by month, and the [festivals guide](morocco/festivals-and-events-morocco) lists the holidays that move."
       ]
     },
     {
@@ -169,7 +169,7 @@
     "first-trip-morocco-5"
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "sources": [
     {
       "label": "UK FCDO: Morocco entry requirements",
@@ -314,6 +314,12 @@
       "url": "https://www.gov.uk/foreign-travel-advice/western-sahara",
       "supports": "Advises against all travel to areas of Western Sahara within 40 km north and west of the Berm, including Es Semara, and to the territory south and east of the Berm; the Berm is the militarised boundary.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Diyanet (Turkey): 2027 religious days",
+      "url": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+      "supports": "Calculated dates: 1 Ramadan 1448 on 8 February 2027, 29 Ramadan 8 March 2027, Eid al-Fitr 9 March 2027, Eid al-Adha 16 May 2027, Hijri New Year 6 June 2027, 1 Rabi al-Awwal 1449 on 3 August 2027 and 11 Rabi al-Awwal (Mevlid Kandili) 13 August 2027, so 12 Rabi al-Awwal about 14 August 2027; not a Moroccan announcement.",
+      "checkedOn": "2026-11-28"
     }
   ],
   "review": {
@@ -325,7 +331,8 @@
       "Claims precheck 2026-11-28: route, duration and answer aligned with morocco-7-days and morocco-10-days; per-day range added from morocco-trip-cost (MAD 7,400/8,200/14,700 pp for 10 days); passport, cards, drone and Ramadan wording aligned with entry-morocco and the queue decisions. auswaertiges-amt.de rate-limited today: German facts read from the text saved in the entry-morocco precheck (.work/precheck/morocco/tmp-entry-morocco/de.txt); travel.state.gov Cloudflare-blocked (US passport rule kept, unverifiable). No official page for 'most mosques closed to non-Muslims' or the list of usual international airports (onda.ma blocked).",
       "Prechecked by Claude (Opus) on 2026-11-28: 49 claims (ok 32, fixed 15, softened 0, removed 0, unverifiable 0; 17 general: route plan, booking advice, cross-references); voice rewritten (11 strings: mosque wording per the queue decision, airports now 'Morocco has 25 airports, among them Marrakech Menara' with FEZ/CMN only as the routes' airports and Tangier dropped, Ramadan daytime eating now the UK's 'may cause offence', Canada's 'dress conservatively' without the added 'medinas and villages', cards per the German advice ('may have to pay in cash'), the Chefchaouen–Fes coach added to the trip-cost extras, passport rules split into one sentence per country). Open: the US passport rule (six months at entry, one blank page) is unverifiable (travel.state.gov Cloudflare-blocked); German and customs quotes come from text saved on 2026-11-28 (auswaertiges-amt.de rate-limited, douane.gov.ma gives no text to scripts); per-day range rests on morocco-trip-cost (TourRadar regular tour prices and KAYAK room rates); notes[1] and [2] are stale (a per-day range now exists; the mosque and airport claims were rewritten).",
       "Consistency sweep 2026-11-28 (Claude): MAD 2,000 \"in dirham banknotes\" (answer, money section, FAQ); \"Visit Morocco, the national tourist office\" for the Marrakech three days.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/morocco.md. Unreachable from here, never got around: oncf.ma and oncf-voyages.ma (connection reset), supratours.ma, onda.ma (403), whc.unesco.org (403), viator.com (403), balearia (403)."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/morocco.md. Unreachable from here, never got around: oncf.ma and oncf-voyages.ma (connection reset), supratours.ma, onda.ma (403), whc.unesco.org (403), viator.com (403), balearia (403).",
+      "2026-11-29 corrections: Ramadan 2027 start aligned with the site calendar, 'on or around 8 February' (Diyanet calculation, 1 Ramadan 1448 = 8 February 2027); Canada's page says on or around 7 February. This replaces the edition decision of 2026-11-28 for 7 February."
     ],
     "factCheckedOn": "2026-11-28",
     "photosApprovedOn": "2026-11-28",

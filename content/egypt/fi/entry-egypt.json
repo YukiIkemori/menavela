@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "entry-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Egyptiin saapuminen",
  "province": "Kairo",
  "title": "Egyptiin saapuminen: e-viisumi, saapumisviisumi ja Siinain leima",
@@ -63,7 +63,7 @@
    "title": "Maitse tai meritse: Israel, Jordania, Sudan ja Libya",
    "paragraphs": [
     "**Israelista Taban kautta.** Rajavero Eilatista tultaessa riippuu siitä, kuinka pitkälle menet. Tabaan jääminen maksaa USD 20:n rajaveron enintään 15 päivän leimasta. Jos menet kauemmas Siinaille, Sharm el-Sheikh mukaan lukien, rajavero samasta 15 päivän leimasta on USD 120. Siinain ulkopuolelle matkustaminen, myös jatkolento Kairosta tai Hurghadasta, vaatii USD 120:n veron, USD 30:n viisumin ja matkatoimiston takuukirjeen, joka maksaa noin USD 20–25; kaikkia kolmea myydään rajanylityspaikalla. Auto lisää noin USD 100 sekä pysäköinnin. Taban maksut ovat nousseet lyhyellä varoitusajalla maaliskuusta 2026 lähtien, joten Britannia suosittelee varaamaan vähintään USD 170 käteistä henkeä kohden ja lisäksi rahaa muihin kuluihin. Kaikki maksut suoritetaan käteisellä, ja rajanylityspaikan pankkiautomaatit ovat epäluotettavia ja antavat vain Egyptin puntia. Rajanylityspaikka voi sulkeutua lyhyellä varoitusajalla Israelin ja Palestiinan konfliktin vuoksi.",
-    "**Jordaniasta lautalla.** Arab Bridge Maritime liikennöi Akaban matkustajaterminaalin ja Nuweiban sataman välillä säännöllisellä viikkoaikataululla; ylitys kestää merenkäynnistä riippuen 2,5–3,5 tuntia, ja varustamo pyytää matkustajia saapumaan satamaan kolme tuntia ennen lähtöä. Hinnat riippuvat matkustaja- ja lipputyypistä: tarkista ne ja vuoro varustamon sivustolta 24 tuntia ennen matkaa, ja varaudu Jordanian JOD 10:n lähtömaksuun Akabassa. Lautat yhdistävät Akaban myös Taba Heightsiin erillisellä lipulla. Saapuessasi saat joko ilmaisen 15 päivän Etelä-Siinain leiman tai täyden viisumin muuhun Egyptiin, jota myydään satamaterminaalissa: USD 30 Nuweibassa ja USD 35 Taba Heightsissa, usein vain käteisellä maksettuna.",
+    "**Jordaniasta lautalla.** Arab Bridge Maritime liikennöi joka päivä Akaban matkustajaterminaalin ja Nuweiban sataman välillä; ylitys kestää merenkäynnistä riippuen 2,5–3,5 tuntia, ja varustamo pyytää matkustajia saapumaan satamaan kolme tuntia ennen lähtöä. Hinnat riippuvat matkustaja- ja lipputyypistä: tarkista ne ja vuoro varustamon sivustolta 24 tuntia ennen matkaa, ja varaudu Jordanian JOD 10:n lähtömaksuun Akabassa. Lautat yhdistävät Akaban myös Taba Heightsiin erillisellä lipulla. Saapuessasi saat joko ilmaisen 15 päivän Etelä-Siinain leiman tai täyden viisumin muuhun Egyptiin, jota myydään satamaterminaalissa: USD 30 Nuweibassa ja USD 35 Taba Heightsissa, usein vain käteisellä maksettuna.",
     "**Sudanista.** Kahdella maarajanylityspaikalla, Qustulissa ja Argeenissa, ei ole juuri lainkaan palveluja, eivätkä ne enää myy saapumisviisumeja. Viisumit myöntää Egyptin konsulaatti Wadi Halfassa, ja hyväksyntä voi kestää kuusi kuukautta tai kauemmin.",
     "**Libyasta ja Gazasta.** Britannia suosittelee välttämään kaikkea matkustamista 20 km:n säteellä Libyan rajasta, lukuun ottamatta El Salloumin kaupunkia, jonne se suosittelee välttämään kaikkea muuta kuin välttämätöntä matkustamista. Rafahin rajanylityspaikka Gazasta on suljettu.",
     "Taban, Nuweiban tai muun Israelin rajalla olevan rajanylityspaikan leimasta voi näkyä, että tulit Israelista. Jotkin arabimaat ovat evänneet maahantulon matkustajilta, joilla on tällaisia leimoja. Jos matkasi jatkuu alueen muihin maihin, suunnittele rajojen järjestys tämä huomioon ottaen."
@@ -172,6 +172,10 @@
   {
    "label": "Experience Egypt (Egyptin matkailuviranomainen): hyödyllistä tietoa",
    "supports": "Kyytipalvelusovellukset laajasti käytössä Suur-Kairossa ja Aleksandriassa; takseissa on lain mukaan oltava toimiva taksamittari; luettelo kansainvälisistä lentoasemista (Kairo, Sphinx, Hurghada, Marsa Alam, Sharm el-Sheikh, Taba, Luxor, Assuan, Borg al-Arab ja muut); Cairo Airport Shuttle Busin palvelunumero 19970."
+  },
+  {
+   "label": "AB Maritime (Arab Bridge Maritime): etusivu (arabiaksi)",
+   "supports": "Säännölliset päivittäiset matkustajavuorot Akaban sataman ja Egyptin Nuweiban sataman välillä; matkustajien oltava satamassa kolme tuntia ennen lähtöä; lisämaksu saman päivän varauksista; Jordanian maastapoistumisvero ei sisälly lippuun; Akaba–Nuweiba lähtee klo 23:30, saapuu klo 02:30, päivittäin; yhdensuuntainen USD 85 ja meno-paluu USD 150 yli kaksivuotiailta."
   }
  ],
  "airport": {

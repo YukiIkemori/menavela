@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "source": "entry-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Beutazás Egyiptomba",
  "province": "Kairó",
  "title": "Beutazás Egyiptomba: e-vízum, érkezési vízum és a Sínai-bélyegző",
@@ -63,7 +63,7 @@
    "title": "Szárazföldön vagy tengeren: Izrael, Jordánia, Szudán és Líbia",
    "paragraphs": [
     "**Izraelből Tabánál.** Az Eilatból érkező átkelőnél a határadó attól függ, milyen messzire megy. Ha Tabában marad, USD 20 határadót fizet egy legfeljebb 15 napos bélyegzőért. Ha a Sínai belsejébe megy tovább, Sarm es-Sejket is beleértve, ugyanezért a 15 napos bélyegzőért USD 120 határadót fizet. A Sínain túli utazáshoz, a Kairóból vagy Hurghadából tovább repülést is beleértve, a USD 120-os adóra, egy USD 30-os vízumra és egy utazási iroda kezességi levelére van szükség körülbelül USD 20–25-ért; mindhármat az átkelőnél árusítják. Autóval további körülbelül USD 100 és a parkolás jön hozzá. A tabai díjak 2026 márciusa óta rövid határidővel emelkedtek, ezért az Egyesült Királyság azt javasolja, hogy személyenként legalább USD 170 készpénzt vigyen magával, az egyéb költségekre pedig ezen felül is. Minden fizetés készpénzben történik, az átkelőnél lévő bankautomaták megbízhatatlanok, és csak egyiptomi fontot adnak. Az átkelőt az izraeli és palesztin konfliktus miatt rövid határidővel lezárhatják.",
-    "**Jordániából komppal.** Az Arab Bridge Maritime rendszeres heti menetrend szerint közlekedik az akabai utasterminál és a nuweibai kikötő között; az átkelés a tenger állapotától függően 2,5–3,5 óra, és az üzemeltető arra kéri az utasokat, hogy három órával az indulás előtt legyenek a kikötőben. A viteldíj az utas és a jegy típusától függ: ezeket és a járatot 24 órával az utazás előtt ellenőrizze az üzemeltető oldalán, és számoljon Jordánia JOD 10-es távozási díjával Akabában. Kompok Akaba és Taba Heights között is közlekednek, külön jeggyel. Érkezéskor vagy az ingyenes, 15 napos dél-sínai bélyegzőt kapja, vagy a kikötői terminálban árusított, Egyiptom többi részére is érvényes teljes vízumot: Nuweibában USD 30-ért, Taba Heightsban USD 35-ért, amelyet gyakran csak készpénzben lehet kifizetni.",
+    "**Jordániából komppal.** Az Arab Bridge Maritime minden nap közlekedik az akabai utasterminál és a nuweibai kikötő között; az átkelés a tenger állapotától függően 2,5–3,5 óra, és az üzemeltető arra kéri az utasokat, hogy három órával az indulás előtt legyenek a kikötőben. A viteldíj az utas és a jegy típusától függ: ezeket és a járatot 24 órával az utazás előtt ellenőrizze az üzemeltető oldalán, és számoljon Jordánia JOD 10-es távozási díjával Akabában. Kompok Akaba és Taba Heights között is közlekednek, külön jeggyel. Érkezéskor vagy az ingyenes, 15 napos dél-sínai bélyegzőt kapja, vagy a kikötői terminálban árusított, Egyiptom többi részére is érvényes teljes vízumot: Nuweibában USD 30-ért, Taba Heightsban USD 35-ért, amelyet gyakran csak készpénzben lehet kifizetni.",
     "**Szudánból.** A két szárazföldi átkelő, Kusztul és Argín szinte semmilyen szolgáltatással nem rendelkezik, és már nem árusítanak érkezési vízumot. A vízumot a vádi-halfai egyiptomi konzulátus adja ki, és a jóváhagyás hat hónapig vagy még tovább is tarthat.",
     "**Líbiából és Gázából.** Az Egyesült Királyság a líbiai határ 20 km-es körzetében minden utazást ellenez, kivéve El-Szallúm városát, ahová a feltétlenül szükséges utak kivételével ellenez minden utazást. A gázai Rafah átkelő zárva van.",
     "Egy tabai, nuweibai vagy más, Izraellel határos átkelőn kapott bélyegző elárulhatja, hogy Izraelből érkezett. Egyes arab országok már megtagadták a belépést az ilyen bélyegzővel rendelkező utazóktól. Ha útja a térség más országaiba is folytatódik, ennek figyelembevételével tervezze meg a határátlépések sorrendjét."
@@ -172,6 +172,10 @@
   {
    "label": "Experience Egypt (Egyiptomi Idegenforgalmi Hatóság): hasznos információk",
    "supports": "Nagy-Kairóban és Alexandriában széles körben használt fuvarmegosztó alkalmazások; a taxiknak törvény szerint működő taxiórával kell rendelkezniük; a nemzetközi repülőterek listája (Kairó, Szfinx, Hurghada, Marsa Alam, Sarm es-Sejk, Taba, Luxor, Asszuán, Borg el-Arab és mások); a kairói repülőtéri transzferbusz forródrótja: 19970."
+  },
+  {
+   "label": "AB Maritime (Arab Bridge Maritime): kezdőlap (arab nyelven)",
+   "supports": "Rendszeres napi utasjáratok az akabai kikötő és az egyiptomi Nuweiba kikötője között; az utasok indulás előtt három órával legyenek a kikötőben; az aznapi foglalásokra pótdíj; a jordániai kiutazási illeték nincs benne a jegyárban; Akaba–Nuweiba indulás 23:30, érkezés 02:30, naponta; két év felett USD 85 csak oda és USD 150 oda-vissza."
   }
  ],
  "airport": {

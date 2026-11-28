@@ -1,7 +1,7 @@
 {
  "lang": "it",
  "source": "egypt-trip-cost",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Costo di un viaggio in Egitto",
  "province": "Egitto",
  "title": "Quanto costano 10 giorni in Egitto? Tre budget per due persone",
@@ -97,7 +97,7 @@
   {
    "title": "Abu Simbel e che cosa è escluso",
    "paragraphs": [
-    "**Abu Simbel.** Per aggiungerla, il nostro itinerario di dieci giorni prevede due notti ad Assuan e una a Hurghada. Spostare quella notte da Hurghada ad Assuan costa USD 25 in più a camera nel livello economico, più o meno lo stesso nella fascia media e USD 27 in meno nel livello comfort. Il tragitto da Assuan è di circa 280 km per ogni direzione. Il tour privato su strada da Assuan di Luxor and Aswan Travel, dal prelievo in hotel alle 04:30 al rientro alle 12:30, con guida egittologa e biglietti d'ingresso, costa USD 200 per adulto quando prenotano in due (EGP 10.980), quindi la giornata aggiunge circa EGP 22.000 per due. Se andate per conto vostro, il biglietto costa EGP 750 per un adulto straniero, oppure EGP 1.200 il 22 febbraio e il 22 ottobre, quando il sole raggiunge il santuario interno. La nostra [guida di Abu Simbel](egypt/abu-simbel) mette a confronto la strada e l'aereo.",
+    "**Abu Simbel.** Per aggiungerla, il nostro itinerario di dieci giorni prevede due notti ad Assuan e una a Hurghada. Spostare quella notte da Hurghada ad Assuan costa USD 25 in più a camera nel livello economico, più o meno lo stesso nella fascia media e USD 27 in meno nel livello comfort. Il tragitto da Assuan è di circa 280 km per ogni direzione. Il tour privato su strada da Assuan di Luxor and Aswan Travel, dal prelievo in hotel alle 04:30 al rientro alle 12:30, con guida egittologa e biglietti d'ingresso, costa USD 200 per adulto quando prenotano in due (EGP 10.980), quindi la giornata aggiunge circa EGP 22.000 per due. Se andate per conto vostro, il biglietto costa EGP 750 per un adulto straniero, oppure EGP 1.200 il 22 febbraio e il 22 ottobre, quando il sole raggiunge il santuario interno. Quel tour su strada parte al buio, e i governi britannico e francese sconsigliano di viaggiare su strada di notte fuori dai centri abitati; la nostra [guida di Abu Simbel](egypt/abu-simbel) mette a confronto la strada e l'aereo.",
     "**I pasti a terra.** I pasti dei sei giorni a terra sono esclusi a ogni livello. Il cibo di strada costa poco: una porzione di ful wi ta'ameya costa EGP 10 a un carretto del centro del Cairo e una porzione di koshari da EGP 20 a 40 in un ristorante di koshari, quindi una giornata di cibo di strada arriva a circa EGP 90 a persona. Per i sei giorni calcoliamo circa EGP 625 a persona al giorno nel livello economico, il prezzo di un pranzo e una cena egiziani seduti in un ristorante di Luxor della nostra guida gastronomica, con la colazione in hotel: EGP 3.750 a testa, che portano il livello economico a circa EGP 94.700 a persona. La fascia media calcola EGP 800 al giorno, la stima del nostro itinerario di sette giorni: EGP 4.800 a testa, ossia circa EGP 103.900 a persona, come nel nostro itinerario di dieci giorni. Nel livello comfort, aggiungete i prezzi dei ristoranti degli hotel ad almeno quegli EGP 4.800. I taxi al Cairo, come la corsa dal centro a Giza e ritorno il giorno 2, non sono compresi nei totali: Uber e Careem mostrano ogni tariffa nell'app prima che confermiate. È esclusa anche l'ultima corsa da un hotel di Hurghada all'aeroporto; il vostro hotel vi farà un prezzo per l'auto per l'aeroporto.",
     "**I voli e il visto.** Un volo di andata e ritorno Londra–Cairo costa da circa GBP 300 secondo la pagina della tratta di KAYAK, e circa GBP 400 in media; includendolo, il viaggio arriva a circa GBP 1.660 a persona nel livello economico, GBP 1.780 nella fascia media e GBP 2.370 nel livello comfort. Per rientrare da Hurghada serve un biglietto open jaw, oppure un volo interno da Hurghada al Cairo il giorno 10, di solito da USD 72 a 115 di sola andata. I titolari di passaporto britannico di norma hanno bisogno di un visto: USD 30 in contanti ai chioschi negli altri aeroporti, oppure all'Aeroporto internazionale del Cairo un visto digitale da USD 36, con carta ai terminali o in contanti agli sportelli bancari; la [guida all'ingresso](egypt/entry-egypt) spiega il visto elettronico e le altre opzioni."
    ]
@@ -372,6 +372,14 @@
   {
    "label": "Careem Egitto: corse",
    "supports": "Careem è disponibile al Cairo, a Giza, ad Alessandria e in altre grandi città; la tariffa compare in anticipo prima che confermiate."
+  },
+  {
+   "label": "Foreign Office britannico (FCDO): Egitto, sicurezza",
+   "supports": "Non guidare di notte fuori dalle principali città e località turistiche."
+  },
+  {
+   "label": "France Diplomatie: Égypte, sécurité",
+   "supports": "Viaggi notturni fuori dai centri urbani e dai siti turistici, in auto privata o in autobus anche se prenotati tramite un'agenzia affidabile, formalmente sconsigliati; tutta la zona di confine con il Sudan, compresa la strada verso il Sudan a sud di Abu Simbel, sconsigliata."
   }
  ],
  "airport": {

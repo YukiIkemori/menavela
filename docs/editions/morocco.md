@@ -39,7 +39,7 @@
   Ministry of Culture fees per its e-ticket pages (foreign adult / foreign child 7-13 / resident); MAD 2,000 dirham
   banknotes in and out (Office des Changes); foreign currency of MAD 100,000 or more declared on arrival if any of it
   leaves again, the form shown at departure (customs Q&A); mosque visits only where offered (Hassan II paid tours);
-  TourRadar regular prices, not sale prices; Ramadan 2027 on or around 7 February (Canada); budgets owned by
+  TourRadar regular prices, not sale prices; Ramadan 2027 on or around 7 February (Canada; replaced on 2026-11-29 by 8 February, see Corrections); budgets owned by
   morocco-trip-cost; GOV.UK conditionals kept conditional.
 - Sample: seed 6229 failed (37/40: currency declaration "on arrival and departure", two season lines whose evidence
   sat on another page, a single-month heat claim from a June–August average); each pattern fixed across the edition.
@@ -192,3 +192,17 @@ was thin the note is short. Old prices are left out unless the price is the poin
 Translated into the 14 languages by one set of workers and checked sentence by sentence by workers that did not
 translate them (fixes applied; `translation_check.py` shows no error for `experience`). Overlay statuses and
 `sourceModifiedAt` were not changed.
+
+## Corrections 2026-11-29
+
+English fixes from the region-data checks (plan `.work/region/guide-fixes-plan.md`), applied by Claude on the branch `local-guide-fixes`. Guides changed (6): `best-time-morocco`, `entry-morocco`, `essaouira`, `festivals-and-events-morocco`, `first-trip-morocco`, `morocco-trip-cost`. Each has `modifiedAt` 2026-11-29 and a `review.notes` line; the claims ledger was re-extracted and `claims.py check morocco` passes.
+
+- **Ramadan 2027.** Every guide now says "expected to begin on or around 8 February 2027" (coordinator's decision, 2026-11-29), in step with the site calendar (Diyanet calculation, 1 Ramadan 1448 = 8 February 2027). This replaces the edition decision of 2026-11-28 for 7 February; Canada's page still says "on or around February 7", and the source notes that quote it are unchanged. Guides: `best-time-morocco`, `entry-morocco`, `festivals-and-events-morocco`, `first-trip-morocco`.
+- The Diyanet source entry of the festivals guide was copied into `entry-morocco`, `first-trip-morocco`, which had Canada as their only source for the date.
+- `festivals-and-events-morocco`: the rose festival "fits a visit to Ouarzazate in May" (was "a desert crossing"; the desert season ends in April). `essaouira`: the unsourced "coach is slower than a car" cut.
+- `morocco-trip-cost`: `costSummary` added (10 days, MAD 11,200 mid-range, Bank Al-Maghrib EUR 1 = MAD 10.9949). No text changed.
+- **Translations (2026-11-29).** The changed strings were carried into the 14 overlays of these guides (de fr it es sv nl da no fi pl pt cs hu ro) by one agent per language and checked against the English by a different agent per language, which then marked them `reviewed`; `translation_check.py morocco` shows 0 ERROR and every overlay of the country is `reviewed`. Strings the checkers fixed: pl `essaouira` grammar.
+- Tool problem found in this round: `translation_batch.py apply` rebuilt each overlay without its top-level `experience` block (Yuki's travel note), so the translated note was lost in six overlays per language; they were restored from HEAD. Fixed in `tools/content_paths.py` (`scalar_entries` and `translated_skeleton` now carry `experience.text` and `experience.alt`; test `tools/test_experience_translation.py`); `claims.py` skips the note. `apply` still leaves out `review` on purpose, so run `--stamp` and, after the independent check, `--mark reviewed`.
+- `morocco-10-days`: the Koutoubia is an Almohad mosque, not one "built under the Almoravids" (day 9). Corrected in English and in the 14 overlays (the dynasty word only); `modifiedAt` and `sourceModifiedAt` 2026-11-29, overlays stay `reviewed`. The two Visit Morocco source notes carried the same error because the pages do ("built under Almoravid dynasty's reign", "construction began during the Almoravid reign"): the Medinas note now names the mosque without a dynasty, and the Dynastic history note now gives what that page says of the Almohads ("the redesign of the Koutoubia mosque"). These two notes were reworded in the 14 overlays by the agent that made the fix and were not checked by a second agent. Claims ledger: the sentence and its id were updated by hand (`claims.py check morocco` passes). No guide page states that the Almohads built the mosque; the date rests on general knowledge, as the review note on sight descriptions already says.
+- Route maps `morocco-10-days` and `morocco-7-days`: the unnamed-in-the-text night stop was labelled "Dades gorges" in every language, while both guides say the operator sets that night's stop. It is now "Night on the road" with `names` in 14 languages taken from each overlay's `duration` wording; the marker's position is unchanged.
+- pl: "Mekines" (43 places in nine overlays, all case forms) corrected to the standard Polish "Meknes"; the province field already had "Fez-Meknes". No English changed, overlays stay `reviewed`.
