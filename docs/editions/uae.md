@@ -93,3 +93,65 @@
   1 July 2024; Qasr Al Muwaiji instead), and Qasr Al Hosn (AED 31.5 per adult) is now in the sights subtotals.
   New totals: trip-cost from about AED 3,680 / 5,820 / 12,110 for two; 10 days about AED 9,950 for two; 7 days about
   AED 7,010 for two; first-trip per day 260 / 420 / 870.
+
+## Translation (Claude, 2026-11-28)
+
+- Stage: **translated** (14 languages: de fr it es sv nl da no fi pl pt cs hu ro). Source: English as merged in PR #6
+  (from 2e5d008; strings changed in f362da3 re-extracted with `translation_batch.py extract uae <lang> --since 2e5d008`).
+  Written in bulk by stable IDs with `tools/translation_batch.py`, by Claude workers. No machine-translation service.
+- 22 overlays per language (21 guides + country.json), all `status: translated`. Nothing is marked reviewed or published.
+
+## Translation precheck (Claude, 2026-11-28)
+
+- Stage: **translation-prechecked**. Skill menavela-precheck-translation. Branch `claude/project-thread-2cf5sj`, PR #11.
+- Mechanical checks: `translation_check.py uae <lang>` 0 errors in all 14 languages. `translation_numbers.py` for all
+  14 languages finds 0 strings left to convert. `translation_qa.py lang` flags 124 strings, all checked by sample and
+  false positives (name- and address-heavy source notes); `dup` flags 14 identical strings (place lists, a caption).
+  generate + validate pass (462 pages, 0 indexable); unit tests pass (320).
+- Full fidelity review: every string in every language (about 3,100 per language), read against the English by fresh
+  workers in 4 groups (G1 itineraries/cost/festivals/solo; G2 dubai/first-trip/sharjah/entry/best-time/money;
+  G3 al-ain/hatta/liwa/transport/where-to-stay; G4 abu-dhabi/ras-al-khaimah/fujairah/health/food/country), then one
+  term-unification pass per language and four cross-language sweeps of the hard sentences.
+- Residual sample: 150 long strings per language (`translation_sample.py uae <lang> 150 <seed>`); pass = at most 5 real
+  errors and at most 1 booking-critical. Every error found was fixed, together with the same phrase elsewhere.
+
+| Lang | Full-read fixes (strings) | Booking-critical | Sample seed | Sample errors / booking | Result |
+|---|---|---|---|---|---|
+| de | 125 | 9 | 4711 | 1 / 0 | PASS |
+| fr | 63 | 9 | 4713 | 0 / 0 | PASS |
+| it | 91 | 5 | 4712 | 0 / 0 | PASS |
+| es | 248 | 5 | 4714 | 3 / 0 | PASS |
+| sv | 255 (incl. full re-review) | 16 | 4716, then 4725 | 9 / 0, then 4 / 0 | FAIL, then PASS |
+| nl | 58 | 5 | 4715 | 3 / 0 | PASS |
+| da | 113 | 10 | 4717 | 4 / 0 | PASS |
+| no | 110 | 13 | 4718 | 4 / 0 | PASS |
+| fi | 111 | 10 | 4721 | 5 / 0 | PASS |
+| pl | 101 | 9 | 4719 | 3 / 0 | PASS |
+| pt | 87 | 10 | 4720 | 5 / 0 | PASS |
+| cs | 114 | 16 | 4722 | 4 / 0 | PASS |
+| hu | 133 | 18 | 4724 | 2 / 0 | PASS |
+| ro | 140 | 7 | 4723 | 3 / 1 | PASS |
+
+Fix counts include name unifications found in the same read; unify passes and sweeps are on top.
+
+- Misreadings found in many languages (now checked in all 14): "by" deadlines read as plain times; "Sunday race night"
+  as an evening; "two in Abu Dhabi" (nights) as days; "before" a list of fees (= excluding); At the Top hours hung on
+  level 148; "drink" in public without alcohol; "the Gulf" given Persian/Arabian; "plus the distance" (per-km fare);
+  "stay for sunset" as until sunset; heatstroke as sunstroke; "walk up the creek" as upstream; "at short notice" as
+  soon; seafood as shellfish only; women's taxis and metro cabins; "Its heritage abra" (RTA); "the place to book first".
+  The full list is in `.work/qa/uae/HARD-SENTENCES.md` (not committed).
+- Decisions taken (reviewer to confirm): fi keeps "Persianlahti" and sv "Persiska viken" for "the Gulf" (no neutral
+  short form); the other languages use a neutral form (Golf/Golfe/Zatoka/Záliv/Öböl/Gulfen). Place names follow the
+  English spelling with local endings in hu; cs declines Al Ajn as "do Al Ajnu"; Fujairah's own Sheikh Zayed Mosque is
+  kept apart from the Abu Dhabi Grand Mosque in every language.
+- For the reviewer: sv failed its first sample and passed the second narrowly (7 if unnatural wording is counted);
+  cs passed with 4, but 5 more rows had valid spelling variants (now unified), so a second cs sample would be prudent;
+  fi and pt passed at exactly 5.
+- For the English owner (not changed in the translations' source):
+  - ras-al-khaimah sources[1].supports gives Jais Flight minimum height 130 cm; the body, FAQ and sources[4] say 122 cm.
+  - "Jebel Hafit" and "Jebel Hafeet" are mixed in the English (the translations use Hafeet except in official names).
+  - German "Stand 28 November 2026:" sits in English source notes (fujairah-and-east-coast sources[18],
+    health-and-safety-uae sources[2], ras-al-khaimah sources[25], first-trip-uae sources[30]); should be "As of".
+- Tooling note: re-running `translation_batch.py apply` wipes keywords added directly to the uae-7-days / uae-10-days
+  overlays; re-add them after any re-apply.
+- Next stage: menavela-review-translation by an agent that did not translate or precheck. uae stays hidden.

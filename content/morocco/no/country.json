@@ -1,0 +1,43 @@
+{
+ "title": "Reiseguider til Marokko: Marrakech, Fès, Chefchaouen og Sahara | MenaVela",
+ "description": "Marokko-guider til Marrakech, Fès, Chefchaouen, Rabat, Essaouira, Høyatlas og Sahara ved Merzouga, med innreise, tog og busser, kostnader, sesonger, ramadan, mat og reiseruter på sju og ti dager.",
+ "heading": "Marokko",
+ "intro": "I Marokko ligger svært ulike reiser bare noen få dager fra hverandre: de befestede medinaene i Fès og Marrakech, den blå byen Chefchaouen i Rif-fjellene, hovedstaden Rabat ved Atlanterhavet, den vindfulle havnebyen Essaouira, landsbyene nedenfor Toubkal i Høyatlas, og kasbahene og sanddynene i sør ved Ait Ben Haddou og Merzouga. Disse guidene tar for seg innreise, hvordan tog, busser og sjåfører forbinder byene, hva en reise koster alt i alt, de beste månedene, ramadan og helligdagene, hva du bør spise, sikkerhet, og reiseruter på sju og ti dager.",
+ "regions": [
+  {
+   "slug": "north-and-imperial-cities",
+   "name": "Rabat, Fès og nord",
+   "intro": "Hovedstaden ved Atlanterhavet, den gamle medinaen i Fès og den blå byen Chefchaouen i Rif-fjellene."
+  },
+  {
+   "slug": "marrakech-atlas-and-coast",
+   "name": "Marrakech, Høyatlas og Essaouira",
+   "intro": "Den røde byen, berberlandsbyene nedenfor Toubkal og havnebyen Essaouira ved Atlanterhavet."
+  },
+  {
+   "slug": "south-and-sahara",
+   "name": "Sør og Sahara",
+   "intro": "Ouarzazate, den befestede landsbyen Ait Ben Haddou og sanddynene i Erg Chebbi ved Merzouga."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Reisemål",
+   "title": "Hvor du bør reise i Marokko",
+   "description": "Velg byene dine, hvor mange netter hver av dem trenger, og togene, bussene og veiene som forbinder dem."
+  },
+  {
+   "slug": "planning",
+   "name": "Planlegg reisen",
+   "title": "Ta de viktige valgene først",
+   "description": "Innreise, sesonger, transport, kostnader, ramadan og helligdager, mat, penger og sikkerhet."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reiseruter",
+   "title": "Ruter med tid til å bli",
+   "description": "Planer for sju og ti dager med nettene og reisedagene."
+  }
+ ]
+}

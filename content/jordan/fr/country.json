@@ -1,0 +1,43 @@
+{
+ "title": "Guides de voyage Jordanie : Pétra, Wadi Rum, mer Morte et Amman | MenaVela",
+ "description": "Guides de la Jordanie : Amman, Pétra, Wadi Rum, mer Morte, Aqaba, Jerash, Madaba, entrée, Jordan Pass, bus, voiture, coûts, saisons, cuisine, circuits de 7 et 10 jours.",
+ "heading": "Jordanie",
+ "intro": "La Jordanie est un pays compact que l'on traverse du nord au sud en une journée de route : Amman et la cité romaine de Jerash au nord, la mer Morte et les mosaïques de Madaba plus bas, et la cité taillée dans la roche de Pétra, le désert du Wadi Rum et la mer Rouge à Aqaba au sud. Ces guides présentent l'entrée et le Jordan Pass, la façon dont les bus, les taxis et les voitures de location relient les sites, ce que coûte un voyage tout compris, les meilleurs mois, le ramadan et les jours fériés, la cuisine, la sécurité et des itinéraires de sept et de dix jours.",
+ "regions": [
+  {
+   "slug": "amman-and-north",
+   "name": "Amman et le nord",
+   "intro": "La capitale, sa citadelle et son théâtre romain, et la cité romaine de Jerash à une heure au nord."
+  },
+  {
+   "slug": "dead-sea-and-kings-highway",
+   "name": "La mer Morte et la route des Rois",
+   "intro": "Le rivage le plus bas de la planète, Madaba, la ville des mosaïques, et le mont Nébo au-dessus de la vallée du Jourdain."
+  },
+  {
+   "slug": "petra-and-the-south",
+   "name": "Pétra, le Wadi Rum et Aqaba",
+   "intro": "La cité nabatéenne de Pétra, le désert rouge du Wadi Rum et Aqaba, le port de la mer Rouge."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinations",
+   "title": "Où aller en Jordanie",
+   "description": "Choisissez vos étapes, le nombre de nuits que chacune demande, et les routes et bus qui les relient."
+  },
+  {
+   "slug": "planning",
+   "name": "Préparer votre voyage",
+   "title": "Faites d'abord les choix importants",
+   "description": "Entrée et Jordan Pass, saisons, transports, coûts, ramadan et jours fériés, cuisine et sécurité."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinéraires",
+   "title": "Des itinéraires qui laissent le temps de séjourner",
+   "description": "Programmes de sept et de dix jours, avec leurs nuits et leurs jours de transfert."
+  }
+ ]
+}

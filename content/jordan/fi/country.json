@@ -1,0 +1,43 @@
+{
+ "title": "Jordanian matkaoppaat: Petra, Wadi Rum, Kuollutmeri ja Amman | MenaVela",
+ "description": "Jordanian oppaat Ammaniin, Petraan, Wadi Rumiin, Kuolleellemerelle, Akabaan, Jerashiin ja Madabaan: maahantulo ja Jordan Pass, bussit ja vuokra-autot, kulut, vuodenajat, ruoka sekä seitsemän ja kymmenen päivän reitit.",
+ "heading": "Jordania",
+ "intro": "Jordania on tiivis maa, jonka voi ylittää pohjoisesta etelään yhden päivän ajomatkalla: Amman ja roomalainen Jerashin kaupunki pohjoisessa, niiden alapuolella Kuollutmeri ja Madaban mosaiikit, ja etelässä kallioon hakattu Petran kaupunki, Wadi Rumin aavikko ja Punainenmeri Akabassa. Nämä oppaat käsittelevät maahantulon ja Jordan Passin, sen, miten bussit, taksit ja vuokra-autot yhdistävät nähtävyydet, mitä matka maksaa kaikkineen, parhaat kuukaudet, ramadanin ja juhlapyhät, mitä syödä, turvallisuuden sekä seitsemän ja kymmenen päivän reitit.",
+ "regions": [
+  {
+   "slug": "amman-and-north",
+   "name": "Amman ja pohjoinen",
+   "intro": "Pääkaupunki, sen sitadelli ja roomalainen teatteri sekä roomalainen Jerashin kaupunki tunnin matkan päässä pohjoisessa."
+  },
+  {
+   "slug": "dead-sea-and-kings-highway",
+   "name": "Kuollutmeri ja King's Highway",
+   "intro": "Maapallon alin ranta, Madaban mosaiikkikaupunki ja Nebovuori Jordanin laakson yllä."
+  },
+  {
+   "slug": "petra-and-the-south",
+   "name": "Petra, Wadi Rum ja Akaba",
+   "intro": "Nabatealaisten Petran kaupunki, Wadi Rumin punainen aavikko ja Punaisenmeren satamakaupunki Akaba."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Kohteet",
+   "title": "Minne mennä Jordaniassa",
+   "description": "Valitse kohteesi, kunkin tarvitsemat yöt sekä tiet ja bussit, jotka yhdistävät ne."
+  },
+  {
+   "slug": "planning",
+   "name": "Suunnittele matkasi",
+   "title": "Tee tärkeät valinnat ensin",
+   "description": "Maahantulo ja Jordan Pass, vuodenajat, liikenne, kulut, ramadan ja juhlapyhät, ruoka ja turvallisuus."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Matkasuunnitelmat",
+   "title": "Reitit, joilla ehtii viipyä",
+   "description": "Seitsemän ja kymmenen päivän suunnitelmat öineen ja siirtymäpäivineen."
+  }
+ ]
+}

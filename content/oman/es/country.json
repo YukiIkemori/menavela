@@ -1,0 +1,43 @@
+{
+ "title": "Guías de viaje de Omán: Muscat, Nizwa, las montañas y el desierto | MenaVela",
+ "description": "Guías de Omán sobre Muscat, Nizwa, Jebel Akhdar, Jebel Shams, Wahiba Sands, Sur y la playa de las tortugas de Ras al Jinz, Salalah y Musandam, con entrada al país, coches de alquiler y autobuses, costes, temporadas, Ramadán, comida e itinerarios de siete y diez días.",
+ "heading": "Omán",
+ "intro": "Omán es un viaje por carretera junto al mar Arábigo: la capital, Muscat, entre las montañas y la costa; en el interior, Nizwa, la ciudad del fuerte, y los pueblos en terrazas de Jebel Akhdar y Jebel Shams; las dunas anaranjadas de Wahiba Sands, y al este Sur, la ciudad donde se construyen dhows, con la playa de las tortugas de Ras al Jinz. Muy al sur está Salalah con su monzón de verano, y al norte, los fiordos de Musandam. Estas guías cubren la entrada al país, los coches de alquiler y los autobuses, lo que cuesta un viaje con todo incluido, los meses más frescos, el Ramadán y los festivos, qué comer, la seguridad e itinerarios de siete y diez días.",
+ "regions": [
+  {
+   "slug": "muscat-and-the-east",
+   "name": "Muscat, Sur y Wahiba Sands",
+   "intro": "La capital y su puerto antiguo, la carretera de la costa hasta Sur y Ras al Jinz, y las dunas de la Sharqiya."
+  },
+  {
+   "slug": "nizwa-and-the-mountains",
+   "name": "Nizwa y los montes Hajar",
+   "intro": "El fuerte y el zoco de Nizwa y las altas mesetas de Jebel Akhdar y Jebel Shams."
+  },
+  {
+   "slug": "dhofar-and-musandam",
+   "name": "Salalah y Musandam",
+   "intro": "Dos enclaves a los que se llega en avión: la costa monzónica de Dhofar, en el sur, y los fiordos de Musandam, en el estrecho de Ormuz."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinos",
+   "title": "Adónde ir en Omán",
+   "description": "Elige tus bases, las noches que necesita cada una y las carreteras que las unen."
+  },
+  {
+   "slug": "planning",
+   "name": "Planifica tu viaje",
+   "title": "Toma primero las decisiones importantes",
+   "description": "Entrada, temporadas, coches de alquiler, costes, Ramadán y festivos, comida, dinero y seguridad."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerarios",
+   "title": "Rutas con tiempo para quedarse",
+   "description": "Planes de siete y diez días con sus noches y sus jornadas de conducción."
+  }
+ ]
+}
