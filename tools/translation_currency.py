@@ -111,6 +111,12 @@ def number_context_text(text, lang='en'):
         return match.group().replace(',', ';')
 
     text = identifiers.sub(separate_identifiers, text)
+    # A route or line number followed by a separate price is an identifier,
+    # not a suffix-code amount: "(route 202, AED 80.75)".
+    text = re.sub(
+        r'(?i)\b((?:routes?|lines?|ligne|linea|l[ií]nea|linha|linie|linje|lijn|'
+        r'rute|linja|linia|linka|j[áa]rat|ruta|rut[ăa]|bus)\s+\d+)\s*,(?=\s*(?:'
+        + CURRENCY.pattern + r'))', r'\1;', text)
     if lang != 'en':
         return text
     grouped = re.compile(r'(?<![\d.,])\d{1,3}(?:,[ \t\u00a0\u202f]+\d{3})+(?!\d)')
@@ -148,6 +154,10 @@ def number_context_text(text, lang='en'):
         # amount followed by a second price: "LKR 850, 450 and 220 rupees".
         conjunctions = '|'.join(re.escape(w) for words in CONFIG['list_words'].values() for w in words)
         if re.match(r'\s+(?:and|or|' + conjunctions + r')\s+\d', after, re.I):
+            return match.group()
+        # A list of price ranges is not one grouped amount:
+        # "TRY 200–400, 400–600" is two ranges, not TRY 400400.
+        if re.search(r'[-–—]\s*\Z', before) and re.match(r'\s*[-–—]\s*\d', after):
             return match.group()
         clause = re.split(r'[;!?\n]', before)[-1]
         inherited_money = bool(CURRENCY.search(clause) and (
