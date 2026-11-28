@@ -181,3 +181,51 @@ Next: `menavela-review-translation` by an agent that did not precheck, then `men
   to each other, so publish them together.
 - Blocked or not found: whc.unesco.org (403, not tried again), egymonuments.gov.eg Memphis page (not found),
   viator.com (not opened). The Commons API rate-limited two licence checks, repeated later.
+
+
+## Cross-country and theme guides (English reviewed) (2026-11-28)
+
+- Branch `x32-egypt`. Independent check of `egypt-14-days` and `day-trips-from-cairo` by an agent that did not write
+  them (skills `menavela-precheck-english` and `menavela-review-english`, these two guides only). Both are marked
+  reviewed (`review.status: published`, `factCheckedOn`, `photosApprovedOn`, `offersCheckedOn` 2026-11-28; registry
+  `published`). Egypt stays **hidden**; nothing was translated or published.
+- Claims ledger (`docs/precheck/egypt/english-claims.json`): 264 current claims for the two guides. `egypt-14-days`
+  181 (ok 106, general 74, unverifiable 1); `day-trips-from-cairo` 83 (ok 65, general 18). 27 old sentences fixed and
+  1 softened (in `resolved`), none removed. Every cited source was opened on 2026-11-28; 166 of 171 evidence quotes
+  were found on their pages by script and 5 were read by hand (the ministry's 2024 ticket PDF, the scanned EEAA
+  decree, one page that answered empty on the second fetch). The itinerary's `general` share is over 25% like the
+  seven- and ten-day guides: the at-a-glance lines and night markers.
+- **Abu Simbel (decision).** France formally advises against road travel outside towns at night, even with a
+  reputable agency; the UK says not to drive outside main cities and resorts at night; Germany says to avoid night
+  drives. The 14-day plan therefore flies on day 6 (Luxor and Aswan Travel's flying day, USD 625 per adult for two)
+  and recommends Wednesday or Friday sailings, so that day 6 has a flight. The 04:30 road trip stays only as a priced
+  fact; the road is offered in daylight with a hired car. All-in total: about EGP 167,000 per person (was 141,300).
+  The route-map leg is now a flight; the Viator car tour was replaced by the flight day already accepted in
+  `abu-simbel`.
+- Other fixes: Fayoum paragraph and FAQ (France allows the Valley of the Whales and advises against going further
+  into the desert; the draft said France advised against the valleys' side of Fayoum); Memphis price now from the
+  ministry's ticket site (`egymonuments.com/details/Memphis`: EGP 200, last entry 16:00); Dahshur last entry 16:00;
+  CBE source URL (the draft cited the average-market page, 54.8695, for the 54.9097 rate); Luxor Museum evening hours
+  by season; felucca (two-hour trip, about one hour on the water); the 41 °C figure is Luxor's only; night-driving
+  advice now names the UK, France and Germany; two unsourced descriptions replaced.
+- Advisories read on 2026-11-28: GOV.UK (main, safety, entry), Auswärtiges Amt (Stand 28.11.2026), France Diplomatie
+  (updated 05/03/2026), travel.gc.ca (updated 26 May 2026). No stop, base, offer or transfer lies in an area any of
+  them advises against; the Abu Simbel flight and the daylight road both stay on the line Canada names.
+- Editor read (`briefs/editor.md`, by the checker itself, no worker available): 8.5 for each after one fix round.
+- Gate: `article_check` OK for both; `edition_lint egypt` 0 errors (5 warnings, none on these guides); generate +
+  validate pass (1983 pages, 0 indexable, 127 published articles); unit tests 320 OK; `claims.py check` passes for the
+  two guides. Route map rendered and viewed in English.
+- Photos: all ten viewed; licences, sha1 and warning templates read on Commons for nine (the API rate-limited the
+  tenth, `egypt-14-days-4`). Offers by search only; viator.com was not opened.
+- Open items:
+  - The reviewed guides `abu-simbel`, `aswan`, `egypt-7-days`, `egypt-trip-cost` and `best-time-egypt` still present
+    the pre-dawn road trip as the usual way (with the advisory sentence). Decide whether they follow the 14-day guide.
+  - `aswan` says "two-hour sail" for the felucca; the operator's page gives a two-hour trip with about one hour afloat.
+  - `festivals-and-events-egypt` has one sentence that is not in the ledger (`claims.py check egypt` reports it; it
+    was so before this check).
+  - Aracan Eatabe at USD 66 is one of several KAYAK rates (from USD 31), not the cheapest like the other hotels.
+  - No published price for a daylight car from Aswan to Abu Simbel or for a car and driver to Saqqara and Dahshur.
+  - The Giftun fee increase was postponed to mid-December 2026: recheck then. The Great Pyramid's midday closure and
+    the extra tomb tickets rest on the ministry's 2024 list only. uber.com refused the check (EGP 293 not re-read).
+  - The two guides link to each other: translate and publish them together.
+- Next: `menavela-translate` for the two guides from this commit.
