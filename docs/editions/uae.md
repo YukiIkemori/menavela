@@ -21,3 +21,28 @@
 - Advisory claims to confirm: Germany against non-essential travel, Australia "reconsider" (entry, health).
 - Closures from news only: Museum of the Future galleries, Burj Al Arab (dubai).
 - festivals-and-events-uae needs re-tensing after January 2027.
+
+## English precheck (Claude, 2026-11-28)
+
+- Stage: **english-prechecked**. Branch `claude/project-thread-gcvzqk`, precheck commit on top of the writer head
+  96b4571 of `claude/project-thread-2cf5sj`. Next: the independent review, then merge.
+- Guides checked: all 21. Ledger `docs/precheck/uae/english-claims.json`: 1,478 live claims (ok 1,225, general 241,
+  unverifiable 12) plus 387 resolved (fixed 314, softened 58, removed 15; 44 of them reconstructed by the sweep
+  without quotes, marked so in their notes). `claims.py check uae`: 0 problems. edition_lint 0/0/0.
+- Two rounds per guide (claims against official pages with quotes; reader-voice rewrite with one idea per sentence
+  and a second verdict pass), then a consistency sweep over all 21. Each guide's review.notes has a "Prechecked by
+  Claude (Opus) on 2026-11-28" line with its own open items.
+- Sweep decisions: one advisory paragraph (owner health-and-safety-uae; Australia's WebFetch-only "reconsider" cut);
+  Etihad Rail Abu Dhabi–Fujairah from 30 Jun 2026, Dubai from 30 Sep 2026, "from AED 39 Comfort / AED 109 Premium
+  across the network"; no Louvre adult price anywhere (official site 403); Grand Mosque AED 10 for visitors from
+  outside the UAE, open to 20:30 with last entry 20:00 (FAQ and opening-hours pages; the visiting-hours page says
+  21:00 / 20:30 — reviewer to decide); cash rule AED 60,000 per traveller aged 18+; RAKTA RAK–Abu Dhabi AED 50;
+  budgets owned by uae-trip-cost (AED 1,830 / 2,890 / 6,020 per person; 260 / 410 / 860 a day); destination guides
+  carry areas only (named hotels removed from sharjah, liwa, hatta, ras-al-khaimah, fujairah).
+- Sample: seed 4127, 40 `ok` claims rechecked by a fresh worker: 39 agree, 1 miss (Sandy Beach day pass holiday price
+  existed only in page code; cut). One caveat (Dubai abra AED 1 is the Bur Dubai station route) fixed.
+- Open for the reviewer / Yuki: Sandy Beach Hotel still named in fujairah as the only Snoopy Island day-pass venue
+  (scope call); Sharjah food box has four items at Arabian Tea House (max two per business); RAK bus "hourly"
+  (tourism board) vs "19 trips a day" (RAKTA news); abaya loan rests on The National; KAYAK rates are snapshots for
+  default dates; 10 hotel street addresses area-level only (marriott.com, rixos.com no text); area maps and the
+  first-trip route map not built; Viator offers not opened.
