@@ -150,3 +150,35 @@
 | cs | 31128112 | 0 / 0 | PASS | 2 |
 | hu | 31128113 | 0 / 0 | PASS | 2 |
 | ro | 31128114 | 0 / 0 | PASS | 10 |
+
+## Cross-country and theme guides (English drafted) (2026-11-28)
+
+- Stage for this guide only: **english-drafted** (`review.status: drafted`, registry `drafted`, no `factCheckedOn`,
+  not translated, not built). Branch `x32-jordan`. The 20 reviewed guides are unchanged.
+- Slug: `jordan-and-egypt-14-days` (itineraries): 14 days / 13 nights, in at CAI, out at AMM. Egypt 7 nights
+  (Giza 2, Luxor 2, Aswan 2, Downtown Cairo 1) as in egypt-7-days plus a Cairo night; Jordan 6 nights (Amman 2,
+  Wadi Musa 2, Wadi Rum 1, Dead Sea 1) as in jordan-7-days. Route map `routemaps/jordan-and-egypt-14-days.json`
+  (checked in en, de, pl), 6 photos, 8 named hotels (the four Egyptian ones with `"country": "egypt"`), 5 Viator
+  offers reused from the two reviewed 7-day guides.
+- Advisory decision: the two countries are joined by the Cairo-Amman flight. The Aqaba-Nuweiba ferry and the road
+  across Sinai are described and left out: France advises against Aqaba except for an imperative reason, Canada asks
+  for vigilance at Aqaba port, and the Nuweiba-Cairo roads cross the Sinai interior (UK all but essential north of
+  the St Catherine-Nuweiba road except the coasts; Canada north of St Catherine-Nuweiba-El Tor; Germany warns
+  against the Suez-Taba road and against unaccompanied overland trips in South Sinai; France formally against Sinai
+  north of Suez-Taba). All eight advisory pages were read on 2026-11-28.
+- Gate: article_check reports only the expected missing `factCheckedOn`; edition_lint 0 errors (3 warnings, all
+  "WhatsApp" in the older guides' sources); generate + validate pass (1981 pages; with the draft switched to
+  published for a test build, 1982 pages validated, then switched back).
+- Open items: (1) the blind editor score was not run (the writer's session could not start a worker);
+  (2) Cairo-Amman flight facts rest on KAYAK's route page (no airline page readable); (3) AB Maritime's fare and
+  nightly 23:30 sailing are carried from the aqaba guide, not re-read (the page showed no price block), and the
+  entry guides call the schedule weekly; (4) GOV.UK gives USD 30 and AB Maritime USD 25 for the visa at Nuweiba
+  port, both stated; (5) the open-jaw flight from home is a modelled GBP 500, not a quoted fare; (6) Egypt food
+  EGP 800 a day and Jordan JOD 25 a day are the reviewed guides' estimates; no Egyptian SIM price; (7) 76 sources,
+  most carried over from the two reviewed itineraries with the same check date; (8) "the roads from Nuweiba cross
+  the interior of Sinai" is from the map, not an official page; (9) `content/jordan/routes.json` does not exist, so
+  no "where to go next" row was added, and no existing guide links to the new one yet (it is a draft: add
+  `related` links from jordan-7-days / jordan-10-days when it is reviewed).
+- Blocked or unreadable, never worked around: rj.com route pages (Page Not Found), egyptair.com destinations (File
+  Not Found), flightsfrom.com (bot wall), info.flightmapper.net (500/503), viator.com, travel.state.gov; cbj.gov.jo
+  shows no rates to scripts (rates carried from the reviewed guides).
