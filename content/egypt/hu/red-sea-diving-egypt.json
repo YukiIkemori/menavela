@@ -64,7 +64,7 @@
    "title": "Búvárkodás tanulása: próbamerülés vagy Open Water tanfolyam",
    "paragraphs": [
     "A **próbamerülés** felügyelt első lélegzetvétel a víz alatt egy oktatóval, tanfolyam és minősítés nélkül. A Diving Around Hurghada parti próbamerülést €40-ért, egyetlen hajós próbamerülést €45-ért, kétmerüléses próbamerülést pedig €55-ért kínál. Discover Scuba programja, amely egy elméleti foglalkozásból, egy házizátonyon vagy medencében tartott foglalkozásból, egy vezetett nyíltvízi merülésből és egy részvételi igazolásból áll, €150-be kerül.",
-    "Az **Open Water tanfolyam** olyan minősítést ad, amellyel a világon bárhol merülhet egy társsal 18 m-ig. A Diving Around Hurghada a PADI- és az SSI-tanfolyamért egyaránt €350-et kér, és szerinte a PADI-tanfolyam nagyjából három napig tart, attól függően, hogyan halad. Az SSI saját tanfolyami előírásai 10 éves minimális életkort, hat elméleti foglalkozást, hat medencés vagy zártvízi foglalkozást és négy nyíltvízi merülést, 18 m-es maximális képzési mélységet és 16–32 óra javasolt időtartamot írnak elő. Úszni tudó, megfelelő erőnlétű állapotban kell lennie, és a nyíltvízi merülések előtt vízbiztonsági felmérésen vesz részt, amely egy úszásból és egy túlélési lebegésből áll.",
+    "Az **Open Water tanfolyam** olyan minősítést ad, amellyel a világon bárhol merülhet egy társsal 18 m-ig. A Diving Around Hurghada a PADI- és az SSI-tanfolyamért egyaránt €350-et kér, és szerinte a PADI-tanfolyam nagyjából három napig tart, attól függően, hogyan halad. Az SSI saját tanfolyami előírásai 10 éves minimális életkort, hat elméleti foglalkozást, hat medencés vagy zártvízi foglalkozást és négy nyíltvízi merülést, 18 m-es maximális képzési mélységet és 16–32 óra javasolt időtartamot írnak elő. Olyan erőnlétben kell lennie, hogy biztonságosan ússzon, és a nyíltvízi merülések előtt vízbiztonsági felmérésen vesz részt, amely egy úszásból és egy túlélési lebegésből áll.",
     "A tanfolyamot a hét elejére foglalja, hogy a rossz idő egy tartaléknapjába kerüljön, ne a minősítésébe. A francia utazási tanácsok szerint Egyiptomban évente több halálos búvárbaleset történik amiatt, hogy a búvárok rosszul mérik fel fizikai állapotukat. Ha szív-, tüdő- vagy fülbetegsége van, utazás előtt forduljon orvoshoz, ne az első merülés után."
    ]
   },
@@ -136,7 +136,7 @@
   },
   {
    "q": "Megtanulhatok búvárkodni Egyiptomban?",
-   "a": "Igen. A Diving Around Hurghada €350-et kér a PADI vagy SSI Open Water tanfolyamért, és szerinte a PADI-tanfolyam nagyjából három napig tart. Az SSI 10 évben szabja meg a minimális életkort, és úszni tudó, megfelelő erőnlétű állapotban kell lennie."
+   "a": "Igen. A Diving Around Hurghada €350-et kér a PADI vagy SSI Open Water tanfolyamért, és szerinte a PADI-tanfolyam nagyjából három napig tart. Az SSI 10 évben szabja meg a minimális életkort, és olyan erőnlétben kell lennie, hogy biztonságosan ússzon."
   },
   {
    "q": "Mi kell egy búvárszafari-hajós úthoz a Brothers és a Daedalus felé?",
@@ -293,7 +293,7 @@
    "caption": "Antiaszok és kemény korallok az Elphinstone-zátony letörésén, a déli part előtti búvárszafari-helyszínen"
   },
   "red-sea-diving-egypt-3": {
-   "alt": "Tengerifű-mezőn legelő dugong Marsa Alam közelében, mellette sárga csíkos aranymakrélák úsznak",
+   "alt": "Tengerifű-mezőn legelő dugong Marsa Alam közelében, mellette sárga csíkos tüskésmakrélák (Gnathanodon speciosus) úsznak",
    "caption": "Dugong a tengerifüvön Marsa Alam közelében, a Vörös-tenger azon kevés helyeinek egyikén, ahol még élnek"
   },
   "red-sea-diving-egypt-4": {
@@ -306,8 +306,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)"
+  "translator": "Claude (Opus)",
+  "reviewedAt": "2026-11-28"
  }
 }
