@@ -113,5 +113,6 @@ a perfect half-guide. Report back: per slug, checks result, photos count, source
   Jerash is "about 45 km" from Amman.
 - Auswärtiges Amt: use .../jordaniensicherheit/218008 (the -212756 link redirects elsewhere). Canada also covers all
   areas east of Ruwaished. custodia.org is 403: Vatican News (Jan 2026) is the readable stand-in for Mount Nebo.
-- KAYAK weeknight averages, stars and landmarks are NOT sources: use the hotel's own site, or a price band without a
-  figure. In budgets, a room without a hotel-site rate is left out of the total and said plainly.
+- (Corrected) A dated booking-site rate for a named hotel IS allowed (rules: write "about", say it is a booking-site
+  rate, keep the date). A booking site may NOT supply stars, addresses, landmarks, distances or descriptions as facts.
+  Car hire and flights: operator first, otherwise a dated range from listings.
