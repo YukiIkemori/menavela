@@ -5,7 +5,7 @@
  "name": "Salud y seguridad en Turquía",
  "province": "Turquía",
  "title": "¿Es seguro viajar a Turquía? Fronteras, terremotos, timos, hospitales y leyes",
- "description": "Dónde ponen los límites los gobiernos británico, alemán y canadiense en Turquía, más el 112, terremotos, agua del grifo, el mar, timos en Estambul, leyes y hospitales.",
+ "description": "Qué desaconsejan los gobiernos británico, alemán y canadiense en Turquía, más el 112, terremotos, agua del grifo, el mar, timos en Estambul, leyes y hospitales.",
  "searchIntent": "es seguro viajar a Turquía, Turquía recomendaciones de viaje frontera con Siria, Turquía recomendaciones de viaje Canadá Alemania, Turquía número de emergencias 112, terremotos Turquía Estambul AFAD, se puede beber agua del grifo en Turquía, timo del bar Estambul Beyoğlu, timo del taxi Estambul, metanol Turquía alcohol, exportar antigüedades Turquía cárcel, ley insultar a Atatürk, normas drones Turquía registro, seguro de viaje Turquía tarjeta sanitaria europea, hospitales en Turquía para turistas, rabia perros callejeros Turquía, corrientes de resaca playas Turquía",
  "intro": "La mayoría de los viajes a Turquía se tuercen por motivos corrientes: una cuenta de bar en Beyoğlu que multiplica lo que valían las copas, un móvil robado en un tranvía abarrotado, un problema de estómago por el agua del grifo, una corriente de resaca frente a la playa de un complejo turístico, una bonita moneda antigua en la maleta al llegar al aeropuerto. Las zonas sobre las que advierten los gobiernos están en el extremo sureste, a lo largo de las fronteras con Siria e Irak, muy lejos de Estambul, Capadocia y las costas. Esta guía explica esos límites y después el 112, los terremotos, el agua y el calor, el mar, los timos, las leyes, el seguro y los hospitales.",
  "answer": "El Reino Unido desaconseja todo viaje a menos de 10 km de la frontera siria, y Alemania los viajes que no sean imprescindibles a las zonas fronterizas con Siria e Irak. Canadá desaconseja todo viaje a menos de 10 km de las fronteras siria e iraquí. Estambul, Capadocia, el Egeo y la Costa Turquesa están lejos de estas zonas. Marca el **112** para policía, ambulancia o bomberos. Contrata un seguro con repatriación médica: las tarjetas GHIC y EHIC (la tarjeta sanitaria europea) no son válidas en Turquía, y los hospitales privados suelen pedir un depósito antes del tratamiento. Bebe agua embotellada. En Estambul, toma un taxi con taxímetro o pedido por aplicación: con la tarifa del ayuntamiento vigente desde el 20 de julio de 2026, el taxímetro arranca en 71,94 TRY y suma 47,92 TRY por kilómetro.",
@@ -23,7 +23,7 @@
  ],
  "sections": [
   {
-   "title": "Dónde ponen los límites los gobiernos",
+   "title": "Qué desaconseja cada gobierno",
    "paragraphs": [
     "Los gobiernos británico, alemán y canadiense desaconsejan viajar solo a partes del extremo sureste, no a Turquía en su conjunto. El Reino Unido desaconseja todo viaje a menos de 10 km de la frontera siria, y Alemania los viajes que no sean imprescindibles a las zonas fronterizas con Siria e Irak. En la frontera con Siria, Alemania menciona en concreto las provincias turcas de Şanlıurfa y Mardin. Canadá desaconseja todo viaje a menos de 10 km de las fronteras con Siria e Irak, y los viajes que no sean imprescindibles a las provincias de Hakkari y Şırnak.",
     "Para el resto del país, Canadá pide «un alto grado de precaución» por el terrorismo y la posibilidad de manifestaciones multitudinarias. Ninguno de los lugares de nuestras guías de Turquía está en las zonas anteriores. La provincia de Hatay limita con Siria y fue golpeada por los terremotos de febrero de 2023. El Reino Unido advierte de que las carreteras de Hatay que llevan hacia la frontera pueden cerrarse con poca antelación.",
@@ -265,8 +265,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

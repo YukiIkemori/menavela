@@ -5,7 +5,7 @@
  "name": "Egypti kymmenessä päivässä",
  "province": "Kairon, Assuanin, Luxorin ja Punaisenmeren reitti",
  "title": "Egypti 10 päivässä: Kairo, Niilin risteily Assuanista Luxoriin ja Punainenmeri",
- "description": "Yhdeksän yötä: kolme Kairossa Gizaa ja Suurta egyptiläistä museota varten, yksi Assuanissa, kolme Niilin risteilyllä Luxoriin ja kaksi Hurghadassa – lähtöpäivät ja kulut.",
+ "description": "Yhdeksän yötä: kolme Kairossa Gizaa ja Suurta egyptiläistä museota varten, yksi Assuanissa, kolme Niilin risteilyllä Luxoriin ja kaksi Hurghadassa; risteilypäivät, kulut.",
  "searchIntent": "Suunnittele kymmenen päivän ja yhdeksän yön Egyptin-matka, jossa ovat Kairo ja Giza, Niilin risteily Assuanista Luxoriin ja Punainenmeri Hurghadassa",
  "intro": "Kymmenessä päivässä Egyptiä ehtii kokea kiireettä. Saat kolme täyttä päivää Kairolle ja pyramideille, Assuanin ja Luxorin välisen joen risteilyaluksen kannelta ja kaksi rauhallista päivää Punaisenmeren rannalla ennen kotilentoa. Reitti kulkee yhteen suuntaan: lentäen etelään Kairosta Assuaniin, sitten pohjoiseen jokea alas Luxoriin ja aavikon poikki rannikolle. Nukut kolme yötä Kairossa, yhden Assuanissa, kolme laivalla ja kaksi Hurghadassa. Lyö ensin lukkoon risteilyn viikoittainen lähtöpäivä, koska muu suunnitelma määräytyy sen mukaan.",
  "answer": "Varaa yhdeksän yötä: kolme Kairossa, yksi Assuanissa, kolmen yön risteily Assuanista Luxoriin ja kaksi Hurghadassa, ja lennä kotiin Hurghadasta päivänä 10. Luxor and Aswan Travelin kolmen yön risteily lähtee Assuanista maanantaisin, keskiviikkoisin ja perjantaisin, joten aloita matka torstaina, lauantaina tai maanantaina. Tavallinen kahden hengen hytti maksaa syyskuusta huhtikuuhun USD 1 075 henkeä kohden, ja hintaan sisältyvät ateriat, opastetut käynnit ja pääsyliput. Giza maksaa ulkomaiselle aikuiselle EGP 700 ja Suuri egyptiläinen museo EGP 1 830. Varaa ensin risteily, sitten Kairon–Assuanin lento ja museon aikaan sidottu lippu osoitteesta tickets.gem.eg.",
@@ -100,7 +100,7 @@
    "title": "Viisumi, turvallisuus ja käteinen tällä reitillä",
    "paragraphs": [
     "Tarkista [maahantulo-oppaastamme](egypt/entry-egypt), tarvitseeko passisi viisumin. Kertamaahantuloon oikeuttava saapumisviisumi maksaa hyväksytyillä lentoasemilla USD 30 käteisellä, ja se on voimassa enintään 30 päivää. Kairon kansainvälisellä lentoasemalla, jonne tämä reitti saapuu, se on digitaalinen viisumi, joka maksaa USD 36, sisältäen USD 6:n palvelumaksun, ja se maksetaan kortilla automaateilla tai käteisellä pankkitiskeillä. Osoitteesta visa2egypt.gov.eg haettava e-viisumi maksaa kertamaahantuloon USD 30, ja se maksetaan kortilla ennen lentoa.",
-    "Reitti pysyy Kairossa, Niilin laaksossa ja Punaisenmeren lomakohteessa Hurghadassa. Britannian hallitus kehottaa välttämään kaikkea paitsi välttämätöntä matkustamista Niilin laakson ja Niilin suiston länsipuoliselle alueelle, mutta mainitsee poikkeuksina muun muassa Luxorin, Assuanin, Abu Simbelin ja Kuninkaiden laakson, joten tämä reitti pysyy sen varoitusten ulkopuolella. Muut hallitukset vetävät omat rajansa; [terveys- ja turvallisuusoppaamme](egypt/health-and-safety-egypt) esittelee neuvot.",
+    "Reitti pysyy Kairossa, Niilin laaksossa ja Punaisenmeren lomakohteessa Hurghadassa. Britannian hallitus kehottaa välttämään kaikkea paitsi välttämätöntä matkustamista Niilin laakson ja Niilin suiston länsipuoliselle alueelle, mutta mainitsee poikkeuksina muun muassa Luxorin, Assuanin, Abu Simbelin ja Kuninkaiden laakson, joten tämä reitti pysyy sen varoitusten ulkopuolella. Muiden hallitusten linjaukset ovat omanlaisiaan; [terveys- ja turvallisuusoppaamme](egypt/health-and-safety-egypt) esittelee neuvot.",
     "Pidä mukana Egyptin puntia pieninä seteleinä juomarahoja, takseja ja laivalla juotavia juomia varten. Ministeriön kohteiden lipputiskit hyväksyvät Visan ja Mastercardin. [Rahaoppaamme](egypt/money-egypt) kertoo pankkiautomaateista ja juomarahoista."
    ]
   }
@@ -416,8 +416,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

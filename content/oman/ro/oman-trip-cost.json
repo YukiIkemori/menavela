@@ -5,7 +5,7 @@
  "name": "Costul unei călătorii în Oman",
  "province": "Oman",
  "title": "Cât costă 7 zile în Oman? Trei bugete pentru două persoane",
- "description": "Circuit de o săptămână prin Oman cu mașină închiriată: circa OMR 215 de persoană (buget), OMR 275 (mediu), OMR 480 (confort) în doi, plus circa OMR 12 fiecare pe benzină.",
+ "description": "O săptămână în Oman cu mașină închiriată: circa OMR 215 de persoană (buget), OMR 275 (mediu) sau OMR 480 (confort), doi în cameră, plus OMR 12 de persoană pe benzină.",
  "searchIntent": "Cât costă o călătorie de 7 zile în Oman: un buget complet pentru Muscat, Nizwa, Wahiba Sands și Sur la nivelurile buget redus, categorie medie și confort, cu camere, mâncare, mașină închiriată, combustibil, bilete și zborul din Londra.",
  "intro": "Majoritatea primelor călătorii în Oman sunt un circuit de o săptămână cu mașina închiriată, pornind din Muscat: două nopți în capitală, două la Nizwa, sub munți, o noapte într-o tabără în deșertul Wahiba Sands și o noapte la Sur, pentru broaștele țestoase de la Ras al Jinz. Camerele și mașina sunt costurile mari, iar tabăra din deșert este cea mai scumpă noapte la fiecare nivel. Acest ghid calculează costul circuitului la trei niveluri, cu toate camerele, mesele, mașina și biletele incluse, apoi adaugă zborul din Londra.",
  "answer": "Șapte zile și șase nopți în Oman costă circa **OMR 215 de persoană la buget redus**, **OMR 275 la categoria medie** sau **OMR 480 la confort**, pentru două persoane care împart o cameră. Suma acoperă toate camerele, trei mese pe zi, un SUV închiriat de la aeroportul din Muscat, obiectivele turistice și o rezervă de 10%; combustibilul pentru circuit adaugă circa OMR 12 de persoană, la OMR 0,229 litrul de benzină M91. Marea Moschee Sultan Qaboos percepe o taxă de intrare de OMR 8, iar observarea broaștelor țestoase la Ras al Jinz costă OMR 12 pentru fiecare turist adult (de la 12 ani în sus). Un zbor dus-întors din Londra, la circa GBP 550, adaugă circa OMR 280 de persoană, așa că săptămâna la categoria medie ajunge la circa OMR 567 de persoană cu tot cu combustibil și zbor. Rezervați mai întâi tabăra din deșert împreună cu transferul de la șosea, observarea broaștelor țestoase de la Ras al Jinz (prin biroul de rezervări al rezervației, telefonic sau prin e-mail) și mașina.",
@@ -303,8 +303,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

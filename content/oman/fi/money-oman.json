@@ -5,7 +5,7 @@
  "name": "Raha ja maksaminen Omanissa",
  "province": "Oman",
  "title": "Käteistä vai korttia Omanissa? Rialit, baisat, automaatit ja ALV",
- "description": "Maksaminen Omanissa: rialin arvo, missä kortit ja automaatit toimivat, rahanvaihto lentoasemalla, ALV ja polttoaine, ennen lähtöä maksettavat sakot ja vanhat setelit.",
+ "description": "Maksaminen Omanissa: rialin arvo, missä kortit ja automaatit toimivat, rahanvaihto kentällä, ALV ja polttoaine, sakot ennen lähtöä ja kotiin jätettävät vanhat setelit.",
  "searchIntent": "voiko Omanissa maksaa kortilla, Omanin rial dollareina, OMR baisa, pankkiautomaatit Muscatin lentoasema, rahanvaihto Muscatin lentoasema, käteistä vai korttia Omanissa, debit-kortti Oman, ALV Oman 5 % hotellit, turistien ALV-palautus Oman, bensan hinta Oman, vanhat Omanin setelit poistettu käytöstä, tippaaminen Omanissa, maksamattomat liikennesakot Omanista lähtiessä, paljonko käteistä Omaniin",
  "intro": "Omanissa on helppo maksaa: luottokortit käyvät laajasti, ja lentoaseman ja kaupunkien pankkiautomaateista saa rialeja. Muutama asia yllättää silti matkailijan. Hinnat merkitään kolmen desimaalin tarkkuudella, vanhemmat setelit eivät enää ole laillisia maksuvälineitä, saksalaisia girocard-debit-kortteja ei hyväksytä, ja maksamattomat liikennesakot voivat estää maasta lähtemisen. Tässä oppaassa käydään läpi valuutta, kortit ja pankkiautomaatit, rahanvaihtopaikat, muutaman arkisen asian hinta, arvonlisävero ja se, mitä kannattaa hoitaa ennen kotilentoa.",
  "answer": "Ota mukaan Visa- tai Mastercard-luottokortti ja toinen kortti varalle. Nosta rialeja pankkiautomaatista Muscatin kansainvälisen lentoaseman saapuvien aulassa: Bank Muscatilla, Bank Dhofarilla, NBO:lla ja Bank Suharilla on siellä automaatit, ja rahanvaihtotiskit ovat auki ympäri vuorokauden. Omanin rial (OMR) jakautuu 1 000 baisaan ja on arvoltaan noin USD 2,60, joten OMR 0,229 tarkoittaa 229 baisaa. Kaksi hintaa suuntaa antamaan: M91-bensiini maksaa OMR 0,229 litralta, hinta, jossa hallitus on pitänyt sen lokakuusta 2021, ja Muscatin kansallismuseo perii ulkomaisilta kävijöiltä OMR 5, jonka voi maksaa Visalla tai Mastercardilla. Pidä mukana hieman käteistä kylien kauppoja, souqeja ja pieniä kahviloita varten. Arvonlisävero on 5 %, ja sitä peritään myös hotellimajoituksesta. Maksa vuokra-auton mahdolliset liikennesakot ennen kuin lähdet maasta.",
@@ -222,8 +222,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

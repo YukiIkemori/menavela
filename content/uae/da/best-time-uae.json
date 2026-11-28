@@ -8,7 +8,7 @@
  "description": "Vælg datoer til UAE måned for måned: Dubais maksimumtemperaturer, de kølige måneder fra november til marts, sommervarmen, ramadan og eid i 2027, skoleferier og bjergene.",
  "searchIntent": "Bedste måneder at besøge UAE: vejret i den kølige sæson, sommervarmen, ramadan og eid i 2027, skoleferier og havtemperaturen",
  "intro": "I UAE handler spørgsmålet om vejret om varme, ikke regn, og spørgsmålet om kalenderen koger ned til ramadanen, de to eid-højtider og skoleferierne. Denne guide vurderer hver måned til en syvdagesrejse til Dubai og Abu Dhabi eller den tidagesrute, der tilføjer Ras Al Khaimah og Al Ain, og fortæller, hvad hver årstid betyder på stranden, i byerne og i bjergene.",
- "answer": "Tag af sted mellem november og marts, hvor Dubais gennemsnitlige maksimumtemperaturer ligger fra 24 °C i januar til 30,5 °C i november; Abu Dhabis turistmyndighed udpeger december som den bedste måned. Book seks nætter (4 i Dubai, 2 i Abu Dhabi) eller ni med Ras Al Khaimah og Al Ain, og book fly og værelser først omkring nationaldagen, nytår og eid-højtiderne. Oktober og april er allerede varme midt på dagen med gennemsnitlige maksimumtemperaturer på 35,1 °C og 32,4 °C. Undgå maj til september: Dubais gennemsnitlige maksimumtemperaturer når 38,8 °C til 40,6 °C fra juni til september, og fra 15. juni til 15. september er udendørs arbejde forbudt ved lov fra 12:30 til 15:00. Ramadanen 2027 ventes at begynde omkring den 7. februar. Den Store Moské koster AED 10 for besøgende uden for UAE, og bussen mellem Dubai og Ras Al Khaimah koster AED 30.",
+ "answer": "Tag af sted mellem november og marts, hvor Dubais gennemsnitlige maksimumtemperaturer ligger fra 24 °C i januar til 30,5 °C i november; Abu Dhabis turistmyndighed udpeger december som den bedste måned. Book seks nætter (4 i Dubai, 2 i Abu Dhabi) eller ni med Ras Al Khaimah og Al Ain, og book fly og værelser i god tid, hvis du rejser omkring nationaldagen, nytår eller eid-højtiderne. Oktober og april er allerede varme midt på dagen med gennemsnitlige maksimumtemperaturer på 35,1 °C og 32,4 °C. Undgå maj til september: Dubais gennemsnitlige maksimumtemperaturer når 38,8 °C til 40,6 °C fra juni til september, og fra 15. juni til 15. september er udendørs arbejde forbudt ved lov fra 12:30 til 15:00. Ramadanen 2027 ventes at begynde omkring den 7. februar. Den Store Moské koster AED 10 for besøgende uden for UAE, og bussen mellem Dubai og Ras Al Khaimah koster AED 30.",
  "duration": "7 til 10 dage rundt i emiraterne",
  "base": "Dubai og Abu Dhabi, med Ras Al Khaimah og Al Ain på tidagesruten",
  "season": "November til marts er den kølige sæson, med december som den bedste måned; oktober og april er varme, med maksimumtemperaturer i Dubai på i gennemsnit 35,1 °C og 32,4 °C; maj til september er sommer, med den lovpligtige middagspause for udendørs arbejde fra 15. juni til 15. september.",
@@ -247,8 +247,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

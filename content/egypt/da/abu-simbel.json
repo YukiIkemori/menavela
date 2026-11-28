@@ -213,7 +213,7 @@
   },
   {
    "label": "KAYAK: fly fra Aswan til Abu Simbel",
-   "supports": "Bookingsidens ruteside: returfly Aswan til Abu Simbel typisk USD 213–298 (aflæst den 28. november 2026)."
+   "supports": "Bookingsidens ruteside: tur-retur-flybilletter Aswan til Abu Simbel typisk USD 213–298 (aflæst den 28. november 2026)."
   }
  ],
  "airport": {
@@ -247,8 +247,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

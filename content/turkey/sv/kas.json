@@ -65,7 +65,7 @@
    "title": "Dykning och vattnet utanför Kaş",
    "paragraphs": [
     "Kaş är ett av Turkiets mest kända dykcentrum: strömmarna är svaga, vattnet är klart, ofta med 30 till 40 meters sikt, och stora delar av kusten är skyddade. De mest kända dykplatserna ligger en kort båttur från hamnen. **The Canyon** sluttar ner mellan två branta väggar mot vraket av Dimitri; **C-47 Dakota**, ett transportflygplan från andra världskriget som sänkts som konstgjort rev, börjar på ungefär 20 meter; och **Flying Fish**, för erfarna dykare på grund av strömmen och djupet, rymmer vraket av ett italienskt bombplan av typen Savoia-Marchetti SM.79.",
-    "Bland dykcentren i staden finns SubAqua och Dragoman. SubAquas priser för 2026 är €50 för ett provdyk med instruktör (utrustning, båt och försäkring ingår, högst 12 meter, från 12 år), €40 för ett enstaka båtdyk för certifierade dykare och €80 för två, och €25 för den som följer med på båten utan att dyka. Om du inte dyker kan du snorkla från stadens badbryggor på klipporna och strandklubbarna, där stegar leder rakt ner i djupt vatten.",
+    "Bland dykcentren i staden finns SubAqua och Dragoman. SubAquas priser för 2026 är €50 för ett provdyk med instruktör (utrustning, båt och försäkring ingår, högst 12 meter, från 12 år), €40 för ett enstaka båtdyk för certifierade dykare och €80 för två dyk, och €25 för den som följer med på båten utan att dyka. Om du inte dyker kan du snorkla från stadens badbryggor på klipporna och strandklubbarna, där stegar leder rakt ner i djupt vatten.",
     "Skärmflygning är det andra sättet att se kusten: tandemflygningar med stadens professionella klubbar startar från Kırdavlı Tepesi, 650 meter upp, efter en genomgång med instruktören. Klubbarna sätter sina egna priser."
    ]
   },
@@ -229,7 +229,7 @@
   },
   {
    "label": "SubAqua Diving Center: dykpriser i Kaş 2026",
-   "supports": "Provdyk med instruktör €50 allt inräknat (utrustning, instruktör, båt, försäkring); båtdyk för certifierade €40 för ett, €80 för två; den som följer med på båten utan att dyka €25."
+   "supports": "Provdyk med instruktör €50 allt inräknat (utrustning, instruktör, båt, försäkring); båtdyk för certifierade €40 för ett dyk, €80 för två dyk; den som följer med på båten utan att dyka €25."
   },
   {
    "label": "SubAqua Diving Center: Discovery Scuba Diving",
@@ -315,8 +315,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

@@ -5,9 +5,9 @@
  "name": "Zdraví a bezpečnost v Ománu",
  "province": "Omán",
  "title": "Je Omán bezpečný? Cestovní doporučení, vádí, silnice, zdraví a zákony",
- "description": "Kde vlády v Ománu vedou hranice, co regionální napětí znamená pro lety, bleskové povodně ve vádí, velbloudi a noční silnice, pojištění, očkování, 9999 a zákony.",
+ "description": "Jak vlády hodnotí bezpečnost v Ománu, co regionální napětí znamená pro lety, bleskové povodně ve vádí, velbloudi a noční silnice, pojištění, očkování, 9999 a zákony.",
  "searchIntent": "je Omán bezpečný 2026, cestovní doporučení Omán Spojené království Francie Německo Kanada, varování před cestami Salalah Musandam Duqm, hranice s Jemenem, regionální napětí lety Omán, tísňové číslo Omán 9999, nemocnice v Muscatu pro turisty, cestovní pojištění Omán, očkování do Ománu, malárie dengue MERS Omán, bleskové povodně ve vádí, řízení v Ománu velbloudi v noci, nulová tolerance alkoholu za volantem, zákony o alkoholu Omán, nesezdané páry v hotelu Omán, pravidla během ramadánu, drony vapy VPN Omán",
- "intro": "V běžném životě je Omán klidný a kriminalita je velmi nízká. Hlavními riziky pro návštěvníky jsou silnice, vádí po dešti a polední vedro. Větší otázkou je v roce 2026 region: konflikt, který začal na začátku roku, uzavřel vzdušný prostor a zasáhl cíle v okolí Perského zálivu a vlády nyní vedou na mapě Ománu různé hranice. Tento průvodce nejdříve popisuje tyto hranice, potom tísňové číslo, pojištění a nemocnice, očkování, počasí, silnice a poušť a zákony, které návštěvníky zaskočí.",
+ "intro": "V běžném životě je Omán klidný a kriminalita je velmi nízká. Hlavními riziky pro návštěvníky jsou silnice, vádí po dešti a polední vedro. Větší otázkou je v roce 2026 region: konflikt, který začal na začátku roku, uzavřel vzdušný prostor a zasáhl cíle v okolí Perského zálivu a vlády nyní na mapě Ománu vymezují rizikové oblasti různě. Tento průvodce nejdříve popisuje tato vymezení, potom tísňové číslo, pojištění a nemocnice, očkování, počasí, silnice a poušť a zákony, které návštěvníky zaskočí.",
  "answer": "Vlády se liší, proto si před rezervací přečtěte doporučení vlastní vlády. Kanada nedoporučuje cesty do celého Ománu, které nejsou nezbytné. Francie nedoporučuje cesty do regionu Salalah, do Duqmu, na Musandam a k hranici s Jemenem, pokud k nim není naléhavý důvod. Německo nedoporučuje cesty na Musandam a do bezprostředního pohraničí s Jemenem. Spojené království neuvádí žádnou oblast, které je třeba se vyhnout, ale varuje, že regionální napětí může v krátké době uzavřít vzdušný prostor. Trasy v těchto průvodcích zůstávají na severu, mezi Muscatem, Nizwou, horami, pouští Wahiba Sands a Surem. Uložte si 9999, tísňové číslo Královské ománské policie, pro záchranku, hasiče a policii. Kupte si pojištění, které kryje léčbu a repatriaci: soukromé kliniky obvykle chtějí zálohu a nezaplacený účet vám může zabránit v odjezdu. Mimo Muscat si jízdy plánujte tak, aby skončily před setměním. Do vádí nechoďte, když je předpovídán silný déšť, a ještě nejméně den poté. Na silnici vám jakýkoli alkohol v krvi může vynést pokutu i vězení a pokuty za dopravní přestupky dosahují až OMR 3 000.",
  "duration": "Začněte asi 8 týdnů před odletem: cestovní klinika, pojištění s repatriací a doporučení vaší vlády",
  "base": "Žádná základna není potřeba; doporučení platí pro Muscat, pohoří Hajar, poušť Wahiba Sands, východní pobřeží a silnice mezi nimi",
@@ -23,7 +23,7 @@
  ],
  "sections": [
   {
-   "title": "Kde vlády vedou hranice",
+   "title": "Co o Ománu doporučují jednotlivé vlády",
    "paragraphs": [
     "Vlády se liší a tyto rozdíly rozhodují o tom, kam můžete jet s platným pojištěním. Kanada nedoporučuje cesty do Ománu jako celku, které nejsou nezbytné, kvůli nestabilní bezpečnostní situaci v regionu; uvádí, že útoky raketami a drony zasáhly cíle v Ománu a mohou narušit lety, a vyzývá cestovatele, aby se nepřibližovali k jemenské hranici.",
     "Francie nedoporučuje cesty do regionů Salalah, Duqm a Musandam a do pohraničního pásma s Jemenem, pokud k nim není naléhavý důvod, a zbytek země považuje za oblast se zvýšenou ostražitostí. Kdo cestuje po Dhofaru mimo pobřežní pás, má být obzvlášť opatrný a nechat u někoho přesnou trasu a časový plán.",
@@ -204,8 +204,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

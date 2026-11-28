@@ -8,11 +8,11 @@
  "description": "Välj datum för Emiraten månad för månad: Dubais genomsnittliga maxtemperaturer, svala månader november–mars, sommarhetta, ramadan och eid 2027, skollov och bergen.",
  "searchIntent": "Bästa månaderna att besöka Förenade Arabemiraten: väder under den svala säsongen, sommarhetta, ramadan och eid 2027, skollov och havstemperaturen",
  "intro": "I Förenade Arabemiraten handlar vädret om hetta, inte regn, och kalendern handlar om ramadan, de två eid-högtiderna och skolloven. Den här guiden betygsätter varje månad för en sjudagarsresa till Dubai och Abu Dhabi eller tiodagarsrutten som lägger till Ras Al Khaimah och Al Ain, och beskriver vad varje säsong innebär på stranden, i städerna och i bergen.",
- "answer": "Res mellan november och mars, när Dubais genomsnittliga maxtemperaturer ligger mellan 24°C i januari och 30,5°C i november; Abu Dhabis turistdepartement utser december till den bästa månaden. Boka sex nätter (Dubai 4, Abu Dhabi 2), eller nio med Ras Al Khaimah och Al Ain tillagda, och boka flyg och rum först kring nationaldagen, nyår och eid-högtiderna. I oktober och april är det redan varmt mitt på dagen, med genomsnittliga maxtemperaturer på 35,1°C och 32,4°C. Undvik maj till september: Dubais genomsnittliga maxtemperaturer når 38,8°C till 40,6°C från juni till september, och från 15 juni till 15 september är arbete utomhus förbjudet enligt lag från 12:30 till 15:00. Ramadan 2027 väntas börja den 7 februari eller kring det datumet. Sheikh Zayed-moskén kostar AED 10 för besökare från länder utanför Förenade Arabemiraten, och bussen Dubai–Ras Al Khaimah kostar AED 30.",
+ "answer": "Res mellan november och mars, när Dubais genomsnittliga maxtemperaturer ligger mellan 24°C i januari och 30,5°C i november; Abu Dhabis turistdepartement utser december till den bästa månaden. Boka sex nätter (Dubai 4, Abu Dhabi 2), eller nio med Ras Al Khaimah och Al Ain tillagda, och boka flyg och rum före allt annat om du reser kring nationaldagen, nyår eller eid-högtiderna. I oktober och april är det redan varmt mitt på dagen, med genomsnittliga maxtemperaturer på 35,1°C och 32,4°C. Undvik maj till september: Dubais genomsnittliga maxtemperaturer når 38,8°C till 40,6°C från juni till september, och från 15 juni till 15 september är arbete utomhus förbjudet enligt lag från 12:30 till 15:00. Ramadan 2027 väntas börja den 7 februari eller kring det datumet. Sheikh Zayed-moskén kostar AED 10 för besökare från länder utanför Förenade Arabemiraten, och bussen Dubai–Ras Al Khaimah kostar AED 30.",
  "duration": "7 till 10 dagar genom emiraten",
  "base": "Dubai och Abu Dhabi, med Ras Al Khaimah och Al Ain på tiodagarsrutten",
  "season": "November till mars är den svala säsongen, med december som bästa månad; oktober och april är varma, med maxtemperaturer i Dubai på i genomsnitt 35,1°C och 32,4°C; maj till september är sommar, med den lagstadgade middagspausen för arbete utomhus från 15 juni till 15 september.",
- "cta": "Välj datum mellan november och mars, jämför dem med ramadan och skolloven, och boka sedan flyg, hotellet för första natten och passet till Sheikh Zayed-moskén.",
+ "cta": "Välj datum mellan november och mars, jämför dem med ramadan och skolloven, och boka sedan flyg, hotellet för första natten och inträdespasset till Sheikh Zayed-moskén.",
  "keywords": [
   "bästa tiden att besöka Förenade Arabemiraten",
   "väder Förenade Arabemiraten per månad",
@@ -247,8 +247,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

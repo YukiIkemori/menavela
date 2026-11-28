@@ -5,7 +5,7 @@
  "name": "Entrada em Marrocos",
  "province": "Marrocos",
  "title": "Entrar em Marrocos: sem visto, passaporte, limites de dinheiro e alfândega",
- "description": "Quem entra em Marrocos sem visto por 90 dias, validade do passaporte, limite de MAD 2000, o que declarar, drones, vacinas e chegada por avião ou ferry.",
+ "description": "Quem entra em Marrocos sem visto por 90 dias, validade do passaporte, limite de MAD 2000 em dinheiro, o que declarar, drones, vacinas e chegada por avião ou ferry.",
  "searchIntent": "Verifique se precisa de visto para Marrocos, a validade do passaporte, os limites de dinheiro e da alfândega, as regras sobre drones, as vacinas e como chegar de avião ou de ferry",
  "intro": "A entrada em Marrocos é simples para a maioria dos passaportes ocidentais: não é preciso visto para uma estadia turística até 90 dias e basta um carimbo na fronteira. O que apanha os viajantes desprevenidos é mais pequeno: um passaporte demasiado perto do fim da validade, um passaporte danificado, a falta do carimbo de entrada, um drone na bagagem ou o limite de MAD 2000 em dinheiro marroquino à entrada ou à saída. Este guia trata deles pela ordem em que os vai encontrando, da reserva à fronteira.",
  "answer": "Os titulares de passaporte do Reino Unido, dos EUA, do Canadá, da Austrália e da UE podem visitar Marrocos em turismo sem visto até 90 dias. Viaje com um passaporte válido pelo menos seis meses depois do dia em que sai de Marrocos: isso cumpre as regras do Reino Unido, dos EUA, da Alemanha e do Canadá. A Alemanha diz que os viajantes que levam apenas um cartão de identidade são mandados para trás, por isso viaje com o passaporte. Só pode entrar ou sair de Marrocos com um máximo de MAD 2000 em notas de dirham. Declare à alfândega, à chegada, moeda estrangeira no valor de MAD 100 000 ou mais se for voltar a levar alguma parte dela para fora do país, e guarde o formulário para a partida. Deixe o drone em casa. Se o seu passaporte não constar da lista de Marrocos de isenção de visto, consulte o portal de vistos eletrónicos antes de reservar qualquer outra coisa.",
@@ -76,7 +76,7 @@
   {
    "title": "Fronteiras a evitar: a Argélia e o Saara Ocidental",
    "paragraphs": [
-    "A fronteira terrestre entre Marrocos e a Argélia está fechada desde 1994, e atravessá-la sem autorização é ilegal. O Canadá desaconselha qualquer viagem num raio de 20 km da fronteira com a Argélia e nas regiões fronteiriças à volta do Berm, a fronteira militarizada no Saara Ocidental, e desaconselha as viagens não essenciais ao resto do Saara Ocidental. O Reino Unido desaconselha qualquer viagem até 40 km a norte e a oeste do Berm, incluindo Es Semara, e a sul e a leste dele. Outros governos traçam os seus próprios limites: o nosso [guia de saúde e segurança](morocco/health-and-safety-morocco) apresenta-os, e a página do seu próprio governo é a que deve seguir.",
+    "A fronteira terrestre entre Marrocos e a Argélia está fechada desde 1994, e atravessá-la sem autorização é ilegal. O Canadá desaconselha qualquer viagem num raio de 20 km da fronteira com a Argélia e nas regiões fronteiriças à volta do Berm, a fronteira militarizada no Saara Ocidental, e desaconselha as viagens não essenciais ao resto do Saara Ocidental. O Reino Unido desaconselha qualquer viagem até 40 km a norte e a oeste do Berm, incluindo Es Semara, e a sul e a leste dele. Outros governos dão os seus próprios conselhos: o nosso [guia de saúde e segurança](morocco/health-and-safety-morocco) apresenta-os, e a página do seu próprio governo é a que deve seguir.",
     "Ande sempre com o passaporte, ou pelo menos com uma cópia. Nunca envie um passaporte pelo correio para Marrocos ou através de Marrocos: as autoridades confiscam os passaportes enviados dessa forma."
    ]
   }
@@ -215,8 +215,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

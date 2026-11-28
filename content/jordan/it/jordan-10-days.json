@@ -8,7 +8,7 @@
  "description": "Dieci giorni in auto dall'aeroporto di Amman: Jerash e Ajloun, una notte a Madaba, Dana, due giorni a Petra, campo nel Wadi Rum, due notti sul Mar Morto, costi per due.",
  "searchIntent": "Itinerario di dieci giorni in Giordania, nove notti, viaggio in auto tra Amman, Jerash, Ajloun, Madaba, Monte Nebo, Dana, Petra, Wadi Rum, Mar Morto e Wadi Mujib, auto a noleggio, Jordan Pass Explorer, budget completo per due",
  "intro": "Dieci giorni vi permettono di girare la Giordania in auto con il ritmo che le sue meraviglie meritano. Dopo due notti ad Amman con Jerash e il castello di Ajloun, l'itinerario pernotta a Madaba tra i suoi mosaici, segue la Strada dei Re fino al villaggio di Dana sopra il canyon della Riserva della biosfera di Dana, dedica a [Petra](jordan/petra) un pomeriggio e una giornata intera, passa una notte in un campo nel [Wadi Rum](jordan/wadi-rum) e si conclude con due notti sul Mar Morto, con una mattinata nella gola piena d'acqua del Wadi Mujib.",
- "answer": "Prenotate nove notti: due ad Amman, una a Madaba, una a Dana, due a Wadi Musa vicino a Petra, una in un campo nel Wadi Rum e due sul Mar Morto, con un'auto a noleggio dall'aeroporto Queen Alia. Comprate il pass Jordan Explorer (JOD 75) prima di partire. Copre due giorni consecutivi a Petra, e vi esonera dalla tassa del visto di JOD 40 se lo comprate prima dell'arrivo e restate almeno due notti intere (tre giorni). Prenotate per prime la notte a Dana e il tour in jeep nel Wadi Rum con la notte in campo; il tour costa JOD 70 a persona in due, pasti compresi. Con una spesa media l'intero viaggio costa circa JOD 1.730 per due, circa JOD 860 a testa, volo escluso.",
+ "answer": "Prenotate nove notti: due ad Amman, una a Madaba, una a Dana, due a Wadi Musa vicino a Petra, una in un campo nel Wadi Rum e due sul Mar Morto, con un'auto a noleggio dall'aeroporto Queen Alia. Comprate il pass Jordan Explorer (JOD 75) prima di partire. Copre due giorni consecutivi a Petra, e vi esonera dalla tassa del visto di JOD 40 se lo comprate prima dell'arrivo e restate almeno due notti intere (tre giorni). Prenotate per primi la notte a Dana e il tour in jeep nel Wadi Rum con la notte in campo; il tour costa JOD 70 a persona in due, pasti compresi. Con una spesa media l'intero viaggio costa circa JOD 1.730 per due, circa JOD 860 a testa, volo escluso.",
  "duration": "10 giorni / 9 notti: Amman 2, Madaba 1, Dana 1, Petra 2, Wadi Rum 1, Mar Morto 2",
  "base": "Notti 1-2 a Jabal Al-Hussein, Amman; notte 3 nel centro di Madaba; notte 4 nel villaggio di Dana; notti 5-6 a Wadi Musa vicino all'ingresso di Petra; notte 7 in un campo nell'Area protetta del Wadi Rum; notti 8-9 sulla riva del Mar Morto",
  "season": "Il periodo migliore va da marzo a maggio e da settembre a novembre. Fino al 1° marzo 2027 Petra è aperta dalle 06:30 alle 17:00, quindi in inverno cominciate presto ogni tragitto; controllate gli orari estivi dal 2 marzo su visitpetra.jo (nell'estate 2026 erano dalle 06:00 alle 18:00).",
@@ -456,8 +456,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)"
+  "translator": "Claude (Opus)",
+  "reviewedAt": "2026-11-28"
  }
 }

@@ -5,7 +5,7 @@
  "name": "Coste de un viaje a Omán",
  "province": "Omán",
  "title": "¿Cuánto cuestan 7 días en Omán? Tres presupuestos para dos",
- "description": "Una semana en coche de alquiler por Omán: unos OMR 215 por persona en económico, OMR 275 en gama media u OMR 480 en confort, y unos OMR 12 cada uno de gasolina.",
+ "description": "Una semana en coche por Omán, dos por habitación: unos OMR 215 por persona en económico, OMR 275 en gama media u OMR 480 en confort, más unos OMR 12 cada uno de gasolina.",
  "searchIntent": "Cuánto cuesta un viaje de 7 días a Omán: presupuesto total para Muscat, Nizwa, Wahiba Sands y Sur en nivel económico, gama media y confort, con alojamiento, comida, coche de alquiler, combustible, entradas y el vuelo desde Londres.",
  "intro": "La mayoría de los primeros viajes a Omán son una ruta circular de una semana en coche de alquiler desde Muscat: dos noches en la capital, dos en Nizwa, al pie de las montañas, una noche en un campamento en el desierto de Wahiba Sands y una noche en Sur para ver las tortugas de Ras al Jinz. El alojamiento y el coche son los grandes gastos, y el campamento en el desierto es la noche más cara del viaje en todos los niveles. Esta guía calcula esa ruta en tres niveles, con todas las habitaciones, las comidas, el coche y las entradas incluidos, y después añade el vuelo desde Londres.",
  "answer": "Siete días y seis noches en Omán cuestan unos **OMR 215 por persona en nivel económico**, **OMR 275 en gama media** u **OMR 480 en confort**, para dos personas que comparten habitación. Eso cubre todas las habitaciones, tres comidas al día, un SUV de alquiler desde el aeropuerto de Muscat, las visitas y un margen del 10 %; el combustible para la ruta añade unos OMR 12 por persona, a OMR 0,229 el litro de gasolina M91. La Gran Mezquita del Sultán Qaboos cobra una entrada de OMR 8, y la observación de tortugas de Ras al Jinz cuesta OMR 12 por adulto turista (a partir de 12 años). Un vuelo de ida y vuelta desde Londres a unos GBP 550 añade unos OMR 280 por persona, así que la semana de gama media sale por unos OMR 567 por persona con combustible y vuelo. Reserva primero el campamento en el desierto con su traslado desde la carretera principal, la observación de tortugas de Ras al Jinz (con la oficina de reservas de la reserva, por teléfono o por correo electrónico) y el coche.",
@@ -35,7 +35,7 @@
    "paragraphs": [
     "Dos adultos comparten una habitación doble o con dos camas durante 7 días y 6 noches, siguiendo nuestra ruta de [Omán en 7 días](oman/oman-7-days). El viaje empieza con dos noches en Muscat. Después va en coche hacia el interior hasta Nizwa para dos noches, con un día de subida a Jebel Shams. A continuación se dirige al este, pasando por Wadi Bani Khalid, hasta un campamento en Wahiba Sands para una noche, y sigue hasta Sur para una noche con el paseo nocturno de las tortugas en Ras al Jinz. El día 7, la carretera de la costa pasa por Wadi Shab y la dolina de Bimmah en el camino de vuelta al aeropuerto para un vuelo por la tarde-noche.",
     "Las tarifas de habitación son las tarifas por noche más bajas, con tasas, para dos huéspedes en una habitación, que KAYAK mostraba para cada hotel el 28 de noviembre de 2026; las tarifas para tus fechas serán distintas. El coche es un SUV, a las tarifas diarias más bajas que Discover Cars mostraba ese mismo día para el aeropuerto de Muscat. La misma página da como tarifa diaria media de todos los coches allí USD 42 en enero y USD 50 en diciembre, frente a USD 37 en el conjunto del año, así que en diciembre y enero los mismos coches pueden costar más. Estos SUV no tienen por qué tener tracción a las cuatro ruedas. Si añades Jebel Akhdar, reserva un todoterreno 4x4 o un coche eléctrico, porque el control de Birkat Al Mouz solo deja pasar a esos. Para el campamento en el desierto, reserva el traslado del campamento desde la carretera principal al reservar la noche, porque el último tramo es sobre arena; el Reino Unido aconseja un todoterreno 4x4 para conducir por el desierto. La gasolina M91 cuesta OMR 0,229 (229 baisas) el litro. La [guía de transporte de Omán](oman/transport-oman) trata el coche y la conducción.",
-    "Canadá desaconseja los viajes no esenciales a todo Omán, y otros gobiernos trazan límites más estrechos. Lee [salud y seguridad](oman/health-and-safety-oman) y las recomendaciones de tu propio gobierno antes de reservar."
+    "Canadá desaconseja los viajes no esenciales a todo Omán, y otros gobiernos solo desaconsejan zonas más reducidas. Lee [salud y seguridad](oman/health-and-safety-oman) y las recomendaciones de tu propio gobierno antes de reservar."
    ]
   },
   {
@@ -303,8 +303,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

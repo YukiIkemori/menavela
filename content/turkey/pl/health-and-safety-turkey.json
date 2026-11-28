@@ -5,9 +5,9 @@
  "name": "Zdrowie i bezpieczeństwo w Turcji",
  "province": "Turcja",
  "title": "Czy Turcja jest bezpieczna? Granice, trzęsienia ziemi, oszustwa, szpitale, prawo",
- "description": "Gdzie rządy Wielkiej Brytanii, Niemiec i Kanady wyznaczają granice w Turcji, a także 112, trzęsienia ziemi, woda z kranu, morze, oszustwa w Stambule, prawo i szpitale.",
+ "description": "Ostrzeżenia rządów Wielkiej Brytanii, Niemiec i Kanady dla Turcji, a także 112, trzęsienia ziemi, woda z kranu, morze, oszustwa w Stambule, prawo i szpitale.",
  "searchIntent": "czy Turcja jest bezpieczna, Turcja ostrzeżenia dla podróżnych granica z Syrią, Turcja zalecenia dla podróżnych Kanada Niemcy, numer alarmowy w Turcji 112, trzęsienia ziemi Turcja Stambuł AFAD, czy można pić wodę z kranu w Turcji, oszustwo w barze Stambuł Beyoglu, oszustwo taksówkarzy Stambuł, metanol Turcja alkohol, wywóz zabytków z Turcji więzienie, znieważenie Atatürka prawo, przepisy dotyczące dronów Turcja rejestracja, ubezpieczenie podróżne Turcja EKUZ, szpitale w Turcji dla turystów, wścieklizna bezpańskie psy Turcja, prądy wsteczne plaże w Turcji",
- "intro": "Większość wyjazdów do Turcji psuje się w zwyczajny sposób: rachunek w barze w Beyoğlu wielokrotnie wyższy niż wartość drinków, telefon skradziony w zatłoczonym tramwaju, rozstrój żołądka po wodzie z kranu, prąd wsteczny przy plaży kurortu, ładna stara moneta w walizce na lotnisku. Obszary, przed którymi ostrzegają rządy, leżą na dalekim południowym wschodzie, wzdłuż granic z Syrią i Irakiem, daleko od Stambułu, Kapadocji i wybrzeży. Ten przewodnik omawia te granice, a potem numer 112, trzęsienia ziemi, wodę i upał, morze, oszustwa, prawo, ubezpieczenie i szpitale.",
+ "intro": "Większość wyjazdów do Turcji psuje się w zwyczajny sposób: rachunek w barze w Beyoğlu wielokrotnie wyższy niż wartość drinków, telefon skradziony w zatłoczonym tramwaju, rozstrój żołądka po wodzie z kranu, prąd wsteczny przy plaży kurortu, ładna stara moneta w walizce na lotnisku. Obszary, przed którymi ostrzegają rządy, leżą na dalekim południowym wschodzie, wzdłuż granic z Syrią i Irakiem, daleko od Stambułu, Kapadocji i wybrzeży. Ten przewodnik omawia te ostrzeżenia, a potem numer 112, trzęsienia ziemi, wodę i upał, morze, oszustwa, prawo, ubezpieczenie i szpitale.",
  "answer": "Wielka Brytania odradza wszelkie podróże w pasie 10 km od granicy z Syrią, a Niemcy – podróże, które nie są konieczne, w rejony przygraniczne z Syrią i Irakiem. Kanada odradza wszelkie podróże w pasie 10 km od granic z Syrią i Irakiem. Stambuł, Kapadocja, wybrzeże Morza Egejskiego i Turkusowe Wybrzeże leżą daleko od tych obszarów. Wybierz **112**, aby wezwać policję, karetkę lub straż pożarną. Kup ubezpieczenie obejmujące transport medyczny do kraju: karty GHIC i EKUZ nie są ważne w Turcji, a prywatne szpitale zwykle żądają depozytu przed leczeniem. Pij wodę butelkowaną. W Stambule jedź taksówką z taksometrem lub zamówioną przez aplikację: według taryfy rady miasta obowiązującej od 20 lipca 2026 roku taksometr startuje od TRY 71,94 i dolicza TRY 47,92 za każdy kilometr.",
  "duration": "Zacznij co najmniej 8 tygodni przed wylotem: ubezpieczenie z transportem do kraju, konsultacja w zakresie medycyny podróży i ostrzeżenia dla podróżnych twojego rządu",
  "base": "Nie potrzebujesz bazy; zalecenia obowiązują w Stambule, Kapadocji, nad Morzem Egejskim i na Turkusowym Wybrzeżu, a także na drogach między nimi",
@@ -23,7 +23,7 @@
  ],
  "sections": [
   {
-   "title": "Gdzie rządy wyznaczają granice",
+   "title": "Gdzie obowiązują ostrzeżenia rządów",
    "paragraphs": [
     "Rządy Wielkiej Brytanii, Niemiec i Kanady odradzają podróże tylko do części dalekiego południowego wschodu, a nie do Turcji jako całości. Wielka Brytania odradza wszelkie podróże w pasie 10 km od granicy z Syrią, a Niemcy – podróże, które nie są konieczne, w rejony przygraniczne z Syrią i Irakiem. Wzdłuż granicy z Syrią Niemcy wymieniają tureckie prowincje Şanlıurfa i Mardin. Kanada odradza wszelkie podróże w pasie 10 km od granic z Syrią i Irakiem oraz podróże, które nie są konieczne, do prowincji Hakkari i Şırnak.",
     "W pozostałej części kraju Kanada zaleca „wysoki stopień ostrożności” z powodu terroryzmu i możliwości masowych demonstracji. Żadne z miejsc opisanych w naszych przewodnikach po Turcji nie leży na wymienionych wyżej obszarach. Prowincja Hatay graniczy z Syrią i ucierpiała w trzęsieniach ziemi w lutym 2023 roku. Wielka Brytania ostrzega, że drogi w Hatay prowadzące w stronę granicy mogą zostać zamknięte bez uprzedzenia.",
@@ -265,8 +265,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

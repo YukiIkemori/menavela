@@ -5,7 +5,7 @@
  "name": "Az EAE-utazás költsége",
  "province": "Egyesült Arab Emírségek",
  "title": "Mennyibe kerül egy hét az EAE-ben? Három költségkeret két főre",
- "description": "Hét nap Dubajban, Sardzsában és Abu-Dzabiban mindenestül: fejenként AED 1840-től takarékosan, 2910-től közép-, 6060-tól kényelmes szinten, repülőjegy nélkül.",
+ "description": "Hét nap Dubajban, Sardzsában és Abu-Dzabiban mindenestül: fejenként kb. AED 1840-től takarékosan, 2910-től közép-, 6060-tól kényelmes szinten, repülőjegy nélkül.",
  "searchIntent": "Mennyibe kerül egy 7 napos utazás az EAE-be: teljes költségvetés Dubajra, Sardzsára és Abu-Dzabira takarékos, középkategóriás és kényelmes szinten, szállodával, étkezéssel, metróval, buszokkal, jegyekkel és a londoni repülőjárattal.",
  "intro": "Az első hét az EAE-ben általában négy éjszakát jelent Dubajban, egy nappal a határon túl, Sardzsában, és kettőt Abu-Dzabiban. A végösszeget mindennél jobban a szállás határozza meg: a kényelmes hét egy Downtown Dubai-i szállodával több mint háromszor annyiba kerül, mint a takarékos hét Bur Dubaiban. Ez az útmutató három szinten árazza be a teljes hetet, minden szobával, étkezéssel, metró- és buszúttal, taxival és a fő belépőjegyekkel, plusz 10% tartalékkal, majd hozzáadja a londoni repülőjáratot.",
  "answer": "Hét nap és hat éjszaka az EAE-ben fejenként nagyjából **AED 1840-től takarékosan**, **AED 2910-től középkategóriában** vagy **AED 6060-tól kényelmesen** kerül, ha két ember egy szobán osztozik. Ez tartalmaz négy éjszakát Dubajban és kettőt Abu-Dzabiban, minden étkezést, a metrót, az emírségek közötti buszokat, a taxikat Abu-Dzabiban, a Burdzs Kalifa kilátóteraszát, a Nagymecsetet, a sardzsai múzeumot, a Qasr Al Watant, a Qasr Al Hosnt és 10% tartalékot; csak a Louvre Abu Dhabi és egy sivatagi szafari jön még hozzá. Először a dubaji szállodát foglalja le: a hat éjszakából négy Dubajban telik. A Dubaj és Abu-Dzabi közötti E101-es busz útirányonként AED 25-be kerül, az At The Top, Burj Khalifa pedig AED 199-től kapható. Egy londoni retúrjegy személyenként nagyjából GBP 400–800-zal növeli a költséget.",
@@ -290,8 +290,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

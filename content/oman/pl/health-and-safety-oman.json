@@ -5,9 +5,9 @@
  "name": "Zdrowie i bezpieczeństwo w Omanie",
  "province": "Oman",
  "title": "Czy Oman jest bezpieczny? Ostrzeżenia, wadi, drogi, zdrowie i prawo",
- "description": "Gdzie rządy wyznaczają granice w Omanie, co napięcia w regionie oznaczają dla lotów, powodzie w wadi, wielbłądy i nocne drogi, ubezpieczenie, szczepienia, 9999 i prawo.",
+ "description": "Ostrzeżenia rządów dla Omanu, co napięcia w regionie oznaczają dla lotów, powodzie w wadi, wielbłądy i nocne drogi, ubezpieczenie, szczepienia, 9999 i prawo.",
  "searchIntent": "czy Oman jest bezpieczny 2026, ostrzeżenia dla podróżujących do Omanu Wielka Brytania Francja Niemcy Kanada, Salalah Musandam Duqm ostrzeżenie, granica z Jemenem, napięcia w regionie loty Oman, numer alarmowy Oman 9999, szpitale w Muscacie dla turystów, ubezpieczenie podróżne Oman, szczepienia do Omanu, malaria denga MERS Oman, powodzie błyskawiczne w wadi, jazda po Omanie wielbłądy w nocy, zero tolerancji alkoholu za kierownicą, prawo dotyczące alkoholu Oman, para bez ślubu hotel Oman, zasady w ramadanie, drony e-papierosy VPN Oman",
- "intro": "Na co dzień w Omanie jest spokojnie, a przestępczość jest bardzo niska. Główne zagrożenia dla odwiedzających to drogi, wadi po deszczu i upał w środku dnia. Większym pytaniem w 2026 roku jest sytuacja w regionie: konflikt, który zaczął się na początku roku, zamykał przestrzeń powietrzną i uderzał w cele w całej Zatoce Perskiej, a rządy wyznaczają teraz na mapie Omanu różne granice. Ten przewodnik najpierw przedstawia te granice, a potem numer alarmowy, ubezpieczenie i szpitale, szczepienia, pogodę, drogi i pustynię oraz przepisy, na których odwiedzający najczęściej się potykają.",
+ "intro": "Na co dzień w Omanie jest spokojnie, a przestępczość jest bardzo niska. Główne zagrożenia dla odwiedzających to drogi, wadi po deszczu i upał w środku dnia. Większym pytaniem w 2026 roku jest sytuacja w regionie: konflikt, który zaczął się na początku roku, zamykał przestrzeń powietrzną i uderzał w cele w całej Zatoce Perskiej, a rządy różnie wyznaczają teraz na mapie Omanu obszary objęte ostrzeżeniami. Ten przewodnik najpierw przedstawia te ostrzeżenia, a potem numer alarmowy, ubezpieczenie i szpitale, szczepienia, pogodę, drogi i pustynię oraz przepisy, na których odwiedzający najczęściej się potykają.",
  "answer": "Rządy mają różne stanowiska, więc przed rezerwacją przeczytaj zalecenia własnego rządu. Kanada odradza wszelkie podróże do całego Omanu, które nie są niezbędne. Francja odradza podróże do regionu Salalah, Duqm, Musandamu i na pogranicze z Jemenem, chyba że z ważnego, nieodzownego powodu. Niemcy odradzają podróże na Musandam i do bezpośredniego regionu przygranicznego z Jemenem. Wielka Brytania nie wskazuje żadnego obszaru, którego należy unikać, ale ostrzega, że napięcia w regionie mogą w krótkim czasie doprowadzić do zamknięcia przestrzeni powietrznej. Trasy w tych przewodnikach pozostają na północy, między Muscatem, Nizwą, górami, Wahiba Sands i Surem. Zapisz 9999, numer alarmowy Królewskiej Policji Omanu, do wzywania karetki, straży pożarnej i policji. Kup ubezpieczenie, które obejmuje leczenie i repatriację: prywatne kliniki zwykle oczekują zaliczki, a niezapłacony rachunek może uniemożliwić ci wyjazd z kraju. Poza Muscatem planuj przejazdy tak, żeby kończyły się przed zmrokiem. Nie wchodź do wadi, gdy prognozy zapowiadają ulewny deszcz, i przez co najmniej dzień po nim. Na drodze jakakolwiek ilość alkoholu we krwi może skończyć się grzywną i więzieniem, a mandaty drogowe sięgają OMR 3 000.",
  "duration": "Zacznij około 8 tygodni przed wylotem: poradnia medycyny podróży, ubezpieczenie z repatriacją i zalecenia twojego rządu",
  "base": "Baza nie jest potrzebna; zalecenia dotyczą Muscatu, gór Hajar, Wahiba Sands, wschodniego wybrzeża i dróg między nimi",
@@ -23,7 +23,7 @@
  ],
  "sections": [
   {
-   "title": "Gdzie rządy wyznaczają granice",
+   "title": "Gdzie obowiązują ostrzeżenia rządów",
    "paragraphs": [
     "Rządy mają różne stanowiska, a te różnice decydują o tym, dokąd możesz pojechać z ochroną ubezpieczeniową. Kanada odradza wszelkie podróże do Omanu jako całości, które nie są niezbędne, z powodu niestabilnej sytuacji bezpieczeństwa w regionie; informuje, że ataki rakietowe i dronowe uderzyły w cele w Omanie i mogą zakłócić loty, i każe podróżnym nie zbliżać się do granicy z Jemenem.",
     "Francja odradza podróże do regionów Salalah, Duqm i Musandam oraz do strefy przygranicznej z Jemenem, chyba że z ważnego, nieodzownego powodu, a resztę kraju traktuje jako obszar wzmożonej czujności. Każdy, kto podróżuje po Dhofarze poza pasem przybrzeżnym, powinien zachować szczególną ostrożność i zostawić komuś dokładną trasę i harmonogram.",
@@ -204,8 +204,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

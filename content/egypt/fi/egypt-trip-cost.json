@@ -11,7 +11,7 @@
  "answer": "Kymmenen päivää ja yhdeksän yötä suosittelemallamme reitillä maksavat noin **EGP 90 900 hengeltä edullisesti**, **EGP 99 100 keskitasolla** tai EGP 141 800 mukavasti, kun kaksi henkeä jakaa huoneen ja hytin: kolme yötä Kairossa, yksi Assuanissa, kolmen yön Niilin-risteily Assuanista Luxoriin ja kaksi yötä Hurghadassa. Summa kattaa jokaisen huoneen, risteilyn aterioineen, opastettuine käynteineen ja temppelilippuineen, Kairo–Assuan-lennon, auton Luxorista Hurghadaan, lentoasemakyydin Kairoon, eSIMin, Kairon liput, veneretkipäivän Giftunin saarille ja 10 %:n puskurin. Risteily maksaa Luxor and Aswan Travelilla USD 1 075 hengeltä tavallisessa kahden hengen hytissä syyskuusta huhtikuuhun, ja Suuri egyptiläinen museo maksaa ulkomaalaiselle aikuiselle EGP 1 830. Varaa ensin risteily, sitten Kairo–Assuan-lento ja museon aikaan sidottu käyntivuoro. Maissa syödyt ateriat ja lento Egyptiin tulevat erikseen: kun Lontoo–Kairo-meno-paluulento maksaa noin GBP 400, keskitason matka maksaa yhteensä noin GBP 1 780 hengeltä.",
  "duration": "10 päivää, 9 yötä: 3 Kairossa, 1 Assuanissa, 3 Niilin-risteilyllä Assuanista Luxoriin ja 2 Hurghadassa.",
  "base": "Kairo, Assuan ja Hurghada; lento Kairosta Assuaniin, risteily Niiliä alas Luxoriin ja maantie Luxorista Punaisellemerelle.",
- "season": "Hinnoiteltu risteilyjen talvikaudelle syyskuusta huhtikuuhun, joulun, uudenvuoden ja pääsiäisen ulkopuolelle; huonehinnat luettu 28. marraskuuta 2026.",
+ "season": "Hinnoiteltu risteilyjen talvikaudelle syyskuusta huhtikuuhun, joulua, uuttavuotta ja pääsiäistä lukuun ottamatta; huonehinnat luettu 28. marraskuuta 2026.",
  "cta": "Valitse tasosi ja varaa sitten risteily, Kairo–Assuan-lento, Suuren egyptiläisen museon käyntivuoro sekä huoneet Kairosta, Assuanista ja Hurghadasta.",
  "stayText": "Vertaile huoneita kohteessa {places} omille päivämäärillesi. Yllä olevat kolme tasoa nimeävät hotellit, jotka hinnoittelimme.",
  "keywords": [
@@ -401,8 +401,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

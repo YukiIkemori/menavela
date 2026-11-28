@@ -5,7 +5,7 @@
  "name": "Gesundheit und Sicherheit in der Türkei",
  "province": "Türkei",
  "title": "Ist die Türkei sicher? Grenzhinweise, Erdbeben, Betrug, Kliniken, Gesetze",
- "description": "Wo britische, deutsche und kanadische Behörden in der Türkei Grenzen ziehen, dazu 112, Erdbeben, Leitungswasser, Meer, Betrug in Istanbul, Gesetze und Kliniken.",
+ "description": "Wo britische, deutsche und kanadische Behörden in der Türkei Warngebiete abgrenzen, dazu 112, Erdbeben, Leitungswasser, Meer, Betrug in Istanbul, Gesetze und Kliniken.",
  "searchIntent": "ist die Türkei sicher für Urlaub, Türkei Reisewarnung syrische Grenze, Türkei Reisehinweise Kanada Deutschland, Türkei Notrufnummer 112, Erdbeben Türkei Istanbul AFAD, kann man in der Türkei Leitungswasser trinken, Istanbul Bar-Betrug Beyoğlu, Istanbul Taxi-Betrug, Methanol Türkei Alkohol, Antiquitäten Ausfuhr Türkei Gefängnis, Gesetz Beleidigung Atatürk, Drohnen Regeln Türkei Registrierung, Reiseversicherung Türkei EHIC, Krankenhäuser in der Türkei für Touristen, Tollwut Straßenhunde Türkei, Rippströmungen Türkei Strände",
  "intro": "Die meisten Türkeireisen gehen auf ganz gewöhnliche Weise schief: eine Barrechnung in Beyoğlu, die ein Vielfaches dessen beträgt, was die Getränke wert waren, ein Handy, das in einer vollen Straßenbahn gestohlen wird, ein verdorbener Magen vom Leitungswasser, eine Rippströmung vor einem Hotelstrand, eine hübsche alte Münze im Koffer am Flughafen. Die Gebiete, vor denen Regierungen warnen, liegen im äußersten Südosten entlang der Grenzen zu Syrien und dem Irak, weit entfernt von Istanbul, Kappadokien und den Küsten. Dieser Ratgeber behandelt diese Grenzen, dann die 112, Erdbeben, Wasser und Hitze, das Meer, Betrugsmaschen, die Gesetze, Versicherung und Krankenhäuser.",
  "answer": "Großbritannien rät von allen Reisen in einen Streifen von 10 km entlang der syrischen Grenze ab, Deutschland von nicht notwendigen Reisen in die Grenzgebiete zu Syrien und dem Irak. Kanada rät von allen Reisen in einen Streifen von 10 km entlang der syrischen und irakischen Grenze ab. Istanbul, Kappadokien, die Ägäis und die Türkisküste liegen weit entfernt von diesen Gebieten. Wählen Sie die **112** für Polizei, Rettungsdienst oder Feuerwehr. Schließen Sie eine Versicherung mit medizinischem Rücktransport ab: Die Karten GHIC und EHIC gelten in der Türkei nicht, und Privatkliniken verlangen vor der Behandlung meist eine Anzahlung. Trinken Sie Wasser aus Flaschen. Nehmen Sie in Istanbul ein Taxi mit Taxameter oder per App: Nach dem seit dem 20. Juli 2026 geltenden Tarif der Stadtverwaltung beginnt das Taxameter bei TRY 71,94 und berechnet TRY 47,92 pro Kilometer.",
@@ -23,7 +23,7 @@
  ],
  "sections": [
   {
-   "title": "Wo Regierungen die Grenzen ziehen",
+   "title": "Wo Regierungen Warngebiete abgrenzen",
    "paragraphs": [
     "Die Regierungen Großbritanniens, Deutschlands und Kanadas raten nur von Reisen in Teile des äußersten Südostens ab, nicht von Reisen in die Türkei insgesamt. Großbritannien rät von allen Reisen in einen Streifen von 10 km entlang der syrischen Grenze ab, Deutschland von nicht notwendigen Reisen in die Grenzgebiete zu Syrien und dem Irak. Für das Grenzgebiet zu Syrien nennt Deutschland die türkischen Provinzen Şanlıurfa und Mardin. Kanada rät von allen Reisen in einen Streifen von 10 km entlang der Grenzen zu Syrien und dem Irak ab sowie von nicht notwendigen Reisen in die Provinzen Hakkari und Şırnak.",
     "Für den Rest des Landes mahnt Kanada wegen Terrorismus und möglicher Großdemonstrationen zu „einem hohen Maß an Vorsicht“. Keiner der Orte in unseren Türkei-Ratgebern liegt in den oben genannten Gebieten. Die Provinz Hatay grenzt an Syrien und wurde von den Erdbeben im Februar 2023 getroffen. Großbritannien warnt, dass Straßen in Hatay, die zur Grenze führen, kurzfristig gesperrt werden können.",
@@ -265,8 +265,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

@@ -5,9 +5,9 @@
  "name": "Gesundheit und Sicherheit in Oman",
  "province": "Oman",
  "title": "Ist Oman sicher? Reisehinweise, Wadis, Straßen, Gesundheit und Gesetze",
- "description": "Wo Regierungen in Oman Grenzen ziehen, was regionale Spannungen für Flüge bedeuten, Sturzfluten in Wadis, Kamele, Nachtfahrten, Versicherung, Impfungen, 9999, Gesetze.",
+ "description": "Warngebiete der Regierungen in Oman, was regionale Spannungen für Flüge bedeuten, Sturzfluten in Wadis, Kamele, Nachtfahrten, Versicherung, Impfungen, 9999, Gesetze.",
  "searchIntent": "Ist Oman sicher 2026, Reisehinweise Oman Großbritannien Frankreich Deutschland Kanada, Reisewarnung Salalah Musandam Duqm, Grenze zum Jemen, regionale Spannungen Flüge Oman, Notrufnummer Oman 9999, Krankenhäuser in Muscat für Touristen, Reiseversicherung Oman, Impfungen für Oman, Malaria Dengue MERS Oman, Sturzfluten in Wadis, Autofahren in Oman Kamele nachts, null Promille, Alkoholgesetze Oman, unverheiratete Paare Hotel Oman, Ramadan Regeln, Drohnen E-Zigaretten VPN Oman",
- "intro": "Im Alltag ist Oman ruhig, und die Kriminalität ist sehr gering. Die Hauptrisiken für Besucher sind die Straßen, die Wadis nach Regen und die Mittagshitze. Die größere Frage im Jahr 2026 ist die Region: Ein Konflikt, der Anfang des Jahres begann, hat Lufträume geschlossen und Ziele rund um den Golf getroffen, und die Regierungen ziehen auf der Karte von Oman inzwischen unterschiedliche Grenzen. Dieser Ratgeber stellt zuerst diese Grenzen dar, dann die Notrufnummer, Versicherung und Krankenhäuser, Impfungen, das Wetter, die Straßen und die Wüste sowie die Gesetze, mit denen Besucher in Schwierigkeiten geraten.",
+ "intro": "Im Alltag ist Oman ruhig, und die Kriminalität ist sehr gering. Die Hauptrisiken für Besucher sind die Straßen, die Wadis nach Regen und die Mittagshitze. Die größere Frage im Jahr 2026 ist die Region: Ein Konflikt, der Anfang des Jahres begann, hat Lufträume geschlossen und Ziele rund um den Golf getroffen, und die Regierungen grenzen auf der Karte von Oman inzwischen unterschiedliche Warngebiete ab. Dieser Ratgeber stellt zuerst diese Warngebiete dar, dann die Notrufnummer, Versicherung und Krankenhäuser, Impfungen, das Wetter, die Straßen und die Wüste sowie die Gesetze, mit denen Besucher in Schwierigkeiten geraten.",
  "answer": "Die Regierungen urteilen unterschiedlich; lesen Sie also vor der Buchung die Hinweise Ihrer eigenen Regierung. Kanada rät von nicht notwendigen Reisen in ganz Oman ab. Frankreich rät von Reisen in die Region Salalah, nach Duqm, nach Musandam und an die Grenze zum Jemen ab, außer aus zwingendem Grund. Deutschland rät von Reisen nach Musandam und in die unmittelbare Grenzregion zum Jemen ab. Großbritannien nennt kein Gebiet, das man meiden sollte, warnt aber, dass regionale Spannungen den Luftraum kurzfristig schließen können. Die Routen in diesen Ratgebern bleiben im Norden, zwischen Muscat, Nizwa, den Bergen, den Wahiba Sands und Sur. Speichern Sie 9999, die Notrufnummer der Royal Oman Police, für Rettungsdienst, Feuerwehr und Polizei. Schließen Sie eine Versicherung ab, die medizinische Behandlung und Rücktransport abdeckt: Privatkliniken verlangen in der Regel eine Anzahlung, und eine unbezahlte Rechnung kann Sie an der Ausreise hindern. Planen Sie Fahrten außerhalb von Muscat so, dass sie vor Einbruch der Dunkelheit enden. Halten Sie sich von Wadis fern, wenn starker Regen vorhergesagt ist, und noch mindestens einen Tag danach. Im Straßenverkehr kann jeglicher Alkohol im Blut eine Geldstrafe und Gefängnis nach sich ziehen, und Bußgelder im Verkehr reichen bis zu OMR 3.000.",
  "duration": "Beginnen Sie etwa 8 Wochen vor dem Flug: Reisemedizinische Beratung, Versicherung mit Rücktransport und die Hinweise Ihrer Regierung",
  "base": "Kein Standort nötig; die Hinweise gelten für Muscat, das Hajar-Gebirge, die Wahiba Sands, die Ostküste und die Straßen dazwischen",
@@ -23,7 +23,7 @@
  ],
  "sections": [
   {
-   "title": "Wo die Regierungen die Grenzen ziehen",
+   "title": "Wo die Regierungen Warngebiete abgrenzen",
    "paragraphs": [
     "Die Regierungen urteilen unterschiedlich, und diese Unterschiede entscheiden, wohin Sie mit Versicherungsschutz reisen können. Kanada rät wegen der unbeständigen Sicherheitslage in der Region von nicht notwendigen Reisen in ganz Oman ab; es berichtet, dass Raketen- und Drohnenangriffe Ziele in Oman getroffen haben und Flüge beeinträchtigen könnten, und fordert Reisende auf, sich der jemenitischen Grenze nicht zu nähern.",
     "Frankreich rät von Reisen in die Regionen Salalah, Duqm und Musandam sowie in das Grenzgebiet zum Jemen ab, außer aus zwingendem Grund, und betrachtet den Rest des Landes als Gebiet mit erhöhter Wachsamkeit. Wer in Dhofar über den Küstenstreifen hinaus reist, sollte besonders vorsichtig sein und bei jemandem eine genaue Route und einen Zeitplan hinterlegen.",
@@ -204,8 +204,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

@@ -5,7 +5,7 @@
  "name": "Saúde e segurança na Turquia",
  "province": "Turquia",
  "title": "A Turquia é segura? Avisos para as fronteiras, sismos, burlas, hospitais e leis",
- "description": "Onde os governos britânico, alemão e canadiano traçam limites na Turquia, mais o 112, sismos, água da torneira, o mar, burlas em Istambul, leis e hospitais.",
+ "description": "O que os governos britânico, alemão e canadiano desaconselham na Turquia, mais o 112, sismos, água da torneira, o mar, burlas em Istambul, leis e hospitais.",
  "searchIntent": "a Turquia é segura para visitar, conselhos de viagem Turquia fronteira com a Síria, conselhos de viagem Turquia Canadá Alemanha, número de emergência Turquia 112, sismos Turquia Istambul AFAD, pode-se beber água da torneira na Turquia, burla dos bares Istambul Beyoğlu, burla dos táxis Istambul, metanol Turquia álcool, exportar antiguidades Turquia prisão, lei insultar Atatürk, regras drones Turquia registo, seguro de viagem Turquia CESD, hospitais na Turquia para turistas, raiva cães vadios Turquia, correntes de retorno praias Turquia",
  "intro": "A maioria das viagens à Turquia corre mal de formas banais: uma conta de bar em Beyoğlu muitas vezes superior ao que as bebidas valiam, um telemóvel roubado num elétrico cheio, uma indisposição de estômago causada pela água da torneira, uma corrente de retorno numa praia de resort, uma bonita moeda antiga na mala no aeroporto. As zonas para as quais os governos alertam ficam no extremo sudeste, ao longo das fronteiras com a Síria e o Iraque, bem longe de Istambul, da Capadócia e das costas. Este guia trata desses limites e depois do 112, dos sismos, da água e do calor, do mar, das burlas, das leis, do seguro e dos hospitais.",
  "answer": "O Reino Unido desaconselha todas as viagens a menos de 10 km da fronteira síria, e a Alemanha desaconselha as viagens não essenciais às zonas fronteiriças com a Síria e o Iraque. O Canadá desaconselha todas as viagens a menos de 10 km das fronteiras síria e iraquiana. Istambul, a Capadócia, o Egeu e a Costa Turquesa ficam longe destas zonas. Ligue **112** para a polícia, a ambulância ou os bombeiros. Faça um seguro com repatriamento médico: os cartões GHIC e CESD (EHIC) não são válidos na Turquia, e os hospitais privados costumam pedir um depósito antes do tratamento. Beba água engarrafada. Em Istambul, apanhe um táxi com taxímetro ou chamado por aplicação: segundo a tarifa da câmara municipal em vigor desde 20 de julho de 2026, o taxímetro começa em 71,94 TRY e soma 47,92 TRY por quilómetro.",
@@ -23,7 +23,7 @@
  ],
  "sections": [
   {
-   "title": "Onde os governos traçam os limites",
+   "title": "O que os governos desaconselham",
    "paragraphs": [
     "Os governos britânico, alemão e canadiano desaconselham viagens apenas a partes do extremo sudeste, e não à Turquia no seu todo. O Reino Unido desaconselha todas as viagens a menos de 10 km da fronteira síria, e a Alemanha desaconselha as viagens não essenciais às zonas fronteiriças com a Síria e o Iraque. Junto à fronteira com a Síria, a Alemanha indica as províncias turcas de Şanlıurfa e Mardin. O Canadá desaconselha todas as viagens a menos de 10 km das fronteiras com a Síria e o Iraque, e as viagens não essenciais às províncias de Hakkari e Şırnak.",
     "Para o resto do país, o Canadá pede «um elevado grau de precaução» devido ao terrorismo e à possibilidade de manifestações de grande dimensão. Nenhum dos locais dos nossos guias da Turquia fica nas zonas acima. A província de Hatay faz fronteira com a Síria e foi atingida pelos sismos de fevereiro de 2023. O Reino Unido avisa que as estradas de Hatay que seguem em direção à fronteira podem ser encerradas sem aviso prévio.",
@@ -265,8 +265,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

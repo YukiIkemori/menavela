@@ -4,7 +4,7 @@
  "sourceModifiedAt": "2026-11-28",
  "name": "Imlil i Wysoki Atlas",
  "province": "Marrakesz-Safi",
- "title": "Imlil i Tubkal: wycieczka w Wysoki Atlas, nocleg lub szczyt",
+ "title": "Imlil i Tubkal: jednodniowa wycieczka w Wysoki Atlas, nocleg lub szczyt",
  "description": "Czy Imlil to wycieczka jednodniowa z Marrakeszu, czy warto tam nocować, jak w dwa dni wejść na Tubkal z przewodnikiem, schronisko, transfery, ceny i pory roku.",
  "searchIntent": "Zaplanuj wycieczkę jednodniową, jedną noc albo dwudniowe wejście na Tubkal z Imlilu z przewodnikiem, schronisko, transfery z Marrakeszu, ceny i pory roku",
  "intro": "Imlil to wioska na końcu drogi u stóp Dżebel Tubkal, który z wysokością 4 167 metrów jest najwyższą górą Afryki Północnej, i najłatwiejsze miejsce, by z Marrakeszu wkroczyć w Wysoki Atlas. Ścieżki dla mułów prowadzą z wioski przez sady, gaje orzechowe i tarasowe pola do okolicznych wiosek, takich jak Aroumd, i przez przełęcze do sąsiednich dolin. Wycieczka jednodniowa daje ci spacer doliną i obiad na tarasie. Jedna noc pozwala wędrować w porannym chłodzie. Dwie noce, z czego jedna w schronisku na wysokości 3 207 metrów, zaprowadzą cię z przewodnikiem na szczyt.",
@@ -223,8 +223,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

@@ -12,7 +12,7 @@
  "duration": "2 yötä Wadi Musassa",
  "base": "Wadi Musa, Petran vierailukeskuksen lähellä",
  "season": "Maaliskuusta toukokuuhun ja syyskuusta marraskuuhun ovat leudoimmat kuukaudet; kesän keskipäivät ovat avoimilla reiteillä kuumia, ja talven sateet voivat tuoda äkkitulvia.",
- "cta": "Varaa kaksi yötä Wadi Musassa vierailukeskuksen läheltä, osta kahden päivän lippu tai Jordan Explorer -passi ja pidä yksi ilta sunnuntain ja torstain väliltä vapaana Petra by Nightia varten.",
+ "cta": "Varaa kaksi yötä Wadi Musassa vierailukeskuksen läheltä, osta kahden päivän lippu tai Jordan Explorer -paketti ja pidä yksi ilta sunnuntain ja torstain väliltä vapaana Petra by Nightia varten.",
  "stayText": "Vertaa majoituksia: {places}. Yövy vierailukeskuksen lähellä, jotta pääset liikkeelle aikaisin.",
  "keywords": [
   "Petra kaksi päivää",
@@ -69,7 +69,7 @@
    "paragraphs": [
     "Petran omat kulut kahdelta päivältä ovat noin **JOD 135 hengeltä**, jos otat oppaan pääreitille ja Luostarille ja katsot Petra by Nightin, ja **JOD 55**, jos kävelet reitit itse ja jätät illan väliin. Huoneet eivät sisälly; [majoitusopas](jordan/where-to-stay-jordan) kertoo huonehinnat.",
     "| Kohde | Henkeä kohden |\n| --- | ---: |\n| Kahden päivän lippu (Jordaniassa yöpyvälle) | JOD 55 |\n| Petra by Night | JOD 30 |\n| Opas, pääreitti ja Luostari (JOD 100 jaettuna kahdelle) | JOD 50 |\n| Yhteensä oppaan ja Petra by Nightin kanssa | noin JOD 135 |",
-    "Jordan Explorer -passi hintaan JOD 75 korvaa JOD 55:n lipun, poistaa JOD 40:n viisumimaksun ja kattaa Wadi Rumin JOD 5:n pääsymaksun ja muita reitin kohteita. Golfauto Aarrekammiolle ja takaisin lisää JOD 25 ja nelivetoauto (4×4) Luostarin reitille JOD 5."
+    "Jordan Explorer -paketti hintaan JOD 75 korvaa JOD 55:n lipun, poistaa JOD 40:n viisumimaksun ja kattaa Wadi Rumin JOD 5:n pääsymaksun ja muita reitin kohteita. Golfauto Aarrekammiolle ja takaisin lisää JOD 25 ja nelivetoauto (4×4) Luostarin reitille JOD 5."
    ]
   }
  ],
@@ -328,8 +328,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)"
+  "translator": "Claude (Opus)",
+  "reviewedAt": "2026-11-28"
  }
 }

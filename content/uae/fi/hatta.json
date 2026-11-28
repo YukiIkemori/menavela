@@ -8,7 +8,7 @@
  "description": "Hatta päiväretkenä tai yhden yön matkana Dubaista: H02-pikabussi, kajakit patojärvellä, perinnekylä ja Wadi Hub, vuoristomajat ja mitä päivä maksaa.",
  "searchIntent": "Suunnittele päiväretki tai yö Hattassa Dubaista käsin: Hatta Express -bussi, melonta Hattan padolla, Hatta Heritage Village, Hatta Wadi Hub, vaellus ja kustannukset",
  "intro": "Hatta on Dubain vuoristokaupunki, eksklaavi Hajar-vuorilla lähellä Omanin rajaa, noin 90 minuutin päässä kaupungista. Paljaat ruskeat huiput ympäröivät vihreää patojärveä, jolla voit meloa kajakilla jyrkänteiden välissä, ja padon alapuolella entisöity savitiilikylä linnakkeineen ja kahden kukkulalla seisovan tornin kera näyttää, miten täällä elettiin ennen öljyvuosia. Hatta mahtuu kokonaiseen päivään [Dubaista](uae/dubai) bussilla tai autolla; yö vuoristomajassa lisää illan valon, rauhallisen aamun ja vaellusreitit.",
- "answer": "Tee Hattaan päiväretki Dubaista lokakuun ja toukokuun alun välillä: RTA:n Hatta Express -bussi (H02) kulkee Dubai Mall Bus Stationilta hintaan AED 25 matkalta, ja kahden hengen kajakki padolla maksaa AED 150. Perinnekylään on vapaa pääsy. Kaiken kaikkiaan päivä maksaa kahdelta hengeltä noin AED 410. Lisää yksi yö vain, jos haluat vaeltaa; majoitukseksi kannattaa valita ensisijaisesti Hatta Wadi Hubin majat.",
+ "answer": "Tee Hattaan päiväretki Dubaista lokakuun ja toukokuun alun välillä: RTA:n Hatta Express -bussi (H02) kulkee Dubai Mall Bus Stationilta hintaan AED 25 matkalta, ja kahden hengen kajakki padolla maksaa AED 150. Perinnekylään on vapaa pääsy. Kaiken kaikkiaan päivä maksaa kahdelta hengeltä noin AED 410. Lisää yksi yö vain, jos haluat vaeltaa; varaa silloin ensimmäisenä Hatta Wadi Hubin majat.",
  "duration": "1 päivä Dubaista tai 1 yö (2 päivää)",
  "base": "Dubain hotellisi tai yksi yö majassa Hatta Wadi Hubin vieressä",
  "season": "Hatta on viileän kauden matkakohde: Hatta Wadi Hub on avoinna 1. lokakuuta – 5. toukokuuta, ja glamping-lomakeskukset avaavat kautensa syyskuun lopussa ja sulkevat osan majoitusyksiköistään kesäksi. Vuoret ovat rannikkoa viileämpiä, mutta kesäaurinko paljaalla kalliolla on silti armoton.",
@@ -245,8 +245,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

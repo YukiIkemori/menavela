@@ -106,7 +106,7 @@
   },
   {
    "q": "Na które lotnisko przylecieć i z którego odlecieć?",
-   "a": "Przyleć na DXB, do którego dojeżdża metro, a odlatuj z AUH, jeśli możesz, żeby ostatni dzień zaczynał się w Abu Zabi bez autobusu z powrotem. Powrót na DXB też się sprawdza: w dniu 7 wróć linią E101 do Ibn Battuta."
+   "a": "Przyleć na DXB, do którego dojeżdża metro, a odlatuj z AUH, jeśli możesz, żeby ostatni dzień zaczynał się w Abu Zabi bez autobusu z powrotem. Bilet w obie strony z DXB też się sprawdza: w dniu 7 wróć linią E101 do Ibn Battuta."
   },
   {
    "q": "Jak dodać Ras al-Chajmę albo Al-Ajn?",
@@ -355,8 +355,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

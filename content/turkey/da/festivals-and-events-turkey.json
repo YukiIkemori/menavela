@@ -8,11 +8,11 @@
  "description": "Tyrkiets kalender for 2027: ramadanen og de to bayram, nationaldagene, Anzac Day ved Gallipoli, Istanbuls festivaler, Aspendos og Konyas hvirvlende dervisher.",
  "searchIntent": "Planlæg en rejse til Tyrkiet i 2027 omkring helligdage og festivaler: datoer for ramadanen, Ramazan Bayramı og Kurban Bayramı, nationaldagene, hvad der lukker, transport under bayram, Istanbuls film- og musikfestival, Istanbul-biennalen og Şeb-i Arus-ceremonierne i Konya.",
  "intro": "To slags datoer former en rejse til Tyrkiet. Nationaldagene er fastsat ved lov og falder på samme dato hvert år; ramadanen og de to bayram følger månekalenderen og rykker omkring elleve dage tidligere hvert år. Omkring dem ligger Istanbuls kunstfestivaler om foråret og sommeren og hver december Mevlevi-ceremonierne i Konya. Denne kalender giver datoerne for 2027, hvad hver dag betyder for en rejsende, og hvad du skal booke først.",
- "answer": "I 2027 varer ramadanen fra **8. februar til 8. marts**. **Ramazan Bayramı** er **9.–11. marts** og **Kurban Bayramı 16.–19. maj**, og begge begynder kl. 13:00 dagen før; book busser, indenrigsfly og hoteller ved kysten til de uger først. **Anzac Day**-morgengudstjenesten (Dawn Service) ved Gallipoli (25. april) kræver et gratis adgangspas fra registreringssiden Overseas Commemorations. Billetter til İKSV's **Istanbul Film Festival** (8.–18. april 2027) og **Music Festival** (9.–26. juni 2027) sælges kun gennem Passo. **Şeb-i Arus**-ceremonierne med hvirvlende dervisher i Konya hver december sælger deres billetter på biletinial.com; giv Konya to nætter, og flyv derhen fra Sabiha Gökçen på omkring 1 t 10. De faste nationaldage (23. april, 19. maj, 30. august, 29. oktober) lukker de offentlige kontorer, og på republikkens dag lukker loven også private arbejdspladser, bortset fra tjenester, der skal køre uafbrudt.",
+ "answer": "I 2027 varer ramadanen fra **8. februar til 8. marts**. **Ramazan Bayramı** er **9.–11. marts** og **Kurban Bayramı 16.–19. maj**, og begge begynder kl. 13:00 dagen før; book først busser, indenrigsfly og hoteller ved kysten til de uger. **Anzac Day**-morgengudstjenesten (Dawn Service) ved Gallipoli (25. april) kræver et gratis adgangspas fra registreringssiden Overseas Commemorations. Billetter til İKSV's **Istanbul Film Festival** (8.–18. april 2027) og **Music Festival** (9.–26. juni 2027) sælges kun gennem Passo. **Şeb-i Arus**-ceremonierne med hvirvlende dervisher i Konya hver december sælger deres billetter på biletinial.com; giv Konya to nætter, og flyv derhen fra Sabiha Gökçen på omkring 1 t 10. De faste nationaldage (23. april, 19. maj, 30. august, 29. oktober) lukker de offentlige kontorer, og på republikkens dag lukker loven også private arbejdspladser, bortset fra tjenester, der skal køre uafbrudt.",
  "duration": "Ramazan Bayramı varer tre en halv dag og Kurban Bayramı fire en halv; hver nationaldag er en enkelt dag. Istanbul-festivalerne varer fra elleve dage (film) til otte uger (biennalen).",
  "base": "Istanbul til kunstfestivalerne, Konya til Şeb-i Arus; de to bayram og nationaldagene gælder i hele landet.",
  "season": "Ramadanen og Ramazan Bayramı falder i februar og marts 2027, Kurban Bayramı i maj; Istanbuls festivaler løber fra april til november; Şeb-i Arus er i december.",
- "cta": "Tjek, om dine datoer helt eller delvis falder sammen med en bayram, og book så busser, fly og hoteller ved kysten til de dage først.",
+ "cta": "Tjek, om dine datoer helt eller delvis falder sammen med en bayram, og book så først busser, fly og hoteller ved kysten til de dage.",
  "keywords": [
   "helligdage Tyrkiet 2027",
   "ramadan 2027 Tyrkiet",
@@ -295,8 +295,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

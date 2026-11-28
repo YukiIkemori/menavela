@@ -25,7 +25,7 @@
   {
    "title": "Onko se turvallista? Matkustusohjeet lyhyesti",
    "paragraphs": [
-    "Vuoden 2026 alussa alkaneen alueellisen konfliktin jälkeen hallitukset vetävät rajan eri kohtiin: Saksa neuvoo välttämään muuta kuin välttämätöntä matkustamista Arabiemiirikuntiin, kun taas Iso-Britannia ja Kanada eivät neuvo välttämään koko maata, mutta varoittavat lentohäiriöistä ja kehottavat varovaisuuteen. Lue oman hallituksesi ohjeet ennen kuin varaat; [terveys- ja turvallisuusoppaassamme](uae/health-and-safety-uae) ovat kaikki ohjeet, myös Al Minhadin lentotukikohdan ympäristöstä, jota Kanada kehottaa matkailijoita välttämään.",
+    "Vuoden 2026 alussa alkaneen alueellisen konfliktin jälkeen hallitusten linjaukset eroavat: Saksa neuvoo välttämään muuta kuin välttämätöntä matkustamista Arabiemiirikuntiin, kun taas Iso-Britannia ja Kanada eivät neuvo välttämään koko maata, mutta varoittavat lentohäiriöistä ja kehottavat varovaisuuteen. Lue oman hallituksesi ohjeet ennen kuin varaat; [terveys- ja turvallisuusoppaassamme](uae/health-and-safety-uae) ovat kaikki ohjeet, myös Al Minhadin lentotukikohdan ympäristöstä, jota Kanada kehottaa matkailijoita välttämään.",
     "Naisten osalta Ison-Britannian ja Kanadan ohjeet sanovat lähes saman. Ole varovainen, kun kävelet tai matkustat yksin tai yöllä, käytä luotettavaa taksiyhtiötä äläkä koskaan ota vastaan kyytiä tuntemattomilta. Seksuaalinen väkivalta ja raiskaukset ovat suhteellisen harvinaisia, mutta niitä tapahtuu, ja yksin matkustavat naiset voivat, joskin harvoin, kohdata häirintää, sanallista väkivaltaa tai fyysistä väkivaltaa."
    ]
   },
@@ -47,7 +47,7 @@
    "title": "Mitä pukea ostoskeskuksissa, rannalla ja moskeijoissa",
    "paragraphs": [
     "Julkisilla paikoilla, kuten ostoskeskuksissa, peitä olkapääsi ja polvesi, eivätkä alusvaatteet saa näkyä; älä käytä läpinäkyviä vaatteita tai mitään, jossa on kuvia tai iskulauseita, jotka voidaan kokea loukkaavina; uima-asu kuuluu rannalle tai uima-altaalle. Ulkomaalaisilta naisilta ei odoteta pään peittämistä, mutta paljastavia vaatteita pidetään sopimattomina. Joillakin paikoilla, tapahtumilla ja rakennuksilla on omat pukeutumissääntönsä, ja ramadanin aikana paikallisia pukeutumissääntöjä noudattamaton pukeutuminen voidaan kokea vielä loukkaavampana. Jos haluat rannan ilman miehiä, Dubain kaupungin Al Mamzar Beaches -rannoilla on oma naisten ranta, joka on avoinna ympäri vuorokauden.",
-    "Moskeijoissa säännöt ovat tiukemmat. Abu Dhabin Sheikh Zayedin suurmoskeijassa naiset ja miehet käyttävät pitkiä, väljiä, nilkkoihin ulottuvia vaatteita, ja naisten on käytettävä huivia; vierailijat varaavat käynnin verkossa ja saavat sisäänpääsypassin, ja turvatarkastuksessa on erilliset kaistat naisille ja miehille. Pakkaa sille päivälle pitkä huivi ja väljät housut tai pitkä hame; [Abu Dhabi -oppaamme](uae/abu-dhabi) kertoo itse vierailusta.",
+    "Moskeijoissa säännöt ovat tiukemmat. Abu Dhabin Sheikh Zayedin suurmoskeijassa naiset ja miehet käyttävät pitkiä, väljiä, nilkkoihin ulottuvia vaatteita, ja naisten on käytettävä huivia; vierailijat varaavat käynnin verkossa ja saavat sisäänpääsylipun, ja turvatarkastuksessa on erilliset kaistat naisille ja miehille. Pakkaa sille päivälle pitkä huivi ja väljät housut tai pitkä hame; [Abu Dhabi -oppaamme](uae/abu-dhabi) kertoo itse vierailusta.",
     "Älä valokuvaa ihmisiä ilman heidän lupaansa: miehiä on pidätetty naisten valokuvaamisesta rannoilla. Kiroilu ja loukkaavat eleet, myös verkossa, ovat rikoksia, ja julkiset hellyydenosoitukset, kuten käsi kädessä kulkeminen ja suuteleminen, voivat herättää viranomaisten huomion."
    ]
   },
@@ -147,7 +147,7 @@
   },
   {
    "label": "Sheikh Zayed Grand Mosque Centre: usein kysyttyä",
-   "supports": "Pukeutumissäännöt: pitkät, väljät, nilkkoihin ulottuvat vaatteet naisille ja miehille, ja naisten on käytettävä huivia; sisäänkäynnillä tarkastus, jossa erilliset kaistat naisille ja miehille; vierailijat varaavat käynnin etukäteen ja saavat sähköisen sisäänpääsypassin."
+   "supports": "Pukeutumissäännöt: pitkät, väljät, nilkkoihin ulottuvat vaatteet naisille ja miehille, ja naisten on käytettävä huivia; sisäänkäynnillä tarkastus, jossa erilliset kaistat naisille ja miehille; vierailijat varaavat käynnin etukäteen ja saavat sähköisen sisäänpääsylipun."
   },
   {
    "label": "Dubai Media Office: Dubain poliisin muu kuin hätänumero 901 (17. elokuuta 2021)",
@@ -205,8 +205,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

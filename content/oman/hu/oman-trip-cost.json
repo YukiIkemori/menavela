@@ -5,10 +5,10 @@
  "name": "Ománi utazási költségek",
  "province": "Omán",
  "title": "Mennyibe kerül 7 nap Ománban? Három költségvetés két főre",
- "description": "Egy hét bérautóval az ománi körúton: fejenként kb. OMR 215 olcsón, OMR 275 középkategóriában vagy OMR 480 kényelmesen, két főre, plusz fejenként kb. OMR 12 üzemanyag.",
+ "description": "Egy hét bérautóval Ománban, két fő közös szobával: fejenként kb. OMR 215 olcsón, OMR 275 közép- vagy OMR 480 kényelmes szinten, plusz fejenként kb. OMR 12 üzemanyag.",
  "searchIntent": "Mennyibe kerül egy 7 napos ománi utazás: teljes költségvetés Muscatra, Nizwára, a Wahiba-sivatagra és Surra költségkímélő, középkategóriás és kényelmes szinten, szobákkal, étkezéssel, bérautóval, üzemanyaggal, jegyekkel és a londoni repülőúttal.",
  "intro": "A legtöbb első ománi utazás egyhetes körút bérautóval Muscatból: két éjszaka a fővárosban, kettő Nizwában a hegyek lábánál, egy éjszaka egy Wahiba-sivatagi táborban és egy éjszaka Surban a Ras al Jinz teknősei miatt. A szobák és az autó a nagy tételek, és minden szinten a sivatagi tábor a legdrágább egyetlen éjszaka. Ez az útmutató három szinten árazza be ezt a körutat, minden szobával, étkezéssel, az autóval és a jegyekkel együtt, majd hozzáadja a londoni repülőutat is.",
- "answer": "Hét nap és hat éjszaka Ománban egy szobán osztozó két főre körülbelül **fejenként OMR 215 költségkímélő szinten**, **OMR 275 középkategóriában** vagy **OMR 480 kényelmes szinten**. Ez fedezi az összes szobát, napi három étkezést, egy bérelt SUV-t a muscati repülőtérről, a látnivalókat és 10% tartalékot; a körút üzemanyaga fejenként körülbelül OMR 12-vel több, az M91-es benzin literenkénti OMR 0,229-es árán. A Sultan Qaboos-nagymecset OMR 8 belépődíjat kér, a Ras al Jinz-i teknősnézés pedig turista felnőttenként (12 éves kortól) OMR 12-be kerül. Egy londoni retúrjegy körülbelül GBP 550-ért fejenként körülbelül OMR 280-nal növeli a költséget, így a középkategóriás hét üzemanyaggal és repülőjeggyel fejenként körülbelül OMR 567. Először a sivatagi tábort a főúttól induló transzferjével, a Ras al Jinz-i teknősnézést (a rezervátum foglalási irodájánál, telefonon vagy e-mailben) és az autót foglalja le.",
+ "answer": "Hét nap és hat éjszaka Ománban egy szobán osztozó két főre körülbelül **fejenként OMR 215 költségkímélő szinten**, **OMR 275 középkategóriában** vagy **OMR 480 kényelmes szinten**. Ez fedezi az összes szobát, napi három étkezést, egy bérelt SUV-t a muscati repülőtérről, a látnivalókat és 10% tartalékot; a körút üzemanyaga fejenként körülbelül OMR 12-vel növeli a költséget, az M91-es benzin literenkénti OMR 0,229-es árán. A Sultan Qaboos-nagymecset OMR 8 belépődíjat kér, a Ras al Jinz-i teknősnézés pedig turista felnőttenként (12 éves kortól) OMR 12-be kerül. Egy londoni retúrjegy körülbelül GBP 550-ért fejenként körülbelül OMR 280-nal növeli a költséget, így a középkategóriás hét üzemanyaggal és repülőjeggyel fejenként körülbelül OMR 567. Először a sivatagi tábort a főúttól induló transzferjével, a Ras al Jinz-i teknősnézést (a rezervátum foglalási irodájánál, telefonon vagy e-mailben) és az autót foglalja le.",
  "duration": "7 nap, 6 éjszaka: 2 Muscatban, 2 Nizwában, 1 a Wahiba-sivatagban és 1 Surban.",
  "base": "Muscat, Nizwa, egy Wahiba-sivatagi tábor és Sur, a Jebel Shamsszal mint egynapos kirándulással Nizwából, és a 7. napon a parti úttal vissza a muscati repülőtérre.",
  "season": "Az árak a KAYAK és a Discover Cars által 2026. november 28-án feltüntetett legalacsonyabb árak, így az Ön időpontjaira mások lesznek; a Discover Cars szerint az autóbérlés decemberben a legdrágább.",
@@ -99,7 +99,7 @@
  "faqs": [
   {
    "q": "Mennyibe kerül 7 nap Ománban?",
-   "a": "Egy szobán osztozó két főre fejenként körülbelül OMR 215 költségkímélő szinten, OMR 275 középkategóriában vagy OMR 480 kényelmes szinten, minden szobával, étkezéssel, a bérautóval és a jegyekkel együtt; a körút üzemanyaga fejenként körülbelül OMR 12-vel több. Egy londoni retúrjegy körülbelül GBP 550-ért, ami a KAYAK átlagos viteldíja az elmúlt 12 hónapban, fejenként körülbelül OMR 280-nal növeli a költséget."
+   "a": "Egy szobán osztozó két főre fejenként körülbelül OMR 215 költségkímélő szinten, OMR 275 középkategóriában vagy OMR 480 kényelmes szinten, minden szobával, étkezéssel, a bérautóval és a jegyekkel együtt; a körút üzemanyaga fejenként körülbelül OMR 12-vel növeli a költséget. Egy londoni retúrjegy körülbelül GBP 550-ért, ami a KAYAK átlagos viteldíja az elmúlt 12 hónapban, fejenként körülbelül OMR 280-nal növeli a költséget."
   },
   {
    "q": "Mennyi napi költséggel számoljak Ománban?",
@@ -303,8 +303,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

@@ -8,7 +8,7 @@
  "description": "Sådan krydser du Tyrkiet på en første rejse: hvilke flyselskaber flyver til Kappadokien og İzmir, İZBAN til Selçuk, natbusser, lyntog, lufthavnsbusser og billeje.",
  "searchIntent": "sådan kommer du rundt i Tyrkiet: indenrigsfly Istanbul til Kappadokien (Kayseri, Nevşehir), Kappadokien til İzmir, İzmir lufthavn til Selçuk med İZBAN, Selçuk til Pamukkale, bus Pamukkale til Fethiye, transfer fra Dalaman lufthavn, fjernbusser, YHT-tog, billeje",
  "intro": "Tyrkiet er stort: Kamil Koçs busser tilbagelægger 764 km fra Istanbul til Nevşehir i Kappadokien og 790 km fra Nevşehir videre til İzmir ved Det Ægæiske Hav. På en uge eller ti dage klarer to indenrigsfly de lange stræk, og busser, lokaltog og lufthavnsbusser dækker resten. Denne guide giver flyselskabet, prisen og rejsetiden for hver etape, og hvordan du kommer fra hver lufthavn til den by, hvor du skal sove.",
- "answer": "Flyv de to lange etaper, og rejs over land mellem seværdighederne ved Det Ægæiske Hav. Istanbul til Kayseri, til Kappadokien, koster fra TRY 1.459 én vej, og Kayseri til İzmir fra TRY 1.665. Pegasus bruger omkring 1 t 25 til Kayseri. Book Kayseri–İzmir først: SunExpress flyver ruten, og Pegasus sælger to fly om ugen, der ifølge selskabets ruteside går med skift i Sabiha Gökçen. Andre dage går rejsen med skift i Istanbul. Fra Kayseri lufthavn koster den delte shuttlebus til Göreme €10 pr. person hver vej; Suntransfers har en privat bil fra omkring €108, omkring 1 t 50 til Göreme. Fra Istanbul Lufthavn koster Havaist-bussen til Sultanahmet €8, og fuld pris med İstanbulkart er TRY 46,20.",
+ "answer": "Flyv de to lange etaper, og rejs over land mellem seværdighederne ved Det Ægæiske Hav. Istanbul til Kayseri, til Kappadokien, koster fra TRY 1.459 én vej, og Kayseri til İzmir fra TRY 1.665. Pegasus bruger omkring 1 t 25 til Kayseri. Book Kayseri–İzmir først: SunExpress flyver ruten, og Pegasus sælger to fly om ugen, der ifølge selskabets ruteside går med skift i Sabiha Gökçen. Andre dage går rejsen med skift i Istanbul. Fra Kayseri lufthavn koster den delte shuttlebus til Göreme €10 pr. person hver vej; Suntransfers har en privat bil fra omkring €108, omkring 1 t 50 til Göreme. Fra Istanbul Lufthavn koster Havaist-bussen til Sultanahmet €8, og fuld pris med Istanbulkart er TRY 46,20.",
  "duration": "Fly, busser, tog og transfer til en rejse på 7 eller 10 dage Istanbul–Kappadokien–Det Ægæiske Hav–Turkiskysten",
  "base": "Istanbul ved ankomst; Kayseri eller Nevşehir til Kappadokien; İzmir til Selçuk; Denizli til Pamukkale; Dalaman til Fethiye",
  "season": "Indenrigsfly, busser og tog kører hele året; antallet af fly skifter med sæsonen, så book flyet Kayseri–İzmir først.",
@@ -340,8 +340,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }

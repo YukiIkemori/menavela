@@ -5,9 +5,9 @@
  "name": "Egészség és biztonság Törökországban",
  "province": "Törökország",
  "title": "Biztonságos-e Törökország? Határvidék, földrengés, átverések, kórház, törvények",
- "description": "Hol húzza meg a határt a brit, a német és a kanadai kormány Törökországban, plusz 112, földrengések, csapvíz, tenger, isztambuli átverések, törvények, kórházak.",
+ "description": "Mely területekre figyelmeztet a brit, a német és a kanadai kormány Törökországban, plusz 112, földrengések, csapvíz, tenger, isztambuli átverések, törvények, kórházak.",
  "searchIntent": "biztonságos-e Törökország, Törökország utazási tanácsok szíriai határ, Törökország utazási figyelmeztetés Kanada Németország, Törökország segélyhívó szám 112, földrengés Törökország Isztambul AFAD, iható-e a csapvíz Törökországban, isztambuli bár átverés Beyoğlu, isztambuli taxis átverés, metanol Törökország alkohol, régiség kivitele Törökország börtön, Atatürk megsértése törvény, drón szabályok Törökország regisztráció, utasbiztosítás Törökország EHIC, kórházak Törökországban turistáknak, veszettség kóbor kutyák Törökország, visszaáramlás török strandok",
- "intro": "A legtöbb törökországi utazás egészen hétköznapi módon siklik félre: egy beyoğlui bárban az italok értékének sokszorosáról szóló számla, egy zsúfolt villamoson kiemelt telefon, a csapvíztől felborult gyomor, egy üdülőhelyi strand előtti visszaáramlás, egy szép régi érme a bőröndben a repülőtéren. Azok a területek, amelyekre a kormányok figyelmeztetnek, a távoli délkeleten, a szíriai és az iraki határ mentén fekszenek, messze Isztambultól, Kappadókiától és a tengerpartoktól. Ez az útmutató először ezeket a határvonalakat veszi sorra, majd a 112-t, a földrengéseket, a vizet és a hőséget, a tengert, az átveréseket, a törvényeket, a biztosítást és a kórházakat.",
+ "intro": "A legtöbb törökországi utazás egészen hétköznapi módon siklik félre: egy beyoğlui bárban az italok értékének sokszorosáról szóló számla, egy zsúfolt villamoson kiemelt telefon, a csapvíztől felborult gyomor, egy üdülőhelyi strand előtti visszaáramlás, egy szép régi érme a bőröndben a repülőtéren. Azok a területek, amelyekre a kormányok figyelmeztetnek, a távoli délkeleten, a szíriai és az iraki határ mentén fekszenek, messze Isztambultól, Kappadókiától és a tengerpartoktól. Ez az útmutató először ezeket a területeket veszi sorra, majd a 112-t, a földrengéseket, a vizet és a hőséget, a tengert, az átveréseket, a törvényeket, a biztosítást és a kórházakat.",
  "answer": "Az Egyesült Királyság a szíriai határ 10 km-es sávjába minden utazást ellenez, Németország pedig a szíriai és az iraki határvidékre a nem feltétlenül szükséges utazásokat. Kanada a szíriai és az iraki határ 10 km-es sávjába minden utazást ellenez. Isztambul, Kappadókia, az Égei-tenger partja és a Türkiz-part messze van ezektől a területektől. Rendőrségért, mentőért vagy tűzoltóságért hívja a **112**-t. Kössön olyan biztosítást, amely a betegszállítást (hazaszállítást) is fedezi: a GHIC és az EHIC kártya Törökországban nem érvényes, a magánkórházak pedig a kezelés előtt általában letétet kérnek. Palackozott vizet igyon. Isztambulban taxiórával működő vagy alkalmazáson keresztül hívott taxiba üljön: a városi önkormányzat 2026. július 20. óta érvényes díjszabása szerint az óra 71,94 TRY-ról indul, és kilométerenként 47,92 TRY-t számol fel.",
  "duration": "Legalább 8 héttel az indulás előtt kezdje: hazaszállítást is fedező biztosítás, utazás-egészségügyi tanácsadás és kormánya utazási riasztásai",
  "base": "Nincs szükség szálláshelyre ehhez; a tanácsok Isztambulban, Kappadókiában, az Égei-tenger partján és a Türkiz-parton, valamint a köztük vezető utakon érvényesek",
@@ -23,7 +23,7 @@
  ],
  "sections": [
   {
-   "title": "Hol húzzák meg a határt a kormányok",
+   "title": "Mely területekre figyelmeztetnek a kormányok",
    "paragraphs": [
     "A brit, a német és a kanadai kormány csak a távoli délkelet egyes részeire nem javasolja az utazást, nem Törökország egészére. Az Egyesült Királyság a szíriai határ 10 km-es sávjába minden utazást ellenez, Németország pedig a szíriai és az iraki határvidékre a nem feltétlenül szükséges utazásokat. A szíriai határszakaszon Németország a török Şanlıurfa és Mardin tartományt nevezi meg. Kanada a szíriai és az iraki határ 10 km-es sávjába minden utazást ellenez, Hakkari és Şırnak tartományba pedig a nem feltétlenül szükséges utazásokat.",
     "Az ország többi részére Kanada „fokozott óvatosságot” kér a terrorizmus és a nagyszabású tüntetések lehetősége miatt. Törökországi útmutatóink egyetlen helyszíne sem esik a fenti területekre. Hatay tartomány Szíriával határos, és a 2023. februári földrengések sújtották. Az Egyesült Királyság figyelmeztet, hogy Hatayban a határ felé vezető utakat rövid határidővel lezárhatják.",
@@ -265,8 +265,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }
