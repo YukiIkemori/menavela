@@ -85,3 +85,11 @@
   (the guides use AED 15); dubai-3 and uae-trip-cost-4 are public-domain photos that Commons tags {{NoFoP-UAE}} (no
   freedom of panorama for buildings in the UAE): keep or replace is your call.
 - Scratch (not committed): `.work/review/uae/`.
+- Follow-up (2026-11-28, after the review commit): (1) Photos whose Commons page carries {{NoFoP-UAE}} are replaced
+  (decision: safe side): dubai-3 -> dubai-9 (Deira dhow wharf, CC BY-SA 4.0, Iwona Rege), uae-trip-cost-4 ->
+  uae-trip-cost-5 (Abu Dhabi taxi, CC BY-SA 4.0, Aravind Sivaraj), where-to-stay-uae-3 -> where-to-stay-uae-7 (sea off
+  JBR beach, CC BY 2.0, Guilhem Vellut). A scan of all 634 photos of the six countries found no other NoFoP tag.
+  (2) PR #6 review: uae-10-days no longer sends readers to the Al Ain Palace Museum (closed for renovation since
+  1 July 2024; Qasr Al Muwaiji instead), and Qasr Al Hosn (AED 31.5 per adult) is now in the sights subtotals.
+  New totals: trip-cost from about AED 3,680 / 5,820 / 12,110 for two; 10 days about AED 9,950 for two; 7 days about
+  AED 7,010 for two; first-trip per day 260 / 420 / 870.
