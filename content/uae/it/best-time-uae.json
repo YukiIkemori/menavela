@@ -8,7 +8,7 @@
  "description": "Le date mese per mese: massime medie di Dubai, mesi freschi da novembre a marzo, caldo estivo, Ramadan ed Eid nel 2027, vacanze scolastiche e montagne.",
  "searchIntent": "Mesi migliori per visitare gli Emirati Arabi Uniti: clima della stagione fresca, caldo estivo, Ramadan ed Eid nel 2027, vacanze scolastiche e temperatura del mare",
  "intro": "Negli Emirati Arabi Uniti la questione del clima riguarda il caldo, non la pioggia, e quella del calendario si riduce al Ramadan, ai due Eid e alle vacanze scolastiche. Questa guida valuta ogni mese per un viaggio di sette giorni a Dubai e Abu Dhabi o per l'itinerario di dieci giorni che aggiunge Ras Al Khaimah e Al Ain, e spiega che cosa significa ogni stagione in spiaggia, in città e in montagna.",
- "answer": "Andateci tra novembre e marzo, quando le massime medie di Dubai vanno dai 24 °C di gennaio ai 30,5 °C di novembre; il dipartimento del turismo di Abu Dhabi indica dicembre come il mese migliore. Prenotate sei notti (Dubai 4, Abu Dhabi 2), oppure nove aggiungendo Ras Al Khaimah e Al Ain, e prenotate per primi voli e camere nei periodi della Festa nazionale, di Capodanno e degli Eid. In ottobre e in aprile fa già caldo a mezzogiorno, con massime medie di 35,1 °C e 32,4 °C. Evitate il periodo da maggio a settembre: da giugno a settembre le massime medie di Dubai raggiungono da 38,8 °C a 40,6 °C, e dal 15 giugno al 15 settembre la legge sospende il lavoro all'aperto dalle 12:30 alle 15:00. Il Ramadan 2027 dovrebbe iniziare il 7 febbraio o intorno a quella data. La Grande Moschea costa AED 10 per i visitatori non residenti negli Emirati, e l'autobus Dubai–Ras Al Khaimah costa AED 30.",
+ "answer": "Andateci tra novembre e marzo, quando le massime medie di Dubai vanno dai 24 °C di gennaio ai 30,5 °C di novembre; il dipartimento del turismo di Abu Dhabi indica dicembre come il mese migliore. Prenotate sei notti (Dubai 4, Abu Dhabi 2), oppure nove aggiungendo Ras Al Khaimah e Al Ain, e prenotate per primi voli e camere nei periodi della Festa nazionale, di Capodanno e degli Eid. In ottobre e in aprile fa già caldo a mezzogiorno, con massime medie di 35,1 °C e 32,4 °C. Evitate il periodo da maggio a settembre: da giugno a settembre le massime medie di Dubai raggiungono da 38,8 °C a 40,6 °C, e dal 15 giugno al 15 settembre la legge sospende il lavoro all'aperto dalle 12:30 alle 15:00. Il Ramadan 2027 dovrebbe iniziare il 7 febbraio o intorno a quella data. La Grande Moschea costa AED 10 per i visitatori provenienti da fuori degli Emirati, e l'autobus Dubai–Ras Al Khaimah costa AED 30.",
  "duration": "Da 7 a 10 giorni tra gli emirati",
  "base": "Dubai e Abu Dhabi, con Ras Al Khaimah e Al Ain nell'itinerario di dieci giorni",
  "season": "Da novembre a marzo è la stagione fresca, e dicembre è il mese migliore; ottobre e aprile sono caldi, con massime medie a Dubai di 35,1 °C e 32,4 °C; da maggio a settembre è estate, con la pausa di mezzogiorno obbligatoria per legge per il lavoro all'aperto dal 15 giugno al 15 settembre.",
@@ -72,7 +72,7 @@
   {
    "title": "Che cosa prenotare per primo per un viaggio nella stagione fresca",
    "paragraphs": [
-    "Prenotate per primi i voli e l'hotel della prima notte, soprattutto nei periodi della Festa nazionale, di Capodanno e delle festività degli Eid. Poi riservate il pass di accesso online della Grande Moschea Sheikh Zayed per la vostra giornata ad Abu Dhabi; l'ingresso costa AED 10 per i visitatori non residenti negli Emirati.",
+    "Prenotate per primi i voli e l'hotel della prima notte, soprattutto nei periodi della Festa nazionale, di Capodanno e delle festività degli Eid. Poi riservate il pass di accesso online della Grande Moschea Sheikh Zayed per la vostra giornata ad Abu Dhabi; l'ingresso costa AED 10 per i visitatori provenienti da fuori degli Emirati.",
     "I treni di Etihad Rail circolano tra Abu Dhabi e Fujairah dal 30 giugno 2026 e fino a Dubai dal 30 settembre 2026; da Abu Dhabi a Dubai ci vogliono 57 minuti. In autobus prendete la E100 da Al Ghubaiba o la E101 da Ibn Battuta fino alla Abu Dhabi Main Bus Station; i biglietti elettronici si vendono online. Gli autobus dalla stazione Union di Dubai per Ras Al Khaimah partono ogni giorno dalle 07:30 alle 23:30 e costano AED 30. La [guida ai trasporti](uae/transport-uae) copre il resto, e la [guida al primo viaggio](uae/first-trip-uae) vi aiuta a scegliere tra sette e dieci giorni."
    ]
   }
@@ -141,7 +141,7 @@
   },
   {
    "label": "Sheikh Zayed Grand Mosque Centre: domande frequenti",
-   "supports": "Ingresso AED 10 per i visitatori non residenti negli Emirati."
+   "supports": "Ingresso AED 10 per i visitatori provenienti da fuori degli Emirati."
   },
   {
    "label": "Sheikh Zayed Grand Mosque Centre: orari di visita",
@@ -181,7 +181,7 @@
   },
   {
    "label": "Dubai Airports: da e per l'aeroporto",
-   "supports": "La Red Line della metropolitana di Dubai serve i Terminal 1 e 3 di DXB."
+   "supports": "La Red Line della metropolitana di Dubai serve i Terminal 1 e 3 del DXB."
   },
   {
    "label": "WMO World Weather Information Service: clima di Dubai (dati del National Center of Meteorology)",
@@ -197,7 +197,7 @@
   },
   {
    "label": "Sheikh Zayed Grand Mosque Centre: domande frequenti dei visitatori",
-   "supports": "Orari di visita dal sabato al giovedì dalle 09:00 alle 20:30; il venerdì dalle 09:00 alle 11:30 e dalle 14:30 alle 20:30; visitatori non residenti negli Emirati AED 10."
+   "supports": "Orari di visita dal sabato al giovedì dalle 09:00 alle 20:30; il venerdì dalle 09:00 alle 11:30 e dalle 14:30 alle 20:30; visitatori provenienti da fuori degli Emirati AED 10."
   },
   {
    "label": "Dubai Holding: il Global Village apre la Stagione 31 (14 ottobre 2026)",
@@ -225,7 +225,7 @@
   }
  ],
  "airport": {
-  "name": "Aeroporto internazionale di Dubai",
+  "name": "Aeroporto Internazionale di Dubai",
   "onward": "La Red Line della metro parte dai Terminal 1 e 3. La nostra guida ai trasporti descrive gli autobus per Sharjah, Abu Dhabi e Ras Al Khaimah."
  },
  "photos": {
@@ -239,7 +239,7 @@
   },
   "best-time-uae-3": {
    "alt": "Ombrelloni su una spiaggia sabbiosa con un isolotto roccioso al largo ad Al Aqah, Fujairah",
-   "caption": "La spiaggia di Al Aqah sulla costa del golfo dell'Oman, a Fujairah"
+   "caption": "La spiaggia di Al Aqah sulla costa del Golfo dell'Oman, a Fujairah"
   },
   "best-time-uae-4": {
    "alt": "Una cresta rocciosa nei monti Hajar di Ras Al Khaimah sotto un cielo azzurro e limpido",
