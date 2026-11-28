@@ -1,0 +1,186 @@
+{
+ "stops": [
+  {
+   "id": "cairo",
+   "at": [
+    31.2357,
+    30.0444
+   ],
+   "guide": "cairo",
+   "label": "e",
+   "nights": 3,
+   "name": "Cairo"
+  },
+  {
+   "id": "aswan",
+   "at": [
+    32.8998,
+    24.0889
+   ],
+   "guide": "aswan",
+   "label": "e",
+   "nights": 1,
+   "name": "Aswan"
+  },
+  {
+   "id": "cruise",
+   "at": [
+    32.8742,
+    24.9781
+   ],
+   "name": "Nile cruise",
+   "guide": "nile-cruise",
+   "label": "e",
+   "nights": 3,
+   "names": {
+    "de": "Nilkreuzfahrt",
+    "fr": "Croisière sur le Nil",
+    "it": "Crociera sul Nilo",
+    "es": "Crucero por el Nilo",
+    "sv": "Nilkryssning",
+    "nl": "Nijlcruise",
+    "da": "Nilkrydstogt",
+    "no": "Nilcruise",
+    "fi": "Niilin risteily",
+    "pl": "Rejs po Nilu",
+    "pt": "Cruzeiro no Nilo",
+    "cs": "Plavba po Nilu",
+    "hu": "Nílusi hajóút",
+    "ro": "Croazieră pe Nil"
+   }
+  },
+  {
+   "id": "hurghada",
+   "at": [
+    33.8116,
+    27.2579
+   ],
+   "guide": "hurghada",
+   "label": "e",
+   "nights": 2,
+   "name": "Hurghada"
+  }
+ ],
+ "via": [
+  {
+   "id": "giza",
+   "at": [
+    31.1342,
+    29.9792
+   ],
+   "name": "Giza Pyramids",
+   "guide": "giza-pyramids",
+   "label": "w",
+   "names": {
+    "de": "Pyramiden von Gizeh",
+    "fr": "Pyramides de Gizeh",
+    "it": "Piramidi di Giza",
+    "es": "Pirámides de Guiza",
+    "sv": "Pyramiderna i Giza",
+    "nl": "Piramides van Gizeh",
+    "da": "Pyramiderne i Giza",
+    "no": "Pyramidene i Giza",
+    "fi": "Gizan pyramidit",
+    "pl": "Piramidy w Gizie",
+    "pt": "Pirâmides de Gizé",
+    "cs": "Pyramidy v Gíze",
+    "hu": "Gízai piramisok",
+    "ro": "Piramidele din Giza"
+   }
+  },
+  {
+   "id": "komombo",
+   "at": [
+    32.9283,
+    24.4519
+   ],
+   "name": "Kom Ombo",
+   "label": "e"
+  },
+  {
+   "id": "luxor",
+   "at": [
+    32.6396,
+    25.6996
+   ],
+   "name": "Luxor",
+   "guide": "luxor",
+   "label": "w"
+  }
+ ],
+ "legs": [
+  {
+   "mode": "road",
+   "path": [
+    "cairo",
+    "giza"
+   ],
+   "daytrip": true
+  },
+  {
+   "mode": "flight",
+   "path": [
+    "cairo",
+    "aswan"
+   ]
+  },
+  {
+   "mode": "ferry",
+   "path": [
+    "aswan",
+    [
+     32.89,
+     24.25
+    ],
+    "komombo",
+    [
+     32.88,
+     24.7
+    ],
+    "cruise",
+    [
+     32.7,
+     25.15
+    ],
+    [
+     32.55,
+     25.3
+    ],
+    [
+     32.56,
+     25.5
+    ],
+    "luxor"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "luxor",
+    [
+     32.72,
+     26.16
+    ],
+    [
+     33.08,
+     26.38
+    ],
+    [
+     33.6,
+     26.67
+    ],
+    [
+     33.92,
+     26.82
+    ],
+    "hurghada"
+   ]
+  }
+ ],
+ "bbox": [
+  30.4,
+  23.6,
+  34.6,
+  30.6
+ ]
+}
