@@ -1,0 +1,43 @@
+{
+ "title": "Ghiduri Egipt: Cairo, Piramidele, Luxor, Assuan și Marea Roșie | MenaVela",
+ "description": "Ghiduri despre Cairo, Giza, Luxor, Assuan, Abu Simbel, Alexandria și Marea Roșie: viză, trenuri, zboruri, croaziere pe Nil, costuri, anotimpuri, mâncare și itinerarii.",
+ "heading": "Egipt",
+ "intro": "Egiptul se întinde de-a lungul unui singur fluviu: Cairo și Piramidele din Giza lângă Delta Nilului, Alexandria la Marea Mediterană, apoi o vale lungă spre sud până la templele și mormintele din Luxor, insulele de granit din Assuan și templele săpate în stâncă de la Abu Simbel, cu stațiunile de la Marea Roșie la câteva ore spre est. Aceste ghiduri tratează viza electronică și viza la sosire, felul în care trenurile de noapte cu vagoane de dormit, zborurile și croazierele pe Nil leagă obiectivele, cât costă în total o călătorie, cele mai bune luni, Ramadanul și sărbătorile, ce să mâncați, siguranța și itinerarii de șapte și zece zile.",
+ "regions": [
+  {
+   "slug": "cairo-and-the-north",
+   "name": "Cairo, Giza și Alexandria",
+   "intro": "Capitala și cartierele ei vechi, Piramidele și Marele Muzeu Egiptean de la Giza și orașul mediteranean Alexandria."
+  },
+  {
+   "slug": "nile-valley",
+   "name": "Luxor, Assuan și Nilul",
+   "intro": "Templele și mormintele regale din Luxor, fluviul și insulele din Assuan, croaziera dintre ele și Abu Simbel, lângă granița cu Sudanul."
+  },
+  {
+   "slug": "red-sea",
+   "name": "Marea Roșie",
+   "intro": "Stațiuni de plajă, recife și scufundări în jurul Hurghadei, pe coasta continentală."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinații",
+   "title": "Unde să mergeți în Egipt",
+   "description": "Alegeți locurile, nopțile de care are nevoie fiecare și trenurile, zborurile și vapoarele care le leagă."
+  },
+  {
+   "slug": "planning",
+   "name": "Planificați-vă călătoria",
+   "title": "Luați mai întâi deciziile importante",
+   "description": "Vize, anotimpuri, transport, costuri, Ramadanul și sărbătorile, mâncarea și siguranța."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerarii",
+   "title": "Rute cu timp pentru șederi",
+   "description": "Planuri de șapte și zece zile, cu nopțile și zilele de transfer."
+  }
+ ]
+}

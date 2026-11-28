@@ -13,7 +13,12 @@
  "base": "1. a 2. noc v Gíze u pyramid; 3. a 4. noc na východním břehu Luxoru; 5. a 6. noc na nábřeží Corniche v Asuánu",
  "season": "Plán se nejsnáze zvládá v zimě, kterou egyptské ministerstvo cestovního ruchu uvádí od listopadu do března. Léto, od května do září, je horké a suché. V Luxoru a Asuánu je průměrné denní maximum od června do srpna asi 41 °C, takže v té době začínejte každý den hned v otevírací době a polední hodiny trávte uvnitř.",
  "stayText": "Zarezervujte {places} jako tři dvounoční pobyty; rozpočet uvádí přibližnou cenu každého hotelu.",
- "keywords": [],
+ "keywords": [
+  "Egypt 7 dní",
+  "itinerář Egypt týden",
+  "trasa Káhira Luxor Asuán",
+  "Egypt šest nocí"
+ ],
  "sections": [
   {
    "title": "Šest nocí na třech místech, se dvěma lety a jedním vlakem",
@@ -313,7 +318,7 @@
   },
   {
    "label": "OpenStreetMap (Nominatim): Eatabe Luxor Hotel",
-   "supports": "Eatabe Luxor Hotel na souřadnicích 25.7044, 32.6425 na východním břehu, asi 600 m od Luxorského chrámu (25.6995, 32.6391)"
+   "supports": "Eatabe Luxor Hotel na souřadnicích 25,7044; 32,6425 na východním břehu, asi 600 m od Luxorského chrámu (25,6995; 32,6391)"
   },
   {
    "label": "OpenStreetMap (Nominatim): Philae Hotel Aswan",
