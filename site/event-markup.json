@@ -1,4 +1,10 @@
 {
   "_note": "Calendar rows (site/calendar.json ids) that also get schema.org Event JSON-LD, on the calendar page and on the row's own guide. Only attendable festivals, races, tournaments and fairs at a named place. Public holidays, religious observances across a whole country, region or city, and rows with several places stay out (Google: no markup for non-events). A row is marked up only while its status is confirmed, its start and end are full dates and it has not ended; anything else is skipped silently. Added 9 November 2026 (technical SEO thread).",
-  "rows": []
+  "rows": [
+    "uae-sheikh-zayed-festival", "uae-liwa-international-festival", "uae-dubai-world-cup", "uae-art-dubai", "uae-abu-dhabi-grand-prix",
+    "oman-muscat-marathon",
+    "jordan-petra-desert-marathon",
+    "morocco-gnaoua-festival", "morocco-jazzablanca",
+    "turkey-istanbul-film-festival", "turkey-anzac-day-gallipoli", "turkey-istanbul-music-festival", "turkey-istanbul-biennial", "turkey-f1-turkish-grand-prix"
+  ]
 }

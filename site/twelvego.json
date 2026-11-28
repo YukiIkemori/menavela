@@ -1,4 +1,27 @@
 {
   "_about": "12Go route buttons (Yuki, 4 November 2026; 12Go is the fifth affiliate partner, ID in generate.py). Each entry puts one small 'buses, trains and ferries on 12Go' box after the guide's section that describes that journey (section = 0-based index; at most two routes per box, three boxes per guide). 'from' and 'to' are English place names that must be in TWELVEGO_PLACES in generate.py (the 12Go route slug); an unknown place fails the build. Never in entry guides. Only journeys 12Go sells (bus, train, ferry, minivan).",
-  "items": []
+  "items": [
+    {"guide": "egypt/transport-egypt", "section": 0, "routes": [{"from": "Cairo", "to": "Luxor"}, {"from": "Cairo", "to": "Aswan"}]},
+    {"guide": "egypt/transport-egypt", "section": 1, "routes": [{"from": "Luxor", "to": "Aswan"}]},
+    {"guide": "egypt/transport-egypt", "section": 4, "routes": [{"from": "Cairo", "to": "Hurghada"}]},
+    {"guide": "egypt/luxor", "section": 6, "routes": [{"from": "Cairo", "to": "Luxor"}, {"from": "Luxor", "to": "Aswan"}]},
+    {"guide": "egypt/aswan", "section": 8, "routes": [{"from": "Luxor", "to": "Aswan"}, {"from": "Cairo", "to": "Aswan"}]},
+    {"guide": "egypt/alexandria", "section": 4, "routes": [{"from": "Cairo", "to": "Alexandria"}]},
+    {"guide": "egypt/first-trip-egypt", "section": 2, "routes": [{"from": "Cairo", "to": "Luxor"}, {"from": "Luxor", "to": "Aswan"}]},
+    {"guide": "egypt/egypt-7-days", "section": 4, "routes": [{"from": "Luxor", "to": "Aswan"}]},
+    {"guide": "morocco/transport-morocco", "section": 1, "routes": [{"from": "Casablanca", "to": "Marrakech"}]},
+    {"guide": "morocco/transport-morocco", "section": 3, "routes": [{"from": "Fes", "to": "Chefchaouen"}]},
+    {"guide": "morocco/chefchaouen", "section": 3, "routes": [{"from": "Fes", "to": "Chefchaouen"}]},
+    {"guide": "morocco/first-trip-morocco", "section": 2, "routes": [{"from": "Casablanca", "to": "Marrakech"}]},
+    {"guide": "jordan/transport-jordan", "section": 0, "routes": [{"from": "Amman", "to": "Petra"}]},
+    {"guide": "jordan/transport-jordan", "section": 1, "routes": [{"from": "Amman", "to": "Aqaba"}]},
+    {"guide": "jordan/transport-jordan", "section": 6, "routes": [{"from": "Petra", "to": "Wadi Rum"}]},
+    {"guide": "jordan/petra", "section": 4, "routes": [{"from": "Amman", "to": "Petra"}, {"from": "Petra", "to": "Wadi Rum"}]},
+    {"guide": "jordan/aqaba", "section": 4, "routes": [{"from": "Amman", "to": "Aqaba"}]},
+    {"guide": "jordan/wadi-rum", "section": 3, "routes": [{"from": "Petra", "to": "Wadi Rum"}]},
+    {"guide": "jordan/first-trip-jordan", "section": 2, "routes": [{"from": "Amman", "to": "Petra"}, {"from": "Petra", "to": "Wadi Rum"}]},
+    {"guide": "uae/transport-uae", "section": 3, "routes": [{"from": "Dubai", "to": "Abu Dhabi"}]},
+    {"guide": "uae/abu-dhabi", "section": 6, "routes": [{"from": "Dubai", "to": "Abu Dhabi"}]},
+    {"guide": "uae/uae-7-days", "section": 4, "routes": [{"from": "Dubai", "to": "Abu Dhabi"}]}
+  ]
 }

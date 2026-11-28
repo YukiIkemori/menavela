@@ -240,3 +240,12 @@ Next: `menavela-review-translation` by an agent that did not precheck, then `men
 - Open for the reviewer (reviewed overlays, not touched): cs `giza-pyramids` "krokevně zaklenutá" for corbelled; cs "kmínem" for cumin in a reused food string; hu "Asszuáni-gát" vs "Nagy-gát" for the High Dam; pl "Chufu" vs "Cheops"; hu Szakkara endings in `giza-pyramids`; fi clock times mix "klo 08.00" and "kello 08:00".
 - de nl sv da no (checker A, did not translate): every new string (219 per language) read against the English, 241 reused strings checked for fit, sources included. Fixes: de 0, nl 1, sv 1, da 2, no 11; 0 booking-critical. Patterns: 'back by late afternoon' in the day-trip table lost 'at the latest' (nl sv da no); Danish `province` read as 'and the route to the Red Sea'; Norwegian term mix (Luxortempelet/Luxor-tempelet, felucca/felukk) and France's 'formally' written as 'på det sterkeste'. Sample seeds 81128101–81128105, 20 rows each restricted to the two slugs: 0/20 in each language. Generate + validate pass; route map viewed in de and no.
 - `translation_check.py` 0 errors in all 14 languages; statuses stay `translated`.
+## Founder travel notes (2026-11-28)
+
+9 guides carry a first-hand note by Yuki Ikemori (`experience`), taken from Yuki's own trip diary (WordPress
+export supplied by Yuki) and Yuki's own photos (`<slug>-note.webp`). Nothing in a note is invented; where the diary
+was thin the note is short. Old prices are left out unless the price is the point of the story. Notes are dated by
+`visited` and describe that visit, not today's rules.
+Translated into the 14 languages by one set of workers and checked sentence by sentence by workers that did not
+translate them (fixes applied; `translation_check.py` shows no error for `experience`). Overlay statuses and
+`sourceModifiedAt` were not changed.

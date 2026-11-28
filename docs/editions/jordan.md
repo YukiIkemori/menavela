@@ -305,3 +305,12 @@
   editions; hu `transport-jordan` "avoid all travel"; the "sleep in X, night N" line is worded differently in
   the Egypt days and the Jordan days in sv, nl, no and ro (each reused from its own edition); `related` links to
   the new guide from jordan-7-days / jordan-10-days and from the Egypt edition are still not set.
+## Founder travel notes (2026-11-28)
+
+9 guides carry a first-hand note by Yuki Ikemori (`experience`), taken from Yuki's own trip diary (WordPress
+export supplied by Yuki) and Yuki's own photos (`<slug>-note.webp`). Nothing in a note is invented; where the diary
+was thin the note is short. Old prices are left out unless the price is the point of the story. Notes are dated by
+`visited` and describe that visit, not today's rules.
+Translated into the 14 languages by one set of workers and checked sentence by sentence by workers that did not
+translate them (fixes applied; `translation_check.py` shows no error for `experience`). Overlay statuses and
+`sourceModifiedAt` were not changed.

@@ -325,3 +325,12 @@ English notes (not edited): "Orhan Ghazi" / "Orhan Gazi Park"; "built between 13
 ### Second pass, de nl sv da
 
 Remaining scope of the three new guides (day-trips-from-istanbul from name to keywords and sections[3] to the end, FAQs, offer, airport, photos; new sources strings of the three guides): 123 new rows per language read against the English by an independent checker; 7 strings fixed (de 0, nl 1, sv 4, da 1 string with 2 edits), none booking-critical. Patterns: sv Mehmet/Mehmed spelling, sv passive 'avråds' with a place as subject, da superlative for a comparative, nl 'per enkele reis' for a flight each way. Residual sample restricted to the three slugs, 20 rows each, seeds 71128101 (de), 71128102 (nl), 71128103 (sv), 71128104 (da): 0 errors, 0 booking-critical in all four.
+## Founder travel notes (2026-11-28)
+
+5 guides carry a first-hand note by Yuki Ikemori (`experience`), taken from Yuki's own trip diary (WordPress
+export supplied by Yuki) and Yuki's own photos (`<slug>-note.webp`). Nothing in a note is invented; where the diary
+was thin the note is short. Old prices are left out unless the price is the point of the story. Notes are dated by
+`visited` and describe that visit, not today's rules.
+Translated into the 14 languages by one set of workers and checked sentence by sentence by workers that did not
+translate them (fixes applied; `translation_check.py` shows no error for `experience`). Overlay statuses and
+`sourceModifiedAt` were not changed.

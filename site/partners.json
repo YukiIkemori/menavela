@@ -1,14 +1,14 @@
 {
-  "_note": "Every MenaVela-specific account ID in one place (read by site/generate.py, tools/validate.py and the tests). Empty means not set yet: MenaVela never uses AsiaVela's IDs and never invents a placeholder. Before any country is public, every value must be filled with an ID Yuki registered for MenaVela (or, where a partner cannot issue a second ID, AsiaVela's ID plus a MenaVela sub-ID or campaign); validate.py fails a public build with an empty one. Empty GA or Clarity IDs leave that tag out entirely.",
-  "stay22Aid": "",
+  "_note": "Every account ID in one place (read by site/generate.py, tools/validate.py and the tests). The affiliate IDs (Stay22, Viator, GetYourGuide, Klook, 12Go) are AsiaVela's own, reused on Yuki's decision of 2026-11-29 (same operator, same partner accounts); MenaVela sales are told apart by the campaign each link carries (language, country, article). Exception: Klook issued MenaVela its own site AID (145553) when menavela.com was registered in the same account on 2026-11-29, so klookAid is MenaVela's own. GA4 and Clarity are MenaVela's own. Empty means not set yet: never invent a placeholder. validate.py fails a public build with an empty ID (Clarity excepted). Empty GA or Clarity IDs leave that tag out entirely.",
+  "stay22Aid": "mononippon",
   "viator": {
-    "pid": "",
-    "mcid": "",
+    "pid": "P00322438",
+    "mcid": "42383",
     "medium": "link"
   },
-  "getYourGuidePartnerId": "",
-  "klookAid": "",
-  "twelveGoId": "",
+  "getYourGuidePartnerId": "KQFKPP4",
+  "klookAid": "145553",
+  "twelveGoId": "17390758",
   "ga4MeasurementId": "G-XRPPKHWFHE",
   "clarityProject": ""
 }
