@@ -1,0 +1,322 @@
+{
+  "country": "jordan",
+  "scale": "country",
+  "cc": "jo",
+  "bbox": [
+    34.7,
+    29.05,
+    39.35,
+    33.45
+  ],
+  "legend": "ne",
+  "pages": {
+    "first-trip-jordan": 1,
+    "best-time-jordan": 0,
+    "where-to-stay-jordan": 0
+  },
+  "areas": [
+    {
+      "id": "amman-and-the-north",
+      "name": "Amman and the north",
+      "color": "a",
+      "provinces": [
+        "JO-AM",
+        "JO-JA",
+        "JO-AJ",
+        "JO-IR"
+      ],
+      "names": {
+        "en": "Amman and the north",
+        "de": "Amman und der Norden",
+        "fr": "Amman et le nord",
+        "it": "Amman e il nord",
+        "es": "Amán y el norte",
+        "sv": "Amman och norr",
+        "nl": "Amman en het noorden",
+        "da": "Amman og nord",
+        "no": "Amman og nord",
+        "fi": "Amman ja pohjoinen",
+        "pl": "Amman i północ",
+        "pt": "Amã e o norte",
+        "cs": "Ammán a sever",
+        "hu": "Ammán és észak",
+        "ro": "Amman și nordul"
+      },
+      "labelAt": [
+        36.33164,
+        31.55737
+      ],
+      "fixed": true
+    },
+    {
+      "id": "dead-sea",
+      "name": "Dead Sea",
+      "color": "b",
+      "provinces": [
+        "JO-BA",
+        "JO-MD"
+      ],
+      "names": {
+        "en": "Dead Sea",
+        "de": "Totes Meer",
+        "fr": "Mer Morte",
+        "it": "Mar Morto",
+        "es": "Mar Muerto",
+        "sv": "Döda havet",
+        "nl": "Dode Zee",
+        "da": "Det Døde Hav",
+        "no": "Dødehavet",
+        "fi": "Kuollutmeri",
+        "pl": "Morze Martwe",
+        "pt": "Mar Morto",
+        "cs": "Mrtvé moře",
+        "hu": "Holt-tenger",
+        "ro": "Marea Moartă"
+      },
+      "labelAt": [
+        35.4538,
+        31.43532
+      ],
+      "fixed": true
+    },
+    {
+      "id": "petra-and-wadi-rum",
+      "name": "Petra and Wadi Rum",
+      "color": "c",
+      "provinces": [
+        "JO-MN",
+        "JO-AQ"
+      ],
+      "names": {
+        "en": "Petra and Wadi Rum",
+        "de": "Petra und Wadi Rum",
+        "fr": "Pétra et Wadi Rum",
+        "it": "Petra e Wadi Rum",
+        "es": "Petra y Wadi Rum",
+        "sv": "Petra och Wadi Rum",
+        "nl": "Petra en Wadi Rum",
+        "da": "Petra og Wadi Rum",
+        "no": "Petra og Wadi Rum",
+        "fi": "Petra ja Wadi Rum",
+        "pl": "Petra i Wadi Rum",
+        "pt": "Petra e Wadi Rum",
+        "cs": "Petra a Wadi Rum",
+        "hu": "Petra és Vádi Rum",
+        "ro": "Petra și Wadi Rum"
+      },
+      "labelAt": [
+        35.15448,
+        29.89474
+      ],
+      "fixed": true
+    },
+    {
+      "id": "king-s-highway",
+      "name": "King’s Highway",
+      "color": "d",
+      "provinces": [
+        "JO-KA",
+        "JO-AT"
+      ],
+      "names": {
+        "en": "King’s Highway",
+        "de": "Königsstraße",
+        "fr": "Route des Rois",
+        "it": "Strada dei Re",
+        "es": "Carretera del Rey",
+        "sv": "Kungsvägen",
+        "nl": "Koningsweg",
+        "da": "Kongevejen",
+        "no": "Kongeveien",
+        "fi": "Kuninkaantie",
+        "pl": "Droga Królewska",
+        "pt": "Estrada do Rei",
+        "cs": "Královská cesta",
+        "hu": "Királyok útja",
+        "ro": "Drumul Regelui"
+      },
+      "labelAt": [
+        36.0825,
+        30.89995
+      ],
+      "fixed": true
+    }
+  ],
+  "points": [
+    {
+      "id": "amman",
+      "name": "Amman",
+      "q": "Amman, jordan",
+      "kind": "gateway",
+      "guide": "jordan/amman",
+      "names": {
+        "en": "Amman",
+        "de": "Amman",
+        "fr": "Amman",
+        "it": "Amman",
+        "es": "Amán",
+        "sv": "Amman",
+        "nl": "Amman",
+        "da": "Amman",
+        "no": "Amman",
+        "fi": "Amman",
+        "pl": "Amman",
+        "pt": "Amã",
+        "cs": "Ammán",
+        "hu": "Amman",
+        "ro": "Amman"
+      },
+      "at": [
+        35.92396,
+        31.95157
+      ],
+      "osm": "node/1643504896",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "jerash",
+      "name": "Jerash",
+      "q": "Jerash, jordan",
+      "kind": "city",
+      "guide": "jordan/jerash",
+      "names": {
+        "en": "Jerash",
+        "de": "Jerash",
+        "fr": "Jerash",
+        "it": "Jerash",
+        "es": "Jerash",
+        "sv": "Jerash",
+        "nl": "Jerash",
+        "da": "Jerash",
+        "no": "Jerash",
+        "fi": "Jerash",
+        "pl": "Dżerasz",
+        "pt": "Jerash",
+        "cs": "Džeraš",
+        "hu": "Dzseras",
+        "ro": "Jerash"
+      },
+      "at": [
+        35.901,
+        32.28124
+      ],
+      "osm": "relation/8475054",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "madaba",
+      "name": "Madaba",
+      "q": "Madaba, jordan",
+      "kind": "city",
+      "guide": "jordan/madaba-and-mount-nebo",
+      "at": [
+        35.79439,
+        31.71659
+      ],
+      "osm": "way/379035955",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "wadi-musa",
+      "name": "Wadi Musa",
+      "q": "Wadi Musa, jordan",
+      "kind": "city",
+      "guide": "jordan/petra",
+      "at": [
+        35.48009,
+        30.32166
+      ],
+      "osm": "node/411050499",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "wadi-rum-village",
+      "name": "Wadi Rum Village",
+      "q": "Wadi Rum Village, jordan",
+      "kind": "city",
+      "guide": "jordan/wadi-rum",
+      "at": [
+        35.42183,
+        29.57478
+      ],
+      "osm": "way/133897691",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "aqaba",
+      "name": "Aqaba",
+      "q": "Aqaba, jordan",
+      "kind": "gateway",
+      "guide": "jordan/aqaba",
+      "names": {
+        "en": "Aqaba",
+        "de": "Aqaba",
+        "fr": "Aqaba",
+        "it": "Aqaba",
+        "es": "Áqaba",
+        "sv": "Aqaba",
+        "nl": "Aqaba",
+        "da": "Aqaba",
+        "no": "Aqaba",
+        "fi": "Akaba",
+        "pl": "Akaba",
+        "pt": "Aqaba",
+        "cs": "Akaba",
+        "hu": "Akaba",
+        "ro": "Aqaba"
+      },
+      "at": [
+        35.00754,
+        29.52665
+      ],
+      "osm": "node/798842911",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "karak",
+      "name": "Karak",
+      "q": "Karak, jordan",
+      "kind": "city",
+      "osm": "way/350877998",
+      "at": [
+        35.70472,
+        31.18472
+      ],
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "dana",
+      "name": "Dana",
+      "q": "Dana, jordan",
+      "kind": "city",
+      "at": [
+        35.61028,
+        30.67519
+      ],
+      "osm": "node/695360131",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "ajloun",
+      "name": "Ajloun",
+      "q": "Ajloun, jordan",
+      "kind": "city",
+      "at": [
+        35.75205,
+        32.33233
+      ],
+      "osm": "way/293224203",
+      "label": "w",
+      "fixed": true
+    }
+  ],
+  "width": 730
+}

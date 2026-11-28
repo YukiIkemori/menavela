@@ -420,3 +420,9 @@ Independent checkers who translated none of the strings; statuses stay `translat
 - pt cs hu ro (precheck, x-pc2-c 396aac84): precheck of northern-morocco-7-days, pt cs hu ro: every string read (194 paths/lang). Fixes: hu 1 (sources[0].supports apposition); 0 booking-critical. Advisory strengths (Canada 20 km "all travel", France Rif caution, Germany "alone") checked. Sample seed 1128240 (39 long strings): 0/39 each.
 - nl da no fi pl (precheck, x-pc2-b 2104fce5): precheck of northern-morocco-7-days, nl da no fi pl: full read plus complete long-string sample (seed 4817, 39/lang). 6 fixes (da 2, fi 2, pl 2), none booking-critical: calques, fi "slowly" in food[3], pl RBA sentence, pl ONMT label. Hard sentences correct.
 - de fr it es sv (precheck, x-pc2-a 93a9e1a3): precheck of northern-morocco-7-days, de fr it es sv: full read, samples 20 rows/lang (seeds 91128211–91128215). 2 fixes (sv grammar). it sources[3] keeps "12 a 18:" ("da 12 a 18:" breaks the currency check).
+
+### Region maps (2026-11-29)
+
+- `first-trip-morocco`: built and staged in `docs/research/morocco-staged/areamaps/`; spec `docs/research/area-maps/regions-morocco.json`.
+- `best-time-morocco`: built and staged in `docs/research/morocco-staged/areamaps/`; spec `docs/research/area-maps/regions-morocco.json`.
+- `where-to-stay-morocco`: built and staged in `docs/research/morocco-staged/areamaps/`; spec `docs/research/area-maps/regions-morocco.json`.

@@ -412,3 +412,9 @@ Independent checkers who translated none of the strings; statuses stay `translat
 - pt cs hu ro (precheck, x-pc1-c 859637fa): precheck (pt cs hu ro) of day-trips-from-amman. One fix: pt "motorista por um dia inteiro". Open: cs "pouštní zámky" vs "hrady" in other cs guides. 26 rows/lang: 0 errors.
 - de fr it es sv (precheck, x-pc1-a ddc5fe41): precheck de/fr/it/es/sv of day-trips-from-amman: 9 fixes. "Through April 2027" made inclusive in de/fr/it/es; St George's Church ticket cell clarified in all five (booking-critical). Samples (seed 7314, 44/lang) 0 errors. Follow-up: transport-jordan fr/es "jusqu'en avril 2027"/"hasta abril de 2027" need "inclus"/"inclusive".
 - nl da no fi pl (precheck, x-pc1-b 20444a28): precheck of day-trips-from-amman in nl da no fi pl. 5 fixes (pl 4, fi 1). Seeds 7601–7605, pool 9150.
+
+### Region maps (2026-11-29)
+
+- `first-trip-jordan`: built and staged in `docs/research/jordan-staged/areamaps/`; spec `docs/research/area-maps/regions-jordan.json`.
+- `best-time-jordan`: built and staged in `docs/research/jordan-staged/areamaps/`; spec `docs/research/area-maps/regions-jordan.json`.
+- `where-to-stay-jordan`: built and staged in `docs/research/jordan-staged/areamaps/`; spec `docs/research/area-maps/regions-jordan.json`.
