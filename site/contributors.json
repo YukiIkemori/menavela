@@ -1,0 +1,368 @@
+{
+  "_note": "Every contributor of travel notes, in one place: the contributors page (/{lang}/contributors/), the note box in each guide (experience.by, default \"yuki-ikemori\"), the founder box on the editorial policy page and the Person JSON-LD all read this file. To add a contributor, add a person with id, name, links (public profiles, used as sameAs; \"hidden\": true keeps one in sameAs but off the page) and langs.<lang>.lead (one line). Founder: Roles checked 2026-10-19 against shinshu-u.ac.jp researcher database, i-u.ac.jp/academics/faculty/yukiikemori/ and smrj.go.jp/venture/bace/reboot/.",
+  "page": {
+    "en": {
+      "title": "Contributors",
+      "description": "The people whose first-hand travel notes appear in MenaVela guides, with a short introduction, their public profiles and every note they wrote.",
+      "intro": "MenaVela's guides are researched, written and checked by AI (Claude and Codex). Some guides also carry a short travel note from someone who has been there; this page lists who wrote them.",
+      "notes": "Travel notes",
+      "noteKicker": "Travel note",
+      "fullProfile": "Full profile",
+      "profiles": "Profiles"
+    },
+    "de": {
+      "title": "Autorinnen und Autoren",
+      "description": "Die Menschen, deren Reisenotizen aus erster Hand in den Reiseführern von MenaVela stehen, mit kurzer Vorstellung, öffentlichen Profilen und allen ihren Notizen.",
+      "intro": "Die Reiseführer von MenaVela werden von KI (Claude und Codex) recherchiert, geschrieben und geprüft. Einige enthalten zusätzlich eine kurze Reisenotiz von jemandem, der vor Ort war; diese Seite zeigt, wer sie geschrieben hat.",
+      "notes": "Reisenotizen",
+      "noteKicker": "Reisenotiz",
+      "fullProfile": "Ausführliches Profil",
+      "profiles": "Profile"
+    },
+    "fr": {
+      "title": "Contributeurs",
+      "description": "Les personnes dont les notes de voyage vécues figurent dans les guides MenaVela : courte présentation, profils publics et toutes leurs notes.",
+      "intro": "Les guides d’MenaVela sont recherchés, rédigés et vérifiés par l’IA (Claude et Codex). Certains comportent aussi une courte note de voyage d’une personne qui s’y est rendue ; cette page indique qui les a écrites.",
+      "notes": "Notes de voyage",
+      "noteKicker": "Carnet de voyage",
+      "fullProfile": "Profil complet",
+      "profiles": "Profils"
+    },
+    "it": {
+      "title": "Collaboratori",
+      "description": "Le persone i cui appunti di viaggio in prima persona compaiono nelle guide di MenaVela, con una breve presentazione, i profili pubblici e tutti i loro appunti.",
+      "intro": "Le guide di MenaVela sono ricercate, scritte e verificate dall’IA (Claude e Codex). Alcune includono anche una breve nota di viaggio di chi ci è stato; questa pagina indica chi le ha scritte.",
+      "notes": "Appunti di viaggio",
+      "noteKicker": "Appunti di viaggio",
+      "fullProfile": "Profilo completo",
+      "profiles": "Profili"
+    },
+    "es": {
+      "title": "Colaboradores",
+      "description": "Las personas cuyas notas de viaje en primera persona aparecen en las guías de MenaVela, con una breve presentación, sus perfiles públicos y todas sus notas.",
+      "intro": "Las guías de MenaVela las investiga, redacta y revisa la IA (Claude y Codex). Algunas incluyen además una breve nota de viaje de alguien que ha estado allí; esta página muestra quién las escribió.",
+      "notes": "Notas de viaje",
+      "noteKicker": "Nota de viaje",
+      "fullProfile": "Perfil completo",
+      "profiles": "Perfiles"
+    },
+    "sv": {
+      "title": "Skribenter",
+      "description": "Personerna vars egna reseanteckningar finns i MenaVelas guider, med en kort presentation, deras offentliga profiler och alla deras anteckningar.",
+      "intro": "MenaVelas guider researchas, skrivs och granskas av AI (Claude och Codex). Vissa guider har också en kort reseanteckning från någon som har varit där; den här sidan visar vem som skrev dem.",
+      "notes": "Reseanteckningar",
+      "noteKicker": "Resenotering",
+      "fullProfile": "Fullständig profil",
+      "profiles": "Profiler"
+    },
+    "nl": {
+      "title": "Auteurs",
+      "description": "De mensen van wie reisnotities uit eigen ervaring in de gidsen van MenaVela staan, met een korte introductie, hun openbare profielen en al hun notities.",
+      "intro": "De gidsen van MenaVela worden onderzocht, geschreven en gecontroleerd door AI (Claude en Codex). Sommige bevatten ook een korte reisnotitie van iemand die er is geweest; op deze pagina staat wie ze schreef.",
+      "notes": "Reisnotities",
+      "noteKicker": "Reisnotitie",
+      "fullProfile": "Volledig profiel",
+      "profiles": "Profielen"
+    },
+    "da": {
+      "title": "Skribenter",
+      "description": "De personer, hvis egne rejsenoter står i MenaVelas guider, med en kort præsentation, deres offentlige profiler og alle deres noter.",
+      "intro": "MenaVelas guider researches, skrives og tjekkes af AI (Claude og Codex). Nogle guider har også en kort rejsenote fra en, der har været der; denne side viser, hvem der skrev dem.",
+      "notes": "Rejsenoter",
+      "noteKicker": "Rejsenote",
+      "fullProfile": "Hele profilen",
+      "profiles": "Profiler"
+    },
+    "no": {
+      "title": "Skribenter",
+      "description": "Personene som har skrevet egne reisenotater i MenaVelas guider, med en kort presentasjon, offentlige profiler og alle notatene deres.",
+      "intro": "MenaVelas guider researches, skrives og kontrolleres av AI (Claude og Codex). Noen guider har også et kort reisenotat fra noen som har vært der; denne siden viser hvem som skrev dem.",
+      "notes": "Reisenotater",
+      "noteKicker": "Reisenotat",
+      "fullProfile": "Hele profilen",
+      "profiles": "Profiler"
+    },
+    "fi": {
+      "title": "Kirjoittajat",
+      "description": "Ihmiset, joiden omia matkamuistiinpanoja MenaVelan oppaissa on, sekä lyhyt esittely, julkiset profiilit ja kaikki heidän muistiinpanonsa.",
+      "intro": "MenaVelan oppaat tutkii, kirjoittaa ja tarkistaa tekoäly (Claude ja Codex). Osassa oppaista on myös lyhyt matkamuistiinpano joltakulta, joka on käynyt paikalla; tällä sivulla kerrotaan, kuka ne kirjoitti.",
+      "notes": "Matkamuistiinpanot",
+      "noteKicker": "Matkamuistiinpano",
+      "fullProfile": "Koko profiili",
+      "profiles": "Profiilit"
+    },
+    "pl": {
+      "title": "Autorzy",
+      "description": "Osoby, których notatki z własnych podróży pojawiają się w przewodnikach MenaVela: krótkie przedstawienie, publiczne profile i wszystkie ich notatki.",
+      "intro": "Przewodniki MenaVela przygotowuje, pisze i sprawdza AI (Claude i Codex). Niektóre zawierają też krótką notatkę z podróży od osoby, która tam była; ta strona pokazuje, kto je napisał.",
+      "notes": "Notatki z podróży",
+      "noteKicker": "Notatka z podróży",
+      "fullProfile": "Pełny profil",
+      "profiles": "Profile"
+    },
+    "pt": {
+      "title": "Colaboradores",
+      "description": "As pessoas cujas notas de viagem na primeira pessoa aparecem nos guias da MenaVela, com uma breve apresentação, os perfis públicos e todas as suas notas.",
+      "intro": "Os guias da MenaVela são pesquisados, escritos e verificados por IA (Claude e Codex). Alguns incluem também uma breve nota de viagem de alguém que lá esteve; esta página mostra quem as escreveu.",
+      "notes": "Notas de viagem",
+      "noteKicker": "Nota de viagem",
+      "fullProfile": "Perfil completo",
+      "profiles": "Perfis"
+    },
+    "cs": {
+      "title": "Přispěvatelé",
+      "description": "Lidé, jejichž cestovní poznámky z vlastní zkušenosti najdete v průvodcích MenaVela, s krátkým představením, veřejnými profily a všemi jejich poznámkami.",
+      "intro": "Průvodce MenaVela vyhledává, píše a ověřuje AI (Claude a Codex). Některé obsahují i krátkou cestovní poznámku od někoho, kdo tam byl; tato stránka uvádí, kdo je napsal.",
+      "notes": "Cestovní poznámky",
+      "noteKicker": "Cestovní poznámka",
+      "fullProfile": "Celý profil",
+      "profiles": "Profily"
+    },
+    "hu": {
+      "title": "Szerzők",
+      "description": "Azok, akiknek saját úti jegyzetei szerepelnek az MenaVela útikalauzaiban: rövid bemutatkozás, nyilvános profilok és minden jegyzetük.",
+      "intro": "Az MenaVela útikalauzait MI (Claude és Codex) kutatja, írja és ellenőrzi. Némelyikben egy ott járt személy rövid úti jegyzete is szerepel; ez az oldal mutatja, ki írta őket.",
+      "notes": "Úti jegyzetek",
+      "noteKicker": "Úti jegyzet",
+      "fullProfile": "Teljes profil",
+      "profiles": "Profilok"
+    },
+    "ro": {
+      "title": "Colaboratori",
+      "description": "Persoanele ale căror note de călătorie la persoana întâi apar în ghidurile MenaVela, cu o scurtă prezentare, profilurile publice și toate notele lor.",
+      "intro": "Ghidurile MenaVela sunt documentate, scrise și verificate de AI (Claude și Codex). Unele includ și o scurtă notă de călătorie de la cineva care a fost acolo; această pagină arată cine le-a scris.",
+      "notes": "Note de călătorie",
+      "noteKicker": "Notă de călătorie",
+      "fullProfile": "Profil complet",
+      "profiles": "Profiluri"
+    }
+  },
+  "people": [
+    {
+      "id": "yuki-ikemori",
+      "founder": true,
+      "name": "Yuki Ikemori",
+      "nativeName": "池森裕毅",
+      "worksFor": {
+        "name": "tsam Inc.",
+        "url": "https://tsam.co.jp/"
+      },
+      "affiliations": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Shinshu University",
+          "url": "https://www.shinshu-u.ac.jp/"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Professional University of Information and Management for Innovation",
+          "url": "https://www.i-u.ac.jp/"
+        },
+        {
+          "@type": "GovernmentOrganization",
+          "name": "Organization for Small & Medium Enterprises and Regional Innovation, Japan",
+          "url": "https://www.smrj.go.jp/"
+        }
+      ],
+      "links": [
+        {
+          "key": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E6%A3%AE%E8%A3%95%E6%AF%85",
+          "hidden": true
+        },
+        {
+          "key": "x",
+          "label": "X",
+          "url": "https://x.com/yuki_ikemori"
+        },
+        {
+          "key": "facebook",
+          "label": "Facebook",
+          "url": "https://www.facebook.com/yuki.ikemori"
+        }
+      ],
+      "langs": {
+        "en": {
+          "title": "About the founder",
+          "lead": "Founder of MenaVela and CEO of tsam Inc., Tokyo",
+          "roles": [
+            "Specially Appointed Professor, Shinshu University",
+            "Visiting Professor, Professional University of Information and Management for Innovation (iU), Tokyo",
+            "Advisor, SMRJ (Organization for Small & Medium Enterprises and Regional Innovation, Japan), a Japanese government agency"
+          ],
+          "bio": "An entrepreneur and startup mentor, and the author of two books on startups published in Japan. Some guides include travel notes from Yuki Ikemori’s own trips.",
+          "profiles": "Profiles",
+          "wikipedia": "Wikipedia (Japanese)"
+        },
+        "de": {
+          "title": "Über den Gründer",
+          "lead": "Gründer von MenaVela und CEO der tsam Inc., Tokio",
+          "roles": [
+            "Professor (Specially Appointed Professor), Shinshu University",
+            "Gastprofessor, Professional University of Information and Management for Innovation (iU), Tokio",
+            "Berater der SMRJ (Organization for Small & Medium Enterprises and Regional Innovation, Japan), einer staatlichen japanischen Agentur"
+          ],
+          "bio": "Unternehmer und Start-up-Mentor sowie Autor von zwei in Japan erschienenen Büchern über Start-ups. Einige Reiseführer enthalten Reisenotizen von Yuki Ikemoris eigenen Reisen.",
+          "profiles": "Profile",
+          "wikipedia": "Wikipedia (Japanisch)"
+        },
+        "fr": {
+          "title": "À propos du fondateur",
+          "lead": "Fondateur d’MenaVela et PDG de tsam Inc., Tokyo",
+          "roles": [
+            "Professeur (Specially Appointed Professor), Shinshu University",
+            "Professeur invité, Professional University of Information and Management for Innovation (iU), Tokyo",
+            "Conseiller de la SMRJ (Organization for Small & Medium Enterprises and Regional Innovation, Japan), agence publique japonaise"
+          ],
+          "bio": "Entrepreneur et mentor de start-up, auteur de deux livres sur les start-up publiés au Japon. Certains guides contiennent des notes tirées des propres voyages de Yuki Ikemori.",
+          "profiles": "Profils",
+          "wikipedia": "Wikipédia (en japonais)"
+        },
+        "it": {
+          "title": "Il fondatore",
+          "lead": "Fondatore di MenaVela e CEO di tsam Inc., Tokyo",
+          "roles": [
+            "Professore (Specially Appointed Professor), Shinshu University",
+            "Visiting professor, Professional University of Information and Management for Innovation (iU), Tokyo",
+            "Consulente della SMRJ (Organization for Small & Medium Enterprises and Regional Innovation, Japan), agenzia pubblica giapponese"
+          ],
+          "bio": "Imprenditore e mentor di startup, autore di due libri sulle startup pubblicati in Giappone. Alcune guide includono note di viaggio tratte dai viaggi personali di Yuki Ikemori.",
+          "profiles": "Profili",
+          "wikipedia": "Wikipedia (in giapponese)"
+        },
+        "es": {
+          "title": "Sobre el fundador",
+          "lead": "Fundador de MenaVela y director ejecutivo de tsam Inc., Tokio",
+          "roles": [
+            "Profesor (Specially Appointed Professor), Shinshu University",
+            "Profesor visitante, Professional University of Information and Management for Innovation (iU), Tokio",
+            "Asesor de la SMRJ (Organization for Small & Medium Enterprises and Regional Innovation, Japan), agencia pública japonesa"
+          ],
+          "bio": "Emprendedor y mentor de startups, autor de dos libros sobre startups publicados en Japón. Algunas guías incluyen notas de los propios viajes de Yuki Ikemori.",
+          "profiles": "Perfiles",
+          "wikipedia": "Wikipedia (en japonés)"
+        },
+        "sv": {
+          "title": "Om grundaren",
+          "lead": "Grundare av MenaVela och vd för tsam Inc., Tokyo",
+          "roles": [
+            "Professor (Specially Appointed Professor), Shinshu University",
+            "Gästprofessor, Professional University of Information and Management for Innovation (iU), Tokyo",
+            "Rådgivare till SMRJ (Organization for Small & Medium Enterprises and Regional Innovation, Japan), en japansk statlig myndighet"
+          ],
+          "bio": "Entreprenör och mentor för startupföretag, författare till två böcker om startups utgivna i Japan. Vissa guider innehåller reseanteckningar från Yuki Ikemoris egna resor.",
+          "profiles": "Profiler",
+          "wikipedia": "Wikipedia (japanska)"
+        },
+        "nl": {
+          "title": "Over de oprichter",
+          "lead": "Oprichter van MenaVela en CEO van tsam Inc., Tokio",
+          "roles": [
+            "Hoogleraar (Specially Appointed Professor), Shinshu University",
+            "Gasthoogleraar, Professional University of Information and Management for Innovation (iU), Tokio",
+            "Adviseur van SMRJ (Organization for Small & Medium Enterprises and Regional Innovation, Japan), een Japans overheidsagentschap"
+          ],
+          "bio": "Ondernemer en mentor van start-ups, en auteur van twee in Japan verschenen boeken over start-ups. Sommige gidsen bevatten reisnotities van Yuki Ikemori’s eigen reizen.",
+          "profiles": "Profielen",
+          "wikipedia": "Wikipedia (Japans)"
+        },
+        "da": {
+          "title": "Om grundlæggeren",
+          "lead": "Grundlægger af MenaVela og administrerende direktør for tsam Inc., Tokyo",
+          "roles": [
+            "Professor (Specially Appointed Professor), Shinshu University",
+            "Gæsteprofessor, Professional University of Information and Management for Innovation (iU), Tokyo",
+            "Rådgiver for SMRJ (Organization for Small & Medium Enterprises and Regional Innovation, Japan), et japansk statsligt organ"
+          ],
+          "bio": "Iværksætter og mentor for startups og forfatter til to bøger om startups udgivet i Japan. Nogle guider indeholder rejsenotater fra Yuki Ikemoris egne rejser.",
+          "profiles": "Profiler",
+          "wikipedia": "Wikipedia (japansk)"
+        },
+        "no": {
+          "title": "Om grunnleggeren",
+          "lead": "Grunnlegger av MenaVela og daglig leder i tsam Inc., Tokyo",
+          "roles": [
+            "Professor (Specially Appointed Professor), Shinshu University",
+            "Gjesteprofessor, Professional University of Information and Management for Innovation (iU), Tokyo",
+            "Rådgiver for SMRJ (Organization for Small & Medium Enterprises and Regional Innovation, Japan), et japansk statlig organ"
+          ],
+          "bio": "Gründer og mentor for oppstartsselskaper, og forfatter av to bøker om oppstartsselskaper utgitt i Japan. Noen guider inneholder reisenotater fra Yuki Ikemoris egne reiser.",
+          "profiles": "Profiler",
+          "wikipedia": "Wikipedia (japansk)"
+        },
+        "fi": {
+          "title": "Perustajasta",
+          "lead": "MenaVelan perustaja ja tsam Inc.:n toimitusjohtaja, Tokio",
+          "roles": [
+            "Professori (Specially Appointed Professor), Shinshu University",
+            "Vieraileva professori, Professional University of Information and Management for Innovation (iU), Tokio",
+            "Neuvonantaja, SMRJ (Organization for Small & Medium Enterprises and Regional Innovation, Japan), Japanin valtiollinen virasto"
+          ],
+          "bio": "Yrittäjä ja startup-mentori sekä kahden Japanissa julkaistun startup-kirjan kirjoittaja. Osassa oppaista on matkamuistiinpanoja Yuki Ikemorin omilta matkoilta.",
+          "profiles": "Profiilit",
+          "wikipedia": "Wikipedia (japaniksi)"
+        },
+        "pl": {
+          "title": "O założycielu",
+          "lead": "Założyciel MenaVela i prezes tsam Inc., Tokio",
+          "roles": [
+            "Profesor (Specially Appointed Professor), Shinshu University",
+            "Profesor wizytujący, Professional University of Information and Management for Innovation (iU), Tokio",
+            "Doradca SMRJ (Organization for Small & Medium Enterprises and Regional Innovation, Japan), japońskiej agencji rządowej"
+          ],
+          "bio": "Przedsiębiorca i mentor start-upów, autor dwóch książek o start-upach wydanych w Japonii. Niektóre przewodniki zawierają notatki z podróży, które odbył sam Yuki Ikemori.",
+          "profiles": "Profile",
+          "wikipedia": "Wikipedia (po japońsku)"
+        },
+        "pt": {
+          "title": "Sobre o fundador",
+          "lead": "Fundador da MenaVela e CEO da tsam Inc., Tóquio",
+          "roles": [
+            "Professor (Specially Appointed Professor), Shinshu University",
+            "Professor visitante, Professional University of Information and Management for Innovation (iU), Tóquio",
+            "Consultor da SMRJ (Organization for Small & Medium Enterprises and Regional Innovation, Japan), agência pública japonesa"
+          ],
+          "bio": "Empreendedor e mentor de startups, autor de dois livros sobre startups publicados no Japão. Alguns guias incluem notas das viagens do próprio Yuki Ikemori.",
+          "profiles": "Perfis",
+          "wikipedia": "Wikipédia (em japonês)"
+        },
+        "cs": {
+          "title": "O zakladateli",
+          "lead": "Zakladatel MenaVela a generální ředitel společnosti tsam Inc., Tokio",
+          "roles": [
+            "Profesor (Specially Appointed Professor), Shinshu University",
+            "Hostující profesor, Professional University of Information and Management for Innovation (iU), Tokio",
+            "Poradce SMRJ (Organization for Small & Medium Enterprises and Regional Innovation, Japan), japonské státní agentury"
+          ],
+          "bio": "Podnikatel a mentor startupů, autor dvou knih o startupech vydaných v Japonsku. Některé průvodce obsahují poznámky z cest, které podnikl sám Yuki Ikemori.",
+          "profiles": "Profily",
+          "wikipedia": "Wikipedie (japonsky)"
+        },
+        "hu": {
+          "title": "Az alapítóról",
+          "lead": "Az MenaVela alapítója, a tsam Inc. vezérigazgatója, Tokió",
+          "roles": [
+            "Professzor (Specially Appointed Professor), Shinshu University",
+            "Vendégprofesszor, Professional University of Information and Management for Innovation (iU), Tokió",
+            "Tanácsadó, SMRJ (Organization for Small & Medium Enterprises and Regional Innovation, Japan), japán állami ügynökség"
+          ],
+          "bio": "Vállalkozó és startup-mentor, két Japánban megjelent, startupokról szóló könyv szerzője. Egyes útikalauzokban Yuki Ikemori saját utazásaiból származó úti jegyzetek is szerepelnek.",
+          "profiles": "Profilok",
+          "wikipedia": "Wikipédia (japánul)"
+        },
+        "ro": {
+          "title": "Despre fondator",
+          "lead": "Fondatorul MenaVela și director general al tsam Inc., Tokyo",
+          "roles": [
+            "Profesor (Specially Appointed Professor), Shinshu University",
+            "Profesor invitat, Professional University of Information and Management for Innovation (iU), Tokyo",
+            "Consilier al SMRJ (Organization for Small & Medium Enterprises and Regional Innovation, Japan), agenție publică japoneză"
+          ],
+          "bio": "Antreprenor și mentor de startupuri, autor a două cărți despre startupuri publicate în Japonia. Unele ghiduri includ note din călătoriile proprii ale lui Yuki Ikemori.",
+          "profiles": "Profiluri",
+          "wikipedia": "Wikipedia (în japoneză)"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+ "about": "before this feature some published Taiwan, Thailand and South Korea strings already contain literal markdown with external URLs or `/lang/country/slug/` paths. They are listed by hash in `tools/inline_links_legacy.json` (made with `python3 tools/inline_links.py --baseline`) and tolerated by validate.py only while unchanged; any new or edited string with invalid markup is an error.",
+ "strings": []
+}

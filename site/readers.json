@@ -1,0 +1,493 @@
+{
+  "_note": "Reader layer per site language (review item 6, 2 November 2026): passports, EU/EEA/Schengen status, main departure airport, home currency and the own foreign ministry's travel advice per destination. Unverified per-country pages link the ministry's country list. Totals are converted by the generator at one ECB reference rate. MenaVela (2026-11-28): the per-country ministry pages were emptied with the Asian countries; add each MenaVela country's page per ministry when its edition is written (an unverified one links the country list).",
+  "ecb": {
+    "date": "2026-11-02",
+    "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+    "perEur": {
+      "CZK": 24.351,
+      "DKK": 7.4737,
+      "GBP": 0.8358,
+      "HUF": 364.5,
+      "NOK": 10.3775,
+      "PLN": 4.4185,
+      "RON": 5.3405,
+      "SEK": 10.9475
+    }
+  },
+  "yoursSkip": {
+    "until": "2026-11-11",
+    "slugs": []
+  },
+  "langs": {
+    "en": {
+      "passports": [
+        {
+          "country": "GB",
+          "eu": false,
+          "eea": false,
+          "schengen": false
+        }
+      ],
+      "airport": {
+        "iata": "LHR",
+        "name": "London Heathrow"
+      },
+      "currency": "GBP"
+    },
+    "de": {
+      "passports": [
+        {
+          "country": "DE",
+          "eu": true,
+          "eea": true,
+          "schengen": true
+        },
+        {
+          "country": "AT",
+          "eu": true,
+          "eea": true,
+          "schengen": true
+        },
+        {
+          "country": "CH",
+          "eu": false,
+          "eea": false,
+          "schengen": true
+        }
+      ],
+      "airport": {
+        "iata": "FRA",
+        "name": "Frankfurt"
+      },
+      "currency": "EUR",
+      "ministry": {
+        "name": "Auswärtiges Amt",
+        "existing": "de",
+        "pages": {},
+        "unverified": [],
+        "checkedOn": "2026-11-02"
+      }
+    },
+    "fr": {
+      "passports": [
+        {
+          "country": "FR",
+          "eu": true,
+          "eea": true,
+          "schengen": true
+        },
+        {
+          "country": "BE",
+          "eu": true,
+          "eea": true,
+          "schengen": true
+        },
+        {
+          "country": "CH",
+          "eu": false,
+          "eea": false,
+          "schengen": true
+        },
+        {
+          "country": "LU",
+          "eu": true,
+          "eea": true,
+          "schengen": true
+        }
+      ],
+      "airport": {
+        "iata": "CDG",
+        "name": "Paris-Charles de Gaulle"
+      },
+      "currency": "EUR",
+      "ministry": {
+        "name": "Ministère de l’Europe et des Affaires étrangères",
+        "existing": "fr",
+        "pages": {},
+        "unverified": [],
+        "checkedOn": "2026-11-02"
+      }
+    },
+    "es": {
+      "passports": [
+        {
+          "country": "ES",
+          "eu": true,
+          "eea": true,
+          "schengen": true
+        }
+      ],
+      "airport": {
+        "iata": "MAD",
+        "name": "Madrid-Barajas"
+      },
+      "currency": "EUR",
+      "ministry": {
+        "name": "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación",
+        "list": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+        "pages": {},
+        "unverified": [],
+        "checkedOn": "2026-11-02"
+      }
+    },
+    "it": {
+      "passports": [
+        {
+          "country": "IT",
+          "eu": true,
+          "eea": true,
+          "schengen": true
+        }
+      ],
+      "airport": {
+        "iata": "FCO",
+        "name": "Roma Fiumicino"
+      },
+      "currency": "EUR",
+      "ministry": {
+        "name": "Ministero degli Affari Esteri e della Cooperazione Internazionale – Unità di Crisi (Viaggiare Sicuri)",
+        "list": "https://www.viaggiaresicuri.it/find-country",
+        "pages": {},
+        "unverified": [],
+        "checkedOn": "2026-11-02"
+      }
+    },
+    "nl": {
+      "passports": [
+        {
+          "country": "NL",
+          "eu": true,
+          "eea": true,
+          "schengen": true
+        },
+        {
+          "country": "BE",
+          "eu": true,
+          "eea": true,
+          "schengen": true
+        }
+      ],
+      "airport": {
+        "iata": "AMS",
+        "name": "Amsterdam Schiphol"
+      },
+      "currency": "EUR",
+      "ministry": {
+        "name": "Ministerie van Buitenlandse Zaken",
+        "list": "https://www.nederlandwereldwijd.nl/reisadvies",
+        "pages": {},
+        "unverified": [],
+        "checkedOn": "2026-11-02"
+      }
+    },
+    "pl": {
+      "passports": [
+        {
+          "country": "PL",
+          "eu": true,
+          "eea": true,
+          "schengen": true
+        }
+      ],
+      "airport": {
+        "iata": "WAW",
+        "name": "Warszawa-Chopin"
+      },
+      "currency": "PLN",
+      "ministry": {
+        "name": "Ministerstwo Spraw Zagranicznych",
+        "list": "https://odyseusz.gov.pl/",
+        "pages": {},
+        "unverified": [],
+        "checkedOn": "2026-11-02"
+      }
+    },
+    "pt": {
+      "passports": [
+        {
+          "country": "PT",
+          "eu": true,
+          "eea": true,
+          "schengen": true
+        }
+      ],
+      "airport": {
+        "iata": "LIS",
+        "name": "Lisboa"
+      },
+      "currency": "EUR",
+      "ministry": {
+        "name": "Ministério dos Negócios Estrangeiros",
+        "list": "https://portaldascomunidades.mne.gov.pt/pt/vai-viajar/conselhos-aos-viajantes",
+        "pages": {},
+        "unverified": [],
+        "checkedOn": "2026-11-02"
+      }
+    },
+    "sv": {
+      "passports": [
+        {
+          "country": "SE",
+          "eu": true,
+          "eea": true,
+          "schengen": true
+        }
+      ],
+      "airport": {
+        "iata": "ARN",
+        "name": "Stockholm Arlanda"
+      },
+      "currency": "SEK",
+      "ministry": {
+        "name": "Utrikesdepartementet",
+        "list": "https://www.swedenabroad.se/sv/om-utlandet-för-svenska-medborgare/",
+        "pages": {},
+        "unverified": [],
+        "checkedOn": "2026-11-02"
+      }
+    },
+    "da": {
+      "passports": [
+        {
+          "country": "DK",
+          "eu": true,
+          "eea": true,
+          "schengen": true
+        }
+      ],
+      "airport": {
+        "iata": "CPH",
+        "name": "København"
+      },
+      "currency": "DKK",
+      "ministry": {
+        "name": "Udenrigsministeriet",
+        "list": "https://um.dk/rejse-og-ophold/rejse-til-udlandet/rejsevejledninger/",
+        "pages": {},
+        "unverified": [],
+        "checkedOn": "2026-11-02"
+      }
+    },
+    "no": {
+      "passports": [
+        {
+          "country": "NO",
+          "eu": false,
+          "eea": true,
+          "schengen": true
+        }
+      ],
+      "airport": {
+        "iata": "OSL",
+        "name": "Oslo Gardermoen"
+      },
+      "currency": "NOK",
+      "ministry": {
+        "name": "Utenriksdepartementet",
+        "list": "https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/id2413163/",
+        "pages": {},
+        "unverified": [],
+        "checkedOn": "2026-11-02"
+      }
+    },
+    "fi": {
+      "passports": [
+        {
+          "country": "FI",
+          "eu": true,
+          "eea": true,
+          "schengen": true
+        }
+      ],
+      "airport": {
+        "iata": "HEL",
+        "name": "Helsinki-Vantaa"
+      },
+      "currency": "EUR",
+      "ministry": {
+        "name": "Ulkoministeriö",
+        "list": "https://um.fi/matkustustiedotteet-a-o",
+        "pages": {},
+        "unverified": [],
+        "checkedOn": "2026-11-02"
+      }
+    },
+    "cs": {
+      "passports": [
+        {
+          "country": "CZ",
+          "eu": true,
+          "eea": true,
+          "schengen": true
+        }
+      ],
+      "airport": {
+        "iata": "PRG",
+        "name": "Praha"
+      },
+      "currency": "CZK",
+      "ministry": {
+        "name": "Ministerstvo zahraničních věcí České republiky",
+        "list": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/asie/index.html",
+        "pages": {},
+        "unverified": [],
+        "checkedOn": "2026-11-02"
+      }
+    },
+    "hu": {
+      "passports": [
+        {
+          "country": "HU",
+          "eu": true,
+          "eea": true,
+          "schengen": true
+        }
+      ],
+      "airport": {
+        "iata": "BUD",
+        "name": "Budapest"
+      },
+      "currency": "HUF",
+      "ministry": {
+        "name": "Külügyminisztérium",
+        "list": "https://konzinfo.mfa.gov.hu/utazasi-tanacsok-orszagonkent",
+        "pages": {},
+        "unverified": [],
+        "checkedOn": "2026-11-02"
+      }
+    },
+    "ro": {
+      "passports": [
+        {
+          "country": "RO",
+          "eu": true,
+          "eea": true,
+          "schengen": true
+        }
+      ],
+      "airport": {
+        "iata": "OTP",
+        "name": "București Otopeni"
+      },
+      "currency": "RON",
+      "ministry": {
+        "name": "Ministerul Afacerilor Externe",
+        "list": "https://www.mae.ro/travel-conditions/",
+        "pages": {},
+        "unverified": [],
+        "checkedOn": "2026-11-02"
+      }
+    }
+  },
+  "ui": {
+    "en-source": {
+      "yoursLabel": "With your passport",
+      "sources": "Sources",
+      "own": "{name}: travel advice",
+      "ownList": "{name}: country list (we could not check a page for this destination)",
+      "budgetFlight": "The flight price from London in this guide is an example for travellers from the UK. From {airport} ({iata}), add your own return flight; it is not priced here.",
+      "budgetHome": "At the ECB reference rate of {date} (EUR 1 = {cur} {rate}), the mid-range budget of about EUR {eur} per person is about {cur} {amount}."
+    },
+    "de": {
+      "yoursLabel": "Mit Ihrem Reisepass",
+      "sources": "Quellen",
+      "budgetFlight": "Der Flugpreis ab London in diesem Ratgeber ist ein Beispiel für Reisende aus dem Vereinigten Königreich. Ab {airport} ({iata}) kommt Ihr eigener Hin- und Rückflug hinzu; er ist hier nicht eingerechnet."
+    },
+    "fr": {
+      "yoursLabel": "Avec votre passeport",
+      "sources": "Sources",
+      "budgetFlight": "Le prix du vol depuis Londres indiqué dans ce guide est un exemple pour les voyageurs partant du Royaume-Uni. Depuis {airport} ({iata}), ajoutez votre propre vol aller-retour, qui n’est pas chiffré ici."
+    },
+    "it": {
+      "yoursLabel": "Con il vostro passaporto",
+      "sources": "Fonti",
+      "own": "{name}: avvisi di viaggio",
+      "ownList": "{name}: elenco dei Paesi (non siamo riusciti a verificare la pagina di questa destinazione)",
+      "budgetFlight": "Il prezzo del volo da Londra indicato in questa guida è un esempio per chi parte dal Regno Unito. Da {airport} ({iata}) aggiungete il vostro volo di andata e ritorno, che qui non è calcolato."
+    },
+    "es": {
+      "yoursLabel": "Con tu pasaporte",
+      "sources": "Fuentes",
+      "own": "{name}: recomendaciones de viaje",
+      "ownList": "{name}: lista de países (no pudimos verificar una página para este destino)",
+      "budgetFlight": "El precio del vuelo desde Londres que da esta guía es un ejemplo para quien viaja desde el Reino Unido. Desde {airport} ({iata}), suma tu propio vuelo de ida y vuelta, que aquí no está calculado."
+    },
+    "sv": {
+      "yoursLabel": "Med ditt pass",
+      "sources": "Källor",
+      "own": "{name}: reseinformation",
+      "ownList": "{name}: landlista (vi kunde inte kontrollera sidan för det här resmålet)",
+      "budgetFlight": "Flygpriset från London i den här guiden är ett exempel för resenärer från Storbritannien. Från {airport} ({iata}) tillkommer din egen tur och retur-resa, som inte är beräknad här.",
+      "budgetHome": "Med ECB:s referenskurs den {date} (EUR 1 = {cur} {rate}) motsvarar mellanklassbudgeten på cirka EUR {eur} per person ungefär {cur} {amount}."
+    },
+    "nl": {
+      "yoursLabel": "Met je paspoort",
+      "sources": "Bronnen",
+      "own": "{name}: reisadvies",
+      "ownList": "{name}: landenlijst (we konden voor deze bestemming geen pagina controleren)",
+      "budgetFlight": "De vliegprijs vanaf Londen in deze gids is een voorbeeld voor reizigers uit het Verenigd Koninkrijk. Vanaf {airport} ({iata}) komt je eigen retourvlucht erbij; die is hier niet berekend."
+    },
+    "da": {
+      "yoursLabel": "Med dit pas",
+      "sources": "Kilder",
+      "own": "{name}: rejsevejledning",
+      "ownList": "{name}: landeliste (vi kunne ikke kontrollere siden for denne destination)",
+      "budgetFlight": "Flyprisen fra London i denne guide er et eksempel for rejsende fra Storbritannien. Fra {airport} ({iata}) kommer din egen returrejse oveni; den er ikke regnet med her.",
+      "budgetHome": "Til ECB’s referencekurs den {date} (EUR 1 = {cur} {rate}) svarer mellemklassebudgettet på ca. EUR {eur} pr. person til ca. {cur} {amount}."
+    },
+    "no": {
+      "yoursLabel": "Med ditt pass",
+      "sources": "Kilder",
+      "own": "{name}: reiseinformasjon",
+      "ownList": "{name}: landliste (vi kunne ikke kontrollere siden for dette reisemålet)",
+      "budgetFlight": "Flyprisen fra London i denne guiden er et eksempel for reisende fra Storbritannia. Fra {airport} ({iata}) kommer din egen tur-retur-reise i tillegg; den er ikke regnet med her.",
+      "budgetHome": "Med ECBs referansekurs {date} (EUR 1 = {cur} {rate}) tilsvarer mellomklassebudsjettet på rundt EUR {eur} per person omtrent {cur} {amount}."
+    },
+    "fi": {
+      "yoursLabel": "Passillasi",
+      "sources": "Lähteet",
+      "own": "{name}: matkustustiedote",
+      "ownList": "{name}: maaluettelo (emme pystyneet tarkistamaan tämän kohteen sivua)",
+      "budgetFlight": "Oppaan lentohinta Lontoosta on esimerkki Isosta-Britanniasta matkustaville. Lisää hintaan oma meno-paluulentosi lähtökentältä {airport} ({iata}); sitä ei ole laskettu tähän."
+    },
+    "pl": {
+      "yoursLabel": "Z Twoim paszportem",
+      "sources": "Źródła",
+      "own": "{name}: informacje dla podróżujących",
+      "ownList": "{name}: lista krajów (nie udało nam się sprawdzić strony dla tego kierunku)",
+      "budgetFlight": "Cena lotu z Londynu w tym przewodniku to przykład dla podróżnych z Wielkiej Brytanii. Z lotniska {airport} ({iata}) doliczasz własny lot w obie strony, którego tu nie wyceniono.",
+      "budgetHome": "Po kursie referencyjnym EBC z {date} (EUR 1 = {cur} {rate}) budżet średni około EUR {eur} na osobę to mniej więcej {cur} {amount}."
+    },
+    "pt": {
+      "yoursLabel": "Com o seu passaporte",
+      "sources": "Fontes",
+      "own": "{name}: conselhos aos viajantes",
+      "ownList": "{name}: lista de países (não conseguimos verificar a página deste destino)",
+      "budgetFlight": "O preço do voo a partir de Londres neste guia é um exemplo para quem viaja do Reino Unido. A partir de {airport} ({iata}), some o seu próprio voo de ida e volta, que não está calculado aqui."
+    },
+    "cs": {
+      "yoursLabel": "S vaším pasem",
+      "sources": "Zdroje",
+      "own": "{name}: informace pro cestující",
+      "ownList": "{name}: seznam zemí (stránku pro tuto destinaci se nám nepodařilo ověřit)",
+      "budgetFlight": "Cena letu z Londýna v tomto průvodci je příklad pro cestující ze Spojeného království. Pokud letíte z letiště {airport} ({iata}), připočtěte si vlastní zpáteční let; jeho cenu zde neuvádíme.",
+      "budgetHome": "Podle referenčního kurzu ECB ze dne {date} (EUR 1 = {cur} {rate}) odpovídá rozpočet střední kategorie, přibližně EUR {eur} na osobu, zhruba {cur} {amount}."
+    },
+    "hu": {
+      "yoursLabel": "Az Ön útlevelével",
+      "sources": "Források",
+      "own": "{name}: utazási tanácsok",
+      "ownList": "{name}: országlista (az úti cél oldalát nem tudtuk ellenőrizni)",
+      "budgetFlight": "Az útikalauzban szereplő, Londonból induló repülőjegy ára az Egyesült Királyságból utazóknak szóló példa. Saját, {airport} ({iata}) repülőtérről induló retúrjegye árát számolja hozzá; ezt itt nem áraztuk be.",
+      "budgetHome": "Az EKB referencia-árfolyamán ({date}, EUR 1 = {cur} {rate}) a fejenként mintegy EUR {eur} összegű közepes költségvetés nagyjából {cur} {amount}."
+    },
+    "ro": {
+      "yoursLabel": "Cu pașaportul dumneavoastră",
+      "sources": "Surse",
+      "own": "{name}: recomandări de călătorie",
+      "ownList": "{name}: lista țărilor (nu am putut verifica pagina pentru această destinație)",
+      "budgetFlight": "Prețul zborului din Londra din acest ghid este un exemplu pentru cei care pleacă din Regatul Unit. Dacă plecați de pe aeroportul {airport} ({iata}), adăugați costul propriului zbor dus-întors, care nu este inclus în calcul.",
+      "budgetHome": "La cursul de referință BCE din {date} (EUR 1 = {cur} {rate}), bugetul mediu de aproximativ EUR {eur} de persoană înseamnă circa {cur} {amount}."
+    }
+  }
+}

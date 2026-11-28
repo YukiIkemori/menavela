@@ -1,0 +1,63 @@
+name: MenaVela custom domain
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/menavela-domain.yml'
+      - 'scripts/domain_status.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: menavela-domain
+  cancel-in-progress: false
+jobs:
+  domain:
+    if: vars.FIREBASE_PROJECT_ID != '' && vars.FIREBASE_SITE_ID != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Authoritative DNS (all Onamae name servers, with response codes)
+        run: |
+          for server in 01.dnsv.jp 02.dnsv.jp 03.dnsv.jp 04.dnsv.jp; do
+            for name in menavela.com _acme-challenge.menavela.com; do
+              for type in A AAAA TXT CAA HTTPS; do
+                for proto in +notcp +tcp; do
+                  out=$(dig @"$server" "$name" "$type" +norecurse $proto +time=5 +tries=1 2>&1)
+                  code=$(printf '%s' "$out" | grep -o 'status: [A-Z]*' | head -1)
+                  ans=$(printf '%s' "$out" | awk '/ANSWER SECTION/{f=1;next} /^$/{f=0} f' | awk '{print $NF}' | tr '\n' ' ')
+                  echo "$server $name $type $proto ${code:-NO RESPONSE} $ans"
+                done
+              done
+            done
+          done
+      - uses: google-github-actions/auth@v3
+        id: auth
+        with:
+          # Repository variables (Settings > Secrets and variables > Actions > Variables), set once the
+          # MenaVela Firebase project and its Workload Identity pool exist. Not secrets.
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_SERVICE_ACCOUNT }}
+          project_id: ${{ vars.FIREBASE_PROJECT_ID }}
+          token_format: access_token
+      - name: Register domain if missing and report state
+        env:
+          FIREBASE_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+          FIREBASE_PROJECT_ID: ${{ vars.FIREBASE_PROJECT_ID }}
+          FIREBASE_SITE_ID: ${{ vars.FIREBASE_SITE_ID }}
+        run: python3 scripts/domain_status.py menavela.com /tmp/menavela-domain.json
+      - name: Check HTTPS on the custom domain
+        run: |
+          echo | openssl s_client -connect menavela.com:443 -servername menavela.com 2>/dev/null | openssl x509 -noout -subject -issuer -dates -ext subjectAltName || true
+          curl --silent --show-error --max-time 30 -D - -o /dev/null https://menavela.com/ || echo "HTTPS NOT READY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: menavela-domain-state
+          path: /tmp/menavela-domain.json
+          if-no-files-found: ignore
+          retention-days: 14

@@ -1,0 +1,807 @@
+{
+  "label": {
+    "en": "Browse by theme",
+    "de": "Nach Thema stöbern",
+    "fr": "Explorer par thème",
+    "it": "Esplora per tema",
+    "es": "Explorar por tema",
+    "sv": "Utforska efter tema",
+    "nl": "Ontdek per thema",
+    "da": "Udforsk efter tema",
+    "no": "Utforsk etter tema",
+    "fi": "Selaa teemoittain",
+    "pl": "Przeglądaj według tematu",
+    "pt": "Explorar por tema",
+    "cs": "Procházet podle tématu",
+    "hu": "Böngészés téma szerint",
+    "ro": "Explorează după temă"
+  },
+  "nav": {
+    "en": "Themes",
+    "de": "Themen",
+    "fr": "Thèmes",
+    "it": "Temi",
+    "es": "Temas",
+    "sv": "Teman",
+    "nl": "Thema's",
+    "da": "Temaer",
+    "no": "Temaer",
+    "fi": "Teemat",
+    "pl": "Tematy",
+    "pt": "Temas",
+    "cs": "Témata",
+    "hu": "Témák",
+    "ro": "Teme"
+  },
+  "themes": [
+    {
+      "id": "first-trip",
+      "path": "middle-east-first-trip-guides",
+      "match": {
+        "prefix": "first-trip-"
+      },
+      "langs": {
+        "en": {
+          "label": "First trip",
+          "title": "First-trip guides to the Middle East and North Africa, country by country",
+          "description": "Where to start in each country on a first visit: how long to stay, which places to choose and what to sort out before you fly."
+        },
+        "de": {
+          "label": "Erste Reise",
+          "title": "Der Nahe Osten und Nordafrika zum ersten Mal: Einsteiger-Guides nach Land",
+          "description": "Wo Sie bei der ersten Reise in jedes Land anfangen: wie lange bleiben, welche Orte wählen und was Sie vor dem Abflug klären sollten."
+        },
+        "fr": {
+          "label": "Premier voyage",
+          "title": "Premier voyage au Moyen-Orient et en Afrique du Nord : les guides pays par pays",
+          "description": "Par où commencer dans chaque pays lors d’une première visite : combien de temps rester, quels lieux choisir et quoi régler avant le départ."
+        },
+        "it": {
+          "label": "Primo viaggio",
+          "title": "Il primo viaggio in Medio Oriente e Nord Africa: le guide paese per paese",
+          "description": "Da dove cominciare in ogni paese alla prima visita: quanto restare, quali luoghi scegliere e cosa sistemare prima della partenza."
+        },
+        "es": {
+          "label": "Primer viaje",
+          "title": "Primer viaje a Oriente Medio y el norte de África: guías país por país",
+          "description": "Por dónde empezar en cada país en una primera visita: cuánto tiempo quedarse, qué lugares elegir y qué resolver antes de volar."
+        },
+        "sv": {
+          "label": "Första resan",
+          "title": "Första resan till Mellanöstern och Nordafrika: guider land för land",
+          "description": "Var du ska börja i varje land vid ett första besök: hur länge du ska stanna, vilka platser du ska välja och vad du ska ordna före avresan."
+        },
+        "nl": {
+          "label": "Eerste reis",
+          "title": "Voor het eerst naar het Midden-Oosten en Noord-Afrika: gidsen per land",
+          "description": "Waar je in elk land begint bij een eerste bezoek: hoe lang je blijft, welke plaatsen je kiest en wat je vóór vertrek regelt."
+        },
+        "da": {
+          "label": "Første rejse",
+          "title": "Første rejse til Mellemøsten og Nordafrika: guider land for land",
+          "description": "Hvor du skal begynde i hvert land ved første besøg: hvor længe du skal blive, hvilke steder du skal vælge, og hvad du skal ordne før afrejse."
+        },
+        "no": {
+          "label": "Første reise",
+          "title": "Første reise til Midtøsten og Nord-Afrika: guider land for land",
+          "description": "Hvor du bør begynne i hvert land ved første besøk: hvor lenge du bør bli, hvilke steder du bør velge, og hva du må ordne før avreise."
+        },
+        "fi": {
+          "label": "Ensimmäinen matka",
+          "title": "Ensimmäinen matka Lähi-itään ja Pohjois-Afrikkaan: oppaat maittain",
+          "description": "Mistä aloittaa kussakin maassa ensimmäisellä käynnillä: kuinka kauan viipyä, mitkä paikat valita ja mitä hoitaa ennen lähtöä."
+        },
+        "pl": {
+          "label": "Pierwsza podróż",
+          "title": "Pierwsza podróż na Bliski Wschód i do Afryki Północnej: przewodniki po krajach",
+          "description": "Od czego zacząć w każdym kraju podczas pierwszej wizyty: na jak długo jechać, które miejsca wybrać i co załatwić przed wylotem."
+        },
+        "pt": {
+          "label": "Primeira viagem",
+          "title": "Primeira viagem ao Médio Oriente e ao Norte de África: guias país a país",
+          "description": "Por onde começar em cada país numa primeira visita: quanto tempo ficar, que lugares escolher e o que tratar antes de partir."
+        },
+        "cs": {
+          "label": "První cesta",
+          "title": "Poprvé na Blízkém východě a v severní Africe: průvodci podle zemí",
+          "description": "Kde začít v každé zemi při první návštěvě: na jak dlouho jet, která místa vybrat a co vyřídit před odletem."
+        },
+        "hu": {
+          "label": "Első utazás",
+          "title": "Első utazás a Közel-Keletre és Észak-Afrikába: útikalauzok országonként",
+          "description": "Hol érdemes kezdeni az egyes országokban az első látogatáskor: meddig maradjon, mely helyeket válassza, és mit intézzen el indulás előtt."
+        },
+        "ro": {
+          "label": "Prima călătorie",
+          "title": "Prima călătorie în Orientul Mijlociu și Africa de Nord: ghiduri pe țări",
+          "description": "De unde să începeți în fiecare țară la prima vizită: cât să stați, ce locuri să alegeți și ce să rezolvați înainte de zbor."
+        }
+      }
+    },
+    {
+      "id": "itineraries",
+      "path": "middle-east-itineraries",
+      "match": {
+        "kind": "itineraries"
+      },
+      "langs": {
+        "en": {
+          "label": "Itineraries",
+          "title": "Middle East itineraries: day-by-day routes by country",
+          "description": "Day-by-day routes across the Middle East and North Africa, from a few days in one city to two weeks across a country, with the transport between each stop."
+        },
+        "de": {
+          "label": "Reiserouten",
+          "title": "Reiserouten Naher Osten: Tag für Tag, nach Land",
+          "description": "Routen Tag für Tag durch den Nahen Osten und Nordafrika, von wenigen Tagen in einer Stadt bis zu zwei Wochen quer durch ein Land, mit den Verbindungen zwischen den Stationen."
+        },
+        "fr": {
+          "label": "Itinéraires",
+          "title": "Itinéraires au Moyen-Orient : jour par jour, pays par pays",
+          "description": "Des itinéraires jour par jour au Moyen-Orient et en Afrique du Nord, de quelques jours dans une ville à deux semaines à travers un pays, avec les transports entre chaque étape."
+        },
+        "it": {
+          "label": "Itinerari",
+          "title": "Itinerari in Medio Oriente: giorno per giorno, paese per paese",
+          "description": "Percorsi giorno per giorno in Medio Oriente e Nord Africa, da pochi giorni in una città a due settimane attraverso un paese, con i trasporti tra una tappa e l’altra."
+        },
+        "es": {
+          "label": "Itinerarios",
+          "title": "Itinerarios por Oriente Medio: día a día, país por país",
+          "description": "Rutas día a día por Oriente Medio y el norte de África, desde unos días en una ciudad hasta dos semanas recorriendo un país, con el transporte entre cada parada."
+        },
+        "sv": {
+          "label": "Resrutter",
+          "title": "Resrutter i Mellanöstern: dag för dag, land för land",
+          "description": "Rutter dag för dag genom Mellanöstern och Nordafrika, från några dagar i en stad till två veckor genom ett land, med transporterna mellan varje stopp."
+        },
+        "nl": {
+          "label": "Reisroutes",
+          "title": "Reisroutes Midden-Oosten: dag voor dag, per land",
+          "description": "Routes dag voor dag door het Midden-Oosten en Noord-Afrika, van een paar dagen in één stad tot twee weken door een land, met het vervoer tussen elke stop."
+        },
+        "da": {
+          "label": "Rejseruter",
+          "title": "Rejseruter i Mellemøsten: dag for dag, land for land",
+          "description": "Ruter dag for dag gennem Mellemøsten og Nordafrika, fra nogle dage i én by til to uger gennem et land, med transporten mellem hvert stop."
+        },
+        "no": {
+          "label": "Reiseruter",
+          "title": "Reiseruter i Midtøsten: dag for dag, land for land",
+          "description": "Ruter dag for dag gjennom Midtøsten og Nord-Afrika, fra noen dager i én by til to uker gjennom et land, med transporten mellom hvert stopp."
+        },
+        "fi": {
+          "label": "Reittiehdotukset",
+          "title": "Lähi-idän matkareitit päivä päivältä maittain",
+          "description": "Reittejä päivä päivältä Lähi-idässä ja Pohjois-Afrikassa muutaman päivän kaupunkilomasta kahden viikon kierrokseen maan halki, kulkuyhteydet pysähdysten välillä mukaan lukien."
+        },
+        "pl": {
+          "label": "Plany podróży",
+          "title": "Plany podróży po Bliskim Wschodzie: dzień po dniu, kraj po kraju",
+          "description": "Trasy dzień po dniu po Bliskim Wschodzie i Afryce Północnej, od kilku dni w jednym mieście po dwa tygodnie w podróży przez kraj, z transportem między przystankami."
+        },
+        "pt": {
+          "label": "Roteiros",
+          "title": "Itinerários no Médio Oriente: dia a dia, país a país",
+          "description": "Roteiros dia a dia pelo Médio Oriente e pelo Norte de África, de alguns dias numa cidade a duas semanas a atravessar um país, com os transportes entre cada paragem."
+        },
+        "cs": {
+          "label": "Itineráře",
+          "title": "Itineráře po Blízkém východě: den po dni, podle zemí",
+          "description": "Trasy den po dni po Blízkém východě a severní Africe, od několika dní v jednom městě po dva týdny napříč zemí, včetně dopravy mezi zastávkami."
+        },
+        "hu": {
+          "label": "Útvonalak",
+          "title": "Közel-keleti útvonalak napról napra, országonként",
+          "description": "Napról napra követhető útvonalak a Közel-Keleten és Észak-Afrikában, néhány napos városlátogatástól kéthetes országjárásig, a megállók közötti közlekedéssel."
+        },
+        "ro": {
+          "label": "Itinerarii",
+          "title": "Itinerarii în Orientul Mijlociu: zi cu zi, pe țări",
+          "description": "Trasee zi cu zi prin Orientul Mijlociu și Africa de Nord, de la câteva zile într-un oraș la două săptămâni prin toată țara, cu transportul dintre opriri."
+        }
+      }
+    },
+    {
+      "id": "budget",
+      "path": "middle-east-trip-costs",
+      "match": {
+        "suffix": "-trip-cost"
+      },
+      "langs": {
+        "en": {
+          "label": "Budget",
+          "title": "What a trip to the Middle East costs, country by country",
+          "description": "Sample all-in trip budgets for each country, with the prices behind them: rooms, food, transport and sights."
+        },
+        "de": {
+          "label": "Budget",
+          "title": "Was eine Reise in den Nahen Osten kostet, nach Land",
+          "description": "Beispielbudgets mit allen Kosten für jedes Land, mit den Preisen dahinter: Zimmer, Essen, Verkehrsmittel und Sehenswürdigkeiten."
+        },
+        "fr": {
+          "label": "Budget",
+          "title": "Le coût d’un voyage au Moyen-Orient, pays par pays",
+          "description": "Des exemples de budgets tout compris pour chaque pays, avec les prix qui les fondent : chambres, repas, transports et visites."
+        },
+        "it": {
+          "label": "Budget",
+          "title": "Quanto costa un viaggio in Medio Oriente, paese per paese",
+          "description": "Esempi di budget tutto compreso per ogni paese, con i prezzi su cui si basano: camere, pasti, trasporti e visite."
+        },
+        "es": {
+          "label": "Presupuesto",
+          "title": "Cuánto cuesta un viaje a Oriente Medio, país por país",
+          "description": "Presupuestos de ejemplo con todo incluido para cada país, con los precios en que se basan: habitaciones, comida, transporte y visitas."
+        },
+        "sv": {
+          "label": "Budget",
+          "title": "Vad en resa till Mellanöstern kostar, land för land",
+          "description": "Exempelbudgetar med allt inräknat för varje land, med priserna bakom dem: rum, mat, transporter och sevärdheter."
+        },
+        "nl": {
+          "label": "Budget",
+          "title": "Wat een reis naar het Midden-Oosten kost, per land",
+          "description": "Voorbeeldbudgetten met alles erin voor elk land, met de prijzen erachter: kamers, eten, vervoer en bezienswaardigheden."
+        },
+        "da": {
+          "label": "Budget",
+          "title": "Hvad en rejse til Mellemøsten koster, land for land",
+          "description": "Eksempler på budgetter med alt inkluderet for hvert land, med priserne bag dem: værelser, mad, transport og seværdigheder."
+        },
+        "no": {
+          "label": "Budsjett",
+          "title": "Hva en reise til Midtøsten koster, land for land",
+          "description": "Eksempelbudsjetter med alt inkludert for hvert land, med prisene bak dem: rom, mat, transport og severdigheter."
+        },
+        "fi": {
+          "label": "Budjetti",
+          "title": "Mitä matka Lähi-itään maksaa maittain",
+          "description": "Esimerkkibudjetteja kaikkine kuluineen jokaiseen maahan ja niiden taustalla olevat hinnat: huoneet, ruoka, liikkuminen ja nähtävyydet."
+        },
+        "pl": {
+          "label": "Budżet",
+          "title": "Ile kosztuje podróż na Bliski Wschód, kraj po kraju",
+          "description": "Przykładowe budżety z wszystkimi kosztami dla każdego kraju, z cenami, na których się opierają: noclegi, jedzenie, transport i zwiedzanie."
+        },
+        "pt": {
+          "label": "Orçamento",
+          "title": "Quanto custa uma viagem ao Médio Oriente, país a país",
+          "description": "Orçamentos de exemplo com tudo incluído para cada país, com os preços em que se baseiam: quartos, refeições, transportes e visitas."
+        },
+        "cs": {
+          "label": "Rozpočet",
+          "title": "Kolik stojí cesta na Blízký východ, podle zemí",
+          "description": "Vzorové rozpočty se všemi náklady pro každou zemi a ceny, ze kterých vycházejí: ubytování, jídlo, doprava a památky."
+        },
+        "hu": {
+          "label": "Költségek",
+          "title": "Mennyibe kerül egy közel-keleti utazás, országonként",
+          "description": "Mindent tartalmazó mintaköltségvetések minden országra, a mögöttük álló árakkal: szállás, étkezés, közlekedés és látnivalók."
+        },
+        "ro": {
+          "label": "Buget",
+          "title": "Cât costă o călătorie în Orientul Mijlociu, pe țări",
+          "description": "Bugete-exemplu cu toate costurile pentru fiecare țară, cu prețurile pe care se bazează: cazare, mâncare, transport și obiective."
+        }
+      }
+    },
+    {
+      "id": "food",
+      "path": "middle-east-food-guides",
+      "match": {
+        "prefix": "food-"
+      },
+      "langs": {
+        "en": {
+          "label": "Food",
+          "title": "What to eat in the Middle East and North Africa, country by country",
+          "description": "Food guides for each country: the regional dishes, where to eat them, how to order and what a meal costs."
+        },
+        "de": {
+          "label": "Essen",
+          "title": "Essen im Nahen Osten und in Nordafrika, nach Land",
+          "description": "Kulinarische Ratgeber für jedes Land: die regionalen Gerichte, wo man sie isst, wie man bestellt und was eine Mahlzeit kostet."
+        },
+        "fr": {
+          "label": "Cuisine",
+          "title": "Que manger au Moyen-Orient et en Afrique du Nord, pays par pays",
+          "description": "Des guides culinaires pour chaque pays : les plats régionaux, où les manger, comment commander et ce que coûte un repas."
+        },
+        "it": {
+          "label": "Cucina",
+          "title": "Cosa mangiare in Medio Oriente e Nord Africa, paese per paese",
+          "description": "Guide gastronomiche per ogni paese: i piatti regionali, dove mangiarli, come ordinare e quanto costa un pasto."
+        },
+        "es": {
+          "label": "Comida",
+          "title": "Qué comer en Oriente Medio y el norte de África, país por país",
+          "description": "Guías gastronómicas de cada país: los platos regionales, dónde comerlos, cómo pedir y cuánto cuesta una comida."
+        },
+        "sv": {
+          "label": "Mat",
+          "title": "Vad du ska äta i Mellanöstern och Nordafrika, land för land",
+          "description": "Matguider för varje land: de regionala rätterna, var du äter dem, hur du beställer och vad en måltid kostar."
+        },
+        "nl": {
+          "label": "Eten",
+          "title": "Wat je eet in het Midden-Oosten en Noord-Afrika, per land",
+          "description": "Eetgidsen voor elk land: de regionale gerechten, waar je ze eet, hoe je bestelt en wat een maaltijd kost."
+        },
+        "da": {
+          "label": "Mad",
+          "title": "Hvad du skal spise i Mellemøsten og Nordafrika, land for land",
+          "description": "Madguider til hvert land: de regionale retter, hvor du spiser dem, hvordan du bestiller, og hvad et måltid koster."
+        },
+        "no": {
+          "label": "Mat",
+          "title": "Hva du bør spise i Midtøsten og Nord-Afrika, land for land",
+          "description": "Matguider for hvert land: de regionale rettene, hvor du spiser dem, hvordan du bestiller, og hva et måltid koster."
+        },
+        "fi": {
+          "label": "Ruoka",
+          "title": "Mitä syödä Lähi-idässä ja Pohjois-Afrikassa maittain",
+          "description": "Ruokaoppaat jokaiseen maahan: alueelliset ruoat, missä niitä syödään, miten tilataan ja mitä ateria maksaa."
+        },
+        "pl": {
+          "label": "Jedzenie",
+          "title": "Co jeść na Bliskim Wschodzie i w Afryce Północnej, kraj po kraju",
+          "description": "Przewodniki kulinarne po każdym kraju: dania regionalne, gdzie je jeść, jak zamawiać i ile kosztuje posiłek."
+        },
+        "pt": {
+          "label": "Comida",
+          "title": "O que comer no Médio Oriente e no Norte de África, país a país",
+          "description": "Guias gastronómicos de cada país: os pratos regionais, onde os comer, como pedir e quanto custa uma refeição."
+        },
+        "cs": {
+          "label": "Jídlo",
+          "title": "Co jíst na Blízkém východě a v severní Africe, podle zemí",
+          "description": "Gastronomičtí průvodci po každé zemi: regionální jídla, kde je ochutnat, jak objednávat a kolik stojí jídlo."
+        },
+        "hu": {
+          "label": "Gasztronómia",
+          "title": "Mit egyen a Közel-Keleten és Észak-Afrikában, országonként",
+          "description": "Gasztronómiai útmutatók minden országhoz: a helyi ételek, hol érdemes enni őket, hogyan rendeljen, és mennyibe kerül egy étkezés."
+        },
+        "ro": {
+          "label": "Mâncare",
+          "title": "Ce să mâncați în Orientul Mijlociu și Africa de Nord, pe țări",
+          "description": "Ghiduri culinare pentru fiecare țară: preparatele regionale, unde să le mâncați, cum să comandați și cât costă o masă."
+        }
+      }
+    },
+    {
+      "id": "cities",
+      "path": "middle-east-city-guides",
+      "match": {
+        "kind": "destination",
+        "profile": [
+          "city"
+        ]
+      },
+      "langs": {
+        "en": {
+          "label": "Cities",
+          "title": "Middle East city guides, country by country",
+          "description": "Guides to the region's cities: how many days to give each one, which area to stay in and how to get around."
+        },
+        "de": {
+          "label": "Städte",
+          "title": "Städte im Nahen Osten, nach Land",
+          "description": "Ratgeber zu den Städten der Region: wie viele Tage für jede, in welchem Viertel Sie wohnen und wie Sie sich fortbewegen."
+        },
+        "fr": {
+          "label": "Villes",
+          "title": "Les villes du Moyen-Orient, pays par pays",
+          "description": "Des guides des villes de la région : combien de jours pour chacune, dans quel quartier loger et comment se déplacer."
+        },
+        "it": {
+          "label": "Città",
+          "title": "Le città del Medio Oriente, paese per paese",
+          "description": "Guide alle città della regione: quanti giorni dedicare a ciascuna, in quale zona dormire e come muoversi."
+        },
+        "es": {
+          "label": "Ciudades",
+          "title": "Guías de ciudades de Oriente Medio, país por país",
+          "description": "Guías de las ciudades de la región: cuántos días dedicar a cada una, en qué zona alojarse y cómo moverse."
+        },
+        "sv": {
+          "label": "Städer",
+          "title": "Stadsguider till Mellanöstern, land för land",
+          "description": "Guider till regionens städer: hur många dagar varje stad behöver, vilket område du ska bo i och hur du tar dig runt."
+        },
+        "nl": {
+          "label": "Steden",
+          "title": "Stedengidsen Midden-Oosten, per land",
+          "description": "Gidsen voor de steden van de regio: hoeveel dagen je elke stad geeft, in welke wijk je overnacht en hoe je je verplaatst."
+        },
+        "da": {
+          "label": "Byer",
+          "title": "Byguider til Mellemøsten, land for land",
+          "description": "Guider til regionens byer: hvor mange dage hver by skal have, hvilket område du skal bo i, og hvordan du kommer rundt."
+        },
+        "no": {
+          "label": "Byer",
+          "title": "Byguider til Midtøsten, land for land",
+          "description": "Guider til regionens byer: hvor mange dager hver by trenger, hvilket område du bør bo i, og hvordan du kommer deg rundt."
+        },
+        "fi": {
+          "label": "Kaupungit",
+          "title": "Lähi-idän kaupunkioppaat maittain",
+          "description": "Oppaat alueen kaupunkeihin: kuinka monta päivää kullekin, millä alueella yöpyä ja miten liikkua."
+        },
+        "pl": {
+          "label": "Miasta",
+          "title": "Przewodniki po miastach Bliskiego Wschodu, kraj po kraju",
+          "description": "Przewodniki po miastach regionu: ile dni poświęcić każdemu, w której dzielnicy się zatrzymać i jak się poruszać."
+        },
+        "pt": {
+          "label": "Cidades",
+          "title": "Guias de cidades do Médio Oriente, país a país",
+          "description": "Guias das cidades da região: quantos dias dar a cada uma, em que zona ficar e como se deslocar."
+        },
+        "cs": {
+          "label": "Města",
+          "title": "Průvodci po městech Blízkého východu, podle zemí",
+          "description": "Průvodci po městech regionu: kolik dní věnovat každému, ve které čtvrti bydlet a jak se pohybovat."
+        },
+        "hu": {
+          "label": "Városok",
+          "title": "Közel-keleti városkalauzok, országonként",
+          "description": "Útmutatók a térség városaihoz: hány napot szánjon mindegyikre, melyik negyedben szálljon meg, és hogyan közlekedjen."
+        },
+        "ro": {
+          "label": "Orașe",
+          "title": "Ghiduri de orașe din Orientul Mijlociu, pe țări",
+          "description": "Ghiduri pentru orașele regiunii: câte zile să acordați fiecăruia, în ce zonă să vă cazați și cum să vă deplasați."
+        }
+      }
+    },
+    {
+      "id": "nature",
+      "path": "middle-east-nature-guides",
+      "match": {
+        "kind": "destination",
+        "profile": [
+          "nature"
+        ]
+      },
+      "langs": {
+        "en": {
+          "label": "Desert & nature",
+          "title": "Deserts, mountains and nature in the Middle East",
+          "description": "Guides to the region's deserts, mountains, wadis and national parks: when to go, how to get there and where to stay nearby."
+        },
+        "de": {
+          "label": "Wüste & Natur",
+          "title": "Wüsten, Berge und Natur im Nahen Osten",
+          "description": "Ratgeber zu Wüsten, Bergen, Wadis und Nationalparks der Region: wann Sie reisen, wie Sie hinkommen und wo Sie in der Nähe übernachten."
+        },
+        "fr": {
+          "label": "Désert et nature",
+          "title": "Déserts, montagnes et nature au Moyen-Orient",
+          "description": "Des guides des déserts, montagnes, wadis et parcs nationaux de la région : quand partir, comment y aller et où dormir à proximité."
+        },
+        "it": {
+          "label": "Deserto e natura",
+          "title": "Deserti, montagne e natura in Medio Oriente",
+          "description": "Guide ai deserti, alle montagne, agli uadi e ai parchi nazionali della regione: quando andare, come arrivare e dove dormire nei dintorni."
+        },
+        "es": {
+          "label": "Desierto y naturaleza",
+          "title": "Desiertos, montañas y naturaleza en Oriente Medio",
+          "description": "Guías de los desiertos, montañas, uadis y parques nacionales de la región: cuándo ir, cómo llegar y dónde dormir cerca."
+        },
+        "sv": {
+          "label": "Öken och natur",
+          "title": "Öknar, berg och natur i Mellanöstern",
+          "description": "Guider till regionens öknar, berg, wadier och nationalparker: när du ska åka, hur du tar dig dit och var du kan bo i närheten."
+        },
+        "nl": {
+          "label": "Woestijn en natuur",
+          "title": "Woestijnen, bergen en natuur in het Midden-Oosten",
+          "description": "Gidsen voor de woestijnen, bergen, wadi’s en nationale parken van de regio: wanneer je gaat, hoe je er komt en waar je in de buurt overnacht."
+        },
+        "da": {
+          "label": "Ørken og natur",
+          "title": "Ørkener, bjerge og natur i Mellemøsten",
+          "description": "Guider til regionens ørkener, bjerge, wadier og nationalparker: hvornår du skal rejse, hvordan du kommer dertil, og hvor du kan bo i nærheden."
+        },
+        "no": {
+          "label": "Ørken og natur",
+          "title": "Ørkener, fjell og natur i Midtøsten",
+          "description": "Guider til regionens ørkener, fjell, wadier og nasjonalparker: når du bør reise, hvordan du kommer deg dit, og hvor du kan bo i nærheten."
+        },
+        "fi": {
+          "label": "Aavikko ja luonto",
+          "title": "Aavikot, vuoret ja luonto Lähi-idässä",
+          "description": "Oppaat alueen aavikoille, vuorille, wadeille ja kansallispuistoihin: milloin lähteä, miten sinne pääsee ja missä yöpyä lähellä."
+        },
+        "pl": {
+          "label": "Pustynia i przyroda",
+          "title": "Pustynie, góry i przyroda Bliskiego Wschodu",
+          "description": "Przewodniki po pustyniach, górach, wadi i parkach narodowych regionu: kiedy jechać, jak dojechać i gdzie nocować w pobliżu."
+        },
+        "pt": {
+          "label": "Deserto e natureza",
+          "title": "Desertos, montanhas e natureza no Médio Oriente",
+          "description": "Guias dos desertos, montanhas, uádis e parques nacionais da região: quando ir, como chegar e onde dormir por perto."
+        },
+        "cs": {
+          "label": "Poušť a příroda",
+          "title": "Pouště, hory a příroda Blízkého východu",
+          "description": "Průvodci po pouštích, horách, vádí a národních parcích regionu: kdy jet, jak se tam dostat a kde se ubytovat poblíž."
+        },
+        "hu": {
+          "label": "Sivatag és természet",
+          "title": "Sivatagok, hegyek és természet a Közel-Keleten",
+          "description": "Útmutatók a térség sivatagjaihoz, hegyeihez, vádijaihoz és nemzeti parkjaihoz: mikor menjen, hogyan jusson el oda, és hol szálljon meg a közelben."
+        },
+        "ro": {
+          "label": "Deșert și natură",
+          "title": "Deșerturi, munți și natură în Orientul Mijlociu",
+          "description": "Ghiduri pentru deșerturile, munții, wadi-urile și parcurile naționale ale regiunii: când să mergeți, cum ajungeți și unde vă cazați în apropiere."
+        }
+      }
+    },
+    {
+      "id": "heritage",
+      "path": "middle-east-heritage-guides",
+      "match": {
+        "kind": "destination",
+        "profile": [
+          "heritage"
+        ]
+      },
+      "langs": {
+        "en": {
+          "label": "Heritage",
+          "title": "Heritage in the Middle East: ancient sites, medinas and old towns",
+          "description": "Guides to the region's ancient sites, medinas, mosques and old towns: how long to stay, when to visit and how to avoid the crowds."
+        },
+        "de": {
+          "label": "Kulturerbe",
+          "title": "Kulturerbe im Nahen Osten: antike Stätten, Medinas und Altstädte",
+          "description": "Ratgeber zu antiken Stätten, Medinas, Moscheen und Altstädten der Region: wie lange bleiben, wann besuchen und wie Sie den Andrang meiden."
+        },
+        "fr": {
+          "label": "Patrimoine",
+          "title": "Patrimoine du Moyen-Orient : sites antiques, médinas et vieilles villes",
+          "description": "Des guides des sites antiques, médinas, mosquées et vieilles villes de la région : combien de temps rester, quand visiter et comment éviter la foule."
+        },
+        "it": {
+          "label": "Patrimonio",
+          "title": "Patrimonio del Medio Oriente: siti antichi, medine e città storiche",
+          "description": "Guide ai siti antichi, alle medine, alle moschee e alle città storiche della regione: quanto restare, quando visitarli e come evitare la folla."
+        },
+        "es": {
+          "label": "Patrimonio",
+          "title": "Patrimonio de Oriente Medio: yacimientos antiguos, medinas y cascos históricos",
+          "description": "Guías de los yacimientos antiguos, medinas, mezquitas y cascos históricos de la región: cuánto tiempo quedarse, cuándo visitarlos y cómo evitar las multitudes."
+        },
+        "sv": {
+          "label": "Kulturarv",
+          "title": "Kulturarv i Mellanöstern: antika platser, medinor och gamla stadskärnor",
+          "description": "Guider till regionens antika platser, medinor, moskéer och gamla stadskärnor: hur länge du ska stanna, när du ska besöka dem och hur du undviker trängseln."
+        },
+        "nl": {
+          "label": "Erfgoed",
+          "title": "Erfgoed in het Midden-Oosten: oude sites, medina’s en historische steden",
+          "description": "Gidsen voor de oude sites, medina’s, moskeeën en historische stadskernen van de regio: hoe lang je blijft, wanneer je gaat en hoe je de drukte vermijdt."
+        },
+        "da": {
+          "label": "Kulturarv",
+          "title": "Kulturarv i Mellemøsten: oldtidssteder, medinaer og gamle bykerner",
+          "description": "Guider til regionens oldtidssteder, medinaer, moskéer og gamle bykerner: hvor længe du skal blive, hvornår du skal komme, og hvordan du undgår trængslen."
+        },
+        "no": {
+          "label": "Kulturarv",
+          "title": "Kulturarv i Midtøsten: oldtidssteder, medinaer og gamle bysentre",
+          "description": "Guider til regionens oldtidssteder, medinaer, moskeer og gamle bysentre: hvor lenge du bør bli, når du bør komme, og hvordan du unngår trengselen."
+        },
+        "fi": {
+          "label": "Kulttuuriperintö",
+          "title": "Lähi-idän kulttuuriperintö: muinaiset kohteet, medinat ja vanhat kaupungit",
+          "description": "Oppaat alueen muinaisiin kohteisiin, medinoihin, moskeijoihin ja vanhoihin kaupunkeihin: kuinka kauan viipyä, milloin käydä ja miten välttää ruuhkat."
+        },
+        "pl": {
+          "label": "Dziedzictwo",
+          "title": "Dziedzictwo Bliskiego Wschodu: starożytne miejsca, medyny i stare miasta",
+          "description": "Przewodniki po starożytnych miejscach, medynach, meczetach i starych miastach regionu: na jak długo jechać, kiedy zwiedzać i jak unikać tłumów."
+        },
+        "pt": {
+          "label": "Património",
+          "title": "Património do Médio Oriente: sítios antigos, medinas e centros históricos",
+          "description": "Guias dos sítios antigos, medinas, mesquitas e centros históricos da região: quanto tempo ficar, quando visitar e como evitar as multidões."
+        },
+        "cs": {
+          "label": "Památky",
+          "title": "Dědictví Blízkého východu: antická místa, mediny a stará města",
+          "description": "Průvodci po antických místech, medinách, mešitách a starých městech regionu: na jak dlouho jet, kdy je navštívit a jak se vyhnout davům."
+        },
+        "hu": {
+          "label": "Örökség",
+          "title": "A Közel-Kelet öröksége: ókori helyszínek, medinák és óvárosok",
+          "description": "Útmutatók a térség ókori helyszíneihez, medináihoz, mecsetjeihez és óvárosaihoz: meddig maradjon, mikor látogassa meg őket, és hogyan kerülje el a tömeget."
+        },
+        "ro": {
+          "label": "Patrimoniu",
+          "title": "Patrimoniul Orientului Mijlociu: situri antice, medine și orașe vechi",
+          "description": "Ghiduri pentru siturile antice, medinele, moscheile și orașele vechi ale regiunii: cât să stați, când să le vizitați și cum să evitați aglomerația."
+        }
+      }
+    },
+    {
+      "id": "islands",
+      "path": "middle-east-beaches-and-coast",
+      "match": {
+        "kind": "destination",
+        "profile": [
+          "island",
+          "beach"
+        ]
+      },
+      "langs": {
+        "en": {
+          "label": "Beaches & coast",
+          "title": "Beaches and coast in the Middle East and North Africa",
+          "description": "Guides to the region's beach towns and coastline: the best season, how to get there and where to stay."
+        },
+        "de": {
+          "label": "Strände & Küste",
+          "title": "Strände und Küste im Nahen Osten und in Nordafrika",
+          "description": "Ratgeber zu Badeorten und Küsten der Region: die beste Reisezeit, die Anreise und wo Sie übernachten."
+        },
+        "fr": {
+          "label": "Plages et côtes",
+          "title": "Plages et côtes du Moyen-Orient et d’Afrique du Nord",
+          "description": "Des guides des stations balnéaires et du littoral de la région : la meilleure saison, comment y aller et où dormir."
+        },
+        "it": {
+          "label": "Spiagge e coste",
+          "title": "Spiagge e coste del Medio Oriente e del Nord Africa",
+          "description": "Guide alle località balneari e alle coste della regione: la stagione migliore, come arrivare e dove dormire."
+        },
+        "es": {
+          "label": "Playas y costa",
+          "title": "Playas y costa de Oriente Medio y el norte de África",
+          "description": "Guías de las localidades de playa y la costa de la región: la mejor temporada, cómo llegar y dónde alojarse."
+        },
+        "sv": {
+          "label": "Stränder och kust",
+          "title": "Stränder och kust i Mellanöstern och Nordafrika",
+          "description": "Guider till regionens badorter och kust: bästa säsongen, hur du tar dig dit och var du ska bo."
+        },
+        "nl": {
+          "label": "Stranden en kust",
+          "title": "Stranden en kust in het Midden-Oosten en Noord-Afrika",
+          "description": "Gidsen voor de badplaatsen en kust van de regio: het beste seizoen, hoe je er komt en waar je overnacht."
+        },
+        "da": {
+          "label": "Strande og kyst",
+          "title": "Strande og kyst i Mellemøsten og Nordafrika",
+          "description": "Guider til regionens badebyer og kyst: den bedste sæson, hvordan du kommer dertil, og hvor du skal bo."
+        },
+        "no": {
+          "label": "Strender og kyst",
+          "title": "Strender og kyst i Midtøsten og Nord-Afrika",
+          "description": "Guider til regionens badebyer og kyst: den beste sesongen, hvordan du kommer deg dit, og hvor du bør bo."
+        },
+        "fi": {
+          "label": "Rannat ja rannikko",
+          "title": "Lähi-idän ja Pohjois-Afrikan rannat ja rannikko",
+          "description": "Oppaat alueen rantakohteisiin ja rannikolle: paras sesonki, miten sinne pääsee ja missä yöpyä."
+        },
+        "pl": {
+          "label": "Plaże i wybrzeże",
+          "title": "Plaże i wybrzeże Bliskiego Wschodu i Afryki Północnej",
+          "description": "Przewodniki po kurortach i wybrzeżu regionu: najlepsza pora, jak dojechać i gdzie się zatrzymać."
+        },
+        "pt": {
+          "label": "Praias e costa",
+          "title": "Praias e costa do Médio Oriente e do Norte de África",
+          "description": "Guias das estâncias balneares e da costa da região: a melhor época, como chegar e onde ficar."
+        },
+        "cs": {
+          "label": "Pláže a pobřeží",
+          "title": "Pláže a pobřeží Blízkého východu a severní Afriky",
+          "description": "Průvodci po přímořských letoviscích a pobřeží regionu: nejlepší sezóna, jak se tam dostat a kde se ubytovat."
+        },
+        "hu": {
+          "label": "Strandok és tengerpart",
+          "title": "Strandok és tengerpart a Közel-Keleten és Észak-Afrikában",
+          "description": "Útmutatók a térség üdülőhelyeihez és tengerpartjához: a legjobb évszak, hogyan jusson el oda, és hol szálljon meg."
+        },
+        "ro": {
+          "label": "Plaje și litoral",
+          "title": "Plaje și litoral în Orientul Mijlociu și Africa de Nord",
+          "description": "Ghiduri pentru stațiunile de pe litoral și coasta regiunii: cel mai bun sezon, cum ajungeți și unde vă cazați."
+        }
+      }
+    },
+    {
+      "id": "solo-female",
+      "path": "middle-east-solo-female-travel",
+      "match": {
+        "prefix": "solo-female-travel-"
+      },
+      "langs": {
+        "en": {
+          "label": "Solo female travel",
+          "title": "Solo female travel in the Middle East, country by country",
+          "description": "Practical guides for women travelling alone: transport at night, where to stay, official advice and what to do if something goes wrong."
+        },
+        "de": {
+          "label": "Allein reisende Frauen",
+          "title": "Allein reisen als Frau im Nahen Osten, nach Land",
+          "description": "Praktische Ratgeber für allein reisende Frauen: Verkehrsmittel bei Nacht, Unterkünfte, amtliche Hinweise und was zu tun ist, wenn etwas passiert."
+        },
+        "fr": {
+          "label": "Voyager seule",
+          "title": "Voyager seule au Moyen-Orient, pays par pays",
+          "description": "Guides pratiques pour les femmes qui voyagent seules : transports de nuit, hébergement, conseils officiels et que faire en cas de problème."
+        },
+        "it": {
+          "label": "Viaggiare da sola",
+          "title": "Viaggiare da sola in Medio Oriente, paese per paese",
+          "description": "Guide pratiche per le donne che viaggiano da sole: spostamenti di notte, dove dormire, avvisi ufficiali e cosa fare se qualcosa va storto."
+        },
+        "es": {
+          "label": "Viajar sola",
+          "title": "Viajar sola por Oriente Medio, país por país",
+          "description": "Guías prácticas para mujeres que viajan solas: transporte de noche, alojamiento, avisos oficiales y qué hacer si algo sale mal."
+        },
+        "sv": {
+          "label": "Resa ensam som kvinna",
+          "title": "Resa ensam som kvinna i Mellanöstern, land för land",
+          "description": "Praktiska guider för kvinnor som reser ensamma: transporter på natten, boende, myndigheternas råd och vad du gör om något händer."
+        },
+        "nl": {
+          "label": "Alleen reizen als vrouw",
+          "title": "Alleen reizen als vrouw in het Midden-Oosten, per land",
+          "description": "Praktische gidsen voor vrouwen die alleen reizen: vervoer ’s nachts, waar je slaapt, officieel reisadvies en wat je doet als er iets misgaat."
+        },
+        "da": {
+          "label": "Rejse alene som kvinde",
+          "title": "Alene som kvinde i Mellemøsten, land for land",
+          "description": "Praktiske guider til kvinder, der rejser alene: transport om natten, overnatning, myndighedernes råd og hvad du gør, hvis noget går galt."
+        },
+        "no": {
+          "label": "Reise alene som kvinne",
+          "title": "Alene som kvinne i Midtøsten, land for land",
+          "description": "Praktiske guider for kvinner som reiser alene: transport om natten, overnatting, myndighetenes råd og hva du gjør hvis noe skjer."
+        },
+        "fi": {
+          "label": "Naisena yksin matkalla",
+          "title": "Naisena yksin Lähi-idässä maittain",
+          "description": "Käytännön oppaat yksin matkustaville naisille: liikkuminen öisin, majoitus, viranomaisten ohjeet ja mitä tehdä, jos jotain sattuu."
+        },
+        "pl": {
+          "label": "Kobieta w podróży solo",
+          "title": "Samotna podróż kobiety po Bliskim Wschodzie, kraj po kraju",
+          "description": "Praktyczne poradniki dla kobiet podróżujących samotnie: transport nocą, noclegi, oficjalne zalecenia i co robić, gdy coś pójdzie nie tak."
+        },
+        "pt": {
+          "label": "Viajar sozinha",
+          "title": "Viajar sozinha pelo Médio Oriente, país a país",
+          "description": "Guias práticos para mulheres que viajam sozinhas: transportes à noite, alojamento, conselhos oficiais e o que fazer se algo correr mal."
+        },
+        "cs": {
+          "label": "Žena na cestách sama",
+          "title": "Na Blízký východ sama jako žena, podle zemí",
+          "description": "Praktické příručky pro ženy, které cestují samy: doprava v noci, ubytování, oficiální doporučení a co dělat, když se něco stane."
+        },
+        "hu": {
+          "label": "Nőként egyedül",
+          "title": "Nőként egyedül a Közel-Keleten, országonként",
+          "description": "Gyakorlati útmutatók egyedül utazó nőknek: éjszakai közlekedés, szállás, hivatalos tanácsok, és mi a teendő, ha baj történik."
+        },
+        "ro": {
+          "label": "Călătorii solo pentru femei",
+          "title": "Călătoria de una singură în Orientul Mijlociu, pe țări",
+          "description": "Ghiduri practice pentru femeile care călătoresc singure: transport noaptea, cazare, recomandări oficiale și ce să faceți dacă ceva nu merge bine."
+        }
+      }
+    }
+  ]
+}

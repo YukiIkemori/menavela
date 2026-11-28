@@ -1,0 +1,4 @@
+{
+  "_note": "Notices shown at the top of the listed guides (above the short answer), in every published language. Use one for a disruption or a deadline that the guide text does not yet reflect; remove it once the guides are rewritten or the service is back. \"guides\" lists country/slug pairs (the older \"country\" + \"slugs\" form also works). Optional showFrom/showUntil (ISO dates, inclusive) set the window in which the notice is shown: the build hides it outside the window and assets/site.js shows or hides it by the reader's date, so a \"-ends\" notice before a deadline and an \"-ended\" notice after it can be prepared in advance. When a rule is extended, rewrite the guides and delete both notices. checkedOn is the day the sources were read. tools/freshness_issues.py opens Issues 30 and 7 days before deadlines in the guide text.",
+  "alerts": []
+}

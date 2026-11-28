@@ -1,0 +1,526 @@
+{
+  "checkedOn": "2026-11-09",
+  "research": "docs/research/entry-americas-2026-11/",
+  "nationalities": [
+    "US",
+    "CA",
+    "MX",
+    "BR",
+    "AR",
+    "CL",
+    "CO"
+  ],
+  "cells": {},
+  "langs": {
+    "en": {
+      "heading": "Passports from the Americas",
+      "intro": "US, Canadian, Mexican, Brazilian, Argentine, Chilean and Colombian ordinary passports, for a tourist visit arriving by air. Each cell shows what you need and the longest stay the official sources give. Fees, extensions, arrival cards and passport rules are in each country's guide and on the official sites.",
+      "checked": "Checked {date} against each destination's official lists and the travellers' own government advice.",
+      "nat": {
+        "US": "United States",
+        "CA": "Canada",
+        "MX": "Mexico",
+        "BR": "Brazil",
+        "AR": "Argentina",
+        "CL": "Chile",
+        "CO": "Colombia"
+      },
+      "kind": {
+        "free": "Visa-free",
+        "voa": "Visa on arrival",
+        "evisa": "e-Visa",
+        "eta": "ETA",
+        "visa": "Visa"
+      },
+      "days": "up to {n} days",
+      "months": "up to {n} months",
+      "notes": {
+        "epassport": "ICAO-compliant ePassport only",
+        "recommended": "Japan recommends getting a visa; without one, entry can be refused",
+        "until2026": "Visa-free scheme published until 31 December 2026",
+        "conflict": "Official sources give different lengths of stay",
+        "epass": "The e-Pass at arrival states your stay",
+        "keta": "K-ETA needed before you fly",
+        "ketaunclear": "Whether K-ETA is needed is not confirmed",
+        "unconfirmed": "Length of stay not confirmed",
+        "indialong": "30-day e-Tourist visa; the 1-year and 5-year e-Tourist visas allow up to 180 days in a calendar year"
+      }
+    },
+    "de": {
+      "heading": "Pässe aus Nord- und Südamerika",
+      "intro": "Gewöhnliche Pässe aus den USA, Kanada, Mexiko, Brasilien, Argentinien, Chile und Kolumbien, touristischer Besuch mit Ankunft per Flugzeug. Jede Zelle zeigt, was Sie brauchen, und den längsten Aufenthalt, den die offiziellen Quellen nennen. Gebühren, Verlängerungen, Einreisekarten und Passregeln stehen im Reiseführer des Landes und auf den offiziellen Seiten.",
+      "checked": "Geprüft am {date} anhand der offiziellen Listen des Ziellandes und der Reisehinweise der Regierung der Reisenden.",
+      "nat": {
+        "US": "USA",
+        "CA": "Kanada",
+        "MX": "Mexiko",
+        "BR": "Brasilien",
+        "AR": "Argentinien",
+        "CL": "Chile",
+        "CO": "Kolumbien"
+      },
+      "kind": {
+        "free": "Visumfrei",
+        "voa": "Visum bei Ankunft",
+        "evisa": "E-Visum",
+        "eta": "ETA",
+        "visa": "Visum"
+      },
+      "days": "bis zu {n} Tage",
+      "months": "bis zu {n} Monate",
+      "notes": {
+        "epassport": "Nur mit ICAO-konformem E-Pass",
+        "recommended": "Japan empfiehlt ein Visum; ohne Visum kann die Einreise verweigert werden",
+        "until2026": "Visumfreiheit veröffentlicht bis 31. Dezember 2026",
+        "conflict": "Offizielle Quellen nennen unterschiedliche Aufenthaltsdauern",
+        "epass": "Der e-Pass bei der Ankunft nennt Ihre Aufenthaltsdauer",
+        "keta": "K-ETA vor dem Abflug nötig",
+        "ketaunclear": "Ob eine K-ETA nötig ist, ist nicht bestätigt",
+        "unconfirmed": "Aufenthaltsdauer nicht bestätigt",
+        "indialong": "30-Tage-E-Touristenvisum; mit den E-Touristenvisa für 1 und 5 Jahre sind bis zu 180 Tage pro Kalenderjahr möglich"
+      }
+    },
+    "fr": {
+      "heading": "Passeports des Amériques",
+      "intro": "Passeports ordinaires des États-Unis, du Canada, du Mexique, du Brésil, d'Argentine, du Chili et de Colombie, pour une visite touristique avec arrivée en avion. Chaque case indique ce qu'il vous faut et le séjour le plus long donné par les sources officielles. Frais, prolongations, cartes d'arrivée et règles de passeport figurent dans le guide de chaque pays et sur les sites officiels.",
+      "checked": "Vérifié le {date} d'après les listes officielles de chaque destination et les conseils du gouvernement des voyageurs.",
+      "nat": {
+        "US": "États-Unis",
+        "CA": "Canada",
+        "MX": "Mexique",
+        "BR": "Brésil",
+        "AR": "Argentine",
+        "CL": "Chili",
+        "CO": "Colombie"
+      },
+      "kind": {
+        "free": "Sans visa",
+        "voa": "Visa à l'arrivée",
+        "evisa": "e-Visa",
+        "eta": "ETA",
+        "visa": "Visa"
+      },
+      "days": "jusqu'à {n} jours",
+      "months": "jusqu'à {n} mois",
+      "notes": {
+        "epassport": "Passeport électronique conforme à l'OACI uniquement",
+        "recommended": "Le Japon recommande un visa ; sans visa, l'entrée peut être refusée",
+        "until2026": "Exemption de visa publiée jusqu'au 31 décembre 2026",
+        "conflict": "Les sources officielles donnent des durées de séjour différentes",
+        "epass": "Le e-Pass remis à l'arrivée indique votre durée de séjour",
+        "keta": "K-ETA nécessaire avant le vol",
+        "ketaunclear": "La nécessité d'une K-ETA n'est pas confirmée",
+        "unconfirmed": "Durée de séjour non confirmée",
+        "indialong": "e-Visa touristique de 30 jours ; les e-Visas touristiques de 1 an et 5 ans permettent jusqu'à 180 jours par année civile"
+      }
+    },
+    "es": {
+      "heading": "Pasaportes de América",
+      "intro": "Pasaportes ordinarios de Estados Unidos, Canadá, México, Brasil, Argentina, Chile y Colombia, para una visita turística con llegada en avión. Cada casilla muestra lo que necesitas y la estancia más larga que dan las fuentes oficiales. Tasas, prórrogas, tarjetas de llegada y requisitos del pasaporte están en la guía de cada país y en las webs oficiales.",
+      "checked": "Comprobado el {date} con las listas oficiales de cada destino y las recomendaciones del gobierno de cada viajero.",
+      "nat": {
+        "US": "Estados Unidos",
+        "CA": "Canadá",
+        "MX": "México",
+        "BR": "Brasil",
+        "AR": "Argentina",
+        "CL": "Chile",
+        "CO": "Colombia"
+      },
+      "kind": {
+        "free": "Sin visado",
+        "voa": "Visado a la llegada",
+        "evisa": "e-Visa",
+        "eta": "ETA",
+        "visa": "Visado"
+      },
+      "days": "hasta {n} días",
+      "months": "hasta {n} meses",
+      "notes": {
+        "epassport": "Solo con pasaporte electrónico conforme a la OACI",
+        "recommended": "Japón recomienda tramitar visado; sin él pueden negar la entrada",
+        "until2026": "Exención de visado publicada hasta el 31 de diciembre de 2026",
+        "conflict": "Las fuentes oficiales dan estancias distintas",
+        "epass": "El e-Pass que recibes al llegar indica tu estancia",
+        "keta": "Hace falta la K-ETA antes de volar",
+        "ketaunclear": "No está confirmado si hace falta la K-ETA",
+        "unconfirmed": "Estancia no confirmada",
+        "indialong": "e-Visa de turista de 30 días; los e-Visa de turista de 1 y 5 años permiten hasta 180 días por año natural"
+      }
+    },
+    "it": {
+      "heading": "Passaporti delle Americhe",
+      "intro": "Passaporti ordinari di Stati Uniti, Canada, Messico, Brasile, Argentina, Cile e Colombia, per una visita turistica con arrivo in aereo. Ogni casella indica che cosa serve e il soggiorno più lungo indicato dalle fonti ufficiali. Tariffe, proroghe, carte di arrivo e regole sul passaporto sono nella guida di ogni paese e sui siti ufficiali.",
+      "checked": "Verificato il {date} sulle liste ufficiali di ogni destinazione e sulle indicazioni del governo dei viaggiatori.",
+      "nat": {
+        "US": "Stati Uniti",
+        "CA": "Canada",
+        "MX": "Messico",
+        "BR": "Brasile",
+        "AR": "Argentina",
+        "CL": "Cile",
+        "CO": "Colombia"
+      },
+      "kind": {
+        "free": "Senza visto",
+        "voa": "Visto all'arrivo",
+        "evisa": "e-Visa",
+        "eta": "ETA",
+        "visa": "Visto"
+      },
+      "days": "fino a {n} giorni",
+      "months": "fino a {n} mesi",
+      "notes": {
+        "epassport": "Solo con passaporto elettronico conforme ICAO",
+        "recommended": "Il Giappone raccomanda il visto; senza visto l'ingresso può essere negato",
+        "until2026": "Esenzione dal visto pubblicata fino al 31 dicembre 2026",
+        "conflict": "Le fonti ufficiali indicano durate di soggiorno diverse",
+        "epass": "L'e-Pass all'arrivo indica la durata del soggiorno",
+        "keta": "K-ETA necessaria prima del volo",
+        "ketaunclear": "Non è confermato se serva la K-ETA",
+        "unconfirmed": "Durata del soggiorno non confermata",
+        "indialong": "e-Visa turistico di 30 giorni; gli e-Visa turistici di 1 e 5 anni consentono fino a 180 giorni per anno solare"
+      }
+    },
+    "nl": {
+      "heading": "Paspoorten uit Noord- en Zuid-Amerika",
+      "intro": "Gewone paspoorten uit de VS, Canada, Mexico, Brazilië, Argentinië, Chili en Colombia, voor een toeristisch bezoek met aankomst per vliegtuig. Elke cel toont wat je nodig hebt en het langste verblijf dat de officiële bronnen geven. Kosten, verlengingen, aankomstkaarten en paspoortregels staan in de gids van elk land en op de officiële sites.",
+      "checked": "Gecontroleerd op {date} aan de hand van de officiële lijsten van elk land en het reisadvies van de eigen overheid van de reizigers.",
+      "nat": {
+        "US": "Verenigde Staten",
+        "CA": "Canada",
+        "MX": "Mexico",
+        "BR": "Brazilië",
+        "AR": "Argentinië",
+        "CL": "Chili",
+        "CO": "Colombia"
+      },
+      "kind": {
+        "free": "Visumvrij",
+        "voa": "Visum bij aankomst",
+        "evisa": "E-visum",
+        "eta": "ETA",
+        "visa": "Visum"
+      },
+      "days": "tot {n} dagen",
+      "months": "tot {n} maanden",
+      "notes": {
+        "epassport": "Alleen met ICAO-conform e-paspoort",
+        "recommended": "Japan raadt een visum aan; zonder visum kan de toegang worden geweigerd",
+        "until2026": "Visumvrijstelling gepubliceerd tot 31 december 2026",
+        "conflict": "Officiële bronnen geven verschillende verblijfsduren",
+        "epass": "De e-Pass bij aankomst vermeldt je verblijfsduur",
+        "keta": "K-ETA nodig vóór de vlucht",
+        "ketaunclear": "Of een K-ETA nodig is, is niet bevestigd",
+        "unconfirmed": "Verblijfsduur niet bevestigd",
+        "indialong": "E-toeristenvisum van 30 dagen; met de e-toeristenvisa van 1 en 5 jaar mag je tot 180 dagen per kalenderjaar blijven"
+      }
+    },
+    "pl": {
+      "heading": "Paszporty z obu Ameryk",
+      "intro": "Zwykłe paszporty Stanów Zjednoczonych, Kanady, Meksyku, Brazylii, Argentyny, Chile i Kolumbii, wizyta turystyczna z przylotem samolotem. Każda komórka pokazuje, czego potrzebujesz, i najdłuższy pobyt podawany przez oficjalne źródła. Opłaty, przedłużenia, karty przylotu i zasady dotyczące paszportu są w przewodniku po każdym kraju i na oficjalnych stronach.",
+      "checked": "Sprawdzono {date} na podstawie oficjalnych list każdego kraju docelowego i zaleceń rządu podróżnych.",
+      "nat": {
+        "US": "Stany Zjednoczone",
+        "CA": "Kanada",
+        "MX": "Meksyk",
+        "BR": "Brazylia",
+        "AR": "Argentyna",
+        "CL": "Chile",
+        "CO": "Kolumbia"
+      },
+      "kind": {
+        "free": "Bez wizy",
+        "voa": "Wiza po przylocie",
+        "evisa": "E-wiza",
+        "eta": "ETA",
+        "visa": "Wiza"
+      },
+      "days": "do {n} dni",
+      "months": "do {n} miesięcy",
+      "notes": {
+        "epassport": "Tylko z e-paszportem zgodnym z ICAO",
+        "recommended": "Japonia zaleca wizę; bez niej można zostać niewpuszczonym",
+        "until2026": "Ruch bezwizowy ogłoszony do 31 grudnia 2026",
+        "conflict": "Oficjalne źródła podają różną długość pobytu",
+        "epass": "Długość pobytu podaje e-Pass wydany po przylocie",
+        "keta": "K-ETA potrzebna przed wylotem",
+        "ketaunclear": "Nie potwierdzono, czy potrzebna jest K-ETA",
+        "unconfirmed": "Długość pobytu niepotwierdzona",
+        "indialong": "30-dniowa e-wiza turystyczna; e-wizy turystyczne na 1 i 5 lat pozwalają na pobyt do 180 dni w roku kalendarzowym"
+      }
+    },
+    "pt": {
+      "heading": "Passaportes das Américas",
+      "intro": "Passaportes comuns dos Estados Unidos, Canadá, México, Brasil, Argentina, Chile e Colômbia, para uma visita turística com chegada de avião. Cada célula mostra o que precisa e a estadia mais longa indicada pelas fontes oficiais. Taxas, prorrogações, cartões de chegada e regras do passaporte estão no guia de cada país e nos sites oficiais.",
+      "checked": "Verificado a {date} nas listas oficiais de cada destino e nos conselhos do governo de cada viajante.",
+      "nat": {
+        "US": "Estados Unidos",
+        "CA": "Canadá",
+        "MX": "México",
+        "BR": "Brasil",
+        "AR": "Argentina",
+        "CL": "Chile",
+        "CO": "Colômbia"
+      },
+      "kind": {
+        "free": "Sem visto",
+        "voa": "Visto à chegada",
+        "evisa": "e-Visa",
+        "eta": "ETA",
+        "visa": "Visto"
+      },
+      "days": "até {n} dias",
+      "months": "até {n} meses",
+      "notes": {
+        "epassport": "Apenas com passaporte eletrónico conforme a ICAO",
+        "recommended": "O Japão recomenda o visto; sem ele a entrada pode ser recusada",
+        "until2026": "Isenção de visto publicada até 31 de dezembro de 2026",
+        "conflict": "As fontes oficiais indicam estadias diferentes",
+        "epass": "O e-Pass à chegada indica a sua estadia",
+        "keta": "K-ETA necessária antes do voo",
+        "ketaunclear": "Não está confirmado se a K-ETA é necessária",
+        "unconfirmed": "Duração da estadia não confirmada",
+        "indialong": "e-Visa de turismo de 30 dias; os e-Visas de turismo de 1 e 5 anos permitem até 180 dias por ano civil"
+      }
+    },
+    "sv": {
+      "heading": "Pass från Nord- och Sydamerika",
+      "intro": "Vanliga pass från USA, Kanada, Mexiko, Brasilien, Argentina, Chile och Colombia, för ett turistbesök med ankomst med flyg. Varje ruta visar vad du behöver och den längsta vistelse som de officiella källorna anger. Avgifter, förlängningar, ankomstkort och passregler finns i varje lands guide och på de officiella webbplatserna.",
+      "checked": "Kontrollerat {date} mot varje resmåls officiella listor och resenärernas egen regerings råd.",
+      "nat": {
+        "US": "USA",
+        "CA": "Kanada",
+        "MX": "Mexiko",
+        "BR": "Brasilien",
+        "AR": "Argentina",
+        "CL": "Chile",
+        "CO": "Colombia"
+      },
+      "kind": {
+        "free": "Visumfritt",
+        "voa": "Visum vid ankomst",
+        "evisa": "E-visum",
+        "eta": "ETA",
+        "visa": "Visum"
+      },
+      "days": "upp till {n} dagar",
+      "months": "upp till {n} månader",
+      "notes": {
+        "epassport": "Endast med ICAO-anpassat e-pass",
+        "recommended": "Japan rekommenderar visum; utan visum kan inresa nekas",
+        "until2026": "Visumfrihet publicerad till 31 december 2026",
+        "conflict": "Officiella källor anger olika vistelsetid",
+        "epass": "Ditt e-Pass vid ankomsten anger vistelsetiden",
+        "keta": "K-ETA krävs före avresa",
+        "ketaunclear": "Om K-ETA krävs är inte bekräftat",
+        "unconfirmed": "Vistelsetiden är inte bekräftad",
+        "indialong": "E-turistvisum för 30 dagar; e-turistvisum för 1 och 5 år ger upp till 180 dagar per kalenderår"
+      }
+    },
+    "da": {
+      "heading": "Pas fra Nord- og Sydamerika",
+      "intro": "Almindelige pas fra USA, Canada, Mexico, Brasilien, Argentina, Chile og Colombia, til et turistbesøg med ankomst med fly. Hver celle viser, hvad du skal bruge, og det længste ophold, de officielle kilder angiver. Gebyrer, forlængelser, ankomstkort og pasregler står i hvert lands guide og på de officielle sider.",
+      "checked": "Kontrolleret {date} ud fra hvert rejsemåls officielle lister og de rejsendes egen regerings rejsevejledning.",
+      "nat": {
+        "US": "USA",
+        "CA": "Canada",
+        "MX": "Mexico",
+        "BR": "Brasilien",
+        "AR": "Argentina",
+        "CL": "Chile",
+        "CO": "Colombia"
+      },
+      "kind": {
+        "free": "Visumfrit",
+        "voa": "Visum ved ankomst",
+        "evisa": "E-visum",
+        "eta": "ETA",
+        "visa": "Visum"
+      },
+      "days": "op til {n} dage",
+      "months": "op til {n} måneder",
+      "notes": {
+        "epassport": "Kun med ICAO-kompatibelt e-pas",
+        "recommended": "Japan anbefaler visum; uden visum kan indrejse nægtes",
+        "until2026": "Visumfritagelse offentliggjort til 31. december 2026",
+        "conflict": "Officielle kilder angiver forskellig opholdstid",
+        "epass": "Dit e-Pass ved ankomsten angiver opholdstiden",
+        "keta": "K-ETA kræves før afrejse",
+        "ketaunclear": "Det er ikke bekræftet, om K-ETA kræves",
+        "unconfirmed": "Opholdstiden er ikke bekræftet",
+        "indialong": "E-turistvisum til 30 dage; e-turistvisa til 1 og 5 år giver op til 180 dage pr. kalenderår"
+      }
+    },
+    "no": {
+      "heading": "Pass fra Nord- og Sør-Amerika",
+      "intro": "Vanlige pass fra USA, Canada, Mexico, Brasil, Argentina, Chile og Colombia, for et turistbesøk med ankomst med fly. Hver celle viser hva du trenger, og det lengste oppholdet de offisielle kildene oppgir. Gebyrer, forlengelser, ankomstkort og passregler står i hvert lands guide og på de offisielle sidene.",
+      "checked": "Kontrollert {date} mot hvert reisemåls offisielle lister og de reisendes egen regjerings reiseråd.",
+      "nat": {
+        "US": "USA",
+        "CA": "Canada",
+        "MX": "Mexico",
+        "BR": "Brasil",
+        "AR": "Argentina",
+        "CL": "Chile",
+        "CO": "Colombia"
+      },
+      "kind": {
+        "free": "Visumfritt",
+        "voa": "Visum ved ankomst",
+        "evisa": "E-visum",
+        "eta": "ETA",
+        "visa": "Visum"
+      },
+      "days": "opptil {n} dager",
+      "months": "opptil {n} måneder",
+      "notes": {
+        "epassport": "Bare med ICAO-kompatibelt e-pass",
+        "recommended": "Japan anbefaler visum; uten visum kan innreise nektes",
+        "until2026": "Visumfritak publisert til 31. desember 2026",
+        "conflict": "Offisielle kilder oppgir ulik oppholdstid",
+        "epass": "E-Pass ved ankomst oppgir oppholdstiden",
+        "keta": "K-ETA kreves før avreise",
+        "ketaunclear": "Det er ikke bekreftet om K-ETA kreves",
+        "unconfirmed": "Oppholdstiden er ikke bekreftet",
+        "indialong": "E-turistvisum for 30 dager; e-turistvisum for 1 og 5 år gir opptil 180 dager per kalenderår"
+      }
+    },
+    "fi": {
+      "heading": "Passit Pohjois- ja Etelä-Amerikasta",
+      "intro": "Yhdysvaltojen, Kanadan, Meksikon, Brasilian, Argentiinan, Chilen ja Kolumbian tavalliset passit, matkailukäynti lentäen. Jokainen solu kertoo, mitä tarvitset, ja virallisten lähteiden pisimmän oleskelun. Maksut, jatkot, saapumiskortit ja passisäännöt löytyvät kunkin maan oppaasta ja virallisilta sivuilta.",
+      "checked": "Tarkistettu {date} kunkin kohdemaan virallisista luetteloista ja matkustajien oman hallituksen matkustusohjeista.",
+      "nat": {
+        "US": "Yhdysvallat",
+        "CA": "Kanada",
+        "MX": "Meksiko",
+        "BR": "Brasilia",
+        "AR": "Argentiina",
+        "CL": "Chile",
+        "CO": "Kolumbia"
+      },
+      "kind": {
+        "free": "Viisumivapaa",
+        "voa": "Viisumi saapuessa",
+        "evisa": "E-viisumi",
+        "eta": "ETA",
+        "visa": "Viisumi"
+      },
+      "days": "enintään {n} päivää",
+      "months": "enintään {n} kuukautta",
+      "notes": {
+        "epassport": "Vain ICAO-yhteensopivalla sähköisellä passilla",
+        "recommended": "Japani suosittelee viisumia; ilman sitä maahantulo voidaan evätä",
+        "until2026": "Viisumivapaus julkaistu 31. joulukuuta 2026 asti",
+        "conflict": "Viralliset lähteet ilmoittavat eri oleskeluajan",
+        "epass": "Saapuessa saatava e-Pass kertoo oleskeluajan",
+        "keta": "K-ETA tarvitaan ennen lentoa",
+        "ketaunclear": "K-ETA:n tarvetta ei ole vahvistettu",
+        "unconfirmed": "Oleskeluaikaa ei ole vahvistettu",
+        "indialong": "30 päivän sähköinen turistiviisumi; 1 ja 5 vuoden sähköisillä turistiviisumeilla voi oleskella enintään 180 päivää kalenterivuodessa"
+      }
+    },
+    "cs": {
+      "heading": "Pasy ze Severní a Jižní Ameriky",
+      "intro": "Běžné pasy Spojených států, Kanady, Mexika, Brazílie, Argentiny, Chile a Kolumbie, turistická návštěva s příletem letadlem. Každá buňka ukazuje, co potřebujete, a nejdelší pobyt, který uvádějí oficiální zdroje. Poplatky, prodloužení, příletové karty a pravidla pro pas najdete v průvodci každou zemí a na oficiálních stránkách.",
+      "checked": "Ověřeno {date} podle oficiálních seznamů každé země a doporučení vlády cestujících.",
+      "nat": {
+        "US": "USA",
+        "CA": "Kanada",
+        "MX": "Mexiko",
+        "BR": "Brazílie",
+        "AR": "Argentina",
+        "CL": "Chile",
+        "CO": "Kolumbie"
+      },
+      "kind": {
+        "free": "Bez víza",
+        "voa": "Vízum po příletu",
+        "evisa": "E-vízum",
+        "eta": "ETA",
+        "visa": "Vízum"
+      },
+      "days": "až {n} dní",
+      "months": "až {n} měsíců",
+      "notes": {
+        "epassport": "Jen s e-pasem podle norem ICAO",
+        "recommended": "Japonsko doporučuje vízum; bez něj může být vstup odepřen",
+        "until2026": "Bezvízový režim vyhlášen do 31. prosince 2026",
+        "conflict": "Oficiální zdroje uvádějí různou délku pobytu",
+        "epass": "Délku pobytu uvádí e-Pass vydaný po příletu",
+        "keta": "Před odletem je nutná K-ETA",
+        "ketaunclear": "Není potvrzeno, zda je nutná K-ETA",
+        "unconfirmed": "Délka pobytu není potvrzena",
+        "indialong": "30denní elektronické turistické vízum; s elektronickými turistickými vízy na 1 a 5 let lze pobývat až 180 dní v kalendářním roce"
+      }
+    },
+    "hu": {
+      "heading": "Észak- és dél-amerikai útlevelek",
+      "intro": "Egyesült államokbeli, kanadai, mexikói, brazil, argentin, chilei és kolumbiai magánútlevél, turisztikai látogatás repülővel érkezve. Minden cella megmutatja, mire van szükség, és a hivatalos források szerinti leghosszabb tartózkodást. A díjak, a hosszabbítás, az érkezési kártyák és az útlevélszabályok az adott ország útikalauzában és a hivatalos oldalakon szerepelnek.",
+      "checked": "Ellenőrizve: {date}, az egyes célországok hivatalos listái és az utazók saját kormányának utazási tanácsai alapján.",
+      "nat": {
+        "US": "Egyesült Államok",
+        "CA": "Kanada",
+        "MX": "Mexikó",
+        "BR": "Brazília",
+        "AR": "Argentína",
+        "CL": "Chile",
+        "CO": "Kolumbia"
+      },
+      "kind": {
+        "free": "Vízummentes",
+        "voa": "Érkezéskori vízum",
+        "evisa": "E-vízum",
+        "eta": "ETA",
+        "visa": "Vízum"
+      },
+      "days": "legfeljebb {n} nap",
+      "months": "legfeljebb {n} hónap",
+      "notes": {
+        "epassport": "Csak ICAO-szabványú e-útlevéllel",
+        "recommended": "Japán vízumot javasol; nélküle megtagadhatják a belépést",
+        "until2026": "A vízummentesség 2026. december 31-ig van kihirdetve",
+        "conflict": "A hivatalos források eltérő tartózkodási időt adnak meg",
+        "epass": "A tartózkodás idejét az érkezéskor kapott e-Pass tünteti fel",
+        "keta": "Indulás előtt K-ETA szükséges",
+        "ketaunclear": "Nincs megerősítve, hogy kell-e K-ETA",
+        "unconfirmed": "A tartózkodási idő nincs megerősítve",
+        "indialong": "30 napos elektronikus turistavízum; az 1 és 5 éves elektronikus turistavízummal naptári évenként legfeljebb 180 nap tölthető az országban"
+      }
+    },
+    "ro": {
+      "heading": "Pașapoarte din cele două Americi",
+      "intro": "Pașapoarte obișnuite din Statele Unite, Canada, Mexic, Brazilia, Argentina, Chile și Columbia, pentru o vizită turistică cu sosire cu avionul. Fiecare celulă arată de ce aveți nevoie și cea mai lungă ședere dată de sursele oficiale. Taxele, prelungirile, cardurile de sosire și regulile pentru pașaport sunt în ghidul fiecărei țări și pe site-urile oficiale.",
+      "checked": "Verificat la {date} după listele oficiale ale fiecărei destinații și recomandările guvernului călătorilor.",
+      "nat": {
+        "US": "Statele Unite",
+        "CA": "Canada",
+        "MX": "Mexic",
+        "BR": "Brazilia",
+        "AR": "Argentina",
+        "CL": "Chile",
+        "CO": "Columbia"
+      },
+      "kind": {
+        "free": "Fără viză",
+        "voa": "Viză la sosire",
+        "evisa": "E-viză",
+        "eta": "ETA",
+        "visa": "Viză"
+      },
+      "days": "până la {n} zile",
+      "months": "până la {n} luni",
+      "notes": {
+        "epassport": "Doar cu pașaport electronic conform ICAO",
+        "recommended": "Japonia recomandă viza; fără ea, intrarea poate fi refuzată",
+        "until2026": "Scutirea de viză este publicată până la 31 decembrie 2026",
+        "conflict": "Sursele oficiale dau durate de ședere diferite",
+        "epass": "Durata șederii este trecută pe e-Pass-ul primit la sosire",
+        "keta": "K-ETA necesară înainte de zbor",
+        "ketaunclear": "Nu este confirmat dacă e nevoie de K-ETA",
+        "unconfirmed": "Durata șederii nu este confirmată",
+        "indialong": "E-viză turistică de 30 de zile; e-vizele turistice de 1 și 5 ani permit până la 180 de zile pe an calendaristic"
+      }
+    }
+  }
+}

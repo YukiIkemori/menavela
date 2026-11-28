@@ -1,0 +1,244 @@
+name: MenaVela Firebase Hosting
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/menavela-hosting.yml'
+      - 'site/**'
+      - 'content/**'
+      - 'tools/validate.py'
+  workflow_dispatch:
+    inputs:
+      indexnow_all:
+        description: 'Send every sitemap URL to IndexNow (not only new or changed ones)'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: menavela-firebase
+  cancel-in-progress: false
+env:
+  FIREBASE_PROJECT_ID: ${{ vars.FIREBASE_PROJECT_ID }}
+  FIREBASE_SITE_ID: ${{ vars.FIREBASE_SITE_ID }}
+  # IndexNow (Bing, Yandex, Seznam, Naver...): the key is public by design and served at /<key>.txt.
+  # AsiaVela added it late (Bing had indexed 188 of ~11,000 URLs); MenaVela has it from the first deploy.
+  INDEXNOW_KEY: be94df41c4822687466b26cd63494ce1   # MenaVela's own key (2026-11-28), not AsiaVela's
+jobs:
+  publish:
+    # Nothing to deploy to until the Firebase project exists and its IDs are set as repository variables.
+    if: vars.FIREBASE_PROJECT_ID != '' && vars.FIREBASE_SITE_ID != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    # Build + validate alone took 37 minutes on 1 Nov 2026 (10,000+ pages); 40 cut the publish step off.
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      # Per-translation check results keyed by a hash of each guide's English + overlay and of the checker code
+      # (tools/validate.py cached_translation_check): unchanged guides reuse their result, everything else is checked.
+      - name: Restore translation-check results
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/menavela
+          key: menavela-translation-checks-${{ github.run_id }}
+          restore-keys: menavela-translation-checks-
+      - name: Build and validate MenaVela
+        working-directory: site
+        env:
+          MENAVELA_CHECK_CACHE: /home/runner/.cache/menavela/translation-checks.json
+        run: |
+          origin=$(cat origin.txt)
+          echo "ORIGIN=$origin" >> "$GITHUB_ENV"
+          python3 generate.py --origin "$origin"
+          python3 ../tools/validate.py --origin "$origin"
+          # Site search: Pagefind indexes the built pages into dist/pagefind/ (loaded by assets/site.js on first open).
+          npx --yes pagefind@1.4.0 --site dist
+          python3 - <<'PY'
+          import json
+          c = json.load(open('firebase.json'))['hosting']
+          import os
+          assert c['site'] == os.environ['FIREBASE_SITE_ID'] and c['public'] == 'dist' and 'rewrites' not in c
+          public = [k for k, v in json.load(open('country-policy.json'))['countries'].items() if v == 'public']
+          sitewide = any(h['key'].lower() == 'x-robots-tag' and r.get('source') == '**' for r in c['headers'] for h in r['headers'])
+          # Before launch the whole site stays noindex; a public country needs the per-path header instead.
+          assert not (public and sitewide), 'site-wide noindex header with public countries'
+          assert public or sitewide, 'no public country yet, but the site-wide noindex header is missing'
+          print(open('dist/build-report.json').read())
+          PY
+      - name: Authenticate through existing GitHub Firebase identity
+        uses: google-github-actions/auth@v3
+        with:
+          # Repository variables (Settings > Secrets and variables > Actions > Variables), set once the
+          # MenaVela Firebase project and its Workload Identity pool exist. Not secrets.
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_SERVICE_ACCOUNT }}
+          project_id: ${{ vars.FIREBASE_PROJECT_ID }}
+      - name: Keep only recent Hosting versions (storage quota)
+        run: |
+          python3 - <<'PY'
+          # Hosting storage is limited; each deploy of the ~1.5 GB site is kept as a version.
+          # Keep the 3 most recent versions (and whatever is live) and delete older finalized ones.
+          import json, os, subprocess, urllib.request
+          token = subprocess.run(['gcloud', 'auth', 'print-access-token'], capture_output=True, text=True, check=True).stdout.strip()
+          api = 'https://firebasehosting.googleapis.com/v1beta1/sites/' + os.environ['FIREBASE_SITE_ID']
+          def call(method, url, body=None):
+              req = urllib.request.Request(url, method=method, data=json.dumps(body).encode() if body is not None else None,
+                                           headers={'Authorization': f'Bearer {token}', 'Content-Type': 'application/json'})
+              with urllib.request.urlopen(req) as r:
+                  return json.loads(r.read() or b'{}')
+          call('PATCH', api + '/config?updateMask=maxVersions', {'maxVersions': 3})
+          live = {r['version']['name'] for r in call('GET', api + '/channels/live/releases?pageSize=1').get('releases', [])}
+          versions, page = [], ''
+          while True:
+              data = call('GET', api + f'/versions?pageSize=100&pageToken={page}')
+              versions += data.get('versions', [])
+              page = data.get('nextPageToken')
+              if not page: break
+          done = sorted((v for v in versions if v.get('status') == 'FINALIZED'), key=lambda v: v.get('finalizeTime', ''), reverse=True)
+          old = [v for v in done[3:] if v['name'] not in live]
+          for v in old:
+              call('DELETE', 'https://firebasehosting.googleapis.com/v1beta1/' + v['name'])
+          print(f'{len(versions)} versions, {len(done)} finalized, deleted {len(old)} old ones; maxVersions=3')
+          PY
+      - name: Report billing plan and Hosting transfer (read-only)
+        # Spark (no billing account) caps Hosting transfer at 10 GB/month and stops the site when it runs out;
+        # Blaze has a billing account. This only reads and prints; a missing permission is reported, not fatal.
+        continue-on-error: true
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, urllib.parse, urllib.request, urllib.error, datetime as dt
+          token = subprocess.run(['gcloud', 'auth', 'print-access-token'], capture_output=True, text=True, check=True).stdout.strip()
+          def get(url):
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url, headers={'Authorization': f'Bearer {token}'})) as r:
+                      return json.loads(r.read() or b'{}')
+              except urllib.error.HTTPError as x:
+                  return {'error': f'{x.code} {x.reason}'}
+          b = get('https://cloudbilling.googleapis.com/v1/projects/' + os.environ['FIREBASE_PROJECT_ID'] + '/billingInfo')
+          plan = 'error' if 'error' in b else ('Blaze (billing enabled)' if b.get('billingEnabled') else 'Spark (no billing account)')
+          print('Billing:', plan, b.get('error', ''))
+          now = dt.datetime.now(dt.timezone.utc)
+          start = now.replace(day=1, hour=0, minute=0, second=0, microsecond=0)
+          q = ('https://monitoring.googleapis.com/v3/projects/' + os.environ['FIREBASE_PROJECT_ID'] + '/timeSeries?filter='
+               + urllib.parse.quote('metric.type="firebasehosting.googleapis.com/network/sent_bytes_count"')
+               + f'&interval.startTime={start:%Y-%m-%dT%H:%M:%SZ}&interval.endTime={now:%Y-%m-%dT%H:%M:%SZ}'
+               + f'&aggregation.alignmentPeriod={int((now - start).total_seconds()) + 60}s&aggregation.perSeriesAligner=ALIGN_SUM&aggregation.crossSeriesReducer=REDUCE_SUM')
+          m = get(q)
+          if 'error' in m:
+              print('Hosting transfer this month: not readable', m['error'])
+          else:
+              total = sum(int(p['value'].get('int64Value', 0)) for ts in m.get('timeSeries', []) for p in ts.get('points', []))
+              print(f'Hosting transfer since {start:%Y-%m-%d}: {total / 1e9:.2f} GB' + (' (Spark limit 10 GB)' if plan.startswith('Spark') else ''))
+          PY
+      - name: Add the IndexNow key file and note what the live sitemaps hold before this deploy
+        working-directory: site
+        continue-on-error: true
+        run: |
+          printf '%s' "$INDEXNOW_KEY" > "dist/$INDEXNOW_KEY.txt"
+          python3 - <<'PY'
+          import gzip, json, os, urllib.request, urllib.error, xml.etree.ElementTree as ET
+          origin, key = os.environ['ORIGIN'], os.environ['INDEXNOW_KEY']
+          ns = '{http://www.sitemaps.org/schemas/sitemap/0.9}'
+          def get(url):  # gzip: the 16 sitemaps are ~10x smaller compressed (Hosting transfer quota)
+              req = urllib.request.Request(url, headers={'User-Agent': 'menavela-deploy', 'Accept-Encoding': 'gzip'})
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  data = r.read()
+                  return gzip.decompress(data) if r.headers.get('Content-Encoding') == 'gzip' else data
+          try:
+              live_key = get(f'{origin}/{key}.txt').decode().strip() == key
+          except urllib.error.URLError:
+              live_key = False
+          live = {}
+          if live_key:  # No key on the live site yet = first IndexNow run: send everything, so no snapshot is needed.
+              for sm in ET.fromstring(get(origin + '/sitemap.xml')).iter(ns + 'loc'):
+                  for u in ET.fromstring(get(sm.text)).iter(ns + 'url'):
+                      live[u.findtext(ns + 'loc')] = u.findtext(ns + 'lastmod')
+          json.dump({'keyLive': live_key, 'urls': live}, open('/tmp/indexnow-before.json', 'w'))
+          print(f'Live key file: {live_key}; live sitemap URLs: {len(live)}')
+          PY
+      - name: Publish MenaVela only
+        working-directory: site
+        run: npm exec --yes --package firebase-tools@15.32.0 -- firebase deploy --only hosting --project "$FIREBASE_PROJECT_ID" --non-interactive
+      - name: Verify the live site
+        working-directory: site
+        run: |
+          sleep 10
+          python3 - <<'PY'
+          import json, os, re, subprocess
+          origin = os.environ['ORIGIN']
+          report = json.load(open('dist/build-report.json'))
+          bad = []
+          import tempfile
+          from concurrent.futures import ThreadPoolExecutor
+          def fetch(path):
+              with tempfile.TemporaryDirectory() as d:
+                  subprocess.run(['curl', '-sS', '--compressed', '-D', d + '/h', '-o', d + '/b', '--max-time', '30', '--retry', '2', origin + path], capture_output=True)
+                  return open(d + '/h', encoding='utf-8', errors='replace').read(), open(d + '/b', encoding='utf-8', errors='replace').read()
+          def check(path):
+              out = []
+              head, body = fetch(path)
+              status = re.findall(r'HTTP/\S+ (\d+)', head)
+              if not status or status[-1] != '200': out.append(f'{path} status {status}')
+              if public and 'noindex' in head.lower(): out.append(f'{path} noindex header')
+              if f'<link rel="canonical" href="{origin}{path}">' not in body: out.append(f'{path} canonical')
+              if 'letmeallez.js' in body: out.append(f'{path} Stay22 page script')
+              if path in report['indexable'] and 'content="index,follow' not in body: out.append(f'{path} robots meta')
+              return out
+          public = [k for k, v in json.load(open('country-policy.json'))['countries'].items() if v == 'public']
+          with ThreadPoolExecutor(16) as pool:
+              # Sample ~120 pages: fetching all ~11k pages on every deploy used ~0.5 GB of the 10 GB/month transfer quota.
+              sample = report['indexable'][::100] + ['/']
+              for out in pool.map(check, sample):
+                  bad += out
+          head, _ = fetch('/en/jordan/does-not-exist/')
+          if re.findall(r'HTTP/\S+ (\d+)', head)[-1:] != ['404']: bad.append('missing page is not 404')
+          head, body = fetch('/sitemap.xml')
+          if public and '<sitemapindex' not in body: bad.append('sitemap')
+          print('\n'.join(bad) or f'Live checks passed for {len(sample)} sampled pages on {origin}.')
+          raise SystemExit(1 if bad else 0)
+          PY
+      - name: Tell IndexNow about new, changed and removed URLs
+        if: hashFiles('site/dist/sitemap.xml') != ''
+        # Bing shares IndexNow submissions with the other engines. A failure here never fails the deploy.
+        working-directory: site
+        continue-on-error: true
+        env:
+          SEND_ALL: ${{ github.event.inputs.indexnow_all || 'false' }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.error, xml.etree.ElementTree as ET
+          from pathlib import Path
+          origin, key = os.environ['ORIGIN'], os.environ['INDEXNOW_KEY']
+          host = origin.split('://', 1)[1].strip('/')
+          ns = '{http://www.sitemaps.org/schemas/sitemap/0.9}'
+          now = {}
+          for f in sorted(Path('dist').glob('sitemap-*.xml')):
+              for u in ET.parse(f).getroot().iter(ns + 'url'):
+                  now[u.findtext(ns + 'loc')] = u.findtext(ns + 'lastmod')
+          if not os.path.exists('/tmp/indexnow-before.json'):
+              raise SystemExit('No pre-deploy snapshot; nothing sent (run the workflow by hand with indexnow_all if needed).')
+          before = json.load(open('/tmp/indexnow-before.json'))
+          with urllib.request.urlopen(f'{origin}/{key}.txt', timeout=30) as r:
+              assert r.read().decode().strip() == key, 'key file not served'
+          if os.environ['SEND_ALL'] == 'true' or not before['keyLive']:
+              urls, why = sorted(now), 'all sitemap URLs'
+          else:
+              old = before['urls']
+              urls = sorted(u for u in now if old.get(u) != now[u]) + sorted(set(old) - set(now))
+              why = 'new, changed (lastmod) or removed URLs'
+          print(f'{len(urls)} {why} of {len(now)} in the sitemaps')
+          for i in range(0, len(urls), 10000):
+              body = json.dumps({'host': host, 'key': key, 'keyLocation': f'{origin}/{key}.txt', 'urlList': urls[i:i + 10000]}).encode()
+              req = urllib.request.Request('https://api.indexnow.org/IndexNow', data=body, headers={'Content-Type': 'application/json; charset=utf-8'})
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as r:
+                      print(f'IndexNow batch {i // 10000 + 1}: {len(urls[i:i + 10000])} URLs -> HTTP {r.status}')
+              except urllib.error.HTTPError as x:
+                  print(f'IndexNow batch {i // 10000 + 1}: HTTP {x.code} {x.read()[:300]!r}')
+                  raise SystemExit(1)
+          PY

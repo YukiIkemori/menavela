@@ -1,0 +1,30 @@
+name: MenaVela freshness notices
+# Weekly read-only scan of dated facts (tools/freshness.py: 60 days ahead, 120 for entry and transport)
+# that opens a GitHub Issue for each week of deadlines four weeks ahead ("30-day notice") and in the week itself
+# ("7-day notice"), via tools/freshness_issues.py. No network check and no build, so a run takes about a minute.
+# The monthly menavela-maintenance.yml report (links, prices) is separate.
+on:
+  schedule:
+    - cron: '30 1 * * 1'   # Monday 01:30 UTC = 10:30 JST (AsiaVela's runs at 00:00 UTC; shared Actions minutes)
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: menavela-freshness
+  cancel-in-progress: false
+jobs:
+  notices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scan dated facts and open notices
+        working-directory: .
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          today=$(date -u +%F)
+          python3 tools/freshness.py --today "$today" --out "$RUNNER_TEMP/freshness"
+          cat "$RUNNER_TEMP/freshness/$today.md" >> "$GITHUB_STEP_SUMMARY"
+          python3 tools/freshness_issues.py "$RUNNER_TEMP/freshness/$today.json" --repo "$GITHUB_REPOSITORY"

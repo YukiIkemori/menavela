@@ -1,0 +1,4 @@
+{
+  "about": "Report items a person or model checked and chose to keep, so tools/maintenance.py stops listing them until `until`. Keys: price:<country>/<slug>:<json path>, date:<country>/<slug>:<json path>:<YYYY-MM-DD>, link:<url>. Give the reason and the day it was checked; never add an entry without a real check. See docs/runbooks/maintenance.md.",
+  "items": {}
+}

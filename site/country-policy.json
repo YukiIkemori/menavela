@@ -1,0 +1,110 @@
+{
+  "countries": {
+    "uae": "hidden",
+    "oman": "hidden",
+    "jordan": "hidden",
+    "egypt": "hidden",
+    "morocco": "hidden",
+    "turkey": "hidden"
+  },
+  "countriesNote": "hidden until an edition is reviewed and published (skill menavela-publish). Order and slugs follow SLUGS in generate.py; slugs never change after launch.",
+  "homeHero": "jordan",
+  "homeHeroCardGuide": null,
+  "homeRegionsNote": "Display order and region headings for the home page country cards, the header and footer country lists and the 404 page. SLUGS order in generate.py stays the creation order: card colours depend on it.",
+  "homeRegions": [
+    {
+      "id": "arabian-peninsula",
+      "countries": [
+        "uae",
+        "oman"
+      ],
+      "name": {
+        "en": "Arabian Peninsula",
+        "de": "Arabische Halbinsel",
+        "fr": "Péninsule arabique",
+        "it": "Penisola arabica",
+        "es": "Península arábiga",
+        "sv": "Arabiska halvön",
+        "nl": "Arabisch Schiereiland",
+        "da": "Den Arabiske Halvø",
+        "no": "Den arabiske halvøy",
+        "fi": "Arabian niemimaa",
+        "pl": "Półwysep Arabski",
+        "pt": "Península Arábica",
+        "cs": "Arabský poloostrov",
+        "hu": "Arab-félsziget",
+        "ro": "Peninsula Arabică"
+      }
+    },
+    {
+      "id": "eastern-mediterranean",
+      "countries": [
+        "jordan",
+        "turkey"
+      ],
+      "name": {
+        "en": "Eastern Mediterranean",
+        "de": "Östliches Mittelmeer",
+        "fr": "Méditerranée orientale",
+        "it": "Mediterraneo orientale",
+        "es": "Mediterráneo oriental",
+        "sv": "Östra Medelhavet",
+        "nl": "Oostelijke Middellandse Zee",
+        "da": "Det østlige Middelhav",
+        "no": "Det østlige Middelhavet",
+        "fi": "Itäinen Välimeri",
+        "pl": "Wschodnie wybrzeże Morza Śródziemnego",
+        "pt": "Mediterrâneo Oriental",
+        "cs": "Východní Středomoří",
+        "hu": "Kelet-Mediterráneum",
+        "ro": "Mediterana de Est"
+      }
+    },
+    {
+      "id": "north-africa",
+      "countries": [
+        "egypt",
+        "morocco"
+      ],
+      "name": {
+        "en": "North Africa",
+        "de": "Nordafrika",
+        "fr": "Afrique du Nord",
+        "it": "Nord Africa",
+        "es": "Norte de África",
+        "sv": "Nordafrika",
+        "nl": "Noord-Afrika",
+        "da": "Nordafrika",
+        "no": "Nord-Afrika",
+        "fi": "Pohjois-Afrikka",
+        "pl": "Afryka Północna",
+        "pt": "Norte de África",
+        "cs": "Severní Afrika",
+        "hu": "Észak-Afrika",
+        "ro": "Africa de Nord"
+      }
+    }
+  ],
+  "regionPagesNote": "Region-wide guides (content/middle-east/, served at /<lang>/middle-east/<slug>/ with a hub at /<lang>/middle-east/); AsiaVela's content/asia/. Not a country: no card, no count. name is the breadcrumb label; monthPrefix + month slug is the monthly where-to-go guide.",
+  "regionPages": {
+    "slug": "middle-east",
+    "monthPrefix": "where-to-go-in-the-middle-east-",
+    "name": {
+      "en": "Middle East & North Africa",
+      "de": "Naher Osten und Nordafrika",
+      "fr": "Moyen-Orient et Afrique du Nord",
+      "it": "Medio Oriente e Nord Africa",
+      "es": "Oriente Medio y norte de África",
+      "sv": "Mellanöstern och Nordafrika",
+      "nl": "Midden-Oosten en Noord-Afrika",
+      "da": "Mellemøsten og Nordafrika",
+      "no": "Midtøsten og Nord-Afrika",
+      "fi": "Lähi-itä ja Pohjois-Afrikka",
+      "pl": "Bliski Wschód i Afryka Północna",
+      "pt": "Médio Oriente e Norte de África",
+      "cs": "Blízký východ a severní Afrika",
+      "hu": "Közel-Kelet és Észak-Afrika",
+      "ro": "Orientul Mijlociu și Africa de Nord"
+    }
+  }
+}

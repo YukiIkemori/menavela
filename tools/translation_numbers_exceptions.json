@@ -1,0 +1,64 @@
+[
+ {
+  "id": "named-product-version",
+  "source": "\\b(?:Air\\s+Suvidha|YouBike)\\s+(?P<value>\\d+\\.\\d+)\\b",
+  "targets": [
+   "\\b(?:Air\\s+Suvidha|YouBike)\\s+(?P<value>\\d+\\.\\d+)\\b"
+  ]
+ },
+ {
+  "id": "software-version",
+  "source": "\\bversion\\s+(?P<value>\\d+\\.\\d+)\\b",
+  "targets": [
+   "\\b(?:version|versión|versione|versio(?:n)?|verze|versão|wersj[aięą]|versiune[ai]?)\\s+(?P<value>\\d+\\.\\d+)\\b",
+   "(?P<value>\\d+\\.\\d+)(?:-s)?\\s+(?:verzió|változat)\\w*"
+  ]
+ },
+ {
+  "id": "transit-line-number",
+  "source": "\\b(?:metro\\s+)?lines?\\s+(?:[A-Z0-9]+(?:\\s*\\([^)]*\\))?\\s*(?:and|,)\\s*)?(?P<value>\\d+\\.\\d+)\\b",
+  "targets": [
+   "(?<!\\w)(?:metro[- ]?)?(?:line\\w*|línea\\w*|ligne\\w*|linie\\w*|lijn\\w*|linj\\w*|link\\w*|lince|lini\\w*|linha\\w*)(?:\\s+(?:metra|de\\s+métro))?\\s+(?:[A-Z0-9]+(?:\\s*\\([^)]*\\))?\\s*(?:and|und|et|y|e|og|och|ja|a|i|și|en|és|,)\\s*)?(?P<value>\\d+\\.\\d+)\\b",
+   "(?P<value>\\d+\\.\\d+)(?:[-–]?(?:es|as|os))?[-–]?\\s*(?:jelű\\s+)?(?:metró(?:vonal)?\\w*|vonal\\w*|linja\\w*)"
+  ]
+ },
+ {
+  "id": "road-number-prefix",
+  "source": "\\b(?:road|route|highway)\\s+(?P<value>\\d+\\.\\d+)\\b",
+  "targets": [
+   "(?<!\\w)(?:road|route|highway|straße|strasse|straßen|strassen|carretera|estrada|strada|silnic[eií]|silnicí|tie\\w*|vej\\w*|vei\\w*|väg\\w*|weg|drog[aiąę]|drodze|drum\\w*|út\\w*)\\s+(?P<value>\\d+\\.\\d+)\\b",
+   "(?P<value>\\d+\\.\\d+)(?:[-–]?(?:es|as|os))?[-–]?\\s*(?:road|route|highway|straße|strasse|straßen|strassen|carretera|estrada|strada|silnic[eií]|silnicí|tie\\w*|vej\\w*|vei\\w*|väg\\w*|weg|drog[aiąę]|drodze|drum\\w*|út\\w*)"
+  ]
+ },
+ {
+  "id": "road-number-suffix",
+  "source": "\\b(?P<value>\\d+\\.\\d+)\\s+(?:road|route|highway)\\b",
+  "targets": [
+   "(?<!\\w)(?:road|route|highway|straße|strasse|straßen|strassen|carretera|estrada|strada|silnic[eií]|silnicí|tie\\w*|vej\\w*|vei\\w*|väg\\w*|weg|drog[aiąę]|drodze|drum\\w*|út\\w*)\\s+(?P<value>\\d+\\.\\d+)\\b",
+   "(?P<value>\\d+\\.\\d+)(?:[-–]?(?:es|as|os))?[-–]?\\s*(?:road|route|highway|straße|strasse|straßen|strassen|carretera|estrada|strada|silnic[eií]|silnicí|tie\\w*|vej\\w*|vei\\w*|väg\\w*|weg|drog[aiąę]|drodze|drum\\w*|út\\w*)"
+  ]
+ },
+ {
+  "id": "jeju-4-3-name",
+  "source": "\\bJeju\\s+(?P<value>4\\.3)\\b",
+  "targets": [
+   "\\bJeju\\s+(?P<value>4\\.3)\\b"
+  ]
+ },
+ {
+  "id": "clause-number",
+  "source": "\\b(?:clause|condition|conditions|article|section)s?\\s*\\(?(?:No\\.?\\s*)?(?P<value>\\d+\\.\\d+)\\b",
+  "targets": [
+   "(?<!\\w)(?:klausul|villkor|vilkår|bestemmelse|betingelse|betingelser|punkt|kohta|pkt|warunek|cláusula|condição|ponto|ustanovení|čl|clauza|condiții|bedingung|klausel|clause|cláusula|clausola|article|artikel|artículo|articolo|artigo|section|abschnitt|sezione|sección|secção|kohdan?|bod|pont)\\w*\\.?\\s*\\(?(?:n[r.º°]*\\.?\\s*|č\\.\\s*|z\\s+pkt\\s+)?(?P<value>\\d+\\.\\d+)\\b",
+   "\\((?:n[r.º]*\\.?\\s*|č\\.\\s*|pkt\\s+|punkt\\s+(?:nr\\.?\\s*)?|kohta\\s+|ponto\\s+|čl\\.\\s*|clauza\\s+nr\\.\\s*)?(?P<value>\\d+\\.\\d+)\\)",
+   "(?P<value>\\d+\\.\\d+)\\.\\s*(?:pont|szá)\\w*"
+  ]
+ },
+ {
+  "id": "literal-indonesian-notation-example",
+  "source": "\\bmenu\\b[^.]*?\\b(?P<value>50\\.000)\\s+means\\s+fifty\\s+thousand\\b",
+  "targets": [
+   "(?<![\\d.,])(?P<value>50\\.000)(?![\\d.,])"
+  ]
+ }
+]

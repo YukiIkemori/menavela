@@ -1,0 +1,233 @@
+{
+  "version": 1,
+  "purpose": "Advisory lexical cues only; never proof of semantic equivalence and never an autofix or blocking rule.",
+  "evidence": "Basic wording sampled from existing content/malaysia/<locale> overlays, including bako-national-park. German es sei denn and Czech nebylo/nebude/nevztahuje are also witnessed in site/calendar.json and site/entry-table.json. Inflection alternatives cover common generic words; lists are deliberately incomplete.",
+  "source_ignore": [
+    {
+      "pattern": "\\bnachi no ogi matsuri\\b",
+      "reason": "Exact Japanese festival name, not English negation; witnessed in site/calendar.json rows[].name.en."
+    },
+    {
+      "pattern": "\\bowara kaze no bon\\b",
+      "reason": "Exact Japanese festival name, not English negation; witnessed in site/calendar.json rows[].name.en."
+    },
+    {
+      "pattern": "\\b(?:address\\s+as|at)\\s+no\\s+\\d+\\b",
+      "reason": "Numbered street-address label, witnessed as address as No 778 in content/cambodia/en/battambang.json sections[0].p1 and at No 298 in content/china/en/china-food.json sections[2].p3. Does not exempt bare No 2027 programme/date/notice negatives."
+    },
+    {
+      "pattern": "\\b(?:avenue|street|road)\\s*\\(\\s*no\\s+\\d+\\b",
+      "reason": "Numbered street-address label after the street type, witnessed as East Avenue (No 364, rebuilt on the original site) in content/china/en/china-food.json sources[9].supports."
+    },
+    {
+      "pattern": "\\bjetty\\s+no\\s+\\d+\\b",
+      "reason": "Numbered transport departure point, witnessed as Jetty No 6 in content/maldives/en/maldives-10-days.json sections[1].p2 and related shared route descriptions."
+    }
+  ],
+  "locales": {
+    "de": {
+      "patterns": [
+        "\\b(?:nicht|nie|niemals|ohne|nur|lediglich|erst|außer|ausser|sofern)\\b",
+        "\\bkein(?:e|er|es|em|en|erlei)?\\b",
+        "\\bes\\s+sei\\s+denn\\b",
+        "\\b(?:nein|ausschließlich|ausschliesslich|höchstens)\\b"
+      ],
+      "note": "erst and sofern can express an only-after/only-if limitation; their presence does not establish its scope.",
+      "alias_evidence": [
+        "content/bhutan/de/bhutan-7-days.json sections[4].p0: only -> ausschließlich",
+        "content/bhutan/de/entry-bhutan.json faqs[3].a: No -> Nein; sections[5].p0: no more than -> höchstens"
+      ]
+    },
+    "fr": {
+      "patterns": [
+        "\\b(?:ne|pas|jamais|sans|ni|seulement|uniquement|sauf|hormis)\\b",
+        "\\bn'",
+        "\\baucun(?:e|s|es)?\\b",
+        "\\b(?:non|interdit(?:e|s|es)?|seul(?:e|s|es)?)\\b"
+      ],
+      "alias_evidence": [
+        "content/bhutan/fr/bhutan-7-days.json sections[4].p2: not allowed -> interdite; sources[37].supports: not required -> non obligatoires",
+        "content/bhutan/fr/bhutan-trip-cost.json sections[0].p1: only -> seuls; sources[17].supports: room only -> chambre seule"
+      ]
+    },
+    "it": {
+      "patterns": [
+        "\\b(?:non|mai|senza|niente|nulla|né|solo|soltanto|esclusivamente|tranne|eccetto)\\b",
+        "\\bnessun(?:o|a|i|e)?\\b",
+        "\\ba\\s+meno\\s+che\\b",
+        "\\b(?:no|sol[oaie]|vietat[oaie])\\b"
+      ],
+      "alias_evidence": [
+        "content/bhutan/it/entry-bhutan.json faqs[3].a: No -> No",
+        "content/bhutan/it/bhutan-7-days.json sections[4].p2: not allowed -> vietato",
+        "content/bhutan/it/entry-bhutan.json sources[17].supports: guide-only -> sola guida"
+      ]
+    },
+    "es": {
+      "patterns": [
+        "\\b(?:no|nunca|jamás|sin|ni|nada|nadie|excepto|salvo|solo|sólo|solamente|únicamente)\\b",
+        "\\bning(?:ún|uno|una|unos|unas)\\b",
+        "\\ba\\s+menos\\s+que\\b",
+        "\\b(?:sol[ao]s?|únic[ao]s?|exclusiv[ao]s?|exclusivamente)\\b",
+        "\\bal\\s+menos\\b",
+        "\\bdejó\\s+de\\b"
+      ],
+      "alias_evidence": [
+        "content/bhutan/es/entry-bhutan.json sections[6].p0: has not been -> dejó de ser",
+        "content/brunei/es/first-trip-brunei.json sources[4].supports: no less than -> al menos",
+        "content/cambodia/es/siem-reap.json sections[2].p5: tour only -> excursión sola",
+        "content/cambodia/es/phnom-penh.json sections[7].p5: city-only -> exclusivamente urbana",
+        "content/china/es/beijing.json sections[1].p1: only entrance -> única entrada",
+        "content/cambodia/es/cambodia-10-days.json sources[34].supports: city-only packages -> paquetes exclusivos para la ciudad"
+      ]
+    },
+    "sv": {
+      "patterns": [
+        "\\b(?:inte|ej|nej|aldrig|utan|ingen|inget|inga|endast|bara|förutom|såvida|först)\\b",
+        "\\b(?:enbart|utom|högst)\\b"
+      ],
+      "alias_evidence": [
+        "content/bhutan/sv/bhutan-trip-cost.json sources[8].supports: guide-and-driver-only -> enbart guide och chaufför",
+        "content/bhutan/sv/entry-bhutan.json answer: except -> utom; sections[5].p0: no more than -> högst"
+      ]
+    },
+    "nl": {
+      "patterns": [
+        "\\b(?:niet|nooit|zonder|geen|alleen|slechts|uitsluitend|behalve|tenzij|pas)\\b",
+        "\\b(?:nee|maximaal|minstens)\\b"
+      ],
+      "alias_evidence": [
+        "content/bhutan/nl/entry-bhutan.json faqs[3].a: No -> Nee; sections[5].p0: no more than -> maximaal",
+        "content/brunei/nl/first-trip-brunei.json sources[4].supports: no less than -> minstens"
+      ]
+    },
+    "da": {
+      "patterns": [
+        "\\b(?:ikke|ej|nej|aldrig|uden|ingen|intet|kun|alene|undtagen|medmindre|først)\\b",
+        "\\b(?:højst|mindst|hverken|upassende|undvære|slippe)\\b"
+      ],
+      "alias_evidence": [
+        "content/bhutan/da/entry-bhutan.json sections[5].p0: no more than -> højst",
+        "content/brunei/da/first-trip-brunei.json sources[4].supports: no less than -> mindst",
+        "content/brunei/da/bandar-seri-begawan.json sections[4].p2: rather not arrange -> slippe for at arrangere",
+        "content/cambodia/da/bangkok-to-siem-reap.json sources[13].supports: does not label X or Y -> hverken X eller Y",
+        "content/cambodia/da/cambodia-7-days.json sections[5].p3: not appropriate -> upassende",
+        "content/cambodia/da/food-cambodia.json faqs[4].a: none/no meat -> undvære"
+      ]
+    },
+    "no": {
+      "patterns": [
+        "\\b(?:ikke|nei|aldri|uten|ingen|inget|intet|bare|kun|unntatt|først)\\b",
+        "\\bmed\\s+mindre\\b",
+        "\\b(?:høyst|minst|verken|upassende|slippe)\\b",
+        "\\b(?:med\\s+unntak|bortsett\\s+fra)\\b"
+      ],
+      "alias_evidence": [
+        "content/bhutan/no/entry-bhutan.json sections[5].p0: no more than -> høyst",
+        "content/brunei/no/first-trip-brunei.json sources[4].supports: no less than -> minst",
+        "content/bhutan/no/paro-and-tigers-nest.json sections[1].p3: not beyond and not downhill -> verken videre eller nedover",
+        "content/bhutan/no/bhutan-7-days.json sections[3].p1: rather not climb -> slippe klatringen",
+        "content/cambodia/no/cambodia-7-days.json sections[5].p3: not appropriate -> upassende",
+        "content/cambodia/no/health-and-safety-cambodia.json sections[6].p1: except -> med unntak; content/cambodia/no/kep.json sections[4].p1: except -> bortsett fra"
+      ]
+    },
+    "fi": {
+      "patterns": [
+        "\\b(?:ei|en|et|emme|ette|eivät|eikä|eivätkä|älä|älkää|koskaan|ilman|vain|ainoastaan|paitsi|ellei|ellet|ellemme|ellette|elleivät|vasta)\\b",
+        "\\b(?:kiireettä|pelkkä|pelkän|enintään|viettämättä)\\b",
+        "\\blukuun\\s+ottamatta\\b"
+      ],
+      "note": "Finnish negative auxiliaries and common conditional forms; vasta can preserve only-after wording. Recognises fixed witnessed privative kiireettä/viettämättä, not a blanket Finnish -tta/-ttä ending.",
+      "alias_evidence": [
+        "content/bhutan/fi/bhutan-7-days.json intro: without hurry -> kiireettä",
+        "content/bhutan/fi/bhutan-trip-cost.json sources[17].supports: room only -> pelkkä huone; sources[8].supports: guide-and-driver-only -> pelkän oppaan ja kuljettajan",
+        "content/bhutan/fi/entry-bhutan.json answer: except -> lukuun ottamatta; faqs[5].a: not spent -> viettämättä; sections[5].p0: no more than -> enintään"
+      ]
+    },
+    "pl": {
+      "patterns": [
+        "\\b(?:nie|nigdy|bez|tylko|jedynie|wyłącznie|wyjątkiem)\\b",
+        "\\bbrak(?:u|iem)?\\b",
+        "\\bżad(?:en|na|ne|nego|nej|nemu|nym|nymi|nych)\\b",
+        "\\bchyba\\s+że\\b",
+        "\\bpoza\\b",
+        "\\bsam(?:a|o|e|ym|ego|ej|ych|ymi)?\\b",
+        "\\bnie(?:dozwolon|obowiązkow|spędzon)[a-ząćęłńóśźż]*\\b"
+      ],
+      "alias_evidence": [
+        "content/bhutan/pl/bhutan-7-days.json sections[4].p2: not allowed -> niedozwolone; sources[37].supports: not required -> nieobowiązkowe",
+        "content/bhutan/pl/bhutan-trip-cost.json sources[17].supports: room only -> sam pokój",
+        "content/bhutan/pl/entry-bhutan.json answer: except -> poza; faqs[5].a: not spent -> niespędzone"
+      ],
+      "note": "Only the witnessed negative adjective stems niedozwolon-, nieobowiązkow-, niespędzon- receive suffix matching, not all nie- words."
+    },
+    "pt": {
+      "patterns": [
+        "\\b(?:não|nunca|jamais|sem|nem|apenas|só|somente|exclusivamente|exceto|excepto|salvo)\\b",
+        "\\bnenhum(?:a|as|s)?\\b",
+        "\\ba\\s+menos\\s+que\\b",
+        "\\b(?:proibid[oa]s?|indisponível|indisponíveis|únic[oa]s?|limitad[oa]s?)\\b",
+        "\\b(?:no\\s+máximo|pelo\\s+menos)\\b",
+        "\\bdeixou\\s+de\\b"
+      ],
+      "alias_evidence": [
+        "content/bhutan/pt/entry-bhutan.json sections[5].p0: no more than -> no máximo; sections[6].p0: has not been -> deixou de ser",
+        "content/brunei/pt/first-trip-brunei.json sources[4].supports: no less than -> pelo menos",
+        "content/bhutan/pt/first-trip-bhutan.json sources[35].supports: not allowed -> proibido",
+        "content/brunei/pt/brunei-from-sabah-and-sarawak.json sources[16].supports: not available -> indisponíveis",
+        "content/cambodia/pt/phnom-penh.json sections[7].p5: city-only -> limitada à cidade",
+        "content/china/pt/beijing.json sections[1].p1: only entrance -> única entrada"
+      ]
+    },
+    "cs": {
+      "patterns": [
+        "\\b(?:ne|nikdy|nikdo|nic|bez|jen|pouze|ledaže|výjimkou)\\b",
+        "\\bžádn(?:ý|á|é|í|ého|ému|ou|ých|ým|ými)\\b",
+        "\\bne(?:ní|js(?:ou|em|i|me|te)|byl[aoiy]?|bude|lze|jde)\\b",
+        "\\bne(?:má|mám|máte|máme|mají|může|můžete|mohou|musí|musíte|potřebuje|potřebují|vyžaduje|zahrnuje|uvádí|platí|znamená|vztahuje)\\b",
+        "\\bnedoporuč(?:uje|ují|ujeme)\\b",
+        "\\bnevratn(?:ý|á|é|ého|ou|ých|ým|ými)\\b",
+        "\\b(?:nikoli|nejen|kromě)\\b",
+        "\\bne(?:chce(?:te|me)?|zveřejňuj(?:e|í)|publikuj(?:e|í)|vrací)\\b",
+        "\\bne(?:povinn|stráven)[a-záčďéěíňóřšťúůýž]*\\b"
+      ],
+      "note": "Closed common negative verbs and nevratný inflections: no blanket ne-/nej- prefix. Do not count nebo, než, nechte, superlative nejlepší, nemocnice or names such as Negara as negation. nejde is an explicit negative verb, not a superlative. Added only closed negative verbs and the generic negative stems nepovinn- (not compulsory), nestráven- (not spent); no general ne-/nej- matching.",
+      "alias_evidence": [
+        "content/bhutan/cs/bhutan-trip-cost.json intro: not -> nikoli",
+        "content/bhutan/cs/entry-bhutan.json intro: not just -> nejen; sections[2].p2: not spent -> nestrávené; sections[3].p1: no permit fee -> nepublikuje; same paragraph apart from -> kromě",
+        "content/bhutan/cs/bhutan-7-days.json sections[3].p1: rather not climb -> nechcete; sections[6].p2: publish no separate prices -> nezveřejňují; sources[37].supports: not required -> nepovinné",
+        "content/bhutan/cs/entry-bhutan.json faqs[5].a: not refundable -> nevrací"
+      ]
+    },
+    "hu": {
+      "patterns": [
+        "\\b(?:nem|ne|sem|se|nincs|nincsenek|soha|kivéve|csak|kizárólag)\\b",
+        "\\bnélkül(?:i|iek)?\\b",
+        "\\b(?:tilos|kivételével|legfeljebb)\\b"
+      ],
+      "note": "Do not extend nélkül to nélkülözhetetlen (indispensable).",
+      "alias_evidence": [
+        "content/bhutan/hu/bhutan-7-days.json sections[4].p2: not allowed -> tilos",
+        "content/bhutan/hu/entry-bhutan.json answer: except -> kivételével; sections[5].p0: no more than -> legfeljebb"
+      ]
+    },
+    "ro": {
+      "patterns": [
+        "\\b(?:nu|nici|niciodată|fără|doar|numai|exceptând)\\b",
+        "\\bnici(?:un|o|una|unul|unei|unui|unele|unii)\\b",
+        "\\bcu\\s+excepția\\b",
+        "\\bne(?:petrecut|potrivit)[a-zăâîșț]*\\b",
+        "\\b(?:în\\s+afară\\s+de|cel\\s+puțin|o\\s+singură)\\b",
+        "\\b(?:exclusiv(?:ă|i|e)?|evitarea)\\b"
+      ],
+      "alias_evidence": [
+        "content/bhutan/ro/entry-bhutan.json faqs[5].a: not spent -> nepetrecute",
+        "content/brunei/ro/bandar-seri-begawan.json sections[0].p0: except -> în afară de; sections[1].p2: no shorts -> evitarea pantalonilor scurți",
+        "content/brunei/ro/first-trip-brunei.json sources[4].supports: no less than -> cel puțin",
+        "content/cambodia/ro/cambodia-7-days.json sections[5].p3: not appropriate -> nepotrivite",
+        "content/cambodia/ro/khmer-and-lao-new-year.json sections[4].p1: only once -> o singură dată",
+        "content/cambodia/ro/phnom-penh.json sections[7].p5: city-only -> exclusiv urbană"
+      ]
+    }
+  }
+}
