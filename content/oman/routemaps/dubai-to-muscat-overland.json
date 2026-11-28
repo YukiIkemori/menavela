@@ -1,0 +1,209 @@
+{
+ "stops": [
+  {
+   "id": "dubai",
+   "at": [
+    55.297,
+    25.262
+   ],
+   "name": "Dubai",
+   "label": "w"
+  },
+  {
+   "id": "alain",
+   "at": [
+    55.76,
+    24.215
+   ],
+   "name": "Al Ain",
+   "label": "s",
+   "nights": 1
+  },
+  {
+   "id": "muscat",
+   "at": [
+    58.488,
+    23.615
+   ],
+   "guide": "muscat",
+   "name": "Muscat",
+   "label": "s",
+   "nights": 1
+  }
+ ],
+ "via": [
+  {
+   "id": "sharjah",
+   "at": [
+    55.385,
+    25.357
+   ],
+   "name": "Sharjah (Al Jubail)",
+   "label": "n"
+  },
+  {
+   "id": "hatta",
+   "at": [
+    56.119,
+    24.796
+   ],
+   "name": "Hatta",
+   "label": "n"
+  },
+  {
+   "id": "kalba",
+   "at": [
+    56.355,
+    25.05
+   ],
+   "name": "Kalba",
+   "label": "e"
+  },
+  {
+   "id": "buraimi",
+   "at": [
+    55.87,
+    24.3
+   ],
+   "name": "Buraimi",
+   "label": "e"
+  },
+  {
+   "id": "sohar",
+   "at": [
+    56.735,
+    24.36
+   ],
+   "name": "Sohar",
+   "label": "e"
+  },
+  {
+   "id": "mct",
+   "at": [
+    58.284,
+    23.593
+   ],
+   "name": "Muscat airport (MCT)",
+   "label": "nw"
+  }
+ ],
+ "legs": [
+  {
+   "mode": "road",
+   "path": [
+    "dubai",
+    [
+     55.42,
+     24.98
+    ],
+    [
+     55.58,
+     24.6
+    ],
+    "alain"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "alain",
+    "buraimi",
+    [
+     56.1,
+     24.3
+    ],
+    [
+     56.45,
+     24.33
+    ],
+    "sohar",
+    [
+     57.05,
+     24.05
+    ],
+    [
+     57.55,
+     23.78
+    ],
+    [
+     57.95,
+     23.67
+    ],
+    "mct",
+    "muscat"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "sharjah",
+    [
+     55.75,
+     25.32
+    ],
+    [
+     56.1,
+     25.2
+    ],
+    [
+     56.33,
+     25.13
+    ],
+    "kalba",
+    [
+     56.4,
+     24.9
+    ],
+    [
+     56.5,
+     24.7
+    ],
+    "sohar"
+   ],
+   "daytrip": true
+  },
+  {
+   "mode": "road",
+   "path": [
+    "dubai",
+    [
+     55.6,
+     25.2
+    ],
+    [
+     55.9,
+     25.1
+    ],
+    [
+     56.08,
+     24.95
+    ],
+    "hatta",
+    [
+     56.3,
+     24.75
+    ],
+    [
+     56.5,
+     24.7
+    ]
+   ],
+   "daytrip": true
+  },
+  {
+   "mode": "flight",
+   "path": [
+    "dubai",
+    "mct"
+   ],
+   "bend": 1
+  }
+ ],
+ "legend": "sw",
+ "bbox": [
+  54.6,
+  22.9,
+  59.0,
+  25.8
+ ]
+}
