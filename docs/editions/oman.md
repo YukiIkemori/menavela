@@ -1,5 +1,15 @@
 # Oman edition log
 
+### City area maps (2026-11-29)
+
+`validate.py` refuses area maps for unpublished guides. While `oman` is hidden these files wait here.
+At publication (skill `menavela-publish`), move `docs/research/oman-staged/areamaps/*.json` into `content/oman/areamaps/`.
+
+- [`muscat`](../research/area-maps/muscat.json), with OSM background `site/geo/cities/muscat.json`. Mutrah, Old Muscat, Qurum and the Grand Mosque. Muscat International Airport is a separate arrival marker.
+
+Re-check `afterSection` against the reviewed guide, then run
+`python3 tools/area_map_preview.py oman <slug> en de fi --mobile --out /absolute/path/to/preview`.
+
 - Stage: english-drafted (2026-11-28), 21 guides; precheck in progress
 - Branch: claude/project-thread-y58e0l
 - Plan: docs/oman-plan.md (21 guides, model AsiaVela Uzbekistan); worker brief docs/oman-writing-brief.md

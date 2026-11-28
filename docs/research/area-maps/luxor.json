@@ -1,0 +1,229 @@
+{
+  "country": "egypt",
+  "slug": "luxor",
+  "city": "luxor",
+  "cc": "eg",
+  "bbox": [
+    32.57,
+    25.69,
+    32.688,
+    25.766
+  ],
+  "afterSection": 0,
+  "radius": 1250,
+  "legend": "ne",
+  "areas": [
+    {
+      "id": "east-bank",
+      "name": "East bank",
+      "color": "a",
+      "members": [
+        "luxor-temple",
+        "karnak-temple",
+        "luxor-railway-station"
+      ],
+      "names": {
+        "en": "East bank",
+        "de": "Ostufer",
+        "fr": "Rive est",
+        "it": "Riva orientale",
+        "es": "Orilla este",
+        "sv": "Östra stranden",
+        "nl": "Oostoever",
+        "da": "Østbredden",
+        "no": "Østbredden",
+        "fi": "Itäranta",
+        "pl": "Wschodni brzeg",
+        "pt": "Margem leste",
+        "cs": "Východní břeh",
+        "hu": "Keleti part",
+        "ro": "Malul estic"
+      },
+      "labelAt": [
+        32.65172,
+        25.72539
+      ],
+      "fixed": true
+    },
+    {
+      "id": "west-bank",
+      "name": "West bank",
+      "color": "b",
+      "members": [
+        "valley-of-the-kings",
+        "mortuary-temple-of-hatshepsut",
+        "medinet-habu"
+      ],
+      "names": {
+        "en": "West bank",
+        "de": "Westufer",
+        "fr": "Rive ouest",
+        "it": "Riva occidentale",
+        "es": "Orilla oeste",
+        "sv": "Västra stranden",
+        "nl": "Westoever",
+        "da": "Vestbredden",
+        "no": "Vestbredden",
+        "fi": "Länsiranta",
+        "pl": "Zachodni brzeg",
+        "pt": "Margem oeste",
+        "cs": "Západní břeh",
+        "hu": "Nyugati part",
+        "ro": "Malul vestic"
+      },
+      "labelAt": [
+        32.58972,
+        25.73051
+      ],
+      "fixed": true
+    }
+  ],
+  "points": [
+    {
+      "id": "luxor-temple",
+      "name": "Luxor Temple",
+      "kind": "sight",
+      "q": "Luxor Temple, Luxor",
+      "osm": "way/1079039494",
+      "at": [
+        32.63907,
+        25.69953
+      ],
+      "names": {
+        "en": "Luxor Temple",
+        "de": "Luxor-Tempel",
+        "fr": "Temple de Louxor",
+        "it": "Tempio di Luxor",
+        "es": "Templo de Luxor",
+        "sv": "Luxortemplet",
+        "nl": "Tempel van Luxor",
+        "da": "Luxortemplet",
+        "no": "Luxortempelet",
+        "fi": "Luxorin temppeli",
+        "pl": "Świątynia w Luksorze",
+        "pt": "Templo de Luxor",
+        "cs": "Luxorský chrám",
+        "hu": "Luxori templom",
+        "ro": "Templul din Luxor"
+      },
+      "label": "e"
+    },
+    {
+      "id": "karnak-temple",
+      "name": "Karnak Temple",
+      "kind": "sight",
+      "q": "Karnak Temple, Luxor",
+      "osm": "relation/14358790",
+      "at": [
+        32.65784,
+        25.71592
+      ],
+      "label": "e"
+    },
+    {
+      "id": "luxor-railway-station",
+      "name": "Luxor Railway Station",
+      "kind": "station",
+      "q": "Luxor Railway Station, Luxor",
+      "osm": "node/1018818485",
+      "at": [
+        32.64497,
+        25.69654
+      ],
+      "label": "e"
+    },
+    {
+      "id": "valley-of-the-kings",
+      "name": "Valley of the Kings",
+      "kind": "sight",
+      "q": "Valley of the Kings, Luxor",
+      "osm": "way/115773400",
+      "at": [
+        32.60176,
+        25.74049
+      ],
+      "names": {
+        "en": "Valley of the Kings",
+        "de": "Tal der Könige",
+        "fr": "Vallée des Rois",
+        "it": "Valle dei Re",
+        "es": "Valle de los Reyes",
+        "sv": "Konungarnas dal",
+        "nl": "Vallei der Koningen",
+        "da": "Kongernes Dal",
+        "no": "Kongenes dal",
+        "fi": "Kuninkaiden laakso",
+        "pl": "Dolina Królów",
+        "pt": "Vale dos Reis",
+        "cs": "Údolí králů",
+        "hu": "Királyok völgye",
+        "ro": "Valea Regilor"
+      },
+      "label": "e"
+    },
+    {
+      "id": "mortuary-temple-of-hatshepsut",
+      "name": "Mortuary Temple of Hatshepsut",
+      "kind": "sight",
+      "q": "Mortuary Temple of Hatshepsut, Luxor",
+      "osm": "way/1079542368",
+      "at": [
+        32.60767,
+        25.73784
+      ],
+      "names": {
+        "en": "Mortuary Temple of Hatshepsut",
+        "de": "Totentempel der Hatschepsut",
+        "fr": "Temple funéraire d’Hatchepsout",
+        "it": "Tempio funerario di Hatshepsut",
+        "es": "Templo funerario de Hatshepsut",
+        "sv": "Hatshepsuts dödstempel",
+        "nl": "Dodentempel van Hatsjepsoet",
+        "da": "Hatshepsuts dødetempel",
+        "no": "Hatshepsuts dødetempel",
+        "fi": "Hatshepsutin hautatemppeli",
+        "pl": "Świątynia grobowa Hatszepsut",
+        "pt": "Templo funerário de Hatshepsut",
+        "cs": "Zádušní chrám Hatšepsut",
+        "hu": "Hatsepszut halotti temploma",
+        "ro": "Templul funerar al lui Hatshepsut"
+      },
+      "label": "e"
+    },
+    {
+      "id": "medinet-habu",
+      "name": "Medinet Habu",
+      "kind": "sight",
+      "q": "Medinet Habu, Luxor",
+      "osm": "way/89828345",
+      "at": [
+        32.60073,
+        25.71997
+      ],
+      "label": "e"
+    },
+    {
+      "id": "east-bank-ferry",
+      "name": "East bank ferry",
+      "kind": "port",
+      "osm": "node/9200889184",
+      "at": [
+        32.64388,
+        25.70845
+      ],
+      "label": "e"
+    },
+    {
+      "id": "west-bank-ferry",
+      "name": "West bank ferry",
+      "kind": "port",
+      "osm": "node/281892639",
+      "at": [
+        32.63566,
+        25.70491
+      ],
+      "label": "e"
+    }
+  ],
+  "width": 680
+}

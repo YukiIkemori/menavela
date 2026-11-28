@@ -1,0 +1,139 @@
+{
+  "country": "morocco",
+  "slug": "fes",
+  "city": "fes",
+  "cc": "ma",
+  "bbox": [
+    -5.015,
+    34.023,
+    -4.965,
+    34.075
+  ],
+  "afterSection": 0,
+  "radius": 470,
+  "legend": "ne",
+  "areas": [
+    {
+      "id": "fes-el-bali",
+      "name": "Fes el-Bali",
+      "color": "a",
+      "members": [
+        "bab-boujloud",
+        "al-qarawiyyin-mosque",
+        "chouara-tannery"
+      ],
+      "labelAt": [
+        -4.98482,
+        34.06583
+      ],
+      "fixed": true
+    },
+    {
+      "id": "fes-el-jdid",
+      "name": "Fes el-Jdid",
+      "color": "b",
+      "members": [
+        "ibn-danan-synagogue"
+      ],
+      "labelAt": [
+        -4.99231,
+        34.04862
+      ],
+      "fixed": true
+    },
+    {
+      "id": "ville-nouvelle",
+      "name": "Ville Nouvelle",
+      "color": "c",
+      "members": [
+        "fes-railway-station"
+      ],
+      "labelAt": [
+        -5.00607,
+        34.04335
+      ],
+      "fixed": true
+    }
+  ],
+  "points": [
+    {
+      "id": "bab-boujloud",
+      "name": "Bab Boujloud",
+      "kind": "sight",
+      "q": "Bab Boujloud, Fes",
+      "osm": "way/574667510",
+      "at": [
+        -4.98402,
+        34.0617
+      ],
+      "label": "e"
+    },
+    {
+      "id": "al-qarawiyyin-mosque",
+      "name": "Al-Qarawiyyin Mosque",
+      "kind": "sight",
+      "q": "Al-Qarawiyyin Mosque, Fes",
+      "osm": "way/574668246",
+      "at": [
+        -4.9733,
+        34.06482
+      ],
+      "label": "w"
+    },
+    {
+      "id": "chouara-tannery",
+      "name": "Chouara Tannery",
+      "kind": "sight",
+      "q": "Chouara Tannery, Fes",
+      "osm": "way/123115443",
+      "at": [
+        -4.97099,
+        34.06592
+      ],
+      "label": "n"
+    },
+    {
+      "id": "ibn-danan-synagogue",
+      "name": "Ibn Danan Synagogue",
+      "kind": "sight",
+      "q": "Ibn Danan Synagogue, Fes",
+      "osm": "way/606168861",
+      "at": [
+        -4.99152,
+        34.05252
+      ],
+      "label": "e"
+    },
+    {
+      "id": "fes-railway-station",
+      "name": "Fes Railway Station",
+      "kind": "station",
+      "q": "Fes Railway Station, Fes",
+      "osm": "way/535025035",
+      "at": [
+        -5.00528,
+        34.04725
+      ],
+      "names": {
+        "en": "Fes Railway Station",
+        "de": "Bahnhof Fès",
+        "fr": "Gare de Fès",
+        "it": "Stazione di Fès",
+        "es": "Estación de Fez",
+        "sv": "Järnvägsstationen i Fès",
+        "nl": "Station Fez",
+        "da": "Fes Station",
+        "no": "Fès stasjon",
+        "fi": "Fèsin rautatieasema",
+        "pl": "Dworzec w Fezie",
+        "pt": "Estação de Fez",
+        "cs": "Nádraží ve Fesu",
+        "hu": "Fez vasútállomása",
+        "ro": "Gara din Fes"
+      },
+      "label": "e"
+    }
+  ],
+  "width": 680,
+  "clipLand": true
+}

@@ -1,5 +1,15 @@
 # Jordan edition log
 
+### City area maps (2026-11-29)
+
+`validate.py` refuses area maps for unpublished guides. While `jordan` is hidden these files wait here.
+At publication (skill `menavela-publish`), move `docs/research/jordan-staged/areamaps/*.json` into `content/jordan/areamaps/`.
+
+- [`amman`](../research/area-maps/amman.json), with OSM background `site/geo/cities/amman.json`. Downtown, Jabal Amman, Jabal al-Weibdeh, Citadel and Jabal al-Hussein/Abdali. The Abdali terminal uses the OSM JETT bus-station way, distinct from the ticket office.
+
+Re-check `afterSection` against the reviewed guide, then run
+`python3 tools/area_map_preview.py jordan <slug> en de fi --mobile --out /absolute/path/to/preview`.
+
 - Stage: translation-prechecked (2026-11-28; see "Translation precheck"). Earlier: english-drafted (2026-11-28). Next: precheck (thread "Verify English articles for 4 countries",
   branch claude/project-thread-gcvzqk, fixes in docs/precheck/jordan/), then review, then merge.
 - Branch: claude/project-thread-jsa4s7 (PR #5, draft). Country stays `hidden`; site noindex.

@@ -1,5 +1,16 @@
 # Turkey edition log
 
+### City area maps (2026-11-29)
+
+`validate.py` refuses area maps for unpublished guides. While `turkey` is hidden these files wait here.
+At publication (skill `menavela-publish`), move `docs/research/turkey-staged/areamaps/*.json` into `content/turkey/areamaps/`.
+
+- [`istanbul`](../research/area-maps/istanbul.json), with OSM background `site/geo/cities/istanbul.json`. Sultanahmet, Sirkeci, Karaköy/Galata, Beyoğlu and Kadıköy. OSM tram stops and ferry terminals were selected from the respective shore and district. A point for the whole Kadıköy fish market could not be verified; nearby individual shops were excluded.
+- [`cappadocia`](../research/area-maps/cappadocia.json), with OSM background `site/geo/cities/cappadocia.json`. Göreme, Ürgüp, Uçhisar and Avanos, which the guide names in section 0.
+
+Re-check `afterSection` against the reviewed guide, then run
+`python3 tools/area_map_preview.py turkey <slug> en de fi --mobile --out /absolute/path/to/preview`.
+
 ## Stage: english-drafted (2026-11-28)
 
 - Branch: `claude/project-thread-7c8n5d`. Country policy: `hidden`; site noindex.

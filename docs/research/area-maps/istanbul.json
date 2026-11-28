@@ -1,0 +1,330 @@
+{
+  "country": "turkey",
+  "slug": "istanbul",
+  "city": "istanbul",
+  "cc": "tr",
+  "bbox": [
+    28.948,
+    40.98,
+    29.05,
+    41.052
+  ],
+  "afterSection": 0,
+  "radius": 550,
+  "legend": "ne",
+  "areas": [
+    {
+      "id": "sultanahmet",
+      "name": "Sultanahmet",
+      "color": "a",
+      "members": [
+        "hagia-sophia",
+        "sultanahmet-stop"
+      ],
+      "labelAt": [
+        28.97775,
+        41.00352
+      ],
+      "fixed": true
+    },
+    {
+      "id": "sirkeci",
+      "name": "Sirkeci",
+      "color": "b",
+      "members": [
+        "gulhane",
+        "eminonu-ferry-terminal",
+        "spice-bazaar"
+      ],
+      "labelAt": [
+        28.96804,
+        41.0129
+      ],
+      "fixed": true
+    },
+    {
+      "id": "karakoy-and-galata",
+      "name": "Karaköy and Galata",
+      "color": "c",
+      "members": [
+        "galata-tower",
+        "karakoy-ferry-terminal"
+      ],
+      "names": {
+        "en": "Karaköy and Galata",
+        "de": "Karaköy und Galata",
+        "fr": "Karaköy et Galata",
+        "it": "Karaköy e Galata",
+        "es": "Karaköy y Galata",
+        "sv": "Karaköy och Galata",
+        "nl": "Karaköy en Galata",
+        "da": "Karaköy og Galata",
+        "no": "Karaköy og Galata",
+        "fi": "Karaköy ja Galata",
+        "pl": "Karaköy i Galata",
+        "pt": "Karaköy e Galata",
+        "cs": "Karaköy a Galata",
+        "hu": "Karaköy és Galata",
+        "ro": "Karaköy și Galata"
+      },
+      "labelAt": [
+        28.97481,
+        41.0302
+      ],
+      "fixed": true
+    },
+    {
+      "id": "beyoglu",
+      "name": "Beyoğlu",
+      "color": "d",
+      "members": [
+        "taksim-square",
+        "taksim"
+      ],
+      "labelAt": [
+        28.98731,
+        41.04244
+      ],
+      "fixed": true
+    },
+    {
+      "id": "kadkoy",
+      "name": "Kadıköy",
+      "color": "e",
+      "members": [
+        "kadkoy-ferry-terminal"
+      ],
+      "radius": 1050,
+      "labelAt": [
+        29.01527,
+        41.00037
+      ],
+      "fixed": true
+    }
+  ],
+  "points": [
+    {
+      "id": "hagia-sophia",
+      "name": "Hagia Sophia",
+      "kind": "sight",
+      "q": "Hagia Sophia, Istanbul",
+      "osm": "way/109862851",
+      "at": [
+        28.98001,
+        41.0085
+      ],
+      "names": {
+        "en": "Hagia Sophia",
+        "de": "Hagia Sophia",
+        "fr": "Sainte-Sophie",
+        "it": "Santa Sofia",
+        "es": "Santa Sofía",
+        "sv": "Hagia Sofia",
+        "nl": "Hagia Sophia",
+        "da": "Hagia Sofia",
+        "no": "Hagia Sofia",
+        "fi": "Hagia Sofia",
+        "pl": "Hagia Sophia",
+        "pt": "Santa Sofia",
+        "cs": "Hagia Sofia",
+        "hu": "Hagia Szophia",
+        "ro": "Sfânta Sofia"
+      },
+      "label": "e"
+    },
+    {
+      "id": "sultanahmet-stop",
+      "name": "Sultanahmet",
+      "kind": "station",
+      "q": "Sultanahmet, tram, Istanbul",
+      "osm": "node/3282349640",
+      "at": [
+        28.97551,
+        41.00811
+      ],
+      "label": "w"
+    },
+    {
+      "id": "gulhane",
+      "name": "Gülhane",
+      "kind": "station",
+      "q": "Gülhane, tram, Istanbul",
+      "osm": "node/3289765791",
+      "at": [
+        28.97841,
+        41.01216
+      ],
+      "label": "e"
+    },
+    {
+      "id": "eminonu-ferry-terminal",
+      "name": "Eminönü Ferry Terminal",
+      "kind": "port",
+      "q": "Eminönü Ferry Terminal, Istanbul",
+      "osm": "node/2474131665",
+      "at": [
+        28.97518,
+        41.01758
+      ],
+      "names": {
+        "en": "Eminönü Ferry Terminal",
+        "de": "Eminönü (Fähre)",
+        "fr": "Eminönü (ferry)",
+        "it": "Eminönü (traghetti)",
+        "es": "Eminönü (ferri)",
+        "sv": "Eminönü (färja)",
+        "nl": "Eminönü (veerboot)",
+        "da": "Eminönü (færge)",
+        "no": "Eminönü (ferge)",
+        "fi": "Eminönü (lautta)",
+        "pl": "Eminönü (prom)",
+        "pt": "Eminönü (ferry)",
+        "cs": "Eminönü (trajekt)",
+        "hu": "Eminönü (komp)",
+        "ro": "Eminönü (feribot)"
+      },
+      "label": "e"
+    },
+    {
+      "id": "spice-bazaar",
+      "name": "Spice Bazaar",
+      "kind": "sight",
+      "q": "Spice Bazaar, Istanbul",
+      "osm": "way/24234971",
+      "at": [
+        28.97054,
+        41.01648
+      ],
+      "names": {
+        "en": "Spice Bazaar",
+        "de": "Gewürzbasar",
+        "fr": "Bazar aux épices",
+        "it": "Bazar delle spezie",
+        "es": "Bazar de las Especias",
+        "sv": "Kryddbasaren",
+        "nl": "Kruidenbazaar",
+        "da": "Krydderibasaren",
+        "no": "Krydderbasaren",
+        "fi": "Maustebasaari",
+        "pl": "Bazar Korzenny",
+        "pt": "Bazar das Especiarias",
+        "cs": "Bazar koření",
+        "hu": "Fűszerbazár",
+        "ro": "Bazarul de Mirodenii"
+      },
+      "label": "w"
+    },
+    {
+      "id": "galata-tower",
+      "name": "Galata Tower",
+      "kind": "sight",
+      "q": "Galata Tower, Istanbul",
+      "osm": "way/23236783",
+      "at": [
+        28.97421,
+        41.02564
+      ],
+      "names": {
+        "en": "Galata Tower",
+        "de": "Galataturm",
+        "fr": "Tour de Galata",
+        "it": "Torre di Galata",
+        "es": "Torre de Gálata",
+        "sv": "Galatatornet",
+        "nl": "Galatatoren",
+        "da": "Galatatårnet",
+        "no": "Galatatårnet",
+        "fi": "Galatan torni",
+        "pl": "Wieża Galata",
+        "pt": "Torre de Gálata",
+        "cs": "Galatská věž",
+        "hu": "Galata-torony",
+        "ro": "Turnul Galata"
+      },
+      "label": "e"
+    },
+    {
+      "id": "karakoy-ferry-terminal",
+      "name": "Karaköy Ferry Terminal",
+      "kind": "port",
+      "q": "Karaköy Ferry Terminal, Istanbul",
+      "osm": "way/52089506",
+      "at": [
+        28.97673,
+        41.02143
+      ],
+      "names": {
+        "en": "Karaköy Ferry Terminal",
+        "de": "Karaköy (Fähre)",
+        "fr": "Karaköy (ferry)",
+        "it": "Karaköy (traghetti)",
+        "es": "Karaköy (ferri)",
+        "sv": "Karaköy (färja)",
+        "nl": "Karaköy (veerboot)",
+        "da": "Karaköy (færge)",
+        "no": "Karaköy (ferge)",
+        "fi": "Karaköy (lautta)",
+        "pl": "Karaköy (prom)",
+        "pt": "Karaköy (ferry)",
+        "cs": "Karaköy (trajekt)",
+        "hu": "Karaköy (komp)",
+        "ro": "Karaköy (feribot)"
+      },
+      "label": "e"
+    },
+    {
+      "id": "taksim-square",
+      "name": "Taksim Square",
+      "kind": "sight",
+      "q": "Taksim Square, Istanbul",
+      "osm": "relation/4473230",
+      "at": [
+        28.98502,
+        41.03783
+      ],
+      "label": "w"
+    },
+    {
+      "id": "taksim",
+      "name": "Taksim",
+      "kind": "station",
+      "q": "Taksim, Metro, Istanbul",
+      "osm": "node/7721147949",
+      "at": [
+        28.98555,
+        41.03805
+      ],
+      "label": "e"
+    },
+    {
+      "id": "kadkoy-ferry-terminal",
+      "name": "Kadıköy Ferry Terminal",
+      "kind": "port",
+      "q": "Kadıköy Ferry Terminal, Istanbul",
+      "osm": "node/409151054",
+      "at": [
+        29.02253,
+        40.99306
+      ],
+      "names": {
+        "en": "Kadıköy Ferry Terminal",
+        "de": "Kadıköy (Fähre)",
+        "fr": "Kadıköy (ferry)",
+        "it": "Kadıköy (traghetti)",
+        "es": "Kadıköy (ferri)",
+        "sv": "Kadıköy (färja)",
+        "nl": "Kadıköy (veerboot)",
+        "da": "Kadıköy (færge)",
+        "no": "Kadıköy (ferge)",
+        "fi": "Kadıköy (lautta)",
+        "pl": "Kadıköy (prom)",
+        "pt": "Kadıköy (ferry)",
+        "cs": "Kadıköy (trajekt)",
+        "hu": "Kadıköy (komp)",
+        "ro": "Kadıköy (feribot)"
+      },
+      "label": "e"
+    }
+  ],
+  "width": 680
+}

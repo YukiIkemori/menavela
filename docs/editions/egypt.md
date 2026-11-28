@@ -1,5 +1,16 @@
 # Egypt edition log
 
+### City area maps (2026-11-29)
+
+`validate.py` refuses area maps for unpublished guides. While `egypt` is hidden these files wait here.
+At publication (skill `menavela-publish`), move `docs/research/egypt-staged/areamaps/*.json` into `content/egypt/areamaps/`.
+
+- [`cairo`](../research/area-maps/cairo.json), with OSM background `site/geo/cities/cairo.json`. Downtown, Zamalek, Garden City, Islamic Cairo and Coptic Cairo. Giza is outside this map. The Zamalek marker uses the OSM Safaa Hegazy station rather than the opera house on southern Gezira.
+- [`luxor`](../research/area-maps/luxor.json), with OSM background `site/geo/cities/luxor.json`. East bank and West bank. The terminal markers are the two OSM endpoints of the mapped public-ferry route. The area-map check accepts two areas because this guide distinguishes two banks.
+
+Re-check `afterSection` against the reviewed guide, then run
+`python3 tools/area_map_preview.py egypt <slug> en de fi --mobile --out /absolute/path/to/preview`.
+
 ## Stage: english-drafted (2026-11-28)
 
 - Branch `claude/project-thread-kmqid5`. Plan `docs/egypt-plan.md`, brief `docs/egypt-writing-brief.md`.

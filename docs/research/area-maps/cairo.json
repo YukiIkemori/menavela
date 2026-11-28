@@ -1,0 +1,255 @@
+{
+  "country": "egypt",
+  "slug": "cairo",
+  "city": "cairo",
+  "cc": "eg",
+  "bbox": [
+    31.201,
+    29.995,
+    31.286,
+    30.077
+  ],
+  "afterSection": 0,
+  "radius": 700,
+  "legend": "ne",
+  "areas": [
+    {
+      "id": "downtown",
+      "name": "Downtown",
+      "color": "a",
+      "members": [
+        "egyptian-museum",
+        "sadat"
+      ],
+      "names": {
+        "en": "Downtown",
+        "de": "Downtown",
+        "fr": "Centre-ville",
+        "it": "Centro",
+        "es": "Centro",
+        "sv": "Centrum",
+        "nl": "Centrum",
+        "da": "Centrum",
+        "no": "Sentrum",
+        "fi": "Keskusta",
+        "pl": "Centrum",
+        "pt": "Centro",
+        "cs": "Centrum",
+        "hu": "Belváros",
+        "ro": "Centrul orașului"
+      },
+      "labelAt": [
+        31.23184,
+        30.05362
+      ],
+      "fixed": true
+    },
+    {
+      "id": "zamalek",
+      "name": "Zamalek",
+      "color": "b",
+      "members": [
+        "safaa-hegazy"
+      ],
+      "radius": 900,
+      "labelAt": [
+        31.22108,
+        30.05491
+      ],
+      "fixed": true
+    },
+    {
+      "id": "garden-city",
+      "name": "Garden City",
+      "color": "c",
+      "members": [
+        "garden-city-centre"
+      ],
+      "labelAt": [
+        31.23028,
+        30.02897
+      ],
+      "fixed": true
+    },
+    {
+      "id": "islamic-cairo",
+      "name": "Islamic Cairo",
+      "color": "d",
+      "members": [
+        "khan-el-khalili"
+      ],
+      "names": {
+        "en": "Islamic Cairo",
+        "de": "Islamisches Kairo",
+        "fr": "Le Caire islamique",
+        "it": "Il Cairo islamico",
+        "es": "El Cairo islámico",
+        "sv": "Islamiska Kairo",
+        "nl": "Islamitisch Caïro",
+        "da": "Islamisk Kairo",
+        "no": "Islamsk Kairo",
+        "fi": "Islamilainen Kairo",
+        "pl": "Islamski Kair",
+        "pt": "Cairo islâmico",
+        "cs": "Islámská Káhira",
+        "hu": "Iszlám Kairó",
+        "ro": "Cairo islamic"
+      },
+      "labelAt": [
+        31.2601,
+        30.04223
+      ],
+      "fixed": true
+    },
+    {
+      "id": "coptic-cairo",
+      "name": "Coptic Cairo",
+      "color": "e",
+      "members": [
+        "hanging-church",
+        "mar-girgis"
+      ],
+      "names": {
+        "en": "Coptic Cairo",
+        "de": "Koptisches Kairo",
+        "fr": "Le Caire copte",
+        "it": "Il Cairo copto",
+        "es": "El Cairo copto",
+        "sv": "Koptiska Kairo",
+        "nl": "Koptisch Caïro",
+        "da": "Koptisk Kairo",
+        "no": "Koptisk Kairo",
+        "fi": "Koptilainen Kairo",
+        "pl": "Koptyjski Kair",
+        "pt": "Cairo copta",
+        "cs": "Koptská Káhira",
+        "hu": "Kopt Kairó",
+        "ro": "Cairo copt"
+      },
+      "labelAt": [
+        31.23092,
+        30.01159
+      ],
+      "fixed": true
+    }
+  ],
+  "points": [
+    {
+      "id": "egyptian-museum",
+      "name": "Egyptian Museum",
+      "kind": "sight",
+      "q": "Egyptian Museum, Tahrir, Cairo",
+      "osm": "way/10873198",
+      "at": [
+        31.23361,
+        30.04797
+      ],
+      "names": {
+        "en": "Egyptian Museum",
+        "de": "Ägyptisches Museum",
+        "fr": "Musée égyptien",
+        "it": "Museo Egizio",
+        "es": "Museo Egipcio",
+        "sv": "Egyptiska museet",
+        "nl": "Egyptisch Museum",
+        "da": "Det Egyptiske Museum",
+        "no": "Det egyptiske museet",
+        "fi": "Egyptiläinen museo",
+        "pl": "Muzeum Egipskie",
+        "pt": "Museu Egípcio",
+        "cs": "Egyptské muzeum",
+        "hu": "Egyiptomi Múzeum",
+        "ro": "Muzeul Egiptean"
+      },
+      "label": "e"
+    },
+    {
+      "id": "sadat",
+      "name": "Sadat",
+      "kind": "station",
+      "q": "Sadat, metro, Cairo",
+      "osm": "node/316633428",
+      "at": [
+        31.23538,
+        30.04395
+      ],
+      "label": "e"
+    },
+    {
+      "id": "safaa-hegazy",
+      "name": "Safaa Hegazy",
+      "kind": "station",
+      "osm": "node/10099279485",
+      "at": [
+        31.22252,
+        30.0624
+      ],
+      "label": "e"
+    },
+    {
+      "id": "garden-city-centre",
+      "name": "Garden City",
+      "kind": "sight",
+      "osm": "way/707036948",
+      "at": [
+        31.2315,
+        30.03482
+      ],
+      "label": "e"
+    },
+    {
+      "id": "khan-el-khalili",
+      "name": "Khan el-Khalili",
+      "kind": "sight",
+      "q": "Khan el-Khalili, Cairo",
+      "osm": "way/34204980",
+      "at": [
+        31.26122,
+        30.04805
+      ],
+      "label": "e"
+    },
+    {
+      "id": "hanging-church",
+      "name": "Hanging Church",
+      "kind": "sight",
+      "q": "Hanging Church, Old Cairo",
+      "osm": "way/1240729445",
+      "at": [
+        31.23003,
+        30.00526
+      ],
+      "names": {
+        "en": "Hanging Church",
+        "de": "Hängende Kirche",
+        "fr": "Église suspendue",
+        "it": "Chiesa sospesa",
+        "es": "Iglesia Colgante",
+        "sv": "Hängande kyrkan",
+        "nl": "Hangende Kerk",
+        "da": "Den hængende kirke",
+        "no": "Den hengende kirken",
+        "fi": "Riippuva kirkko",
+        "pl": "Wiszący Kościół",
+        "pt": "Igreja Suspensa",
+        "cs": "Visutý kostel",
+        "hu": "Függő templom",
+        "ro": "Biserica Suspendată"
+      },
+      "label": "w"
+    },
+    {
+      "id": "mar-girgis",
+      "name": "Mar Girgis",
+      "kind": "station",
+      "q": "Mar Girgis, metro, Cairo",
+      "osm": "node/5218109287",
+      "at": [
+        31.22952,
+        30.00585
+      ],
+      "label": "e"
+    }
+  ],
+  "width": 680
+}

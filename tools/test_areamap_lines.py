@@ -69,9 +69,18 @@ class AreaMapLinesTests(unittest.TestCase):
         self.assertEqual(areamap.check(legacy_map(), 1), [])
         m = airport_map()
         m.pop('lines')
-        self.assertTrue(any('needs 3-6 areas' in e for e in areamap.check(m)))
+        self.assertTrue(any('needs 2-6 areas' in e for e in areamap.check(m)))
         m['lines'] = []
-        self.assertTrue(any('needs 3-6 areas' in e for e in areamap.check(m)))
+        self.assertTrue(any('needs 2-6 areas' in e for e in areamap.check(m)))
+
+    def test_city_guide_can_map_two_areas(self):
+        m = legacy_map()
+        m['areas'] = m['areas'][:2]
+        m['points'] = m['points'][:2]
+        self.assertEqual(areamap.check(m, 1), [])
+        m['areas'] = m['areas'][:1]
+        m['points'] = m['points'][:1]
+        self.assertTrue(any('needs 2-6 areas' in e for e in areamap.check(m)))
 
     def test_country_map_can_use_two_regions_but_not_transport_lines(self):
         m = legacy_map()
