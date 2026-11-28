@@ -150,3 +150,13 @@
 | cs | 31128112 | 0 / 0 | PASS | 2 |
 | hu | 31128113 | 0 / 0 | PASS | 2 |
 | ro | 31128114 | 0 / 0 | PASS | 10 |
+
+## Founder travel notes (2026-11-28)
+
+9 guides carry a first-hand note by Yuki Ikemori (`experience`), taken from Yuki's own trip diary (WordPress
+export supplied by Yuki) and Yuki's own photos (`<slug>-note.webp`). Nothing in a note is invented; where the diary
+was thin the note is short. Old prices are left out unless the price is the point of the story. Notes are dated by
+`visited` and describe that visit, not today's rules.
+Translated into the 14 languages by one set of workers and checked sentence by sentence by workers that did not
+translate them (fixes applied; `translation_check.py` shows no error for `experience`). Overlay statuses and
+`sourceModifiedAt` were not changed.
