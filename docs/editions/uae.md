@@ -190,3 +190,45 @@ Fix counts include name unifications found in the same read; unify passes and sw
 | cs | 31128312 | 0 / 0 | PASS | 2 |
 | hu | 31128313 | 3 / 0 | PASS | 6 |
 | ro | 31128314 | 0 / 0 | PASS | 3 |
+
+
+## Cross-country and theme guides (English drafted) (2026-11-28)
+
+- Stage: **drafted** (skill `menavela-write-english`, brief `.work/cross-brief.md`). Three new English guides, registry
+  status `drafted`, `review.status: "drafted"`, no `factCheckedOn`; not translated, not published; uae stays hidden.
+- Slugs:
+  - `uae-and-oman-10-days` (itineraries): Dubai 3, Abu Dhabi 2, fly AUH–MCT on day 6, Muscat 2, Nizwa 2 with Jebel Shams,
+    home from MCT. Route map `content/uae/routemaps/uae-and-oman-10-days.json` (checked as PNG in en, pl, de).
+    Hotels: XVA Art Hotel, Al Ain Palace Hotel, Crowne Plaza Muscat and Golden Tulip Nizwa (the last two with
+    `"country": "oman"`). Budget: about AED 7,290 + OMR 365 + two one-way flights = about USD 3,210 for two.
+  - `dubai-stopover` (planning): by length of stop (under about 6 hours airside, 6–10 hours one area, 1 night, 2 nights),
+    visa on arrival and transit visas, metro and taxi by terminal, left-luggage fees, costs for two.
+  - `day-trips-from-dubai` (planning): Abu Dhabi, Sharjah, Hatta, the desert, Al Ain, the east coast, Ras Al Khaimah;
+    Liwa, Musandam and Muscat explained as not day trips. No new research: all facts from the reviewed destination guides.
+- Gate: `article_check.py` for each slug reports only "published without review.factCheckedOn" (expected for a draft);
+  `edition_lint.py uae` 0 errors (1 old warning, abu-dhabi "SeaWorld"); generate + validate pass (1981 pages, 0 indexable).
+- **Blind editor score not run**: the writer session could not start a fresh worker. The next stage must score the three
+  guides with `briefs/editor.md` and fix to 8.5.
+- Open items for the precheck:
+  - `dubai-stopover`: the transit-visa figures (48 hours free, 96 hours AED 50, UAE airlines only) come from the UAE
+    government portal page, which `tools/readpage.py` could not connect to (no HTTP status); it was read once through the
+    session's web-fetch tool. Confirm on the page or cut the paragraph.
+  - `dubai-stopover`: no operator journey time from DXB to Downtown or the creek (RTA journey planner reset the connection),
+    so no minutes are given; the "about six hours" threshold is the writer's arithmetic from Dubai Airports' three-hour rule.
+    Emirates' Dubai Connect is left out (emirates.com did not answer scripted reads). Airport taxi flag fall follows the
+    RTA (AED 20 / AED 25 van); Dubai Airports' page says AED 25 (same open item as transport-uae).
+  - `uae-and-oman-10-days`: cross-border bus facts rest on Sharjah24 (9 June 2026: route 203 times) and Gulf News
+    (10 June 2026: AED 95 fare, AED 35 exit fee); mwasalat.om was not readable. The oman writer's `dubai-to-muscat-overland`
+    prints no bus fare; align the two guides at review. Fares are KAYAK snapshots. 81 sources (both countries' canon).
+    Crowne Plaza Muscat's district unconfirmed, as in oman-7-days.
+  - `day-trips-from-dubai`: no return timetable for E201 or for H02 from Hatta (S'hail app, as in the destination guides);
+    the Muscat paragraph links to `oman/entry-oman` only, and can point at `oman/dubai-to-muscat-overland` once that guide
+    is merged. No Abu Dhabi or Sharjah photo (buildings; no freedom of panorama).
+  - The two planning guides list each other in `related` while both are drafts.
+- Blocked or unreadable, never got around: wojhati.rta.ae (connection reset), mwasalat.om, u.ae / beta.government.ae
+  (connection dropped in readpage), visitdubai.com (403), emirates.com, flydubai.com, etihad.com, gdrfad.gov.ae (no
+  response to scripted reads), sixt.com.
+- Photos: 13 approved (5 + 4 + 4), all from Wikimedia Commons, none used by another guide, no NoFoP warning on the file
+  pages; subjects are boats, a metro train, market goods and landscapes.
+- Offers: reused products already verified in this edition (Viator by search only): Red Dune safari, old-town tour,
+  Hatta dam tour, Fujairah snorkelling, and the Half Day Muscat City Tour verified for oman-7-days. No new product.
