@@ -19,8 +19,9 @@ project's dots thread.
 - [x] Every account ID moved to `site/partners.json`, empty until registered; AsiaVela's IDs removed.
 - [x] Data files emptied (calendar rows, entry table rows, official sources, ministry pages, affiliate items, redirects, image licences).
 - [x] Front page, theme hubs, calendar and entry-table copy rewritten for the region in 15 languages. These
-      strings were translated by the same agent that wrote the English; an independent language check is still due
-      (rules section 13) before launch.
+      strings were translated by the same agent that wrote the English. Independent language check done 2026-11-28
+      (every rewritten string, 77 per language, by fresh native-level workers; 58 fixes, mostly legal wording in
+      terms/privacy, the affiliate disclosure and the entry-table description).
 - [x] New logo mark and icons (M).
 - [x] CI: draft PRs skipped, `changes` job skips docs-only PRs, `--changed` on PRs, translation-check cache,
       60-minute deploy limit, schedules offset from AsiaVela's. Deploy and domain jobs stay idle until the
