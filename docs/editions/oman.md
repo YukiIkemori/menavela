@@ -63,3 +63,50 @@
   (Jebel Akhdar day tour, URL slug only) was removed. Hotel, camp and car rates are dated KAYAK snapshots. Travel
   advice: Salalah, Dhofar and Musandam guides open with the French/Canadian advice and stay out of the itineraries.
 - Scratch (not committed): `.work/review/oman/`.
+
+## Translation precheck (Claude, 2026-11-28)
+
+- Stage: **translated + prechecked** in all 14 languages (de fr it es sv nl da no fi pl pt cs hu ro), 21 guides and
+  `country.json`. Overlay statuses stay `translated`; the reviewer (`menavela-review-translation`) marks them
+  `reviewed`. Oman stays **hidden** (not published). Translated from `main` at 3d64ec6 (English review merged).
+- Process (skill `menavela-precheck-translation`): translation by stable IDs (no machine translation);
+  `translation_numbers.py` + `patch_strings.py` for local number formats; `translation_check.py` at 0 errors and
+  `translation_qa.py short/lang/dup/register` for every language; a full fidelity review of every string in four
+  groups (G1 first-trip, entry, transport, money, health-and-safety, country; G2 best-time, festivals, food,
+  solo-female, where-to-stay, trip-cost; G3 muscat, nizwa, jebel-akhdar, jebel-shams, wahiba-sands; G4 sur, salalah,
+  musandam, 7-days, 10-days) by workers who did not translate; a per-language name sweep; two cross-language passes
+  on the hard sentences; then a residual sample of 150 long strings (PASS = at most 5 real errors, at most 1
+  booking-critical).
+
+| Lang | Fidelity fixes G1/G2/G3/G4 (booking-critical) | Sample seed | Result |
+|---|---|---|---|
+| sv | 12(1) / 7(1) / 25(3) / 10(2) | 4127 | 1/150, PASS |
+| fr | 11 / 8 / 15(1) / 39 | 6311 | 2/150, PASS |
+| es | 73 labels / 14(1) / 61(2) / 6(2) | 7703 | 1/150, PASS |
+| it | 29(1) / 32(1) / 31(1) / 3 | 2291 | 2/150, PASS |
+| de | 75(4) / 80(1) / 65 / 58 | 8846 | 1/150, PASS |
+| da | 39(2) / 40(2) / 88(2) / 59(1) | 3378 | 3/150, PASS |
+| nl | 50(2) / 55(3) / 66(1) / 60; second full review 10(1) / 20 / 4 / 16 | 5519 FAIL (6), then 7260 | 0/150, PASS |
+| no | 72(1) / 101(2) / 32(1) / 47 | 9182 | 4/150 (1 booking), PASS |
+| pt | 49(2) / 54(1) / 36(2) / 58 | 4471 | 2/150, PASS |
+| pl | 42 / 35(1) / 30 / 49(2) | 6093 | 3/150, PASS |
+| cs | 36 / 49(3) / 36(5) / 30(2) | 2817 | 2/150, PASS |
+| fi | 79(1) / 164(5) / 94(2) / 155(18), incl. names and labels | 5047 | 5/150, PASS |
+| ro | 31(2) / 29 / 58(2) / 63(1) | 6604 | 4/150, PASS |
+| hu | 87(3) / 124(3) / 64(2) / 96(5), incl. names and labels | 3911 | 5/150, PASS |
+
+The reviewer must draw new seeds (not the ones above).
+
+- Patterns found across languages (now in the fidelity brief): relative clauses attached to the wrong place
+  ("Ras al Hadd, which Experience Oman puts about 35 km from Sur"; "Ras al Jinz, ... 194 km from the sands";
+  "Wadi Shab, about 170 km from the airport, where a short boat ride..."); fee-tier "residents" = foreign residents
+  of Oman, not locals; "self-drive plan" is not self-driving; the exact advisory clause "except for an imperative
+  reason" (one form per language); "camp only 200 m back" is a minimum; "has withdrawn a list of banknotes" (the
+  notes are withdrawn); "Go off-road with a tour operator"; "budget for dinner in camp"; "head of guiding" = tour
+  guides; source labels left in English in one guide while siblings translated theirs.
+- Checker quirks: in "OMR 3 over 12" the checker reads 12 as an amount, so a bare "12" must follow the price;
+  `{places}` in stayText is a nominative list (case languages use a colon form, e.g. pl "Porównaj noclegi: {places}.").
+- Cross-language pass 2 (12 languages): one advisory-clause form per language in de, es, nl, no (45 strings); "200 m" as a minimum; 194 km / 35 km clauses; fee-tier residents; self-drive labels.
+- Open (style only, for the reviewer): ro "Royal Opera House" vs "Opera Regală"; quoted English article titles in
+  source labels are kept on purpose; the es keyword "itinerario ..." duplicate is intentional.
+- Scratch (not committed): `.work/translations/oman/`, `.work/qa/oman/`.
