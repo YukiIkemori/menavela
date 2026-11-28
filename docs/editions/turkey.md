@@ -55,3 +55,36 @@
   wording in cappadocia vs transport now aligned; the writer thread's research note
   (/mnt/project-files/menavela/turkey-gap-research.md: İBB 2027 fare PDF, Istanbulkart limits) to use in the review;
   Viator offers not opened.
+
+## English review (Claude, 2026-11-28)
+
+- Stage: **english-reviewed**. All 21 guides marked reviewed (`review.factCheckedOn`, `photosApprovedOn`,
+  `offersCheckedOn` 2026-11-28; `review.status` and registry `published`). Turkey stays **hidden** (noindex, not in
+  the sitemap); the next-stops table stays in `docs/turkey-routes-draft.json` until publish. Translations start from
+  the commit that merges this review into `main`.
+- Process (skill `menavela-review-english`): independent audit and sample (37/40; misses sent to the packets); offer
+  check (one replaced, two removed, four retitled, Şişli-only transfer removed); two photo checks; five blind editors
+  writing a numbered contract per guide; fix packets (decisions D1-D12); a consistency sync; photo fixes (11
+  replaced, the banknote specimen composite removed); fresh checklist checkers; a second and last fix round; a final
+  consistency pass. `claims.py check turkey`: 0 problems.
+- Key figures: trip-cost TRY 44,300 / 69,400 / 101,000 per person (comfort lowered when the unsourced EUR 40-50
+  Selçuk taxi was dropped); 7 days TRY 138,800 for two; 10 days TRY 184,000 for two with Venus Hotel for the
+  Pamukkale night; Hagia Sophia: foreign visitors pay EUR 25 for the upper gallery, 09:00-19:30 outside prayer times,
+  closed Friday 12:30-14:30; Grand Bazaar 08:30-19:00, closed Sundays and religious holidays; Denizli-Fethiye
+  Pamukkale Turizm about 2 h 45, TRY 550; Dalaman taxi cooperative TRY 3,000 to Fethiye; Havabus Kadıköy TRY 300,
+  Taksim TRY 485; Australian passports visa-free since 17 April 2026.
+- Ephesus hours: the ministry's own pages disagree (EFS01 page 08:00-18:00; brochure 08:00-19:30 summer, 08:30-17:00
+  winter). Every guide now says to plan on 08:30-17:00 in winter and 08:00-18:00 otherwise and to check muze.gov.tr.
+- OPEN-OK: AntRay fare (contactless card or Antalyakart), Kaş minibuses and Patara (ask at the bus station), Antique
+  Pool price and closing time (ask at its desk), TCDD regional trains from İzmir airport (search TCDD), Troy minibus
+  fare, House of the Virgin Mary fee, Gallipoli tour price (ask when booking), mixed-cash customs rule (declare it all).
+- Open polish items: antalya meals, Düden lines and fee; canakkale flight time; cappadocia Ihlara and underground-city
+  distances, Uçhisar fee; entry IST time and e-Visa fee; festivals ticket prices, Republic Day openings, marathon
+  closures; fethiye meals, Lycian Way stages, Butterfly Valley; istanbul Bosphorus tour fare (sehirhatlari 403),
+  Havaist time, Blue Mosque entry; kas paragliding price, shared Kekova boat, named food places; money Istanbulkart
+  for two, tipping; pamukkale airport shuttle, local dishes; transport fast-train stations and fares, Havaş Dalaman;
+  turkey-food fish-market ordering, kahvaltı price, an Istanbul food-tour offer.
+- Out of scope by edition decision (travel advice): the south-east (US level 3 provinces such as Adana, Mersin,
+  Gaziantep, Hatay) and within 10 km of the Syrian and Iraqi borders; no routes via Adana or Mersin airports.
+- For Yuki: Viator offers were confirmed by search snippets only; hotel and car rates are dated KAYAK snapshots.
+- Scratch (not committed): `.work/review/turkey/`.
