@@ -149,6 +149,11 @@ def number_context_text(text, lang='en'):
         conjunctions = '|'.join(re.escape(w) for words in CONFIG['list_words'].values() for w in words)
         if re.match(r'\s+(?:and|or|' + conjunctions + r')\s+\d', after, re.I):
             return match.group()
+        # A list of price ranges, "TRY 200–400, 400–600": a range end followed by
+        # the start of the next range is not one grouped amount.
+        if re.search(r'\d\s*[-–—]\s*\Z', before) and re.match(r'\s*[-–—]\s*\d', after) \
+                and re.match(r'\d{3},', match.group()):
+            return match.group()
         clause = re.split(r'[;!?\n]', before)[-1]
         inherited_money = bool(CURRENCY.search(clause) and (
             re.search(r'[-–—/]\s*\Z', before)
