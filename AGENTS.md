@@ -88,7 +88,7 @@ bookkeeping instead of reading. Before any translation review, read `docs/runboo
 | `edition_lint.py COUNTRY [--urls]` | finish gate for an English edition |
 | `photos.py search/approve/show` | Wikimedia Commons photos |
 | `readpage.py URL "regex"` | read an official page as text |
-| `translation_batch.py extract/split/apply` | bulk translation by stable IDs |
+| `translation_batch.py extract/split/apply` | bulk translation by stable IDs; `apply` rebuilds the overlay from the English slots (`content_paths.py`), so a new translatable block must be added there or `apply` drops it (the `experience` note, fixed 2026-11-29) |
 | `claims.py extract/todo/merge/check/sample/verify COUNTRY` | English claims ledger (`docs/precheck/COUNTRY/english-claims.json`) |
 | `translation_check.py COUNTRY [LANG]`, `--stamp`, `--mark` | translation structure and status |
 | `translation_numbers.py COUNTRY OUT LANG...` | local number formats (patch list for `patch_strings.py list`) |

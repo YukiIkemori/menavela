@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "entry-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Vstup do Egypta",
  "province": "Káhira",
  "title": "Vstup do Egypta: e-vízum, vízum při příletu a razítko pro Sinaj",
@@ -63,7 +63,7 @@
    "title": "Po souši nebo po moři: Izrael, Jordánsko, Súdán a Libye",
    "paragraphs": [
     "**Z Izraele přes Tabu.** Hraniční poplatek na přechodu z Ejlatu závisí na tom, jak daleko pojedete. Pobyt jen v Tabě stojí hraniční poplatek 20 USD za razítko až na 15 dní. Cesta dál na Sinaj, včetně Šarm aš-Šajchu, stojí hraniční poplatek 120 USD za stejné razítko na 15 dní. Cesta mimo Sinaj, včetně dalšího letu z Káhiry nebo Hurghady, vyžaduje poplatek 120 USD, vízum za 30 USD a záruční dopis od cestovní kanceláře zhruba za 20 až 25 USD; všechny tři věci se prodávají na přechodu. Auto přidá asi 100 USD plus parkovné. Poplatky v Tabě se od března 2026 zvyšovaly s krátkým předstihem, proto Spojené království doporučuje mít u sebe nejméně 170 USD v hotovosti na osobu a něco navíc na další výdaje. Všechny platby jsou v hotovosti a bankomaty na přechodu jsou nespolehlivé a vydávají jen egyptské libry. Přechod se může kvůli konfliktu v Izraeli a Palestině s krátkým předstihem zavřít.",
-    "**Z Jordánska trajektem.** Arab Bridge Maritime pluje mezi osobním terminálem v Akabě (Aqaba Passenger Terminal) a přístavem Nuvajba podle pravidelného týdenního řádu; plavba trvá 2,5 až 3,5 hodiny podle stavu moře a provozovatel žádá cestující, aby byli v přístavu tři hodiny před odplutím. Ceny závisejí na kategorii cestujícího a typu jízdenky: ověřte si je i plavbu na webu provozovatele 24 hodin před cestou a počítejte s jordánským odjezdovým poplatkem 10 JOD v Akabě. Trajekty spojují Akabu také s Taba Heights, na samostatnou jízdenku. Po příjezdu dostanete buď bezplatné razítko pro Jižní Sinaj na 15 dní, nebo plné vízum pro zbytek Egypta, které se prodává v přístavním terminálu: 30 USD v Nuvajbě a 35 USD v Taba Heights, často splatné jen v hotovosti.",
+    "**Z Jordánska trajektem.** Arab Bridge Maritime pluje každý den mezi osobním terminálem v Akabě (Aqaba Passenger Terminal) a přístavem Nuvajba; plavba trvá 2,5 až 3,5 hodiny podle stavu moře a provozovatel žádá cestující, aby byli v přístavu tři hodiny před odplutím. Ceny závisejí na kategorii cestujícího a typu jízdenky: ověřte si je i plavbu na webu provozovatele 24 hodin před cestou a počítejte s jordánským odjezdovým poplatkem 10 JOD v Akabě. Trajekty spojují Akabu také s Taba Heights, na samostatnou jízdenku. Po příjezdu dostanete buď bezplatné razítko pro Jižní Sinaj na 15 dní, nebo plné vízum pro zbytek Egypta, které se prodává v přístavním terminálu: 30 USD v Nuvajbě a 35 USD v Taba Heights, často splatné jen v hotovosti.",
     "**Ze Súdánu.** Dva pozemní přechody, Qustul a Argeen, nemají téměř žádné zázemí a víza při příletu už neprodávají. Víza vydává egyptský konzulát ve Vádí Halfě a schválení může trvat šest měsíců i déle.",
     "**Z Libye a Pásma Gazy.** Spojené království nedoporučuje jakékoli cesty do 20 km od libyjské hranice, s výjimkou města Sallúm, kam nedoporučuje cesty, pokud nejsou nezbytné. Přechod Rafah z Pásma Gazy je zavřený.",
     "Razítko z Taby, Nuvajby nebo jiného přechodu na hranici s Izraelem může prozradit, že jste přijeli z Izraele. Některé arabské země už cestujícím s takovými razítky odepřely vstup. Pokud vaše cesta pokračuje do dalších zemí regionu, naplánujte pořadí hranic s ohledem na to."
@@ -172,6 +172,10 @@
   {
    "label": "Experience Egypt (Egyptský úřad pro cestovní ruch): užitečné informace",
    "supports": "Aplikace pro objednání jízdy jsou ve velké Káhiře a Alexandrii široce používané; taxíky musí ze zákona mít funkční taxametr; seznam mezinárodních letišť (Káhira, Sphinx, Hurghada, Marsa Alam, Šarm aš-Šajch, Taba, Luxor, Asuán, Borg al-Arab a další); horká linka kyvadlového autobusu z letiště v Káhiře (Cairo Airport Shuttle Bus) 19970."
+  },
+  {
+   "label": "AB Maritime (Arab Bridge Maritime): domovská stránka (arabsky)",
+   "supports": "Pravidelné denní osobní spoje mezi přístavem Akaba a přístavem Nuvajba v Egyptě; cestující v přístavu tři hodiny před odplutím; příplatky za rezervace v den odjezdu; jordánská výjezdní daň není v ceně jízdenky; Akaba–Nuvajba odjezd 23:30, příjezd 02:30, denně; 85 USD jednosměrně a 150 USD zpáteční pro cestující starší dvou let."
   }
  ],
  "airport": {

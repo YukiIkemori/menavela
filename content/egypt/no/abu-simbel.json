@@ -1,14 +1,14 @@
 {
  "lang": "no",
  "source": "abu-simbel",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Abu Simbel",
  "province": "Aswan",
  "title": "Abu Simbel: dagstur fra Aswan eller en natt, billetter og solfestivalen",
  "description": "Om du bør se Abu Simbel på dagstur fra Aswan med bil eller fly eller bli en natt: billetter, åpningstider, lys- og lydshowet og solfestivalen.",
  "searchIntent": "Planlegg et besøk i Abu Simbel: dagstur fra Aswan med bil eller fly, eller en natt der; billettpriser, åpningstider, lys- og lydshowet og solfestivalen 22. februar og 22. oktober",
  "intro": "Ramses II lot sitt store tempel hogge inn i en sandsteinsklippe over Nilen i Nubia, nær det som i dag er grensen mot Sudan, og satte fire sittende kolossalstatuer av seg selv langs fasaden. Ved siden av hedrer et mindre tempel gudinnen Hathor og dronningen hans, Nefertari. Begge templene ble flyttet fra sin opprinnelige plassering i 1968, da den nye høydammen i Aswan truet med å sette dem under vann. De ligger rundt 280 km sør for Aswan, så det egentlige spørsmålet er hvordan du kommer deg dit: en lang dag på veien, en kort flytur eller en natt i den lille byen. En natt gir deg lys- og lydshowet etter mørkets frembrudd og templene når de åpner.",
- "answer": "De fleste reisende ser Abu Simbel på dagstur fra Aswan: rundt 280 km hver vei med bil, en kjøretur på tre timer som starter før daggry, eller en kort flytur med EgyptAir hver vei. Bli én natt i Abu Simbel hvis du vil se lys- og lydshowet kl. 19:00 eller 20:00 og templene når de åpner kl. 06:00. En billett for utenlandske voksne koster EGP 750 (EGP 1 200 den 22. februar og 22. oktober, de to dagene med solfestival), og showet koster USD 20. Bestill turen, bilen eller flyet først: Luxor and Aswan Travels private biltur koster USD 200 per voksen når to bestiller sammen, og flydagen deres USD 625, begge med tempelbilletten.",
+ "answer": "De fleste reisende ser Abu Simbel på dagstur fra Aswan: rundt 280 km hver vei med bil, en kjøretur på tre timer som starter før daggry, eller en kort flytur med EgyptAir hver vei. Den britiske og den franske regjeringen fraråder kjøring utenfor byene om natten, så fly, eller kjør ned på dagtid og overnatt, hvis du vil unngå starten i mørket. Bli én natt i Abu Simbel hvis du vil se lys- og lydshowet kl. 19:00 eller 20:00 og templene når de åpner kl. 06:00. En billett for utenlandske voksne koster EGP 750 (EGP 1 200 den 22. februar og 22. oktober, de to dagene med solfestival), og showet koster USD 20. Bestill turen, bilen eller flyet først: Luxor and Aswan Travels private biltur koster USD 200 per voksen når to bestiller sammen, og flydagen deres USD 625, begge med tempelbilletten.",
  "duration": "En dagstur fra Aswan, eller 1 natt i Abu Simbel",
  "base": "Aswan for en dagstur; byen Abu Simbel ved Nassersjøen for en natt",
  "season": "November til mars er den mildeste tiden, og det kommer nesten ikke regn hele året. Aswans langsiktige gjennomsnittlige maksimumstemperaturer går fra rundt 23 °C i januar til rundt 29 °C i mars og november. De stiger til rundt 35 °C i april og oktober og når rundt 41 °C fra juni til august. Om sommeren bør du se templene så tidlig du kan.",
@@ -76,7 +76,7 @@
  "faqs": [
   {
    "q": "Er Abu Simbel verdt en dagstur fra Aswan?",
-   "a": "Ja, hvis du godtar en lang dag. Veien er rundt 280 km hver vei, en kjøretur på tre timer som starter før daggry, så en dag med bil er for det meste kjøring; en kort flytur hver vei får plass til besøket på en formiddag."
+   "a": "Ja, hvis du godtar en lang dag. Veien er rundt 280 km hver vei, en kjøretur på tre timer som starter før daggry, så en dag med bil er for det meste kjøring, og den britiske og den franske regjeringen fraråder kjøring utenfor byene om natten; en kort flytur hver vei får plass til besøket på en formiddag."
   },
   {
    "q": "Hva koster billetten til Abu Simbel?",
@@ -251,5 +251,9 @@
   "translatedAt": "2026-11-28",
   "translator": "Claude",
   "reviewedAt": "2026-11-28"
+ },
+ "experience": {
+  "text": "I februar 2010 dro jeg til Abu Simbel langs landeveien fra Aswan med en reisegruppe. Underveis så jeg en luftspeiling for første gang: Det som så ut som en bred innsjø i horisonten, ble liggende foran oss uansett hvor langt vi kjørte, og alt sammen var ørken. Abu Simbel var ett av tre steder jeg alltid hadde ønsket å se, og Det store tempelet var alt jeg hadde håpet på. Jeg gikk flere ganger tilbake til de fire sittende statuene i det innerste rommet.",
+  "alt": "Yuki Ikemori med utstrakte armer på gangveien foran de fire sittende statuene ved Det store tempelet i Abu Simbel"
  }
 }

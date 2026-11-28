@@ -1,7 +1,7 @@
 {
  "lang": "ro",
  "source": "jordan-food",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Mâncarea din Iordania",
  "province": "Iordania",
  "title": "Mâncarea din Iordania: mansaf, falafel și hummus, maqluba, zarb și knafeh",
@@ -11,7 +11,7 @@
  "answer": "Petreceți două nopți în Amman pentru mâncarea stradală și pentru mansaf, apoi mâncați mâncarea beduină în sud. În centrul vechi al Ammanului, mâncați falafel și hummus la Hashem și knafeh la Habibah, în apropiere, iar la prânz mâncați mansaf la Jabri, pe Wasfi Al Tal Street. Rezervați un curs de după-amiază la **Beit Sitti**, în Jabal al-Weibdeh, ca să gătiți maqluba sau musakhan: costă **între JOD 35 și 50** de persoană, în funcție de mărimea grupului, și se încheie cu o masă de patru feluri. În Wadi Musa, cursul de seară de la **Petra Kitchen** costă **JOD 35**, cu cina inclusă. O noapte într-o tabără din Wadi Rum include o cină beduină, uneori zarb din cuptorul subteran.",
  "duration": "Două nopți în Amman, apoi serile din Wadi Musa și Wadi Rum în drum spre sud",
  "base": "Centrul vechi al Ammanului și Jabal al-Weibdeh pentru mâncarea stradală și un curs de gătit; Wadi Musa și Wadi Rum pentru mesele de seară",
- "season": "În 2027, Ramadanul este așteptat să înceapă în jurul datei de 7 februarie. În timpul Ramadanului, nu mâncați, nu beți și nu fumați în public între răsăritul și apusul soarelui. Iftarul, masa de seară care rupe postul, urmează după apus.",
+ "season": "În 2027, Ramadanul este așteptat să înceapă în jurul datei de 8 februarie. În timpul Ramadanului, nu mâncați, nu beți și nu fumați în public între răsăritul și apusul soarelui. Iftarul, masa de seară care rupe postul, urmează după apus.",
  "cta": "Rezervați cursul de după-amiază de la Beit Sitti pentru a doua zi în Amman și Petra Kitchen pentru o seară în Wadi Musa.",
  "keywords": [
   "mâncare Iordania",
@@ -197,6 +197,10 @@
   {
    "label": "France Diplomatie: Jordanie, conseils aux voyageurs (consilierea completă, PDF, în franceză)",
    "supports": "Se recomandă evitarea călătoriilor, cu excepția unui motiv imperativ, în orașul Ma'an, în fâșia de lângă zona roșie, în zona de graniță cu teritoriile palestiniene, în nord-est și în orașul Aqaba și împrejurimile sale (rachete și drone lansate din 17 iulie); condusul noaptea nu este recomandat, cu excepția motivelor imperative, mai ales pe Autostrada Deșertului, pe drumul Mării Moarte și pe drumul Amman–Trebil."
+  },
+  {
+   "label": "Diyanet (Turcia): zilele religioase din 2027 (calculate)",
+   "supports": "Date calculate: 1 Ramadan pe 8 februarie 2027, prima zi de Eid al-Fitr pe 9 martie, Ziua Arafah pe 15 mai și prima zi de Eid al-Adha pe 16 mai, 1 Muharram 1449 pe 6 iunie și 1 Rabi al-Awwal pe 3 august 2027; nu este un anunț iordanian."
   }
  ],
  "airport": {
@@ -228,7 +232,11 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
+ },
+ "experience": {
+  "text": "În februarie 2018 prima mea masă în Amman a fost mansaf. A venit cu un bol de sos cald de iaurt pe care l-am luat drept supă, și nu mi-a plăcut. Un chelner mi-a spus apoi că se toarnă peste orez și peste carnea de miel, dar tot am preferat mâncarea fără el. Knafeh a fost desertul care mi-a plăcut cel mai mult: moale, lipicios și foarte dulce. La un restaurant elegant din Amman am comandat kubbeh nayyeh, carne crudă de miel tocată, și am mâncat-o cu cremă de usturoi; a fost cel mai bun lucru pe care l-am mâncat în Iordania. Cele mai multe dulciuri iordaniene pe care le-am încercat aveau înainte de toate gust de sirop, ceea ce mi-a convenit.",
+  "alt": "O farfurie de mansaf în Amman: carne de miel pe orez galben, cu lipie subțire"
  }
 }

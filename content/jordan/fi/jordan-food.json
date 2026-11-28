@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "jordan-food",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Jordanian ruoka",
  "province": "Jordania",
  "title": "Jordanian ruoka: mansaf, falafel ja hummus, maqluba, zarb ja knafeh",
@@ -11,7 +11,7 @@
  "answer": "Vietä kaksi yötä Ammanissa katuruoan ja mansafin vuoksi ja syö sitten beduiiniruokaa etelässä. Ammanin keskustassa syö falafelia ja hummusta Hashemissa ja knafehia läheisessä Habibahissa, ja nauti mansafia lounaaksi Jabrissa Wasfi Al Tal Streetillä. Varaa iltapäiväkurssi **Beit Sittistä** Jabal al-Weibdehista ja kokkaa maqlubaa tai musakhania: se maksaa ryhmän koon mukaan **JOD 35–50** hengeltä ja päättyy neljän ruokalajin ateriaan. Wadi Musassa **Petra Kitchenin** iltakurssi maksaa illallisineen **JOD 35**. Wadi Rumin leiriyöhön sisältyy beduiini-illallinen, joskus maanalaisessa uunissa kypsennetty zarb.",
  "duration": "Kaksi yötä Ammanissa, sitten illat Wadi Musassa ja Wadi Rumissa matkalla etelään",
  "base": "Ammanin keskusta ja Jabal al-Weibdeh katuruokaa ja kokkikurssia varten; Wadi Musa ja Wadi Rum iltaterioita varten",
- "season": "Ramadanin odotetaan vuonna 2027 alkavan 7. helmikuuta tai sen tienoilla. Ramadanin aikana älä syö, juo tai tupakoi julkisesti auringonnousun ja auringonlaskun välillä. Iftar, paaston päättävä ilta-ateria, syödään auringonlaskun jälkeen.",
+ "season": "Ramadanin odotetaan vuonna 2027 alkavan 8. helmikuuta tai sen tienoilla. Ramadanin aikana älä syö, juo tai tupakoi julkisesti auringonnousun ja auringonlaskun välillä. Iftar, paaston päättävä ilta-ateria, syödään auringonlaskun jälkeen.",
  "cta": "Varaa Beit Sittin iltapäiväkurssi toiselle Ammanin päivällesi ja Petra Kitchen yhdeksi illaksi Wadi Musassa.",
  "keywords": [
   "Jordanian ruoka",
@@ -197,6 +197,10 @@
   {
    "label": "France Diplomatie: Jordanie, conseils aux voyageurs (koko tiedote, PDF, ranskaksi)",
    "supports": "Kehotus välttää matkustamista muuten kuin pakottavasta syystä Ma'anin kaupunkiin, punaisen vyöhykkeen viereiselle kaistaleelle, palestiinalaisalueiden raja-alueelle, koilliseen sekä Akaban kaupunkiin ja sen ympäristöön (ohjus- ja drooni-iskuja 17. heinäkuuta lähtien); yöajoa kehotetaan välttämään muuten kuin pakottavasta syystä, etenkin Desert Highway -tiellä, Kuolleenmeren tiellä ja Amman–Trebil-tiellä."
+  },
+  {
+   "label": "Turkin uskonasioiden virasto (Diyanet): vuoden 2027 uskonnolliset päivät (laskettu)",
+   "supports": "Lasketut päivämäärät: 1. ramadan 8. helmikuuta 2027, eid al-fitrin ensimmäinen päivä 9. maaliskuuta, arafapäivä 15. toukokuuta ja eid al-adhan ensimmäinen päivä 16. toukokuuta, 1. muharram 1449 6. kesäkuuta ja 1. rabi al-awwal 3. elokuuta 2027; ei Jordanian ilmoitus."
   }
  ],
  "airport": {
@@ -228,7 +232,11 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
+ },
+ "experience": {
+  "text": "Helmikuussa 2018 ensimmäinen ateriani Ammanissa oli mansaf. Sen mukana tuli kulhollinen lämmintä jogurttikastiketta, jota luulin keitoksi, enkä pitänyt siitä. Tarjoilija kertoi sitten, että se kaadetaan riisin ja lampaanlihan päälle, mutta pidin ruoasta silti enemmän ilman sitä. Knafeh oli jälkiruoka, josta pidin eniten: pehmeää, tahmeaa ja hyvin makeaa. Eräässä hienommassa ravintolassa Ammanissa tilasin kubbeh nayyehia, raakaa jauhettua lampaanlihaa, ja söin sen valkosipulitahnan kanssa; se oli parasta, mitä Jordaniassa söin. Useimmat maistamani jordanialaiset makeiset maistuivat ennen kaikkea siirapilta, mikä sopi minulle.",
+  "alt": "Lautasellinen mansafia Ammanissa: lampaanlihaa keltaisen riisin päällä ja ohutta leipää"
  }
 }

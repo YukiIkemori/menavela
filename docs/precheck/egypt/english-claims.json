@@ -90,28 +90,6 @@
    "note": "Ticket EGP 1,200 / 750 on egymonuments.gov.eg Abu Simbel (existing verdicts)"
   },
   {
-   "id": "festivals-and-events-egypt:d4cc2202af92",
-   "slug": "festivals-and-events-egypt",
-   "path": "answer",
-   "sentence": "**Ramadan** is expected to begin on or around 7 February 2027 and to end around 8 March.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/egypt",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. | https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154: 29 RAMAZAN 1448 08 MART-2027 PAZARTESİ AREFE | 01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün)",
-   "note": "end around 8 March = 29 Ramadan per Diyanet calculated calendar"
-  },
-  {
-   "id": "festivals-and-events-egypt:c2aa5c269cb2",
-   "slug": "festivals-and-events-egypt",
-   "path": "answer",
-   "sentence": "**Eid al-Fitr is expected on or around 9 March** and **Eid al-Adha on or around 16 May**.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
-   "evidence": "01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün) | 09 ZİLHİCCE 1448 15 MAYIS-2027 CUMARTESİ AREFE | 10 ZİLHİCCE 1448 16 MAYIS -2027 PAZAR KURBAN BAYRAMI (1. Gün)",
-   "note": "calculated calendar, worded expected on or around"
-  },
-  {
    "id": "festivals-and-events-egypt:5e9c7554c641",
    "slug": "festivals-and-events-egypt",
    "path": "answer",
@@ -242,17 +220,6 @@
    "source": "",
    "evidence": "",
    "note": "heading"
-  },
-  {
-   "id": "festivals-and-events-egypt:d2d5be97f0b4",
-   "slug": "festivals-and-events-egypt",
-   "path": "sections[1].paragraphs[0]",
-   "sentence": "**Ramadan**, the holy month for Muslims, is expected to begin on or around 7 February 2027 and to end around 8 March.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/egypt",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. | https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154: 29 RAMAZAN 1448 08 MART-2027 PAZARTESİ AREFE | 01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün) | https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security: Ramadan is a holy month for Muslims.",
-   "note": "end around 8 March = 29 Ramadan per Diyanet calculated calendar"
   },
   {
    "id": "festivals-and-events-egypt:bb45b67efb56",
@@ -660,17 +627,6 @@
    "source": "",
    "evidence": "",
    "note": "FAQ question"
-  },
-  {
-   "id": "festivals-and-events-egypt:ac528e0ed7ef",
-   "slug": "festivals-and-events-egypt",
-   "path": "faqs[1].a",
-   "sentence": "Ramadan is expected to begin on or around 7 February 2027 and to end around 8 March; the exact days follow the moon.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/egypt",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. | https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154: 29 RAMAZAN 1448 08 MART-2027 PAZARTESİ AREFE | 01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün)",
-   "note": ""
   },
   {
    "id": "festivals-and-events-egypt:0db7b8ee7222",
@@ -7361,17 +7317,6 @@
    "note": ""
   },
   {
-   "id": "abu-simbel:4767294d3ee1",
-   "slug": "abu-simbel",
-   "path": "faqs[0].a",
-   "sentence": "The road is about 280 km each way, a three-hour drive that starts before dawn, so a day by road is mostly driving; a short flight each way fits the visit into a morning.",
-   "kind": "time",
-   "verdict": "ok",
-   "source": "https://www.luxorandaswan.com/Egypt/tour/Day-Trip-to-Abu-Simbel-from-Aswan-by-coach",
-   "evidence": "for the three-hour drive south",
-   "note": "280 km: soundandlight.show"
-  },
-  {
    "id": "abu-simbel:e2b3f6e1bd34",
    "slug": "abu-simbel",
    "path": "faqs[1].q",
@@ -8538,17 +8483,6 @@
    "note": "Description of a felucca; \"hour\" is figurative, no number or rule."
   },
   {
-   "id": "aswan:dc1436e86dc5",
-   "slug": "aswan",
-   "path": "sections[5].paragraphs[1]",
-   "sentence": "A felucca is hired as a whole boat at the landing, or booked ahead: Luxor and Aswan Travel's two-hour sail with hotel pick-up costs USD 60 per adult when two book together.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.luxorandaswan.com/Egypt/tour/Felucca-Ride-on-the-Nile-in-Aswan",
-   "evidence": "Duration: 2 hours",
-   "note": "2 adults USD $ 60 per adult; Pickup and drop off from / to your location in Aswan"
-  },
-  {
    "id": "aswan:6503ddd6b84a",
    "slug": "aswan",
    "path": "sections[5].paragraphs[1]",
@@ -8758,17 +8692,6 @@
    "note": "no fare table published"
   },
   {
-   "id": "aswan:2d8c7a5ee6ae",
-   "slug": "aswan",
-   "path": "sections[9].paragraphs[2]",
-   "sentence": "Booked ahead through Luxor and Aswan Travel, with hotel pick-up, the two-hour felucca costs USD 60 per adult and the Nubian village boat trip USD 85, so USD 290 for two.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.luxorandaswan.com/Egypt/tour/Felucca-Ride-on-the-Nile-in-Aswan",
-   "evidence": "Duration: 2 hours",
-   "note": "felucca 2 adults USD 60; Nubian village boat 2 adults USD 85; (60+85) x 2 = 290"
-  },
-  {
    "id": "aswan:9152684c5a4e",
    "slug": "aswan",
    "path": "faqs[1].a",
@@ -8800,17 +8723,6 @@
    "source": "",
    "evidence": "",
    "note": "No official felucca fare published; plain gap sentence."
-  },
-  {
-   "id": "aswan:47a20171b49a",
-   "slug": "aswan",
-   "path": "faqs[4].a",
-   "sentence": "Booked ahead with hotel pick-up, Luxor and Aswan Travel's two-hour sail costs USD 60 per adult when two book together.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.luxorandaswan.com/Egypt/tour/Felucca-Ride-on-the-Nile-in-Aswan",
-   "evidence": "Duration: 2 hours",
-   "note": "2 adults USD $ 60 per adult"
   },
   {
    "id": "aswan:2fd8e657e3b4",
@@ -8943,17 +8855,6 @@
    "source": "",
    "evidence": "",
    "note": ""
-  },
-  {
-   "id": "best-time-egypt:85c5fa1ad6ed",
-   "slug": "best-time-egypt",
-   "path": "answer",
-   "sentence": "Ramadan 2027 is expected to begin on or around 7 February, and Eid al-Fitr is expected on or around 9 March.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/egypt",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. Diyanet: 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI; 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün); 16 MAYIS -2027 PAZAR KURBAN BAYRAMI (1. Gün)",
-   "note": "Eid al-Fitr date is Diyanet's calculated calendar (https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154), worded \"expected\" as in festivals-and-events-egypt."
   },
   {
    "id": "best-time-egypt:f75870ff6ba4",
@@ -9297,17 +9198,6 @@
    "note": "WMO JSON saved in .work/precheck/egypt/pages/wmoID.json (city.html renders it by JavaScript); re-opened 248 on 2026-11-28. \"One of the best months\" is the guide's rating."
   },
   {
-   "id": "best-time-egypt:c325b0bb8b40",
-   "slug": "best-time-egypt",
-   "path": "sections[4].paragraphs[0]",
-   "sentence": "Ramadan 2027 is expected to begin on or around 7 February.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/egypt",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
-   "note": "Re-opened 2026-11-28."
-  },
-  {
    "id": "best-time-egypt:b2f829bf3111",
    "slug": "best-time-egypt",
    "path": "sections[4].paragraphs[0]",
@@ -9493,17 +9383,6 @@
    "source": "https://worldweather.wmo.int/en/json/1271_en.json",
    "evidence": "{\"month\":1,\"maxTemp\":\"23.0\",\"minTemp\":\"5.9\"}",
    "note": "Luxor Jan min 5.9, Aswan (1272) Jan min 8.8, as in best-time-egypt:a4ea35905c48; packing advice is a reader step."
-  },
-  {
-   "id": "best-time-egypt:f7c72f83fccd",
-   "slug": "best-time-egypt",
-   "path": "sections[6].paragraphs[1]",
-   "sentence": "**February (good):** still cool along the Nile, with the Abu Simbel sun festival on 22 February; Ramadan 2027 is expected to begin on or around 7 February.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/egypt",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. Abu Simbel: on two days a year, the 22nd of February and 22nd of October, the sun’s rays enter the temple",
-   "note": "Sun festival from https://egymonuments.gov.eg/archaeological-sites/abu-simbel/; \"still cool\" = WMO Luxor February max 25.1."
   },
   {
    "id": "best-time-egypt:b6119951ec7c",
@@ -9724,17 +9603,6 @@
    "source": "",
    "evidence": "",
    "note": "FAQ question."
-  },
-  {
-   "id": "best-time-egypt:514ab8a177db",
-   "slug": "best-time-egypt",
-   "path": "faqs[3].a",
-   "sentence": "It is expected to begin on or around 7 February 2027, and Eid al-Fitr is expected on or around 9 March.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/egypt",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. Diyanet: 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI; 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün); 16 MAYIS -2027 PAZAR KURBAN BAYRAMI (1. Gün)",
-   "note": "Eid al-Fitr from https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154."
   },
   {
    "id": "best-time-egypt:683c35fb1e7e",
@@ -14104,17 +13972,6 @@
    "note": "EGP only: AA \"Geldautomaten geben nur EGP aus\"."
   },
   {
-   "id": "entry-egypt:147680606081",
-   "slug": "entry-egypt",
-   "path": "sections[4].paragraphs[1]",
-   "sentence": "Arab Bridge Maritime sails between Aqaba Passenger Terminal and Nuweiba port on a regular weekly schedule; the crossing takes 2.5 to 3.5 hours depending on the sea, and the operator asks passengers to be at the port three hours before departure.",
-   "kind": "time",
-   "verdict": "ok",
-   "source": "https://cms.abmaritime.com.jo/node/54",
-   "evidence": "Sailings operate according to a regular weekly schedule",
-   "note": "2.5-3.5 h and three hours before: same FAQ"
-  },
-  {
    "id": "entry-egypt:43094bfba44f",
    "slug": "entry-egypt",
    "path": "sections[4].paragraphs[1]",
@@ -15147,17 +15004,6 @@
    "source": "https://abelatrains.com/api/Station/GetTrain-schedule/?date=2026-12-10",
    "evidence": "84 Luxor 05:15 Aswan 08:15; 1092 Luxor 07:30 Aswan 10:10; 82 Luxor 07:50 Aswan 11:10; 1088 Luxor 09:00 Aswan 12:00",
    "note": ""
-  },
-  {
-   "id": "egypt-7-days:4aa817b35625",
-   "slug": "egypt-7-days",
-   "path": "sections[4].paragraphs[1]",
-   "sentence": "In the late afternoon take a felucca, Aswan's traditional sailboat, out among the islands; agree the price and the length of the sail with the captain before you board, or book Luxor and Aswan Travel's two-hour sail with hotel pick-up at USD 60 per adult when two book together.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.luxorandaswan.com/Egypt/tour/Felucca-Ride-on-the-Nile-in-Aswan",
-   "evidence": "Pickup Location: Your Hotel in Aswan",
-   "note": "Duration: 2 hours; 2 adults USD $ 60 per adult."
   },
   {
    "id": "egypt-7-days:31e1d25a18db",
@@ -20570,6 +20416,182 @@
    "source": "https://www.careem.com/en-EG/ride/",
    "evidence": "Book a Careem ride from the app when you land at Cairo International Airport (CAI) or Sphinx Airport.",
    "note": "same sentence as the reviewed egypt-10-days guide; Uber page returned \"Not Acceptable\" to this check today"
+  },
+  {
+   "id": "festivals-and-events-egypt:ecc83f83a0c0",
+   "slug": "festivals-and-events-egypt",
+   "path": "answer",
+   "sentence": "**Ramadan** is expected to begin on or around 8 February 2027 and to end around 8 March.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI | https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154: 29 RAMAZAN 1448 08 MART-2027 PAZARTESİ AREFE | 01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün)",
+   "note": "end around 8 March = 29 Ramadan per Diyanet calculated calendar 2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
+  },
+  {
+   "id": "festivals-and-events-egypt:dffb760d5349",
+   "slug": "festivals-and-events-egypt",
+   "path": "answer",
+   "sentence": "**Eid al-Fitr is expected on or around 9 March** and **Eid al-Adha on or around 16 May 2027**.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün) | 09 ZİLHİCCE 1448 15 MAYIS-2027 CUMARTESİ AREFE | 10 ZİLHİCCE 1448 16 MAYIS -2027 PAZAR KURBAN BAYRAMI (1. Gün)",
+   "note": "calculated calendar, worded expected on or around"
+  },
+  {
+   "id": "festivals-and-events-egypt:73671cbfd2a0",
+   "slug": "festivals-and-events-egypt",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "**Ramadan**, the holy month for Muslims, is expected to begin on or around 8 February 2027 and to end around 8 March.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI | https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154: 29 RAMAZAN 1448 08 MART-2027 PAZARTESİ AREFE | 01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün) | https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security: Ramadan is a holy month for Muslims.",
+   "note": "end around 8 March = 29 Ramadan per Diyanet calculated calendar 2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
+  },
+  {
+   "id": "festivals-and-events-egypt:694393a6cb64",
+   "slug": "festivals-and-events-egypt",
+   "path": "faqs[1].a",
+   "sentence": "Ramadan is expected to begin on or around 8 February 2027 and to end around 8 March; the exact days follow the moon.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI | https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154: 29 RAMAZAN 1448 08 MART-2027 PAZARTESİ AREFE | 01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün)",
+   "note": "2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
+  },
+  {
+   "id": "abu-simbel:3d5ec894ac77",
+   "slug": "abu-simbel",
+   "path": "faqs[0].a",
+   "sentence": "The road is about 280 km each way, a three-hour drive that starts before dawn, so a day by road is mostly driving, and the UK and French governments advise against road travel outside towns at night; a short flight each way fits the visit into a morning.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.luxorandaswan.com/Egypt/tour/Day-Trip-to-Abu-Simbel-from-Aswan-by-coach",
+   "evidence": "for the three-hour drive south",
+   "note": "280 km: soundandlight.show Night advice: gov.uk safety and security 'Do not drive outside main cities and resorts at night.'; France Diplomatie sécurité, as in sections[2].paragraphs[1]."
+  },
+  {
+   "id": "aswan:d0be9f667071",
+   "slug": "aswan",
+   "path": "sections[5].paragraphs[1]",
+   "sentence": "A felucca is hired as a whole boat at the landing, or booked ahead: Luxor and Aswan Travel's two-hour trip with hotel pick-up, about one hour of it on the felucca, costs USD 60 per adult when two book together.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.luxorandaswan.com/Egypt/tour/Felucca-Ride-on-the-Nile-in-Aswan",
+   "evidence": "Duration: 2 hours | Felucca ride for about 01 hour",
+   "note": "2 adults USD $ 60 per adult; Pickup and drop off from / to your location in Aswan Page re-read 2026-11-29: the two hours include the pick-up and the Botanical Garden; the sail itself is about one hour."
+  },
+  {
+   "id": "aswan:f956bc3580a4",
+   "slug": "aswan",
+   "path": "sections[9].paragraphs[2]",
+   "sentence": "Booked ahead through Luxor and Aswan Travel, with hotel pick-up, the two-hour felucca trip costs USD 60 per adult and the Nubian village boat trip USD 85, so USD 290 for two.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.luxorandaswan.com/Egypt/tour/Felucca-Ride-on-the-Nile-in-Aswan",
+   "evidence": "Duration: 2 hours | Felucca ride for about 01 hour",
+   "note": "felucca 2 adults USD 60; Nubian village boat 2 adults USD 85; (60+85) x 2 = 290 Page re-read 2026-11-29: the two hours include the pick-up and the Botanical Garden; the sail itself is about one hour."
+  },
+  {
+   "id": "aswan:6c47527dd4b8",
+   "slug": "aswan",
+   "path": "faqs[4].a",
+   "sentence": "Booked ahead with hotel pick-up, Luxor and Aswan Travel's two-hour trip, about one hour of it on the felucca, costs USD 60 per adult when two book together.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.luxorandaswan.com/Egypt/tour/Felucca-Ride-on-the-Nile-in-Aswan",
+   "evidence": "Duration: 2 hours | Felucca ride for about 01 hour",
+   "note": "2 adults USD $ 60 per adult Page re-read 2026-11-29: the two hours include the pick-up and the Botanical Garden; the sail itself is about one hour."
+  },
+  {
+   "id": "best-time-egypt:18d7528a688e",
+   "slug": "best-time-egypt",
+   "path": "answer",
+   "sentence": "Ramadan 2027 is expected to begin on or around 8 February, and Eid al-Fitr is expected on or around 9 March.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "Diyanet: 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI; 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün); 16 MAYIS -2027 PAZAR KURBAN BAYRAMI (1. Gün)",
+   "note": "Eid al-Fitr date is Diyanet's calculated calendar (https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154), worded \"expected\" as in festivals-and-events-egypt. 2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
+  },
+  {
+   "id": "best-time-egypt:4184c58988e7",
+   "slug": "best-time-egypt",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "Ramadan 2027 is expected to begin on or around 8 February.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI",
+   "note": "Re-opened 2026-11-28. 2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
+  },
+  {
+   "id": "best-time-egypt:8ae782b192fa",
+   "slug": "best-time-egypt",
+   "path": "sections[6].paragraphs[1]",
+   "sentence": "**February (good):** still cool along the Nile, with the Abu Simbel sun festival on 22 February; Ramadan 2027 is expected to begin on or around 8 February.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI | Abu Simbel: on two days a year, the 22nd of February and 22nd of October, the sun’s rays enter the temple",
+   "note": "Sun festival from https://egymonuments.gov.eg/archaeological-sites/abu-simbel/; \"still cool\" = WMO Luxor February max 25.1. 2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
+  },
+  {
+   "id": "best-time-egypt:5e57ad60ea85",
+   "slug": "best-time-egypt",
+   "path": "faqs[3].a",
+   "sentence": "It is expected to begin on or around 8 February 2027, and Eid al-Fitr is expected on or around 9 March.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "Diyanet: 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI; 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün); 16 MAYIS -2027 PAZAR KURBAN BAYRAMI (1. Gün)",
+   "note": "Eid al-Fitr from https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154. 2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
+  },
+  {
+   "id": "best-time-egypt:ed1575e055e2",
+   "slug": "best-time-egypt",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "In November you can sightsee through the whole day, and in both months the winter crowds have not yet peaked.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/248_en.json",
+   "evidence": "{\"month\":11,\"maxTemp\":\"24.7\",\"minTemp\":\"14.6\"...}; Luxor (1271) 11: \"29.0\"; Aswan (1272) 11: \"29.0\"; NOAA November 26.5273",
+   "note": "Editorial advice resting on the November highs in the sentence before (25°C in Cairo, 29°C in Luxor and Aswan); limited to November on 2026-11-29 because October is 35°C in Luxor and Aswan. 'Crowds have not yet peaked' is editorial, as flagged in the review notes."
+  },
+  {
+   "id": "entry-egypt:01b65d433e00",
+   "slug": "entry-egypt",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "Arab Bridge Maritime sails every day between Aqaba Passenger Terminal and Nuweiba port; the crossing takes 2.5 to 3.5 hours depending on the sea, and the operator asks passengers to be at the port three hours before departure.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://abmaritime.com.jo",
+   "evidence": "نقل المسافرين في رحلات يومية منتظمة | بين ميناء العقبة الأردني وميناء نويبع المصري",
+   "note": "Home page read 2026-11-29 with readpage.py (regular daily passenger trips), as in jordan/aqaba. 2.5-3.5 h and three hours before: the operator's FAQ cms.abmaritime.com.jo/node/54, which still says 'regular weekly schedule'."
+  },
+  {
+   "id": "egypt-7-days:9f81b0316845",
+   "slug": "egypt-7-days",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "In the late afternoon take a felucca, Aswan's traditional sailboat, out among the islands; agree the price and the length of the sail with the captain before you board, or book Luxor and Aswan Travel's two-hour trip with hotel pick-up, about one hour of it on the felucca, at USD 60 per adult when two book together.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.luxorandaswan.com/Egypt/tour/Felucca-Ride-on-the-Nile-in-Aswan",
+   "evidence": "Pickup Location: Your Hotel in Aswan | Felucca ride for about 01 hour",
+   "note": "Duration: 2 hours; 2 adults USD $ 60 per adult. Page re-read 2026-11-29: the two hours include the pick-up and the Botanical Garden; the sail itself is about one hour."
+  },
+  {
+   "id": "transport-egypt:4f485ce440cf",
+   "slug": "transport-egypt",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "The UK and French governments advise against road travel outside towns at night; the daily bus runs by day in both directions, and the flight avoids the road.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security",
+   "evidence": "Do not drive outside main cities and resorts at night.",
+   "note": "France Diplomatie (sources[7]): road travel between towns at night by car or bus formally advised against. Bus 08:00-12:00 and 13:00-16:00: seat61, same paragraph."
   }
  ],
  "resolved": [
@@ -25445,6 +25467,160 @@
    "source": "",
    "evidence": "",
    "note": "FAQ now leads with the flight; road only in daylight."
+  },
+  {
+   "id": "festivals-and-events-egypt:d4cc2202af92",
+   "slug": "festivals-and-events-egypt",
+   "path": "answer",
+   "sentence": "**Ramadan** is expected to begin on or around 7 February 2027 and to end around 8 March.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/egypt",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. | https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154: 29 RAMAZAN 1448 08 MART-2027 PAZARTESİ AREFE | 01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün)",
+   "note": "end around 8 March = 29 Ramadan per Diyanet calculated calendar"
+  },
+  {
+   "id": "festivals-and-events-egypt:c2aa5c269cb2",
+   "slug": "festivals-and-events-egypt",
+   "path": "answer",
+   "sentence": "**Eid al-Fitr is expected on or around 9 March** and **Eid al-Adha on or around 16 May**.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün) | 09 ZİLHİCCE 1448 15 MAYIS-2027 CUMARTESİ AREFE | 10 ZİLHİCCE 1448 16 MAYIS -2027 PAZAR KURBAN BAYRAMI (1. Gün)",
+   "note": "calculated calendar, worded expected on or around"
+  },
+  {
+   "id": "festivals-and-events-egypt:d2d5be97f0b4",
+   "slug": "festivals-and-events-egypt",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "**Ramadan**, the holy month for Muslims, is expected to begin on or around 7 February 2027 and to end around 8 March.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/egypt",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. | https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154: 29 RAMAZAN 1448 08 MART-2027 PAZARTESİ AREFE | 01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün) | https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security: Ramadan is a holy month for Muslims.",
+   "note": "end around 8 March = 29 Ramadan per Diyanet calculated calendar"
+  },
+  {
+   "id": "festivals-and-events-egypt:ac528e0ed7ef",
+   "slug": "festivals-and-events-egypt",
+   "path": "faqs[1].a",
+   "sentence": "Ramadan is expected to begin on or around 7 February 2027 and to end around 8 March; the exact days follow the moon.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/egypt",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. | https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154: 29 RAMAZAN 1448 08 MART-2027 PAZARTESİ AREFE | 01 ŞEVVAL 1448 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün)",
+   "note": ""
+  },
+  {
+   "id": "abu-simbel:4767294d3ee1",
+   "slug": "abu-simbel",
+   "path": "faqs[0].a",
+   "sentence": "The road is about 280 km each way, a three-hour drive that starts before dawn, so a day by road is mostly driving; a short flight each way fits the visit into a morning.",
+   "kind": "time",
+   "verdict": "fixed",
+   "source": "https://www.luxorandaswan.com/Egypt/tour/Day-Trip-to-Abu-Simbel-from-Aswan-by-coach",
+   "evidence": "for the three-hour drive south",
+   "note": "280 km: soundandlight.show"
+  },
+  {
+   "id": "aswan:dc1436e86dc5",
+   "slug": "aswan",
+   "path": "sections[5].paragraphs[1]",
+   "sentence": "A felucca is hired as a whole boat at the landing, or booked ahead: Luxor and Aswan Travel's two-hour sail with hotel pick-up costs USD 60 per adult when two book together.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "https://www.luxorandaswan.com/Egypt/tour/Felucca-Ride-on-the-Nile-in-Aswan",
+   "evidence": "Duration: 2 hours",
+   "note": "2 adults USD $ 60 per adult; Pickup and drop off from / to your location in Aswan"
+  },
+  {
+   "id": "aswan:2d8c7a5ee6ae",
+   "slug": "aswan",
+   "path": "sections[9].paragraphs[2]",
+   "sentence": "Booked ahead through Luxor and Aswan Travel, with hotel pick-up, the two-hour felucca costs USD 60 per adult and the Nubian village boat trip USD 85, so USD 290 for two.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "https://www.luxorandaswan.com/Egypt/tour/Felucca-Ride-on-the-Nile-in-Aswan",
+   "evidence": "Duration: 2 hours",
+   "note": "felucca 2 adults USD 60; Nubian village boat 2 adults USD 85; (60+85) x 2 = 290"
+  },
+  {
+   "id": "aswan:47a20171b49a",
+   "slug": "aswan",
+   "path": "faqs[4].a",
+   "sentence": "Booked ahead with hotel pick-up, Luxor and Aswan Travel's two-hour sail costs USD 60 per adult when two book together.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "https://www.luxorandaswan.com/Egypt/tour/Felucca-Ride-on-the-Nile-in-Aswan",
+   "evidence": "Duration: 2 hours",
+   "note": "2 adults USD $ 60 per adult"
+  },
+  {
+   "id": "best-time-egypt:85c5fa1ad6ed",
+   "slug": "best-time-egypt",
+   "path": "answer",
+   "sentence": "Ramadan 2027 is expected to begin on or around 7 February, and Eid al-Fitr is expected on or around 9 March.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/egypt",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. Diyanet: 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI; 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün); 16 MAYIS -2027 PAZAR KURBAN BAYRAMI (1. Gün)",
+   "note": "Eid al-Fitr date is Diyanet's calculated calendar (https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154), worded \"expected\" as in festivals-and-events-egypt."
+  },
+  {
+   "id": "best-time-egypt:c325b0bb8b40",
+   "slug": "best-time-egypt",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "Ramadan 2027 is expected to begin on or around 7 February.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/egypt",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
+   "note": "Re-opened 2026-11-28."
+  },
+  {
+   "id": "best-time-egypt:f7c72f83fccd",
+   "slug": "best-time-egypt",
+   "path": "sections[6].paragraphs[1]",
+   "sentence": "**February (good):** still cool along the Nile, with the Abu Simbel sun festival on 22 February; Ramadan 2027 is expected to begin on or around 7 February.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/egypt",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. Abu Simbel: on two days a year, the 22nd of February and 22nd of October, the sun’s rays enter the temple",
+   "note": "Sun festival from https://egymonuments.gov.eg/archaeological-sites/abu-simbel/; \"still cool\" = WMO Luxor February max 25.1."
+  },
+  {
+   "id": "best-time-egypt:514ab8a177db",
+   "slug": "best-time-egypt",
+   "path": "faqs[3].a",
+   "sentence": "It is expected to begin on or around 7 February 2027, and Eid al-Fitr is expected on or around 9 March.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/egypt",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. Diyanet: 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI; 09 MART-2027 SALI RAMAZAN BAYRAMI (1. Gün); 16 MAYIS -2027 PAZAR KURBAN BAYRAMI (1. Gün)",
+   "note": "Eid al-Fitr from https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154."
+  },
+  {
+   "id": "entry-egypt:147680606081",
+   "slug": "entry-egypt",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "Arab Bridge Maritime sails between Aqaba Passenger Terminal and Nuweiba port on a regular weekly schedule; the crossing takes 2.5 to 3.5 hours depending on the sea, and the operator asks passengers to be at the port three hours before departure.",
+   "kind": "time",
+   "verdict": "fixed",
+   "source": "https://cms.abmaritime.com.jo/node/54",
+   "evidence": "Sailings operate according to a regular weekly schedule",
+   "note": "2.5-3.5 h and three hours before: same FAQ"
+  },
+  {
+   "id": "egypt-7-days:4aa817b35625",
+   "slug": "egypt-7-days",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "In the late afternoon take a felucca, Aswan's traditional sailboat, out among the islands; agree the price and the length of the sail with the captain before you board, or book Luxor and Aswan Travel's two-hour sail with hotel pick-up at USD 60 per adult when two book together.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "https://www.luxorandaswan.com/Egypt/tour/Felucca-Ride-on-the-Nile-in-Aswan",
+   "evidence": "Pickup Location: Your Hotel in Aswan",
+   "note": "Duration: 2 hours; 2 adults USD $ 60 per adult."
   }
  ],
  "updated": "2026-11-28"

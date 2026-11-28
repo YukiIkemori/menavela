@@ -1,14 +1,14 @@
 {
  "lang": "cs",
  "source": "abu-simbel",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Abú Simbel",
  "province": "Asuán",
  "title": "Abú Simbel: výlet z Asuánu, nebo noc na místě, vstupenky a sluneční slavnost",
  "description": "Zda vidět Abú Simbel na výletě z Asuánu po silnici či letadlem, nebo tam přespat: vstupenky, otevírací doba, show zvuku a světla a sluneční slavnost.",
  "searchIntent": "Naplánujte si návštěvu Abú Simbelu: jednodenní výlet z Asuánu po silnici nebo letadlem, nebo noc na místě; ceny vstupenek, otevírací doba, show zvuku a světla a sluneční slavnost 22. února a 22. října",
  "intro": "Ramesse II. nechal svůj velký chrám vytesat do pískovcového útesu nad Nilem v Núbii, nedaleko dnešní súdánské hranice, a jeho průčelí osadil čtyřmi sedícími kolosy sebe sama. Vedle něj uctívá menší chrám bohyni Hathor a jeho královnu Nefertari. Oba chrámy byly roku 1968 přeneseny ze svého původního místa, když hrozilo, že je zatopí nová Vysoká přehrada u Asuánu. Leží asi 280 km jižně od Asuánu, takže skutečná otázka zní, jak se tam dostanete: dlouhým dnem po silnici, krátkým letem, nebo nocí v malém městě. Noc přidá show zvuku a světla po setmění a chrámy hned po otevření.",
- "answer": "Většina cestovatelů vidí Abú Simbel na jednodenním výletě z Asuánu: asi 280 km každým směrem po silnici, tříhodinová jízda, která začíná před svítáním, nebo krátký let EgyptAir každým směrem. Na jednu noc v Abú Simbelu zůstaňte, pokud chcete vidět show zvuku a světla v 19:00 nebo ve 20:00 a chrámy hned po otevření v 06:00. Vstupenka pro dospělého cizince stojí 750 EGP (1 200 EGP 22. února a 22. října, ve dvou dnech sluneční slavnosti) a show stojí 20 USD. Nejdřív rezervujte výlet, auto nebo let: soukromý výlet po silnici od Luxor and Aswan Travel stojí 200 USD na dospělého, pokud si ho rezervují dva společně, a její výlet letadlem 625 USD, obojí včetně vstupenky do chrámů.",
+ "answer": "Většina cestovatelů vidí Abú Simbel na jednodenním výletě z Asuánu: asi 280 km každým směrem po silnici, tříhodinová jízda, která začíná před svítáním, nebo krátký let EgyptAir každým směrem. Vlády Spojeného království a Francie nedoporučují cestovat v noci po silnici mimo města, proto leťte, nebo jeďte na jih za dne a zůstaňte přes noc, pokud se chcete vyhnout odjezdu potmě. Na jednu noc v Abú Simbelu zůstaňte, pokud chcete vidět show zvuku a světla v 19:00 nebo ve 20:00 a chrámy hned po otevření v 06:00. Vstupenka pro dospělého cizince stojí 750 EGP (1 200 EGP 22. února a 22. října, ve dvou dnech sluneční slavnosti) a show stojí 20 USD. Nejdřív rezervujte výlet, auto nebo let: soukromý výlet po silnici od Luxor and Aswan Travel stojí 200 USD na dospělého, pokud si ho rezervují dva společně, a její výlet letadlem 625 USD, obojí včetně vstupenky do chrámů.",
  "duration": "Jednodenní výlet z Asuánu, nebo 1 noc v Abú Simbelu",
  "base": "Asuán pro jednodenní výlet; městečko Abú Simbel u Násirova jezera pro noc na místě",
  "season": "Nejmírnější období je od listopadu do března a téměř po celý rok neprší. Dlouhodobé průměrné maximální teploty v Asuánu se pohybují od asi 23 °C v lednu po asi 29 °C v březnu a listopadu. V dubnu a říjnu stoupají asi na 35 °C a od června do srpna dosahují asi 41 °C. V létě si chrámy prohlédněte co nejdříve.",
@@ -76,7 +76,7 @@
  "faqs": [
   {
    "q": "Stojí Abú Simbel za jednodenní výlet z Asuánu?",
-   "a": "Ano, pokud se smíříte s dlouhým dnem. Silnice měří asi 280 km každým směrem, tříhodinová jízda začíná před svítáním, takže den po silnici je hlavně jízda; krátký let každým směrem vtěsná návštěvu do jednoho dopoledne."
+   "a": "Ano, pokud se smíříte s dlouhým dnem. Silnice měří asi 280 km každým směrem, tříhodinová jízda začíná před svítáním, takže den po silnici je hlavně jízda, a vlády Spojeného království a Francie nedoporučují cestovat v noci po silnici mimo města; krátký let každým směrem vtěsná návštěvu do jednoho dopoledne."
   },
   {
    "q": "Kolik stojí vstupenka do Abú Simbelu?",
@@ -251,5 +251,9 @@
   "translatedAt": "2026-11-28",
   "translator": "Claude",
   "reviewedAt": "2026-11-28"
+ },
+ "experience": {
+  "text": "V únoru 2010 jsem jel do Abú Simbelu po silnici z Asuánu se skupinovým zájezdem. Cestou jsem poprvé viděl fata morgánu: to, co na obzoru vypadalo jako široké jezero, zůstávalo stále před námi, ať jsme jeli jakkoli daleko, a všechno to byla poušť. Abú Simbel byl jedním ze tří míst, která jsem vždycky chtěl vidět, a Velký chrám byl vším, v co jsem doufal. Ke čtyřem sedícím sochám v nejzadnější místnosti jsem se několikrát vrátil.",
+  "alt": "Yuki Ikemori s rozpaženýma rukama na chodníku před čtyřmi sedícími sochami Velkého chrámu v Abú Simbelu"
  }
 }

@@ -1,7 +1,7 @@
 {
  "lang": "pl",
  "source": "entry-morocco",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Wjazd do Maroka",
  "province": "Maroko",
  "title": "Wjazd do Maroka: pobyt bez wizy, paszport, limity gotówki i cło",
@@ -11,7 +11,7 @@
  "answer": "Posiadacze paszportów Wielkiej Brytanii, USA, Kanady, Australii i państw UE mogą odwiedzić Maroko w celach turystycznych bez wizy na okres do 90 dni. Podróżuj z paszportem ważnym co najmniej sześć miesięcy od dnia wyjazdu z Maroka: spełnia to wymogi Wielkiej Brytanii, USA, Niemiec i Kanady. Niemcy podają, że podróżni mający tylko dowód osobisty są zawracani, więc podróżuj z paszportem. Możesz wwieźć do Maroka lub wywieźć z niego najwyżej MAD 2 000 w banknotach dirhamowych. Walutę obcą o wartości MAD 100 000 lub więcej zgłoś celnikom przy przyjeździe, jeśli zamierzasz wywieźć z powrotem jej część lub całość, i zachowaj formularz na wyjazd. Drona zostaw w domu. Jeśli twojego paszportu nie ma na marokańskiej liście zwolnionych z wizy, sprawdź portal e-wiz, zanim zarezerwujesz cokolwiek innego.",
  "duration": "Zaplanuj sprawy wjazdowe przed rezerwacją; długość pobytu wybierz w przewodniku na pierwszą podróż",
  "base": "Przylot do Marrakeszu, Casablanki, Fezu lub Tangeru albo przypłynięcie promem z Hiszpanii do Tangeru",
- "season": "Zasady obowiązują przez cały rok. Ramadan według przewidywań zacznie się 7 lutego 2027 roku lub w okolicach tej daty; poza centrami turystycznymi niektóre restauracje są w dzień zamknięte.",
+ "season": "Zasady obowiązują przez cały rok. Ramadan według przewidywań zacznie się 8 lutego 2027 roku lub w okolicach tej daty; poza centrami turystycznymi niektóre restauracje są w dzień zamknięte.",
  "cta": "Sprawdź datę ważności paszportu pod kątem zasady sześciu miesięcy, zarezerwuj pierwsze noce w mieście, do którego przylatujesz, a potem zaplanuj trasę z przewodnikami na pierwszą podróż i po transporcie.",
  "keywords": [
   "wiza do Maroka",
@@ -186,6 +186,10 @@
   {
    "label": "DFDS: prom Tarifa–Tanger Ville",
    "supports": "DFDS nie obsługuje już połączenia Tarifa–Tanger Ville; ostatni rejs odbył się w niedzielę 4 maja 2025 roku; połączenia Algeciras–Tanger Med i Algeciras–Ceuta są nadal obsługiwane."
+  },
+  {
+   "label": "Diyanet (Turcja): święta religijne w 2027 roku",
+   "supports": "Daty obliczone: 1 ramadanu 1448 roku 8 lutego 2027 roku, 29 ramadanu 8 marca 2027 roku, Id al-Fitr 9 marca 2027 roku, Id al-Adha 16 maja 2027 roku, Nowy Rok według hidżry 6 czerwca 2027 roku, 1 rabi al-awwal 1449 roku 3 sierpnia 2027 roku i 11 rabi al-awwal (Mevlid Kandili) 13 sierpnia 2027 roku, a więc 12 rabi al-awwal około 14 sierpnia 2027 roku; nie jest to ogłoszenie marokańskie."
   }
  ],
  "airport": {

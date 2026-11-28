@@ -68,17 +68,6 @@
    "note": "Jordan Pass from JOD 70: jordanpass.jo Prices \"Jordan Wanderer 70 JOD\"; day ticket or pass required: visitpetra Thingstodo/75"
   },
   {
-   "id": "festivals-and-events-jordan:4533a550b948",
-   "slug": "festivals-and-events-jordan",
-   "path": "answer",
-   "sentence": "Ramadan is expected to begin on or around 7 February 2027 and end with **Eid al-Fitr around 9 March**; **Eid al-Adha** falls around 16 May, and **Independence Day** on 25 May.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/jordan",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
-   "note": "Diyanet calculated calendar (https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154; rows in .work/precheck/jordan/pages/diyanet-2027.txt): 01 ŞEVVAL 1448 = 09 MART-2027 SALI; 10 ZİLHİCCE 1448 = 16 MAYIS-2027 PAZAR. Stated as expected/around; same 7 February as jordan-food. Independence Day 25 May: https://www.exchange.jo/en/Corporate-Profile/About-Us/Official-Holiday \"25 May | Monday | Jordan Independence Day\"."
-  },
-  {
    "id": "festivals-and-events-jordan:ef95b1ad085c",
    "slug": "festivals-and-events-jordan",
    "path": "answer",
@@ -189,17 +178,6 @@
    "note": "introduces the table"
   },
   {
-   "id": "festivals-and-events-jordan:d86f5a58171a",
-   "slug": "festivals-and-events-jordan",
-   "path": "sections[0].paragraphs[2]",
-   "sentence": "| Date in 2027 | Holiday or event | What it changes |\n| --- | --- | --- |\n| Friday 1 January | New Year's Day | already a weekend day |\n| about 7 February to 8 March | Ramadan | no eating, drinking or smoking in public by day; shorter office hours |\n| about Tuesday 9 March | Eid al-Fitr | holiday of several days; hotels fill |\n| Sunday 28 March and Sunday 2 May | Western and Orthodox Easter | church services; not an official holiday |\n| Saturday 1 May | Labour Day | the day off may move |\n| about Saturday 15 and Sunday 16 May | Day of Arafah and Eid al-Adha | the longest break; book rooms early |\n| Tuesday 25 May | Independence Day | public holiday |\n| about Sunday 6 June | Hijri New Year | one day off |\n| late July to early August | Jerash Festival | evening concerts; sleep in Amman |\n| about Saturday 14 August | Prophet's birthday | one day off |\n| Saturday 4 September | Petra Desert Marathon | runners in Petra and Wadi Musa |\n| Saturday 25 December | Christmas Day | public holiday |",
-   "kind": "time",
-   "verdict": "ok",
-   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
-   "evidence": "01 | RAMAZAN | 1448 | 08 | ŞUBAT -2027 ... 01 | ŞEVVAL | 1448 | 09 | MART-2027 | SALI | RAMAZAN BAYRAMI ... 09 | ZİLHİCCE | 1448 | 15 | MAYIS-2027 | CUMARTESİ | AREFE / 10 | ZİLHİCCE | 1448 | 16 | MAYIS -2027 | PAZAR | KURBAN BAYRAMI",
-   "note": "Fixed holidays: exchange.jo list (no Easter on it); Petra Desert Marathon 2027: September 4th (petra-desert-marathon.com/race); Easter 28 March / 2 May 2027 are calendar facts; weekdays computed; Jerash late July-early August: visitjordan Jerash"
-  },
-  {
    "id": "festivals-and-events-jordan:3f8cf98b3c96",
    "slug": "festivals-and-events-jordan",
    "path": "sections[0].paragraphs[3]",
@@ -220,17 +198,6 @@
    "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
    "evidence": "01 | RAMAZAN | 1448 | 08 | ŞUBAT -2027 | PAZARTESİ | RAMAZAN BAŞLANGICI ... 01 | ŞEVVAL | 1448 | 09 | MART-2027 | SALI | RAMAZAN BAYRAMI (1. Gün)",
    "note": "Read with curl on 2026-11-28 (readpage.py drops the table cells); rows saved in .work/precheck/jordan/pages/diyanet-2027.txt. Calculated Turkish dates, not a Jordanian announcement; the text says \"around\"."
-  },
-  {
-   "id": "festivals-and-events-jordan:fa92e3837d08",
-   "slug": "festivals-and-events-jordan",
-   "path": "sections[1].paragraphs[0]",
-   "sentence": "**Ramadan** is expected to begin on or around 7 February 2027.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/jordan",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
-   "note": "Same date as jordan-food."
   },
   {
    "id": "festivals-and-events-jordan:be1f13b3fa40",
@@ -693,17 +660,6 @@
    "source": "",
    "evidence": "",
    "note": "Question."
-  },
-  {
-   "id": "festivals-and-events-jordan:2df82ac9c950",
-   "slug": "festivals-and-events-jordan",
-   "path": "faqs[0].a",
-   "sentence": "It is expected to begin on or around 7 February 2027 and to end with Eid al-Fitr around 9 March.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/jordan",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
-   "note": "Eid al-Fitr around 9 March from https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154: 01 | RAMAZAN | 1448 | 08 | ŞUBAT -2027 | PAZARTESİ | RAMAZAN BAŞLANGICI ... 01 | ŞEVVAL | 1448 | 09 | MART-2027 | SALI | RAMAZAN BAYRAMI (1. Gün)"
   },
   {
    "id": "festivals-and-events-jordan:ec810c146c76",
@@ -1220,17 +1176,6 @@
    "verdict": "ok",
    "source": "https://international.visitjordan.com/page/15/ramadan/",
    "evidence": "During Ramadan, alcohol is not sold, except in larger hotels.",
-   "note": ""
-  },
-  {
-   "id": "first-trip-jordan:a541bedaa200",
-   "slug": "first-trip-jordan",
-   "path": "sections[3].paragraphs[1]",
-   "sentence": "Canada expects Ramadan 2027 to begin on or around 7 February.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/jordan",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
    "note": ""
   },
   {
@@ -4402,17 +4347,6 @@
    "note": "Canada: \"Snowfall is infrequent but can cause extensive road closures\" (occasional snow)."
   },
   {
-   "id": "best-time-jordan:c325b0bb8b40",
-   "slug": "best-time-jordan",
-   "path": "season",
-   "sentence": "Ramadan 2027 is expected to begin on or around 7 February.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/jordan",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
-   "note": "Ramadan 2027 wording for all guides (coordinator)."
-  },
-  {
    "id": "best-time-jordan:63b167a3e224",
    "slug": "best-time-jordan",
    "path": "cta",
@@ -4644,17 +4578,6 @@
    "note": "section title; dates verified at 6130f69530de"
   },
   {
-   "id": "best-time-jordan:0b5027ba74c3",
-   "slug": "best-time-jordan",
-   "path": "sections[3].paragraphs[0]",
-   "sentence": "In 2027 it is expected to begin on or around 7 February.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/jordan",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
-   "note": ""
-  },
-  {
    "id": "best-time-jordan:9ab83231ef87",
    "slug": "best-time-jordan",
    "path": "sections[3].paragraphs[0]",
@@ -4763,17 +4686,6 @@
    "source": "https://worldweather.wmo.int/en/json/215_en.json",
    "evidence": "{\"month\":2,\"maxTemp\":\"13.7\",\"minTemp\":\"4.2\",...,\"raindays\":\"10.9\",\"rainfall\":\"61.7\"}",
    "note": "cool and wet: Feb 4.2–13.7°C, 10.9 rain days. WMO World Weather Information Service city page (worldweather.wmo.int/en/city.html?cityId=215) loads this JSON; provider Jordan Meteorological Department; re-read 2026-11-28."
-  },
-  {
-   "id": "best-time-jordan:b09b60fe00bf",
-   "slug": "best-time-jordan",
-   "path": "sections[4].paragraphs[1]",
-   "sentence": "Ramadan is expected to begin on or around 7 February 2027.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/jordan",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
-   "note": ""
   },
   {
    "id": "best-time-jordan:d147d678b06d",
@@ -5005,17 +4917,6 @@
    "source": "",
    "evidence": "",
    "note": "FAQ question; answer verified at 9455b0aa0dbf"
-  },
-  {
-   "id": "best-time-jordan:23b1c2ec5043",
-   "slug": "best-time-jordan",
-   "path": "faqs[3].a",
-   "sentence": "Ramadan 2027 is expected to begin on or around 7 February and to end with Eid al-Fitr on about 9 March.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/jordan",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
-   "note": "Eid al-Fitr 9 March: Diyanet \"01 | ŞEVVAL | 1448 | 09 | MART-2027 | SALI | RAMAZAN BAYRAMI (1. Gün)\"."
   },
   {
    "id": "best-time-jordan:58ca15fc2d71",
@@ -7292,17 +7193,6 @@
    "verdict": "ok",
    "source": "https://www.gov.uk/foreign-travel-advice/jordan/safety-and-security",
    "evidence": "The Petra Archaeological Park has strict visitor opening and closing hours. You risk arrest and prosecution if you are in the park outside of these hours. Tourists have been locked in Petra overnight.",
-   "note": ""
-  },
-  {
-   "id": "health-and-safety-jordan:dd2211930a95",
-   "slug": "health-and-safety-jordan",
-   "path": "sections[6].paragraphs[3]",
-   "sentence": "During Ramadan, which in 2027 is expected to begin on or around 7 February, do not eat, drink or smoke in public between sunrise and sunset.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/jordan",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. In public, between sunrise and sunset, refrain from: drinking eating smoking",
    "note": ""
   },
   {
@@ -10185,17 +10075,6 @@
    "verdict": "ok",
    "source": "https://www.visitpetra.jo/en/Thingstodo/15",
    "evidence": "Evening cooking workshop where guests prepare and enjoy a traditional Jordanian meal.\nThe price is 35 JD per person",
-   "note": ""
-  },
-  {
-   "id": "jordan-food:6d5c73aff0ba",
-   "slug": "jordan-food",
-   "path": "season",
-   "sentence": "Ramadan is expected to begin on or around 7 February in 2027.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/jordan",
-   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
    "note": ""
   },
   {
@@ -17776,6 +17655,149 @@
    "source": "",
    "evidence": "",
    "note": "Plan: open-jaw."
+  },
+  {
+   "id": "festivals-and-events-jordan:f3e9e41e2ee8",
+   "slug": "festivals-and-events-jordan",
+   "path": "answer",
+   "sentence": "Ramadan is expected to begin on or around 8 February 2027 and end with **Eid al-Fitr around 9 March**; **Eid al-Adha** falls around 16 May, and **Independence Day** on 25 May.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI",
+   "note": "Diyanet calculated calendar (https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154; rows in .work/precheck/jordan/pages/diyanet-2027.txt): 01 ŞEVVAL 1448 = 09 MART-2027 SALI; 10 ZİLHİCCE 1448 = 16 MAYIS-2027 PAZAR. Stated as expected/around; same 7 February as jordan-food. Independence Day 25 May: https://www.exchange.jo/en/Corporate-Profile/About-Us/Official-Holiday \"25 May | Monday | Jordan Independence Day\". 2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
+  },
+  {
+   "id": "festivals-and-events-jordan:36c074be8b6f",
+   "slug": "festivals-and-events-jordan",
+   "path": "sections[0].paragraphs[2]",
+   "sentence": "| Date in 2027 | Holiday or event | What it changes |\n| --- | --- | --- |\n| Friday 1 January | New Year's Day | already a weekend day |\n| about 8 February to 8 March | Ramadan | no eating, drinking or smoking in public by day; shorter office hours |\n| about Tuesday 9 March | Eid al-Fitr | holiday of several days; hotels fill |\n| Sunday 28 March and Sunday 2 May | Western and Orthodox Easter | church services; not an official holiday |\n| Saturday 1 May | Labour Day | the day off may move |\n| about Saturday 15 and Sunday 16 May | Day of Arafah and Eid al-Adha | the longest break; book rooms early |\n| Tuesday 25 May | Independence Day | public holiday |\n| about Sunday 6 June | Hijri New Year | one day off |\n| late July to early August | Jerash Festival | evening concerts; sleep in Amman |\n| about Saturday 14 August | Prophet's birthday | one day off |\n| Saturday 4 September | Petra Desert Marathon | runners in Petra and Wadi Musa |\n| Saturday 25 December | Christmas Day | public holiday |",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 | RAMAZAN | 1448 | 08 | ŞUBAT -2027 ... 01 | ŞEVVAL | 1448 | 09 | MART-2027 | SALI | RAMAZAN BAYRAMI ... 09 | ZİLHİCCE | 1448 | 15 | MAYIS-2027 | CUMARTESİ | AREFE / 10 | ZİLHİCCE | 1448 | 16 | MAYIS -2027 | PAZAR | KURBAN BAYRAMI",
+   "note": "Fixed holidays: exchange.jo list (no Easter on it); Petra Desert Marathon 2027: September 4th (petra-desert-marathon.com/race); Easter 28 March / 2 May 2027 are calendar facts; weekdays computed; Jerash late July-early August: visitjordan Jerash 2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
+  },
+  {
+   "id": "festivals-and-events-jordan:2f6d2d86f76c",
+   "slug": "festivals-and-events-jordan",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "**Ramadan** is expected to begin on or around 8 February 2027.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI",
+   "note": "Same date as jordan-food. 2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
+  },
+  {
+   "id": "festivals-and-events-jordan:410058f53fb4",
+   "slug": "festivals-and-events-jordan",
+   "path": "faqs[0].a",
+   "sentence": "It is expected to begin on or around 8 February 2027 and to end with Eid al-Fitr around 9 March.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI",
+   "note": "Eid al-Fitr around 9 March from https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154: 01 | RAMAZAN | 1448 | 08 | ŞUBAT -2027 | PAZARTESİ | RAMAZAN BAŞLANGICI ... 01 | ŞEVVAL | 1448 | 09 | MART-2027 | SALI | RAMAZAN BAYRAMI (1. Gün) 2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
+  },
+  {
+   "id": "festivals-and-events-jordan:f0639d13a28a",
+   "slug": "festivals-and-events-jordan",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "The AIMS race calendar lists the next edition for Friday 2 April 2027; confirm the date with Run Jordan before you book.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.aims-worldrunning.org/races/696.html",
+   "evidence": "Dead Sea Ultra Marathon | Fri 2 April 2027",
+   "note": "Read 2026-11-29 with readpage.py; the calendar row jordan-dead-sea-ultra-marathon is provisional, hence \"confirm the date with Run Jordan\"."
+  },
+  {
+   "id": "first-trip-jordan:4184c58988e7",
+   "slug": "first-trip-jordan",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "Ramadan 2027 is expected to begin on or around 8 February.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI",
+   "note": "2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
+  },
+  {
+   "id": "best-time-jordan:4184c58988e7",
+   "slug": "best-time-jordan",
+   "path": "season",
+   "sentence": "Ramadan 2027 is expected to begin on or around 8 February.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI",
+   "note": "Ramadan 2027 wording for all guides (coordinator). 2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
+  },
+  {
+   "id": "best-time-jordan:0b36bef3cd88",
+   "slug": "best-time-jordan",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "In 2027 it is expected to begin on or around 8 February.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI",
+   "note": "2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
+  },
+  {
+   "id": "best-time-jordan:6f206f6a5fb5",
+   "slug": "best-time-jordan",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "Ramadan is expected to begin on or around 8 February 2027.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI",
+   "note": "2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
+  },
+  {
+   "id": "best-time-jordan:1050adc9676c",
+   "slug": "best-time-jordan",
+   "path": "faqs[3].a",
+   "sentence": "Ramadan 2027 is expected to begin on or around 8 February and to end with Eid al-Fitr on about 9 March.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI",
+   "note": "Eid al-Fitr 9 March: Diyanet \"01 | ŞEVVAL | 1448 | 09 | MART-2027 | SALI | RAMAZAN BAYRAMI (1. Gün)\". 2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
+  },
+  {
+   "id": "entry-jordan:658eff755000",
+   "slug": "entry-jordan",
+   "path": "sections[4].paragraphs[5]",
+   "sentence": "The Nuweiba ferry sails every day and the Taba ferry to a weekly schedule; our Aqaba guide has the sailing time and the fares.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://abmaritime.com.jo",
+   "evidence": "نقل المسافرين في رحلات يومية منتظمة | بين ميناء العقبة الأردني وميناء نويبع المصري",
+   "note": "Home page read 2026-11-29 with readpage.py (regular daily passenger trips between Aqaba and Nuweiba). The operator's FAQ (cms.abmaritime.com.jo/node/54) says 'Sailings operate according to a regular weekly schedule', kept for the Taba ferry. Second clause is a cross-reference to jordan/aqaba."
+  },
+  {
+   "id": "health-and-safety-jordan:c8ca32bd0615",
+   "slug": "health-and-safety-jordan",
+   "path": "sections[6].paragraphs[3]",
+   "sentence": "During Ramadan, which in 2027 is expected to begin on or around 8 February, do not eat, drink or smoke in public between sunrise and sunset.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI | In public, between sunrise and sunset, refrain from: drinking eating smoking",
+   "note": "2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
+  },
+  {
+   "id": "jordan-food:15043a87f18b",
+   "slug": "jordan-food",
+   "path": "season",
+   "sentence": "Ramadan is expected to begin on or around 8 February in 2027.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 RAMAZAN 1448 08 ŞUBAT -2027 PAZARTESİ RAMAZAN BAŞLANGICI",
+   "note": "2026-11-29: start aligned with the site calendar (Diyanet calculation); Canada's page (travel.gc.ca) says 'on or around February 7'."
   }
  ],
  "resolved": [
@@ -21452,6 +21474,127 @@
    "source": "",
    "evidence": "",
    "note": "USD 3,690 -> USD 3,700 (four airport rides)."
+  },
+  {
+   "id": "festivals-and-events-jordan:4533a550b948",
+   "slug": "festivals-and-events-jordan",
+   "path": "answer",
+   "sentence": "Ramadan is expected to begin on or around 7 February 2027 and end with **Eid al-Fitr around 9 March**; **Eid al-Adha** falls around 16 May, and **Independence Day** on 25 May.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/jordan",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
+   "note": "Diyanet calculated calendar (https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154; rows in .work/precheck/jordan/pages/diyanet-2027.txt): 01 ŞEVVAL 1448 = 09 MART-2027 SALI; 10 ZİLHİCCE 1448 = 16 MAYIS-2027 PAZAR. Stated as expected/around; same 7 February as jordan-food. Independence Day 25 May: https://www.exchange.jo/en/Corporate-Profile/About-Us/Official-Holiday \"25 May | Monday | Jordan Independence Day\"."
+  },
+  {
+   "id": "festivals-and-events-jordan:d86f5a58171a",
+   "slug": "festivals-and-events-jordan",
+   "path": "sections[0].paragraphs[2]",
+   "sentence": "| Date in 2027 | Holiday or event | What it changes |\n| --- | --- | --- |\n| Friday 1 January | New Year's Day | already a weekend day |\n| about 7 February to 8 March | Ramadan | no eating, drinking or smoking in public by day; shorter office hours |\n| about Tuesday 9 March | Eid al-Fitr | holiday of several days; hotels fill |\n| Sunday 28 March and Sunday 2 May | Western and Orthodox Easter | church services; not an official holiday |\n| Saturday 1 May | Labour Day | the day off may move |\n| about Saturday 15 and Sunday 16 May | Day of Arafah and Eid al-Adha | the longest break; book rooms early |\n| Tuesday 25 May | Independence Day | public holiday |\n| about Sunday 6 June | Hijri New Year | one day off |\n| late July to early August | Jerash Festival | evening concerts; sleep in Amman |\n| about Saturday 14 August | Prophet's birthday | one day off |\n| Saturday 4 September | Petra Desert Marathon | runners in Petra and Wadi Musa |\n| Saturday 25 December | Christmas Day | public holiday |",
+   "kind": "time",
+   "verdict": "fixed",
+   "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+   "evidence": "01 | RAMAZAN | 1448 | 08 | ŞUBAT -2027 ... 01 | ŞEVVAL | 1448 | 09 | MART-2027 | SALI | RAMAZAN BAYRAMI ... 09 | ZİLHİCCE | 1448 | 15 | MAYIS-2027 | CUMARTESİ | AREFE / 10 | ZİLHİCCE | 1448 | 16 | MAYIS -2027 | PAZAR | KURBAN BAYRAMI",
+   "note": "Fixed holidays: exchange.jo list (no Easter on it); Petra Desert Marathon 2027: September 4th (petra-desert-marathon.com/race); Easter 28 March / 2 May 2027 are calendar facts; weekdays computed; Jerash late July-early August: visitjordan Jerash"
+  },
+  {
+   "id": "festivals-and-events-jordan:fa92e3837d08",
+   "slug": "festivals-and-events-jordan",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "**Ramadan** is expected to begin on or around 7 February 2027.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/jordan",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
+   "note": "Same date as jordan-food."
+  },
+  {
+   "id": "festivals-and-events-jordan:2df82ac9c950",
+   "slug": "festivals-and-events-jordan",
+   "path": "faqs[0].a",
+   "sentence": "It is expected to begin on or around 7 February 2027 and to end with Eid al-Fitr around 9 March.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/jordan",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
+   "note": "Eid al-Fitr around 9 March from https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154: 01 | RAMAZAN | 1448 | 08 | ŞUBAT -2027 | PAZARTESİ | RAMAZAN BAŞLANGICI ... 01 | ŞEVVAL | 1448 | 09 | MART-2027 | SALI | RAMAZAN BAYRAMI (1. Gün)"
+  },
+  {
+   "id": "first-trip-jordan:a541bedaa200",
+   "slug": "first-trip-jordan",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "Canada expects Ramadan 2027 to begin on or around 7 February.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/jordan",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
+   "note": ""
+  },
+  {
+   "id": "best-time-jordan:c325b0bb8b40",
+   "slug": "best-time-jordan",
+   "path": "season",
+   "sentence": "Ramadan 2027 is expected to begin on or around 7 February.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/jordan",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
+   "note": "Ramadan 2027 wording for all guides (coordinator)."
+  },
+  {
+   "id": "best-time-jordan:0b5027ba74c3",
+   "slug": "best-time-jordan",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "In 2027 it is expected to begin on or around 7 February.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/jordan",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
+   "note": ""
+  },
+  {
+   "id": "best-time-jordan:b09b60fe00bf",
+   "slug": "best-time-jordan",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "Ramadan is expected to begin on or around 7 February 2027.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/jordan",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
+   "note": ""
+  },
+  {
+   "id": "best-time-jordan:23b1c2ec5043",
+   "slug": "best-time-jordan",
+   "path": "faqs[3].a",
+   "sentence": "Ramadan 2027 is expected to begin on or around 7 February and to end with Eid al-Fitr on about 9 March.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/jordan",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
+   "note": "Eid al-Fitr 9 March: Diyanet \"01 | ŞEVVAL | 1448 | 09 | MART-2027 | SALI | RAMAZAN BAYRAMI (1. Gün)\"."
+  },
+  {
+   "id": "health-and-safety-jordan:dd2211930a95",
+   "slug": "health-and-safety-jordan",
+   "path": "sections[6].paragraphs[3]",
+   "sentence": "During Ramadan, which in 2027 is expected to begin on or around 7 February, do not eat, drink or smoke in public between sunrise and sunset.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/jordan",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7. In public, between sunrise and sunset, refrain from: drinking eating smoking",
+   "note": ""
+  },
+  {
+   "id": "jordan-food:6d5c73aff0ba",
+   "slug": "jordan-food",
+   "path": "season",
+   "sentence": "Ramadan is expected to begin on or around 7 February in 2027.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/jordan",
+   "evidence": "In 2027, the lunar month of Ramadan is expected to begin on or around February 7.",
+   "note": ""
   }
  ],
  "updated": "2026-11-28"

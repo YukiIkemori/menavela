@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "source": "entry-morocco",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Beutazás Marokkóba",
  "province": "Marokkó",
  "title": "Beutazás Marokkóba: vízummentesség, útlevél, készpénzhatár és vám",
@@ -11,7 +11,7 @@
  "answer": "Az egyesült királyságbeli, amerikai, kanadai, ausztrál és uniós útlevéllel rendelkezők vízum nélkül látogathatnak Marokkóba turisztikai céllal, legfeljebb 90 napra. Olyan útlevéllel utazzon, amely a Marokkóból való távozása napja után még legalább hat hónapig érvényes: ez megfelel az egyesült királyságbeli, az amerikai, a német és a kanadai szabályoknak. Németország szerint a csak személyi igazolvánnyal érkező utazókat visszafordítják, ezért útlevéllel utazzon. Legfeljebb MAD 2000 értékű dirhambankjegyet vihet be Marokkóba vagy ki onnan. A MAD 100 000 vagy annál nagyobb értékű külföldi valutát érkezéskor jelentse be a vámnál, ha bármennyit is ki akar vinni belőle, és a nyomtatványt őrizze meg a távozásig. A drónt hagyja otthon. Ha az útlevele nem szerepel Marokkó vízummentességi listáján, mielőtt bármi mást lefoglalna, nézze meg az e-vízum portált.",
  "duration": "A beutazást a foglalás előtt tervezze meg; a tartózkodás hosszát az első marokkói útról szóló útmutatóban válassza ki",
  "base": "Érkezés repülővel Marrákesbe, Casablancába, Fezbe vagy Tangerbe, vagy komppal Spanyolországból Tangerbe",
- "season": "A szabályok egész évben érvényesek. A ramadán várhatóan 2027. február 7-én vagy annak környékén kezdődik; a turisztikai központokon kívül egyes éttermek napközben zárva tartanak.",
+ "season": "A szabályok egész évben érvényesek. A ramadán várhatóan 2027. február 8-án vagy annak környékén kezdődik; a turisztikai központokon kívül egyes éttermek napközben zárva tartanak.",
  "cta": "Vesse össze az útlevele lejárati dátumát a hathónapos szabállyal, foglalja le az első éjszakákat abban a városban, ahová repül, majd tervezze meg az útvonalat az első marokkói útról és a közlekedésről szóló útmutatóval.",
  "keywords": [
   "Marokkó vízum",
@@ -186,6 +186,10 @@
   {
    "label": "DFDS: Tarifa–Tanger Ville komp",
    "supports": "A DFDS már nem üzemelteti a Tarifa–Tanger Ville járatot; az utolsó indulás 2025. május 4-én, vasárnap volt; az Algeciras–Tanger Med és az Algeciras–Ceuta járat tovább közlekedik."
+  },
+  {
+   "label": "Diyanet (Törökország): a 2027-es vallási ünnepnapok",
+   "supports": "Számított dátumok: 1448. ramadán 1. napja 2027. február 8., ramadán 29. napja 2027. március 8., íd al-fitr 2027. március 9., íd al-adha 2027. május 16., hidzsra szerinti újév 2027. június 6., 1449. rabí al-avval 1. napja 2027. augusztus 3. és rabí al-avval 11. napja (Mevlid Kandili) 2027. augusztus 13., így rabí al-avval 12. napja nagyjából 2027. augusztus 14.; nem marokkói bejelentés."
   }
  ],
  "airport": {

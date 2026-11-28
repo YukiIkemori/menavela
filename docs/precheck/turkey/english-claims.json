@@ -3588,17 +3588,6 @@
    "note": "Intro framing; 90 in any 180 as stated by FCDO and MFA."
   },
   {
-   "id": "entry-turkey:92777491d251",
-   "slug": "entry-turkey",
-   "path": "answer",
-   "sentence": "UK, Irish, US, Canadian, Australian, New Zealand and EU passport holders (except Cyprus) need no visa for a tourist stay of up to 90 days; for most of these passports the 90 days count across any 180-day period.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
-   "evidence": "United Kingdom: ... up to 90 days in any 180 day period. | Canada : ... Ordinary passport holders are exempted from visa up to 90 days in any 180-day period. | New Zealand: Ordinary and official passport holders are exempt from visa for their travels up to 90 days. | Greek Cypriot Administration: Ordinary and official passport holders are required to have visa",
-   "note": "Saved readpage text .work/precheck/turkey/tmp-entry-turkey/mfa.txt. 180-day clause for UK, IE, US, CA, AU and most EU states; NZ, DE, FR, IT, GR, CZ, DK, LU \"up to 90 days\" only, hence \"most of these\"."
-  },
-  {
    "id": "entry-turkey:2ae912ad58e1",
    "slug": "entry-turkey",
    "path": "answer",
@@ -3619,17 +3608,6 @@
    "source": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
    "evidence": "Ordinary passport holders with a valid Schengen members or USA, UK, Ireland visa or residence permit may get their single entry e-Visas valid for one month e-Visas via the website www.evisa.gov.tr , provided that they meet certain conditions.",
    "note": "Bangladesh and India wording; Pakistan: 'Ordinary passport holders with a valid Schengen, USA, UK, Ireland visa or residence permit may get their one month single entry e-Visas'"
-  },
-  {
-   "id": "entry-turkey:637d4fd88af9",
-   "slug": "entry-turkey",
-   "path": "answer",
-   "sentence": "Your passport must be valid for 150 days from arrival for a 90-day stay, and the ministry advises six months.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
-   "evidence": "foreigners wishing to enter Türkiye should carry a travel document (passport) with an expiration date at least 60 days beyond the “duration of stay” of their visa, e-Visa, visa exemption, or residence permit. ... which totals to 150 days (90 days + 60 days) ... which totals to 90 days (30 days + 60 days) | You are kindly advised to have a travel document/passport valid for at least 6 months as from the date of your arrival in Türkiye.",
-   "note": ""
   },
   {
    "id": "entry-turkey:14f039df65e3",
@@ -3685,17 +3663,6 @@
    "source": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
    "evidence": "Japan : Ordinary and official passport holders are exempt from visa for their travels up to 90 days. | Republic of Korea (South Korea): ... up to 90 days. | Chile : ... up to 90 days. | Switzerland : ... up to 90 days. | Norway : Ordinary and official passport holders are exempted from visa up to 90 days in any 180-day period. | Greek Cypriot Administration: Ordinary and official passport holders are required to have visa",
    "note": "Every country on the list checked in mfa.txt (Singapore, Malaysia, Argentina, Brazil, Iceland, NZ: up to 90 days; UK, IE, US, CA, AU: 90 in 180); all EU states except Cyprus visa-free (round 1 f0746033dde3)."
-  },
-  {
-   "id": "entry-turkey:a742eba16418",
-   "slug": "entry-turkey",
-   "path": "sections[0].paragraphs[0]",
-   "sentence": "For the UK, Ireland, the US, Canada, Australia and most EU countries the ministry counts those 90 days across any 180-day period.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
-   "evidence": "Ireland : Ordinary passport holders are exempted from visa up to 90 days in any 180-day period. | Canada : ... Ordinary passport holders are exempted from visa up to 90 days in any 180-day period. | Australia: ... 90 days within any 180-day period. | United Kingdom: ... up to 90 days in any 180 day period.",
-   "note": ""
   },
   {
    "id": "entry-turkey:df82504559e1",
@@ -3916,17 +3883,6 @@
    "source": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
    "evidence": "The following categories are exempted from this provision: - Citizens of countries who are allowed to enter Türkiye with their national ID’s in accordance with “European Agreement on Regulations governing the Movement of Persons between Member States of the Council of Europe”",
    "note": "The German ID-card example that followed rested on auswaertiges-amt.de (bot challenge today); replaced with the MFA list items for Bulgaria, Romania and Norway."
-  },
-  {
-   "id": "entry-turkey:099086a517c3",
-   "slug": "entry-turkey",
-   "path": "sections[2].paragraphs[1]",
-   "sentence": "The ministry’s visa list names identity cards for Bulgarian and Romanian citizens.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
-   "evidence": "Bulgaria : Identity card and ordinary passport holders are exempt from visa for their travels up to 90 days in any 180-day period. | Romania : ... Identity card holder Romania citizens are exempted from visa for their travels with touristic purposes up to 90 days within any 180-day period.",
-   "note": ""
   },
   {
    "id": "entry-turkey:93d46c31d6ff",
@@ -4234,17 +4190,6 @@
    "verdict": "ok",
    "source": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
    "evidence": "United Kingdom: ... up to 90 days in any 180 day period. | Canada : ... Ordinary passport holders are exempted from visa up to 90 days in any 180-day period. | New Zealand: Ordinary and official passport holders are exempt from visa for their travels up to 90 days. | Greek Cypriot Administration: Ordinary and official passport holders are required to have visa",
-   "note": ""
-  },
-  {
-   "id": "entry-turkey:4f70b093ae17",
-   "slug": "entry-turkey",
-   "path": "faqs[0].a",
-   "sentence": "For British, American and most EU passports the ministry counts the 90 days across any 180-day period.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
-   "evidence": "United Kingdom: ... up to 90 days in any 180 day period. | United States of America: ... Ordinary passport holders are exempted from visa up to 90 days in any 180-day period. | Austria: Ordinary and official passport holders are exempted from visa up to 90 days in any 180-day period. | France : ... up to 90 days.",
    "note": ""
   },
   {
@@ -21296,6 +21241,83 @@
    "source": "",
    "evidence": "",
    "note": "Plan summary"
+  },
+  {
+   "id": "antalya:1d872ffb69f0",
+   "slug": "antalya",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "Even a coin dropped on the ground can be heard from the top rows, and the theatre still hosts the Aspendos Opera and Ballet Festival each September.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.haberturk.com/aspendos-ta-festival-perdesi-33-kez-aciliyor-3906446",
+   "evidence": "Devlet Opera ve Balesi Genel Müdürlüğünce 12-26 Eylül tarihleri arasında düzenlenecek festival, Aspendos Antik Tiyatrosu'nda",
+   "note": "As festivals-and-events-turkey (September in 2024, 2025 and 2026 on the ministry pages); coin and theatre: muze.gov.tr as before."
+  },
+  {
+   "id": "entry-turkey:78592808cfa3",
+   "slug": "entry-turkey",
+   "path": "answer",
+   "sentence": "UK, Irish, US, Canadian, Australian, New Zealand and EU passport holders (except Cyprus) need no visa for a tourist stay of up to 90 days; for most of these passports the 90 days count within a 180-day period.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "evidence": "United Kingdom: ... up to 90 days in any 180 day period. | Canada : ... Ordinary passport holders are exempted from visa up to 90 days in any 180-day period. | New Zealand: Ordinary and official passport holders are exempt from visa for their travels up to 90 days. | Greek Cypriot Administration: Ordinary and official passport holders are required to have visa",
+   "note": "Saved readpage text .work/precheck/turkey/tmp-entry-turkey/mfa.txt. 180-day clause for UK, IE, US, CA, AU and most EU states; NZ, DE, FR, IT, GR, CZ, DK, LU \"up to 90 days\" only, hence \"most of these\"."
+  },
+  {
+   "id": "entry-turkey:f6549cb39100",
+   "slug": "entry-turkey",
+   "path": "answer",
+   "sentence": "Your passport must be valid for 150 days from arrival for a 90-day stay, unless your country is on the ministry's national identity card list, and the ministry advises six months.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "evidence": "foreigners wishing to enter Türkiye should carry a travel document (passport) with an expiration date at least 60 days beyond the “duration of stay” of their visa, e-Visa, visa exemption, or residence permit. ... which totals to 150 days (90 days + 60 days) ... which totals to 90 days (30 days + 60 days) | You are kindly advised to have a travel document/passport valid for at least 6 months as from the date of your arrival in Türkiye. | The following categories are exempted from this provision: - Citizens of countries who are allowed to enter Türkiye with their national ID’s",
+   "note": ""
+  },
+  {
+   "id": "entry-turkey:eb3ac9bed5b5",
+   "slug": "entry-turkey",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "For the UK, Ireland, the US, Canada, Australia and most EU countries the ministry counts those 90 days within a 180-day period; for Germany, France, Italy, Greece, the Czech Republic, Denmark and Luxembourg its list names no period.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "evidence": "Ireland : Ordinary passport holders are exempted from visa up to 90 days in any 180-day period. | Canada : ... Ordinary passport holders are exempted from visa up to 90 days in any 180-day period. | Australia: ... 90 days within any 180-day period. | United Kingdom: ... up to 90 days in any 180 day period.",
+   "note": "No period is named for Germany, France, Italy, Greece, the Czech Republic, Denmark and Luxembourg ('up to 90 days' only, sources[0]); 'within' covers the 'in any 180-day period' and 'within 180 days' wordings."
+  },
+  {
+   "id": "entry-turkey:3e8d2a7fc7ac",
+   "slug": "entry-turkey",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "The ministry’s list of those countries has 21 names, among them Germany, France, Italy, Spain, the Netherlands, Belgium, Switzerland, Portugal, Greece, Poland, Hungary, Bulgaria and Romania; the UK and Ireland are not on it.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.mfa.gov.tr/countries-whose-citizens-are-allowed-to-enter-T%C3%BCrkiye-with-their-national-id_s.en.mfa",
+   "evidence": "1. Germany | 2. Belgium | 3. France | 5. The Netherlands | 6. Spain | 7. Switzerland | 8. Italy | 13. Portugal | 15. Greece | 16- Poland | 17- Bulgaria | 18- Hungary | 21- Romania",
+   "note": "Read 2026-11-29 with readpage.py: 21 entries; the UK and Ireland are not among them."
+  },
+  {
+   "id": "entry-turkey:6df800226e54",
+   "slug": "entry-turkey",
+   "path": "faqs[0].a",
+   "sentence": "For British, American and most EU passports the ministry counts the 90 days within a 180-day period.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "evidence": "United Kingdom: ... up to 90 days in any 180 day period. | United States of America: ... Ordinary passport holders are exempted from visa up to 90 days in any 180-day period. | Austria: Ordinary and official passport holders are exempted from visa up to 90 days in any 180-day period. | France : ... up to 90 days.",
+   "note": ""
+  },
+  {
+   "id": "entry-turkey:7470aa342575",
+   "slug": "entry-turkey",
+   "path": "faqs[2].a",
+   "sentence": "Citizens of the 21 countries on the ministry's national identity card list, such as Germany, France and Italy, are exempt from this rule.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "evidence": "The following categories are exempted from this provision: - Citizens of countries who are allowed to enter Türkiye with their national ID’s",
+   "note": "The list of 21 countries: MFA national-ID page (sources[19]), read 2026-11-29."
   }
  ],
  "resolved": [
@@ -28426,6 +28448,61 @@
    "source": "https://www.obilet.com/otobus-bileti/istanbul-edirne",
    "evidence": "3s 17dk En Çok Sefer Yapan Firma Kale Express Seyahat | obilet'teki En Ucuz Sefer 425 TL Günlük Sefer Sayısı",
    "note": "reworded for the reader and for translation (one idea per sentence); facts unchanged"
+  },
+  {
+   "id": "entry-turkey:92777491d251",
+   "slug": "entry-turkey",
+   "path": "answer",
+   "sentence": "UK, Irish, US, Canadian, Australian, New Zealand and EU passport holders (except Cyprus) need no visa for a tourist stay of up to 90 days; for most of these passports the 90 days count across any 180-day period.",
+   "kind": "rule",
+   "verdict": "fixed",
+   "source": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "evidence": "United Kingdom: ... up to 90 days in any 180 day period. | Canada : ... Ordinary passport holders are exempted from visa up to 90 days in any 180-day period. | New Zealand: Ordinary and official passport holders are exempt from visa for their travels up to 90 days. | Greek Cypriot Administration: Ordinary and official passport holders are required to have visa",
+   "note": "Saved readpage text .work/precheck/turkey/tmp-entry-turkey/mfa.txt. 180-day clause for UK, IE, US, CA, AU and most EU states; NZ, DE, FR, IT, GR, CZ, DK, LU \"up to 90 days\" only, hence \"most of these\"."
+  },
+  {
+   "id": "entry-turkey:637d4fd88af9",
+   "slug": "entry-turkey",
+   "path": "answer",
+   "sentence": "Your passport must be valid for 150 days from arrival for a 90-day stay, and the ministry advises six months.",
+   "kind": "rule",
+   "verdict": "fixed",
+   "source": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "evidence": "foreigners wishing to enter Türkiye should carry a travel document (passport) with an expiration date at least 60 days beyond the “duration of stay” of their visa, e-Visa, visa exemption, or residence permit. ... which totals to 150 days (90 days + 60 days) ... which totals to 90 days (30 days + 60 days) | You are kindly advised to have a travel document/passport valid for at least 6 months as from the date of your arrival in Türkiye.",
+   "note": ""
+  },
+  {
+   "id": "entry-turkey:a742eba16418",
+   "slug": "entry-turkey",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "For the UK, Ireland, the US, Canada, Australia and most EU countries the ministry counts those 90 days across any 180-day period.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "evidence": "Ireland : Ordinary passport holders are exempted from visa up to 90 days in any 180-day period. | Canada : ... Ordinary passport holders are exempted from visa up to 90 days in any 180-day period. | Australia: ... 90 days within any 180-day period. | United Kingdom: ... up to 90 days in any 180 day period.",
+   "note": ""
+  },
+  {
+   "id": "entry-turkey:099086a517c3",
+   "slug": "entry-turkey",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "The ministry’s visa list names identity cards for Bulgarian and Romanian citizens.",
+   "kind": "rule",
+   "verdict": "fixed",
+   "source": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "evidence": "Bulgaria : Identity card and ordinary passport holders are exempt from visa for their travels up to 90 days in any 180-day period. | Romania : ... Identity card holder Romania citizens are exempted from visa for their travels with touristic purposes up to 90 days within any 180-day period.",
+   "note": ""
+  },
+  {
+   "id": "entry-turkey:4f70b093ae17",
+   "slug": "entry-turkey",
+   "path": "faqs[0].a",
+   "sentence": "For British, American and most EU passports the ministry counts the 90 days across any 180-day period.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "evidence": "United Kingdom: ... up to 90 days in any 180 day period. | United States of America: ... Ordinary passport holders are exempted from visa up to 90 days in any 180-day period. | Austria: Ordinary and official passport holders are exempted from visa up to 90 days in any 180-day period. | France : ... up to 90 days.",
+   "note": ""
   }
  ],
  "updated": "2026-11-28"

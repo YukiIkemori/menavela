@@ -89,7 +89,7 @@
         "Crime is low by regional standards, but pickpocketing, bag-snatching, theft from cars and car break-ins happen, especially at busy tourist sites; Germany names the Dead Sea and Wadi Mujib area in particular. Germany also warns of verbal and physical harassment by individuals or groups of young men. Leave nothing visible in a parked car, keep your passport and money secure, and do not engage with aggressive beggars. Celebratory gunfire is illegal but still happens and occasionally kills.",
         "Alcohol is legal in bars, clubs, hotels and private homes, but drinking in the street is illegal and public drunkenness is a criminal offence. Several people died in Jordan in June 2025 after drinking alcohol adulterated with methanol, which cannot be detected by taste or smell. Drink known brands in licensed places, never buy alcohol from individuals, and get urgent medical help if you feel ill after drinking. Drug offences, even for the smallest amounts, bring long prison sentences, up to life, and Jordan's criminal law includes the death penalty.",
         "Carry your passport or another ID, because the police run random checkpoints. Do not photograph military sites, checkpoints, government buildings or the border crossings. Insulting the King or the royal family, religious proselytising, extramarital sex and possessing pornography are illegal. Same-sex relations are not illegal, but homosexuality is not socially tolerated, and people have been arrested under other laws, such as those on indecency. Avoid public displays of affection. It is socially unacceptable for unmarried foreign couples to live together. Leave the drone at home: the UK says you must apply for approval at least 10 working days before you travel, and France says drones are confiscated on arrival. France also warns that binoculars are confiscated without a special permit. Taking antiquities out of the country is banned. Inside Petra, keep strictly to the opening hours: visitors found in the park after closing risk arrest, and tourists have been locked in overnight ([our Petra guide](jordan/petra) gives the hours).",
-        "During Ramadan, which in 2027 is expected to begin on or around 7 February, do not eat, drink or smoke in public between sunrise and sunset. Dress modestly in general and in mosques, where women cover their heads and arms. Access to refugee camps needs the government's approval, and some camps near towns are not clearly marked."
+        "During Ramadan, which in 2027 is expected to begin on or around 8 February, do not eat, drink or smoke in public between sunrise and sunset. Dress modestly in general and in mosques, where women cover their heads and arms. Access to refugee camps needs the government's approval, and some camps near towns are not clearly marked."
       ]
     }
   ],
@@ -247,10 +247,16 @@
       "url": "https://www.rscn.org.jo/uploaded_files/reservation/Mujib%202025-1.pdf",
       "supports": "Siq Trail typically open from 1 April until 31 October, depending on the weather; participants in the wet trails at least 18 years old.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Turkish Diyanet: religious days of 2027 (calculated)",
+      "url": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+      "supports": "Calculated dates: 1 Ramadan on 8 February 2027, the first day of Eid al-Fitr on 9 March, the Day of Arafah on 15 May and the first day of Eid al-Adha on 16 May, 1 Muharram 1449 on 6 June and 1 Rabi al-Awwal on 3 August 2027; not a Jordanian announcement.",
+      "checkedOn": "2026-11-28"
     }
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "photos": [
     "health-and-safety-jordan-5",
     "health-and-safety-jordan-2",
@@ -271,7 +277,8 @@
       "Precheck corrections applied 2026-11-28: UK/Canada border wording made exact (UK 3 km of the Syrian border; Canada 5 km of the Iraqi and Syrian borders, east of Ruwaished, non-essential to Zarqa and Mafraq governorates); Auswärtiges Amt URL changed to .../jordaniensicherheit/218008 (same content, Stand 28.11.2026); 'AlMahabba' written 'Al Mahabba'.",
       "Not done: blind editor score (time box); finish-gate build/validate not run by this worker (the coordinator builds).",
       "Prechecked by Claude (Opus) on 2026-11-28: 75 claims (ok 61, fixed 10, softened 0, removed 1, unverifiable 0; general 3); voice rewritten (18 strings: long sentences split for translation, table column 'Jordan as a whole' renamed 'General level', answer box tightened around the canonical four-government advisory sentence); open: no Jordanian Ministry of Health or Civil Defence page (911 rests on FCDO and Canada), malaria status not stated, France PDF read via pdftotext; the canonical advisory sentence is repeated in the answer box and FAQ 1 by design (reviewer may shorten FAQ 1).",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, Phase B fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/jordan.md. Blocked, never got around: travel.state.gov, wadirum.jo, whc.unesco.org, customs.gov.jo, jerashfestival.jo, custodia.org."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, Phase B fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/jordan.md. Blocked, never got around: travel.state.gov, wadirum.jo, whc.unesco.org, customs.gov.jo, jerashfestival.jo, custodia.org.",
+      "2026-11-29 corrections: Ramadan 2027 start aligned with the site calendar, 'on or around 8 February' (Diyanet calculation, 1 Ramadan 1448 = 8 February 2027); Canada's page says on or around 7 February. This replaces the edition decision of 2026-11-28 for 7 February."
     ],
     "factCheckedOn": "2026-11-28",
     "photosApprovedOn": "2026-11-28",

@@ -60,7 +60,7 @@
       "title": "Day 3: Up to Jebel Akhdar",
       "asOf": "2026-11-28",
       "paragraphs": [
-        "Experience Oman puts Jebel Akhdar roughly a two-hour drive from Muscat. Leave after breakfast on the Nizwa road and turn off at Birkat Al Mouz, where the checkpoint lets four-wheel-drive vehicles through. The steep, winding road climbs to **Saiq** on the plateau, where temperatures are moderate and terraced farms grow pomegranates, figs, almonds and the roses of Jabal rosewater. In the late afternoon, walk the path that links the terraced villages of Al Aqr, Al Ayn and Ash Shirayjah along the canyon edge, past hanging terraces, falaj channels and rose farms, then watch the sunset from the rim near your hotel.",
+        "Experience Oman puts Jebel Akhdar roughly a two-hour drive from Muscat. Leave after breakfast on the Nizwa road and turn off at Birkat Al Mouz, where the checkpoint lets only four-wheel-drive and electric cars through. The steep, winding road climbs to **Saiq** on the plateau, where temperatures are moderate and terraced farms grow pomegranates, figs, almonds and the roses of Jabal rosewater. In the late afternoon, walk the path that links the terraced villages of Al Aqr, Al Ayn and Ash Shirayjah along the canyon edge, past hanging terraces, falaj channels and rose farms, then watch the sunset from the rim near your hotel.",
         "Jabal Akhdar Hotel, near Saiq, is the stop for night 3. The rose harvest runs from the end of March to mid-April, and during the harvest you can watch rose water being distilled. Before you drive down next morning, take the natural rock steps into Wadi Bani Habib, where orchards grow below an abandoned quarter of clay houses. The [Jebel Akhdar guide](oman/jebel-akhdar) has the season, the walks and the other hotels. Sleep on Jebel Akhdar, night 3."
       ]
     },
@@ -257,7 +257,7 @@
   "stayProfile": "route",
   "stayText": "Book {places} in the order of the route, and give the camp and the plateau hotel your arrival time. Room rates in the budget are the lowest nightly rates with fees that KAYAK listed for each hotel.",
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "sources": [
     {
       "label": "Experience Oman (Ministry of Heritage and Tourism): Sultan Qaboos Grand Mosque",
@@ -623,7 +623,8 @@
       "2026-11-28 claims precheck round 1: OSRM distances removed (39, 61, 87, 226, 54, 116, 45, 208 km and the fuel km basis); Wadi Shab 170 km from MCT (Experience Oman) kept; Bahla and Jabrin added at OMR 3 each; Daymaniyat facts rest on an Oman Observer article (2022), no official reserve page found. Auswärtiges Amt was behind a rate-limit wall; Germany's clause matches the edition's other reads that day.",
       "Prechecked by Claude (Opus) on 2026-11-28: 120 claims (ok 56, fixed 37, softened 2, removed 3, unverifiable 2; 62 general, mostly 'Sleep in X, night N'); voice rewritten (15 strings, long sentences split for translation); budget round 2: car now the intermediate SUV at about USD 50 a day (Discover Cars intermediate SUVs USD 42.31-66.30 on 28 Nov 2026), as in oman-7-days and oman-trip-cost, car OMR 170; fuel made extra like oman-trip-cost (the 130-litre estimate had no distance basis); total OMR 830 for two, OMR 415 pp. Crowne Plaza Muscat now 'Muscat' only (Qurum dropped: no readable hotel page, as oman-7-days); KAYAK rates written as 'nightly with fees', as the KAYAK pages show. Open: Discover Cars' intermediate SUVs (Nissan Kicks, Kia Sportage, RAV4) are not all four-wheel drive, while the Jebel Akhdar checkpoint admits only 4WD (or EV): reviewer to decide whether night 3 needs a 4WD rate; food per day is an estimate (unverifiable); advisory sentence's Germany clause unverifiable (bot wall); Daymaniyat facts from a 2022 newspaper; Nizwa Fort fee dated 2017.",
       "Consistency sweep 2026-11-28 (Claude): checkpoint in the shared wording; ‘Birkat Al Mouz’ spelling; no ‘police checkpoint’; Grand Mosque 08:30 (mosque site, source added); Ras al Jinz fee dated to the reserve price list (January 2026).",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/oman.md. Unreachable from here, never got around: mwasalat.om (connection reset), nfc.om (proxy 502), rohmuscat.org.om (TLS), visitdubai/Cloudflare-walled pages."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/oman.md. Unreachable from here, never got around: mwasalat.om (connection reset), nfc.om (proxy 502), rohmuscat.org.om (TLS), visitdubai/Cloudflare-walled pages.",
+      "2026-11-29 corrections: day 3 checkpoint sentence aligned with the rest of the guide (only four-wheel-drive and electric cars)."
     ],
     "factCheckedOn": "2026-11-28",
     "photosApprovedOn": "2026-11-28",

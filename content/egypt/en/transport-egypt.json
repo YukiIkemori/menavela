@@ -67,7 +67,7 @@
       "title": "By road: Hurghada, Abu Simbel and buses",
       "paragraphs": [
         "Hurghada has no railway. Go Bus runs a dozen or more buses a day between Cairo and Hurghada, about 500 km and some 7 hours, and sells tickets online at go-bus.com. The Upper Egypt Bus Company also runs from Cairo to the Nile Valley and down the Red Sea coast. From Luxor the bus takes about 4 hours, with two or three departures a day. A private car with a driver from Luxor also takes about 4 hours and costs from USD 42 per person on Daytrip, a transfer booking site. Our [Hurghada guide](egypt/hurghada) covers the transfer and the flights.",
-        "Abu Simbel lies 280 km south of Aswan, so the return trip by road takes most of the day. A daily bus leaves Aswan at 08:00 and reaches Abu Simbel at 12:00, and returns at 13:00 to reach Aswan at 16:00. Day tours by shared minivan or private car, booked through your hotel or a local agency, usually leave Aswan much earlier, around 04:00, so the drive out starts in the dark. Luxor and Aswan Travel's private road trip collects you at 04:30 and has you back in Aswan at 12:30, for USD 200 per adult when two book together, with the temple ticket. EgyptAir flies from Aswan to Abu Simbel's own airport, which fits the visit into a morning: the same company's flying day takes about six hours and costs USD 625 per adult when two book together, with the flights, the transfers and the ticket.",
+        "Abu Simbel lies 280 km south of Aswan, so the return trip by road takes most of the day. A daily bus leaves Aswan at 08:00 and reaches Abu Simbel at 12:00, and returns at 13:00 to reach Aswan at 16:00. Day tours by shared minivan or private car, booked through your hotel or a local agency, usually leave Aswan much earlier, around 04:00, so the drive out starts in the dark. The UK and French governments advise against road travel outside towns at night; the daily bus runs by day in both directions, and the flight avoids the road. Luxor and Aswan Travel's private road trip collects you at 04:30 and has you back in Aswan at 12:30, for USD 200 per adult when two book together, with the temple ticket. EgyptAir flies from Aswan to Abu Simbel's own airport, which fits the visit into a morning: the same company's flying day takes about six hours and costs USD 625 per adult when two book together, with the flights, the transfers and the ticket.",
         "Travel between towns in daylight. Road accidents are common: the UK advises against driving outside the main cities and resorts at night, and France against any road travel between towns after dark, by car or by bus. France also advises against small minibuses at any time. These warnings are the main reason to cover the long legs by sleeper or plane, and the [health and safety guide](egypt/health-and-safety-egypt) has the rest of the advice, including Sinai, across the Gulf of Suez, which this guide does not cover. If you do drive yourself, British licence holders also need the 1949 international driving permit."
       ],
       "asOf": "2026-11-28"
@@ -154,7 +154,7 @@
     "egypt-10-days"
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "sources": [
     {
       "label": "Abela Egypt: train schedule (timetable data behind abelatrains.com)",
@@ -336,7 +336,8 @@
       "Gate note: edition_lint warns on sources[3].supports (\"EgyptAir\"): the airline's real name, kept. article_check reports only \"published without review.factCheckedOn\", which every draft gets because article_check applies the published-guide checks and the writer must not set factCheckedOn.",
       "Precheck 2026-11-28 (claims worker): the Abela timetable feed returns the same 16 trains for every date queried (29 Nov 2026 to 15 Jan 2027), so the date parameter does not change it; the site text calls the sleepers daily. The site's own booking search (AvalibleTripNew, Foreigner, Bed Standard and Bed Elite, dates 1 Dec 2026 to 20 Jan 2027) offered only Nos. 82, 86, 1086, 1088 south from Giza and 83, 87, 1087 north; Nos. 84, 1084, 1092, 1072, 85, 1085, 1089, 1091 and 1093 never appeared, so the fastest pair 1092/1091 may not be bookable online for foreigners. Fares need a signed-in account (price API 401), so no sleeper fare. The feed names No. 1092's and 1091's Cairo station 'Cairo' (القاهره); 'Ramses' is the guide's name for it. Metro fare start date (27 March 2026) rested on Egyptian Streets only and was dropped with that source. Reviewer: the answer box still gives the full timetable window (Giza 19:50-23:10); consider the bookable window (20:00-22:50).",
       "Prechecked by Claude (Opus) on 2026-11-28: 72 claims (ok 59, fixed 9, softened 1, removed 0, unverifiable 0; the fixed and softened sentences were rewritten and their new versions are among the 59 ok; 13 general); voice rewritten (15 strings: long sentences split for translation, the answer box now gives the window of the trains the online booking offers foreigners, Giza 20:00-22:50, Luxor 9 h 35 to 10 h 10, Aswan 12 h 35 to 13 h 30; the full timetable range stays in the section and FAQ; northbound booking search re-queried in round 2: 83, 87, 1087 only; sources[5] 'EgyptAir' written 'EGYPTAIR' for the lint). Open: no sleeper fare (needs a signed-in Abela account), so the answer box has only one key price (metro); no ENR day-train times or fares, no domestic flight times or fares, no Luxor-Hurghada road time or distance; no offers; Upper Egypt station's location not described; the booking-search train list is for December 2026 and January 2027 dates and should be re-checked before publication.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes (licences checked on each Commons file page), checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/egypt.md. Blocked, never got around: whc.unesco.org (403), viator.com (403), onda-style bot walls; Sinai, Siwa/Western Desert and Marsa Alam are outside this edition by decision."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes (licences checked on each Commons file page), checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/egypt.md. Blocked, never got around: whc.unesco.org (403), viator.com (403), onda-style bot walls; Sinai, Siwa/Western Desert and Marsa Alam are outside this edition by decision.",
+      "2026-11-29 corrections: the UK and French advice against road travel outside towns at night is now stated beside the pre-dawn road trip to Abu Simbel, with the flight (or a daylight drive and a night there) as the alternative; wording and sources as in abu-simbel and health-and-safety-egypt, no page re-read."
     ],
     "factCheckedOn": "2026-11-28",
     "photosApprovedOn": "2026-11-28",
@@ -347,5 +348,17 @@
     "transport-egypt-2",
     "transport-egypt-3",
     "transport-egypt-4"
-  ]
+  ],
+  "experience": {
+    "section": 0,
+    "visited": "2010-02",
+    "text": "In February 2010 I took the sleeper train from Cairo to Aswan with a tour group. The train was hours late, and we waited on the platform until it came. The compartment was very small. The attendant came and turned the seat into a bed, and I slept for about ten hours with my legs stretched out. I woke up in much better shape than I had been the night before. I would allow for a long wait at the station and bring something to eat and drink.",
+    "alt": "A compartment on the sleeper train from Cairo to Aswan, with the seat not yet turned into a bed and a meal tray on the folding table",
+    "photo": {
+      "id": "transport-egypt-note",
+      "width": 1200,
+      "height": 900,
+      "source": "Yuki Ikemori's own photo, February 2010"
+    }
+  }
 }

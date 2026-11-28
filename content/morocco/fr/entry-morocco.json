@@ -1,7 +1,7 @@
 {
  "lang": "fr",
  "source": "entry-morocco",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Entrée au Maroc",
  "province": "Maroc",
  "title": "Entrée au Maroc : séjour sans visa, passeport, limites d'espèces et douane",
@@ -11,7 +11,7 @@
  "answer": "Les titulaires de passeports britanniques, américains, canadiens, australiens et de l'UE peuvent séjourner au Maroc pour du tourisme sans visa pendant 90 jours maximum. Voyagez avec un passeport valable au moins six mois après le jour où vous quittez le Maroc : cela satisfait aux règles britanniques, américaines, allemandes et canadiennes. L'Allemagne indique que les voyageurs munis uniquement d'une carte d'identité sont refoulés : voyagez donc avec votre passeport. Vous pouvez faire entrer ou sortir du Maroc au maximum MAD 2 000 en billets de dirhams. Déclarez à la douane, à votre arrivée, les devises d'une valeur de MAD 100 000 ou plus si vous comptez en ressortir une partie, et gardez le formulaire pour votre départ. Laissez le drone à la maison. Si votre passeport ne figure pas sur la liste marocaine des pays exemptés de visa, consultez le portail du visa électronique avant de réserver quoi que ce soit d'autre.",
  "duration": "Préparez l'entrée avant de réserver ; choisissez la durée du séjour dans le guide du premier voyage",
  "base": "Arrivée à Marrakech, Casablanca, Fès ou Tanger en avion, ou à Tanger en ferry depuis l'Espagne",
- "season": "Les règles s'appliquent toute l'année. Le ramadan devrait commencer le 7 février 2027 ou aux alentours de cette date ; en dehors des centres touristiques, certains restaurants ferment pendant la journée.",
+ "season": "Les règles s'appliquent toute l'année. Le ramadan devrait commencer le 8 février 2027 ou aux alentours de cette date ; en dehors des centres touristiques, certains restaurants ferment pendant la journée.",
  "cta": "Vérifiez la date d'expiration de votre passeport au regard de la règle des six mois, réservez les premières nuits dans la ville où vous atterrissez, puis préparez l'itinéraire avec les guides du premier voyage et des transports.",
  "keywords": [
   "visa Maroc",
@@ -186,6 +186,10 @@
   {
    "label": "DFDS : ferry Tarifa–Tanger Ville",
    "supports": "DFDS n'exploite plus la ligne Tarifa–Tanger Ville ; le dernier départ a eu lieu le dimanche 4 mai 2025 ; les lignes Algésiras–Tanger Med et Algésiras–Ceuta continuent."
+  },
+  {
+   "label": "Diyanet (Turquie) : jours religieux 2027",
+   "supports": "Dates calculées : 1er ramadan 1448 le 8 février 2027, 29 ramadan le 8 mars 2027, Aïd el-Fitr le 9 mars 2027, Aïd el-Adha le 16 mai 2027, Nouvel An de l'hégire le 6 juin 2027, 1er rabi al-awwal 1449 le 3 août 2027 et 11 rabi al-awwal (Mevlid Kandili) le 13 août 2027, donc 12 rabi al-awwal vers le 14 août 2027 ; il ne s'agit pas d'une annonce marocaine."
   }
  ],
  "airport": {

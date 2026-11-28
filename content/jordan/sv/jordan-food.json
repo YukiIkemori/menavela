@@ -1,7 +1,7 @@
 {
  "lang": "sv",
  "source": "jordan-food",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Mat i Jordanien",
  "province": "Jordanien",
  "title": "Mat i Jordanien: mansaf, falafel och hummus, maqluba, zarb och knafeh",
@@ -11,7 +11,7 @@
  "answer": "Tillbringa två nätter i Amman för gatumaten och mansaf, och ät sedan beduinmaten i söder. I centrala Amman, ät falafel och hummus på Hashem och knafeh på Habibah i närheten, och ät mansaf till lunch på Jabri på Wasfi Al Tal Street. Boka en eftermiddagskurs på **Beit Sitti** i Jabal al-Weibdeh för att laga maqluba eller musakhan: den kostar **JOD 35 till 50** per person beroende på gruppens storlek och avslutas med en måltid i fyra rätter. I Wadi Musa kostar kvällskursen på **Petra Kitchen** **JOD 35** med middag. En natt i ett läger i Wadi Rum inkluderar en beduinmiddag, ibland zarb ur den underjordiska ugnen.",
  "duration": "Två nätter i Amman, sedan kvällarna i Wadi Musa och Wadi Rum på vägen söderut",
  "base": "Centrala Amman och Jabal al-Weibdeh för gatumat och en matlagningskurs; Wadi Musa och Wadi Rum för kvällsmåltiderna",
- "season": "Ramadan väntas börja den 7 februari 2027 eller runt det datumet. Under ramadan, ät, drick och rök inte offentligt mellan soluppgång och solnedgång. Iftar, kvällsmåltiden som bryter fastan, äts efter solnedgången.",
+ "season": "Ramadan väntas börja den 8 februari 2027 eller runt det datumet. Under ramadan, ät, drick och rök inte offentligt mellan soluppgång och solnedgång. Iftar, kvällsmåltiden som bryter fastan, äts efter solnedgången.",
  "cta": "Boka eftermiddagskursen på Beit Sitti till din andra dag i Amman och Petra Kitchen till en kväll i Wadi Musa.",
  "keywords": [
   "mat i Jordanien",
@@ -197,6 +197,10 @@
   {
    "label": "France Diplomatie: Jordanie, conseils aux voyageurs (fullständiga råd, PDF, på franska)",
    "supports": "Avrådan från resor, utom av tvingande skäl, till staden Ma'an, remsan intill den röda zonen, gränszonen mot de palestinska områdena, nordöstra Jordanien och staden Aqaba med omgivningar (robot- och drönarbeskjutning sedan 17 juli); avrådan från nattkörning utom av tvingande skäl, särskilt på Desert Highway, vägen längs Döda havet och vägen mellan Amman och Trebil."
+  },
+  {
+   "label": "Turkiets Diyanet: religiösa högtidsdagar 2027 (beräknade)",
+   "supports": "Beräknade datum: 1 ramadan den 8 februari 2027, första dagen av eid al-fitr den 9 mars, Arafadagen den 15 maj och första dagen av eid al-adha den 16 maj, 1 muharram 1449 den 6 juni och 1 rabi al-awwal den 3 augusti 2027; inte ett jordanskt tillkännagivande."
   }
  ],
  "airport": {
@@ -228,7 +232,11 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
+ },
+ "experience": {
+  "text": "I februari 2018 var min första måltid i Amman mansaf. Till den kom en skål varm yoghurtsås som jag trodde var en soppa, och jag tyckte inte om den. En servitör berättade sedan att man häller den över riset och lammet, men jag föredrog ändå rätten utan den. Knafeh var den efterrätt jag tyckte bäst om: mjuk, kladdig och mycket söt. På en finare restaurang i Amman beställde jag kubbeh nayyeh, rå lammfärs, och åt den med vitlökskräm; det var det godaste jag åt i Jordanien. De flesta jordanska sötsaker jag provade smakade framför allt sockerlag, vilket passade mig bra.",
+  "alt": "En tallrik mansaf i Amman: lamm på gult ris med tunt bröd"
  }
 }

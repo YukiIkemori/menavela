@@ -1,7 +1,7 @@
 {
  "lang": "es",
  "source": "jordan-food",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "La comida de Jordania",
  "province": "Jordania",
  "title": "La comida de Jordania: mansaf, falafel y hummus, maqluba, zarb y knafeh",
@@ -11,7 +11,7 @@
  "answer": "Pasa dos noches en Amán para la comida callejera y el mansaf, y después come la comida beduina en el sur. En el centro de Amán, toma falafel y hummus en Hashem y knafeh en Habibah, muy cerca, y almuerza mansaf en Jabri, en Wasfi Al Tal Street. Reserva una clase de tarde en **Beit Sitti**, en Jabal al-Weibdeh, para cocinar maqluba o musakhan: cuesta de **JOD 35 a 50** por persona según el tamaño del grupo y termina con una comida de cuatro platos. En Wadi Musa, la clase de la tarde-noche de **Petra Kitchen** cuesta **JOD 35** con cena. Una noche en un campamento de Wadi Rum incluye una cena beduina, a veces zarb del horno subterráneo.",
  "duration": "Dos noches en Amán y después las noches de Wadi Musa y Wadi Rum de camino al sur",
  "base": "El centro de Amán y Jabal al-Weibdeh para la comida callejera y una clase de cocina; Wadi Musa y Wadi Rum para las cenas",
- "season": "Se espera que el Ramadán empiece el 7 de febrero de 2027 o en torno a esa fecha. Durante el Ramadán, no comas, bebas ni fumes en público entre la salida y la puesta del sol. El iftar, la comida de la noche con la que se rompe el ayuno, llega tras la puesta de sol.",
+ "season": "Se espera que el Ramadán empiece el 8 de febrero de 2027 o en torno a esa fecha. Durante el Ramadán, no comas, bebas ni fumes en público entre la salida y la puesta del sol. El iftar, la comida de la noche con la que se rompe el ayuno, llega tras la puesta de sol.",
  "cta": "Reserva la clase de tarde de Beit Sitti para tu segundo día en Amán y Petra Kitchen para una noche en Wadi Musa.",
  "keywords": [
   "comida de Jordania",
@@ -197,6 +197,10 @@
   {
    "label": "France Diplomatie: Jordanie, conseils aux voyageurs (recomendaciones completas, PDF, en francés)",
    "supports": "Desaconseja viajar, salvo por un motivo imperativo, a la ciudad de Ma'an, la franja junto a la zona roja, la zona fronteriza con los territorios palestinos, el noreste y la ciudad de Áqaba y sus alrededores (misiles y drones lanzados desde el 17 de julio); desaconseja conducir de noche salvo por motivos imperativos, sobre todo en la Autopista del Desierto, la carretera del mar Muerto y la carretera de Amán a Trebil."
+  },
+  {
+   "label": "Diyanet de Turquía: días religiosos de 2027 (calculados)",
+   "supports": "Fechas calculadas: 1 de ramadán el 8 de febrero de 2027, primer día del Eid al-Fitr el 9 de marzo, Día de Arafat el 15 de mayo y primer día del Eid al-Adha el 16 de mayo, 1 de muharram de 1449 el 6 de junio y 1 de rabi al-awwal el 3 de agosto de 2027; no es un anuncio jordano."
   }
  ],
  "airport": {
@@ -228,7 +232,11 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
+ },
+ "experience": {
+  "text": "En febrero de 2018 mi primera comida en Amán fue mansaf. Venía con un cuenco de salsa de yogur caliente que tomé por una sopa, y no me gustó. Un camarero me explicó entonces que se vierte sobre el arroz y el cordero, pero aun así preferí el plato sin ella. El knafeh fue el postre que más me gustó: blando, pegajoso y muy dulce. En un restaurante elegante de Amán pedí kubbeh nayyeh, cordero picado crudo, y lo comí con crema de ajo; fue lo mejor que comí en Jordania. La mayoría de los dulces jordanos que probé sabían sobre todo a almíbar, y eso a mí me gustaba.",
+  "alt": "Un plato de mansaf en Amán: cordero sobre arroz amarillo con pan plano fino"
  }
 }

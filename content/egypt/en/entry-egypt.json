@@ -69,7 +69,7 @@
       "asOf": "2026-11-28",
       "paragraphs": [
         "**From Israel at Taba.** The border tax at the crossing from Eilat depends on how far you go. Staying in Taba costs a USD 20 border tax for a stamp of up to 15 days. Going further into Sinai, Sharm el-Sheikh included, costs a USD 120 border tax for the same 15-day stamp. Travelling beyond Sinai, including flying on from Cairo or Hurghada, needs the USD 120 tax, a USD 30 visa and a letter of guarantee from a travel agent for about USD 20 to 25; all three are sold at the crossing. A car adds about USD 100 plus parking. Fees at Taba have risen at short notice since March 2026, so the UK suggests carrying at least USD 170 in cash per person, with extra for other costs. All payments are in cash, and the ATMs at the crossing are unreliable and give only Egyptian pounds. The crossing can close at short notice because of the conflict in Israel and Palestine.",
-        "**From Jordan by ferry.** Arab Bridge Maritime sails between Aqaba Passenger Terminal and Nuweiba port on a regular weekly schedule; the crossing takes 2.5 to 3.5 hours depending on the sea, and the operator asks passengers to be at the port three hours before departure. Fares depend on the passenger and ticket type: check them and the sailing on the operator's site 24 hours before you travel, and allow for Jordan's JOD 10 departure fee at Aqaba. Ferries also link Aqaba with Taba Heights, on a separate ticket. On arrival you get either the free 15-day South Sinai stamp or a full visa for the rest of Egypt, sold at the port terminal: USD 30 at Nuweiba and USD 35 at Taba Heights, often payable only in cash.",
+        "**From Jordan by ferry.** Arab Bridge Maritime sails every day between Aqaba Passenger Terminal and Nuweiba port; the crossing takes 2.5 to 3.5 hours depending on the sea, and the operator asks passengers to be at the port three hours before departure. Fares depend on the passenger and ticket type: check them and the sailing on the operator's site 24 hours before you travel, and allow for Jordan's JOD 10 departure fee at Aqaba. Ferries also link Aqaba with Taba Heights, on a separate ticket. On arrival you get either the free 15-day South Sinai stamp or a full visa for the rest of Egypt, sold at the port terminal: USD 30 at Nuweiba and USD 35 at Taba Heights, often payable only in cash.",
         "**From Sudan.** The two land crossings, Qustul and Argeen, have almost no facilities and no longer sell visas on arrival. Visas come from the Egyptian consulate in Wadi Halfa, and approval can take six months or more.",
         "**From Libya and Gaza.** The UK advises against all travel within 20 km of the Libyan border, except the town of El Salloum, where it advises against all but essential travel. The Rafah crossing from Gaza is closed.",
         "A stamp from Taba, Nuweiba or another crossing that borders Israel can show that you came from Israel. Some Arab countries have refused entry to travellers with such stamps. If your trip continues to other countries in the region, plan the order of the borders with that in mind."
@@ -144,7 +144,7 @@
     "cairo"
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "review": {
     "status": "published",
     "notes": [
@@ -157,9 +157,10 @@
       "[Superseded by the 2026-11-28 consistency sweep: the site build no longer stops on stub files] Gate: article_check reports only 'published without review.factCheckedOn', expected for a draft (the reviewer sets it). edition_lint: 0 errors, 0 warnings for this file. The full site build failed at the time because other writers' in-progress files lacked a name field.",
       "Inline links target transport-egypt, money-egypt and health-and-safety-egypt, written in parallel by other writers; if a target is missing at review, drop the link.",
       "Prechecked by Claude (Opus) on 2026-11-28: 91 claims (ok 74, general 17; fixed 11 over two rounds, softened 0, removed 0, unverifiable 0); voice rewritten; open: the Cairo digital visa's cash option at bank counters rests only on the German Foreign Office (FCDO says card only) and is attributed in the text, as in the other Egypt guides; the earlier notes that no page says whether US citizens can buy a visa on arrival, and that only Cairo and Sharm el-Sheikh sell it, are superseded by the Egyptian consulate in London (visa on arrival at any Egyptian port of entry for the nationalities listed); the 'Cross-guide' note on money-egypt is settled by the shared FCDO/German Foreign Office wording; 'e-visas valid for up to three months' no longer says 'from issue' (FCDO gives no start point); e-visa length of stay still unpublished.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes (licences checked on each Commons file page), checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/egypt.md. Blocked, never got around: whc.unesco.org (403), viator.com (403), onda-style bot walls; Sinai, Siwa/Western Desert and Marsa Alam are outside this edition by decision."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes (licences checked on each Commons file page), checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/egypt.md. Blocked, never got around: whc.unesco.org (403), viator.com (403), onda-style bot walls; Sinai, Siwa/Western Desert and Marsa Alam are outside this edition by decision.",
+      "2026-11-29 corrections: Aqaba-Nuweiba ferry given as daily, as on AB Maritime's home page and in jordan/aqaba (the operator's FAQ page still says 'regular weekly schedule'); home-page source added; the reader is still told to check the sailing."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   },
@@ -234,6 +235,12 @@
       "label": "Experience Egypt (Egyptian Tourism Authority): useful information",
       "url": "https://www.experienceegypt.eg/en/UsefulInfo",
       "supports": "Ride-hailing apps widely used in Greater Cairo and Alexandria; taxis required by law to have a working meter; list of international airports (Cairo, Sphinx, Hurghada, Marsa Alam, Sharm el-Sheikh, Taba, Luxor, Aswan, Borg al-Arab and others); Cairo Airport Shuttle Bus hotline 19970.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "AB Maritime (Arab Bridge Maritime): home page (Arabic)",
+      "url": "https://abmaritime.com.jo",
+      "supports": "Regular daily passenger trips between Aqaba port and Nuweiba port in Egypt; passengers at the port three hours before departure; extra fees for same-day bookings; the Jordanian departure tax is not included in the ticket; Aqaba-Nuweiba departs 23:30, arrives 02:30, daily; USD 85 one way and USD 150 return for passengers over two years old.",
       "checkedOn": "2026-11-28"
     }
   ],

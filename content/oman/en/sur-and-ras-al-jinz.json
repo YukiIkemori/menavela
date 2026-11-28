@@ -25,7 +25,7 @@
       "title": "Sleeping at the reserve or in Sur",
       "paragraphs": [
         "**Sleep at the reserve** if the turtles are the reason for the trip. The Ras al Jinz Turtle Reserve has 17 air-conditioned twin or double rooms and two bunk-bed rooms of its own, and 15 air-conditioned eco-tents on a small hill nearby, all with their own bathroom. Their rates include the buffet breakfast, both turtle walks and the visitor centre, and they change with the season and the day of the week. The dawn walk is then a short walk from your room.",
-        "**Sleep in Sur** if you want the town and its restaurants, or the reserve is full. From Sur you drive out past Ras al Hadd, about 35 km from the town centre, for the 21:00 walk and back after it; few readers will want to repeat the drive for the 05:00 walk as well.",
+        "**Sleep in Sur** if you want the town and its restaurants, or the reserve is full. From Sur you drive out past Ras al Hadd, about 35 km from the town centre, for the 21:00 walk and back after it, in the dark, so drive slowly; few readers will want to repeat the drive for the 05:00 walk as well.",
         "Our [where-to-stay guide](oman/where-to-stay-oman) names hotels in Sur with their rates, and the [seven-day route](oman/oman-7-days) puts this night between the Wahiba Sands and the coast road back to Muscat."
       ]
     },
@@ -186,7 +186,7 @@
   "stayProfile": "nature",
   "stayText": "Compare rooms in {places}. Sleep at Ras al Jinz for both turtle walks, or in Sur for the town and the evening walk.",
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "review": {
     "status": "published",
     "notes": [
@@ -203,7 +203,8 @@
       "Precheck claims 2026-11-28 (Claude): Sur-Ras al Jinz 45 km (OSRM) cut everywhere, replaced by Experience Oman's Ras al Hadd about 35 km from Sur; reserve prices dated 'January 2026' (HTTrack mirror of 28 Jan 2026); the accommodation page's '31 units' contradicts its 17+2+15 rooms, so no total is given; Bibi Maryam corrected (she built it; her husband died around 1311); Bimmah facts attributed to the Oman Observer with dates (no official page); unsourced filler removed (white houses, wooden hulls, pits, headlight request, guides in the dark, Wadi Shab cash boat, lamb or goat). Fath Al Khair: page lists Friday-Saturday 09:00-17:00 and 'closed on Fridays'; guide keeps Saturday 09:00-17:00, closed Fridays. Germany advisory clause: auswaertiges-amt.de bot wall on this check, not bypassed.",
       "Prechecked by Claude (Opus) on 2026-11-28: 79 claims (ok 60, general 18, fixed 24, softened 1, removed 0, unverifiable 1; the fixed and softened are round-1 sentences now replaced); voice rewritten (10 strings: answer split, flash rule and booking split into one idea per sentence, wadi flood caution moved from Bimmah to Wadi Shab, cost lead as a full sentence, Bimmah 120 km kept attributed to the Oman Observer); open: Germany advisory clause unverifiable (auswaertiges-amt.de bot wall, not bypassed; 'abgeraten' vs 'dringend abgeraten' unchecked), Fath Al Khair Friday-Saturday vs 'closed on Fridays' conflict on the ministry page, Bimmah opening state rests on the Oman Observer only, reserve prices from the 28 Jan 2026 site mirror, Viator offer URL unopened.",
       "Consistency sweep 2026-11-28 (Claude): shuwa food item now ‘up to 48 hours’ (Experience Oman About Oman, source added), as in oman-food and wahiba-sands; advisory sentence already shared.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/oman.md. Unreachable from here, never got around: mwasalat.om (connection reset), nfc.om (proxy 502), rohmuscat.org.om (TLS), visitdubai/Cloudflare-walled pages."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/oman.md. Unreachable from here, never got around: mwasalat.om (connection reset), nfc.om (proxy 502), rohmuscat.org.om (TLS), visitdubai/Cloudflare-walled pages.",
+      "2026-11-29 corrections: the drive back from the 21:00 turtle walk is named as a drive in the dark, as in oman-7-days."
     ],
     "factCheckedOn": "2026-11-28",
     "photosApprovedOn": "2026-11-28",

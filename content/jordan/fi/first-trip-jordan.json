@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "first-trip-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Ensimmäinen matka Jordaniaan",
  "province": "Amman",
  "title": "Ensimmäinen Jordanian-matka: viikko vai kymmenen päivää, Jordan Pass ja reitti",
@@ -55,7 +55,7 @@
    "title": "Valitse vuodenaika",
    "paragraphs": [
     "Kevät ja syksy ovat parhaat vuodenajat: Akaban talouserityisalueen viranomaisen mukaan ne ovat Wadi Rumin ihanteelliset vuodenajat lämpimine, aurinkoisine päivineen ja luonnonkukkineen. Kesällä päivälämpötilat Wadi Rumissa nousevat noin 34°C:seen. Marraskuusta maaliskuuhun sadekausi tuo wadeihin tulvariskin, ja Jordanian hallitus antaa toisinaan tulvavaroituksia Jordanin laaksoon. Runsas lumi voi saartaa autoja ja tukkia vuoristoteitä myös Petran ympäristössä. Talviaikana 1. maaliskuuta 2027 asti Petra aukeaa klo 06:30 ja sulkeutuu klo 17:00. Petra ei ole vielä julkaissut kesän 2027 aukioloaikojaan; kesällä 2026 kohde aukesi klo 06:00 ja sulkeutui klo 18:00, joten aloita kesällä aikaisin.",
-    "Ramadanin aikana syöminen, juominen ja tupakointi julkisesti päivänvalossa on kielletty, ja vierailijoita pyydetään pidättäytymään myös. Alkoholia myydään silloin vain suuremmissa hotelleissa. Kanadan arvion mukaan ramadan 2027 alkaa 7. helmikuuta tai sen tienoilla. [Paras matka-aika -opas](jordan/best-time-jordan) käy läpi kuukausi kuukaudelta, ja [juhlaopas](jordan/festivals-and-events-jordan) luettelee pyhäpäivät."
+    "Ramadanin aikana syöminen, juominen ja tupakointi julkisesti päivänvalossa on kielletty, ja vierailijoita pyydetään pidättäytymään myös. Alkoholia myydään silloin vain suuremmissa hotelleissa. Ramadanin 2027 odotetaan alkavan 8. helmikuuta tai sen tienoilla. [Paras matka-aika -opas](jordan/best-time-jordan) käy läpi kuukausi kuukaudelta, ja [juhlaopas](jordan/festivals-and-events-jordan) luettelee pyhäpäivät."
    ]
   },
   {
@@ -257,6 +257,10 @@
   {
    "label": "Jordan Tourism Board: lentoasemat",
    "supports": "Queen Alian kansainvälinen lentoasema 35 km Ammanista etelään; taksi Ammanin keskustaan noin 30-45 minuuttia ja noin JOD 15; bussit keskustan linja-autoasemalle puolen tunnin välein."
+  },
+  {
+   "label": "Turkin uskonasioiden virasto (Diyanet): vuoden 2027 uskonnolliset päivät (laskettu)",
+   "supports": "Lasketut päivämäärät: 1. ramadan 8. helmikuuta 2027, eid al-fitrin ensimmäinen päivä 9. maaliskuuta, arafapäivä 15. toukokuuta ja eid al-adhan ensimmäinen päivä 16. toukokuuta, 1. muharram 1449 6. kesäkuuta ja 1. rabi al-awwal 3. elokuuta 2027; ei Jordanian ilmoitus."
   }
  ],
  "airport": {
@@ -288,7 +292,7 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
  }
 }

@@ -50,9 +50,25 @@
     -5.987,
     31.373
    ],
-   "name": "Dades gorges",
+   "name": "Night on the road",
    "label": "s",
-   "nights": 1
+   "nights": 1,
+   "names": {
+    "de": "Nacht unterwegs",
+    "fr": "Nuit sur la route",
+    "it": "Notte lungo la strada",
+    "es": "Noche en ruta",
+    "sv": "Natt längs vägen",
+    "nl": "Nacht onderweg",
+    "da": "Nat undervejs",
+    "no": "Natt underveis",
+    "fi": "Yö matkan varrella",
+    "pl": "Noc w drodze",
+    "pt": "Noite na estrada",
+    "cs": "Noc na cestě",
+    "hu": "Éjszaka úton",
+    "ro": "Noapte pe drum"
+   }
   },
   {
    "id": "marrakech",

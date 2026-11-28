@@ -1,7 +1,7 @@
 {
  "lang": "de",
  "source": "egypt-trip-cost",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Reisekosten für Ägypten",
  "province": "Ägypten",
  "title": "Was kosten 10 Tage Ägypten? Drei Budgets für zwei Personen",
@@ -97,7 +97,7 @@
   {
    "title": "Abu Simbel und was hinzukommt",
    "paragraphs": [
-    "**Abu Simbel.** Um es einzubauen, verbringt unser Zehn-Tage-Reiseplan zwei Nächte in Assuan und eine in Hurghada. Diese Nacht von Hurghada nach Assuan zu verlegen kostet im günstigen Niveau USD 25 mehr pro Zimmer, in der Mittelklasse etwa gleich viel und im Komfortniveau USD 27 weniger. Die Fahrt ab Assuan beträgt etwa 280 km pro Strecke. Die private Tour auf der Straße ab Assuan von Luxor and Aswan Travel, von der Abholung am Hotel um 04:30 Uhr bis zur Rückkehr um 12:30 Uhr, mit ägyptologischem Reiseleiter und Eintrittsgeldern, kostet USD 200 pro Erwachsenem, wenn zwei gemeinsam buchen (EGP 10.980), der Tag kostet zwei Personen also etwa EGP 22.000 zusätzlich. Wenn Sie auf eigene Faust fahren, kostet die Eintrittskarte EGP 750 für einen ausländischen Erwachsenen oder EGP 1.200 am 22. Februar und am 22. Oktober, wenn die Sonne das innere Heiligtum erreicht. Unser [Abu-Simbel-Ratgeber](egypt/abu-simbel) vergleicht die Anreise auf der Straße und mit dem Flugzeug.",
+    "**Abu Simbel.** Um es einzubauen, verbringt unser Zehn-Tage-Reiseplan zwei Nächte in Assuan und eine in Hurghada. Diese Nacht von Hurghada nach Assuan zu verlegen kostet im günstigen Niveau USD 25 mehr pro Zimmer, in der Mittelklasse etwa gleich viel und im Komfortniveau USD 27 weniger. Die Fahrt ab Assuan beträgt etwa 280 km pro Strecke. Die private Tour auf der Straße ab Assuan von Luxor and Aswan Travel, von der Abholung am Hotel um 04:30 Uhr bis zur Rückkehr um 12:30 Uhr, mit ägyptologischem Reiseleiter und Eintrittsgeldern, kostet USD 200 pro Erwachsenem, wenn zwei gemeinsam buchen (EGP 10.980), der Tag kostet zwei Personen also etwa EGP 22.000 zusätzlich. Wenn Sie auf eigene Faust fahren, kostet die Eintrittskarte EGP 750 für einen ausländischen Erwachsenen oder EGP 1.200 am 22. Februar und am 22. Oktober, wenn die Sonne das innere Heiligtum erreicht. Diese Tour auf der Straße beginnt im Dunkeln, und die britische und die französische Regierung raten von Fahrten auf der Straße außerhalb der Städte bei Nacht ab; unser [Abu-Simbel-Ratgeber](egypt/abu-simbel) vergleicht die Anreise auf der Straße und mit dem Flugzeug.",
     "**Mahlzeiten außerhalb des Schiffs.** Die Mahlzeiten an den sechs Tagen an Land kommen auf jedem Niveau hinzu. Straßenessen ist günstig: Eine Portion Ful wi Ta'ameya kostet an einem Imbisswagen in Downtown Kairo EGP 10 und eine Schachtel Koshari in einem Koshari-Restaurant EGP 20 bis 40, ein Tag mit Straßenessen kommt also auf etwa EGP 90 pro Person. Für die sechs Tage rechnen wir im günstigen Niveau etwa EGP 625 pro Person und Tag, den Preis eines ägyptischen Mittag- und Abendessens im Restaurant in Luxor aus unserem Essens-Ratgeber, mit Frühstück im Hotel: EGP 3.750 pro Person, womit das günstige Niveau auf etwa EGP 94.700 pro Person steigt. Die Mittelklasse rechnet mit EGP 800 pro Tag, der Schätzung unseres Sieben-Tage-Reiseplans: EGP 4.800 pro Person oder etwa EGP 103.900 pro Person, wie in unserem Zehn-Tage-Reiseplan. Im Komfortniveau rechnen Sie die eigenen Preise der Hotelrestaurants zu mindestens diesen EGP 4.800 hinzu. Taxis in Kairo, etwa die Fahrt von Downtown nach Gizeh und zurück an Tag 2, sind nicht in den Summen enthalten: Uber und Careem zeigen jeden Fahrpreis in der App, bevor Sie bestätigen. Auch die letzte Fahrt von einem Hotel in Hurghada zum Flughafen kommt hinzu; Ihr Hotel nennt Ihnen den Preis für den Flughafenwagen.",
     "**Die Flüge und das Visum.** Ein Hin- und Rückflug London–Kairo kostet auf der Streckenseite von KAYAK ab etwa GBP 300 und im Schnitt etwa GBP 400; damit kommt die Reise auf etwa GBP 1.660 pro Person im günstigen Niveau, GBP 1.780 in der Mittelklasse und GBP 2.370 im Komfortniveau. Für den Heimflug ab Hurghada brauchen Sie ein Gabelflugticket oder an Tag 10 einen Inlandsflug von Hurghada nach Kairo, typischerweise USD 72–115 für die einfache Strecke. Inhaber eines britischen Reisepasses brauchen in der Regel ein Visum: USD 30 in bar an den Schaltern an anderen Flughäfen oder am Internationalen Flughafen Kairo ein digitales Visum für USD 36, mit Karte an den Automaten oder in bar an den Bankschaltern; der [Einreise-Ratgeber](egypt/entry-egypt) erklärt das E-Visum und die anderen Möglichkeiten."
    ]
@@ -372,6 +372,14 @@
   {
    "label": "Careem Ägypten: Fahrten",
    "supports": "Careem in Kairo, Gizeh, Alexandria und anderen großen Städten verfügbar; der Fahrpreis wird vor der Bestätigung angezeigt."
+  },
+  {
+   "label": "Britisches Außenministerium (FCDO): Ägypten, Sicherheit",
+   "supports": "Fahren Sie nachts nicht außerhalb der großen Städte und Ferienorte."
+  },
+  {
+   "label": "France Diplomatie: Égypte, sécurité (Ägypten, Sicherheit)",
+   "supports": "Von Fahrten bei Nacht außerhalb der Städte und touristischen Stätten, mit dem Privatwagen oder dem Bus, auch wenn sie über eine seriöse Agentur gebucht sind, wird ausdrücklich abgeraten; von der gesamten Grenzzone zum Sudan, einschließlich der Straße südlich von Abu Simbel in Richtung Sudan, wird abgeraten."
   }
  ],
  "airport": {

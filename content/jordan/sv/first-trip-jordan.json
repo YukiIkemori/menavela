@@ -1,7 +1,7 @@
 {
  "lang": "sv",
  "source": "first-trip-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Första resan till Jordanien",
  "province": "Amman",
  "title": "Första resan till Jordanien: sju eller tio dagar, Jordan Pass och rutten",
@@ -55,7 +55,7 @@
    "title": "Välj årstid",
    "paragraphs": [
     "Våren och hösten är de bästa årstiderna: Aqaba Special Economic Zone Authority kallar dem de idealiska årstiderna i Wadi Rum, med varma, soliga dagar och vilda blommor. Sommarens högsta temperaturer i Wadi Rum når runt 34 °C. Från november till mars medför regnperioden risk för plötsliga översvämningar i wadierna, och den jordanska regeringen utfärdar ibland översvämningsvarningar i Jordandalen. Kraftigt snöfall kan få bilar att fastna och blockera bergsvägar, även kring Petra. Under vinteröppettiderna, till och med 1 mars 2027, öppnar Petra klockan 06:30 och stänger klockan 17:00. Petra har ännu inte publicerat sina öppettider för sommaren 2027; sommaren 2026 öppnade platsen klockan 06:00 och stängde klockan 18:00, så börja tidigt på sommaren.",
-    "Under ramadan är det förbjudet att äta, dricka och röka offentligt under dagtid, och besökare uppmanas att också avstå. Alkohol säljs då bara på större hotell. Kanada räknar med att ramadan 2027 börjar den 7 februari eller runt det datumet. [Guiden om bästa restid](jordan/best-time-jordan) går igenom månad för månad, och [festivalguiden](jordan/festivals-and-events-jordan) listar helgdagarna."
+    "Under ramadan är det förbjudet att äta, dricka och röka offentligt under dagtid, och besökare uppmanas att också avstå. Alkohol säljs då bara på större hotell. Ramadan 2027 väntas börja den 8 februari eller runt det datumet. [Guiden om bästa restid](jordan/best-time-jordan) går igenom månad för månad, och [festivalguiden](jordan/festivals-and-events-jordan) listar helgdagarna."
    ]
   },
   {
@@ -257,6 +257,10 @@
   {
    "label": "Jordan Tourism Board: flygplatser",
    "supports": "Queen Alia International Airport 35 km söder om Amman; taxi till centrala Amman ungefär 30–45 minuter och ungefär JOD 15; skyttelbussar till busstationen i centrum varje halvtimme."
+  },
+  {
+   "label": "Turkiets Diyanet: religiösa högtidsdagar 2027 (beräknade)",
+   "supports": "Beräknade datum: 1 ramadan den 8 februari 2027, första dagen av eid al-fitr den 9 mars, Arafadagen den 15 maj och första dagen av eid al-adha den 16 maj, 1 muharram 1449 den 6 juni och 1 rabi al-awwal den 3 augusti 2027; inte ett jordanskt tillkännagivande."
   }
  ],
  "airport": {
@@ -288,7 +292,7 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
  }
 }

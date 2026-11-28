@@ -1,7 +1,7 @@
 {
  "lang": "de",
  "source": "entry-morocco",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Einreise nach Marokko",
  "province": "Marokko",
  "title": "Einreise nach Marokko: visumfrei, Passregeln, Bargeldgrenzen und Zoll",
@@ -11,7 +11,7 @@
  "answer": "Inhaber britischer, US-amerikanischer, kanadischer, australischer und EU-Pässe können Marokko zu touristischen Zwecken bis zu 90 Tage ohne Visum besuchen. Reisen Sie mit einem Reisepass, der noch mindestens sechs Monate nach dem Tag gültig ist, an dem Sie Marokko verlassen: Damit erfüllen Sie die Regeln des Vereinigten Königreichs, der USA, Deutschlands und Kanadas. Laut Deutschland werden Reisende, die nur einen Personalausweis haben, zurückgewiesen; reisen Sie daher mit Ihrem Reisepass. Sie dürfen höchstens MAD 2.000 in Dirham-Banknoten nach Marokko ein- oder aus Marokko ausführen. Melden Sie Devisen im Wert von MAD 100.000 oder mehr bei der Ankunft beim Zoll an, wenn Sie einen Teil davon wieder ausführen wollen, und bewahren Sie das Formular für die Ausreise auf. Lassen Sie die Drohne zu Hause. Wenn Ihr Reisepass nicht auf der marokkanischen Liste der visumfreien Staaten steht, prüfen Sie das E-Visum-Portal, bevor Sie irgendetwas anderes buchen.",
  "duration": "Einreiseplanung vor der Buchung; die Aufenthaltsdauer wählen Sie im Ratgeber für die erste Reise",
  "base": "Ankunft per Flug in Marrakesch, Casablanca, Fès oder Tanger oder per Fähre aus Spanien in Tanger",
- "season": "Die Regeln gelten das ganze Jahr. Der Ramadan beginnt voraussichtlich am oder um den 7. Februar 2027; außerhalb der touristischen Zentren haben manche Restaurants tagsüber geschlossen.",
+ "season": "Die Regeln gelten das ganze Jahr. Der Ramadan beginnt voraussichtlich am oder um den 8. Februar 2027; außerhalb der touristischen Zentren haben manche Restaurants tagsüber geschlossen.",
  "cta": "Prüfen Sie das Ablaufdatum Ihres Reisepasses anhand der Sechsmonatsregel, buchen Sie die ersten Nächte in der Stadt, in die Sie fliegen, und planen Sie dann die Route mit den Ratgebern für die erste Reise und zum Verkehr.",
  "keywords": [
   "Marokko Visum",
@@ -186,6 +186,10 @@
   {
    "label": "DFDS: Fähre Tarifa–Tanger Ville",
    "supports": "DFDS bedient die Strecke Tarifa–Tanger Ville nicht mehr; die letzte Abfahrt war am Sonntag, dem 4. Mai 2025; Algeciras–Tanger Med und Algeciras–Ceuta werden weiter bedient."
+  },
+  {
+   "label": "Diyanet (Türkei): religiöse Tage 2027",
+   "supports": "Berechnete Daten: 1. Ramadan 1448 am 8. Februar 2027, 29. Ramadan am 8. März 2027, Eid al-Fitr am 9. März 2027, Eid al-Adha am 16. Mai 2027, Hidschri-Neujahr am 6. Juni 2027, 1. Rabi al-Awwal 1449 am 3. August 2027 und 11. Rabi al-Awwal (Mevlid Kandili) am 13. August 2027, also 12. Rabi al-Awwal um den 14. August 2027; keine marokkanische Bekanntmachung."
   }
  ],
  "airport": {

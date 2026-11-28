@@ -9,7 +9,7 @@
   "answer": "Spend two nights in Amman for the street food and mansaf, then eat the Bedouin food in the south. In Downtown Amman, have falafel and hummus at Hashem and knafeh at Habibah nearby, and have mansaf for lunch at Jabri on Wasfi Al Tal Street. Book an afternoon class at **Beit Sitti** in Jabal al-Weibdeh to cook maqluba or musakhan: it costs **JOD 35 to 50** a person by group size and ends with a four-course meal. In Wadi Musa, the evening class at **Petra Kitchen** costs **JOD 35** with dinner. A Wadi Rum camp night includes a Bedouin dinner, sometimes zarb from the underground oven.",
   "duration": "Two nights in Amman, then the evenings in Wadi Musa and Wadi Rum on the way south",
   "base": "Downtown Amman and Jabal al-Weibdeh for street food and a cooking class; Wadi Musa and Wadi Rum for the evening meals",
-  "season": "Ramadan is expected to begin on or around 7 February in 2027. During Ramadan, do not eat, drink or smoke in public between sunrise and sunset. Iftar, the evening meal that breaks the fast, follows sunset.",
+  "season": "Ramadan is expected to begin on or around 8 February in 2027. During Ramadan, do not eat, drink or smoke in public between sunrise and sunset. Iftar, the evening meal that breaks the fast, follows sunset.",
   "searchIntent": "What to eat in Jordan: mansaf, falafel and hummus, knafeh, maqluba, musakhan and zarb, where to try them and what cooking classes cost",
   "keywords": [
     "Jordan food",
@@ -152,7 +152,7 @@
     "jordan-food-5"
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "sources": [
     {
       "label": "Jordan Tourism Board: Feasting in Jordan",
@@ -267,6 +267,12 @@
       "url": "https://www.diplomatie.gouv.fr/files/files/pdf/cav/Jordanie%20-%20Minist%C3%A8re%20de%20l%27Europe%20et%20des%20Affaires%20%C3%A9trang%C3%A8res.pdf",
       "supports": "Against travel except for an imperative reason to the city of Ma'an, the strip beside the red zone, the border zone with the Palestinian territories, the north-east and the city of Aqaba and its surroundings (missile and drone fire since 17 July); night driving advised against except for imperative reasons, notably on the Desert Highway, the Dead Sea road and the Amman–Trebil road.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Turkish Diyanet: religious days of 2027 (calculated)",
+      "url": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+      "supports": "Calculated dates: 1 Ramadan on 8 February 2027, the first day of Eid al-Fitr on 9 March, the Day of Arafah on 15 May and the first day of Eid al-Adha on 16 May, 1 Muharram 1449 on 6 June and 1 Rabi al-Awwal on 3 August 2027; not a Jordanian announcement.",
+      "checkedOn": "2026-11-28"
     }
   ],
   "review": {
@@ -280,10 +286,23 @@
       "Facebook pages of Hashem and Habibah not opened (social media, likely login wall). Addresses beyond 'Downtown Amman' not given.",
       "No offers (Viator) added.",
       "Prechecked by Claude (Opus) on 2026-11-28: 31 claims (ok 15, fixed 12, softened 0, removed 0, unverifiable 0; general 4); voice rewritten; open: no dated menu prices for Hashem, Habibah or Jabri, so no per-day meal budget (talabat.com and Jordan Times 403); Beit Sitti's cook-and-dine page also shows an unlabelled 'Group 30 / Private 45' block, the text uses the booking page's per-person table (notes 2 and 4 above are superseded: prices are JOD 35-50 by group size, and the Wadi Rum Nomads camp page names zarb); Wadi Rum entry is the JTB foreigner fee JD 5, not the operator's JOD 7; Hashem/Habibah 'nearby' and the Roman Theatre 'short walk' carry no published distance.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, Phase B fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/jordan.md. Blocked, never got around: travel.state.gov, wadirum.jo, whc.unesco.org, customs.gov.jo, jerashfestival.jo, custodia.org."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, Phase B fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/jordan.md. Blocked, never got around: travel.state.gov, wadirum.jo, whc.unesco.org, customs.gov.jo, jerashfestival.jo, custodia.org.",
+      "2026-11-29 corrections: Ramadan 2027 start aligned with the site calendar, 'on or around 8 February' (Diyanet calculation, 1 Ramadan 1448 = 8 February 2027); Canada's page says on or around 7 February. This replaces the edition decision of 2026-11-28 for 7 February."
     ],
     "factCheckedOn": "2026-11-28",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
+  },
+  "experience": {
+    "section": 0,
+    "visited": "2018-02",
+    "text": "In February 2018 my first meal in Amman was mansaf. It came with a bowl of warm yoghurt sauce that I took for a soup, and I did not like it. A waiter then told me that it is poured over the rice and lamb, but I still preferred the dish without it. Knafeh was the dessert I liked best: soft, sticky and very sweet. At a formal restaurant in Amman I ordered kubbeh nayyeh, raw minced lamb, and ate it with garlic cream; it was the best thing I ate in Jordan. Most Jordanian sweets I tried tasted above all of syrup, which suited me.",
+    "alt": "A plate of mansaf in Amman: lamb on yellow rice with thin flatbread",
+    "photo": {
+      "id": "jordan-food-note",
+      "width": 1200,
+      "height": 675,
+      "source": "Yuki Ikemori's own photo, February 2018"
+    }
   }
 }

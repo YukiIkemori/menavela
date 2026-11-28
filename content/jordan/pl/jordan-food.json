@@ -1,7 +1,7 @@
 {
  "lang": "pl",
  "source": "jordan-food",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Kuchnia jordańska",
  "province": "Jordania",
  "title": "Kuchnia jordańska: mansaf, falafel i hummus, maqluba, zarb i knafeh",
@@ -11,7 +11,7 @@
  "answer": "Spędź dwie noce w Ammanie, by poznać jedzenie uliczne i mansaf, a potem jedz po beduińsku na południu. W centrum Ammanu zjedz falafel i hummus w Hashem, knafeh w pobliskiej Habibah, a na obiad mansaf w Jabri przy Wasfi Al Tal Street. Zarezerwuj popołudniowy kurs w **Beit Sitti** w Dżabal al-Webdeh, by ugotować maqlubę lub musachan: kosztuje **od JOD 35 do 50** za osobę zależnie od wielkości grupy i kończy się czterodaniowym posiłkiem. W Wadi Musie wieczorny kurs w **Petra Kitchen** kosztuje **JOD 35** z kolacją. Noc w obozie w Wadi Rum obejmuje beduińską kolację, czasem zarb z podziemnego pieca.",
  "duration": "Dwie noce w Ammanie, a potem wieczory w Wadi Musie i Wadi Rum w drodze na południe",
  "base": "Centrum Ammanu i Dżabal al-Webdeh na jedzenie uliczne i kurs gotowania; Wadi Musa i Wadi Rum na wieczorne posiłki",
- "season": "W 2027 roku ramadan ma się rozpocząć 7 lutego lub w okolicach tej daty. W czasie ramadanu nie jedz, nie pij i nie pal publicznie od wschodu do zachodu słońca. Iftar, wieczorny posiłek przerywający post, następuje po zachodzie słońca.",
+ "season": "W 2027 roku ramadan ma się rozpocząć 8 lutego lub w okolicach tej daty. W czasie ramadanu nie jedz, nie pij i nie pal publicznie od wschodu do zachodu słońca. Iftar, wieczorny posiłek przerywający post, następuje po zachodzie słońca.",
  "cta": "Zarezerwuj popołudniowy kurs w Beit Sitti na drugi dzień w Ammanie i Petra Kitchen na wieczór w Wadi Musie.",
  "keywords": [
   "kuchnia jordańska",
@@ -197,6 +197,10 @@
   {
    "label": "France Diplomatie: Jordanie, conseils aux voyageurs (pełne zalecenia, PDF, po francusku)",
    "supports": "Odradza podróże, z wyjątkiem ważnego powodu, do miasta Ma'an, pasa przy strefie czerwonej, strefy przygranicznej z terytoriami palestyńskimi, na północny wschód oraz do miasta Akaby i okolic (ostrzał rakietowy i dronowy od 17 lipca); odradza jazdę nocą z wyjątkiem ważnych powodów, zwłaszcza po Autostradzie Pustynnej, drodze nad Morzem Martwym i drodze Amman–Trebil."
+  },
+  {
+   "label": "Turecki Diyanet: dni religijne 2027 (obliczone)",
+   "supports": "Obliczone daty: 1 ramadanu 8 lutego 2027, pierwszy dzień Id al-Fitr 9 marca, Dzień Arafat 15 maja i pierwszy dzień Id al-Adha 16 maja, 1 muharramu 1449 6 czerwca i 1 rabi al-awwal 3 sierpnia 2027; nie jest to ogłoszenie jordańskie."
   }
  ],
  "airport": {
@@ -228,7 +232,11 @@
  "review": {
   "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translator": "Claude",
   "reviewedAt": "2026-11-28"
+ },
+ "experience": {
+  "text": "W lutym 2018 roku moim pierwszym posiłkiem w Ammanie był mansaf. Podano do niego miskę ciepłego sosu jogurtowego, który wziąłem za zupę, i nie smakował mi. Kelner powiedział mi potem, że polewa się nim ryż i jagnięcinę, ale i tak wolałem to danie bez niego. Z deserów najbardziej smakował mi knafeh: miękki, lepki i bardzo słodki. W eleganckiej restauracji w Ammanie zamówiłem kubbeh nayyeh, surową mieloną jagnięcinę, i zjadłem ją z kremem czosnkowym; była to najlepsza rzecz, jaką jadłem w Jordanii. Większość jordańskich słodyczy, których spróbowałem, smakowała przede wszystkim syropem, co mi odpowiadało.",
+  "alt": "Talerz mansafu w Ammanie: jagnięcina na żółtym ryżu z cienkim chlebem"
  }
 }
