@@ -6,8 +6,8 @@
  "province": "Muscat",
  "title": "Muscat på to dager: Stormoskeen, Mutrah og gamle Muscat",
  "description": "Planlegg to netter i Muscat: Stormoskeens besøkstider om morgenen, souken og strandpromenaden i Mutrah, fortene og museet i gamle Muscat, Qurum og hvor du bør bo.",
- "searchIntent": "Planlegg to netter i Muscat med åpningstider og inngangsbillett for Sultan Qaboos Grand Mosque, Mutrah Souq og strandpromenaden, gamle Muscat, Nasjonalmuseet, Qurum og Daymaniyat-øyene",
- "intro": "Muscat er en rekke bukter mellom nakne, brune fjell og Omanbukta, og byens severdigheter ligger i tre av dem. Sultan Qaboos Grand Mosque står inne i landet ved hovedveien inn til hovedstaden, bygd av indisk sandstein under en 50 meter høy kuppel. Mutrah er den gamle havnen, en buet strandpromenade med en souk bak og et fort ovenfor. Gamle Muscat, en kort kjøretur lenger øst, er en liten bukt omgitt av murer med Al Alam-palasset, to fort fra portugisisk tid og Nasjonalmuseet. To netter gir tid til hver av dem og lar kveldene være til strandpromenaden, før du drar inn i landet til Nizwa eller sørover langs kysten til Sur.",
+ "searchIntent": "Planlegg to netter i Muscat med åpningstider og inngangsbillett for Sultan Qaboos store moské, Mutrah Souq og strandpromenaden, gamle Muscat, Nasjonalmuseet, Qurum og Daymaniyat-øyene",
+ "intro": "Muscat er en rekke bukter mellom nakne, brune fjell og Omanbukta, og byens severdigheter ligger i tre av dem. Sultan Qaboos store moské står inne i landet ved hovedveien inn til hovedstaden, bygd av indisk sandstein under en 50 meter høy kuppel. Mutrah er den gamle havnen, en buet strandpromenade med en souk bak og et fort ovenfor. Gamle Muscat, en kort kjøretur lenger øst, er en liten bukt omgitt av murer med Al Alam-palasset, to fort fra portugisisk tid og Nasjonalmuseet. To netter gir tid til hver av dem og lar kveldene være til strandpromenaden, før du drar inn i landet til Nizwa eller sørover langs kysten til Sur.",
  "answer": "Bestill to netter i **Mutrah**, for å gå til fots til souken og strandpromenaden, eller i **Qurum**, for stranden og operahuset. Sett av én morgen til Stormoskeen: ikke-muslimske besøkende slippes inn fra lørdag til torsdag fra 08:30 til 11:00, og inngangen koster **OMR 8**. Bruk den andre dagen i Mutrah og gamle Muscat, der Nasjonalmuseet åpner hver dag klokken 10:00 og tar **OMR 5** av turister. Bruk drosjer i byen, og hent leiebilen for resten av Oman når du drar. Fra november til april kan du legge til en tredje natt for en båttur til Daymaniyat-øyene.",
  "duration": "2 netter i Muscat",
  "base": "Mutrah, ved strandpromenaden og souken, eller Qurum, ved stranden og Royal Opera House",
@@ -16,7 +16,7 @@
  "stayText": "Sammenlign overnatting i {places}. Behold én base for begge nettene.",
  "keywords": [
   "Muscat to dager",
-  "Sultan Qaboos Grand Mosque åpningstider",
+  "Sultan Qaboos store moské åpningstider",
   "Mutrah Souq",
   "hvor bo i Muscat",
   "Nasjonalmuseet Oman billett"
@@ -30,9 +30,9 @@
    ]
   },
   {
-   "title": "Sultan Qaboos Grand Mosque før 11:00",
+   "title": "Sultan Qaboos store moské før 11:00",
    "paragraphs": [
-    "**Sultan Qaboos Grand Mosque** ble innviet i 2001. Den er bygd av nesten 300 000 tonn indisk sandstein, kuppelen reiser seg 50 meter, og de fem minaretene står for islams fem søyler. Den store bønnesalen har plass til rundt 6 500 troende. Gulvet er dekket av verdens nest største håndvevde persiske teppe, ett enkelt stykke på 4 200 kvadratmeter som det tok rundt 27 måneder å lage. Korridorer på 240 meter går langs nord- og sørsiden av moskeen. De er delt inn i saler, og hver sal er dekorert i stilen til en ulik islamsk kultur. Hele anlegget har plass til rundt 20 000 mennesker.",
+    "**Sultan Qaboos store moské** ble innviet i 2001. Den er bygd av nesten 300 000 tonn indisk sandstein, kuppelen reiser seg 50 meter, og de fem minaretene står for islams fem søyler. Den store bønnesalen har plass til rundt 6 500 troende. Gulvet er dekket av verdens nest største håndvevde persiske teppe, ett enkelt stykke på 4 200 kvadratmeter som det tok rundt 27 måneder å lage. Korridorer på 240 meter går langs nord- og sørsiden av moskeen. De er delt inn i saler, og hver sal er dekorert i stilen til en ulik islamsk kultur. Hele anlegget har plass til rundt 20 000 mennesker.",
     "Ikke-muslimske besøkende slippes inn fra lørdag til torsdag mellom 08:30 og 11:00, og inngangsbilletten koster OMR 8. Besøkende blir bedt om å dekke til skuldre og knær, og kvinner må også dekke til håret; abayaer og hodeskjerf fås ved inngangen. Skoene tas av før bønnesalen, og mat og drikke må bli igjen utenfor. Moskeen ligger på den siden av byen der flyplassen er, så den passer den morgenen du kommer, eller den morgenen du kjører ut mot Nizwa."
    ]
   },
@@ -74,7 +74,7 @@
    "a": "To netter: én morgen til Stormoskeen og Qurum, én dag til Mutrah og gamle Muscat. Legg til en tredje natt mellom november og april for en båttur til Daymaniyat-øyene."
   },
   {
-   "q": "Når kan ikke-muslimer besøke Sultan Qaboos Grand Mosque?",
+   "q": "Når kan ikke-muslimer besøke Sultan Qaboos store moské?",
    "a": "Fra lørdag til torsdag fra 08:30 til 11:00, for OMR 8. Dekk til skuldre og knær; kvinner dekker også til håret. Abayaer og skjerf fås ved inngangen."
   },
   {
@@ -111,7 +111,7 @@
    "name": "Mishkak",
    "description": "Spyd med marinert kjøtt eller sjømat grillet over trekull og spist med tamarind- eller chilisaus, Omans mest kjente gatemat.",
    "whereToLook": "Grillselgere langs strendene og i parkene i Muscat om kvelden, for eksempel ved sjøfronten i Qurum.",
-   "mealPlan": "Et kveldsmåltid på Qurum-dagen."
+   "mealPlan": "En matbit om kvelden på Qurum-dagen."
   },
   {
    "name": "Omansk halwa",
@@ -151,7 +151,7 @@
  ],
  "sources": [
   {
-   "label": "Experience Oman (departementet for kulturarv og turisme): Sultan Qaboos Grand Mosque",
+   "label": "Experience Oman (Kulturarv- og turismedepartementet): Sultan Qaboos Grand Mosque",
    "supports": "Innviet i 2001; nesten 300 000 tonn indisk sandstein; 50 m høy kuppel; fem minareter for de fem søylene; verdens nest største håndvevde persiske teppe; den store salen har plass til rundt 6 500 troende, totalt rundt 20 000; ikke-muslimske besøkende fra lørdag til torsdag fra 08:00 til 11:00; inngangsbillett OMR 8; klesregler (skuldre og knær tildekket, kvinner dekker til hodet, abayaer og hodeskjerf ved inngangen); skoene av; ingen spising eller drikking i bønnesalene."
   },
   {
@@ -215,7 +215,7 @@
    "supports": "Halwa laget av stivelse, sukker, ghee, rosevann, safran, kardemomme og nøtter; mørke varianter og varianter med daddel og røkelse; tilbys gjester; fullt i halwa-butikkene før eid."
   },
   {
-   "label": "Diwan of Royal Court: Sultan Qaboos Grand Mosque",
+   "label": "Det kongelige hoff (Diwan of Royal Court): Sultan Qaboos Grand Mosque",
    "supports": "Nær veien inn til hovedstaden, i Bawshar; total kapasitet 20 000, den store bønnesalen 6 500; 50 meter høy kuppel; fem minareter for islams fem søyler; korridorer i nord og sør på 240 m hver, delt inn i saler dekorert i ulike islamske stiler; persisk teppe i ett stykke på 4 200 m², rundt 27 måneder å lage; ikke-muslimer hver dag unntatt fredag fra 08:30 til 11:00; kvinner dekker til håret."
   },
   {
@@ -231,8 +231,8 @@
    "supports": "Seremonipalasset til sultan Qaboos, kjent for den blå og gylne fasaden."
   },
   {
-   "label": "Auswärtiges Amt: Oman, Reise- und Sicherheitshinweise",
-   "supports": "Tyskland fraråder reiser til eksklaven Musandam ved Hormuzstredet og den umiddelbare grenseregionen mot Jemen (Stand 28.11.2026)."
+   "label": "Tysklands utenriksdepartement (Auswärtiges Amt): Oman, Reise- und Sicherheitshinweise (på tysk)",
+   "supports": "Tyskland fraråder reiser til eksklaven Musandam ved Hormuzstredet og den umiddelbare grenseregionen mot Jemen (per 28.11.2026)."
   },
   {
    "label": "Canadas myndigheter: reiseråd for Oman",
@@ -243,11 +243,11 @@
    "supports": "Reiser til regionene Salalah, Duqm og Musandam og til grensen mot Jemen frarådes, med mindre det foreligger en tvingende grunn."
   },
   {
-   "label": "GOV.UK: reiseråd for Oman",
+   "label": "Britisk UD (FCDO): reiseråd for Oman",
    "supports": "Regionale spenninger: mulige kansellerte fly og stengt luftrom på kort varsel."
   },
   {
-   "label": "Experience Oman (departementet for kulturarv og turisme): Slik kommer du deg dit",
+   "label": "Experience Oman (Kulturarv- og turismedepartementet): Slik kommer du deg dit",
    "supports": "Lokal transport som Oman Taxi, Otaxi og Mwasalat."
   },
   {
@@ -285,11 +285,11 @@
  },
  "photos": {
   "muscat-1": {
-   "alt": "Hvit marmorgård og minaret ved Sultan Qaboos Grand Mosque under blå himmel",
-   "caption": "Sultan Qaboos Grand Mosque, Muscat"
+   "alt": "Hvit marmorgård og minaret ved Sultan Qaboos store moské under blå himmel",
+   "caption": "Sultan Qaboos store moské, Muscat"
   },
   "muscat-2": {
-   "alt": "Den store bønnesalen i Sultan Qaboos Grand Mosque med lysekronen og teppet",
+   "alt": "Den store bønnesalen i Sultan Qaboos store moské med lysekronen og teppet",
    "caption": "Den store bønnesalen i Stormoskeen"
   },
   "muscat-3": {
