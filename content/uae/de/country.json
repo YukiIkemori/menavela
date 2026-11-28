@@ -1,0 +1,43 @@
+{
+ "title": "Reiseführer VAE: Dubai, Abu Dhabi, Sharjah und die Wüste | MenaVela",
+ "description": "Reiseführer für die Vereinigten Arabischen Emirate zu Dubai, Abu Dhabi, Sharjah, Al Ain, Ras Al Khaimah, der Ostküste und der Wüste von Liwa, mit Einreise, Metro und Bussen, Kosten, Reisezeiten, Ramadan, Essen und Routen über sieben und zehn Tage.",
+ "heading": "Vereinigte Arabische Emirate",
+ "intro": "Die Vereinigten Arabischen Emirate sind sieben Emirate am Golf, die Sie an einem Vormittag mit dem Auto durchqueren können: Dubai und Sharjah Seite an Seite an der Küste, Abu Dhabi und die Oasenstadt Al Ain im Südwesten, die roten Dünen von Liwa am Rand der Rub al-Chali und im Norden und Osten das Hadschar-Gebirge, Ras Al Khaimah und die Strände von Fujairah am Golf von Oman. Diese Reiseführer behandeln die Einreise, wie Metro, Busse, Taxis und Mietwagen die Emirate verbinden, was eine Reise alles in allem kostet, die kühleren Monate, Ramadan und die Feiertage, was man isst, Sicherheit und Routen über sieben und zehn Tage.",
+ "regions": [
+  {
+   "slug": "dubai-and-sharjah",
+   "name": "Dubai und Sharjah",
+   "intro": "Die Hochhäuser, Souks und der Creek von Dubai und die Museen und die Altstadt des benachbarten Sharjah."
+  },
+  {
+   "slug": "abu-dhabi-and-the-west",
+   "name": "Abu Dhabi, Al Ain und Liwa",
+   "intro": "Die Hauptstadt und ihre Sheikh-Zayed-Moschee, die Oasenstadt Al Ain und die hohen Dünen von Liwa."
+  },
+  {
+   "slug": "north-and-east-coast",
+   "name": "Ras Al Khaimah, Hatta und die Ostküste",
+   "intro": "Das Hadschar-Gebirge, der Gipfel des Jebel Jais, der Stausee von Hatta und die Strände von Fujairah am Golf von Oman."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Reiseziele",
+   "title": "Wohin in den VAE",
+   "description": "Wählen Sie Ihre Emirate, die Nächte, die jedes braucht, und die Metro, Busse und Straßen, die sie verbinden."
+  },
+  {
+   "slug": "planning",
+   "name": "Reise planen",
+   "title": "Zuerst die wichtigen Entscheidungen treffen",
+   "description": "Einreise, Reisezeiten, Verkehr, Kosten, Ramadan und Feiertage, Essen, Geld und Sicherheit."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reiserouten",
+   "title": "Routen mit Zeit zum Bleiben",
+   "description": "Pläne über sieben und zehn Tage mit ihren Nächten und Reisetagen."
+  }
+ ]
+}
