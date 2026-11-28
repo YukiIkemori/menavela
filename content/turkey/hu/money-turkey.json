@@ -4,7 +4,7 @@
  "sourceModifiedAt": "2026-11-28",
  "name": "Pénz és fizetés Törökországban",
  "province": "Törökország",
- "title": "Készpénz vagy kártya Törökországban? Líra, ATM-ek, euróárak, borravaló",
+ "title": "Készpénz vagy kártya Törökországban? Líra, ATM-ek, múzeumi euróárak, borravaló",
  "description": "Fizetés Törökországban: a líra és árfolyama, infláció, kártyák és ATM-díjak, saját devizás átváltás, euróban árazott múzeumok, Istanbulkart, borravaló, áfa-visszatérítés.",
  "searchIntent": "lehet kártyával fizetni Törökországban, török líra árfolyam, eurót vagy dollárt vigyek Törökországba, ATM-díj külföldi kártyával Törökország, dinamikus devizaátváltás Törökország, múzeumi árak euróban Törökország, Istanbulkart ár, borravaló Törökországban, infláció Törökország árak, mennyi készpénzt lehet kivinni Törökországból",
  "intro": "Törökországban a kártya az úr: a Visát és a Mastercardot általában elfogadják, és ATM-ek még kis falvakban is vannak. Ami meglepi a látogatókat, az maga az ár. A líraárak gyorsan emelkednek: a fogyasztói árak a 2026 októberéig tartó tizenkét hónapban 29,77%-kal nőttek. A Kulturális és Turisztikai Minisztérium a külföldi látogatók számára euróban árazza a múzeumait. Az ATM-ek és a kártyaterminálok azt is felajánlják, hogy az Ön saját pénznemében terheljenek, ez az átváltás pedig saját árfolyamot és díjakat számít fel. Ez az útmutató bemutatja a lírát és árfolyamát, azt, hogy mit tesz az infláció az olvasott árakkal, a kártyákat és az ATM-eket, az euróban árazott jegyeket, az Istanbulkartot, a borravalót, az adómentes vásárlást, a kerülendő csalásokat, valamint azt, hogy mennyi készpénzt vihet ki az országból.",
@@ -62,7 +62,7 @@
    "title": "Múzeumi és régészeti jegyek euróban",
    "paragraphs": [
     "A Kulturális és Turisztikai Minisztérium a külföldi látogatóknak euróban árazza múzeumait és régészeti helyszíneit. Epheszosz 40 EUR (az Ephesus Experience Museummal), a kappadókiai Göremei Szabadtéri Múzeum 20 EUR. A Hagia Szophia ismét működő mecset. A külföldi látogatók 25 EUR-t fizetnek a felső karzat megtekintéséért, a minisztérium által 2024. január 15-én bevezetett rend szerint. A Hagia Szophia Történeti és Élménymúzeum külön múzeum, saját, 25 EUR-s jeggyel. A központi bank 2026. november 27-i árfolyamán (55,51 TRY egy euróért) az epheszoszi jegy kb. 2220 TRY; a jegypénztár a központi bank valamivel magasabb, előző munkanapi tényleges eladási árfolyamán számol át.",
-    "A regionális MuseumPass kártyák egy terület állami múzeumait fogják össze, mindegyik múzeumba egyszeri belépéssel: a MuseumPass Istanbul 5 napra 105 EUR, a MuseumPass Cappadocia pedig 65 EUR több mint 10 múzeumra és helyszínre 3 napra. A Topkapı palotát külön, a Nemzeti Paloták üzemelteti, és saját kombinált jegyet árul a Háremmel és a Hagia Eirénével együtt, külföldi látogatóknak 2750 TRY-ért. [Első utas törökországi útmutatónk](turkey/first-trip-turkey) elmagyarázza, mikor éri meg egy bérlet."
+    "A regionális MuseumPass kártyák egy terület állami múzeumait fogják össze, mindegyik múzeumba egyszeri belépéssel: a MuseumPass Istanbul 5 napra 105 EUR, a MuseumPass Cappadocia pedig 65 EUR több mint 10 múzeumra és helyszínre 3 napra. A Topkapı palotát külön, a Nemzeti Paloták üzemelteti, és saját kombinált jegyet árul a Háremmel és a Hagia Eirénével együtt, külföldi látogatóknak 2750 TRY-ért. [Első törökországi utazásra szóló útmutatónk](turkey/first-trip-turkey) elmagyarázza, mikor éri meg egy bérlet."
    ]
   },
   {
@@ -169,7 +169,7 @@
    "supports": "Museum Pass Istanbul: az első látogatástól 5 napig érvényes, 105 EUR; Museum Pass Cappadocia: több mint 10 múzeum és helyszín, 3 napig érvényes, 65 EUR; minden múzeumba egyszeri belépés."
   },
   {
-   "label": "İstanbulkart (BELBİM, Isztambuli Nagyvárosi Önkormányzat): díjak és korlátok",
+   "label": "İstanbulkart (BELBİM, Isztambuli Fővárosi Önkormányzat): díjak és korlátok",
    "supports": "Az İstanbulkart kártyadíja 165 TRY; teljes viteldíj (Geçiş Bedeli) İstanbulkarttal 46,2 TRY; eldobható kártyák: BİRgeç (egy utazás) 65 TRY és ONgeç (tíz utazás) 530 TRY."
   },
   {
@@ -197,7 +197,7 @@
    "supports": "Külföldi felnőtt látogatók (8 év felett) 25 EUR."
   },
   {
-   "label": "Isztambuli Nagyvárosi Önkormányzat (İBB): tömegközlekedési viteldíjak 2026. július 20-tól (PDF, törökül)",
+   "label": "Isztambuli Fővárosi Önkormányzat (İBB): tömegközlekedési viteldíjak 2026. július 20-tól (PDF, törökül)",
    "supports": "2026.07.20-tól érvényes díjszabás: teljes viteldíj, első felszállás, İstanbulkarttal 46,20 TRY; a Şehir Hatları Kadıköy–Eminönü kompja 65,21 TRY."
   },
   {
