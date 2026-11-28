@@ -443,3 +443,28 @@ Overlays refreshed in all 14 languages by stable IDs (translation_batch, written
 language's health-and-safety overlay); statuses left as they were, so the changed strings in `reviewed` overlays
 have not had a translation review yet: the next translation review should read them (the IDs are the English paths
 above, plus the new sources[].label/supports).
+
+**Precheck of the Merzouga change (independent checker, branch `x-merzouga`, on edc4d58a).** English: travel.gc.ca
+Morocco (last updated 26 May 2026: "Avoid all travel to the area within 20 km of the border with Algeria") and the
+Auswärtiges Amt Morocco page (read 2026-11-29: "Von Reisen in die unmittelbare Grenzregion mit Algerien wird dringend
+abgeraten", Erg Chebbi tours "mit einem ortskundigen Reiseveranstalter und vorzugsweise als Gruppe", "Von einem
+Verlassen der Hauptstraßen in Richtung Algerien wird jedoch dringend abgeraten") opened; every changed sentence and
+sources[].supports matches them, neither stronger nor weaker. The figures re-checked roughly on the
+simplified `site/geo/land.json` outline (Natural Earth 1:10m): about 17.6 km from the village and 15-17 km at the
+dune points tried, all inside 20 km, so "inside the band" holds. No
+contradiction left (grep Merzouga, Erg Chebbi, Algeria, "far from", "advice map", "does not go"); no English change.
+`claims.py check morocco`: 0 problems. Translations: every changed string read against the English in all 14
+languages. Fixes: sv, nl, no, pl "other governments differ" had become "draw their borders differently" (sv "drar
+sina gränser annorlunda", nl "trekken hun grenzen anders", no "trekker sine egne grenser", pl "wyznaczają własne
+granice"), ambiguous next to the Algerian border: now "give other advice" (19 strings each, plus first-trip
+sections[10].paragraphs[0] "each government's lines"); hu "máshol húzzák meg a határt" ("draw the border elsewhere")
+-> "mást tanácsolnak" (22 strings), hu health-and-safety faqs[1].a "Kanada algériai határ menti sávja" reworded,
+hu merzouga-and-the-sahara faqs[4].a and sections[2].paragraphs[3] subject "Németország" added; nl and fi the same
+two strings: the pronoun after "Volgens Duitsland" / "Saksan mukaan" replaced by "Duitsland" / "Saksa". Advisory
+strength matches each language's health-and-safety overlay. translation_numbers: 0 patches;
+translation_check morocco: 0 ERROR in all 14 languages. **Statuses:** every overlay changed by edc4d58a that was
+`reviewed` is back to `translated` (review block reduced to status, translatedAt, translator): best-time-morocco,
+first-trip-morocco, health-and-safety-morocco, merzouga-and-the-sahara, morocco-7-days, morocco-10-days,
+morocco-trip-cost, solo-female-travel-morocco and where-to-stay-morocco, in all 14 languages (126 overlays;
+morocco-14-days was already `translated`). The translation review must re-read these strings before they are marked
+reviewed again.

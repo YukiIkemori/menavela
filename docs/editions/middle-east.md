@@ -202,3 +202,19 @@ are unchanged. february and march sources (Canada) now name the 20 km line. Ledg
 changes added (`claims.py check middle-east desert-camps-middle-east`: 0 problems; the month guides' pre-existing
 "not in the ledger" error is unchanged). Overlays refreshed in all 14 languages; statuses left as they were (the
 changed strings in `reviewed` overlays still need a translation review read).
+
+**Precheck of the Merzouga change (independent checker, branch `x-merzouga`, on edc4d58a).** English: the
+desert-camps answer and sections[3].paragraphs[2] and the eight month-guide sentences checked against travel.gc.ca
+Morocco (last updated 26 May 2026) and the Auswärtiges Amt Morocco page (read 2026-11-29): wording exact; the
+february/march sources (Canada) "avoid all travel within 20 km of the border with Algeria" is on the page. The Erg
+Chigaga exclusion is consistent with review note 9. No English change. `claims.py check middle-east
+desert-camps-middle-east`: 0 problems (the month guides' "not in the ledger" error is pre-existing). Translations:
+every changed string read in all 14 languages. Fixes: sv, nl, no, pl "other governments differ" rendered as "draw
+their borders differently" -> "give other advice" (all month-guide sentences and desert-camps sections[3].paragraphs[2];
+april's closing "each government's line" too); hu "máshol húzzák meg a határt" -> "mást tanácsolnak"; de
+desert-camps Erg Chigaga made masculine (der/er, as "der Erg Chebbi"); cs desert-camps answer relative clause; nl,
+fi, hu desert-camps sections[3].paragraphs[2] subject "Germany" made explicit. translation_numbers: 0 patches;
+translation_check middle-east: 0 ERROR in all 14 languages. **Statuses:** the eight month guides changed by edc4d58a
+(january, february, march, april, may, october, november, december) go back from `reviewed` to `translated` in all
+14 languages (112 overlays); desert-camps-middle-east was already `translated`. The translation review must re-read
+the changed strings before they are marked reviewed again.
