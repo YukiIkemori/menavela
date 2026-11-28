@@ -71,7 +71,7 @@
   {
    "title": "L'aeroporto, la metro e gli spostamenti",
    "paragraphs": [
-    "L'**Aeroporto Internazionale di Dubai (DXB)** si trova sulla Red Line della metro, con stazioni ai Terminal 1 e 3, dove biglietterie e distributori automatici vendono biglietti rossi e carte nol. I treni circolano dalle 05:00 a mezzanotte dal lunedì al giovedì e il sabato, dalle 05:00 all'01:00 il venerdì e dalle 08:00 a mezzanotte la domenica. Portate con voi al massimo due bagagli, bagaglio a mano compreso. I taxi attendono ai posteggi davanti a ogni terminal 24 ore su 24. I taxi dall'aeroporto partono da AED 20 (AED 25 per un van) più la distanza, e Uber, Careem e Bolt caricano i passeggeri nei punti segnalati.",
+    "L'**Aeroporto Internazionale di Dubai (DXB)** si trova sulla Red Line della metro, con stazioni ai Terminal 1 e 3, dove biglietterie e distributori automatici vendono biglietti rossi e carte nol. I treni circolano dalle 05:00 a mezzanotte dal lunedì al giovedì e il sabato, dalle 05:00 all'01:00 il venerdì e dalle 08:00 a mezzanotte la domenica. Portate con voi al massimo due bagagli, bagaglio a mano compreso. I taxi attendono ai posteggi davanti a ogni terminal 24 ore su 24. I taxi dall'aeroporto partono da AED 20 (AED 25 per un van) più la tariffa al chilometro, e Uber, Careem e Bolt caricano i passeggeri nei punti segnalati.",
     "La Red Line corre lungo la Sheikh Zayed Road dall'aeroporto a Downtown e a Dubai Marina; la Green Line serve il Creek, con Union e BurJuman come stazioni di interscambio, e il Dubai Tram incrocia la Red Line a Sobha Realty e DMCC per JBR. Le tariffe dipendono dalle zone che attraversate. Un biglietto rosso di carta costa AED 2 e vale fino a 10 viaggi, con ogni corsa a AED 4 all'interno di una zona, AED 6 attraverso due zone e AED 8,50 attraverso più di due. Una carta nol Silver costa AED 25, di cui AED 19 di credito, e riduce le corse a AED 3, AED 5 e AED 7,50; vale anche sui water bus della RTA. Tenete sulla carta almeno AED 7,50 per superare il tornello, e passate la carta sul lettore all'uscita alla fine di ogni corsa. Le carrozze Gold class costano il doppio, e alcune carrozze sono riservate a donne e bambini.",
     "All'interno della vecchia Dubai, muovetevi a piedi e con l'abra. Tra una zona e l'altra prendete la metro, e usate un taxi per la spiaggia o a tarda sera. Dal 30 settembre 2026 i treni passeggeri di Etihad Rail collegano la Dubai Station con Abu Dhabi e Fujairah, con tariffe da AED 39 in Comfort Class e da AED 109 in Premium Class. La stazione è collegata da una passerella pedonale alla stazione della metro Jumeirah Golf Estates, e la nostra [guida ai trasporti](uae/transport-uae) descrive i treni e gli autobus per gli altri emirati. Dal conflitto regionale iniziato all'inizio del 2026, la Germania sconsiglia i viaggi non essenziali negli Emirati Arabi Uniti, e i voli possono essere cancellati con breve preavviso; la nostra [guida su salute e sicurezza](uae/health-and-safety-uae) confronta gli avvisi di ciascun governo."
    ]
@@ -117,7 +117,7 @@
   },
   {
    "q": "Come si va dall'aeroporto di Dubai alla città?",
-   "a": "Prendete la Red Line della metro dal Terminal 1 o 3, con al massimo due bagagli, oppure un taxi dal posteggio, che parte da AED 20 (AED 25 per un van) più la distanza."
+   "a": "Prendete la Red Line della metro dal Terminal 1 o 3, con al massimo due bagagli, oppure un taxi dal posteggio, che parte da AED 20 (AED 25 per un van) più la tariffa al chilometro."
   },
   {
    "q": "Il Museum of the Future è aperto?",
@@ -282,7 +282,7 @@
   },
   {
    "label": "RTA: tariffe dei taxi",
-   "supports": "Tariffa di partenza dagli aeroporti di Dubai AED 20 (normale) e AED 25 (van), più la distanza."
+   "supports": "Tariffa di partenza dagli aeroporti di Dubai AED 20 (normale) e AED 25 (van), più la tariffa al chilometro."
   },
   {
    "label": "Government of Dubai Media Office: apre la Dubai Station di Etihad Rail, 28 settembre 2026",
@@ -331,7 +331,7 @@
  ],
  "airport": {
   "name": "Aeroporto Internazionale di Dubai",
-  "onward": "Prendete la Red Line della metro dal Terminal 1 o 3, oppure un taxi dal posteggio, da AED 20 (AED 25 per un van) più la distanza; la sezione sull'aeroporto riporta gli orari e le tariffe della metro."
+  "onward": "Prendete la Red Line della metro dal Terminal 1 o 3, oppure un taxi dal posteggio, da AED 20 (AED 25 per un van) più la tariffa al chilometro; la sezione sull'aeroporto riporta gli orari e le tariffe della metro."
  },
  "photos": {
   "dubai-1": {

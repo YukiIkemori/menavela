@@ -68,7 +68,7 @@
   {
    "title": "Des aéroports au centre-ville",
    "paragraphs": [
-    "À l'aéroport international de Dubaï (DXB), la ligne rouge s'arrête aux terminaux 1 et 3, et des bus partent des quais situés aux arrivées des terminaux 1, 2 et 3. Chaque terminal dispose d'une station de Dubai Taxi, ouverte jour et nuit. Les taxis de l'aéroport démarrent à AED 20 (AED 25 pour un monospace), plus la distance, et Uber, Careem et Bolt prennent en charge leurs clients à des points signalés. Dubai World Central (DWC), le deuxième aéroport, est accessible en bus de la RTA ou en taxi depuis les stations de métro Ibn Battuta et Expo 2020.",
+    "À l'aéroport international de Dubaï (DXB), la ligne rouge s'arrête aux terminaux 1 et 3, et des bus partent des quais situés aux arrivées des terminaux 1, 2 et 3. Chaque terminal dispose d'une station de Dubai Taxi, ouverte jour et nuit. Les taxis de l'aéroport démarrent à AED 20 (AED 25 pour un monospace), plus le prix au kilomètre, et Uber, Careem et Bolt prennent en charge leurs clients à des points signalés. Dubai World Central (DWC), le deuxième aéroport, est accessible en bus de la RTA ou en taxi depuis les stations de métro Ibn Battuta et Expo 2020.",
     "À l'aéroport international Zayed (AUH) d'Abou Dhabi, le taxi jusqu'en ville coûte environ AED 70–80, prise en charge comprise, et des taxis de luxe attendent aux terminaux jour et nuit ; achetez une carte Hafilat au bureau clients de l'aéroport si vous comptez utiliser les bus urbains. Le bus E102 relie l'aéroport à Al Jafiliya, à Dubaï. Sharjah (SHJ), Ras Al Khaimah (RKT) et Fujairah (FJR) ont leurs propres aéroports ; le guide du premier voyage les compare."
    ]
   },
@@ -86,7 +86,7 @@
     "L'[itinéraire de sept jours](uae/uae-7-days) prévoit quatre nuits à Dubaï avec une journée à Sharjah, puis deux nuits à Abou Dhabi ; l'[itinéraire de dix jours](uae/uae-10-days) ajoute Ras Al Khaimah et Al Ain. Réservez d'abord le train si vous le prenez, puis les chambres, et achetez tout le reste le jour même."
    ],
    "bullets": [
-    "**Arrivée à DXB :** achetez une carte nol Silver à la station de métro et prenez la ligne rouge, ou un taxi à partir de AED 20 plus la distance.",
+    "**Arrivée à DXB :** achetez une carte nol Silver à la station de métro et prenez la ligne rouge, ou un taxi à partir de AED 20 plus le prix au kilomètre.",
     "**Dubaï–Sharjah aller et retour (excursion d'une journée) :** un bus depuis Stadium (E308, AED 12) ou Union (E303) jusqu'à Al Jubail, ou un taxi avec le supplément de AED 20 pour Sharjah.",
     "**Dubaï–Ras Al Khaimah (itinéraire de dix jours) :** le bus de la RAKTA depuis la gare routière d'Union, AED 30, réservé dans l'application Sayr.",
     "**Ras Al Khaimah–Abou Dhabi (itinéraire de dix jours) :** le bus de la RAKTA à 09:00, 13:00 ou 17:00, AED 50.",
@@ -285,7 +285,7 @@
  ],
  "airport": {
   "name": "Aéroport international de Dubaï",
-  "onward": "La ligne rouge du métro s'arrête aux terminaux 1 et 3 ; les taxis de l'aéroport démarrent à AED 20 (AED 25 pour un monospace), plus la distance."
+  "onward": "La ligne rouge du métro s'arrête aux terminaux 1 et 3 ; les taxis de l'aéroport démarrent à AED 20 (AED 25 pour un monospace), plus le prix au kilomètre."
  },
  "photos": {
   "transport-uae-1": {
