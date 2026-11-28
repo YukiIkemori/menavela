@@ -30,13 +30,15 @@ project's dots thread.
 
 ## B. Accounts and hosting
 
-- [ ] [dots/Yuki] Firebase project + Hosting site on Blaze; Workload Identity pool for GitHub Actions
+- [x] Firebase project and Hosting site `menavela-5d675` on Blaze (dots, 2026-11-28).
+- [ ] [dots] Workload Identity and repository variables: Workload Identity pool for GitHub Actions
       (`YukiIkemori/menavela`); then repository variables `FIREBASE_PROJECT_ID`, `FIREBASE_SITE_ID`
       (also put in `site/firebase.json` `hosting.site`), `GCP_WIF_PROVIDER`, `GCP_SERVICE_ACCOUNT`.
 - [ ] [dots/Yuki] Connect menavela.com and www (www → bare domain). The `menavela-domain` workflow registers the
       domain on Hosting and prints the DNS records Firebase wants; the DNS thread sets them.
 - [ ] Keep the site-wide noindex until launch (in `site/firebase.json`; the deploy enforces it while no country is public).
-- [ ] [dots/Yuki] GA4 property; decide consent: one banner for GA4 and Clarity, or no Clarity (AsiaVela's
+- [x] GA4 property 566099608, measurement ID in `site/partners.json` (dots, 2026-11-28).
+- [ ] [Yuki] decide consent: one banner for GA4 and Clarity, or no Clarity (AsiaVela's
       separate Clarity button collected almost nothing).
 - [ ] [Yuki] Affiliate IDs for MenaVela (Stay22, Viator, GetYourGuide, Klook; 12Go only if it serves the
       routes) into `site/partners.json`.
