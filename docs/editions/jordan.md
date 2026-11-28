@@ -250,3 +250,58 @@
 - Open for Yuki or the next stage: the open-jaw flight from home is a modelled GBP 500, not a quoted fare; food
   is the editions' estimate (EGP 800 and JOD 25 a day each); no Egyptian SIM price is in the total; the editor
   score is the reviewer's own.
+
+## Cross-country and theme guides (translation prechecked) (2026-11-28)
+
+`jordan-and-egypt-14-days` in 14 languages, checked by an agent that did not translate it. Status stays `translated`.
+
+- Scope: 315 strings per language; 153-160 per language are reused verbatim from reviewed Jordan and Egypt
+  overlays (glanced for fit: day and night numbers, links), the rest (about 160 per language) were read in full
+  against the English, by path across all 14 languages.
+- Mechanical: `translation_check.py` 0 errors in all 14 languages; `translation_numbers.py` proposes nothing;
+  `translation_qa.py` no `short` or `register` hit for the guide (`lang` and `dup` hits are false positives).
+  Warnings read one by one: the negation cues ("only official ticket site", "not in the Jordan Pass", "except
+  for an imperative reason") are all present; "extra numbers [60]" in cs and pl is "the 1960s" written as
+  "60. léta 20. století" / "lata 60. XX wieku".
+- Fixes: 38 strings. da 6, no 6, pl 7, sv 3, nl 3, fi 3, de 2, pt 2, hu 2, fr 1, it 1, es 1, ro 1, cs 0.
+- Error patterns:
+  1. **"a nightly sailing at 23:30"** read as a night-time sailing, not one every night (de, sv, nl, da, no, pl).
+     Now "every night", as the English review settled it.
+  2. **"by early afternoon"** without "at the latest" in the Petra Monastery sentence (sv, nl, da, no, fi, pl).
+  3. **"before the flights from home"** translated as time ("before you fly") in the answer and the budget
+     (da, no, pt). Now "not counting the flights from home".
+  4. **12-hour times kept in the ferry source note** ("11:30 pm", "02:30 am") while the body has 23:30 and 02:30
+     (de, sv, nl, da, no, fi, pl). Now 24-hour in all 14 languages.
+  5. **"avoid all travel"** without "all" in two Canada source notes (hu). The same phrase stands in the
+     reviewed `hu/transport-jordan` `sources` note (not in this task's scope).
+  6. Single strings: pl singular "visa" for two travellers' Egyptian visas (twice) and two grammar slips; fi
+     "weeknight rates" as "weekday evening"; da and no "on the ground" as literally on the soil; ro "resort" as
+     "stațiune" (a resort town) for a hotel; fr, it, es photo alt "seen across the water" as "seen from the water".
+- Translators' unsure points, settled:
+  - "open-jaw ticket": kept as each language's reviewed overlays have it (loanword, de "Gabelflug"); every
+    first use is followed by "into Cairo, out of Amman", which explains it.
+  - "four Cairo airport rides" (days 1, 3, 7, 8; EGP 1,200): correct in all 14.
+  - "St Catherine-Nuweiba road": the saint's name is localised as in each language's reviewed Egypt overlays
+    (ro keeps "St Catherine", as its Egypt overlay does). cs and pl write Nuweiba and El Tor here, while their
+    Egypt overlays have Nuvajba / At-Tur in places: left, see open items.
+  - France's "except for an imperative reason": pl "z wyjątkiem ważnego powodu" is the wording of the reviewed
+    pl Jordan overlays and was kept for consistency. It is weaker than "imperative" (see open items).
+  - hu "Jordan Passt" and other suffixed forms, cs and pl "1960s", es "Día N:" headings: as in the reviewed
+    overlays, kept. Descriptions in de, ro and hu are within 170 characters and keep "14 days" and "13 nights".
+- Residual sample (self-measured): 6 long new strings per language, seeds 41128201-41128214 (de..ro in site
+  order), drawn from this guide's new strings with English of 120 characters or more (pool 79 per language),
+  read by language after the fixes: **84 rows, 0 errors, 0 booking-critical**. The task allowed no fresh worker,
+  so the sample was read by the same checker who did the full read; the reviewer should draw with other seeds.
+  Seeds used for Jordan so far: 7311, 26112801-26112815, 31128101-31128114, 41128201-41128214.
+- Gate: generate + validate pass (1996 pages, 126 published articles); route map opened in de and pl (7 stops,
+  local place names, legend and night labels translated).
+- English, for the editor (not changed): `sources[0]` spells "Nuweibaa" where the rest has "Nuweiba";
+  "a nightly sailing" can be read as night-time or every night ("a sailing every night at 23:30" is safer);
+  `sources[18]` quotes 12-hour times while the body is 24-hour; `sources[48]` quotes the operator's Wadi Rum
+  entrance fee as JOD 7 while day 12 says JOD 5; the Jordan Pass condition is "two nights (3 days)" on the pass
+  site and "at least 3 nights" on GOV.UK (the text already says who says which).
+- Open for the reviewer: pl "ważnego powodu" for France's "raison impérative" across the pl Jordan edition
+  ("nadrzędnego powodu" would be closer); cs and pl Sinai place names differ between the Jordan and Egypt
+  editions; hu `transport-jordan` "avoid all travel"; the "sleep in X, night N" line is worded differently in
+  the Egypt days and the Jordan days in sv, nl, no and ro (each reused from its own edition); `related` links to
+  the new guide from jordan-7-days / jordan-10-days and from the Egypt edition are still not set.
