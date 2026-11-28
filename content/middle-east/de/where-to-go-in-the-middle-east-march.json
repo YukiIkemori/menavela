@@ -27,7 +27,7 @@
    "paragraphs": [
     "Für vier Reisen spricht der März. Die Tabelle vergleicht sie.",
     "| Reise | Wetter im März | Feiertage und Veranstaltungen | Tag in der Mittelklasse, pro Person |\n| --- | --- | --- | --- |\n| Marokko: Marrakesch, die Sahara und Fès | Erster Monat der Frühjahrssaison in den Städten; die Wüste hat Saison | Ramadan, dann Eid al-Fitr | MAD 10.500 für sieben Tage; MAD 11.200 für zehn (etwa EUR 1.020) |\n| Jordanien: Amman, Petra, Wadi Rum und das Tote Meer | Amman 6,1–17,2 °C, Regen an etwa 8 Tagen | Ramadan, dann Eid al-Fitr | EUR 115 |\n| Die VAE und Oman | Dubai 27,9 °C und Muscat 30 °C am Tag | Eid al-Fitr; Dubai World Cup; Rosenernte auf dem Jebel Akhdar ab Ende März | EUR 105 in den VAE; OMR 275 für sieben Tage in Oman |\n| Ägypten: Kairo, eine Nilkreuzfahrt und das Rote Meer | Kairo 23,4 °C und Luxor 29,5 °C am Tag | Ramadan, dann Eid al-Fitr | EUR 165 (Zehn-Tage-Route mit Nilkreuzfahrt) |",
-    "Alle Kosten stammen aus dem Ratgeber zu den Reisekosten des jeweiligen Landes: dessen Gesamtsumme für die Mittelklasse, geteilt durch die Zahl der Tage, pro Person, für zwei Personen, die sich ein Zimmer teilen. Sie deckt Zimmer, Mahlzeiten, Verkehrsmittel im Land, die wichtigsten Sehenswürdigkeiten und einen Puffer von 10 % ab. Der internationale Flug kommt hinzu, und jeder Ratgeber nennt die wenigen Posten, die er auslässt: in Ägypten die Mahlzeiten außerhalb des Kreuzfahrtschiffs. Für Marokko und Oman zeigt die Tabelle die Gesamtsumme der Route."
+    "Alle Kosten stammen aus dem Ratgeber zu den Reisekosten des jeweiligen Landes: dessen Gesamtsumme für die Mittelklasse, geteilt durch die Zahl der Tage, pro Person, bei zwei Personen, die sich ein Zimmer teilen. Sie deckt Zimmer, Mahlzeiten, Verkehrsmittel im Land, die wichtigsten Sehenswürdigkeiten und einen Puffer von 10 % ab. Der internationale Flug kommt hinzu, und jeder Ratgeber nennt die wenigen Posten, die er auslässt: in Ägypten die Mahlzeiten außerhalb des Kreuzfahrtschiffs. Für Marokko und Oman zeigt die Tabelle die Gesamtsumme der Route."
    ]
   },
   {
@@ -57,7 +57,7 @@
     "Nehmen Sie für die Rosen die zehntägige Oman-Route, die eine Nacht auf dem Plateau hinzufügt und ein Auto mit Allradantrieb oder ein Elektroauto erfordert, wie unser [Ratgeber zum Jebel Akhdar](oman/jebel-akhdar) erklärt.",
     "In den VAE kostet ein Tag in der Mittelklasse etwa **EUR 105 pro Person**, alles inklusive, laut unserem [Ratgeber zu den Reisekosten in den VAE](uae/uae-trip-cost). Unser [Ratgeber zu den Reisekosten in Oman](oman/oman-trip-cost) veranschlagt die Sieben-Tage-Rundreise in der Mittelklasse auf etwa **OMR 275 pro Person**; der Kraftstoff kommt mit etwa OMR 12 pro Person hinzu.",
     "In den VAE haben Schulen nach dem Kalender des Bildungsministeriums ihre Ferien zu Eid al-Fitr vom 8. bis 12. März 2027. Der Renntag Dubai World Cup auf der Rennbahn Meydan findet am letzten Samstag im März statt; der [Ratgeber zu Festen in den VAE](uae/festivals-and-events-uae) nennt das Datum. In Oman dauert der offizielle Eid-Feiertag vier oder fünf Tage, buchen Sie das Wüstencamp also früh.",
-    "Deutschland rät von nicht notwendigen Reisen in die VAE ab und Kanada von nicht notwendigen Reisen nach Oman insgesamt. Großbritannien rät von keinem der beiden Länder ab, warnt aber vor möglichen Flugausfällen und Luftraumsperrungen, bevorzugen Sie deshalb flexible Tarife. Die Regierungen urteilen unterschiedlich: Unser [Ratgeber zu Gesundheit und Sicherheit in den VAE](uae/health-and-safety-uae) und unser [Ratgeber zu Gesundheit und Sicherheit in Oman](oman/health-and-safety-oman) vergleichen sie."
+    "Deutschland rät von nicht notwendigen Reisen in die VAE ab und Kanada von nicht notwendigen Reisen nach ganz Oman. Großbritannien rät von keinem der beiden Länder ab, warnt aber vor möglichen Flugausfällen und Luftraumsperrungen, bevorzugen Sie deshalb flexible Tarife. Die Regierungen urteilen unterschiedlich: Unser [Ratgeber zu Gesundheit und Sicherheit in den VAE](uae/health-and-safety-uae) und unser [Ratgeber zu Gesundheit und Sicherheit in Oman](oman/health-and-safety-oman) vergleichen sie."
    ]
   },
   {
@@ -213,7 +213,7 @@
    "supports": "Der Renntag Dubai World Cup findet jährlich am letzten Samstag im März auf der Rennbahn Meydan statt; der Dubai Racing Carnival läuft von November bis März."
   },
   {
-   "label": "Britisches FCDO: Reisehinweise für die Vereinigten Arabischen Emirate, Warnungen und Versicherung (aktualisiert am 18. November 2026)",
+   "label": "Britisches Außenministerium (FCDO): Reisehinweise für die Vereinigten Arabischen Emirate, Warnungen und Versicherung (aktualisiert am 18. November 2026)",
    "supports": "Großbritannien rät nicht von Reisen in die VAE ab; Reisende sollten auf mögliche Flugausfälle, Luftraumsperrungen und Reisebehinderungen vorbereitet sein."
   },
   {
@@ -328,8 +328,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-28"
  }
 }
