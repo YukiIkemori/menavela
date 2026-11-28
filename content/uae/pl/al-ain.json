@@ -75,7 +75,7 @@
    "paragraphs": [
     "**Z Abu Zabi** linia Capital Express CX90 kursuje co godzinę między głównym dworcem autobusowym w Abu Zabi a głównym dworcem autobusowym w Al-Ajn, około 160 km drogą. Rozkład Abu Dhabi Mobility przewiduje od 2 godzin 5 minut do 2 godzin 45 minut, z odjazdami z Abu Zabi od 06:45 do 23:45 i z Al-Ajn od 06:30 do 23:30. Bilet kosztuje AED 30 albo AED 40 w kursie premium i kupuje się go w punkcie obsługi klienta (Customer Happiness Office) na dworcu.",
     "**Z Dubaju** linia RTA E201 jedzie z dworca Al Ghubaiba w starym Dubaju do głównego dworca autobusowego w Al-Ajn; wyszukiwarka połączeń RTA podaje AED 30 i około 2 godzin 15 minut; godziny odjazdów sprawdź przed wyjazdem w aplikacji RTA S'hail. RTA sprzedaje na tę linię e-bilety online, a posiadacze e-biletów korzystają na dworcu z osobnego pasa wejścia do autobusu. Na drogę powrotną Abu Dhabi Mobility sprzedaje bilety na E201 z Al-Ajn za AED 25. Z Ras al-Chajmy RAKTA prowadzi jeden autobus do Al-Ajn o 14:00 w piątki, soboty i niedziele za AED 47. Autobus powrotny odjeżdża z Al-Ajn o 20:00 w te same dni i kosztuje AED 35. Autem autostradami E22 i E66 jedzie się z każdego z tych miast około 1,5–2 godzin.",
-    "W mieście bezpłatny **Al Ain Shuttle Bus** łączy oazę, fort Al Jahili, Al Ain Zoo i targ wielbłądów, a dojeżdża też do resortów Telal i Al Bada. Autobusy miejskie pobierają AED 2 przy wejściu do autobusu plus 5 filsów za kilometr, maksymalnie AED 5 za przejazd. Resztę, łącznie z Jebel Hafeet, obsługują taksówki. Port lotniczy Al-Ajn (Al Ain International) obsługuje loty regionalne; lotnisko Zayed International (AUH) w Abu Zabi jest oddalone o około 90 minut jazdy autem."
+    "W mieście bezpłatny **Al Ain Shuttle Bus** łączy oazę, fort Al Jahili, Al Ain Zoo i targ wielbłądów, a dojeżdża też do resortów Telal i Al Bada. Autobusy miejskie pobierają AED 2 przy wejściu do autobusu plus 5 filsów za kilometr, maksymalnie AED 5 za przejazd. Resztę, łącznie z Jebel Hafeet, obsługują taksówki. Lotnisko Al Ain International obsługuje loty regionalne; lotnisko Zayed International (AUH) w Abu Zabi jest oddalone o około 90 minut jazdy autem."
    ]
   }
  ],
@@ -202,7 +202,7 @@
   },
   {
    "label": "Abu Dhabi Mobility: opłaty za transport publiczny",
-   "supports": "Usługa standardowa w Abu Zabi, Al-Ajn i Al-Dhafrze: AED 2 za wejście do autobusu plus 5 filsów za km, maksymalnie AED 5 za przejazd."
+   "supports": "Usługa standardowa w Abu Zabi, Al-Ajn i Al-Dhafrze: AED 2 przy wejściu do autobusu plus 5 filsów za km, maksymalnie AED 5 za przejazd."
   },
   {
    "label": "RTA: lista linii autobusowych",
@@ -266,10 +266,10 @@
   }
  ],
  "airport": {
-  "name": "Port lotniczy Abu Zabi (Zayed International)",
+  "name": "Międzynarodowe lotnisko Zayed w Abu Zabi",
   "onward": "Przyleć na lotnisko Zayed International (AUH), około 90 minut autem od Al-Ajn, albo jedź dalej z Abu Zabi linią Capital Express CX90 z głównego dworca autobusowego w Abu Zabi do głównego dworca autobusowego w Al-Ajn (AED 30). Z Dubaju jedź linią RTA E201 z Al Ghubaiba.",
   "alternative": {
-   "name": "Port lotniczy Dubaj (Dubai International)",
+   "name": "Międzynarodowe lotnisko w Dubaju",
    "note": "Z Dubaju jedź autobusem RTA E201 z dworca Al Ghubaiba do głównego dworca autobusowego w Al-Ajn albo autem, około 1,5–2 godzin."
   }
  },
