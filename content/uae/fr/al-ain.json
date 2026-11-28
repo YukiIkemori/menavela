@@ -5,7 +5,7 @@
  "name": "Al Ain",
  "province": "Abou Dhabi",
  "title": "Al Ain : l'oasis, le fort d'Al Jahili et le Jebel Hafeet en un jour ou une nuit",
- "description": "Al Ain en excursion ou pour une nuit : l'oasis de l'UNESCO, le fort d'Al Jahili, Qasr Al Muwaiji, le Jebel Hafeet et les bus depuis Abou Dhabi et Dubaï.",
+ "description": "Al Ain en un jour ou une nuit : l'oasis de l'UNESCO, le fort d'Al Jahili, Qasr Al Muwaiji, le Jebel Hafeet, le marché aux chameaux et les bus depuis Abou Dhabi et Dubaï.",
  "searchIntent": "Préparer une excursion ou une nuit à Al Ain avec l'oasis, le fort d'Al Jahili, Qasr Al Muwaiji, le Jebel Hafeet, les entrées gratuites et les bus depuis Abou Dhabi et Dubaï",
  "intro": "Al Ain est la ville-jardin de l'intérieur de l'émirat d'Abou Dhabi, sur la frontière omanaise, adossée aux monts Hajar, et le lieu où Cheikh Zayed a grandi. Elle abrite le premier site du patrimoine mondial de l'UNESCO des EAU : une oasis de 147 000 palmiers dattiers toujours irriguée par des canaux falaj, des tombes de l'âge du bronze à Hili, des tombes en ruche plus anciennes encore sur les pentes du Jebel Hafeet, et des forts en brique crue construits pour garder l'eau. L'entrée de la plupart de ces sites est gratuite. Une longue journée depuis Abou Dhabi suffit pour l'oasis et les forts ; une nuit sur place vous permet d'ajouter le marché aux chameaux à l'aube et la montée au Jebel Hafeet au coucher du soleil.",
  "answer": "Passez si possible une nuit dans le centre d'Al Ain, pour pouvoir caser à la fois le marché aux chameaux vers 07:00 et le Jebel Hafeet au coucher du soleil. Sinon, faites-en une longue excursion à la journée et partez au plus tard à 08:00. Le bus Capital Express depuis l'Abu Dhabi Main Bus Station coûte AED 30 (AED 40 en premium), circule toutes les heures et met un peu plus de deux heures. Depuis Dubaï, le bus E201 de la RTA part de la gare routière d'Al Ghubaiba (AED 30, environ 2 heures 15 minutes), et le E201 du retour au départ d'Al Ain coûte AED 25. L'entrée de l'oasis d'Al Ain, du fort d'Al Jahili, de Qasr Al Muwaiji et de Hili est gratuite ; l'oasis et les deux forts sont ouverts de 09:00 à 19:00 ; la veille d'un jour férié ou pendant le Ramadan, vérifiez les horaires du jour sur abudhabiculture.ae. Organisez à l'avance une visite du marché aux chameaux, car le personnel du marché encadre chaque visite. L'Al Ain Shuttle Bus gratuit relie l'oasis, le fort, le zoo et le marché aux chameaux ; pour le Jebel Hafeet, il faut un taxi ou une voiture.",
@@ -48,7 +48,7 @@
    "title": "Hili et le marché aux chameaux",
    "paragraphs": [
     "Le **parc archéologique de Hili** est un site d'habitat de l'âge du bronze autour de la **Grande Tombe**, dont les figures sculptées sont encore visibles sur la pierre. La tombe a plus de 4 000 ans et mesure 12 mètres de diamètre ; elle a été restaurée sans son toit au milieu des années 1970. À côté se trouvent les fondations de Hili 1, une tour en brique crue construite autour d'un puits central, et de Hili 10, une place forte semblable entourée d'un mur circulaire de trois mètres de large. L'entrée est gratuite ; allez-y en plein jour, il y a rarement du monde ; vous pouvez vous approcher tout près des maçonneries.",
-    "Le **marché aux chameaux d'Al Ain**, le plus grand des EAU, se trouve sur Zayed Bin Sultan Street, à environ 15 km du centre d'Al Ain. C'est un marché en activité où des centaines de chameaux sont examinés, marchandés en arabe et promenés d'un acheteur à l'autre. Les visites doivent être organisées à l'avance et sont encadrées par le personnel du marché : appelez le marché au +971 3 784 0185 pour prévoir une visite guidée. L'essentiel des transactions se fait avant 09:00 : arrivez donc vers 07:00 ; le marché se calme dès le milieu de la matinée. Demandez la permission avant de photographier des personnes."
+    "Le **marché aux chameaux d'Al Ain**, le plus grand des EAU, se trouve sur Zayed Bin Sultan Street, à environ 15 km du centre d'Al Ain. C'est un marché en activité où des centaines de chameaux sont examinés, marchandés en arabe et promenés d'un acheteur à l'autre. Les visites doivent être organisées à l'avance et sont encadrées par le personnel du marché : appelez le marché au +971 3 784 0185 pour prévoir une visite guidée. L'essentiel des transactions se fait avant 09:00 : arrivez donc vers 07:00 ; en milieu de matinée, l'activité est déjà retombée. Demandez la permission avant de photographier des personnes."
    ]
   },
   {
@@ -128,7 +128,7 @@
    "name": "Madrooba",
    "description": "Du poisson salé cuit avec des épices dans une sauce épaisse, issu d'une cuisine profondément attachée au poisson ; un plat d'iftar apprécié pendant le Ramadan.",
    "whereToLook": "Les restaurants émiriens et les menus d'iftar pendant le Ramadan.",
-   "mealPlan": "Au dîner, le soir où vous restez."
+   "mealPlan": "Au dîner, le soir où vous dormez sur place."
   },
   {
    "name": "Luqaimat",
@@ -158,7 +158,7 @@
   },
   {
    "label": "Experience Abu Dhabi : le monde antique d'Al Ain",
-   "supports": "Sites culturels d'Al Ain (Hafit, Hili, Bidaa Bint Saud et les oasis) inscrits par l'UNESCO en 2011 ; le parc archéologique de Hili et sa Grande Tombe, gratuit ; environ 500 tombes en ruche sur le Jebel Hafit, vieilles d'environ 5 000 ans, accessibles en voiture et par une courte escalade ; fort d'Al Jahili avec les photographies de Wilfred Thesiger, gratuit, environ une heure ; Jebel Hafit 1 249 m, route d'environ 20 minutes jusqu'au sommet ; sources chaudes et aires de pique-nique de Green Mubazzarah ; marché aux chameaux d'Al Ain, le plus grand des EAU, transactions avant 9 h, arriver vers 7 h ; Cheikh Zayed est né et a grandi à Al Ain ; de novembre à mars, la meilleure période. Al Ain à environ 160 km d'Abou Dhabi, environ 90 minutes par la E22 ; y être à 8 h pour une excursion à la journée."
+   "supports": "Sites culturels d'Al Ain (Hafit, Hili, Bidaa Bint Saud et les oasis) inscrits par l'UNESCO en 2011 ; le parc archéologique de Hili et sa Grande Tombe, gratuit ; environ 500 tombes en ruche sur le Jebel Hafeet, vieilles d'environ 5 000 ans, accessibles en voiture et par une courte escalade ; fort d'Al Jahili avec les photographies de Wilfred Thesiger, gratuit, environ une heure ; Jebel Hafeet 1 249 m, route d'environ 20 minutes jusqu'au sommet ; sources chaudes et aires de pique-nique de Green Mubazzarah ; marché aux chameaux d'Al Ain, le plus grand des EAU, transactions avant 9 h, arriver vers 7 h ; Cheikh Zayed est né et a grandi à Al Ain ; de novembre à mars, la meilleure période. Al Ain à environ 160 km d'Abou Dhabi, environ 90 minutes par la E22 ; y être au plus tard à 8 h pour une excursion à la journée."
   },
   {
    "label": "Experience Abu Dhabi : l'oasis d'Al Ain",
