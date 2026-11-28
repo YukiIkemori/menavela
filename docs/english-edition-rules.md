@@ -305,8 +305,8 @@ A guide is not finished until it answers the questions that change a booking.
     box right after the short answer, one button per calendar row ("name · place (dates)"). Confirmed
     day-precise 2027 dates go to Stay22 as check-in on the first day and at most two nights; expected
     or provisional rows pass no dates. Past rows drop out by themselves.
-  - *First nights* (`first-nights`): entry, first-trip, best-time, money and payment guides (money and payments
-    added 8 November 2026) get a box after their first
+  - *First nights* (`first-nights`): entry, first-trip, best-time, money, payment and solo female travel guides (money and payments
+    added 8 November 2026, solo female travel 29 November 2026) get a box after their first
     section with the first two hotel bases of the country's gateway guide (`arrival`), and a link to it.
   - Each button carries its own campaign placement (`event`, `arrival`) so clicks can be compared by
     placement. Guides in `hold` (title test) get neither box until its date. `generate.py` stops on a

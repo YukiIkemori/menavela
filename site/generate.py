@@ -2275,7 +2275,7 @@ def event_jsonld(lang, r, url):
 # ---------------------------------------------------------------- generated stay boxes (site/stay-boxes.json)
 
 CAL_ROWS = {r['id']: r for r in CAL['rows']}
-FIRST_NIGHTS_RE = re.compile(r'^((entry|first-trip|best-time|money|payments)-|.*-payments$)')   # money and payment guides too (Yuki, 8 November 2026: monetisation sweep)
+FIRST_NIGHTS_RE = re.compile(r'^((entry|first-trip|best-time|money|payments|solo-female-travel)-|.*-payments$)')   # money and payment guides too (Yuki, 8 November 2026: monetisation sweep); solo female travel guides too (Yuki, 29 November 2026)
 
 
 def stay_held(country, slug):
