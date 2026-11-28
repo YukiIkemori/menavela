@@ -118,7 +118,24 @@
         32.65784,
         25.71592
       ],
-      "label": "e"
+      "label": "e",
+      "names": {
+        "en": "Karnak Temple",
+        "de": "Karnak",
+        "fr": "Karnak",
+        "it": "Tempio di Karnak",
+        "es": "Templo de Karnak",
+        "sv": "Karnaktemplet",
+        "nl": "Tempel van Karnak",
+        "da": "Karnaktemplet",
+        "no": "Karnaktempelet",
+        "fi": "Karnak",
+        "pl": "Świątynia w Karnaku",
+        "pt": "Templo de Karnak",
+        "cs": "Chrám v Karnaku",
+        "hu": "Karnaki templom",
+        "ro": "Templul din Karnak"
+      }
     },
     {
       "id": "luxor-railway-station",
@@ -130,7 +147,24 @@
         32.64497,
         25.69654
       ],
-      "label": "e"
+      "label": "e",
+      "names": {
+        "en": "Luxor Railway Station",
+        "de": "Bahnhof Luxor",
+        "fr": "Gare de Louxor",
+        "it": "Stazione di Luxor",
+        "es": "Estación de Luxor",
+        "sv": "Luxors järnvägsstation",
+        "nl": "Station Luxor",
+        "da": "Luxors banegård",
+        "no": "Luxor stasjon",
+        "fi": "Luxorin rautatieasema",
+        "pl": "Dworzec w Luksorze",
+        "pt": "Estação de Luxor",
+        "cs": "Nádraží v Luxoru",
+        "hu": "Luxori vasútállomás",
+        "ro": "Gara din Luxor"
+      }
     },
     {
       "id": "valley-of-the-kings",
@@ -211,7 +245,24 @@
         32.64388,
         25.70845
       ],
-      "label": "e"
+      "label": "e",
+      "names": {
+        "en": "East bank ferry",
+        "de": "Fähre am Ostufer",
+        "fr": "Bac, rive est",
+        "it": "Traghetto, riva orientale",
+        "es": "Ferri, orilla este",
+        "sv": "Färja, östra stranden",
+        "nl": "Veerboot, oostoever",
+        "da": "Færge, østbredden",
+        "no": "Ferge, østbredden",
+        "fi": "Itärannan lautta",
+        "pl": "Prom, wschodni brzeg",
+        "pt": "Ferry, margem leste",
+        "cs": "Přívoz, východní břeh",
+        "hu": "Komp, keleti part",
+        "ro": "Feribot, malul estic"
+      }
     },
     {
       "id": "west-bank-ferry",
@@ -222,7 +273,24 @@
         32.63566,
         25.70491
       ],
-      "label": "e"
+      "label": "e",
+      "names": {
+        "en": "West bank ferry",
+        "de": "Fähre am Westufer",
+        "fr": "Bac, rive ouest",
+        "it": "Traghetto, riva occidentale",
+        "es": "Ferri, orilla oeste",
+        "sv": "Färja, västra stranden",
+        "nl": "Veerboot, westoever",
+        "da": "Færge, vestbredden",
+        "no": "Ferge, vestbredden",
+        "fi": "Länsirannan lautta",
+        "pl": "Prom, zachodni brzeg",
+        "pt": "Ferry, margem oeste",
+        "cs": "Přívoz, západní břeh",
+        "hu": "Komp, nyugati part",
+        "ro": "Feribot, malul vestic"
+      }
     }
   ],
   "width": 680

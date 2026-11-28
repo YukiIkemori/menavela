@@ -137,7 +137,24 @@
         34.90423,
         38.63316
       ],
-      "label": "w"
+      "label": "w",
+      "names": {
+        "en": "Turasan Winery",
+        "de": "Weingut Turasan",
+        "fr": "Domaine viticole Turasan",
+        "it": "Cantina Turasan",
+        "es": "Bodega Turasan",
+        "sv": "Vingården Turasan",
+        "nl": "Wijnhuis Turasan",
+        "da": "Vingården Turasan",
+        "no": "Vingården Turasan",
+        "fi": "Turasan-viinitila",
+        "pl": "Winnica Turasan",
+        "pt": "Adega Turasan",
+        "cs": "Vinařství Turasan",
+        "hu": "Turasan borászat",
+        "ro": "Crama Turasan"
+      }
     },
     {
       "id": "urgup-bus-station",
@@ -178,7 +195,24 @@
         34.80532,
         38.63044
       ],
-      "label": "e"
+      "label": "e",
+      "names": {
+        "en": "Uçhisar Castle",
+        "de": "Burg Uçhisar",
+        "fr": "Citadelle d’Uçhisar",
+        "it": "Castello di Uçhisar",
+        "es": "Castillo de Uçhisar",
+        "sv": "Borgen i Uçhisar",
+        "nl": "Kasteel van Uçhisar",
+        "da": "Borgen i Uçhisar",
+        "no": "Borgen i Uçhisar",
+        "fi": "Uçhisarin linna",
+        "pl": "Zamek w Uçhisar",
+        "pt": "Castelo de Uçhisar",
+        "cs": "Hrad Uçhisar",
+        "hu": "Uçhisar vára",
+        "ro": "Castelul Uçhisar"
+      }
     },
     {
       "id": "chez-galip",

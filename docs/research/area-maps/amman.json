@@ -194,7 +194,24 @@
         35.91287,
         31.96117
       ],
-      "label": "e"
+      "label": "e",
+      "names": {
+        "en": "King Abdullah I Mosque",
+        "de": "König-Abdullah-I.-Moschee",
+        "fr": "Mosquée du Roi-Abdallah-Ier",
+        "it": "Moschea di re Abdallah I",
+        "es": "Mezquita del rey Abdalá I",
+        "sv": "King Abdullah I-moskén",
+        "nl": "Koning Abdullah I-moskee",
+        "da": "King Abdullah I-moské",
+        "no": "Kong Abdullah I-moskeen",
+        "fi": "Kuningas Abdullah I:n moskeija",
+        "pl": "Meczet Króla Abdullaha I",
+        "pt": "Mesquita do Rei Abdullah I",
+        "cs": "Mešita krále Abdalláha I.",
+        "hu": "I. Abdullah király mecset",
+        "ro": "Moscheea Regele Abdullah I"
+      }
     },
     {
       "id": "amman-citadel",
@@ -234,7 +251,24 @@
         35.93618,
         31.95015
       ],
-      "label": "e"
+      "label": "e",
+      "names": {
+        "en": "Nymphaeum",
+        "de": "Nymphäum",
+        "fr": "Nymphée",
+        "it": "Ninfeo",
+        "es": "Ninfeo",
+        "sv": "Nymfeet",
+        "nl": "Nymphaeum",
+        "da": "Nymphaeum",
+        "no": "Nymphaeum",
+        "fi": "Nymfaion",
+        "pl": "Nymfeum",
+        "pt": "Ninfeu",
+        "cs": "Nymfeum",
+        "hu": "Nymphaeum",
+        "ro": "Nymphaeum"
+      }
     },
     {
       "id": "jett-terminal",
@@ -245,7 +279,24 @@
         35.91027,
         31.96736
       ],
-      "label": "e"
+      "label": "e",
+      "names": {
+        "en": "JETT terminal",
+        "de": "JETT-Busbahnhof",
+        "fr": "Terminal JETT",
+        "it": "Terminal JETT",
+        "es": "Terminal de JETT",
+        "sv": "JETT-terminalen",
+        "nl": "JETT-terminal",
+        "da": "JETT-terminalen",
+        "no": "JETT-terminalen",
+        "fi": "JETTin terminaali",
+        "pl": "Dworzec JETT",
+        "pt": "Terminal da JETT",
+        "cs": "Terminál JETT",
+        "hu": "JETT buszpályaudvar",
+        "ro": "Terminalul JETT"
+      }
     }
   ],
   "width": 680

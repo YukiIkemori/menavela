@@ -24,7 +24,7 @@
       "names": {
         "en": "Jemaa el-Fnaa and Kasbah",
         "de": "Jemaa el-Fnaa und Kasbah",
-        "fr": "Jemaa el-Fnaa et Kasbah",
+        "fr": "Jemaa el-Fna et Kasbah",
         "it": "Jemaa el-Fnaa e Kasbah",
         "es": "Jemaa el-Fnaa y Kasbah",
         "sv": "Jemaa el-Fnaa och Kasbah",
@@ -118,7 +118,24 @@
         -7.98892,
         31.62583
       ],
-      "label": "e"
+      "label": "e",
+      "names": {
+        "en": "Jemaa el-Fnaa",
+        "de": "Jemaa el-Fnaa",
+        "fr": "Jemaa el-Fna",
+        "it": "Jemaa el-Fnaa",
+        "es": "Jemaa el-Fnaa",
+        "sv": "Jemaa el-Fnaa",
+        "nl": "Jemaa el-Fnaa",
+        "da": "Jemaa el-Fnaa",
+        "no": "Jemaa el-Fnaa",
+        "fi": "Jemaa el-Fnaa",
+        "pl": "Jemaa el-Fnaa",
+        "pt": "Jemaa el-Fnaa",
+        "cs": "Jemaa el-Fnaa",
+        "hu": "Jemaa el-Fnaa",
+        "ro": "Jemaa el-Fnaa"
+      }
     },
     {
       "id": "el-badi-palace",
@@ -130,7 +147,24 @@
         -7.98649,
         31.61818
       ],
-      "label": "e"
+      "label": "e",
+      "names": {
+        "en": "El Badi Palace",
+        "de": "El-Badi-Palast",
+        "fr": "Palais El Badi",
+        "it": "Palazzo El Badi",
+        "es": "Palacio El Badi",
+        "sv": "El Badi-palatset",
+        "nl": "El Badi-paleis",
+        "da": "El Badi-paladset",
+        "no": "El Badi-palasset",
+        "fi": "El Badin palatsi",
+        "pl": "Pałac El Badi",
+        "pt": "Palácio El Badi",
+        "cs": "Palác El Badi",
+        "hu": "El Badi-palota",
+        "ro": "Palatul El Badi"
+      }
     },
     {
       "id": "ben-youssef-madrasa",
@@ -142,7 +176,24 @@
         -7.98604,
         31.63198
       ],
-      "label": "e"
+      "label": "w",
+      "names": {
+        "en": "Ben Youssef Madrasa",
+        "de": "Medersa Ben Youssef",
+        "fr": "Médersa Ben Youssef",
+        "it": "Madrasa Ben Youssef",
+        "es": "Madrasa Ben Youssef",
+        "sv": "Ben Youssef-madrasan",
+        "nl": "Ben Youssef-madrassa",
+        "da": "Ben Youssef-madrassaen",
+        "no": "Ben Youssef-madrasaen",
+        "fi": "Ben Youssefin madrasa",
+        "pl": "Medresa Ben Youssef",
+        "pt": "Madraça Ben Youssef",
+        "cs": "Medresa Ben Youssef",
+        "hu": "Ben Youssef medresze",
+        "ro": "Medresa Ben Youssef"
+      }
     },
     {
       "id": "mouassine-museum",
@@ -154,7 +205,24 @@
         -7.98878,
         31.62936
       ],
-      "label": "e"
+      "label": "e",
+      "names": {
+        "en": "Mouassine Museum",
+        "de": "Mouassine-Museum",
+        "fr": "Musée de Mouassine",
+        "it": "Museo Mouassine",
+        "es": "Museo de Mouassine",
+        "sv": "Mouassinemuseet",
+        "nl": "Mouassinemuseum",
+        "da": "Mouassine-museet",
+        "no": "Mouassine-museet",
+        "fi": "Mouassinen museo",
+        "pl": "Muzeum Mouassine",
+        "pt": "Museu Mouassine",
+        "cs": "Muzeum Mouassine",
+        "hu": "Mouassine Múzeum",
+        "ro": "Muzeul Mouassine"
+      }
     },
     {
       "id": "jardin-majorelle",
@@ -166,7 +234,24 @@
         -8.00291,
         31.64147
       ],
-      "label": "e"
+      "label": "e",
+      "names": {
+        "en": "Jardin Majorelle",
+        "de": "Jardin Majorelle",
+        "fr": "Jardin Majorelle",
+        "it": "Jardin Majorelle",
+        "es": "Jardin Majorelle",
+        "sv": "Jardin Majorelle",
+        "nl": "Jardin Majorelle",
+        "da": "Jardin Majorelle",
+        "no": "Jardin Majorelle",
+        "fi": "Jardin Majorelle",
+        "pl": "Jardin Majorelle",
+        "pt": "Jardin Majorelle",
+        "cs": "Jardin Majorelle",
+        "hu": "Majorelle-kert",
+        "ro": "Jardin Majorelle"
+      }
     },
     {
       "id": "marrakech-railway-station",
@@ -178,7 +263,24 @@
         -8.01767,
         31.63043
       ],
-      "label": "e"
+      "label": "e",
+      "names": {
+        "en": "Marrakech Railway Station",
+        "de": "Bahnhof Marrakesch",
+        "fr": "Gare de Marrakech",
+        "it": "Stazione di Marrakech",
+        "es": "Estación de Marrakech",
+        "sv": "Marrakechs järnvägsstation",
+        "nl": "Station Marrakesh",
+        "da": "Marrakechs banegård",
+        "no": "Marrakech stasjon",
+        "fi": "Marrakechin rautatieasema",
+        "pl": "Dworzec w Marrakeszu",
+        "pt": "Estação de Marraquexe",
+        "cs": "Nádraží v Marrákeši",
+        "hu": "Marrákes vasútállomása",
+        "ro": "Gara din Marrakech"
+      }
     }
   ],
   "width": 680

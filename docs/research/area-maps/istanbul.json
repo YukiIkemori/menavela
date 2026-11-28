@@ -282,7 +282,24 @@
         28.98502,
         41.03783
       ],
-      "label": "w"
+      "label": "w",
+      "names": {
+        "en": "Taksim Square",
+        "de": "Taksim-Platz",
+        "fr": "Place Taksim",
+        "it": "Piazza Taksim",
+        "es": "Plaza Taksim",
+        "sv": "Taksimtorget",
+        "nl": "Taksimplein",
+        "da": "Taksimpladsen",
+        "no": "Taksimplassen",
+        "fi": "Taksimin aukio",
+        "pl": "Plac Taksim",
+        "pt": "Praça Taksim",
+        "cs": "Náměstí Taksim",
+        "hu": "Taksim tér",
+        "ro": "Piața Taksim"
+      }
     },
     {
       "id": "taksim",
