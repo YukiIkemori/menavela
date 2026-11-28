@@ -373,3 +373,30 @@ English fixes from the region-data checks (plan `.work/region/guide-fixes-plan.m
     price is a campaign to 31 December 2026; the Viator Perge product also visits Side and Manavgat and is not the Vigo day
     priced in the budget; 61 sources (above the guideline of about 40).
 - Scratch (not committed): `.work/coast/`, `.work/photos/turkey/turkish-coast-10-days/`.
+
+## turkish-coast-10-days (English verified) (2026-11-28)
+
+Independent verification by Claude (Opus; not the writer), skills `menavela-precheck-english` and the review steps of
+`menavela-review-english`, on `x-turkey-coast` after merging `main`. `review.status: published` with `factCheckedOn`,
+`photosApprovedOn`, `offersCheckedOn` 2026-11-28 (the turkey-14-days shape), registry `published`; not translated,
+so only the English page is built; Turkey stays hidden.
+
+- Claims: 145 (ok 79, general 66, 0 unverifiable); `claims.py check turkey` 0 problems. 48 sentences identical to reviewed
+  guides kept their verdicts after their quotes were re-found on today's pages; the PDF, form and script pages were opened
+  by hand (Ephesus brochure, TÜRKPATENT, DKMP Ek-2, Muttaş 3-40, Kaş brochure, İZBAN timetable form, TCMB). 9 old sentences
+  moved to `resolved` (8 fixed, 1 removed).
+- Fixes (booking-critical): Fethiye–Kaş "about 2 hours for the roughly 110 km" (Pamukkale Turizm's page today); day 8 from
+  Batı Antalya Tur's Kaş–Antalya timetable, which the page now lists (8 departures 08:45–17:00 on 5 December 2026, 4 h 15,
+  TRY 485, central bus stop in Kaş; text saved in `.work/precheck/turkey/pages/`); boats "out of season November to March,
+  only Kekova in April" (Vigo's Kekova season starts 1 April) in season, section 8 and FAQ 3; FAQ ride times.
+  Others: Denizli lunch tied to a midday bus; İZBAN "counted at" TRY 214; KAYAK's August €346 for Yacht Classic removed
+  (no longer on the page); Aspendos summer hours sourced (turkishmuseums.com). Budget arithmetic rechecked: TRY 160,787.
+- Advisories re-read (UK, Germany Stand 28.11.2026, France, Canada): the paragraph matches. Photos: 4 opened, Commons
+  licence and SHA-1 match, no FoP template, no reuse in the 7 ledgers (incl. middle-east). Offers: the four reviewed offers;
+  63871P14 tied to its title by search; viator.com not opened (403).
+- Blind editor read (briefs/editor.md, by the verifier): 8/10 before fixes; every booking-critical finding fixed.
+- Open: the reviewed `kas`, `fethiye` and `turkey-14-days` still say Fethiye–Kaş 111 km / 2 h 15, and `turkey-14-days`
+  (and its season line) still says Kaş–Antalya is listed from Antalya only and boats are out of season November to April;
+  update them with their translations. Food TRY 2,500 a day rests on restoranim.net ranges (third-party, not per person),
+  below the edition's TRY 3,100. Room rates low-season; Turkcell TRY 1,800 campaign ends 31 December 2026; Kaş–Antalya
+  times are December's. Polish: no Fethiye dish in the food box; day 9 on your own has no transport line; 63 sources.
