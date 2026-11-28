@@ -1,0 +1,43 @@
+{
+ "title": "Egyptin matkaoppaat: Kairo, pyramidit, Luxor, Assuan ja Punainenmeri | MenaVela",
+ "description": "Egyptin oppaat Kairoon, Gizaan, Luxoriin, Assuaniin, Abu Simbeliin, Aleksandriaan ja Punaisellemerelle sekä sähköinen viisumi ja saapumisviisumi, junat, lennot ja Niilin-risteilyt, kustannukset, vuodenajat, ruoka ja seitsemän ja kymmenen päivän reitit.",
+ "heading": "Egypti",
+ "intro": "Egypti kulkee yhden joen varrella: Kairo ja Gizan pyramidit Niilin suiston lähellä, Aleksandria Välimeren rannalla, sitten pitkä laakso etelään Luxorin temppeleille ja haudoille, Assuanin graniittisaarille ja Abu Simbelin kalliotemppeleille, ja Punaisenmeren lomakohteet muutaman tunnin päässä idässä. Nämä oppaat kattavat sähköisen viisumin ja saapumisviisumin, sen, miten makuuvaunujunat, lennot ja Niilin-risteilyt yhdistävät nähtävyydet, mitä matka kokonaisuudessaan maksaa, parhaat kuukaudet, ramadanin ja vapaapäivät, mitä syödä, turvallisuuden sekä seitsemän ja kymmenen päivän reitit.",
+ "regions": [
+  {
+   "slug": "cairo-and-the-north",
+   "name": "Kairo, Giza ja Aleksandria",
+   "intro": "Pääkaupunki ja sen vanhat kaupunginosat, Gizan pyramidit ja Suuri Egyptiläinen museo sekä Välimeren kaupunki Aleksandria."
+  },
+  {
+   "slug": "nile-valley",
+   "name": "Luxor, Assuan ja Niili",
+   "intro": "Luxorin temppelit ja kuninkaalliset haudat, Assuanin joki ja saaret, niiden välinen risteily ja Abu Simbel lähellä Sudanin rajaa."
+  },
+  {
+   "slug": "red-sea",
+   "name": "Punainenmeri",
+   "intro": "Rantalomakohteet, riutat ja sukellus Hurghadan ympäristössä mantereen rannikolla."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Kohteet",
+   "title": "Minne mennä Egyptissä",
+   "description": "Valitse kohteesi, kunkin tarvitsemat yöt sekä junat, lennot ja veneet, jotka yhdistävät ne."
+  },
+  {
+   "slug": "planning",
+   "name": "Suunnittele matkasi",
+   "title": "Tee tärkeät valinnat ensin",
+   "description": "Viisumit, vuodenajat, liikenne, kustannukset, ramadan ja vapaapäivät, ruoka ja turvallisuus."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reitit",
+   "title": "Reitit, joilla on aikaa viipyä",
+   "description": "Seitsemän ja kymmenen päivän suunnitelmat öineen ja siirtymäpäivineen."
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "title": "Przewodniki po Egipcie: Kair, piramidy, Luksor, Asuan i Morze Czerwone | MenaVela",
+ "description": "Przewodniki po Egipcie: Kair, Giza, Luksor, Asuan, Abu Simbel, Aleksandria i Morze Czerwone, z e-wizą i wizą po przylocie, pociągami, lotami i rejsami po Nilu, kosztami, porami roku, jedzeniem i planami na siedem i dziesięć dni.",
+ "heading": "Egipt",
+ "intro": "Egipt ciągnie się wzdłuż jednej rzeki: Kair i piramidy w Gizie w pobliżu Delty Nilu, Aleksandria nad Morzem Śródziemnym, a potem długa dolina na południe do świątyń i grobowców Luksoru, granitowych wysp Asuanu i skalnych świątyń Abu Simbel, z kurortami nad Morzem Czerwonym kilka godzin drogi na wschód. Te przewodniki omawiają e-wizę i wizę po przylocie, to, jak pociągi sypialne, loty i rejsy po Nilu łączą zabytki, ile kosztuje cała podróż, najlepsze miesiące, ramadan i święta, co jeść, bezpieczeństwo oraz plany na siedem i dziesięć dni.",
+ "regions": [
+  {
+   "slug": "cairo-and-the-north",
+   "name": "Kair, Giza i Aleksandria",
+   "intro": "Stolica i jej stare dzielnice, piramidy i Wielkie Muzeum Egipskie w Gizie oraz śródziemnomorskie miasto Aleksandria."
+  },
+  {
+   "slug": "nile-valley",
+   "name": "Luksor, Asuan i Nil",
+   "intro": "Świątynie i grobowce królewskie Luksoru, rzeka i wyspy Asuanu, rejs między nimi oraz Abu Simbel w pobliżu granicy z Sudanem."
+  },
+  {
+   "slug": "red-sea",
+   "name": "Morze Czerwone",
+   "intro": "Kurorty plażowe, rafy i nurkowanie w okolicach Hurghady na wybrzeżu stałego lądu."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Kierunki",
+   "title": "Dokąd pojechać w Egipcie",
+   "description": "Wybierz miejsca, liczbę nocy potrzebnych w każdym z nich oraz pociągi, loty i łodzie, które je łączą."
+  },
+  {
+   "slug": "planning",
+   "name": "Zaplanuj podróż",
+   "title": "Najpierw podejmij ważne decyzje",
+   "description": "Wizy, pory roku, transport, koszty, ramadan i święta, jedzenie i bezpieczeństwo."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Plany podróży",
+   "title": "Trasy z czasem na pobyt",
+   "description": "Plany na siedem i dziesięć dni z noclegami i dniami przejazdów."
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "title": "Reseguider för Egypten: Kairo, pyramiderna, Luxor, Assuan och Röda havet | MenaVela",
+ "description": "Guider till Egypten: Kairo, Giza, Luxor, Assuan, Abu Simbel, Alexandria och Röda havet, med e-visum och visum vid ankomst, tåg, flyg och Nilkryssningar, kostnader, säsonger, mat och resplaner på sju och tio dagar.",
+ "heading": "Egypten",
+ "intro": "Egypten följer en enda flod: Kairo och pyramiderna i Giza nära Nildeltat, Alexandria vid Medelhavet, sedan en lång dal söderut till templen och gravarna i Luxor, granitöarna i Assuan och klipptemplen i Abu Simbel, med badorterna vid Röda havet några timmar österut. De här guiderna tar upp e-visum och visum vid ankomst, hur nattåg, flyg och Nilkryssningar binder ihop sevärdheterna, vad en resa kostar allt inräknat, de bästa månaderna, ramadan och helgdagarna, vad du ska äta, säkerhet och resplaner på sju och tio dagar.",
+ "regions": [
+  {
+   "slug": "cairo-and-the-north",
+   "name": "Kairo, Giza och Alexandria",
+   "intro": "Huvudstaden och dess gamla kvarter, pyramiderna och Grand Egyptian Museum i Giza samt medelhavsstaden Alexandria."
+  },
+  {
+   "slug": "nile-valley",
+   "name": "Luxor, Assuan och Nilen",
+   "intro": "Templen och kungagravarna i Luxor, floden och öarna i Assuan, kryssningen mellan dem och Abu Simbel nära gränsen till Sudan."
+  },
+  {
+   "slug": "red-sea",
+   "name": "Röda havet",
+   "intro": "Badorter, korallrev och dykning runt Hurghada på fastlandskusten."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Resmål",
+   "title": "Vart du ska åka i Egypten",
+   "description": "Välj dina platser, hur många nätter var och en behöver och de tåg, flyg och båtar som förbinder dem."
+  },
+  {
+   "slug": "planning",
+   "name": "Planera din resa",
+   "title": "Gör de viktiga valen först",
+   "description": "Visum, säsonger, transporter, kostnader, ramadan och helgdagar, mat och säkerhet."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Resplaner",
+   "title": "Rutter med tid att stanna",
+   "description": "Planer för sju och tio dagar med nätterna och förflyttningsdagarna."
+  }
+ ]
+}

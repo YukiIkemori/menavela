@@ -1,0 +1,43 @@
+{
+ "title": "Průvodce Egyptem: Káhira, pyramidy, Luxor, Asuán a Rudé moře | MenaVela",
+ "description": "Průvodce Egyptem po Káhiře, Gíze, Luxoru, Asuánu, Abú Simbelu, Alexandrii a Rudém moři, s e-vízem a vízem při příletu, vlaky, lety a plavbami po Nilu, náklady, sezónami, jídlem a itineráři na sedm a deset dní.",
+ "heading": "Egypt",
+ "intro": "Egypt se táhne podél jedné řeky: Káhira a pyramidy v Gíze u delty Nilu, Alexandrie u Středozemního moře, pak dlouhé údolí na jih k chrámům a hrobkám Luxoru, žulovým ostrovům Asuánu a skalním chrámům Abú Simbelu, s letovisky u Rudého moře několik hodin na východ. Tito průvodci pokrývají e-vízum a vízum při příletu, to, jak lůžkové vlaky, lety a plavby po Nilu propojují památky, kolik cesta stojí se vším všudy, nejlepší měsíce, ramadán a svátky, co jíst, bezpečnost a itineráře na sedm a deset dní.",
+ "regions": [
+  {
+   "slug": "cairo-and-the-north",
+   "name": "Káhira, Gíza a Alexandrie",
+   "intro": "Hlavní město a jeho staré čtvrti, pyramidy a Velké egyptské muzeum v Gíze a středomořské město Alexandrie."
+  },
+  {
+   "slug": "nile-valley",
+   "name": "Luxor, Asuán a Nil",
+   "intro": "Chrámy a královské hrobky Luxoru, řeka a ostrovy Asuánu, plavba mezi nimi a Abú Simbel u súdánské hranice."
+  },
+  {
+   "slug": "red-sea",
+   "name": "Rudé moře",
+   "intro": "Plážová letoviska, útesy a potápění kolem Hurghady na pevninském pobřeží."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinace",
+   "title": "Kam v Egyptě vyrazit",
+   "description": "Vyberte si místa, počet nocí, který každé potřebuje, a vlaky, lety a lodě, které je propojují."
+  },
+  {
+   "slug": "planning",
+   "name": "Naplánujte si cestu",
+   "title": "Nejdřív udělejte důležitá rozhodnutí",
+   "description": "Víza, sezóny, doprava, náklady, ramadán a svátky, jídlo a bezpečnost."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itineráře",
+   "title": "Trasy s časem na pobyt",
+   "description": "Sedmidenní a desetidenní plány s nocemi a dny přesunů."
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "title": "Guide di viaggio sull'Egitto: il Cairo, le Piramidi, Luxor, Assuan e il Mar Rosso | MenaVela",
+ "description": "Guide sull'Egitto per il Cairo, Giza, Luxor, Assuan, Abu Simbel, Alessandria e il Mar Rosso, con visto elettronico e all'arrivo, treni, voli e crociere sul Nilo, costi, stagioni, cucina e itinerari di sette e dieci giorni.",
+ "heading": "Egitto",
+ "intro": "L'Egitto si sviluppa lungo un unico fiume: il Cairo e le Piramidi di Giza vicino al Delta del Nilo, Alessandria sul Mediterraneo, poi una lunga valle verso sud fino ai templi e alle tombe di Luxor, alle isole di granito di Assuan e ai templi rupestri di Abu Simbel, con le località del Mar Rosso a poche ore a est. Queste guide trattano il visto elettronico e il visto all'arrivo, come treni notte, voli e crociere sul Nilo collegano i siti, quanto costa un viaggio tutto compreso, i mesi migliori, il Ramadan e le festività, cosa mangiare, la sicurezza e itinerari di sette e dieci giorni.",
+ "regions": [
+  {
+   "slug": "cairo-and-the-north",
+   "name": "Il Cairo, Giza e Alessandria",
+   "intro": "La capitale e i suoi quartieri antichi, le Piramidi e il Grand Egyptian Museum a Giza, e la città mediterranea di Alessandria."
+  },
+  {
+   "slug": "nile-valley",
+   "name": "Luxor, Assuan e il Nilo",
+   "intro": "I templi e le tombe reali di Luxor, il fiume e le isole di Assuan, la crociera tra le due città e Abu Simbel vicino al confine con il Sudan."
+  },
+  {
+   "slug": "red-sea",
+   "name": "Il Mar Rosso",
+   "intro": "Località balneari, barriere coralline e immersioni attorno a Hurghada, sulla costa continentale."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinazioni",
+   "title": "Dove andare in Egitto",
+   "description": "Scegliete i luoghi, le notti che ciascuno richiede e i treni, i voli e le barche che li collegano."
+  },
+  {
+   "slug": "planning",
+   "name": "Organizzate il viaggio",
+   "title": "Fate prima le scelte importanti",
+   "description": "Visti, stagioni, trasporti, costi, Ramadan e festività, cucina e sicurezza."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerari",
+   "title": "Percorsi con il tempo per fermarsi",
+   "description": "Programmi di sette e dieci giorni con le relative notti e i giorni di trasferimento."
+  }
+ ]
+}

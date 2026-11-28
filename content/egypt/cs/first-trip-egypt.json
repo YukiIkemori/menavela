@@ -1,0 +1,329 @@
+{
+ "lang": "cs",
+ "source": "first-trip-egypt",
+ "sourceModifiedAt": "2026-11-28",
+ "name": "První cesta do Egypta",
+ "province": "Káhira, Gíza, Luxor a Asuán",
+ "title": "První cesta do Egypta: sedm, nebo deset dní, vlak, nebo plavba po Nilu",
+ "description": "Vyberte si sedm, nebo deset dní na Káhiru, Gízu, Luxor a Asuán: noci v každém městě, vlak nebo plavba po Nilu, sezóna, vízum a co rezervovat nejdřív.",
+ "searchIntent": "Rozhodněte se, kolik dní strávit v Egyptě, v jakém pořadí projet Káhiru, Luxor a Asuán, zda jet nočním lůžkovým vlakem, nebo na plavbu po Nilu, jakou zvolit sezónu, jak vyřídit vízum a co rezervovat nejdřív",
+ "intro": "První cesta do Egypta vede podél Nilu. Přistanete v Káhiře, první dny strávíte u pyramid v Gíze, ve Velkém egyptském muzeu a ve starém městě a pak cestujete na jih proti proudu řeky k chrámům a královským hrobkám Luxoru a na ostrovy Asuánu. Skutečná rozhodnutí jsou, kolik dní cestě dát, zda mezi Luxorem a Asuánem jet vlakem, nebo na výletní lodi, a které vstupenky koupit ještě před odjezdem z domova.",
+ "answer": "Dejte Egyptu sedm dní a šest nocí na Gízu, Luxor a Asuán: na jih do Luxoru leťte, do Asuánu jeďte vlakem a zpět do Káhiry leťte. Deset dní a devět nocí vám dá tři noci v Káhiře, třínocovou plavbu po Nilu z Asuánu do Luxoru a dvě noci u Rudého moře v Hurghadě. Nejdřív požádejte o e-vízum: na jeden vstup stojí 30 USD a žádost musíte podat nejméně 7 dní před odletem. Na desetidenní trase pak jako další zafixujte datum vyplutí lodi. Potom si zarezervujte vnitrostátní lety a časový vstup do Velkého egyptského muzea. Zahraniční dospělý zaplatí 700 EGP v areálu pyramid v Gíze a 1 830 EGP v muzeu. Sedm dní vyjde zhruba na 44 600 EGP na osobu pro dva ve sdíleném pokoji, včetně pokojů, obou letů, vlaku Luxor–Asuán, jídla, vstupenek, eSIM, jízdy z káhirského letiště a 10% rezervy; taxíky a lodě v Luxoru a Asuánu se platí za každou jízdu zvlášť.",
+ "duration": "7 dní / 6 nocí (Gíza 2, Luxor 2, Asuán 2) nebo 10 dní / 9 nocí (Káhira 3, Asuán 1, plavba 3, Hurghada 2)",
+ "base": "Káhira nebo Gíza kvůli pyramidám a muzeím, pak Luxor a Asuán, nebo výletní loď mezi nimi, a na deseti dnech Hurghada u Rudého moře",
+ "season": "Od listopadu do března, kdy průměrné denní maximum v Luxoru je 23,0–29,5 °C; od června do srpna tam průměr dosahuje 41,0–41,4 °C",
+ "cta": "Vyberte si sedm, nebo deset dní, pokud chcete plavbu, zafixujte její datum, pak požádejte o e-vízum a zarezervujte si vnitrostátní lety a časový vstup do Velkého egyptského muzea.",
+ "keywords": [
+  "první cesta do Egypta",
+  "Egypt 7 dní nebo 10 dní",
+  "plavba po Nilu nebo vlak",
+  "trasa Káhira Luxor Asuán",
+  "Velké egyptské muzeum vstupenky",
+  "Egypt e-vízum"
+ ],
+ "sections": [
+  {
+   "title": "Sedm, nebo deset dní: co vám která délka dá",
+   "paragraphs": [
+    "Obě trasy začínají v Káhiře a letí na jih nilským údolím k chrámům Luxoru a Asuánu. Sedmidenní trasa spojuje Luxor a Asuán vlakem a na let domů se vrací letadlem do Káhiry. Desetidenní trasa dává tři noci na výletní lodi mezi Asuánem a Luxorem, takže se samotná řeka stane součástí cesty, a končí u Rudého moře."
+   ],
+   "bullets": [
+    "**7 dní / 6 nocí:** Gíza 2, let do Luxoru a 2 noci tam, vlak do Asuánu a 2 noci tam, potom 7. den let zpět do Káhiry na let domů. [Sedmidenní itinerář](egypt/egypt-7-days) vám dá Gízu a Velké egyptské muzeum, oba břehy Luxoru a v Asuánu Philae a felúku, nebo druhý asuánský den Abú Simbel.",
+    "**10 dní / 9 nocí:** Káhira 3, let do Asuánu a 1 noc tam, plavba z Asuánu do Luxoru 3, potom asi čtyři hodiny po silnici do Hurghady na 2 noci u Rudého moře a 10. den odtud let domů. [Desetidenní itinerář](egypt/egypt-10-days) přidává starou Káhiru, chrámy v Kom Ombu a Edfu z lodi a den na lodi k ostrovům Giftun; noc na pláži může nahradit Abú Simbel nebo Alexandrie.",
+    "**Méně než týden:** ponechte si Káhiru a Luxor a Asuán vynechte. Spojí je jeden noční lůžkový vlak tam a jeden zpět."
+   ]
+  },
+  {
+   "title": "Káhira, Luxor a Asuán v pořadí, v jakém na ně narazíte",
+   "paragraphs": [
+    "Na řadu přijde nejdřív [Káhira](egypt/cairo) a [Gíza](egypt/giza-pyramids). Na gízské plošině stojí Velká pyramida, postavená pro Chufua kolem let 2589–2566 př. n. l., vedle pyramid jeho syna Rachefa a vnuka Menkaurea a Velké sfingy. Velké egyptské muzeum ukrývá Tutanchamonovy galerie a Muzeum Chufuových lodí. V centru města stále vystavuje starší Egyptské muzeum, otevřené v roce 1902, Narmerovu paletu a sochy tří stavitelů pyramid. Ve staré Káhiře stojí Visutý kostel na troskách římské pevnosti.",
+    "[Luxor](egypt/luxor) je starověké město Théby, s chrámy na východním břehu a hrobkami na západním. V Karnaku tvoří Velký hypostylový sál les 134 sloupů, z nichž prostředních dvanáct je 21 metrů vysokých, a Hatšepsutin obelisk nedaleko je vysoký téměř 30 metrů. Luxorský chrám stojí asi tři kilometry na jih a kdysi ho s Karnakem spojovala alej sfing. Na druhém břehu řeky leží Údolí králů s více než šedesáti hrobkami faraonů Nové říše, vytesanými do pouštního údolí pod vrcholem ve tvaru pyramidy.",
+    "[Asuán](egypt/aswan) je nejpomalejší a nejzelenější zastávka. Jeho hlavní chrám, Philae, je ptolemaiovský chrám bohyně Eset (Isidy). Chrám byl v 60. letech 20. století přesunut na ostrov Agilkia, když se stavěla Asuánská vysoká přehrada. Trajánův kiosk, který kdysi stál v čele chrámového komplexu, dodnes stojí bez střechy. Z Asuánu je [Abú Simbel](egypt/abu-simbel) jednodenním výletem na jih, blízko jižní hranice Egypta: Velkému chrámu vévodí čtyři sedící kolosy Ramesse II. a 22. února a 22. října slunce dosáhne na sochy v jeho nejvnitřnější svatyni."
+   ]
+  },
+  {
+   "title": "Lety, noční lůžkový vlak, nebo plavba po Nilu",
+   "paragraphs": [
+    "Sedmidenní trasa letí na úsecích Káhira–Luxor a Asuán–Káhira, protože týden nemá žádný večer nazbyt: lety trvají asi 1 h a 1 h 25 min. Pokud byste raději ušetřili hotelovou noc, jeďte místo toho večer 2. dne nočním lůžkovým vlakem z Gízy. Lůžkové vlaky odjíždějí z Gízy mezi 19:50 a 23:10 a do Luxoru přijíždějí o 8 h 20 min až 10 h 10 min později. Lůžko ve sdíleném dvoulůžkovém kupé stojí 110 USD za jednu cestu, ve vlacích Elite 125 USD, s večeří a snídaní. Mezi Luxorem a Asuánem jedou lůžkové vlaky 2 h 40 min až 3 h 25 min a denní expresy VIP 3 h 25 min až 3 h 40 min, za 35 USD ve druhé třídě nebo 40 USD v první. [Průvodce dopravou](egypt/transport-egypt) popisuje jízdní řád, denní vlaky a vnitrostátní lety.",
+    "Plavba nahrazuje vlak Luxor–Asuán i hotelové noci mezi těmito městy. Například na lodi Sonesta Sun Goddess trvá plavba z Asuánu do Luxoru tři noci a čtyři dny a vyplouvá každý pátek. Plavba z Luxoru do Asuánu trvá čtyři noci a pět dní a vyplouvá každé pondělí. Obě plavby jsou s plnou penzí a loď cestou zastavuje v Kom Ombu a Edfu. Naše desetidenní trasa počítá s cenou třínocové plavby Luxor and Aswan Travel, která vyplouvá z Asuánu v pondělí, ve středu a v pátek: od září do dubna stojí 1 075 USD na osobu ve dvoulůžkové kajutě na standardních lodích nebo 1 460 USD na lodích kategorie deluxe, s jídlem, prohlídkami s průvodcem a vstupenkami do chrámů. Právě kvůli tomuto pevnému dni vyplutí je plavba první věcí, kterou v desetidenním plánu zafixujete. [Průvodce plavbou po Nilu](egypt/nile-cruise) porovnává lodě, dahabíje a směr plavby.",
+    "Vyberte si vlak, pokud chcete víc času na pevnině v Luxoru a nejnižší náklady; vyberte si plavbu, pokud chcete řeku a menší chrámy, aniž byste museli plánovat každý přesun."
+   ]
+  },
+  {
+   "title": "Co si zarezervovat před odletem",
+   "paragraphs": [
+    "Zarezervujte si tyto položky v tomto pořadí, jakmile budete mít pevné termíny."
+   ],
+   "bullets": [
+    "**Vízum.** E-vízum stojí 30 USD na jeden vstup nebo 65 USD na více vstupů, platí se kartou Visa nebo Mastercard na visa2egypt.gov.eg a žádost je nutné podat nejméně 7 dní před odjezdem. [Průvodce vstupem do země](egypt/entry-egypt) vysvětluje místo toho vízum při příletu.",
+    "**Plavba, na deset dní.** Den vyplutí určuje zbytek trasy, takže ho zafixujte před lety.",
+    "**Vnitrostátní lety.** Sedmidenní trasa letí na úsecích Káhira–Luxor a Asuán–Káhira, desetidenní trasa na úseku Káhira–Asuán. Jednosměrné letenky na těchto trasách stály na stránkách tras na KAYAKu obvykle zhruba 80–160 USD a mění se podle data.",
+    "**Velké egyptské muzeum.** Vstup je na časovou vstupenku na pevně dané datum a čas, rezervovanou předem na tickets.gem.eg, jediném oficiálním prodejním webu muzea. Zahraniční dospělý zaplatí 1 830 EGP a zahraniční student nebo dítě 920 EGP. Vstupenky nelze vrátit ani vyměnit.",
+    "**Vaše první noc v Káhiře nebo v Gíze.** [Průvodce ubytováním](egypt/where-to-stay-egypt) obě možnosti porovnává."
+   ]
+  },
+  {
+   "title": "Vyberte si sezónu",
+   "paragraphs": [
+    "Od listopadu do března je na jihu příjemně: průměrné denní maximum v Luxoru je v listopadu 29,0 °C, v prosinci 24,3 °C, v lednu 23,0 °C, v únoru 25,1 °C a v březnu 29,5 °C a Asuán se od něj liší nanejvýš o stupeň. Uprostřed zimy jsou rána chladná, s průměrným lednovým minimem 5,9 °C v Luxoru, takže si na brzké ranní starty přibalte teplou vrstvu. Od června do srpna dosahují průměrná maxima v Luxoru a Asuánu 41,0–41,4 °C; pokud pojedete v tu dobu, prohlédněte si hrobky na západním břehu hned při otevření a odpoledne odpočívejte. Káhira je mírnější, s průměrnými maximy 19,0 °C v lednu a 34,8 °C v červenci.",
+    "Data ramadánu se každý rok posouvají. Během ramadánu je kulturně necitlivé jíst, pít nebo kouřit na veřejnosti za denního světla. Ověřte si otevírací doby obchodů a restaurací. Hotely a restaurace, které během půstu podávají jídlo, mohou hosty, kteří se nepostí, oddělit zástěnou. [Průvodce nejlepší dobou k cestě](egypt/best-time-egypt) postupuje měsíc po měsíci a [průvodce svátky](egypt/festivals-and-events-egypt) uvádí svátky."
+   ]
+  },
+  {
+   "title": "Vstupenky a kolik cesta stojí",
+   "paragraphs": [
+    "Vstup do areálu pyramid v Gíze stojí 700 EGP pro zahraničního dospělého a 350 EGP pro zahraničního studenta. Samostatná vstupenka do Velkého egyptského muzea stojí od 1. listopadu 2026 pro zahraničního dospělého 1 830 EGP, což je cena, kterou podle tabule muzea uvedl web Egyptian Streets. V Luxoru zaplatí zahraniční dospělý 600 EGP v Karnaku, 500 EGP v Luxorském chrámu a 750 EGP za Údolí králů; v Asuánu stojí Philae 550 EGP a Abú Simbel 750 EGP. Vstupenky na památky ministerstva se prodávají na oficiální platformě EgyMonuments, v aplikaci Experience Egypt a u pokladen na místě a všude se dá platit kartou Visa a Mastercard. Vstupenky ministerstva nelze vrátit ani nahradit při ztrátě, takže je kupujte na den, kdy opravdu půjdete.",
+    "Náš [sedmidenní itinerář](egypt/egypt-7-days) vyjde zhruba na 42 600 EGP na osobu, 85 300 EGP pro dva ve sdíleném pokoji, za šest hotelových nocí, dva vnitrostátní lety, vlak Luxor–Asuán, jízdu z káhirského letiště, tři jídla denně, všechny vstupy v denním plánu a 10% rezervu. Přidejte sedmidenní eSIM (32 USD, asi 1 760 EGP, se stejnou rezervou) a týden vyjde zhruba na 44 600 EGP na osobu, 89 200 EGP pro dva. Taxíky v Luxoru a Asuánu, luxorský přívoz, loď na Philae a felúka se platí za každou jízdu zvlášť, za ceny, na kterých se dohodnete na místě. Desetidenní trasa s plavbou v našem [průvodci náklady na cestu](egypt/egypt-trip-cost) vyjde zhruba na 90 900 EGP na osobu v levné variantě, 99 100 EGP ve střední kategorii a 141 800 EGP v komfortní variantě, včetně všech pokojů, plavby s jídlem a vstupenkami do chrámů, letu Káhira–Asuán, auta do Hurghady, jízdy z káhirského letiště, eSIM, vstupenek v Káhiře, dne na lodi a 10% rezervy. Jídla mimo loď zvednou levnou a střední variantu zhruba na 94 700 EGP a 103 900 EGP na osobu; taxíky se platí navíc."
+   ]
+  },
+  {
+   "title": "Vízum, pas a hotovost na hranici",
+   "paragraphs": [
+    "Většina návštěvníků potřebuje vízum: e-vízum za 30 USD na jeden vstup, placené kartou nejméně 7 dní před odletem, nebo vízum při příletu za 30 USD v hotovosti, případně 36 USD na káhirském letišti, kartou v automatech nebo v hotovosti u bankovních přepážek. Váš pas musí platit nejméně šest měsíců po dni, kdy Egypt opouštíte, a mít jednu prázdnou stranu; [průvodce vstupem do země](egypt/entry-egypt) popisuje, kdo si může koupit které vízum, a bezplatné razítko platné jen pro Sinaj.",
+    "Dovézt nebo vyvézt můžete až 5 000 EGP v egyptských librách a cizí měnu v hodnotě přes 10 000 USD musíte při příletu přihlásit. Policie pravidelně kontroluje doklady a bude chtít vidět váš pas, takže ho noste u sebe. Pokud nemůžete předložit doklad totožnosti a vízum, nebo jejich digitální či papírovou kopii, mohou vás zadržet."
+   ]
+  },
+  {
+   "title": "Peníze, karty a spropitné",
+   "paragraphs": [
+    "Na taxíky, kavárny, trhy a spropitné noste egyptské libry (EGP) v hotovosti a velké památky plaťte kartou: pokladny, automaty, web i aplikace ministerstva přijímají Visa a Mastercard. Libry vybírejte z bankomatu banky kreditní kartou a berte si hotovost vždy jen na pár dní: debetní karty obvykle fungují jen v bankomatech samotných bank a výběry mají denní limit. Na data si před odletem kupte eSIM: jeden online prodejce eSIM nabízí pro Egypt tarify s neomezenými daty za 32 USD na sedm dní a 35 USD na deset.",
+    "Mějte v kapse drobné bankovky na bakšiš, malé spropitné za drobné služby, například za pohlídání bot v mešitě, a v restauracích nechte malé spropitné, i když je obsluha zahrnuta v ceně. Vezměte si s sebou také nějaké americké dolary v hotovosti, na vízum při příletu a na vlakové jízdenky, které cizinci platí v dolarech nebo eurech. [Průvodce penězi](egypt/money-egypt) popisuje kurzy, karty a kolik dávat spropitné."
+   ]
+  },
+  {
+   "title": "Oblékání, mešity a fotografování",
+   "paragraphs": [
+    "Oblékejte se střídmě, zejména na venkově, v mešitách a na súcích. Držet se za ruce je obecně v pořádku, ale jiné projevy náklonnosti na veřejnosti se nesetkávají s pochopením. Pití alkoholu je nezákonné všude kromě restaurací a barů s licencí, soukromých domů a některých turistických letovisek.",
+    "Na starověkých památkách můžete fotit telefonem bez povolení, ale drony potřebují povolení ministerstva obrany. Než někoho vyfotíte, zeptejte se: pravidla ministerstva cestovního ruchu vyžadují k fotografování Egypťana jeho písemné svolení a fotografování dětí je zakázáno. Nefotografujte vojenská místa, včetně Suezského průplavu."
+   ]
+  },
+  {
+   "title": "Kam podle doporučení nejezdit",
+   "paragraphs": [
+    "Obě trasy zůstávají v Káhiře, v nilském údolí a v Hurghadě, mimo oblasti, kam Spojené království a jiné vlády nedoporučují cestovat: pohraniční pásma s Libyí a Súdánem, Severní Sinaj a severní část Jižního Sinaje a Západní poušť mimo údolí. Spojené království také varuje před jízdou autem mimo hlavní města a letoviska v noci, takže si silniční transfery, včetně cesty do Abú Simbelu a případné jízdy k Rudému moři, rezervujte tak, aby skončily za denního světla. [Průvodce zdravím a bezpečností](egypt/health-and-safety-egypt) uvádí přesné hranice a věnuje se letům balonem, horku, vodě a podvodům."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Stačí na první cestu do Egypta týden?",
+   "a": "Ano, na Gízu, Luxor a Asuán, se dvěma vnitrostátními lety a vlakem mezi Luxorem a Asuánem, jako v [sedmidenním itineráři](egypt/egypt-7-days). Plavba po Nilu nebo Rudé moře vyžaduje [desetidenní trasu](egypt/egypt-10-days)."
+  },
+  {
+   "q": "Mám jet na plavbu po Nilu, nebo vlakem?",
+   "a": "Vlak je rychlejší a nechá vám víc času na pevnině: lůžkové vlaky jedou mezi Luxorem a Asuánem 2 h 40 min až 3 h 25 min a denní expresy VIP 3 h 25 min až 3 h 40 min. Plavba trvá tři noci z Asuánu do Luxoru nebo čtyři v opačném směru, s jídlem v ceně a zastávkami v Kom Ombu a Edfu."
+  },
+  {
+   "q": "Potřebuji do Egypta vízum?",
+   "a": "Většina návštěvníků ano; například držitelé britského pasu ho obvykle potřebují. E-vízum stojí 30 USD na jeden vstup a žádost musíte podat nejméně 7 dní před odjezdem. Britští, unijní, američtí a někteří další cestující si místo toho mohou koupit vízum při příletu: 30 USD v hotovosti, nebo 36 USD na Mezinárodním letišti Káhira, kartou v automatech nebo v hotovosti u bankovních přepážek. Podrobnosti uvádí [průvodce vstupem do země](egypt/entry-egypt)."
+  },
+  {
+   "q": "Musím si Velké egyptské muzeum rezervovat předem?",
+   "a": "Ano. Vstup je na časovou vstupenku, rezervovanou předem na tickets.gem.eg, jediném oficiálním prodejním webu muzea. Zahraniční dospělý zaplatí 1 830 EGP."
+  },
+  {
+   "q": "Kdy je nejlepší doba k cestě?",
+   "a": "Od listopadu do března, kdy průměrné denní maximum v Luxoru je 23,0–29,5 °C. Od června do srpna dosahuje průměr 41,0–41,4 °C; [průvodce nejlepší dobou k cestě](egypt/best-time-egypt) postupuje měsíc po měsíci."
+  },
+  {
+   "q": "Mohu na památkách platit kartou?",
+   "a": "Ano. Památky ministerstva přijímají Visa a Mastercard online, v aplikaci Experience Egypt i u pokladen."
+  }
+ ],
+ "food": [],
+ "hotelBases": [],
+ "offers": [],
+ "sources": [
+  {
+   "label": "Egyptský portál e-víz (ministerstvo vnitra): časté dotazy",
+   "supports": "Státní příslušnosti, které mohou získat e-vízum, včetně Spojeného království, Irska, Spojených států, Kanady, Austrálie, Nového Zélandu a většiny evropských zemí; turistické vízum na jeden vstup 30 USD, na více vstupů 65 USD; poplatek se platí kartou; pas platný nejméně 6 měsíců od data příjezdu."
+  },
+  {
+   "label": "Egyptský portál e-víz (ministerstvo vnitra): úvodní stránka",
+   "supports": "Platba kartou Visa, Mastercard nebo jinými debetními kartami; žádost je nutné vytvořit nejméně 7 dní před odjezdem."
+  },
+  {
+   "label": "Britské ministerstvo zahraničí (FCDO): podmínky vstupu do Egypta",
+   "supports": "Pas platný 6 měsíců po příjezdu s jednou prázdnou stranou; držitelé britského pasu obvykle potřebují vízum; vízum při příletu 30 USD v hotovosti u stánků na schválených letištích, platné až 30 dní; digitální vízum při příletu na Mezinárodním letišti Káhira kartou v samoobslužných automatech nebo přes portál Visa on Arrival, 36 USD včetně digitálního servisního poplatku 6 USD; zprostředkovatelé nejsou potřeba; dovoz či vývoz až 5 000 EGP; cizí měnu nad 10 000 USD je nutné přihlásit."
+  },
+  {
+   "label": "Německé ministerstvo zahraničí: cestovní a bezpečnostní informace pro Egypt (Reise- und Sicherheitshinweise)",
+   "supports": "Vízum při příletu na jeden vstup 30 USD, placené u oficiálních bankovních přepážek před hraniční kontrolou; na Mezinárodním letišti Káhira digitální QR kód ze samoobslužných terminálů (jen kartou) nebo od bankovních přepážek za 36 USD v hotovosti, případně předem online za 30 USD plus 6 USD; výběry z bankomatů většinou kreditní kartou, debetní karty obvykle jen v bankách; denní maximum pro výběry hotovosti; cizinci platí jízdné ve vlaku v USD nebo EUR."
+  },
+  {
+   "label": "Generální konzulát Egypta v Londýně: víza",
+   "supports": "Státní příslušníci Spojeného království, členských zemí EU, USA, Austrálie, Chorvatska, Gruzie, Japonska, Kanady, Nového Zélandu, Norska, Makedonie a Korejské republiky mohou získat vízum při příletu; pasy musí platit nejméně šest měsíců po datu odjezdu z Egypta."
+  },
+  {
+   "label": "Britské ministerstvo zahraničí (FCDO): Egypt, varování a pojištění",
+   "supports": "Nedoporučuje jakékoli cesty do pásma 20 km od libyjské hranice (El Salloum: jen nezbytné cesty) a na Severní Sinaj; nedoporučuje jiné než nezbytné cesty do severní části Jižního Sinaje, do guvernorátu Ismáílíja východně od Suezského průplavu, do Halajibského trojúhelníku a Bír Tawílu a do oblasti západně od nilského údolí a nilské delty, s výjimkami včetně Luxoru, Kiny, Asuánu, Abú Simbelu a Údolí králů."
+  },
+  {
+   "label": "Britské ministerstvo zahraničí (FCDO): bezpečnost v Egyptě",
+   "supports": "Ramadán: jíst, pít nebo kouřit na veřejnosti za denního světla je kulturně necitlivé, ověřte si otevírací doby obchodů a restaurací, hotely a restaurace podávající jídlo během půstu mohou hosty, kteří se nepostí, oddělit zástěnou; policejní kontroly dokladů, zadržení bez dokladu a víza (nebo kopie); střídmé oblečení na venkově, v mešitách a na súcích; projevy náklonnosti na veřejnosti; alkohol nezákonný mimo restaurace a bary s licencí, soukromé domy a některá turistická letoviska; pravidlo ministerstva cestovního ruchu o písemném svolení k fotografování Egypťanů, zákaz fotografování dětí a vojenských objektů včetně Suezského průplavu; drony potřebují povolení ministerstva obrany; lety balonem a britské cestovní kanceláře; v noci nejezděte autem mimo hlavní města a letoviska."
+  },
+  {
+   "label": "Abela Trains (lůžkové vlaky Watania): jízdní řád",
+   "supports": "Online rezervační web Abela Trains pro lůžkové vlaky (wataniasleepingtrains.com sem přesměrovává)."
+  },
+  {
+   "label": "Abela Egypt: jízdní řád (data jízdního řádu za webem abelatrains.com)",
+   "supports": "Časy odjezdů lůžkových vlaků v Gíze, Luxoru a Asuánu, z nichž jsou převzata rozpětí jízdních dob: odjezdy z Gízy 19:50–23:10, Gíza–Luxor 8 h 20 min až 10 h 10 min, Gíza–Asuán 11 h 00 min až 13 h 30 min, odjezdy z Asuánu 16:20–20:20, Asuán–Gíza 11 h 35 min až 12 h 55 min, Luxor–Asuán 2 h 40 min až 3 h 20 min na jih a 3 h 00 min až 3 h 25 min na sever."
+  },
+  {
+   "label": "Abela Trains: online vyhledávání rezervací (údaje o dostupnosti spojů)",
+   "supports": "Vlaky nabízené zahraničním cestujícím v online vyhledávání rezervací se liší podle data a typu lůžka: vyhledávání pro období od 5. prosince 2026 do 20. ledna 2027 napříč typy míst 1, 3 a 6 vrátilo z Gízy do Luxoru vlaky č. 82, 86, 1086, 1088 a v některé dny 1092."
+  },
+  {
+   "label": "Sonesta: plavba po Nilu na lodi Sun Goddess",
+   "supports": "Trasy této lodi: z Asuánu do Luxoru 3 noci / 4 dny s vyplutím každý pátek, z Luxoru do Asuánu 4 noci / 5 dní s vyplutím každé pondělí; plná penze."
+  },
+  {
+   "label": "Sonesta: program plavby Sun Goddess (PDF)",
+   "supports": "Programy s časy: 3 noci / 4 dny z Asuánu do Luxoru každý pátek a 4 noci / 5 dní z Luxoru do Asuánu každé pondělí, obě s návštěvou Kom Omba a Edfu."
+  },
+  {
+   "label": "Velké egyptské muzeum: oficiální web pro prodej vstupenek",
+   "supports": "Jediný oficiální web pro nákup vstupenek do Velkého egyptského muzea; časové vstupenky na konkrétní datum a čas."
+  },
+  {
+   "label": "Egyptian Streets: Velké egyptské muzeum oznamuje nové ceny vstupenek (27. října 2026)",
+   "supports": "Od 1. listopadu 2026 arabští a zahraniční dospělí 1 830 EGP, studenti a děti 920 EGP; časový vstup s rezervací předem pro všechny návštěvníky od 16. listopadu 2025; muzeum je asi 2 km od pyramid v Gíze."
+  },
+  {
+   "label": "EgyMonuments (Ministerstvo cestovního ruchu a památek): časté dotazy",
+   "supports": "Oficiální rezervační kanály (platforma, aplikace Experience Egypt, pokladny na místě); Visa a Mastercard se přijímají ve všech kanálech; vstupenky nevratné a při ztrátě se nenahrazují; pro fotoaparáty v telefonu není třeba povolení; drony potřebují povolení ministerstva obrany."
+  },
+  {
+   "label": "Ministerstvo cestovního ruchu a památek: gízská plošina",
+   "supports": "Pyramidy Chufua (asi 2589–2566 př. n. l.), Rachefa a Menkaurea (jeho syna a vnuka) a Velká sfinga; vstupenka do areálu pro cizince: dospělí 700 EGP, studenti 350 EGP."
+  },
+  {
+   "label": "Ministerstvo cestovního ruchu a památek: Egyptské muzeum",
+   "supports": "Otevřeno v roce 1902; Narmerova paleta a sochy Chufua, Rachefa a Menkaurea."
+  },
+  {
+   "label": "Ministerstvo cestovního ruchu a památek: Visutý kostel",
+   "supports": "Postaven na troskách římské pevnosti staré Káhiry."
+  },
+  {
+   "label": "Ministerstvo cestovního ruchu a památek: Karnak",
+   "supports": "Karnak na východním břehu Théb (dnešního Luxoru); Velký hypostylový sál se 134 sloupy, prostředních dvanáct 21 metrů vysokých; Hatšepsutin obelisk vysoký téměř 30 metrů; procesní cesta lemovaná sfingami k Luxorskému chrámu; vstupenka pro zahraničního dospělého do Karnackého chrámu a muzea pod širým nebem 600 EGP (studenti 300 EGP)."
+  },
+  {
+   "label": "Ministerstvo cestovního ruchu a památek: Luxorský chrám",
+   "supports": "Luxorský chrám asi tři kilometry jižně od Karnaku, s nímž ho kdysi spojovala cesta lemovaná sfingami; vstupenka pro zahraničního dospělého 500 EGP (studenti 250 EGP)."
+  },
+  {
+   "label": "Ministerstvo cestovního ruchu a památek: Údolí králů",
+   "supports": "Královské hroby Nové říše na druhém břehu řeky naproti Thébám; přes šedesát hrobek; vrchol ve tvaru pyramidy nad údolím; vstupenka pro zahraničního dospělého 750 EGP (studenti 375 EGP)."
+  },
+  {
+   "label": "Ministerstvo cestovního ruchu a památek: Philae",
+   "supports": "Ptolemaiovský chrám bohyně Eset (Isidy); Trajánův kiosk bez střechy; přesun na ostrov Agilkia v 60. letech 20. století kvůli Asuánské vysoké přehradě; vstupenka pro zahraničního dospělého 550 EGP (studenti 275 EGP)."
+  },
+  {
+   "label": "Ministerstvo cestovního ruchu a památek: Abú Simbel",
+   "supports": "Velký chrám Ramesse II. nedaleko jižní hranice se čtyřmi sedícími kolosy; slunce dosáhne na nejvnitřnější sochy 22. února a 22. října; vstupenka pro zahraničního dospělého 750 EGP (studenti 375 EGP), 1 200 EGP ve dnech 22. února a 22. října."
+  },
+  {
+   "label": "Světová meteorologická organizace: podnebí Luxoru",
+   "supports": "Průměrné měsíční maximální a minimální teploty v Luxoru (lednové minimum 5,9 °C; maxima od 23,0 °C v lednu do 41,4 °C v červenci)."
+  },
+  {
+   "label": "Světová meteorologická organizace: podnebí Asuánu",
+   "supports": "Průměrné měsíční maximální teploty v Asuánu (22,9 °C v lednu, 41,2–41,4 °C od června do srpna)."
+  },
+  {
+   "label": "Světová meteorologická organizace: podnebí Káhiry",
+   "supports": "Průměrné měsíční maximální teploty v Káhiře (19,0 °C v lednu, 34,8 °C v červenci)."
+  },
+  {
+   "label": "Seat61 (nezávislý železniční průvodce): z Káhiry do Luxoru a Asuánu nočním lůžkovým vlakem",
+   "supports": "Jízdné v lůžkových vlacích Abela 2026, jedna cesta na osobu, z Káhiry do Luxoru nebo Asuánu: Elite 125 USD ve sdíleném kupé pro 2 osoby, 170 USD při obsazení jednou osobou; standard 110 USD a 150 USD; večeře a snídaně v ceně."
+  },
+  {
+   "label": "Seat61 (nezávislý železniční průvodce): cestování vlakem po Egyptě",
+   "supports": "Jízdní řády ENR: Káhira–Alexandrie 208 km, Talgo 2 h 30 min, vlaky VIP a expresy asi 2 h 30 min až 3 h 40 min; denní expresy VIP Káhira–Luxor (např. č. 980 Gíza 08:30, Luxor 18:55) a Asuán–Luxor (č. 2011, 981, 983 s odjezdem z Asuánu v 05:15, 05:30, 07:30, 3 h 25 min až 3 h 40 min); jízdné pro cizince 2026 v USD: Káhira–Luxor VIP/expres 75 v první, 55 ve druhé třídě; Káhira–Asuán 80 a 65; Luxor–Asuán 40 a 35; Káhira–Alexandrie Talgo 50 a 40, VIP/expres 40 a 35; web a aplikace ENR prodávají jen jízdenky za egyptské ceny, cizinci kupují na nádraží; Káhira–Luxor/Asuán rezervovat několik dní předem; bílé taxíky s taxametrem, černobílé taxíky bez taxametru vyžadují dohodnutou cenu; denní autobus Asuán–Abú Simbel 08:00–12:00, zpět 13:00–16:00, jednodenní výlety s odjezdem kolem 04:00; Káhira–Hurghada asi 500 km a 7 hodin autobusem, Go Bus tucet a více autobusů denně; Luxor–Hurghada asi 4 hodiny autobusem, dva nebo tři odjezdy denně."
+  },
+  {
+   "label": "FlightMapper: letový řád EgyptAiru z Káhiry do Luxoru",
+   "supports": "Přímé lety EgyptAir (MS) z Káhiry do Luxoru, denně, podle letového řádu 1 h 00 min až 1 h 05 min."
+  },
+  {
+   "label": "FlightMapper: letový řád EgyptAiru z Asuánu do Káhiry",
+   "supports": "Přímé lety EgyptAir (MS) z Asuánu do Káhiry, denně, podle letového řádu 1 h 20 min až 1 h 30 min (z Káhiry do Asuánu 1 h 20 min až 1 h 25 min)."
+  },
+  {
+   "label": "KAYAK: lety z Káhiry do Luxoru (rezervační web)",
+   "supports": "Stránka trasy na rezervačním webu: nejlevnější nedávná jednosměrná nabídka 86 USD (Nesma Airlines, Air Cairo); přímé lety Egyptair, Air Cairo a další (čteno 28. listopadu 2026)."
+  },
+  {
+   "label": "KAYAK: lety z Asuánu do Káhiry (rezervační web)",
+   "supports": "Stránka trasy na rezervačním webu: obvyklá jednosměrná cena 83–154 USD; EGYPTAIR asi 155 USD (čteno 28. listopadu 2026)."
+  },
+  {
+   "label": "KAYAK: lety z Káhiry do Asuánu (rezervační web)",
+   "supports": "Stránka trasy na rezervačním webu: obvyklé jednosměrné ceny z Káhiry do Asuánu 82–158 USD (čteno 28. listopadu 2026)."
+  },
+  {
+   "label": "Daytrip: soukromý transfer z Luxoru do Hurghady (rezervační web)",
+   "supports": "Soukromé auto z Luxoru do Hurghady: 310 km, asi 4 hodiny, od 42 USD na osobu."
+  },
+  {
+   "label": "Luxor and Aswan Travel: 4denní plavba po Nilu z Asuánu do Luxoru",
+   "supports": "3nocová plavba tohoto prodejce z Asuánu do Luxoru každé pondělí, středu a pátek; dvoulůžková kajuta na osobu, od září do dubna: standard 1 075 USD, deluxe 1 460 USD; jídlo, průvodce, výlety a vstupné podle jeho programu."
+  },
+  {
+   "label": "Uber: jízdy z Mezinárodního letiště Káhira (CAI)",
+   "supports": "Jízdy UberX z CAI trvají v průměru 35 minut a stojí 293 EGP (posledních šest měsíců); ceny zobrazené předem před jízdou, které mohou být upraveny o příplatky nebo mýtné; žádná pevná sazba."
+  },
+  {
+   "label": "Careem Egypt: jízdy",
+   "supports": "Careem je dostupný v Káhiře, Gíze, Alexandrii a dalších velkých městech, s jízdami z letišť v Hurghadě, Luxoru a Port Saídu a vyzvednutím na Mezinárodním letišti Káhira; Go Awfar jako nejlevnější vůz a Go; jízdné se zobrazí předem, než jízdu potvrdíte."
+  },
+  {
+   "label": "Experience Egypt (Egyptský úřad cestovního ruchu): užitečné informace",
+   "supports": "Aplikace pro objednání jízdy jsou ve Velké Káhiře a Alexandrii hojně používané; taxíky musejí ze zákona mít funkční taxametr; seznam mezinárodních letišť (Káhira, Sphinx, Hurghada, Marsa Alam, Šarm aš-Šajch, Taba, Luxor, Asuán, Borg al-Arab a další); horká linka Cairo Airport Shuttle Bus 19970."
+  },
+  {
+   "label": "Rough Guides: kultura a etiketa v Egyptě",
+   "supports": "Bakšiš za drobné služby (pohlídání bot v mešitě a podobně); spropitné v restauracích jsou malé částky, očekávané i tehdy, když je obsluha zahrnuta v ceně; mějte drobné bankovky na bakšiš."
+  },
+  {
+   "label": "Airalo: eSIM pro Egypt (prodejce eSIM)",
+   "supports": "Balíčky eSIM pro Egypt s neomezenými daty: 7 dní 32 USD, 10 dní 35 USD."
+  }
+ ],
+ "airport": {
+  "name": "Mezinárodní letiště Káhira",
+  "onward": "Uber a Careem vyzvedávají na letišti, bílé taxíky musejí jet s taxametrem a hotely zajistí transfery. Oba itineráře tráví první noci v Káhiře nebo v Gíze a na let na jih se na toto letiště vracejí."
+ },
+ "photos": {
+  "first-trip-egypt-1": {
+   "alt": "Tři jezdci na velbloudech přecházejí písek před dvěma pyramidami v Gíze pod jasnou oblohou",
+   "caption": "Jezdci na velbloudech na pouštním okraji gízské plošiny, v pozadí pyramidy Chufua a Rachefa"
+  },
+  "first-trip-egypt-2": {
+   "alt": "Sloupy, stojící papyrový sloup a pylony uvnitř chrámového komplexu v Karnaku pod modrou oblohou s palmami",
+   "caption": "Uvnitř Amonova chrámu v Karnaku, Luxor"
+  },
+  "first-trip-egypt-3": {
+   "alt": "Malá výletní loď s bílou plachtou na široké řece, v pozadí nízký zelený břeh",
+   "caption": "Výletní loď na Nilu mezi Luxorem a Esnou"
+  },
+  "first-trip-egypt-4": {
+   "alt": "Trajánův kiosk bez střechy na kamenné terase nad vodou na Philae, vedle něj palmy",
+   "caption": "Trajánův kiosk na ostrově Agilkia, Philae, při pohledu z lodi"
+  },
+  "first-trip-egypt-6": {
+   "alt": "Pestře pomalované núbijské domy nad žulovými balvany na Nilu v Gharb Soheil, jižně od Asuánu",
+   "caption": "Núbijská vesnice Gharb Soheil na západním břehu Nilu, jižně od Asuánu"
+  }
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-28",
+  "translator": "Claude"
+ }
+}
