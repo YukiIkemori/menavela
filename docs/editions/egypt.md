@@ -156,3 +156,28 @@ Next: `menavela-review-translation` by an agent that did not precheck, then `men
 | cs | 31128612 | 2 / 0 | PASS | 14 |
 | hu | 31128613 | 0 / 0 | PASS | 9 |
 | ro | 31128614 | 1 / 1 | PASS | 12 |
+
+
+## Cross-country and theme guides (English drafted) (2026-11-28)
+
+- Branch `x32-egypt`. Two new English guides, `review.status: drafted`, registry `drafted`, no `factCheckedOn`,
+  not translated; Egypt stays hidden.
+  - `egypt-14-days` (itineraries): 13 nights, Cairo 4 (Alexandria day trip by Talgo), Aswan 2 (Abu Simbel by road,
+    flight as the alternative), cruise 3, Luxor 1, Hurghada 3; route map `routemaps/egypt-14-days.json`; all-in
+    budget about EGP 141,300 per person; 5 photos, 6 offers.
+  - `day-trips-from-cairo` (planning): Giza and the Grand Egyptian Museum, Saqqara and Dahshur, Alexandria; table,
+    weekday rules, `tripNeeds` with 3 Viator tours; 5 photos. No hotel or food box.
+- Facts, prices and advisory wording are reused from the reviewed guides with their sources; the pages this writer
+  re-opened are listed in each guide's `review.notes`. Offers are products already accepted in the edition.
+- Left out on advisory grounds: Fayoum, Wadi El Rayan and Wadi al-Hitan (FCDO excepts the Faiyum Governorate; France
+  advises against the area west of Medinet el-Fayoum, Canada against the Western Desert west of the
+  Giza-Luxor-Aswan-Abu Simbel road); Sinai and Siwa as in the edition.
+- Gate: `edition_lint egypt` 0 errors (new warnings: "EgyptAir" in a source, twice); generate + validate pass;
+  `article_check` prints only "published without review.factCheckedOn" for both (expected for a draft; both print OK
+  in a trial build with the status set).
+- Open: blind editor score not run (no worker tool in the writer session); no ministry page for Memphis (Mit Rahina);
+  no published price for a Cairo car and driver to Saqqara; the geography of Wadi El Rayan and Wadi al-Hitan relative
+  to Fayoum town is unsourced; Aracan Eatabe rate and the London fare as in the seven-day guide; the two guides link
+  to each other, so publish them together.
+- Blocked or not found: whc.unesco.org (403, not tried again), egymonuments.gov.eg Memphis page (not found),
+  viator.com (not opened). The Commons API rate-limited two licence checks, repeated later.

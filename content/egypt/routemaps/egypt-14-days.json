@@ -1,0 +1,243 @@
+{
+ "stops": [
+  {
+   "id": "cairo",
+   "at": [
+    31.2357,
+    30.0444
+   ],
+   "guide": "cairo",
+   "label": "e",
+   "nights": 4,
+   "name": "Cairo"
+  },
+  {
+   "id": "aswan",
+   "at": [
+    32.8998,
+    24.0889
+   ],
+   "guide": "aswan",
+   "label": "e",
+   "nights": 2,
+   "name": "Aswan"
+  },
+  {
+   "id": "cruise",
+   "at": [
+    32.8742,
+    24.9781
+   ],
+   "name": "Nile cruise",
+   "guide": "nile-cruise",
+   "label": "e",
+   "nights": 3,
+   "names": {
+    "de": "Nilkreuzfahrt",
+    "fr": "Croisière sur le Nil",
+    "it": "Crociera sul Nilo",
+    "es": "Crucero por el Nilo",
+    "sv": "Nilkryssning",
+    "nl": "Nijlcruise",
+    "da": "Nilkrydstogt",
+    "no": "Nilcruise",
+    "fi": "Niilin risteily",
+    "pl": "Rejs po Nilu",
+    "pt": "Cruzeiro no Nilo",
+    "cs": "Plavba po Nilu",
+    "hu": "Nílusi hajóút",
+    "ro": "Croazieră pe Nil"
+   }
+  },
+  {
+   "id": "luxor",
+   "at": [
+    32.6396,
+    25.6996
+   ],
+   "guide": "luxor",
+   "label": "nw",
+   "nights": 1,
+   "name": "Luxor"
+  },
+  {
+   "id": "hurghada",
+   "at": [
+    33.8116,
+    27.2579
+   ],
+   "guide": "hurghada",
+   "label": "e",
+   "nights": 3,
+   "name": "Hurghada"
+  }
+ ],
+ "via": [
+  {
+   "id": "giza",
+   "at": [
+    31.1342,
+    29.9792
+   ],
+   "name": "Giza Pyramids",
+   "guide": "giza-pyramids",
+   "label": "w",
+   "names": {
+    "de": "Pyramiden von Gizeh",
+    "fr": "Pyramides de Gizeh",
+    "it": "Piramidi di Giza",
+    "es": "Pirámides de Guiza",
+    "sv": "Pyramiderna i Giza",
+    "nl": "Piramides van Gizeh",
+    "da": "Pyramiderne i Giza",
+    "no": "Pyramidene i Giza",
+    "fi": "Gizan pyramidit",
+    "pl": "Piramidy w Gizie",
+    "pt": "Pirâmides de Gizé",
+    "cs": "Pyramidy v Gíze",
+    "hu": "Gízai piramisok",
+    "ro": "Piramidele din Giza"
+   }
+  },
+  {
+   "id": "alexandria",
+   "at": [
+    29.9187,
+    31.2001
+   ],
+   "name": "Alexandria",
+   "guide": "alexandria",
+   "label": "w"
+  },
+  {
+   "id": "abusimbel",
+   "at": [
+    31.6256,
+    22.3372
+   ],
+   "name": "Abu Simbel",
+   "guide": "abu-simbel",
+   "label": "w"
+  },
+  {
+   "id": "komombo",
+   "at": [
+    32.9283,
+    24.4519
+   ],
+   "name": "Kom Ombo",
+   "label": "e"
+  }
+ ],
+ "legs": [
+  {
+   "mode": "road",
+   "path": [
+    "cairo",
+    "giza"
+   ],
+   "daytrip": true
+  },
+  {
+   "mode": "train",
+   "path": [
+    "cairo",
+    [
+     30.95,
+     30.47
+    ],
+    [
+     30.47,
+     31.03
+    ],
+    "alexandria"
+   ],
+   "daytrip": true
+  },
+  {
+   "mode": "flight",
+   "path": [
+    "cairo",
+    "aswan"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "aswan",
+    [
+     32.55,
+     23.75
+    ],
+    [
+     32.2,
+     23.2
+    ],
+    [
+     31.7,
+     22.75
+    ],
+    "abusimbel"
+   ],
+   "daytrip": true
+  },
+  {
+   "mode": "ferry",
+   "path": [
+    "aswan",
+    [
+     32.89,
+     24.25
+    ],
+    "komombo",
+    [
+     32.88,
+     24.7
+    ],
+    "cruise",
+    [
+     32.7,
+     25.15
+    ],
+    [
+     32.55,
+     25.3
+    ],
+    [
+     32.56,
+     25.5
+    ],
+    "luxor"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "luxor",
+    [
+     32.72,
+     26.16
+    ],
+    [
+     33.08,
+     26.38
+    ],
+    [
+     33.6,
+     26.67
+    ],
+    [
+     33.92,
+     26.82
+    ],
+    "hurghada"
+   ]
+  }
+ ],
+ "bbox": [
+  28.9,
+  21.9,
+  34.9,
+  31.7
+ ]
+}
