@@ -1,0 +1,48 @@
+{
+ "title": "Guias de viagem da Turquia: Istambul, Capadócia, Éfeso e a Costa Turquesa | MenaVela",
+ "description": "Guias da Turquia: Istambul, Capadócia, Éfeso, Pamukkale, Antalya, Fethiye, Kaş e Troia, com entrada e vistos eletrónicos, voos, autocarros e comboios, custos, épocas, comida e itinerários de sete e dez dias.",
+ "heading": "Turquia",
+ "intro": "A Turquia é suficientemente grande para que a maioria das primeiras viagens combine alguns trajetos longos: Istambul, no Bósforo, os vales de grutas da Capadócia, no centro, a cidade romana de Éfeso e os terraços brancos de Pamukkale, no oeste egeu, e as praias e as ruínas lícias da Costa Turquesa, de Fethiye a Antalya. Estes guias tratam da entrada e dos vistos eletrónicos, de como os voos domésticos, os autocarros de longo curso e os comboios rápidos ligam os pontos de interesse, do custo total de uma viagem, dos melhores meses, do Ramadão e dos feriados, do que comer, da segurança e de itinerários de sete e dez dias.",
+ "regions": [
+  {
+   "slug": "istanbul-and-marmara",
+   "name": "Istambul e Mármara",
+   "intro": "Istambul nas duas margens do Bósforo, e Çanakkale, com Troia e os campos de batalha de Galípoli, nos Dardanelos."
+  },
+  {
+   "slug": "aegean",
+   "name": "O Egeu",
+   "intro": "A cidade romana de Éfeso a partir de Selçuk, e os terraços de travertino e as ruínas de Pamukkale e Hierápolis, no interior."
+  },
+  {
+   "slug": "turquoise-coast",
+   "name": "A Costa Turquesa",
+   "intro": "A cidade antiga de Antalya, a lagoa e os passeios de barco de Fethiye e Ölüdeniz, e o pequeno porto de Kaş."
+  },
+  {
+   "slug": "central-anatolia",
+   "name": "Anatólia Central",
+   "intro": "Os vales, os hotéis-gruta, as igrejas rupestres e as cidades subterrâneas da Capadócia."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinos",
+   "title": "Para onde ir na Turquia",
+   "description": "Escolha os seus destinos, as noites de que cada um precisa e os voos, autocarros e comboios que os ligam."
+  },
+  {
+   "slug": "planning",
+   "name": "Planeie a sua viagem",
+   "title": "Tome primeiro as decisões importantes",
+   "description": "Entrada e vistos eletrónicos, épocas, transportes, custos, Ramadão e feriados, comida e segurança."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerários",
+   "title": "Percursos com tempo para ficar",
+   "description": "Planos de sete e dez dias com as suas noites e dias de viagem."
+  }
+ ]
+}
