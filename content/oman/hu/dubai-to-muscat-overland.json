@@ -1,0 +1,458 @@
+{
+ "lang": "hu",
+ "source": "dubai-to-muscat-overland",
+ "sourceModifiedAt": "2026-11-28",
+ "name": "Dubajból Muscatba szárazföldön",
+ "province": "Muscat és Al Buraimi",
+ "title": "Dubajból Muscatba szárazföldön 3 nap alatt: buszok, határ és Al Ain",
+ "description": "Szárazföldön Dubajból, Abu-Dzabiból vagy Al Ainból Muscatba: a Mwasalat buszai, melyik határátkelő, mit enged a kölcsönző, beutazás, díjak és a repülő.",
+ "searchIntent": "Hogyan juthatok el Dubajból Muscatba szárazföldön: Dubaj–Muscat busz, a Mwasalat 202-es járata Al Ainból és Abu-Dzabiból, 203-as járat Sardzsából, Hatta–Al Wajajah határátkelő, AED 35 EAE kiléptetési díj, ománi vízum a szárazföldi határon, bérautóval a határon át és Orange Card biztosítás, repülős alternatíva, Musandam",
+ "intro": "Dubaj és Muscat körülbelül 450 km-re van egymástól, köztük a Hadzsar-hegység és egyetlen szárazföldi határ. Nincs vonat, és magából Dubajból nem indul közösségi busz: Omán nemzeti busztársasága, a Mwasalat Al Ainból és Sardzsából lépi át a határt, Deirából egy magántársaság busza indul, az autósok pedig a Hatta utáni határállomást használják. Ez az útmutató bemutatja az átkelés minden módját, azt, hogy a két ország mit kér a határon, és mennyibe kerül mindez. Ezután az átkelést önálló rövid utazásként tervezi meg: egy éjszaka Al Ain oázisvárosban, másnap busz Muscatba, és egy első délelőtt az ománi fővárosban.",
+ "answer": "Számoljon **3 nappal és 2 éjszakával**: egy éjszaka Al Ainban és egy Muscatban. Szálljon fel az RTA E201-es buszára a dubaji Al Ghubaibánál Al Ainig (AED 30), aludjon ott, és másnap utazzon a Mwasalat 202-es járatával az Al Ain-i központi buszpályaudvarról Muscatba (AED 80,75; a Mwasalat 2023-as menetrendje szerint hat és fél óra). Ha siet, a Mwasalat 203-as járata a sardzsai Al Jubail buszpályaudvarról 06:30-kor, 15:30-kor és 20:30-kor indul Muscatba (AED 95). Az EAE közúti elhagyása a határállomáson személyenként **AED 35**-be kerül, és a legtöbb európai, brit és észak-amerikai útlevéllel 14 napra vízum nélkül lehet belépni Ománba. Az Europcar például nem engedi át autóit a határon, ezért mindkét országban külön bérautóval tervezzen. Mindent egybevéve a három nap két főnek körülbelül **OMR 240** (körülbelül AED 2280). Először a Mwasalat-jegyet foglalja le, utána a két szobát.",
+ "duration": "3 nap / 2 éjszaka: Al Ain 1, Muscat 1",
+ "base": "1. éjszaka Al Ainban; 2. éjszaka Muscatban",
+ "season": "Novembertől márciusig kellemes az idő az Al Ain-i oázissétához és Muscathoz. Október és március között a heves esőzések elönthetik azokat a vádikat, amelyeken az ománi utak átvezetnek; ha autóval megy, indulás előtt nézze meg az előrejelzést.",
+ "cta": "Először a Mwasalat-jegyet foglalja le, utána az Al Ain-i és az első muscati éjszakát, és fizetés előtt ellenőrizze Omán beutazási szabályait az Ön útlevelére.",
+ "stayText": "Foglaljon szállást az átkelés két éjszakájára: {places}. Szóljon a muscati szállodának, hogy este busszal érkezik.",
+ "keywords": [
+  "Dubaj Muscat busz",
+  "Dubaj Muscat autóval",
+  "Dubaj Omán határátkelő",
+  "Mwasalat busz Muscat Dubaj",
+  "Hatta Al Wajajah határ",
+  "Abu-Dzabi Muscat busz",
+  "bérautó Dubaj Omán"
+ ],
+ "sections": [
+  {
+   "title": "Négyféle átkelés és a háromnapos terv",
+   "paragraphs": [
+    "Választhat közösségi busz Al Ainból vagy Sardzsából, a deirai magánbusz, a saját autó és egy alig több mint egyórás repülőút között. A táblázat összeveti őket; a lenti szakaszok mindegyikről részletesen szólnak.",
+    "| Mód | Honnan | Időtartam | Kinek való |\n| --- | --- | --- | --- |\n| A Mwasalat 202-es járata | Al Ain-i központi buszpályaudvar (Dubajból az E201-es, Abu-Dzabiból a CX90-es busszal) | Al Ainból körülbelül 6½ óra (2023-as menetrend) | Akik útközben meg akarják nézni Al Aint |\n| A Mwasalat 203-as járata | Al Jubail buszpályaudvar, Sardzsa | Körülbelül 8 óra; naponta három indulás | A leggyorsabb közösségi busz Dubaj környékéről |\n| Az Al Khanjry Transport busza | Deira, Dubaj | Körülbelül hat óra | Akik magában Dubajban akarnak felszállni |\n| Saját autó | Bármelyik emírség, a Hatta utáni Al Wajajah határállomáson át | Négy-öt óra vezetés, plusz a határ | Ománra is érvényes biztosítású autóval rendelkező EAE-beli lakosok |\n| Repülő | Dubaj (DXB) vagy Abu-Dzabi (AUH) | Körülbelül 1 óra 10 perc repülés | Akinek kevés az ideje |",
+    "Tervünk az első módot választja, és három napot szán rá. Az 1. nap a busz Dubajból Al Ainba, a pálmaoázis és a naplemente a Jebel Hafeeten. A 2. nap a Mwasalat busza Buraimin át, majd le a Batína-parton Muscatig. A 3. nap a Nagymecset és Mutrah Muscatban, ahol ománi útvonalaink kezdődnek. Ha Abu-Dzabiból érkezik, az E201-es helyett a Capital Express CX90-es Al Ain-i busza jön szóba; az indulási időket az [Al Ain-útmutató](uae/al-ain) tartalmazza.",
+    "A kormányok másként ítélik meg a két országot. Az EAE-re vonatkozóan Németország a nem feltétlenül szükséges utazások mellőzését javasolja, Kanada pedig fokozott óvatosságra inti az utazókat. Kanada azt is javasolja, hogy a nem feltétlenül szükséges utazásokat mellőzzék a Dubajtól délre fekvő Al Minhad légibázis környékére; az E66-os, a Dubaj és Al Ain közötti autópálya e terület északkeleti széle mentén halad. Ománra vonatkozóan Kanada az egész országba nem javasolja a nem feltétlenül szükséges utazásokat, Franciaország és Németország pedig olyan területeket nem javasol, amelyek nem esnek erre az útvonalra (Musandam és a jemeni határ, Franciaország szerint ezenkívül Salalah térsége és Duqm). Az Egyesült Királyság egyik országba sem ellenzi az utazást. Foglalás előtt olvassa el az [ománi egészség és biztonság](oman/health-and-safety-oman), az [EAE-beli egészség és biztonság](uae/health-and-safety-uae) oldalt és saját kormánya tanácsait."
+   ],
+   "bullets": [
+    "**1. nap:** E201-es busz Al Ghubaibától Al Ainba; az Al Ain-oázis és az Al Jahili erőd; naplemente a Jebel Hafeeten. Éjszaka: Al Ain.",
+    "**2. nap:** délelőtt a Qasr Al Muwaiji, majd a Mwasalat 202-es járata az Al Ain-i központi buszpályaudvarról a határon át Muscatba. Éjszaka: Muscat.",
+    "**3. nap:** a Sultan Qaboos-nagymecset 11:00 előtt, majd Mutrah corniche-a és szúkja, ebédre shuwa. Az utazás itt ér véget."
+   ]
+  },
+  {
+   "title": "1. nap: Dubajból Al Ainba",
+   "paragraphs": [
+    "Az RTA **E201**-es járata a régi Dubajban lévő Al Ghubaiba buszpályaudvarról az Al Ain-i fő buszpályaudvarra közlekedik, amelyet a Mwasalat Al Ain-i központi buszpályaudvarnak nevez. Az RTA útvonaltervezője AED 30-at és körülbelül 2 óra 15 percet ad meg; az indulási időket az RTA S'hail alkalmazása mutatja. Abu-Dzabiból a Capital Express CX90-es busza óránként indul a fő buszpályaudvarról AED 30-ért. Reggeli busszal menjen, hogy szabad legyen a délutánja.",
+    "Al Ain Abu-Dzabi emírség kertvárosa, amely a Hadzsar-hegység lábánál fekvő oázisok köré épült. Az **Al Ain-oázis** 1200 hektárt foglal el a város közepén: árnyas ösvények vezetnek mintegy 147 000 datolyapálma között, mellettük pedig azok a falaj csatornák folynak, amelyek körülbelül 3000 éve hozzák a vizet a hegyekből. 09:00 és 19:00 között tart nyitva, és ingyenes. Az **Al Jahili erődöt** napon szárított vályogtéglából építtette az 1890-es években Zájed bin Halífa Ál Nahján sejk az uralkodócsalád otthonául. Bent Wilfred Thesiger fényképeiből látható állandó kiállítás; Thesiger az 1940-es évek végén kétszer kelt át az Üres Negyeden. Ez is ingyenes, és 09:00 és 19:00 között tart nyitva.",
+    "Naplementekor menjen fel taxival a **Jebel Hafeetre**, az 1249 méteres hegyre, amely a határon áll. Aszfaltozott, kivilágított útja 11,7 km-en át kapaszkodik fel egy kilátóhoz, ahonnan a városra és Ománra lát, arra az országra, ahová holnap átkel. Az abu-dzabi taxióra szerint a fel- és levezető út egyórás várakozással körülbelül AED 73-mal növeli a városból induló viteldíjat. Aludjon Al Ainban, 1. éjszaka; a költségvetésben a központtól öt percre lévő Danat Al Ain Resort szobája szerepel."
+   ]
+  },
+  {
+   "title": "2. nap: a Mwasalat busza Al Ainból Muscatba",
+   "paragraphs": [
+    "Az Al Ain-i indulási időt a Mwasalat a foglalási oldalán tünteti fel. A 2023. decemberi menetrend szerint a busz 10:45-kor indult Abu-Dzabiból, és 20:35-kor érkezett Muscatba, így kora délután haladt át Al Ainon. Ha a busza délután indul, jelentkezzen ki, hagyja a csomagjait a szállodában, és töltse a délelőttöt a városban. A **Qasr Al Muwaiji**, rövid taxiútra a központtól, 09:00-kor nyit, és ingyenes. Az 1900-as évek elején épült az uralkodócsalád erődített otthonául és gyűléshelyéül, 1946-tól pedig Zájed bin Szultán Ál Nahján sejk, az EAE későbbi alapító elnöke lakott itt; az udvarban álló üvegpavilon meséli el a történetet, a látogatás körülbelül egy óra.",
+    "A Mwasalat **202-es járata** az Al Ain-i központi buszpályaudvarról Buraimin, az Al Ainnal szemben, a határ túloldalán fekvő ománi városon át megy Muscatba. A Mwasalat 2023-as menetrendje szerint a Muscat és Al Ain közötti út a határral és a pihenőkkel együtt hat és fél óráig tartott. Egy egyirányú jegy Al Ainból **AED 80,75**, egy legfeljebb 23 kg-os feladott poggyásszal és 7 kg kézipoggyásszal. A Mwasalat honlapján (mwasalat.om) foglalhatja le, ahol megadja útlevele adatait, és látja az Ön dátumára vonatkozó indulási időt. Abu-Dzabiból a CX90-essel menjen Al Ainba, és ott szálljon fel. Az útra vegyen vizet és harapnivalót Al Ainban.",
+    "A határon a busz megáll az EAE határállomásán, ahol kifizeti a kiléptetési díjat (legyen kéznél készpénzben dirham és egy bankkártya), majd az ománi határállomáson, ahol lepecsételik az útlevelét. A kézipoggyászában legyen a szállásfoglalása, a továbbutazásra vagy a visszaútra szóló jegye és a biztosítási igazolása, mert ezeket a dokumentumokat kérheti Omán.",
+    "Buraimi után véget érnek az oáziskertek, az út átszeli a Hadzsar-hegység kopár barna gerinceit, majd leereszkedik a Batínára, Észak-Omán hosszú tengerparti síkságára. A busz a síkságon délkelet felé halad, végig jobb kéz felől a hegyekkel, és Muscat előtt Barka Bridge-nél tart pihenőt.",
+    "A busz az **Al Mabelah gyalogos hídnál** ér véget, Muscat nyugati elővárosaiban, a repülőtéren túl. Innen taxival menjen a szállodájába: az engedéllyel működő OTaxi és Oman Taxi alkalmazás az út előtt fix árat ad. Késői vacsorára esténként a qurumi tengerparti sétányon grillárusok mishkakot, pácolt húsnyársat árulnak. [Muscat-útmutatónk](oman/muscat) összeveti Mutrahot és Qurumot mint szálláshelyet. Aludjon Muscatban, 2. éjszaka."
+   ]
+  },
+  {
+   "title": "3. nap: a Nagymecset és Mutrah, és merre visz tovább az út",
+   "paragraphs": [
+    "Kezdje a **Sultan Qaboos-nagymecsetnél**, a város repülőtér felőli oldalán. A fő imaterem fölé 50 méteres kupola emelkedik, padlóját a világ második legnagyobb kézzel szőtt perzsaszőnyege borítja, egyetlen, 4200 négyzetméteres darab, amelynek elkészítése körülbelül 27 hónapig tartott. A nem muszlim látogatókat szombattól csütörtökig 08:30 és 11:00 között fogadják, a belépődíj OMR 8. Takarja el a vállát és a térdét; a nők a hajukat is eltakarják. Ha a 3. nap péntekre esik, amikor a mecset zárva van a látogatók előtt, menjen egyenesen Mutrahba.",
+    "Ezután menjen taxival **Mutrahba**, ahol a corniche a dombok alatti régi kikötő körül ível, a fedett szúk pedig, egykori kereskedelmi pont Indiával, Kínával és Európával, az azonos fajta üzleteket egymás mellé csoportosítja: dhofari tömjén, ománi ezüst, handzsar tőrök, textíliák és fűszerek. A corniche-on álló Bait Al Luban délben nyit: az ott elfogyasztott shuwás ebéd az utazás utolsó étkezése.",
+    "Innen kezdődik az igazi ománi utazás. Vegyen át bérautót a Muscati nemzetközi repülőtéren, ahol az érkezési csarnok kölcsönzőpultjai a nap 24 órájában nyitva vannak, és csatlakozzon az [Omán 7 nap alatt](oman/oman-7-days) útvonalhoz annak 3. napján, a Nizwába vezető úton, majd folytassa a Wahiba-sivatagon és Suron át. A vízummentes tartózkodás Ománban legfeljebb 14 napig tart, és nem hosszabbítható meg, ezért ha az átkelés után az [Omán 14 nap alatt](oman/oman-14-days) útvonalat választja, e-vízumra van szüksége, amelyet utazás előtt kell igényelni."
+   ]
+  },
+  {
+   "title": "A közvetlen busz Sardzsából és a deirai busz",
+   "paragraphs": [
+    "A **203-as járat** a Dubajhoz legközelebb induló közösségi busz. A Mwasalat a Sardzsai Közúti és Közlekedési Hatósággal (SRTA) együtt üzemelteti a Dubaj szomszédságában fekvő Sardzsa emírség Al Jubail buszpályaudvaráról Muscatba a parton át: körülbelül 450 km Fujairah, Kalba, Shinas és Sohar érintésével. Sardzsából naponta háromszor indul Muscatba, **06:30-kor, 15:30-kor és 20:30-kor**, és körülbelül nyolc óráig tart: a 06:30-as 14:30 körül ér Muscatba, a 15:30-as késő éjjel, a 20:30-as pedig hajnal előtt, ezért ha teheti, a reggeli busszal menjen. Visszafelé egy busz 15:00-kor indul Muscatból Sardzsába, további kettő pedig 07:00-kor és 13:30-kor Soharból. Muscatban az Al Mawaleh és a Burj Al Sahwa állomást, a Muscati nemzetközi repülőteret és az azaibai buszpályaudvart érinti: bérautóhoz a repülőtéren szálljon le, taxihoz egy qurumi vagy mutrahi szállodába pedig Azaibában, az utolsó megállóban.",
+    "Egy egyirányú jegy **AED 95**, ugyanazzal a 23 kg-os és 7 kg-os poggyászkerettel, és ugyanazon a honlapon foglalható. Dubajból az RTA E306-os busza Al Ghubaibától az Al Jubail buszpályaudvarig közlekedik, az E308-as pedig a Stadium állomásról AED 12-ért, 23–29 perc alatt. A 06:30-as induláshoz menjen taxival; a Sardzsába behajtó dubaji taxi AED 20-at számol fel a viteldíjon felül. A többi sardzsai buszt [EAE-beli közlekedési útmutatónk](uae/transport-uae) ismerteti.",
+    "Mindkét járat visszafelé is közlekedik: az Al Ain-i busz kora reggel indul Muscatból, a sardzsai pedig 15:00-kor. A Mwasalat felfüggeszti a helyközi járatokat, ha a hatóságok időjárási figyelmeztetést adnak ki, ahogy 2026 márciusában is történt, ezért az előző napon nézze meg az előrejelzést.",
+    "A Mwasalat saját Dubaj–Muscat járata a világjárvány idején megszűnt. A Dubajból ma is induló buszt egy ománi magántársaság, az Al Khanjry Transport üzemelteti a deirai Abu Hail metróállomástól. 2025 novemberében a The National 07:00-kor, 15:00-kor és 21:00-kor induló járatokat, körülbelül hatórás utat és AED 100-as viteldíjat közölt. Jegyet csak személyesen, az irodáiban lehet venni."
+   ]
+  },
+  {
+   "title": "Autóval: melyik határállomás, és mit engednek a kölcsönzők",
+   "paragraphs": [
+    "Több határállomás köti össze a két országot, és hogy melyik a megfelelő, az attól függ, honnan indul. A Hatta után az E44-esen fekvő **Al Wajajah** a szokásos átkelő Dubajból Muscatba. A Kalbától délre, a fujairah-i parti úton lévő **Khatmat Milaha** a parton át vezet Soharba és Muscatba. Al Ainból a Buraimiba vezető átkelők az Abu-Dzabiból és Al Ainból érkezőket szolgálják, a szintén Al Ain közelében lévő **Mezyadot** pedig a Közép-Ománba vezető úthoz használják. Dubajtól Muscatig körülbelül 450 km, négy-öt óra vezetés, a határon töltött időn felül.",
+    "Bérautóval a legnehezebb átkelni. Az Europcar mindkét irányban tiltja: dubaji feltételei szerint autói nem vihetők ki az EAE területéről, ománi feltételei szerint pedig a bérelt autók nem léphetik át Omán határait. Az a cég, amelyik megengedi, többet kér az Ománra is kiterjedő kiegészítő biztosításért. A legtöbb utazáshoz az egyszerű megoldás az, ha mindkét országban külön bérautója van, a kettő között pedig busszal vagy repülővel utazik.",
+    "Saját autóval ellenőrizze, hogy a biztosítása kiterjed-e Ománra. Ha nem, az ománi felelősségbiztosítást, az Orange Cardot a határon lévő önkiszolgáló automatákban árulják, a minimális öt napra körülbelül AED 106-tól; ez a saját autójában keletkezett kárt nem fedezi. Vigye magával a forgalmi engedélyt, és ha az autó nem az Öné, a tulajdonos közjegyző által hitelesített levelét. Az EAE határállomása és az ománi bevándorlási ellenőrzés után az ománi tisztviselők megvizsgálják az autót, mielőtt továbbhajthatna.",
+    "Két megálló szakítja meg az utat. [Hatta](uae/hatta), Dubaj hegyi városa néhány kilométerrel az Al Wajajah határállomás előtt fekszik: zöld víztározó tó kopár csúcsok között, alatta pedig egy helyreállított vályogtéglás falu. Az ománi oldalon Sohar, a Batína-part régi kikötője, egy helyreállított erőddel büszkélkedhet, amelyben a város tengerészmúltjáról szóló múzeum működik. Tervezze meg a tankolást: 2026 októbere óta a határátkelőktől 50 km-en belüli ománi benzinkutak ideiglenesen tankolásonként legfeljebb 30 litert adnak. A közlekedési szabályokat [ománi közlekedési útmutatónk](oman/transport-oman) ismerteti."
+   ]
+  },
+  {
+   "title": "A két ország határszabályai",
+   "paragraphs": [
+    "**Az EAE elhagyása.** Az EAE határállomásán személyenként AED 35 kiléptetési díjat kell fizetni; a buszutasok is fizetik, a jegyen felül. Ha visszatér, a szokásos szabályok szerint lép be újra az EAE-be: a brit állampolgárok például érkezéskor ingyenes vízumot kapnak, amely az első belépéstől számított 180 napon belül 90 napot engedélyez. A más útlevelekre vonatkozó listákat az [EAE beutazási útmutató](uae/entry-uae) tartalmazza.",
+    "**Belépés Ománba.** A szárazföldi határon ugyanazok a szabályok érvényesek, mint a repülőtéren. Több mint 100 ország állampolgárai, köztük az Egyesült Királyság, az USA, Kanada és Európa nagy része, legfeljebb 14 napig tartózkodhatnak vízum nélkül, a határállomáson az útlevelükbe ütött bélyegzővel, és ez a tartózkodás nem hosszabbítható meg. Fel kell tudnia mutatni egy legalább hat hónapig érvényes útlevelet, egy visszaútra vagy továbbutazásra szóló jegyet, egy visszaigazolt szállásfoglalást és utazási egészségbiztosítást. Hosszabb tartózkodáshoz, vagy ha útlevele nem szerepel a listán, utazás előtt igényelje a turista e-vízumot az evisa.rop.gov.om oldalon. A vízumdíjakat, a vámot és a gyógyszereket az [ománi beutazási útmutató](oman/entry-oman) ismerteti.",
+    "**Visszatérés.** Az egyszeri belépésre jogosító ománi vízum megszűnik, amikor elhagyja az országot: egy EAE-beli kitérő után a visszatéréshez új vízum kell. Határállomásokat, rendőröket és katonákat fényképezni tilos, ezért mindkét határállomáson tegye el a telefonját."
+   ]
+  },
+  {
+   "title": "Musandam külön átkelés",
+   "paragraphs": [
+    "Musandam, Arábia hegyes csúcsa a Hormuzi-szorosnál, Ománhoz tartozik, de az EAE elválasztja az ország többi részétől. Nem esik a Muscatba vezető útba, és azon területek közé tartozik, amelyekre Franciaország és Németország nem javasolja az utazást, ezért ez az útmutató nem vezeti át rajta.",
+    "Ott szigorúbbak a szabályok, mint a muscati úton. Musandamba Ras Al Khaimah felől az Al Darah határállomáson, Dibba felől pedig a Wam határállomáson lehet belépni, és mindkét határállomáson AED 30-at kell fizetni, kizárólag bankkártyával. Az autóval csak a saját biztosításának tulajdonosa kelhet át, így bérautó nem léphet be. Az ománi e-vízummal rendelkező utazónak, aki Omán többi része felől lép be Musandamba, többszöri belépésre jogosító vízum kell. A többit [Musandam-útmutatónk](oman/musandam) tartalmazza."
+   ]
+  },
+  {
+   "title": "Helyette repülővel",
+   "paragraphs": [
+    "A repülőút a Dubaji nemzetközi repülőtérről (DXB) a Muscati nemzetközi repülőtérre (MCT) körülbelül 1 óra 10 perc. Az útvonalon az Oman Air, a flydubai és az Emirates közlekedik közvetlenül, az Etihad pedig Abu-Dzabiból (AUH) repül közvetlenül. A KAYAK-on a Dubajból induló retúrjegyek ára jellemzően USD 184 és USD 273 között mozgott, az egyirányú jegyek USD 83-tól indultak; az Abu-Dzabiból induló retúrjegyek jellemzően USD 154 és USD 275 között mozogtak.",
+    "A repülő olyan utazáshoz illik, amely a muscati repülőtéren átvett bérautóval kezdődik, mint ománi útvonalaink, és így az autó határon való átvitelének kérdése sem merül fel. A busz olcsóbb, és megmutatja az országot a két főváros között. Az Egyesült Királyság figyelmeztet, hogy a regionális feszültségek miatt a légteret rövid időn belül lezárhatják, ezért bármelyik tervet választja, módosítható jegyet foglaljon."
+   ]
+  },
+  {
+   "title": "Mennyibe kerül az átkelés két főnek",
+   "paragraphs": [
+    "**Körülbelül OMR 240 két főnek, fejenként OMR 120 (két főnek körülbelül AED 2280)** a három napra, busszal az Al Ghubaiba buszpályaudvarról: mindkét szoba, minden étkezés, a két buszjegy, a kiléptetési díj, a taxik Al Ainban és Muscatban, a Nagymecset és 10% tartalék harapnivalókra, borravalóra és egy SIM-kártyára.",
+    "| Tétel | Két főnek |\n| --- | ---: |\n| E201-es busz, Dubaj–Al Ain | AED 60 |\n| A Mwasalat 202-es járata, Al Ain–Muscat | AED 162 |\n| EAE kiléptetési díj | AED 70 |\n| Danat Al Ain Resort, egy éjszaka | AED 260-tól |\n| Étkezés Al Ainban, a 2. napi buszig | körülbelül AED 360 |\n| Taxik Al Ainban, a Jebel Hafeettel | körülbelül AED 200 |\n| **Az EAE-ben** | **körülbelül AED 1110 (OMR 117)** |\n| Crowne Plaza Muscat, egy éjszaka | körülbelül OMR 22 (USD 58-tól) |\n| Étkezés Muscatban, a 2. nap estéjétől | körülbelül OMR 36 |\n| Taxi Al Mabelahtól a szállodáig | körülbelül OMR 12 |\n| Taxik a 3. napon | körülbelül OMR 17 |\n| Nagymecset | OMR 16 |\n| **Ománban** | **körülbelül OMR 103** |\n| 10% tartalék | körülbelül OMR 22 |\n| **Összesen** | **körülbelül OMR 240** |",
+    "A modell két felnőttel számol, akik egy szobán osztoznak egy átlagos téli hétköznapon. A dirhamárakat körülbelül AED 9,5 / rial árfolyamon számoltuk át. A szobaárak a KAYAK által az egyes szállodákra megadott legalacsonyabb éjszakai árak. Az Al Ain-i étkezést az Al Fanar étlapja alapján számoltuk: ebédre regag és karak tea, két főnek körülbelül AED 80, vacsorára két csirkés machboos és két tea, körülbelül AED 160, valamint körülbelül AED 120 datolyára, vízre, továbbá reggelire és egy harapnivalóra a 2. napi busz előtt. Muscatban az étkezés fejenként naponta körülbelül OMR 12, ez a mi becslésünk egy kávézós reggelire, egy helyi ebédre és egy éttermi vacsorára, ahogy ománi útvonalainkban is.",
+    "Az Al Ain-i taxik: négy rövid út egyenként körülbelül AED 15-ért, irányonként körülbelül AED 32 a Jebel Hafeet lábáig, és a taxióra szerint AED 73 a hegyi útért egyórás várakozással. A muscati taxik az alkalmazások repülőtéri díjszabása szerinti becslések: OMR 1,5 plusz kilométerenként 250 baisa.",
+    "Összehasonlításképpen: az AED 95-ös sardzsai busszal megspórolható az Al Ain-i éjszaka, a Dubajból induló egyirányú repülőjegy pedig a KAYAK-on személyenként USD 83-tól indult. A saját autóval utazó minden személy után kifizeti a kiléptetési díjat, és ha a biztosítása nem terjed ki Ománra, körülbelül AED 106-ot az Orange Cardért."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Van közvetlen busz Dubajból Muscatba?",
+   "a": "Közösségi nincs. A Mwasalat buszai a sardzsai Al Jubail buszpályaudvarról (203-as járat, 06:30-kor, 15:30-kor és 20:30-kor, AED 95) és az Al Ain-i központi buszpályaudvarról (202-es járat, AED 80,75) indulnak. Magából Dubajból az Al Khanjry Transport magánbusza indul Deirából; jegyeit az irodáiban árulják."
+  },
+  {
+   "q": "Melyik határátkelőt használjam Dubajból Muscatba?",
+   "a": "Autóval az Al Wajajaht, a Hatta utáni E44-esen. Muscatba vezet a fujairah-i parti úton lévő Khatmat Milaha és az Al Ain-i átkelők is. Az Al Darah és a Wam határállomás csak Musandamba vezet, amely nem esik útba."
+  },
+  {
+   "q": "Kell vízum, ha közúton lépek be Ománba?",
+   "a": "A szabályok ugyanazok, mint a repülőtéren: több mint 100 ország állampolgárai, köztük az Egyesült Királyság, az USA, Kanada és Európa nagy része, 14 napig tartózkodhatnak vízum nélkül. Hat hónapig érvényes útlevél, továbbutazásra szóló jegy, szállásfoglalás és egészségbiztosítás kell. Útlevelét ellenőrizze [ománi beutazási útmutatónkban](oman/entry-oman)."
+  },
+  {
+   "q": "Kell díjat fizetni, ha szárazföldön hagyom el az EAE-t?",
+   "a": "Igen. Az EAE határállomásán személyenként AED 35 kiléptetési díjat kell fizetnie, akár autóval, akár busszal utazik."
+  },
+  {
+   "q": "Mehetek bérautóval Dubajból Ománba?",
+   "a": "Az Europcarral nem, amely dubaji és ománi feltételeiben is tiltja. Az a cég, amelyik megengedi, többet kér az Ománra kiterjedő biztosításért. Az egyszerű megoldás: mindkét országban külön bérautó, a kettő között busz vagy repülő."
+  },
+  {
+   "q": "Mennyi ideig tart az út Dubajból Muscatba?",
+   "a": "Autóval körülbelül 450 km és négy-öt óra vezetés, plusz a határ. A Mwasalat busza Sardzsából körülbelül nyolc óra, Al Ainból a 2023-as menetrend szerint hat és fél óra. A repülőút körülbelül 1 óra 10 perc."
+  }
+ ],
+ "food": [
+  {
+   "name": "Regag",
+   "description": "Ropogós, papírvékony emírségi kenyér tojással, sajttal vagy más töltelékkel.",
+   "whereToLook": "Al Fanar Restaurant & Cafe, Al Jimi, Al Ain, naponta 09:00 és 22:00 között nyitva; AED 24-től.",
+   "mealPlan": "Ebéd az 1. napon, amikor megérkezik Dubajból."
+  },
+  {
+   "name": "Csirkés machboos",
+   "description": "Fűszeres alaplében csirkével, szárított limettával és hagymával főtt rizs, a mindennapi emírségi rizsétel.",
+   "whereToLook": "Al Fanar Restaurant & Cafe, Al Jimi, Al Ain; az étlapon AED 65.",
+   "mealPlan": "Vacsora az 1. napon, a Jebel Hafeet után."
+  },
+  {
+   "name": "Mishkak",
+   "description": "Faszénen grillezett pácolt hús- vagy tenger gyümölcsei-nyársak, tamarind- vagy chiliszósszal.",
+   "whereToLook": "Grillárusok esténként a muscati Qurum tengerparti sétányán.",
+   "mealPlan": "Késői vacsora a 2. napon, a busz után."
+  },
+  {
+   "name": "Shuwa",
+   "description": "Földbe vájt tűzgödörben lassan sült pácolt hús qabuli rizzsel, Omán ünnepi étele.",
+   "whereToLook": "Bait Al Luban, Al Mina Street, Mutrah Corniche, Muscat, déltől nyitva.",
+   "mealPlan": "Ebéd a 3. napon, a szúk után."
+  },
+  {
+   "name": "Kahwa és datolya",
+   "description": "Könnyű, kardamommal fűszerezett ománi kávé, amelyet kis csészékben, datolyával szolgálnak fel, az ország vendégszeretetének jele.",
+   "whereToLook": "A Mutrah szúk sikátoraiban lévő kávézók.",
+   "mealPlan": "Pihenő a szúkban a 3. napon."
+  }
+ ],
+ "hotelBases": [
+  {
+   "name": "Danat Al Ain Resort",
+   "note": "1. éjszaka: hárommedencés üdülőszálló öt percre Al Ain központjától. A KAYAK éjszakánként AED 260-tól kínálta."
+  },
+  {
+   "name": "Crowne Plaza Muscat",
+   "note": "2. éjszaka: négycsillagos szálloda saját stranddal, az érkezés estéjére és a másnap reggeli Nagymecsethez. A KAYAK éjszakánként USD 58-tól kínálta, díjakkal együtt."
+  }
+ ],
+ "offers": [
+  {
+   "title": "Félnapos városnézés Muscatban",
+   "location": "Muscat",
+   "fit": "3. nap: félnapos vezetett túra Muscat fő látnivalóihoz, a taxik helyett. Nem szerepel a költségvetésben."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Sharjah24 (Sardzsa Kormányának Médiairodája): az SRTA frissíti az ománi buszmenetrendet (2026. június 9.)",
+   "supports": "Az SRTA módosított indulási időpontjai a 203-as járaton (Sardzsa–Sohar és Muscat): az Al Jubail buszpályaudvarról Muscatba naponta háromszor, 06:30-kor, 15:30-kor és 20:30-kor; Soharból Sardzsába 07:00-kor és 13:30-kor; Muscatból Sardzsába 15:00-kor."
+  },
+  {
+   "label": "Oman Observer: elindult a Mwasalat Muscat–Sardzsa buszjárata (2024. február 28.)",
+   "supports": "A 203-as járat Muscatból Sardzsába, körülbelül 450 km Shinason át; megállók: azaibai buszpályaudvar, Muscati nemzetközi repülőtér, Burj Al Sahwa, Al Mawaleh, Sohar, Shinas, Kalba, Fujairah és a sardzsai Al Jubail buszpályaudvar."
+  },
+  {
+   "label": "Gulf News: február 27-től indul az új Muscat–Sardzsa buszjárat (2024. február 25.)",
+   "supports": "A Mwasalat indulási részletei: viteldíj egy irányban OMR 10-től, retúr OMR 19; 7 kg kézipoggyász és 23 kg feladott poggyász; az első busz 06:30-kor indul Al Jubailből, és 14:30-kor érkezik Muscatba; Shinason át."
+  },
+  {
+   "label": "Oman Observer: a Mwasalat Muscat–Abu-Dzabi buszjáratot jelent be (2023. szeptember 26.)",
+   "supports": "A járat 2023. október 1-jén indult Buraimin és Al Ainon át; egyirányú jegy RO 11,5; a busz 06:30-kor indul Azaibából, Buraimiba 11:00-kor, Al Ainba 13:00-kor érkezik."
+  },
+  {
+   "label": "Oman Observer: több mint 7 ezer utas vette igénybe a Mwasalat abu-dzabi járatát (2023. december 19.)",
+   "supports": "A 202-es Muscat–Buraimi–Abu-Dzabi járat Al Ainon át; 23 kg feladott és 7 kg kézipoggyász; pihenők Barka Bridge-nél, Al Buraimiban és az Al Ain-i központi buszpályaudvaron; a visszaút busza 10:45-kor indul az abu-dzabi buszpályaudvarról, és 20:35-kor érkezik Azaibába."
+  },
+  {
+   "label": "Gulf News: hogyan utazhat busszal az EAE-ből Ománba (frissítve: 2026. június 10.)",
+   "supports": "A 202-es járat az Al Ain-i központi buszpályaudvarról a muscati Al Mabelah gyalogos hídig, egyirányú viteldíj Dh80,75; a 203-as járat az SRTA-val az Al Jubail buszpályaudvarról 06:30-kor, 15:30-kor és 20:30-kor, egyirányú viteldíj Dh95; foglalás a mwasalat.om oldalon."
+  },
+  {
+   "label": "Khaleej Times: busszal utazna az EAE-ből Ománba? (2024. március 3.)",
+   "supports": "A Mwasalat a Covid–19-világjárvány idején megszüntette dubaji járatát; az Al Khanjry Transport napi Dubaj–Muscat járatot üzemeltet dubaji irodájától."
+  },
+  {
+   "label": "The National: minden, amit tudnia kell, ha autóval menne Ománba (2025. november 4.)",
+   "supports": "Dubaj és Muscat között körülbelül 450 km, négy-öt óra; Dh35 kiléptetési díj a Hatta–Al Wajajah határ EAE-beli oldalán, körülbelül 6 km-rel a Hatta Wadi Hub után; járműellenőrzés az ománi oldalon; a határállomásokon tilos fényképezni; az Al Khanjry Transport busza Abu Hailből naponta háromszor indul, körülbelül hat óra, jegyvásárlás személyesen; az átkelők listája, köztük Hatta/Al Wajajah, Al Ain/Buraimi, Mezyad és Khatmat Malaha."
+  },
+  {
+   "label": "Gulf News: közúton az EAE-ből Ománba – vízum, gépjármű-biztosítás és határszabályok (frissítve: 2026. május 20.)",
+   "supports": "Dh35 kiléptetési díj az EAE határállomásán; az Al Wajajah átkelő az E44-es úton Muscat felé; az E99-es út Fujairahon át Soharba és Muscatba; a Mezyad határállomás Al Ainnál; Orange Card felelősségbiztosítás a határon lévő önkiszolgáló automatákban, legalább öt napra, körülbelül Dh106; az autót a vámhatóság ellenőrzi; kölcsönkapott autóhoz közjegyző által hitelesített hozzájáruló nyilatkozat; a kölcsönzők többet kérnek a határon átnyúló fedezetért."
+  },
+  {
+   "label": "Europcar Dubaj: általános szerződési feltételek",
+   "supports": "„Nem engedjük meg, hogy autóinkat az EAE-n kívül vezessék. Ománba átmenni nem megengedett.”"
+  },
+  {
+   "label": "Europcar Omán: általános szerződési feltételek",
+   "supports": "Nemzetközi egyirányú bérlés nem engedélyezett; „Bérelt autóval Omán határait átlépni szigorúan tilos.”"
+  },
+  {
+   "label": "Omán Külügyminisztériuma: beutazási vízumok",
+   "supports": "Több mint 100 ország és régió látogatói, köztük az Egyesült Királyságéi, mentesülnek a beutazási vízum alól legfeljebb 14 napos, meg nem hosszabbítható tartózkodásra; visszaútra szóló jegy, visszaigazolt szállásfoglalás, egészségbiztosítás és a tartózkodáshoz elegendő pénz szükséges."
+  },
+  {
+   "label": "Brit Külügyminisztérium (FCDO): ománi beutazási feltételek",
+   "supports": "Az útlevél az érkezéstől számítva legalább hat hónapig érvényes legyen; legfeljebb 14 nap vízum nélkül; utazási egészségbiztosítás igazolása a határellenőrzésnél; hosszabb tartózkodáshoz szponzor nélküli látogatói vízum online."
+  },
+  {
+   "label": "Brit külügyminisztérium (FCDO): beutazási feltételek az Egyesült Arab Emírségekbe",
+   "supports": "Érkezéskor ingyenes látogatói vízum, amely az első belépéstől számított 180 napos időszakon belül legfeljebb 90 napra érvényes, egyhuzamban vagy több látogatásra elosztva."
+  },
+  {
+   "label": "Német Szövetségi Külügyminisztérium: utazási és biztonsági tanácsok Ománhoz (német nyelven)",
+   "supports": "Nem javasolja az utazást a Musandam exklávéba és a jemeni határ közvetlen környékére; az EAE felőli belépéshez a vízumot a szárazföldi határon adják ki; az egyszeri belépésre jogosító ománi vízum nem teszi lehetővé az újbóli belépést az EAE-be való kiutazás után; az ottani utakhoz a bérautó biztosításának az EAE-ben is érvényesnek kell lennie; a határállomásokat tilos fényképezni."
+  },
+  {
+   "label": "France Diplomatie: beutazás és tartózkodás Ománban (francia nyelven)",
+   "supports": "Musandam Wam határállomása, 10 percre a dibbai kikötőtől, és az Al Dara határállomás Ras Al Khaimah felől: a vezetőnek a jármű biztosítása tulajdonosának kell lennie, bérautók már nem léphetnek be Musandamba, és a AED 30 díjat kizárólag bankkártyával lehet fizetni; az e-vízummal rendelkezőnek, aki ománi területről közúton lép be Musandamba, többszöri belépésre jogosító vízum kell, ellenkező esetben a határon új, 14 napos bélyegzőt kap."
+  },
+  {
+   "label": "France Diplomatie: legfrissebb tanácsok Ománhoz (francia nyelven)",
+   "supports": "Frissítve: 2026. október 29.: Salalah, Duqm és Musandam térségébe, valamint a jemeni határhoz nem javasolt az utazás, kivéve, ha arra halaszthatatlan ok van."
+  },
+  {
+   "label": "Kanada kormánya: utazási tanácsok Ománhoz",
+   "supports": "A térség ingatag biztonsági helyzete miatt kerülje a nem feltétlenül szükséges utazást Ománba (utolsó frissítés: 2026. augusztus 6.)."
+  },
+  {
+   "label": "Kanada kormánya: utazási tanácsok az Egyesült Arab Emírségekhez",
+   "supports": "Az Egyesült Arab Emírségekben legyen fokozottan óvatos; kerülje a nem feltétlenül szükséges utazást az Al Minhad légibázishoz és az E611-es, E66-os, D63-as és E77-es út által határolt környékére (utolsó frissítés: 2026. október 14.)."
+  },
+  {
+   "label": "Német Szövetségi Külügyminisztérium: utazási és biztonsági tanácsok az Egyesült Arab Emírségekhez (németül)",
+   "supports": "A nem feltétlenül szükséges utazások mellőzését javasolja az EAE-be."
+  },
+  {
+   "label": "Brit Külügyminisztérium (FCDO): utazási tanácsok Ománhoz",
+   "supports": "Regionális feszültségek; a repülőtereket és a légteret rövid időn belül lezárhatják."
+  },
+  {
+   "label": "RTA Wojhati: útvonaltervező (távolsági buszok)",
+   "supports": "E201 az Al Ghubaiba buszpályaudvarról az Al Ain-i fő buszpályaudvarra, 2 ó 15 p, AED 30; E308 Stadium–Al Jubail 23–29 perc, AED 12."
+  },
+  {
+   "label": "Abu Dhabi Mobility: helyközi járatok",
+   "supports": "Al Ain: normál viteldíj AED 30; naponta óránkénti járatok Abu-Dzabiból."
+  },
+  {
+   "label": "Experience Abu Dhabi: Al Ain-oázis",
+   "supports": "1200 hektár; 147 000 datolyapálma; körülbelül 3000 éves falaj öntözés; ingyenes belépés."
+  },
+  {
+   "label": "Abu Dhabi Culture (DCT): Al Ain oázisai",
+   "supports": "Látogatási idő 09:00–19:00; ingyenes belépés."
+  },
+  {
+   "label": "Abu Dhabi Culture (DCT): Al Jahili erőd",
+   "supports": "Nyitvatartás 09:00–19:00; ingyenes belépés."
+  },
+  {
+   "label": "Experience Abu Dhabi: Al Jahili erőd",
+   "supports": "Az 1890-es években építtette Zájed bin Halifa Al Nahjan sejk (I. Zájed) az uralkodócsalád otthonául; vályogtégla építészet; ingyenes belépés."
+  },
+  {
+   "label": "Experience Abu Dhabi: Jebel Hafit",
+   "supports": "1249 m, Omán határán; Jebel Hafit Mountain Road, 11,7 km, teljesen aszfaltozott és jól kivilágított."
+  },
+  {
+   "label": "Abu Dhabi Mobility: taxiviteldíjak",
+   "supports": "Alapdíj AED 5, kilométerenként AED 1,82 és nappal várakozási percenként AED 0,50."
+  },
+  {
+   "label": "Visit Abu Dhabi: Danat Al Ain Resort",
+   "supports": "Üdülőszálló a Nyadat Streeten, öt percre Al Ain városközpontjától, három medencével."
+  },
+  {
+   "label": "KAYAK: Danat Al Ain Resort",
+   "supports": "Ajánlatok AED 260-tól, a legolcsóbb éjszakai ár."
+  },
+  {
+   "label": "Al Fanar Restaurant & Cafe: Al Ain-i étlap",
+   "supports": "Csirkés machboos AED 65; regag AED 24-től; karak tea AED 14; naponta 09:00–22:00 között nyitva."
+  },
+  {
+   "label": "KAYAK: Crowne Plaza Muscat",
+   "supports": "Ajánlatok éjszakánként USD 58-tól, éjszakai ár díjakkal; 4 csillag, saját strand."
+  },
+  {
+   "label": "KAYAK: repülőjáratok Dubajból Muscatba",
+   "supports": "Körülbelül 1 ó 10 perces közvetlen járatok, átlagosan 1 ó 11 p; a közvetlen járatot üzemeltetők között az Oman Air, a flydubai és az Emirates; retúr jellemzően USD 184 és USD 273 között; az elmúlt öt napban talált legolcsóbb egyirányú jegy USD 83."
+  },
+  {
+   "label": "KAYAK: repülőjáratok Abu-Dzabiból Muscatba",
+   "supports": "Az Etihad Airways közvetlenül repül, átlagosan 1 ó 10 p; retúr jellemzően USD 154 és USD 275 között."
+  },
+  {
+   "label": "Khaleej Times: Oman temporarily caps fuel top-up near border crossings (2026. október 29.)",
+   "supports": "Ideiglenes 30 literes korlát a határátkelőktől 50 km-en belüli benzinkutakon."
+  },
+  {
+   "label": "Experience Oman (Örökségvédelmi és Turisztikai Minisztérium): megközelítés",
+   "supports": "Számos határátkelő az EAE-ből Ománba, az úti cél szerint választva; a határ utáni közlekedéshez Oman Taxi, Otaxi és Mwasalat."
+  },
+  {
+   "label": "Experience Oman (Örökségvédelmi és Turisztikai Minisztérium): Észak-Batína",
+   "supports": "A sohari erőd, történelmi erőd és a város tengerészeti örökségét bemutató múzeum a Batína-parton."
+  },
+  {
+   "label": "Experience Oman (Örökségvédelmi és Turisztikai Minisztérium): Sultan Qaboos-nagymecset",
+   "supports": "50 méteres kupola; a világ második legnagyobb kézzel szőtt perzsaszőnyege, egyetlen, 4200 négyzetméteres darab, amelynek elkészítése körülbelül 27 hónapig tartott; belépődíj OMR 8; szerény öltözet."
+  },
+  {
+   "label": "Királyi Udvar Díwánja: Sultan Qaboos-nagymecset",
+   "supports": "A nem muszlimok péntek kivételével minden nap látogathatják 08:30 és 11:00 között; a nők eltakarják a hajukat."
+  },
+  {
+   "label": "Muscati nemzetközi repülőtér: a repülőtérre és a repülőtérről",
+   "supports": "Autókölcsönző irodák a nyilvános érkezési csarnokban, a nap 24 órájában nyitva."
+  },
+  {
+   "label": "Oman Observer: Taxi fares from Muscat Airport slashed (2023. október 4.)",
+   "supports": "Az engedéllyel működő OTaxi és Oman Taxi alkalmazás az út előtt fix árat ad, RO 1,5-től plusz kilométerenként 250 baisa."
+  },
+  {
+   "label": "Bait Al Luban: étlap",
+   "supports": "Ománi étterem az Al Mina Streeten, Mutrah Corniche, déltől 23:00-ig nyitva; étlapján shuwa qabuli rizzsel."
+  },
+  {
+   "label": "Experience Oman: Ománról",
+   "supports": "A kávé és a datolya mint az ománi vendégszeretet jelképe."
+  },
+  {
+   "label": "Visit Hatta (Dubai Holding): tervezze meg látogatását",
+   "supports": "Hatta Dubaj emírség keleti részén fekszik, körülbelül 90 perc autóútra a dubaji repülőtértől, a Hatta-hegyek között; programjai között szerepel a Hatta Kayak."
+  },
+  {
+   "label": "Dubai Municipality: Hatta Heritage Village",
+   "supports": "Körülbelül 30 agyaggal és szalmával helyreállított épület."
+  },
+  {
+   "label": "Gulf News: az EAE-ből Ománba kevesebb mint Dh100-ért? (frissítve: 2025. április 23.)",
+   "supports": "Foglalás a mwasalat.om oldalon: válassza ki az utat, a fel- és leszállás helyét, adja meg személyes adatait, köztük az útlevéladatokat, és fizessen kártyával; a 203-as járat menetideje becslés szerint nyolc óra."
+  },
+  {
+   "label": "Experience Abu Dhabi: Qasr Al Muwaiji",
+   "supports": "Az 1900-as évek elején épült; 1946-tól Zájed bin Szultán Ál Nahján sejk rezidenciája; 2015-ben üvegpavilonnal nyílt meg újra; ingyenes belépés, körülbelül egy óra."
+  },
+  {
+   "label": "Abu Dhabi Culture (DCT): Qasr Al Muwaiji",
+   "supports": "Nyitvatartás 09:00–19:00; ingyenes belépés."
+  },
+  {
+   "label": "Oman Observer: 5 street foods to try when in Oman",
+   "supports": "Mishkakot árusok kínálnak a strandok mentén és a parkokban, kenyérrel és csípős szósszal."
+  },
+  {
+   "label": "Experience Abu Dhabi: Al Ain ősi világa",
+   "supports": "Az Al Jahili erőd Wilfred Thesiger fényképeivel, ingyenes, körülbelül egy óra."
+  },
+  {
+   "label": "Oman Observer: Life at Muttrah Souq is slowly returning to normalcy (2026. március 29.)",
+   "supports": "Történelmi kereskedelmi pont Indiával, Kínával és Európával; textíliát, fűszereket, tömjént és ománi ezüstöt árulnak."
+  },
+  {
+   "label": "Oman Observer: A complete guide to Muttrah Souq",
+   "supports": "Az azonos fajta boltok egymás mellett csoportosulnak; dhofari tömjén; ománi ezüst; khanjar tőrök."
+  },
+  {
+   "label": "RTA: buszjáratok listája (PDF, 2026. november)",
+   "supports": "Járatok: E201 Al Ghubaiba–Al Ain; E306 Ghubaiba–Al Jubail; E308 Stadium–Al Jubail."
+  },
+  {
+   "label": "RTA: új buszjárat Dubaj és Sardzsa között (hír, 2025)",
+   "supports": "Az E308-as járat a Stadium buszpályaudvarról a sardzsai Al Jubail buszpályaudvarra; egyirányú viteldíj AED 12."
+  },
+  {
+   "label": "RTA: taxik Dubajban",
+   "supports": "AED 20 felár, ha a taxi Sardzsán halad át."
+  },
+  {
+   "label": "Oman Observer: Mwasalat suspends bus routes due to weather conditions (2026. március 25.)",
+   "supports": "Időjárási figyelmeztetések idején felfüggesztett városi és helyközi járatok, köztük az 53-as Muscat–Ibri–Buraimi járat."
+  },
+  {
+   "label": "Al Fanar Restaurant & Cafe: az Al Ain-i étterem",
+   "supports": "Al Jimi, a Souq Al Zafarana közelében; naponta 9:00 és 22:00 között nyitva."
+  },
+  {
+   "label": "Experience Abu Dhabi: a legjobb utazási időszak",
+   "supports": "Októbertől márciusig: a hőmérséklet 28 °C és 18 °C között."
+  }
+ ],
+ "airport": {
+  "name": "Muscati nemzetközi repülőtér",
+  "onward": "Ha inkább repül, Dubajból (DXB) az MCT-re körülbelül 1 óra 10 perc az út. A Mwasalat sardzsai 203-as járata is megáll a repülőtéren, az érkezési csarnok autókölcsönző pultjai pedig a nap 24 órájában nyitva vannak."
+ },
+ "photos": {
+  "dubai-to-muscat-overland-1": {
+   "alt": "A sohari erőd pálmafák és egy körforgalom mögött, kék ég alatt",
+   "caption": "A sohari erőd a Batína-parton; a sardzsai busz Muscat felé menet megáll Soharban."
+  },
+  "dubai-to-muscat-overland-2": {
+   "alt": "Üres út a Hatta-gát tetején, mögötte kopár vörös hegyek",
+   "caption": "A Hatta-gáton átvezető út néhány kilométerrel az Al Wajajah határállomás előtt."
+  },
+  "dubai-to-muscat-overland-4": {
+   "alt": "Kerek vályogtéglás őrtorony csipkézett falak között a mezyadi erődben",
+   "caption": "A mezyadi erőd egyik őrtornya Al Aintól délre, a Mezyad határállomás közelében."
+  },
+  "dubai-to-muscat-overland-5": {
+   "alt": "A Qasr Al Muwaiji vályogtéglás falai és szögletes saroktornya pálmafákkal, kék ég alatt",
+   "caption": "A Qasr Al Muwaiji Al Ainban, rövid taxiútra a központtól, a Mwasalat-busz előtti délelőttre."
+  }
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-28",
+  "translator": "Claude"
+ }
+}

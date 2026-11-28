@@ -92,7 +92,7 @@
    "title": "Odajutás Kaşba: repülőterek és parti buszok",
    "paragraphs": [
     "Kaşnak nincs saját repülőtere; a szokásos érkezési repülőtér a 192 km-re keletre fekvő Antalya (AYT). A repülőtérről az AntRay villamos a városközponton át az antalyai buszpályaudvarig jár, és a repülőtérről városi buszok is járnak oda. Az érvényesítőnél érintéses bankkártyával fizessen, vagy vegyen Antalyakartot (a kártya 100 TRY) jegyautomatánál vagy árusítónál; egy kártyával több utas is fizethet. A Batı Antalya Tur 29 üléses midibuszai naponta többször indulnak a buszpályaudvar járási termináljának (İlçeler Terminali) 7-es kocsiállásáról. A parti út Kaşig kb. 4 óra, és 485 TRY-ba kerül. A cég hálózata Kekovát és Kalkant is kiszolgálja.",
-    "A nyugatra fekvő Dalaman (DLM) olyan utazáshoz illik, amely Kaşt [Fethiyével](turkey/fethiye) kapcsolja össze. A Havaş transzferbusza és a Muttaş 48-25-ös vonala a repülőtérről a fethiyei buszpályaudvarra közlekedik. Onnan a Pamukkale Turizm buszai kb. 2 óra 15 perc alatt teszik meg a 111 km-t Kaşig, 460 TRY-tól kezdődő viteldíjjal. Az útvonalakat és az üzemeltetőket [közlekedési útmutatónk](turkey/transport-turkey) tárgyalja.",
+    "A nyugatra fekvő Dalaman (DLM) olyan utazáshoz illik, amely Kaşt [Fethiyével](turkey/fethiye) kapcsolja össze. A Havaş transzferbusza és a Muttaş 48-25-ös vonala a repülőtérről a fethiyei buszpályaudvarra közlekedik. Onnan a Pamukkale Turizm buszai kb. 2 óra alatt teszik meg a mintegy 110 km-t Kaşig, 460 TRY-tól kezdődő viteldíjjal. Az útvonalakat és az üzemeltetőket [közlekedési útmutatónk](turkey/transport-turkey) tárgyalja.",
     "A legtöbben Antalyából vagy Fethiyéből érkeznek, és a másik irányba távoznak, így Kaş egy parti útvonalon a kettő közé illik. A Törökországra vonatkozó utazási tanácsokat [egészség- és biztonsági útmutatónk](turkey/health-and-safety-turkey) tartalmazza."
    ]
   },
@@ -124,7 +124,7 @@
   },
   {
    "q": "Hogyan jutok el Antalyából Kaşba?",
-   "a": "A Batı Antalya Tur midibuszával az antalyai buszpályaudvar járási termináljáról: naponta több járat, kb. 4 óra, 485 TRY. A repülőtérről az AntRay villamos megy a buszpályaudvarra. Dalamanból Fethiyén át menjen, majd onnan a Pamukkale Turizm buszával Kaşba, kb. 2 óra 15 perc alatt."
+   "a": "A Batı Antalya Tur midibuszával az antalyai buszpályaudvar járási termináljáról: naponta több járat, kb. 4 óra, 485 TRY. A repülőtérről az AntRay villamos megy a buszpályaudvarra. Dalamanból Fethiyén át menjen, majd onnan a Pamukkale Turizm buszával Kaşba, kb. 2 óra alatt."
   },
   {
    "q": "Merülhetnek kezdők Kaşban?",
@@ -269,7 +269,7 @@
   },
   {
    "label": "Pamukkale Turizm: Fethiye–Kaş busz (törökül)",
-   "supports": "Kb. 111 km; kb. 2 óra 15 perc; viteldíj 460 TL-től."
+   "supports": "Kb. 110 km; kb. 2 óra; viteldíj 460 TL-től (olvasva: 2026. november 28.)."
   },
   {
    "label": "Antalyai repülőtér (Fraport TAV): buszok és tömegközlekedés",
@@ -289,7 +289,7 @@
   "onward": "Az AntRay villamossal menjen az antalyai buszpályaudvarra, majd a járási terminál 7-es kocsiállásáról a Batı Antalya Tur midibuszával: kb. 4 óra, 485 TRY. Az alternatív repülőtér Dalaman (DLM), Fethiyén át.",
   "alternative": {
    "name": "Dalamani repülőtér",
-   "note": "A Havaş transzferbuszával vagy a Muttaş 48-25-ös vonalával menjen a fethiyei buszpályaudvarra, majd a Pamukkale Turizm buszával Kaşba: kb. 2 óra 15 perc, 460 TRY-tól."
+   "note": "A Havaş transzferbuszával vagy a Muttaş 48-25-ös vonalával menjen a fethiyei buszpályaudvarra, majd a Pamukkale Turizm buszával Kaşba: kb. 2 óra, 460 TRY-tól."
   }
  },
  "photos": {
@@ -315,9 +315,9 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation, no MT engine)",
   "reviewedAt": "2026-11-28"
  }
 }

@@ -11,6 +11,9 @@ class ContextRegressionTests(unittest.TestCase):
             ('founded in 660, 330 m', 'založen roku 660, 330 m', 'založen roku 660, 331 m'),
             ('14:20, 659 km', '14:20 Uhr, 659 km', '14:20 Uhr, 660 km'),
             ('factor 15, 600 km', 'Faktor 15, 600 km', 'Faktor 15, 601 km'),
+            ('journey 02 h 30, 112 km', 'Fahrzeit 02 Std. 30, 112 km', 'Fahrzeit 02 Std. 30, 113 km'),
+            ('average journey 02 h 30, 112 km', 'Fahrtdauer 02 Std. 30 Min., 112 km',
+             'Fahrtdauer 02 Std. 30 Min., 113 km'),
         ]:
             with self.subTest(source=source):
                 self.assertEqual(text_checks('de', source, target, strict=True)[0], [])

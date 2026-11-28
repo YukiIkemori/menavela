@@ -24,6 +24,13 @@ class SpacedGroupingTests(unittest.TestCase):
                 self.assertEqual(text_checks('de', source, target, strict=True)[0], [])
                 self.assertTrue(currency_issues('de', source, target + ' / KZT 20'))
 
+    def test_list_of_price_ranges_is_not_one_grouped_amount(self):
+        source = 'restaurants mostly TRY 200–400, 400–600 and 400–1,000'
+        target = 'restaurants meestal TRY 200–400, 400–600 en 400–1.000'
+        self.assertEqual(nums(source, True), Counter({400: 3, 200: 1, 600: 1, 1000: 1}))
+        self.assertEqual(nums(source, True), nums(target, True))
+        self.assertEqual(currency_issues('nl', source, target), [])
+
     def test_local_measurement_and_room_rate_context(self):
         for source, target in [
             ('Elevation 2, 260 m.', 'Höhe 2.260 m.'),

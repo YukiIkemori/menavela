@@ -344,3 +344,98 @@ English fixes from the region-data checks (plan `.work/region/guide-fixes-plan.m
 - **Translations (2026-11-29).** The changed strings were carried into the 14 overlays of these guides (de fr it es sv nl da no fi pl pt cs hu ro) by one agent per language and checked against the English by a different agent per language, which then marked them `reviewed`; `translation_check.py turkey` shows 0 ERROR and every overlay of the country is `reviewed`. Strings the checkers fixed: `entry-turkey` wording of the identity-card list in de fr sv nl no pl cs hu ro.
 - Tool problem found in this round: `translation_batch.py apply` rebuilt each overlay without its top-level `experience` block (Yuki's travel note), so the translated note was lost in six overlays per language; they were restored from HEAD. Fixed in `tools/content_paths.py` (`scalar_entries` and `translated_skeleton` now carry `experience.text` and `experience.alt`; test `tools/test_experience_translation.py`); `claims.py` skips the note. `apply` still leaves out `review` on purpose, so run `--stamp` and, after the independent check, `--mark reviewed`.
 - `entry-turkey`: section 3 calls the passport rule "the 60-day rule" where the answer and FAQ 3 say 150 days. Left as it is: the paragraph before it states the rule as "at least 60 days beyond the end of the stay" (150 days from arrival for a 90-day stay, 90 days for a 30-day e-Visa), so "60-day" is the rule's own number there and "150-day" would be wrong for an e-Visa.
+- **Photo duplicate (2026-11-28).** `turkey-14-days-1` (hero) used the same Commons file as the June month guide's photo 3 (`content/middle-east`), which keeps it. Replaced in place (same id) by "File:Sunken City Simena.JPG" (Wusel007, CC BY-SA 3.0 / GFDL; no NoFoP template), the bay and islets off Kaleköy seen from the battlements of Simena castle; 800 px file opened. English alt and caption in `photos.json`, and the 14 overlays' alt and caption, rewritten for the new photo; `edition_lint.py middle-east` shows no duplicate.
+
+## Operator alignment: kas, fethiye, turkey-14-days (2026-11-28)
+
+By Claude (Opus) on `x-turkey-align` (from `x-photo-dupes`), after the `turkish-coast-10-days` verification on
+`x-turkey-coast` found three reviewed sentences out of date. Operator pages re-read today (no 403):
+Pamukkale Turizm Fethiye–Kaş "yaklaşık 110 kilometre", "yaklaşık olarak 2 Saat", from 460 TL; Batı Antalya Tur
+Kaş→Antalya for 5 December 2026: 08:45, 10:15, 12:00, 13:15, 14:45, 15:30, 16:15, 17:00, arriving 4 h 10–4 h 15 later,
+485 TRY, "KAŞ MERKEZ KALKIŞ NOKTASI, MERKEZ OTOBÜS DURAĞI"; Vigo Kekova boat 1 April–31 October 2027, 12-island boat
+1 May–31 October 2027.
+
+- `kas` (3 sentences): Getting there (Dalaman paragraph), FAQ "Antalya to Kaş" and the Dalaman airport note now say about
+  2 hours for the roughly 110 km (was 111 km, 2 h 15). Source line updated.
+- `turkey-14-days` (7 sentences in 6 strings): day 11 (about 2 hours, roughly 110 km); day 13 now gives the Kaş departures
+  (eight a day, 08:45–17:00, from the central bus stop, about 4 h 15, TRY 485) instead of "Antalya only, ask at Kaş bus
+  station"; season and FAQ 3 "November to March", with only the Kekova boat in April (day 10 at Ölüdeniz); the ten-day
+  swap line "between November and March"; FAQ 4 ride times. New source: Batı Antalya Tur Kaş–Antalya departures.
+- `fethiye`: no sentence carries the Fethiye–Kaş time or the boat season (its Kaş line names no time), so nothing changed.
+- Claims: 11 old verdicts set to fixed/removed and moved to `resolved`; 10 new sentences `ok` with quotes;
+  `claims.py check turkey` 0 problems.
+- Translations: the 13 changed strings (kas 4, turkey-14-days 9, incl. source lines) carried into all 14 overlays by stable
+  IDs (`translation_batch.py extract --since`, written by Claude, no MT), local time formats kept; `translation_numbers.py`
+  0 changes, `translation_check.py turkey` 0 errors in every language. The 28 changed overlays are `translated`
+  (kas was `reviewed`): an independent checker should review the 13 strings per language before they are marked `reviewed`.
+- Still open (outside this task): `transport-turkey`'s bus table row and `where-to-go-in-the-middle-east-july` still say
+  Fethiye–Kaş about 111 km / 2 h 15 (the July guide also "about 4 hours between Kaş and Antalya"); `kas` FAQ/onward give the
+  Antalya→Kaş direction (about 4 hours), which the operator still shows.
+
+## turkish-coast-10-days (English drafted) (2026-11-28)
+
+- Branch `x-turkey-coast`. One new English guide, `review.status: drafted`, registry `drafted`, no `factCheckedOn`,
+  not translated; Turkey stays hidden.
+- `turkish-coast-10-days` (itineraries): the coast-only alternative to turkey-10-days/14-days. 9 nights: Selçuk 2,
+  Pamukkale 1, Fethiye 2, Kaş 2, Antalya 2; fly into Izmir (ADB), home from Antalya (AYT). Every leg reuses the reviewed
+  wording and sources of turkey-14-days, ephesus-and-selcuk, pamukkale and antalya (İZBAN via Tepeköy, TCDD
+  Selçuk–Denizli, Pamukkale Turizm Denizli–Fethiye and Fethiye–Kaş, Batı Antalya Tur, Vigo boat days and the Perge and
+  Aspendos day). Budget TRY 160,800 for two (ledger in review.notes); London open-jaw TRY 10,000–12,300 per person.
+- Route map `routemaps/turkish-coast-10-days.json` (Perge and Aspendos added from OSM), rendered in en and de and checked.
+  Photos: 4, each converted file opened, checked against all seven photo ledgers; no NoFoP template.
+- `related`: the new slug was added to the English of turkey-10-days, turkey-14-days, ephesus-and-selcuk, pamukkale,
+  fethiye, kas and antalya. Overlays carry no `related`, so no translation change; the cards appear only once the guide is
+  published. No dates moved (rule 12).
+- Gate: `article_check` reports only "published without review.factCheckedOn" (a draft has none); `edition_lint turkey`
+  0 errors, no warning for this guide; generate + validate pass (2161 pages, 0 indexable); unit tests 337 OK.
+- Open items for the verifier:
+  - No independent blind editor score (no subagent tool in this run); the writer's own read only. Score it blind first.
+  - Not re-read by the writer: the reused sources (ticket and hours pages, timetables, coach and boat pages, KAYAK, hotels,
+    Turkcell, TCMB). Re-read today: obilet London–Izmir and Antalya–London, and the UK, Germany, France and Canada
+    advisories (same scope as the edition canon).
+  - Food line is new: TRY 2,500 per person a day from restoranim.net price ranges for Selçuk, Denizli, Fethiye, Kaş and
+    Muratpaşa (third-party listing; the page does not say "per person"). The edition's TRY 3,100 figure was not used because
+    it rests on Sultanahmet and Göreme menus, which are not on this route.
+  - Kaş→Antalya bus is the Antalya→Kaş direction's fact (as turkey-14-days); room rates are low-season; the Turkcell SIM
+    price is a campaign to 31 December 2026; the Viator Perge product also visits Side and Manavgat and is not the Vigo day
+    priced in the budget; 61 sources (above the guideline of about 40).
+- Scratch (not committed): `.work/coast/`, `.work/photos/turkey/turkish-coast-10-days/`.
+
+## turkish-coast-10-days (English verified) (2026-11-28)
+
+Independent verification by Claude (Opus; not the writer), skills `menavela-precheck-english` and the review steps of
+`menavela-review-english`, on `x-turkey-coast` after merging `main`. `review.status: published` with `factCheckedOn`,
+`photosApprovedOn`, `offersCheckedOn` 2026-11-28 (the turkey-14-days shape), registry `published`; not translated,
+so only the English page is built; Turkey stays hidden.
+
+- Claims: 145 (ok 79, general 66, 0 unverifiable); `claims.py check turkey` 0 problems. 48 sentences identical to reviewed
+  guides kept their verdicts after their quotes were re-found on today's pages; the PDF, form and script pages were opened
+  by hand (Ephesus brochure, TÜRKPATENT, DKMP Ek-2, Muttaş 3-40, Kaş brochure, İZBAN timetable form, TCMB). 9 old sentences
+  moved to `resolved` (8 fixed, 1 removed).
+- Fixes (booking-critical): Fethiye–Kaş "about 2 hours for the roughly 110 km" (Pamukkale Turizm's page today); day 8 from
+  Batı Antalya Tur's Kaş–Antalya timetable, which the page now lists (8 departures 08:45–17:00 on 5 December 2026, 4 h 15,
+  TRY 485, central bus stop in Kaş; text saved in `.work/precheck/turkey/pages/`); boats "out of season November to March,
+  only Kekova in April" (Vigo's Kekova season starts 1 April) in season, section 8 and FAQ 3; FAQ ride times.
+  Others: Denizli lunch tied to a midday bus; İZBAN "counted at" TRY 214; KAYAK's August €346 for Yacht Classic removed
+  (no longer on the page); Aspendos summer hours sourced (turkishmuseums.com). Budget arithmetic rechecked: TRY 160,787.
+- Advisories re-read (UK, Germany Stand 28.11.2026, France, Canada): the paragraph matches. Photos: 4 opened, Commons
+  licence and SHA-1 match, no FoP template, no reuse in the 7 ledgers (incl. middle-east). Offers: the four reviewed offers;
+  63871P14 tied to its title by search; viator.com not opened (403).
+- Blind editor read (briefs/editor.md, by the verifier): 8/10 before fixes; every booking-critical finding fixed.
+- Open: the reviewed `kas`, `fethiye` and `turkey-14-days` still say Fethiye–Kaş 111 km / 2 h 15, and `turkey-14-days`
+  (and its season line) still says Kaş–Antalya is listed from Antalya only and boats are out of season November to April;
+  update them with their translations. Food TRY 2,500 a day rests on restoranim.net ranges (third-party, not per person),
+  below the edition's TRY 3,100. Room rates low-season; Turkcell TRY 1,800 campaign ends 31 December 2026; Kaş–Antalya
+  times are December's. Polish: no Fethiye dish in the food box; day 9 on your own has no transport line; 63 sources.
+
+## Translation precheck of the batch-2 guides (2026-11-28)
+
+Independent checkers who translated none of the strings; statuses stay `translated` (review is a separate stage).
+
+- pt cs hu ro (precheck, x-pc1-c 859637fa): precheck (pt cs hu ro) of turkish-coast-10-days, strings changed by 0426410c in kas and turkey-14-days, photo strings from 7ab0b377. One fix: ro food[0].description "dulci" -> "nepicante". 30 rows/lang: 0 errors.
+- de fr it es sv (precheck, x-pc1-a ddc5fe41): precheck de/fr/it/es/sv of turkish-coast-10-days plus strings changed by 0426410c in kas and turkey-14-days and the photo 1 caption: no fixes. Samples (seed 7313, 51/lang) 0 errors.
+- nl da no fi pl (precheck, x-pc1-b 20444a28): precheck of turkish-coast-10-days, the 0426410c kas/turkey-14-days deltas and the 7ab0b377 photo 1 strings in nl da no fi pl. 5 fixes (fi 3, pl 1, nl 1). Seeds 7501–7505, pool 9150.
+
+## transport-turkey: Fethiye–Kaş row (2026-11-28)
+
+The bus table row and its source note now give about 110 km and about 2 hours (Pamukkale Turizm page re-read 2026-11-28, as in kas and turkey-14-days), in English and all 14 overlays (numbers and duration unit only). Claims ledger: old table claim moved to resolved as fixed, new one ok.
