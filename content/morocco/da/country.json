@@ -1,0 +1,43 @@
+{
+ "title": "Rejseguider til Marokko: Marrakech, Fès, Chefchaouen og Sahara | MenaVela",
+ "description": "Guider til Marrakech, Fès, Chefchaouen, Rabat, Essaouira, Det Høje Atlas og Sahara ved Merzouga, med indrejse, tog og busser, priser, årstider, ramadan, mad og rejseplaner for syv og ti dage.",
+ "heading": "Marokko",
+ "intro": "Marokko samler meget forskellige rejser inden for få dages afstand af hinanden: de befæstede medinaer i Fès og Marrakech, den blå by Chefchaouen i Rif-bjergene, hovedstaden Rabat ved Atlanterhavet, den blæsende havneby Essaouira, landsbyerne neden for Toubkal i Det Høje Atlas og sydens kasbahs og klitter ved Ait Ben Haddou og Merzouga. Disse guider gennemgår indrejse, hvordan tog, busser og chauffører forbinder byerne, hvad en rejse koster alt i alt, de bedste måneder, ramadanen og helligdagene, hvad du skal spise, sikkerhed og rejseplaner for syv og ti dage.",
+ "regions": [
+  {
+   "slug": "north-and-imperial-cities",
+   "name": "Rabat, Fès og det nordlige Marokko",
+   "intro": "Hovedstaden ved Atlanterhavet, den gamle medina i Fès og den blå by Chefchaouen i Rif-bjergene."
+  },
+  {
+   "slug": "marrakech-atlas-and-coast",
+   "name": "Marrakech, Det Høje Atlas og Essaouira",
+   "intro": "Den røde by, berberlandsbyerne neden for Toubkal og havnebyen Essaouira ved Atlanterhavet."
+  },
+  {
+   "slug": "south-and-sahara",
+   "name": "Syden og Sahara",
+   "intro": "Ouarzazate, den befæstede landsby Ait Ben Haddou og klitterne i Erg Chebbi ved Merzouga."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinationer",
+   "title": "Hvor du skal rejse hen i Marokko",
+   "description": "Vælg dine byer, de nætter, hver af dem kræver, og de tog, busser og veje, der forbinder dem."
+  },
+  {
+   "slug": "planning",
+   "name": "Planlæg din rejse",
+   "title": "Træf de vigtige valg først",
+   "description": "Indrejse, årstider, transport, priser, ramadan og helligdage, mad, penge og sikkerhed."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Rejseplaner",
+   "title": "Ruter med tid til at blive",
+   "description": "Planer for syv og ti dage med deres nætter og transferdage."
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "title": "Reseguider till Marocko: Marrakech, Fès, Chefchaouen och Sahara | MenaVela",
+ "description": "Guider till Marrakech, Fès, Chefchaouen, Rabat, Essaouira, Höga Atlas och Sahara vid Merzouga, med inresa, tåg och bussar, kostnader, säsonger, ramadan, mat och resplaner på sju och tio dagar.",
+ "heading": "Marocko",
+ "intro": "I Marocko ligger mycket olika resor bara några dagar från varandra: de muromgärdade medinorna i Fès och Marrakech, den blå staden Chefchaouen i Rifbergen, huvudstaden Rabat vid Atlanten, den blåsiga hamnstaden Essaouira, byarna nedanför Toubkal i Höga Atlas och söderns kasbor och sanddyner vid Ait Ben Haddou och Merzouga. De här guiderna går igenom inresa, hur tåg, bussar och chaufförer förbinder städerna, vad en resa kostar allt inräknat, de bästa månaderna, ramadan och helgdagarna, vad du ska äta, säkerhet och resplaner på sju och tio dagar.",
+ "regions": [
+  {
+   "slug": "north-and-imperial-cities",
+   "name": "Rabat, Fès och norra Marocko",
+   "intro": "Huvudstaden vid Atlanten, den gamla medinan i Fès och den blå staden Chefchaouen i Rifbergen."
+  },
+  {
+   "slug": "marrakech-atlas-and-coast",
+   "name": "Marrakech, Höga Atlas och Essaouira",
+   "intro": "Den röda staden, berberbyarna nedanför Toubkal och hamnstaden Essaouira vid Atlanten."
+  },
+  {
+   "slug": "south-and-sahara",
+   "name": "Södra Marocko och Sahara",
+   "intro": "Ouarzazate, den befästa byn Ait Ben Haddou och sanddynerna i Erg Chebbi vid Merzouga."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Resmål",
+   "title": "Vart du ska resa i Marocko",
+   "description": "Välj dina städer, hur många nätter var och en behöver och de tåg, bussar och vägar som förbinder dem."
+  },
+  {
+   "slug": "planning",
+   "name": "Planera din resa",
+   "title": "Gör de viktiga valen först",
+   "description": "Inresa, säsonger, transporter, kostnader, ramadan och helgdagar, mat, pengar och säkerhet."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Resplaner",
+   "title": "Rutter med tid att stanna",
+   "description": "Planer på sju och tio dagar med nätter och transferdagar."
+  }
+ ]
+}
