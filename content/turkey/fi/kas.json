@@ -92,7 +92,7 @@
    "title": "Perille Kaşiin: lentoasemat ja rannikon bussit",
    "paragraphs": [
     "Kaşilla ei ole omaa lentoasemaa; tavallisesti lennetään 192 km itään sijaitsevalle Antalyan lentoasemalle (AYT). Lentoasemalta AntRay-raitiovaunu kulkee kaupungin keskustan kautta Antalyan linja-autoasemalle, ja lentoasemalta sinne kulkee myös kaupunkibusseja. Maksa lukijalla lähimaksua tukevalla pankkikortilla tai osta Antalyakart (kortti 100 TRY) lippuautomaatista tai myyntipisteestä; yhdellä kortilla voi maksaa useamman matkustajan matkat. Batı Antalya Turin 29-paikkaiset midibussit lähtevät useita kertoja päivässä linja-autoaseman piirikuntaterminaalin (İlçeler Terminali) laiturilta 7. Matka rannikkoa pitkin Kaşiin kestää noin 4 tuntia ja maksaa 485 TRY. Yhtiön verkosto palvelee myös Kekovaa ja Kalkania.",
-    "Lännessä sijaitseva Dalaman (DLM) sopii matkalle, jolla Kaş yhdistetään [Fethiyeen](turkey/fethiye). Havaşin bussi ja Muttaşin linja 48-25 kulkevat lentoasemalta Fethiyen linja-autoasemalle. Sieltä Pamukkale Turizmin bussit kulkevat 111 km Kaşiin noin 2 h 15 minuutissa, ja hinnat alkavat 460 TRY:stä. [Liikenneoppaamme](turkey/transport-turkey) kertoo reiteistä ja liikennöitsijöistä.",
+    "Lännessä sijaitseva Dalaman (DLM) sopii matkalle, jolla Kaş yhdistetään [Fethiyeen](turkey/fethiye). Havaşin bussi ja Muttaşin linja 48-25 kulkevat lentoasemalta Fethiyen linja-autoasemalle. Sieltä Pamukkale Turizmin bussit kulkevat noin 110 km Kaşiin noin 2 tunnissa, ja hinnat alkavat 460 TRY:stä. [Liikenneoppaamme](turkey/transport-turkey) kertoo reiteistä ja liikennöitsijöistä.",
     "Useimmat saapuvat Antalyasta tai Fethiyestä ja lähtevät toiseen suuntaan, joten Kaş sopii niiden väliin rannikkoreitillä. [Terveys- ja turvallisuusoppaassamme](turkey/health-and-safety-turkey) ovat Turkin matkustustiedotteet."
    ]
   },
@@ -124,7 +124,7 @@
   },
   {
    "q": "Miten pääsen Antalyasta Kaşiin?",
-   "a": "Batı Antalya Turin midibussilla Antalyan linja-autoaseman piirikuntaterminaalista: useita päivässä, noin 4 tuntia, 485 TRY. AntRay-raitiovaunu kulkee lentoasemalta linja-autoasemalle. Dalamanista matkusta Fethiyen kautta ja ota sieltä Pamukkale Turizmin bussi Kaşiin, noin 2 h 15 min."
+   "a": "Batı Antalya Turin midibussilla Antalyan linja-autoaseman piirikuntaterminaalista: useita päivässä, noin 4 tuntia, 485 TRY. AntRay-raitiovaunu kulkee lentoasemalta linja-autoasemalle. Dalamanista matkusta Fethiyen kautta ja ota sieltä Pamukkale Turizmin bussi Kaşiin, noin 2 tuntia."
   },
   {
    "q": "Voivatko aloittelijat sukeltaa Kaşissa?",
@@ -269,7 +269,7 @@
   },
   {
    "label": "Pamukkale Turizm: Fethiye–Kaş-bussi (turkiksi)",
-   "supports": "Noin 111 km; noin 2 h 15 min; hinnat alkaen 460 TL."
+   "supports": "Noin 110 km; noin 2 tuntia; hinnat alkaen 460 TL (luettu 28. marraskuuta 2026)."
   },
   {
    "label": "Antalyan lentoasema (Fraport TAV): bussit ja joukkoliikenne",
@@ -289,7 +289,7 @@
   "onward": "Ota AntRay-raitiovaunu Antalyan linja-autoasemalle ja sitten Batı Antalya Turin midibussi piirikuntaterminaalin laiturilta 7: noin 4 tuntia, 485 TRY. Dalaman (DLM) on vaihtoehtoinen lentoasema Fethiyen kautta.",
   "alternative": {
    "name": "Dalamanin lentoasema",
-   "note": "Ota Havaşin bussi tai Muttaşin linja 48-25 Fethiyen linja-autoasemalle ja sitten Pamukkale Turizmin bussi Kaşiin: noin 2 h 15 min, alkaen 460 TRY."
+   "note": "Ota Havaşin bussi tai Muttaşin linja 48-25 Fethiyen linja-autoasemalle ja sitten Pamukkale Turizmin bussi Kaşiin: noin 2 tuntia, alkaen 460 TRY."
   }
  },
  "photos": {
@@ -315,9 +315,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude (Opus, direct translation, no MT engine)"
  }
 }

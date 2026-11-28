@@ -345,3 +345,29 @@ English fixes from the region-data checks (plan `.work/region/guide-fixes-plan.m
 - Tool problem found in this round: `translation_batch.py apply` rebuilt each overlay without its top-level `experience` block (Yuki's travel note), so the translated note was lost in six overlays per language; they were restored from HEAD. Fixed in `tools/content_paths.py` (`scalar_entries` and `translated_skeleton` now carry `experience.text` and `experience.alt`; test `tools/test_experience_translation.py`); `claims.py` skips the note. `apply` still leaves out `review` on purpose, so run `--stamp` and, after the independent check, `--mark reviewed`.
 - `entry-turkey`: section 3 calls the passport rule "the 60-day rule" where the answer and FAQ 3 say 150 days. Left as it is: the paragraph before it states the rule as "at least 60 days beyond the end of the stay" (150 days from arrival for a 90-day stay, 90 days for a 30-day e-Visa), so "60-day" is the rule's own number there and "150-day" would be wrong for an e-Visa.
 - **Photo duplicate (2026-11-28).** `turkey-14-days-1` (hero) used the same Commons file as the June month guide's photo 3 (`content/middle-east`), which keeps it. Replaced in place (same id) by "File:Sunken City Simena.JPG" (Wusel007, CC BY-SA 3.0 / GFDL; no NoFoP template), the bay and islets off Kaleköy seen from the battlements of Simena castle; 800 px file opened. English alt and caption in `photos.json`, and the 14 overlays' alt and caption, rewritten for the new photo; `edition_lint.py middle-east` shows no duplicate.
+
+## Operator alignment: kas, fethiye, turkey-14-days (2026-11-28)
+
+By Claude (Opus) on `x-turkey-align` (from `x-photo-dupes`), after the `turkish-coast-10-days` verification on
+`x-turkey-coast` found three reviewed sentences out of date. Operator pages re-read today (no 403):
+Pamukkale Turizm Fethiye–Kaş "yaklaşık 110 kilometre", "yaklaşık olarak 2 Saat", from 460 TL; Batı Antalya Tur
+Kaş→Antalya for 5 December 2026: 08:45, 10:15, 12:00, 13:15, 14:45, 15:30, 16:15, 17:00, arriving 4 h 10–4 h 15 later,
+485 TRY, "KAŞ MERKEZ KALKIŞ NOKTASI, MERKEZ OTOBÜS DURAĞI"; Vigo Kekova boat 1 April–31 October 2027, 12-island boat
+1 May–31 October 2027.
+
+- `kas` (3 sentences): Getting there (Dalaman paragraph), FAQ "Antalya to Kaş" and the Dalaman airport note now say about
+  2 hours for the roughly 110 km (was 111 km, 2 h 15). Source line updated.
+- `turkey-14-days` (7 sentences in 6 strings): day 11 (about 2 hours, roughly 110 km); day 13 now gives the Kaş departures
+  (eight a day, 08:45–17:00, from the central bus stop, about 4 h 15, TRY 485) instead of "Antalya only, ask at Kaş bus
+  station"; season and FAQ 3 "November to March", with only the Kekova boat in April (day 10 at Ölüdeniz); the ten-day
+  swap line "between November and March"; FAQ 4 ride times. New source: Batı Antalya Tur Kaş–Antalya departures.
+- `fethiye`: no sentence carries the Fethiye–Kaş time or the boat season (its Kaş line names no time), so nothing changed.
+- Claims: 11 old verdicts set to fixed/removed and moved to `resolved`; 10 new sentences `ok` with quotes;
+  `claims.py check turkey` 0 problems.
+- Translations: the 13 changed strings (kas 4, turkey-14-days 9, incl. source lines) carried into all 14 overlays by stable
+  IDs (`translation_batch.py extract --since`, written by Claude, no MT), local time formats kept; `translation_numbers.py`
+  0 changes, `translation_check.py turkey` 0 errors in every language. The 28 changed overlays are `translated`
+  (kas was `reviewed`): an independent checker should review the 13 strings per language before they are marked `reviewed`.
+- Still open (outside this task): `transport-turkey`'s bus table row and `where-to-go-in-the-middle-east-july` still say
+  Fethiye–Kaş about 111 km / 2 h 15 (the July guide also "about 4 hours between Kaş and Antalya"); `kas` FAQ/onward give the
+  Antalya→Kaş direction (about 4 hours), which the operator still shows.
