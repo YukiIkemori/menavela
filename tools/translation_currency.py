@@ -138,10 +138,10 @@ def number_context_text(text, lang='en'):
         if re.match(r'\s*(?:GB|MB|hours?|minutes?|years?|days?|aged?)\b', after, re.I):
             return match.group()
         # These comma-separated identifiers precede a distinct measurement.
-        # "Exit 2, 203 m", "T2, 850 m" and "founded in 660, 330 m"
-        # are not thousands-grouped measurements.
+        # "Exit 2, 203 m", "T2, 850 m", "founded in 660, 330 m" and a
+        # duration "02 h 30, 112 km" are not thousands-grouped measurements.
         if re.match(r'\s*(?:km|m|ha|kg|g)\b', after, re.I) and re.search(
-                r'(?i:(?:\b(?:exit|gate|platform|terminal|factor)\s*|\b(?:founded|built|established)\s+in\s*|[A-Za-z]|:)\Z)',
+                r'(?i:(?:\b(?:exit|gate|platform|terminal|factor)\s*|\b(?:founded|built|established)\s+in\s*|\d\s*h\s*|[A-Za-z]|:)\Z)',
                 before):
             return match.group()
         # Three comma/conjunction-separated prices are a list, not a large
