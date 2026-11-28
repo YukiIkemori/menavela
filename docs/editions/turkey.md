@@ -204,3 +204,69 @@
   metro.istanbul (no answer), budo.burulas.com.tr price and timetable pages (script), istairport.com transfer guide
   (robots unreadable), tuhim.ibb.gov.tr PDF by curl (connection reset; read by fetch), TCDD (script).
 - Scratch (not committed): `.work/x32/`, `.work/photos/`.
+
+## Cross-country and theme guides (English reviewed) (2026-11-28)
+
+- Branch `x32-turkey`. Independent verification of the three new English guides by an agent that did not write
+  them (skills `menavela-precheck-english` and `menavela-review-english`, applied to these three slugs only). All
+  three are marked reviewed (`review.factCheckedOn`, `photosApprovedOn`, `offersCheckedOn` 2026-11-28;
+  `review.status` and registry `published`). Turkey stays **hidden**; nothing is translated or published. The 21
+  reviewed guides were not edited.
+- Ledger `docs/precheck/turkey/english-claims.json` (`claims.py check turkey`: 0 problems):
+
+| Guide | Claims | ok | general | unverifiable | fixed | softened | removed | Self-score |
+|---|---|---|---|---|---|---|---|---|
+| turkey-14-days | 188 | 109 | 79 | 0 | 9 | 3 | 0 | 8.5 |
+| istanbul-stopover | 89 | 59 | 30 | 0 | 7 | 4 | 1 | 8.5 |
+| day-trips-from-istanbul | 59 | 44 | 12 | 3 | 14 | 16 | 2 | 8.5 |
+
+  101 sentences of turkey-14-days are word for word those of turkey-10-days and carry its verdicts. The scores are
+  the verifier's own read against `briefs/editor.md`: no separate blind scorer was available in this run.
+- Important fixes:
+  - istanbul-stopover: Istanbul Airport left luggage to the airport's 2026 tariff (cabin bag TRY 270, large case
+    TRY 550; the draft had the 2025 figures TRY 200 and 400); e-Visa sentence to the MFA list; no implied
+    airside-transit rule (none is stated: no official page read gives one); the 8-hour minimum, the 4-hour return
+    margin and the Sabiha Gökçen hour counts are marked in the text as the guide's own estimates; the canon taxi
+    tariff added; unsourced airline share at Sabiha Gökçen and the köfte steer removed.
+  - day-trips-from-istanbul: islands timetable reduced to "about 1 h 45 / 1 h 20", attributed to a republished copy
+    with a step to read the operator's board (sehirhatlari.istanbul is 403); the Mudanya–Bursa hour removed and the
+    Bursa totals rebuilt from sourced times; Edirne time and fare attributed to the booking site obilet with a
+    reader step; bus 139's TRY 282.35 said for Üsküdar–Ağva, as the tariff has it; Çanakkale "about 4 hours";
+    Rumeli Hisarı season dates in full; Beylerbeyi box office 09:00–17:00 and sea pavilions closed to visitors;
+    Ortaköy and Bursa's Grand Mosque described from official pages (Go Türkiye, Kültür Portalı).
+  - turkey-14-days: the US "reconsider travel" sentence and source removed (edition decision); the advisory now
+    states the UK, Germany, France and Canada pages as read on 2026-11-28 and no stop is in or near a warned area;
+    London fares re-read on obilet (the draft's upper Antalya fare left from Gazipaşa) and the totals with the
+    flight corrected; Kaş–Antalya bus stated from the Antalya–Kaş direction, said so, with a step to ask at Kaş bus
+    station; the budget says its room rates are low-season rates read in late November and that coast rooms cost
+    more from June to September; budget arithmetic recomputed (TRY 255,823 for two).
+- Pages read through the fetch tool with verbatim quotes (the sites refuse curl/readpage; never got around):
+  turkishairlines.com Stopover and Touristanbul, whc.unesco.org (403), the İBB tariff PDF (connection reset). Quotes
+  are saved in `.work/precheck/turkey/pages/` and each ledger note says so.
+- Advisories read 2026-11-28: UK (all travel within 10 km of the Syrian border; a "regional tensions" notice on
+  possible airspace closures), Germany (non-essential travel to the border areas with Syria and Iraq), France
+  (border surroundings formally advised against; Hatay, Kilis, Gaziantep, Şanlıurfa, Mardin, Diyarbakır, Batman
+  unless essential), Canada (within 10 km of both borders; Hakkari and Şırnak non-essential).
+- Photos: 14, each converted file opened, licences confirmed through the Commons API, none reused in the country.
+  Route map `routemaps/turkey-14-days.json` rendered and checked. Offers: five reviewed products reused; codes
+  tied to titles by search snippets (viator.com 403); the Kekova product only by its title and supplier.
+- Gate: `article_check` OK for the three; `edition_lint turkey` 0 errors (1 old warning in best-time-turkey);
+  generate + validate pass (1984 pages, 0 indexable); unit tests 320 OK.
+- Open items:
+  - Pamukkale Turizm's Fethiye–Kaş page showed "about 110 km, about 2 hours" in this read; the reviewed kas and
+    fethiye guides (and turkey-14-days, kept consistent) say 111 km and about 2 h 15, read earlier the same day.
+  - Kamil Koç's Istanbul–Çanakkale page now reads "usually about 4 hours"; the reviewed guides say "4 hours at the
+    quickest". The new guides say "about 4 hours".
+  - turkey-14-days: no summer room quotes for Fethiye, Kaş and Antalya (the budget models low-season rooms and says
+    so); no Kaş or Antalya menu priced; Kaş departure times unpublished; 78 sources (guideline about 40) because
+    days 1–9 carry turkey-10-days' sources; turkey-10-days quotes other London fares from the same obilet page.
+  - istanbul-stopover: no Havaist or M11 journey time, frequency or hours; no Sabiha Gökçen luggage price; the UK
+    page's regional-tensions notice (airspace closures at short notice) is not mentioned in any Turkey guide.
+  - day-trips-from-istanbul: no BUDO fare or timetable, no Bosphorus bus line numbers, no island electric-bus
+    fare; Edirne rests on a booking site; the Otogar M1A stop is unverifiable (edition canon).
+  - Related links from istanbul, turkey-10-days and canakkale-and-troy to the new guides remain for the publish
+    step; `docs/turkey-routes-draft.json` is unchanged.
+- Hard sentences for the translation precheck: "the return from Kaş follows the same road"; "the room line models
+  the low season"; "these are a booking site's figures, not a coach company's"; "which is our own estimate";
+  "ask your airline what the connection itself requires".
+- Scratch (not committed): `.work/verify/`, `.work/precheck/turkey/pages/`.
