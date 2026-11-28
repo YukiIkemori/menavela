@@ -39,8 +39,8 @@ jobs:
           today=$(date -u +%F)
           echo "TODAY=$today" >> "$GITHUB_ENV"
           flag=""; [ "$LINKS" = "true" ] || flag="--no-links"
-          python3 tools/maintenance.py --out ../reports-branch/reports --today "$today" $flag
-          cat "../reports-branch/reports/$today.md" >> "$GITHUB_STEP_SUMMARY"
+          python3 tools/maintenance.py --out reports-branch/reports --today "$today" $flag
+          cat "reports-branch/reports/$today.md" >> "$GITHUB_STEP_SUMMARY"
       - name: Push the report to menavela-maintenance-reports
         working-directory: reports-branch
         run: |
