@@ -1,0 +1,43 @@
+{
+ "title": "Ghiduri de călătorie Iordania: Petra, Wadi Rum, Marea Moartă și Amman | MenaVela",
+ "description": "Ghiduri despre Amman, Petra, Wadi Rum, Marea Moartă, Aqaba, Jerash și Madaba, cu intrarea și Jordan Pass, autobuze și mașini închiriate, costuri, sezoane, mâncare și itinerarii de 7 și 10 zile.",
+ "heading": "Iordania",
+ "intro": "Iordania este o țară compactă, pe care o puteți traversa de la nord la sud într-o singură zi de condus: Ammanul și orașul roman Jerash în nord, Marea Moartă și mozaicurile din Madaba mai jos, iar orașul săpat în stâncă Petra, deșertul Wadi Rum și Marea Roșie la Aqaba în sud. Aceste ghiduri acoperă intrarea și Jordan Pass, felul în care autobuzele, taxiurile și mașinile închiriate leagă obiectivele, cât costă în total o călătorie, cele mai bune luni, Ramadanul și sărbătorile, ce să mâncați, siguranța și itinerarii de șapte și zece zile.",
+ "regions": [
+  {
+   "slug": "amman-and-north",
+   "name": "Ammanul și nordul",
+   "intro": "Capitala, cu citadela și teatrul roman, și orașul roman Jerash, la o oră spre nord."
+  },
+  {
+   "slug": "dead-sea-and-kings-highway",
+   "name": "Marea Moartă și Drumul Regilor",
+   "intro": "Cel mai jos țărm de pe Pământ, orașul mozaicurilor Madaba și Muntele Nebo deasupra Văii Iordanului."
+  },
+  {
+   "slug": "petra-and-the-south",
+   "name": "Petra, Wadi Rum și Aqaba",
+   "intro": "Orașul nabateean Petra, deșertul roșu Wadi Rum și portul Aqaba de la Marea Roșie."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinații",
+   "title": "Unde să mergeți în Iordania",
+   "description": "Alegeți locurile, nopțile de care are nevoie fiecare și drumurile și autobuzele care le leagă."
+  },
+  {
+   "slug": "planning",
+   "name": "Planificați călătoria",
+   "title": "Faceți mai întâi alegerile importante",
+   "description": "Intrarea și Jordan Pass, sezoanele, transportul, costurile, Ramadanul și sărbătorile, mâncarea și siguranța."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerarii",
+   "title": "Trasee cu timp de stat",
+   "description": "Planuri de șapte și zece zile, cu nopțile și zilele de transfer."
+  }
+ ]
+}
