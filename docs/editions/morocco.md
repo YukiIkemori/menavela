@@ -373,3 +373,42 @@ Open points for the verifier (details in the guide's `review.notes`):
 - Route map viewed in English only; day 6 drawn as road; Tangier point from OSM (Grand Socco).
 - Hard sentences for translators: "from MAD 50" (a starting fare); "adults over 18 pay MAD 30"; "the six nights'
   rooms ... come to about MAD 6,100" (for two, a partial total); "never alone, and be back before dark".
+
+## Northern Morocco in 7 days (English verified and reviewed) (2026-11-28)
+
+- Verifier: Claude (Opus), not the writer. Branch `x-morocco-north` after merging `main` (this log restored from
+  `main`, the writer's section appended). Precheck and review steps run for `northern-morocco-7-days` only.
+- **Blind editor read** (`briefs/editor.md`, done by the verifier itself: no separate worker was available, so
+  the read is not fully blind to the writer's notes): **7.5/10** before fixes. Contract: CTM facts and a
+  morning-coach clash with the Cape Spartel morning; coach search in the wrong direction; unsourced descriptions;
+  food box with an unsourced item; partial budget; no Fes–Rabat road time. One fix round; closed by checklist
+  (every item fixed or listed below), about **8.5**.
+- **Claims**: 95 claims (ok 48, unverifiable 1, general 46: day lines, headings, meal plans, advice);
+  `claims.py check morocco` 0 problems. Unverifiable: Fes–Meknes / Meknes–Rabat trains (oncf.ma and
+  oncf-voyages.ma unreachable, not bypassed).
+- **Wrong facts fixed**: CTM Tangier–Chefchaouen from MAD 50 -> **MAD 55** (route summary box; the body text of the
+  same page says 50 and gives 2 departures 12:15–15:15 against the box's 08:15–20:15 and "+4 départs", so the
+  guide now quotes no count or time); "four coaches a day" cut; Dar Jamai "adults" -> "adults over 18"; coach
+  search "Fes to Chefchaouen" -> "Chefchaouen to Fes". Budget still about MAD 6,100 for two (coach 2 × 55).
+- **Added**: Fes–Rabat 207 km, about 2 h 16 by road (Visit Morocco Fez page, the rabat guide's figures);
+  France's note that the east–west Tetouan–Chefchaouen road flows easily; Dar El Kebira (Rabat) full dinner
+  MAD 300 beside the total and in the food box (replaces Dinarjat, no price).
+- **Advisories** restated exactly: France, particular caution in the Rif (hashish production and trafficking),
+  no secondary roads at night, no stops by day; Germany, do not travel the Rif mountains alone. Stated in section
+  0 and one FAQ; Akchour only with a local driver or guide, by day.
+- **Cut for lack of an official page**: Bou Inania materials, Attarine finish, tannery vats and leather-shop
+  terraces, al-Qarawiyyin courtyard view, "no cars" in Fes el-Bali, Fes el-Jdid palace gates, Volubilis basilica
+  and plateau, madrasa tickets "sold at the door", Rif goat's cheese (food box now 4 dishes), sea bream tagine
+  for Tangier. Kept as route advice without a page (as in the reviewed chefchaouen guide): the Ras el Ma walk to
+  the Spanish Mosque at sunset.
+- **Budget**: meals stay out of the total. No Tangier, Chefchaouen or Fes restaurant on the route publishes menu
+  prices, and the edition's daily food figure comes from Marrakech menus (not usable here under the local-price
+  rule). Still no official figure for TNG to the city, Volubilis hours, the Chellah fee, a day driver.
+- **Offers** (search only): 32300P2 and d26851-12179P17 confirmed by code and title; no viator.com product for
+  Tangier–Chefchaouen or Fes–Rabat via Volubilis. **Photos**: 5 opened; Commons licences, SHA-1, categories
+  checked, no FoP template; no reuse in any of the 7 `photos.json` ledgers.
+- Marked `review.status: published` with `factCheckedOn`, `photosApprovedOn`, `offersCheckedOn` 2026-11-28
+  (the shape of the reviewed itineraries); registry row `published`. The country stays hidden.
+- Open for Yuki / the translator: the guide's Fes days are now plainer than the fes guide (descriptions cut);
+  hard sentences: "from MAD 55" (a starting fare); "adults over 18 pay MAD 30"; "come to about MAD 6,100" (for
+  two, rooms, one coach and tickets only); "never alone, and be back before dark".
