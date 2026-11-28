@@ -87,7 +87,8 @@ a perfect half-guide. Report back: per slug, checks result, photos count, source
 - Shared wording (once per guide, where it changes a booking): "Governments differ: Germany advises against
   non-essential travel to Jordan as a whole; France advises against Aqaba and its surroundings, the city of Ma'an, the
   north-east and the border zone with the Palestinian territories except for an imperative reason, and strongly against
-  the Azraq and Mafraq areas; the UK and Canada advise against the Syrian and Iraqi border zones. Read
+  the Azraq and Mafraq areas; the UK advises against all travel within 3 km of the Syrian border, and Canada against travel within 5 km of
+  the Iraqi and Syrian borders and non-essential travel to the Zarqa and Mafraq governorates. Read
   [health and safety](jordan/health-and-safety-jordan) and your own government's advice before you book."
 
 ## Night splits (coordinator decision, 2026-11-28) — all guides use these
@@ -99,3 +100,11 @@ a perfect half-guide. Report back: per slug, checks result, photos count, source
 - Jordan Pass JOD 70/75/80 (Wanderer/Explorer/Expert = 1/2/3 consecutive Petra days); waives the visa fee if bought
   before arrival and you stay at least two consecutive nights (jordanpass.jo; UK and France say three nights, so we
   advise three). Land-border departure tax JOD 10. Declare cash over JOD 10,000. CBJ 26/11/2026: USD 1 = 0.708-0.710 JOD.
+## Shared Petra facts (owner petra, visitpetra.jo read 2026-11-28; details in .work/research/jordan/petra.md)
+- Visitors staying a night in Jordan: JD 50 one day, JD 55 two, JD 60 three (consecutive). Day visitors not staying
+  overnight: JD 90. Under 12 free by day. Hours 06:00–18:00 (2 Mar–1 Oct 2026), 06:30–17:00 (2 Oct 2026–1 Mar 2027).
+- Petra by Night: Sun–Thu 20:30–22:30, JD 30 (petrabynight.jo), not in the Jordan Pass, sold on site on the day.
+## Corrections from the precheck (2026-11-28)
+- The shared advisory wording above was corrected: the UK line covers the Syrian border only (3 km); Canada's covers
+  5 km of both borders plus non-essential travel to Zarqa and Mafraq governorates. Use the corrected sentence.
+- "JETT does not run to X" must be checked against https://www.jett.com.jo/api/v2/live-schedule, not the home-page tiles.
