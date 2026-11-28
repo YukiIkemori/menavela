@@ -1,0 +1,58 @@
+{
+ "country": "uae",
+ "scale": "country",
+ "cc": "ae",
+ "bbox": [51.4, 22.55, 56.6, 26.25],
+ "legend": "nw",
+ "minPart": 0.004,
+ "pages": {
+  "first-trip-uae": 1,
+  "best-time-uae": 0,
+  "where-to-stay-uae": 0
+ },
+ "areas": [
+  {
+   "id": "dubai-and-sharjah",
+   "name": "Dubai and Sharjah",
+   "names": {"en": "Dubai and Sharjah", "de": "Dubai und Schardscha", "fr": "Dubaï et Charjah", "it": "Dubai e Sharjah", "es": "Dubái y Sharjah", "sv": "Dubai och Sharjah", "nl": "Dubai en Sharjah", "da": "Dubai og Sharjah", "no": "Dubai og Sharjah", "fi": "Dubai ja Sharjah", "pl": "Dubaj i Szardża", "pt": "Dubai e Sharjah", "cs": "Dubaj a Šardžá", "hu": "Dubaj és Sardzsa", "ro": "Dubai și Sharjah"},
+   "color": "a",
+   "provinces": ["AE-DU", "AE-SH"]
+  },
+  {
+   "id": "abu-dhabi-and-the-west",
+   "name": "Abu Dhabi, Al Ain and Liwa",
+   "names": {"en": "Abu Dhabi, Al Ain and Liwa", "de": "Abu Dhabi, Al Ain und Liwa", "fr": "Abou Dabi, Al-Aïn et Liwa", "it": "Abu Dhabi, Al Ain e Liwa", "es": "Abu Dabi, Al Ain y Liwa", "sv": "Abu Dhabi, Al Ain och Liwa", "nl": "Abu Dhabi, Al Ain en Liwa", "da": "Abu Dhabi, Al Ain og Liwa", "no": "Abu Dhabi, Al Ain og Liwa", "fi": "Abu Dhabi, Al Ain ja Liwa", "pl": "Abu Zabi, Al-Ajn i Liwa", "pt": "Abu Dhabi, Al Ain e Liwa", "cs": "Abú Zabí, Al-Ajn a Liwa", "hu": "Abu-Dzabi, Al-Ain és Liva", "ro": "Abu Dhabi, Al Ain și Liwa"},
+   "color": "b",
+   "provinces": ["AE-AZ"],
+   "labelAt": [53.45, 23.65],
+   "fixed": true
+  },
+  {
+   "id": "north-and-east-coast",
+   "name": "Ras Al Khaimah and the east coast",
+   "names": {"en": "Ras Al Khaimah and the east coast", "de": "Ras al-Chaima und die Ostküste", "fr": "Ras el Khaïmah et la côte est", "it": "Ras al-Khaima e la costa orientale", "es": "Ras al Jaima y la costa este", "sv": "Ras al-Khaimah och östkusten", "nl": "Ras al-Khaimah en de oostkust", "da": "Ras al-Khaimah og østkysten", "no": "Ras al-Khaimah og østkysten", "fi": "Ras al-Khaimah ja itärannikko", "pl": "Ras al-Chajma i wschodnie wybrzeże", "pt": "Ras Al Khaimah e a costa leste", "cs": "Ras al-Chajma a východní pobřeží", "hu": "Ras el-Haima és a keleti part", "ro": "Ras al-Khaimah și coasta de est"},
+   "color": "c",
+   "provinces": ["AE-RK", "AE-FU"],
+   "labelAt": [55.2, 26.0],
+   "fixed": true
+  }
+ ],
+ "points": [
+  {"id": "dubai", "name": "Dubai", "q": "Dubai", "kind": "gateway", "guide": "uae/dubai",
+   "names": {"en": "Dubai", "de": "Dubai", "fr": "Dubaï", "it": "Dubai", "es": "Dubái", "sv": "Dubai", "nl": "Dubai", "da": "Dubai", "no": "Dubai", "fi": "Dubai", "pl": "Dubaj", "pt": "Dubai", "cs": "Dubaj", "hu": "Dubaj", "ro": "Dubai"}},
+  {"id": "sharjah", "name": "Sharjah", "q": "Sharjah, Sharjah Emirate", "osm": "relation/12905785", "at": [55.42106, 25.34615], "kind": "gateway", "guide": "uae/sharjah",
+   "names": {"en": "Sharjah", "de": "Schardscha", "fr": "Charjah", "it": "Sharjah", "es": "Sharjah", "sv": "Sharjah", "nl": "Sharjah", "da": "Sharjah", "no": "Sharjah", "fi": "Sharjah", "pl": "Szardża", "pt": "Sharjah", "cs": "Šardžá", "hu": "Sardzsa", "ro": "Sharjah"}},
+  {"id": "abu-dhabi", "name": "Abu Dhabi", "q": "Abu Dhabi", "kind": "gateway", "guide": "uae/abu-dhabi",
+   "names": {"en": "Abu Dhabi", "de": "Abu Dhabi", "fr": "Abou Dabi", "it": "Abu Dhabi", "es": "Abu Dabi", "sv": "Abu Dhabi", "nl": "Abu Dhabi", "da": "Abu Dhabi", "no": "Abu Dhabi", "fi": "Abu Dhabi", "pl": "Abu Zabi", "pt": "Abu Dhabi", "cs": "Abú Zabí", "hu": "Abu-Dzabi", "ro": "Abu Dhabi"}},
+  {"id": "ras-al-khaimah", "name": "Ras Al Khaimah", "q": "Ras Al Khaimah", "kind": "gateway", "guide": "uae/ras-al-khaimah",
+   "names": {"en": "Ras Al Khaimah", "de": "Ras al-Chaima", "fr": "Ras el Khaïmah", "it": "Ras al-Khaima", "es": "Ras al Jaima", "sv": "Ras al-Khaimah", "nl": "Ras al-Khaimah", "da": "Ras al-Khaimah", "no": "Ras al-Khaimah", "fi": "Ras al-Khaimah", "pl": "Ras al-Chajma", "pt": "Ras Al Khaimah", "cs": "Ras al-Chajma", "hu": "Ras el-Haima", "ro": "Ras al-Khaimah"}},
+  {"id": "fujairah", "name": "Fujairah", "q": "Fujairah", "kind": "gateway", "guide": "uae/fujairah-and-east-coast",
+   "names": {"en": "Fujairah", "de": "Fudschaira", "fr": "Fujaïrah", "it": "Fujaira", "es": "Fujairah", "sv": "Fujairah", "nl": "Fujairah", "da": "Fujairah", "no": "Fujairah", "fi": "Fujairah", "pl": "Al-Fudżajra", "pt": "Fujairah", "cs": "Fudžajra", "hu": "Fudzsejra", "ro": "Fujairah"}},
+  {"id": "al-ain", "name": "Al Ain", "q": "Al Ain", "kind": "city", "guide": "uae/al-ain",
+   "names": {"en": "Al Ain", "de": "Al Ain", "fr": "Al-Aïn", "it": "Al Ain", "es": "Al Ain", "sv": "Al Ain", "nl": "Al Ain", "da": "Al Ain", "no": "Al Ain", "fi": "Al Ain", "pl": "Al-Ajn", "pt": "Al Ain", "cs": "Al-Ajn", "hu": "Al-Ain", "ro": "Al Ain"}},
+  {"id": "hatta", "name": "Hatta", "q": "Hatta", "kind": "city", "guide": "uae/hatta",
+   "names": {"en": "Hatta", "de": "Hatta", "fr": "Hatta", "it": "Hatta", "es": "Hatta", "sv": "Hatta", "nl": "Hatta", "da": "Hatta", "no": "Hatta", "fi": "Hatta", "pl": "Hatta", "pt": "Hatta", "cs": "Hatta", "hu": "Hatta", "ro": "Hatta"}},
+  {"id": "liwa", "name": "Liwa", "q": "Liwa, United Arab Emirates", "kind": "city", "guide": "uae/liwa",
+   "names": {"en": "Liwa", "de": "Liwa", "fr": "Liwa", "it": "Liwa", "es": "Liwa", "sv": "Liwa", "nl": "Liwa", "da": "Liwa", "no": "Liwa", "fi": "Liwa", "pl": "Liwa", "pt": "Liwa", "cs": "Liwa", "hu": "Liva", "ro": "Liwa"}}
+ ]
+}

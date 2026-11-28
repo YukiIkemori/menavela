@@ -1,0 +1,241 @@
+{
+ "country": "uae",
+ "slug": "dubai",
+ "city": "dubai",
+ "cc": "ae",
+ "afterSection": 0,
+ "legend": "se",
+ "radius": 900,
+ "bbox": [
+  55.12,
+  25.06,
+  55.345,
+  25.29
+ ],
+ "areas": [
+  {
+   "id": "bur-dubai",
+   "name": "Bur Dubai",
+   "color": "a",
+   "radius": 1200,
+   "members": [
+    "al-fahidi",
+    "burjuman"
+   ]
+  },
+  {
+   "id": "deira",
+   "name": "Deira",
+   "color": "b",
+   "radius": 1200,
+   "members": [
+    "gold-souk",
+    "al-ras"
+   ]
+  },
+  {
+   "id": "downtown",
+   "name": "Downtown",
+   "color": "c",
+   "members": [
+    "burj-khalifa",
+    "bk-station",
+    "museum-future"
+   ]
+  },
+  {
+   "id": "marina",
+   "name": "Dubai Marina and JBR",
+   "color": "d",
+   "radius": 1100,
+   "members": [
+    "marina-walk",
+    "jbr",
+    "marina-mall",
+    "sobha-realty"
+   ],
+   "names": {
+    "de": "Dubai Marina und JBR",
+    "fr": "Dubai Marina et JBR",
+    "it": "Dubai Marina e JBR",
+    "es": "Dubai Marina y JBR",
+    "sv": "Dubai Marina och JBR",
+    "nl": "Dubai Marina en JBR",
+    "da": "Dubai Marina og JBR",
+    "no": "Dubai Marina og JBR",
+    "fi": "Dubai Marina ja JBR",
+    "pl": "Dubai Marina i JBR",
+    "pt": "Dubai Marina e JBR",
+    "cs": "Dubai Marina a JBR",
+    "hu": "Dubai Marina és JBR",
+    "ro": "Dubai Marina și JBR"
+   }
+  }
+ ],
+ "points": [
+  {
+   "id": "al-fahidi",
+   "q": "Al Fahidi, Dubai",
+   "kind": "sight",
+   "name": "Al Fahidi",
+   "osm": "way/542042595",
+   "at": [
+    55.30017,
+    25.26423
+   ]
+  },
+  {
+   "id": "burjuman",
+   "q": "BurJuman, Dubai",
+   "kind": "station",
+   "name": "BurJuman",
+   "osm": "node/6584833632",
+   "at": [
+    55.30394,
+    25.25499
+   ]
+  },
+  {
+   "id": "gold-souk",
+   "q": "Gold Souk, Dubai",
+   "kind": "sight",
+   "name": "Gold Souk",
+   "osm": "relation/16842105",
+   "at": [
+    55.29809,
+    25.27006
+   ],
+   "names": {
+    "de": "Goldsouk",
+    "fr": "Souk de l’or",
+    "it": "Suq dell’oro",
+    "es": "Zoco del oro",
+    "sv": "Guldsouken",
+    "nl": "Goudsouk",
+    "da": "Guldsouken",
+    "no": "Gullsouken",
+    "fi": "Kultasouk",
+    "pl": "Złoty suk",
+    "pt": "Souk do ouro",
+    "cs": "Zlatý súk",
+    "hu": "Aranysouk",
+    "ro": "Souk-ul de aur"
+   }
+  },
+  {
+   "id": "al-ras",
+   "q": "Al Ras, Dubai",
+   "kind": "station",
+   "name": "Al Ras",
+   "osm": "node/6584833628",
+   "at": [
+    55.29362,
+    25.26877
+   ]
+  },
+  {
+   "id": "burj-khalifa",
+   "q": "Burj Khalifa, Dubai",
+   "kind": "sight",
+   "name": "Burj Khalifa",
+   "osm": "way/446646206",
+   "at": [
+    55.27413,
+    25.19703
+   ]
+  },
+  {
+   "id": "bk-station",
+   "q": "Burj Khalifa/Dubai Mall, Dubai",
+   "kind": "station",
+   "name": "Burj Khalifa/Dubai Mall",
+   "osm": "node/604304348",
+   "at": [
+    55.26955,
+    25.20144
+   ]
+  },
+  {
+   "id": "museum-future",
+   "q": "Museum of the Future, Dubai",
+   "kind": "sight",
+   "name": "Museum of the Future",
+   "osm": "way/1054289435",
+   "at": [
+    55.28187,
+    25.21915
+   ],
+   "names": {
+    "de": "Museum der Zukunft",
+    "fr": "Musée du Futur",
+    "it": "Museo del Futuro",
+    "es": "Museo del Futuro",
+    "sv": "Framtidsmuseet",
+    "nl": "Museum van de Toekomst",
+    "da": "Fremtidsmuseet",
+    "no": "Framtidsmuseet",
+    "fi": "Tulevaisuuden museo",
+    "pl": "Muzeum Przyszłości",
+    "pt": "Museu do Futuro",
+    "cs": "Muzeum budoucnosti",
+    "hu": "A Jövő Múzeuma",
+    "ro": "Muzeul Viitorului"
+   }
+  },
+  {
+   "id": "marina-walk",
+   "q": "Marina Walk, Dubai",
+   "kind": "sight",
+   "name": "Marina Walk",
+   "osm": "way/200912052",
+   "at": [
+    55.12934,
+    25.06996
+   ]
+  },
+  {
+   "id": "jbr",
+   "q": "JBR, Dubai",
+   "kind": "sight",
+   "name": "JBR",
+   "osm": "way/1011430642",
+   "at": [
+    55.13518,
+    25.0778
+   ]
+  },
+  {
+   "id": "marina-mall",
+   "q": "Marina Mall, Dubai",
+   "kind": "port",
+   "name": "Marina Mall",
+   "osm": "node/4836563560",
+   "at": [
+    55.14008,
+    25.07784
+   ]
+  },
+  {
+   "id": "sobha-realty",
+   "q": "Sobha Realty, Dubai",
+   "kind": "station",
+   "name": "Sobha Realty",
+   "osm": "node/6588516083",
+   "at": [
+    55.14754,
+    25.07994
+   ]
+  },
+  {
+   "id": "burj-al-arab",
+   "q": "Burj Al Arab, Dubai",
+   "kind": "sight",
+   "name": "Burj Al Arab",
+   "osm": "way/12700546",
+   "at": [
+    55.1854,
+    25.14133
+   ]
+  }
+ ]
+}

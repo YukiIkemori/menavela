@@ -1,0 +1,38 @@
+{
+  "rabat": [
+    "fes",
+    "chefchaouen",
+    "marrakech"
+  ],
+  "fes": [
+    "chefchaouen",
+    "merzouga-and-the-sahara",
+    "rabat"
+  ],
+  "chefchaouen": [
+    "fes",
+    "rabat"
+  ],
+  "marrakech": [
+    "imlil-and-the-high-atlas",
+    "essaouira",
+    "ouarzazate-and-ait-ben-haddou"
+  ],
+  "imlil-and-the-high-atlas": [
+    "marrakech",
+    "ouarzazate-and-ait-ben-haddou"
+  ],
+  "essaouira": [
+    "marrakech"
+  ],
+  "ouarzazate-and-ait-ben-haddou": [
+    "merzouga-and-the-sahara",
+    "marrakech",
+    "imlil-and-the-high-atlas"
+  ],
+  "merzouga-and-the-sahara": [
+    "ouarzazate-and-ait-ben-haddou",
+    "fes",
+    "marrakech"
+  ]
+}
