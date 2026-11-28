@@ -326,3 +326,81 @@ English fixes from the region-data checks (plan `.work/region/guide-fixes-plan.m
 - **Translations (2026-11-29).** The changed strings were carried into the 14 overlays of these guides (de fr it es sv nl da no fi pl pt cs hu ro) by one agent per language and checked against the English by a different agent per language, which then marked them `reviewed`; `translation_check.py jordan` shows 0 ERROR and every overlay of the country is `reviewed`. Strings the checkers fixed: pt `first-trip-jordan` repeated year; hu `transport-jordan` "avoid all travel"; fi "klo" before clock times (`entry-jordan`, `festivals-and-events-jordan`). `review.translator` of the six restamped overlays per language now reads "Claude" (was "Claude (Opus)"); left as stamped.
 - Tool problem found in this round: `translation_batch.py apply` rebuilt each overlay without its top-level `experience` block (Yuki's travel note), so the translated note was lost in six overlays per language; they were restored from HEAD. Fixed in `tools/content_paths.py` (`scalar_entries` and `translated_skeleton` now carry `experience.text` and `experience.alt`; test `tools/test_experience_translation.py`); `claims.py` skips the note. `apply` still leaves out `review` on purpose, so run `--stamp` and, after the independent check, `--mark reviewed`.
 - `entry-jordan` (English only): the AB Maritime source note read "USD 150 return over two years"; it now reads "USD 150 return for passengers over two years old", as the Aqaba guide. All 14 overlays already gave it as an age; none changed. The same note in `aqaba` (`sources`, "over two years.") is unchanged.
+
+## New guide: day-trips-from-amman (english-drafted, 2026-11-28)
+
+- Stage: english-drafted. Next: precheck and review by an agent that did not write it (skills
+  `menavela-precheck-english`, `menavela-review-english`), then translation. Not public, not built
+  (`review.status: drafted`, registry row `planned`).
+- Branch `x-jordan-daytrips` from `origin/main` (2a59309b). Files: `content/jordan/en/day-trips-from-amman.json`,
+  its registry row, four photos in `content/jordan/photos.json` and `site/assets/photos/jordan/`, and
+  `day-trips-from-amman` added to the English `related` of `amman`, `jerash`, `madaba-and-mount-nebo` and
+  `dead-sea` (overlays carry no `related`, so no overlay change).
+- Shape: planning guide like `egypt/day-trips-from-cairo`: three trips (Jerash with Ajloun Castle; Madaba,
+  Mount Nebo and the Dead Sea; Salt), comparison table, cost table for two, "trips we leave out" section,
+  8 FAQs, tripNeeds with three Viator tours already accepted in the reviewed guides. No hotel or food box,
+  no route map (not an itinerary).
+- Checks at handover: `article_check` OK apart from the expected "published without review.factCheckedOn";
+  `edition_lint.py jordan` 0 errors (3 old warnings in other guides); generate + validate pass (2161 pages,
+  0 indexable); unit tests 337 OK.
+
+### Open points for the verifier
+
+1. **Blind editor score not run** (no worker tool in the writer session); run `briefs/editor.md` and fix to 8.5.
+2. **Umm Qais left out** on the safe side: measure its distance from the Syrian border (UK 3 km, Canada 5 km;
+   France's strip next to the red zone has no stated width). "In Irbid governorate, close to the border along
+   the Yarmouk" rests on MOI's Irbid page plus general knowledge.
+3. **Desert castles left out**: France's Azraq/Mafraq alert is from the PDF (not re-read this session);
+   "on the road to Azraq" and "Zarqa governorate takes in Azraq" are general knowledge.
+4. **Salt is new research** (JTB As-Salt page, MOI Balqa 29 km, JTB fee list, Jordan Pass hours). Which museum
+   Abu Jaber House is in the fee list ("Cultural Center & Folklore Museum") or the Jordan Pass list
+   ("Historical Museum") is not stated; the text keeps the names apart. No UNESCO inscription year
+   (whc.unesco.org blocks scripts). No Salt bus source: car or Careem only.
+5. **Not re-read today** (reused from the reviewed guides with their sources): JTB Jerash and Madaba pages,
+   MOI Madaba, Vatican News, Jordan Pass Biblical trail, RSCN PDFs, QAIA, JTB Petra page, the France PDF,
+   and JETT (JavaScript; no readable text).
+6. **Writer's arithmetic**: "about 1,200 m" from Madaba (774 m) to the Dead Sea (427 m below sea level);
+   petrol litres per day (12 / 9 / 5) are estimates at about 8 l/100 km; lunch JOD 20 for two is the
+   edition's usual estimate, no local menu read.
+7. **Photos**: the Ajloun Castle photo is a 1995 scan with a parked Land Cruiser; replace it if a recent
+   exterior of similar quality turns up.
+8. The Baptism Site is kept out of the Dead Sea day (France's border-zone advice), as in
+   `madaba-and-mount-nebo`; `dead-sea` still describes it with the French caveat.
+
+## day-trips-from-amman: English precheck and review (Claude, 2026-11-28)
+
+- Stage: english-reviewed (independent check; the reviewer did not write the guide). Branch `x-jordan-daytrips`
+  (origin/main merged in first; this log is main's file with the writer's section appended).
+- `review.status` is set to `reviewed` with `factCheckedOn`, `photosApprovedOn` and `offersCheckedOn` 2026-11-28, as
+  the run instructions asked. The rest of the edition marks a reviewed English guide `published` (generate.py and
+  validate.py only know `published`), so this guide is not built yet and its registry row stays `planned`; switching
+  both to `published` (country still hidden) was refused by this session's permission check and is left to the
+  coordinator.
+- Claims: 88 (ok 72, general 13, unverifiable 3: Jerash minibuses, app-ride and driver fares, St George's and beach
+  gate prices). Every ok quote was re-found on its page by script except qaiairport.com ("The request is blocked";
+  quote kept from the edition's precheck read; not worked around). `claims.py check jordan`: 0 problems.
+- Blind editor read (briefs/editor.md, by the reviewer; no separate worker could be started): 7.5 before, 8.5 after
+  the fixes, closed by checklist. Fixes: JETT and before-dark cautions said once each where they change a booking;
+  Jerash summer-hours hedge cut; unsourced details replaced with JTB wording (Ajloun "green hills", Madaba map
+  "Jerusalem as the navel of the earth"; "an hour's visit", the Nebo dress line, "tall columns", "runs north",
+  "desks in the arrivals hall", "Uber operates in Amman" removed or reworded); Salt UNESCO sentence and Jordan Pass
+  museum names as published, fee-list names kept apart.
+- Advisories (safe side, decided): Umm Qais stays out (JTB: the site looks across to the Golan Heights; about 4 km
+  from the Golan line on Natural Earth 1:10m, so not clearly outside Canada's 5 km or the UK's 3 km; Germany and
+  France give no width). Desert castles stay out (France PDF: Azraq and Mafraq areas strongly advised against and the
+  north-east except for an imperative reason; Germany: north-east strongly; Canada: Zarqa governorate non-essential;
+  no page places Kharana or Amra outside them). Baptism Site stays out (France, Palestinian-territories border zone).
+  General-knowledge sentences removed (Umm Qais in Irbid by the Yarmouk; Zarqa takes in Azraq; Baptism Site on the
+  West Bank border); MOI Irbid dropped; JTB Umm Qais, JTB desert castles and baptismsite.com added as sources.
+- Salt research verified: JTB As-Salt page (three hills, Ottoman regional capital, UNESCO wording, sixth site,
+  Abu Jaber House folklore museum and trail map, Hammam Street, Great Mosque, Al-Khader, English Complex, 1923
+  school, Archaeological Museum 1986), MOI Balqa 29 km, JTB fee list (JOD 2 / JOD 1), Jordan Pass list (As-Salt
+  Museum, As-Salt Historical Museum, 08:00-17:15). Whether Abu Jaber House is the fee list's "Cultural Center &
+  Folklore Museum" is still not stated anywhere; the names stay apart.
+- Offers: the three Viator products tied to their codes by search results (viator.com never opened). Photos: the 1995
+  Ajloun scan replaced by "Ajlun Castle in 2009.jpg" (CC BY 3.0 de) as `day-trips-from-amman-5`; all four checked on
+  the Commons API (licence, categories, no FoP or deletion template) and against every photos.json (753, no reuse).
+- Checks: article_check OK; edition_lint 0 errors; generate + validate pass (2161 pages, 0 indexable); unit tests
+  337 OK.
+- Open polish (not blocking): no lunch suggestions or local dishes (planning guide, no food box by rule); beach and
+  St George's prices unpublished; the swimming caution is general knowledge, as in `dead-sea`.
