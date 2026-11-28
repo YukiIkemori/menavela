@@ -51,21 +51,31 @@ pages, Museum Pass Türkiye). Place names with Turkish letters: İstanbul is wri
 - Money (TRY, cards, ATMs, tipping, dynamic currency conversion): money-turkey. Safety/advisories/earthquakes:
   health-and-safety-turkey. Ramadan, bayram and holiday dates: festivals-and-events-turkey (official calendar).
 - Prices: only from a dated, local official/operator/booking page you read today. Lira prices change fast with
-  inflation: give the date and the source and say whose price it is. Aggregators (KAYAK, Booking listings) are not
-  official sources; use the hotel's own site or say whose price it is. No invented prices, times, hours.
+  inflation: give the date and the source and say whose price it is. A dated hotel rate or room price may come from
+  the hotel's own page or a booking-site page for that named hotel (rules: named hotels, "Price each item locally"),
+  with the date read; a booking site may NOT supply star ratings, addresses, landmarks, distances or descriptions
+  (use the hotel's own site for those). No invented prices, times, hours.
 
 ## Advisories (read 2026-11-28) — use in every guide that routes travel
 - UK FCDO: against all travel within 10 km of the border with Syria; it also notes regional tensions and that
   airports and airspace can close at short notice.
 - Germany (Auswärtiges Amt, Stand 28.11.2026): avoid all non-essential travel to the immediate border areas with
   Syria (Şanlıurfa and Mardin provinces) and with Iraq.
-- The US State Department level is checked by health-and-safety-turkey; until then do not quote a US level elsewhere.
-- Consequences (coordinator decision): no route, day trip or recommendation in the south-east or in the Syrian/Iraqi
-  border provinces; none of the 21 guides is in those zones. Hatay/Antakya (2023 earthquake) is not a destination.
-- Shared wording (once per guide that routes travel, where it changes a booking): "The UK advises against all travel
-  within 10 km of Turkey's border with Syria, and Germany against non-essential travel to the border areas with Syria
-  and Iraq; none of the places in this guide is near them. Read [health and safety](turkey/health-and-safety-turkey)
-  and your own government's advice before you book."
+- US State Department (28 Apr 2026): Level 2 overall; Level 4 (do not travel) within 10 km of the Syria and Iraq
+  borders; Level 3 (reconsider travel) to 22 south-eastern provinces including Adana, Mersin, Gaziantep, Hatay,
+  Kahramanmaraş and Malatya. Canada (29 Sep 2026): avoid all travel within 10 km of the Iraq and Syria borders.
+  Details: .work/research/turkey/shared-advisories.md (owner health-and-safety-turkey).
+- Consequences (coordinator decision): no route, day trip or recommendation in the south-east or the US Level 3
+  provinces; do not route via Adana or Mersin airports; Hatay/Antakya is not a destination. None of the 21 guides is
+  in those areas.
+- Destination guides (editor feedback): the long sentence changes no booking there, so use ONE short sentence
+  instead, e.g. "Advisories for Turkey cover only the far south-east and the borders with Syria and Iraq; see
+  [health and safety](turkey/health-and-safety-turkey)." Planning guides and itineraries use the full wording below.
+- Shared wording (once per guide that routes travel, where it changes a booking): "The UK, US and Canada advise
+  against all travel within 10 km of Turkey's borders with Syria (the US and Canada also Iraq), and the US advises
+  reconsidering travel to the south-east provinces (including Adana, Mersin, Gaziantep and Hatay); none of the places
+  in this guide is in those areas. Read [health and safety](turkey/health-and-safety-turkey) and your own
+  government's advice before you book."
 
 ## Research tools
 - `cd /home/user/menavela && python3 tools/readpage.py URL "regex"` to read official pages. WebSearch/WebFetch are
