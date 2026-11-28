@@ -10,7 +10,7 @@
   surroundings, Ma'an city, the north-east and the border zone with the Palestinian territories except for an imperative
   reason, strongly against Azraq and Mafraq; UK 3 km of the Syrian border; Canada 5 km of both borders, east of
   Ruwaished, non-essential Zarqa and Mafraq. Itineraries start and end at AMM, no Aqaba base, no desert castles.
-  US (travel.state.gov) not readable from scripts. Decide the German edition's timing before publishing (Yuki).
+  US (travel.state.gov) not readable from scripts. German edition ships with the other languages (Yuki, 2026-11-28).
 - Open items (details in each guide's review.notes): no hotel's own rate readable, so rooms are left out of every
   budget; car hire and flights rest on KAYAK pages (not official); food per day is an estimate; Viator offers found by
   search, not opened; Dead Sea / Baptism Site vs France's undefined border-zone width; 2027 lunar holidays are expected
@@ -39,7 +39,7 @@
   jerashfestival.jo, custodia.org; auswaertiges-amt.de rate-limits (saved copy in .work).
 - Open for the reviewer / Yuki: the 28 unverifiable claims (listed in the ledger; mostly camp practice, festival
   programmes, a few hotel descriptions); KAYAK rates are snapshots for default dates; food per day is our estimate;
-  Viator offers not yet opened; German edition timing (Yuki); France's undefined border-zone width for the Dead Sea
+  Viator offers not yet opened; France's undefined border-zone width for the Dead Sea
   and Baptism Site.
 
 ## English review (Claude, 2026-11-28)
@@ -67,6 +67,6 @@
   ATM fees; petra mansaf/zarb places in Wadi Musa; solo Dead Sea swimwear and Petra touts; trip-cost Amman and
   Dead Sea menu prices.
 - For Yuki: Viator offers were confirmed by search snippets only (viator.com blocks scripts); hotel and car rates
-  are dated KAYAK snapshots; German edition timing; France's undefined border-zone width for the Dead Sea and
+  are dated KAYAK snapshots; France's undefined border-zone width for the Dead Sea and
   Baptism Site.
 - Scratch (not committed): `.work/review/jordan/` (editor contracts, checklists, edit and verdict files, photo-fix.md).
