@@ -1,216 +1,246 @@
 {
- "slug": "entry-morocco",
- "region": "",
- "name": "Entry to Morocco",
- "kind": "planning",
- "title": "Morocco entry: visa-free stays, passport rules, cash limits and customs",
- "description": "Who enters Morocco visa-free for 90 days, passport validity, the MAD 2,000 cash limit, what to declare, drones, vaccines, and arriving by air or by ferry.",
- "intro": "Entry to Morocco is simple for most Western passports: no visa for a tourist stay of up to 90 days and a stamp at the border. What catches travellers out is smaller: a passport too close to its expiry date, a damaged passport, a missing entry stamp, a drone in the luggage, or the rule that you cannot carry more than a small amount of Moroccan dirhams in or out. This guide takes them in the order you meet them, from the booking to the border.",
- "answer": "UK, US, Canadian, Australian and EU passport holders can visit Morocco for tourism without a visa for up to 90 days. Travel on a passport valid for at least six months from your arrival, which meets the US, German and Canadian rules and the UK's three months, with a blank page for the stamp; an identity card is not accepted. You may carry at most MAD 2,000 in cash in or out of Morocco, and you must declare foreign currency worth MAD 100,000 or more on arrival and departure. Leave the drone at home, and if your passport is not on a visa-free list, check the e-visa portal before you book.",
- "duration": "Entry planning before you book; choose the length of stay in the first-trip guide",
- "base": "Arrive at Marrakech, Casablanca, Fes or Tangier by air, or at Tangier by ferry from Spain",
- "season": "The rules apply all year; during Ramadan, check that your arrival day fits restaurant and transport hours",
- "sections": [
-  {
-   "title": "Who can enter without a visa",
-   "paragraphs": [
-    "Ordinary passports from the UK, the US, Germany and Canada, among many others, can enter Morocco for tourism without a visa for up to 90 days. The UK, US and German governments each state the 90 days for their own citizens, and the same rule covers most European, Australian and New Zealand passports. A stay of 90 days or more needs a visa or an extension.",
-    "If you want to stay longer, ask for an extension at a Moroccan police station before your 90 days end. Germany warns that overstaying is an offence: people who overstay are stopped at departure and must settle their case with the border police.",
-    "Passports that are not visa-free need a visa before travel. Morocco's foreign ministry runs an e-visa portal, Accès Maroc (acces-maroc.ma), which checks your eligibility from your nationality, country of residence and passport type before you apply; if you are not eligible, apply at a Moroccan consulate."
-   ]
+  "slug": "entry-morocco",
+  "region": "",
+  "name": "Entry to Morocco",
+  "kind": "planning",
+  "title": "Morocco entry: visa-free stays, passport rules, cash limits and customs",
+  "description": "Who enters Morocco visa-free for 90 days, passport validity, the MAD 2,000 cash limit, what to declare, drones, vaccines, and arriving by air or by ferry.",
+  "intro": "Entry to Morocco is simple for most Western passports: no visa for a tourist stay of up to 90 days and a stamp at the border. What catches travellers out is smaller: a passport too close to its expiry date, a damaged passport, a missing entry stamp, a drone in the luggage, or the MAD 2,000 limit on Moroccan cash in or out. This guide takes them in the order you meet them, from the booking to the border.",
+  "answer": "UK, US, Canadian, Australian and EU passport holders can visit Morocco for tourism without a visa for up to 90 days. Travel on a passport valid for at least six months after the day you leave Morocco: that meets the UK, German and Canadian rules. An identity card is not accepted. You may carry at most MAD 2,000 in dirham banknotes in or out of Morocco. Declare foreign currency worth MAD 100,000 or more to customs on arrival if you will take any of it out again, and keep the form: when you leave, it shows where the money came from. Leave the drone at home. If your passport is not on Morocco's visa-free list, check the e-visa portal before you book anything else, then book your first nights in the city you fly into.",
+  "duration": "Entry planning before you book; choose the length of stay in the first-trip guide",
+  "base": "Arrive at Marrakech, Casablanca, Fes or Tangier by air, or at Tangier by ferry from Spain",
+  "season": "The rules apply all year; during Ramadan, check that your arrival day fits restaurant and transport hours",
+  "sections": [
+    {
+      "title": "Who can enter without a visa",
+      "paragraphs": [
+        "Ordinary passports from the UK, the US, Germany and Canada, among many others, can enter Morocco for tourism without a visa for up to 90 days. Morocco's foreign ministry publishes the list of visa-exempt nationalities, among them every EU country, Switzerland, Norway, Australia and New Zealand.",
+        "To stay longer than 90 days, you need an extension from the foreigners' section of the local police station. Canada advises asking at least 15 days before your 90 days end. Germany warns that overstaying is an offence: people who overstay are stopped at departure and must settle their case with the border police.",
+        "Passports that are not visa-free need a visa before travel. Morocco's foreign ministry runs an e-visa portal, Accès Maroc (acces-maroc.ma). Before you apply, the portal checks your eligibility from your nationality, country of residence and passport type. If you are not eligible, apply at a Moroccan consulate."
+      ]
+    },
+    {
+      "title": "Passport validity, the stamp and damaged passports",
+      "paragraphs": [
+        "Rules differ by nationality. The UK asks for a passport that expires at least three months after the day you arrive; the US asks for six months' validity at entry and one blank page; Germany asks for six months at entry; and Canada asks for six months beyond the day you plan to leave. A passport valid for six months after your departure date meets all of them.",
+        "Germans cannot enter with an identity card, even on a charter flight or a group tour, and are sent back on the next flight. Morocco has also refused entry to travellers whose passports were damaged or whose machine-readable line was incomplete. Replace a worn passport before you go.",
+        "Check that the officer stamps your passport when you enter. Travellers without an entry stamp have had difficulty leaving the country. You cannot leave Morocco on an expired passport. If your passport is lost or stolen, report the loss to the police in the city where you lost it. To leave the country, you then need the police report and an emergency travel document from your embassy."
+      ]
+    },
+    {
+      "title": "Cash, the closed dirham and the declaration",
+      "asOf": "2026-11-28",
+      "paragraphs": [
+        "The Moroccan dirham (MAD) is a closed currency, so you cannot easily buy it abroad or change it back at home. Bring euros, pounds or dollars, or use your card at an ATM after arrival. You may take at most MAD 2,000 in dirham banknotes into or out of Morocco. Spend or change your last dirhams before you leave. Keep your exchange receipts, because a bank asks for them when you change leftover dirhams back.",
+        "Foreign currency worth MAD 100,000 or more, about GBP 8,000, must be declared to customs when you arrive if you intend to take some or all of it out again. Keep that declaration: when you leave, it shows customs where the money came from. Below MAD 100,000 you declare nothing. Cards are widely accepted in tourist areas, but small hotels, shops and remote places often take cash only. The [money guide](morocco/money-morocco) covers ATMs, exchange offices and tipping."
+      ]
+    },
+    {
+      "title": "Customs: drones, medicines, plants and drugs",
+      "paragraphs": [
+        "Leave the drone at home. Moroccan customs ban the import of drones unless you hold an import licence from the ministry in charge of foreign trade. Without that licence, the drone is held at customs for up to 45 days and then treated as abandoned. The UK adds that flying a drone needs permission from Morocco's civil aviation authority; without permission, you risk a fine and confiscation. In practice there is no simple way to bring a drone in as a tourist.",
+        "Your personal belongings enter duty-free, and so do gifts of no commercial character up to a total value of MAD 2,000. Each adult may also bring 200 g of tobacco, one litre of wine, one litre of spirits, 150 ml of perfume and 250 ml of eau de toilette. You must declare anything that may be prohibited or subject to duty. Some plants and plant products are banned. Others need a phytosanitary certificate and an inspection at the border. Medicines for your own use enter duty-free if you show the prescription or a medical certificate. You also sign an undertaking to use them only yourself and to take any left over home. Possessing drugs, even a very small amount, is a criminal offence, with prison sentences of up to ten years."
+      ]
+    },
+    {
+      "title": "Vaccines and health papers",
+      "paragraphs": [
+        "No yellow fever certificate is required. A certificate of polio vaccination is required only from travellers arriving from a polio-affected country. Hepatitis A vaccination is recommended for all travellers who have not had it, and your routine vaccines, including tetanus, should be up to date.",
+        "Rabies is present, and stray dogs are common in towns and cities. Do not feed or touch them, and get medical help at once after any bite or scratch. Rabat, Casablanca, Tangier and Fes have good private clinics. Care in the countryside is more limited, so take out travel insurance that covers medical evacuation. The [health and safety guide](morocco/health-and-safety-morocco) covers water, heat and the desert."
+      ]
+    },
+    {
+      "title": "Arriving by air",
+      "paragraphs": [
+        "Most visitors fly into Marrakech Menara (RAK), Casablanca Mohammed V (CMN), Fes–Saïss (FEZ) or Tangier (TNG). Choose the airport for the city where you will spend your first nights: Marrakech for the south and the desert, Fes for the north and the desert from the other side, and Casablanca for the train north to Rabat and Tangier.",
+        "Immigration and customs come first, then the arrivals hall, where you can take a taxi or a shuttle bus or meet a transfer booked through your riad or hotel. The [transport guide](morocco/transport-morocco) covers the trains and buses into town and between cities."
+      ]
+    },
+    {
+      "title": "Arriving by ferry from Spain",
+      "paragraphs": [
+        "Ferries cross the Strait of Gibraltar from Spain to Tangier. The Spanish port authority lists sailings from Tarifa to Tanger Ville, the port in the city, and from Algeciras to Tanger Med, a separate port outside the city with taxis, buses and trains into Tangier. Arriving by sea, you show your passport and pass customs as at an airport, with the same cash limits. On crossings to Tanger Med, police stamp passports on board during the crossing.",
+        "DFDS sails Algeciras–Tanger Med in about 1 hour 30 minutes. DFDS recommends arriving at the port at least 90 minutes before departure."
+      ]
+    },
+    {
+      "title": "Borders to avoid: Algeria and Western Sahara",
+      "paragraphs": [
+        "The land border between Morocco and Algeria has been closed since 1994. The authorities patrol it, and crossing without authorisation is illegal. Canada advises against all travel within 20 km of the border. Germany and Canada advise against travel to Western Sahara, which has unexploded landmines. A militarised wall, the Berm, separates the Moroccan-controlled part of the territory from the rest. The UK publishes separate advice for Western Sahara. Read your own government's advice before you book, because each government draws its own lines.",
+        "Carry your passport, or at least a copy, at all times. Never send a passport by post to or through Morocco: the authorities confiscate passports sent that way."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need a visa for Morocco as a British, American or EU citizen?",
+      "a": "No, not for a tourist stay of up to 90 days. Your passport should be valid for six months after you leave, and the officer should stamp it when you enter."
+    },
+    {
+      "q": "How long must my passport be valid?",
+      "a": "It depends on your nationality: three months after arrival for UK passports, six months at entry for US and German passports, and six months beyond departure for Canadian passports. Six months after your departure date covers all of them."
+    },
+    {
+      "q": "Can I enter Morocco with an ID card?",
+      "a": "No. Germany says travellers with only an identity card are refused at the border and sent back, even on charter flights."
+    },
+    {
+      "q": "How much cash can I bring?",
+      "a": "At most MAD 2,000 in dirham banknotes, in or out. Foreign currency is unlimited, but you must declare it if it is worth MAD 100,000 or more."
+    },
+    {
+      "q": "Can I bring a drone to Morocco?",
+      "a": "Not without an import licence from Morocco's foreign trade ministry. Without one, customs hold the drone for up to 45 days and then treat it as abandoned. The UK adds that flying a drone needs permission from Morocco's civil aviation authority."
+    },
+    {
+      "q": "Can I enter Morocco from Algeria?",
+      "a": "No. The land border is closed and crossing it is illegal. Arrive by air or by ferry from Spain."
+    },
+    {
+      "q": "Which vaccinations do I need for Morocco?",
+      "a": "No vaccine is required for most travellers. Arrivals from polio-affected countries must show proof of polio vaccination. Hepatitis A vaccination is recommended for all travellers."
+    }
+  ],
+  "airport": {
+    "iata": "RAK",
+    "name": "Marrakech Menara Airport",
+    "address": "Marrakech Menara Airport, Marrakech, Morocco",
+    "onward": "Take a taxi or a shuttle bus into the city, or have your riad arrange a transfer. Casablanca (CMN), Fes (FEZ) and Tangier (TNG) also receive international flights; the transport guide covers the onward trains and buses."
   },
-  {
-   "title": "Passport validity, the stamp and damaged passports",
-   "paragraphs": [
-    "Rules differ by nationality. The UK asks for a passport that expires at least three months after the day you arrive; the US asks for six months' validity at entry and one blank page; Germany asks for six months at entry; and Canada asks for six months beyond the day you plan to leave. A passport valid for six months after your departure date meets all of them.",
-    "Germans cannot enter with an identity card, even on a charter flight or a group tour, and are sent back on the next flight. Morocco has also refused entry to travellers whose passports were damaged or whose machine-readable line was incomplete, so replace a worn passport before you go.",
-    "Check that the officer stamps your passport when you enter. Travellers without an entry stamp have had difficulty leaving the country. You cannot leave Morocco on an expired passport, and a lost or stolen passport must be reported to the police in the city where it happened before you can get an emergency travel document."
-   ]
-  },
-  {
-   "title": "Cash, the closed dirham and the declaration",
-   "asOf": "2026-11-28",
-   "paragraphs": [
-    "The Moroccan dirham (MAD) is a closed currency, so you cannot easily buy it abroad or change it back at home. Bring euros, pounds or dollars, or use your card at an ATM after arrival. You may take at most MAD 2,000 in cash into or out of Morocco, and the US says exporting Moroccan currency is prohibited, so spend or change your last dirhams before you leave.",
-    "Foreign currency worth MAD 100,000 or more, about GBP 8,000, must be declared to customs when you arrive and when you leave. Below that you declare nothing. Cards are widely accepted in tourist areas, but small hotels, shops and remote places often take cash only. The [money guide](morocco/money-morocco) covers ATMs, exchange offices and tipping."
-   ]
-  },
-  {
-   "title": "Customs: drones, medicines, plants and drugs",
-   "paragraphs": [
-    "Leave the drone at home. Germany says importing a drone of any kind is strictly prohibited and that customs confiscate it; the UK says that flying one needs permission from the civil aviation authority, without which you risk a fine and confiscation. In practice there is no simple way to bring one in as a tourist.",
-    "Goods for personal, non-commercial use may enter duty-free up to a value of MAD 2,000. You must declare anything that may be prohibited or subject to duty. Plants and seeds may not be imported without a permit. Carry your regular medicines in their original packaging with a doctor's letter in English. Possessing drugs, even a very small amount, is a criminal offence, with prison sentences of up to ten years."
-   ]
-  },
-  {
-   "title": "Vaccines and health papers",
-   "paragraphs": [
-    "No yellow fever certificate is required. A certificate of polio vaccination is required only from travellers arriving from a polio-affected country. Hepatitis A vaccination is recommended for all travellers who have not had it, and your routine vaccines, including tetanus, should be up to date.",
-    "Rabies is present, and stray dogs are common in towns and cities; do not feed or touch them, and get medical help at once after any bite or scratch. Good private clinics are found in Rabat, Casablanca, Tangier and Fes, and care in the countryside is more limited, so take out travel insurance that covers medical evacuation. The [health and safety guide](morocco/health-and-safety-morocco) covers water, heat and the desert."
-   ]
-  },
-  {
-   "title": "Arriving by air",
-   "paragraphs": [
-    "Most visitors fly into Marrakech Menara (RAK), Casablanca Mohammed V (CMN), Fes–Saïss (FEZ) or Tangier (TNG). Choose the airport for the city where you will spend your first nights: Marrakech for the south and the desert, Fes for the north and the desert from the other side, and Casablanca for the train north to Rabat and Tangier.",
-    "Immigration and customs come first, then the arrivals hall, where you can take a taxi or a shuttle bus or meet a transfer booked through your riad or hotel. The [transport guide](morocco/transport-morocco) covers the trains and buses into town and between cities."
-   ]
-  },
-  {
-   "title": "Arriving by ferry from Spain",
-   "paragraphs": [
-    "Ferries cross the Strait of Gibraltar from Spain to Tangier. Boats from Tarifa arrive at Tanger Ville, the port in the city, a walk or a short taxi from the medina; boats from Algeciras arrive at Tanger Med, a large port east of the city. The same entry rules apply as at an airport: show your passport, get it stamped and pass customs with the same cash limits.",
-    "Operators ask you to arrive at the port well before departure; DFDS asks for at least 90 minutes. Check in early if you travel with a car, because vehicle checks take longer."
-   ]
-  },
-  {
-   "title": "Borders to avoid: Algeria and Western Sahara",
-   "paragraphs": [
-    "The land border between Morocco and Algeria is closed and has been since 1994; it is patrolled, and crossing it without authorisation is illegal. Canada advises against all travel within 20 km of it. Germany and Canada advise against travel to Western Sahara, where there are unexploded landmines and a militarised wall, the Berm, separating the Moroccan-controlled part from the rest; the UK publishes separate advice for the territory. Read your own government's advice before you book, because each draws its own lines.",
-    "Carry your passport, or at least a copy, at all times. Never send a passport by post to or through Morocco: the authorities confiscate passports sent that way."
-   ]
+  "offers": [],
+  "cta": "Check your passport's expiry date against the six-month rule, book the first nights in the city you fly into, and then plan the route with the first-trip and transport guides.",
+  "related": [
+    "first-trip-morocco",
+    "transport-morocco",
+    "money-morocco",
+    "health-and-safety-morocco",
+    "morocco-7-days",
+    "marrakech"
+  ],
+  "province": "Morocco",
+  "searchIntent": "Check whether you need a visa for Morocco, passport validity, cash and customs limits, drone rules, vaccines and how to arrive by air or ferry",
+  "keywords": [
+    "Morocco visa",
+    "Morocco entry requirements",
+    "Morocco passport validity",
+    "Morocco cash limit dirham",
+    "Morocco drone rules",
+    "ferry Spain Morocco"
+  ],
+  "coordinates": [
+    -6.841,
+    34.02
+  ],
+  "photos": [
+    "entry-morocco-1",
+    "entry-morocco-2",
+    "entry-morocco-3",
+    "entry-morocco-4",
+    "entry-morocco-5"
+  ],
+  "publishedAt": "2026-11-28",
+  "modifiedAt": "2026-11-28",
+  "sources": [
+    {
+      "label": "UK FCDO: Morocco entry requirements",
+      "url": "https://www.gov.uk/foreign-travel-advice/morocco/entry-requirements",
+      "supports": "Passport expiry at least 3 months after arrival; damaged passports refused; entry stamp needed to leave without difficulty; lost or stolen passports reported where they happened; passports must not be sent by post; visa-free up to 90 days for tourism; extensions at a police station; declare prohibited or dutiable goods; closed dirham; foreign currency worth MAD 100,000 or more (about £8,000) declared on entry and exit; polio certificate from polio-affected countries.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "UK FCDO: Morocco safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security",
+      "supports": "Drone flying needs permission from the Directorate General for Civil Aviation; fines and confiscation otherwise.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "UK FCDO: Morocco regional risks",
+      "url": "https://www.gov.uk/foreign-travel-advice/morocco/regional-risks",
+      "supports": "Land and sea borders with Algeria closed and patrolled; crossing without authorisation illegal; separate advice for Western Sahara.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "UK FCDO: Morocco health",
+      "url": "https://www.gov.uk/foreign-travel-advice/morocco/health",
+      "supports": "Rabies present; stray animals and packs of dogs common; seek medical advice immediately after a bite or scratch.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "UK Health Security Agency, TravelHealthPro: Morocco",
+      "url": "https://travelhealthpro.org.uk/country/154/morocco",
+      "supports": "No yellow fever certificate requirements; proof of polio vaccination may be necessary for some travellers; hepatitis A recommended for all previously unvaccinated travellers; tetanus and routine vaccines up to date.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "US Department of State: Morocco international travel information",
+      "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Morocco.html",
+      "supports": "Six months’ passport validity at entry; one blank page; no visa for visits under 90 days.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Government of Canada: Morocco travel advice",
+      "url": "https://travel.gc.ca/destinations/morocco",
+      "supports": "Passport valid six months beyond expected departure; avoid all travel within 20 km of the Algerian border; border with Algeria closed; avoid non-essential travel to Western Sahara; landmines; the Berm.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "German Federal Foreign Office: Morocco travel and safety advice",
+      "url": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080",
+      "supports": "No visa for German citizens up to 90 days; overstaying is an offence and overstayers are stopped at departure; passport valid six months at entry; no entry with an identity card, including charter flights; entry refused with damaged passports or incomplete machine-readable line; no exit on an expired passport; currency declaration from MAD 100,000; at most MAD 2,000 in cash in or out; goods duty-free up to MAD 2,000; plants and seeds banned; drones strictly prohibited and confiscated; drugs punished by up to ten years; Algerian land border closed since 1994; advice against travel to Western Sahara; good private clinics in Rabat, Casablanca, Tangier and Fes.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Accès Maroc: Moroccan e-visa portal",
+      "url": "https://www.acces-maroc.ma/",
+      "supports": "E-visa portal with an eligibility check asking nationality, country of residence and passport type.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "DFDS: Algeciras–Tanger Med ferry",
+      "url": "https://www.dfds.com/en/passenger-ferries/ferry-crossings/spain-morocco/algeciras-tanger-med",
+      "supports": "DFDS sails Algeciras–Tanger Med, about 1 h 30; recommends arriving at the port at least 90 minutes before departure.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Moroccan Ministry of Foreign Affairs (consulat.ma): visa-exempt nationalities",
+      "url": "https://consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+      "supports": "List of nationalities exempt from an entry visa, including every EU country, the UK, Switzerland, Norway, the US, Canada, Australia and New Zealand.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Moroccan Ministry of Foreign Affairs: Visiter le Maroc",
+      "url": "https://www.diplomatie.ma/fr/visiter-le-maroc",
+      "supports": "Accès Maroc is the platform for the electronic travel authorisation (AEVM); links to the visa-exemption list.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Moroccan Customs (ADII): foreigners visiting Morocco",
+      "url": "https://www.douane.gov.ma/web/guest/particuliers?p_p_id=333_WAR_internetqr_INSTANCE_C4To&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_p_col_id=column-1&p_p_col_count=1&_333_WAR_internetqr_INSTANCE_C4To_com.sun.faces.portlet.VIEW_ID=%2Fqr.jsp&_333_WAR_internetqr_INSTANCE_C4To_com.sun.faces.portlet.NAME_SPACE=_333_WAR_internetqr_INSTANCE_C4To_&cible=55",
+      "supports": "Foreign currency may be imported without limit; banknotes worth MAD 100,000 or more declared on entry and justified on exit; dirhams tolerated in or out up to MAD 2,000; keep exchange receipts to change dirhams back at a bank; gifts duty-free up to MAD 2,000; 200 g tobacco, 1 litre wine, 1 litre spirits, 150 ml perfume, 250 ml eau de toilette; personal medicines duty-free with medical documents and a signed undertaking; drones banned without an import licence, held up to 45 days; some plants banned, others need phytosanitary inspection.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Port Authority of the Bay of Algeciras: passengers",
+      "url": "https://www.apba.es/en/passengers",
+      "supports": "Port of Algeciras serves Ceuta and Tanger Med; Port of Tarifa serves Tangier city.",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Tanger Med Port Authority: passengers",
+      "url": "https://www.tangermedport.com/en/activities/passengers/",
+      "supports": "Passports of arriving travellers stamped on board during the crossing; taxi, bus and train services to and from Tangier.",
+      "checkedOn": "2026-11-28"
+    }
+  ],
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Medicines: 'doctor's letter in English' comes from Germany's advice to have the need certified in English; the original-packaging advice is general and unsourced. Travel insurance with evacuation is general advice.",
+      "No arrival card rule found on an official page; none is stated.",
+      "Blind editor score not run.",
+      "Precheck 2026-11-28: travel.state.gov and ma.usembassy.gov blocked (Cloudflare / human verification), so the US passport rules are unverifiable; the US 'export of dirhams prohibited' line was replaced by Moroccan customs' MAD 2,000 tolerance. DFDS left Tarifa–Tanger Ville on 4 May 2025; Baleària (Cloudflare) and Intershipping (empty page) could not be opened, so no Tarifa operator is named. TravelHealthPro URL corrected (155 was Mozambique). Arrival-hall taxi/shuttle line unverifiable (onda.ma blocked).",
+      "Prechecked by Claude (Opus) on 2026-11-28: 69 claims (ok 44, fixed 13, softened 0, removed 0, unverifiable 2, general 10); voice rewritten (17 strings split into one idea per sentence; 'the UK, German and Canadian governments each state the 90-day limit' cut from copy as source narrative: the 90 days rests on the UK, DE and CA pages, Morocco's list gives no day count; DFDS Algeciras–Tanger Med crossing time of 1 h 30 added from its timetable); open: US passport rules unverifiable (travel.state.gov blocked), arrivals-hall taxi/shuttle line unverifiable (onda.ma blocked), Tanger Ville arrival formalities and Tarifa operator not on an opened page, douane.gov.ma read from round-1 saved copies.",
+      "Consistency sweep 2026-11-28 (Claude): MAD 2,000 now \"in dirham banknotes\" (Office des Changes wording) in the answer, the money section and the FAQ."
+    ]
   }
- ],
- "faqs": [
-  {
-   "q": "Do I need a visa for Morocco as a British, American or EU citizen?",
-   "a": "No, not for a tourist stay of up to 90 days. You need a passport valid for long enough, ideally six months after you leave, and an entry stamp."
-  },
-  {
-   "q": "How long must my passport be valid?",
-   "a": "It depends on your nationality: three months after arrival for UK passports, six months at entry for US and German passports, and six months beyond departure for Canadian passports. Six months after your departure date covers all of them."
-  },
-  {
-   "q": "Can I enter Morocco with an ID card?",
-   "a": "No. Germany says travellers with only an identity card are refused at the border and sent back, even on charter flights."
-  },
-  {
-   "q": "How much cash can I bring?",
-   "a": "At most MAD 2,000 in Moroccan dirhams, in or out. Foreign currency is unlimited, but you must declare it if it is worth MAD 100,000 or more."
-  },
-  {
-   "q": "Can I bring a drone to Morocco?",
-   "a": "Not without a permit. Germany says importing a drone is strictly prohibited and customs confiscate it; the UK says flying one needs permission from the civil aviation authority."
-  },
-  {
-   "q": "Can I enter Morocco from Algeria?",
-   "a": "No. The land border is closed and crossing it is illegal. Arrive by air or by ferry from Spain."
-  },
-  {
-   "q": "Which vaccinations do I need for Morocco?",
-   "a": "None is required for most travellers; polio proof is asked of arrivals from polio-affected countries. Hepatitis A is recommended for all travellers."
-  }
- ],
- "airport": {
-  "iata": "RAK",
-  "name": "Marrakech Menara Airport",
-  "address": "Marrakech Menara Airport, Marrakech, Morocco",
-  "onward": "Take a taxi or a shuttle bus into the city, or have your riad arrange a transfer. Casablanca (CMN), Fes (FEZ) and Tangier (TNG) also receive international flights; the transport guide covers the onward trains and buses."
- },
- "offers": [],
- "cta": "Check your passport's expiry date against the six-month rule, book the first nights in the city you fly into, and then plan the route with the first-trip and transport guides.",
- "related": [
-  "first-trip-morocco",
-  "transport-morocco",
-  "money-morocco",
-  "health-and-safety-morocco",
-  "morocco-7-days",
-  "marrakech"
- ],
- "province": "Morocco",
- "searchIntent": "Check whether you need a visa for Morocco, passport validity, cash and customs limits, drone rules, vaccines and how to arrive by air or ferry",
- "keywords": [
-  "Morocco visa",
-  "Morocco entry requirements",
-  "Morocco passport validity",
-  "Morocco cash limit dirham",
-  "Morocco drone rules",
-  "ferry Spain Morocco"
- ],
- "coordinates": [
-  -6.841,
-  34.02
- ],
- "photos": [
-  "entry-morocco-1",
-  "entry-morocco-2",
-  "entry-morocco-3",
-  "entry-morocco-4",
-  "entry-morocco-5"
- ],
- "publishedAt": "2026-11-28",
- "modifiedAt": "2026-11-28",
- "sources": [
-  {
-   "label": "UK FCDO: Morocco entry requirements",
-   "url": "https://www.gov.uk/foreign-travel-advice/morocco/entry-requirements",
-   "supports": "Passport expiry at least 3 months after arrival; damaged passports refused; entry stamp needed to leave without difficulty; lost or stolen passports reported where they happened; passports must not be sent by post; visa-free up to 90 days for tourism; extensions at a police station; declare prohibited or dutiable goods; closed dirham; foreign currency worth MAD 100,000 or more (about £8,000) declared on entry and exit; polio certificate from polio-affected countries.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "UK FCDO: Morocco safety and security",
-   "url": "https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security",
-   "supports": "Drone flying needs permission from the Directorate General for Civil Aviation; fines and confiscation otherwise.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "UK FCDO: Morocco regional risks",
-   "url": "https://www.gov.uk/foreign-travel-advice/morocco/regional-risks",
-   "supports": "Land and sea borders with Algeria closed and patrolled; crossing without authorisation illegal; separate advice for Western Sahara.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "UK FCDO: Morocco health",
-   "url": "https://www.gov.uk/foreign-travel-advice/morocco/health",
-   "supports": "Rabies present; stray animals and packs of dogs common; seek medical advice immediately after a bite or scratch.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "UK Health Security Agency, TravelHealthPro: Morocco",
-   "url": "https://travelhealthpro.org.uk/country/155/morocco",
-   "supports": "No yellow fever certificate requirement; proof of polio vaccination may be necessary for some travellers; hepatitis A recommended for all previously unvaccinated travellers; tetanus and routine vaccines up to date.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "US Department of State: Morocco international travel information",
-   "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Morocco.html",
-   "supports": "Six months' passport validity at entry; one blank page; no visa for visits under 90 days; declare large amounts of currency; export of Moroccan currency prohibited.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Government of Canada: Morocco travel advice",
-   "url": "https://travel.gc.ca/destinations/morocco",
-   "supports": "Passport valid six months beyond expected departure; avoid all travel within 20 km of the Algerian border; border with Algeria closed; avoid non-essential travel to Western Sahara; landmines; the Berm.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "German Federal Foreign Office: Morocco travel and safety advice",
-   "url": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080",
-   "supports": "No visa for German citizens up to 90 days; overstaying is an offence and overstayers are stopped at departure; passport valid six months at entry; no entry with an identity card, including charter flights; entry refused with damaged passports or incomplete machine-readable line; no exit on an expired passport; currency declaration from MAD 100,000; at most MAD 2,000 in cash in or out; goods duty-free up to MAD 2,000; plants and seeds banned; drones strictly prohibited and confiscated; drugs punished by up to ten years; Algerian land border closed since 1994; advice against travel to Western Sahara; good private clinics in Rabat, Casablanca, Tangier and Fes.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Accès Maroc: Moroccan e-visa portal",
-   "url": "https://www.acces-maroc.ma/",
-   "supports": "Online e-visa portal with an eligibility check by nationality, country of residence and passport type.",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "DFDS: Tarifa–Tanger Ville ferry",
-   "url": "https://dfds.com/en/passenger-ferries/ferry-crossings/spain-morocco/tarifa-tanger-ville",
-   "supports": "Ferries Tarifa–Tanger Ville and Algeciras–Tanger Med; arrive at the port at least 90 minutes before departure.",
-   "checkedOn": "2026-11-28"
-  }
- ],
- "review": {
-  "status": "drafted",
-  "notes": [
-   "Writer draft 2026-11-28. Pages not opened: consulat.ma visa-regime list (404 on every URL tried), onda.ma (Cloudflare block), douane.gov.ma (request rejected), oncf (empty). acces-maroc.ma renders only template keys; the eligibility-check fields are read from those keys, not from rendered text.",
-   "No official Moroccan list of visa-exempt nationalities could be opened: visa-free status rests on the UK, US and German pages for their own citizens; 'most European, Australian and New Zealand passports' is not sourced on an opened page and the reviewer should source it (smartraveller.gov.au returned nothing) or cut it.",
-   "Medicines: 'doctor's letter in English' comes from Germany's advice to have the need certified in English; the original-packaging advice is general and unsourced. Travel insurance with evacuation is general advice.",
-   "DFDS page also says 'The final departure for this route will be on Sunday, May 4, 2025' without naming which route; the Tarifa–Tanger Ville service is still advertised with up to 16 daily departures. Reviewer: confirm the operators on Tarifa–Tanger Ville and Algeciras–Tanger Med from the port authority. Tanger Med 'east of the city' is general knowledge, no distance given.",
-   "No arrival card rule found on an official page; none is stated.",
-   "Blind editor score not run."
-  ]
- }
 }

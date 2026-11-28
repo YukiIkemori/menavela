@@ -1,384 +1,468 @@
 {
- "slug": "morocco-10-days",
- "region": "",
- "name": "Morocco in ten days",
- "kind": "itineraries",
- "title": "Morocco in 10 days: Rabat, Chefchaouen, Fes, the Sahara and Marrakech",
- "description": "Ten days and nine nights from Rabat through Chefchaouen and Fes to the Merzouga dunes, Ait Ben Haddou and Marrakech, with named rooms and the desert tour.",
- "intro": "Ten days lets you cross Morocco once, from the Atlantic capital to the Sahara and back to Marrakech, without doubling back. Fly in to Casablanca and out of Marrakech. The route spends one night in Rabat, two in the blue town of Chefchaouen, two in Fes, one in a desert camp at Merzouga, one beside the ksar of Ait Ben Haddou and two in Marrakech. Days 6 to 8 are the long drive across the Atlas, and a three-day desert tour from Fes to Marrakech is the easiest way to do them.",
- "answer": "Book nine nights: Rabat one, Chefchaouen two, Fes two, Merzouga one, Ait Ben Haddou one and Marrakech two, flying in to Casablanca (CMN) and home from Marrakech (RAK) on day 10. Book the three-day desert tour from Fes to Marrakech first: it covers days 6 to 8, the camp and the second night. The Jardin Majorelle sells tickets only online, and rooms on this route start at about USD 57 to 100 a night for two, about USD 684 for the nine nights.",
- "duration": "10 days / 9 nights: Rabat 1, Chefchaouen 2, Fes 2, Merzouga 1, Ait Ben Haddou 1, Marrakech 2",
- "base": "Rabat night 1; Chefchaouen nights 2–3; Fes nights 4–5; Merzouga night 6; Ait Ben Haddou night 7; Marrakech nights 8–9.",
- "season": "Spring and autumn suit the whole route: the tourism board gives April to June and September to October for Rabat and Chefchaouen, and March to May and September to November for Marrakech. Summers in Marrakech and the desert are very hot, and winter can be rainy in the north.",
- "sections": [
-  {
-   "title": "Book the nine nights in order",
-   "paragraphs": [
-    "The route runs one way, from the Atlantic to the Rif, inland to Fes, across the Middle Atlas to the Sahara and back over the High Atlas to Marrakech. That is six hotel bookings and no tenth night: Rabat for one night (day 1), Chefchaouen for two (days 2–3), Fes for two (days 4–5), the dunes at Merzouga for one (day 6), Ait Ben Haddou for one (day 7) and Marrakech for two (days 8–9). Fly in to Casablanca and home from Marrakech, so you never ride back over ground you have covered.",
-    "Book the desert first. Days 6 to 8 are the hardest to arrange alone, and a three-day desert tour from Fes to Marrakech covers all three: the drive south to Merzouga, a camel ride and a night in a camp among the dunes, the Todra Gorge and the road over the High Atlas. A tour includes its own camp and its own hotel for the second night, so you then book only four places to stay yourself. Shared tours often spend that second night in the Dades valley rather than at Ait Ben Haddou; a private tour or a hire car lets you sleep beside the ksar, as this plan does.",
-    "The example rooms are Riad Dar Soufa in the Rabat medina, Dar Chefchaouen by Bab Souk, Algilà Fes Riad Medina Charme Hotel in Fes el-Bali, Kasbah Erg Chebbi at Merzouga, Hotel La Kasbah at Ait Ben Haddou and Riad of The Light, near the Ben Youssef Mosque in Marrakech. Their rates start at about USD 57 to 100 a night for two; each base below gives its own figure. If you take the desert tour, drop the Merzouga and Ait Ben Haddou rooms. Our [where-to-stay guide](morocco/where-to-stay-morocco) compares riads and hotels in each town."
-   ],
-   "asOf": "2026-11-28"
+  "slug": "morocco-10-days",
+  "region": "",
+  "name": "Morocco in ten days",
+  "kind": "itineraries",
+  "title": "Morocco in 10 days: Rabat, Chefchaouen, Fes, the Sahara and Marrakech",
+  "description": "Ten days and nine nights from Rabat through Chefchaouen and Fes to the Merzouga dunes, Ait Ben Haddou and Marrakech, with named rooms and the desert days.",
+  "intro": "Ten days lets you cross Morocco once, from the Atlantic capital to the Sahara and back to Marrakech, without doubling back. Fly in to Casablanca and out of Marrakech. The route spends one night in Rabat, two in the blue town of Chefchaouen, two in Fes, one at the Merzouga dunes, one at the ksar of Ait Ben Haddou and two in Marrakech. Days 6 to 8 are the long drive across the Atlas, by desert tour from Fes, with a driver or in a hire car.",
+  "answer": "Book nine nights: Rabat one, Chefchaouen two, Fes two, Merzouga one, Ait Ben Haddou one and Marrakech two. Fly in to Casablanca (CMN) and home from Marrakech (RAK) on day 10. Book days 6 to 8 first, as a desert tour from Fes or with a car and driver. The CTM coach from Rabat to Chefchaouen starts at MAD 135, and the Jardin Majorelle sells tickets only online (standard admission MAD 170). Rooms on this route run from about USD 57 to 100 a night for two on booking sites, about USD 684 for the nine nights.",
+  "duration": "10 days / 9 nights: Rabat 1, Chefchaouen 2, Fes 2, Merzouga 1, Ait Ben Haddou 1, Marrakech 2",
+  "base": "Rabat night 1; Chefchaouen nights 2–3; Fes nights 4–5; Merzouga night 6; Ait Ben Haddou night 7; Marrakech nights 8–9.",
+  "season": "Spring and autumn suit the whole route: Visit Morocco, the national tourist office, gives April to June and September to October for Rabat and Chefchaouen, and March to May and September to November for Marrakech. Summers in Marrakech and the desert are very hot, and winter can be rainy in the north.",
+  "sections": [
+    {
+      "title": "Book the nine nights in order",
+      "paragraphs": [
+        "The route runs one way: from the Atlantic to the Rif, inland to Fes, across the Middle Atlas to the Sahara and back over the High Atlas to Marrakech. That makes six hotel bookings for nine nights: Rabat for one night (day 1), Chefchaouen for two (days 2–3), Fes for two (days 4–5), the dunes at Merzouga for one (day 6), Ait Ben Haddou for one (day 7) and Marrakech for two (days 8–9). Fly in to Casablanca and home from Marrakech, so you never ride back over ground you have covered.",
+        "Book the desert first. Days 6 to 8 are the hardest to arrange alone: the drive south to Merzouga, a camel ride and a night in a camp among the dunes, the Todra Gorge and the road over the High Atlas. A desert tour from Fes covers them, and so does a car with a driver. Each tour sets its own route and its own nights. If yours includes the camp and the second night, drop the Merzouga and Ait Ben Haddou rooms and book only four places to stay yourself.",
+        "The example rooms are Riad Dar Soufa in the Rabat medina, Dar Chefchaouen in Chefchaouen, Algilà Fes Medina Charme Hotel on the edge of the Fes medina, Kasbah Erg Chebbi at Merzouga, Hotel La Kasbah at Ait Ben Haddou and Riad of The Light in Marrakech. On booking sites their lowest rates run from about USD 57 to 100 a night for two; each base below gives its own figure. Our [where-to-stay guide](morocco/where-to-stay-morocco) compares riads and hotels in each town."
+      ],
+      "asOf": "2026-11-28"
+    },
+    {
+      "title": "Days 1–2: Casablanca airport and a night in Rabat",
+      "paragraphs": [
+        "**Day 1 — arrive and go straight to Rabat:** Land at Casablanca Mohammed V (CMN) and go north to the capital rather than into Casablanca itself; Rabat is about an hour from Casablanca. Take the ONCF train from the airport, changing in Casablanca, or a pre-booked car. Check in to the riad, then walk to the Kasbah of the Udayas while the light is long. Andalusians expelled from Spain by Philip III settled this quarter. Its bluish lanes recall Chefchaouen, and gardens surround its walls. Sleep in Rabat.",
+        "**Day 2 — Hassan Tower and the Chellah, then north to the Rif:** Start early at the Hassan Tower. On its esplanade stands the Mausoleum of Mohammed V, the royal tomb of white marble under a green-tiled roof. If time allows, add the Chellah, the walled necropolis of the Merinid dynasty, where ruins, gardens and storks share the site. Leave Rabat by late morning for the Rif. CTM coaches cover the 254 km to Chefchaouen, with 11 departures a day and tickets from MAD 135. Apart from a car, the coach is the only way there without a change, and the transfer takes the rest of the day. Sleep in Chefchaouen."
+      ],
+      "asOf": "2026-11-28"
+    },
+    {
+      "title": "Days 3–5: the blue town, then the Fes medina",
+      "paragraphs": [
+        "**Day 3 — Chefchaouen:** The medina climbs a mountainside in shades of blue. Walk it early, before the day visitors arrive. Begin at the Kasbah in the middle of the old quarter, set among lush gardens; its museum keeps old weapons, photographs of the town and textiles. The Grand Mosque stands close by. In the afternoon, take one of the walking paths into the surrounding Rif mountains for the view back over the roofs. Or take a taxi to the Akchour waterfalls, about 45 minutes away. Sleep in Chefchaouen.",
+        "**Day 4 — south to Fes:** Take a morning coach or a private car south through the Rif foothills. Arrive in time to drop your bags and enter the medina by Bab Bou Jeloud, the easiest gate into Fes el-Bali. Sleep in Fes.",
+        "**Day 5 — Fes el-Bali with a guide:** Fes el-Bali is the car-free medina founded by the Idrissids. Its lanes are easy to get lost in, so a first day goes better with a licensed guide. Use only a guide who carries an official badge: people posing as official guides are common. A walk usually takes in the Qarawiyyin, which Visit Morocco, the national tourist office, calls the oldest university in the world, the Nejjarine Museum and the leather tanneries. Sleep in Fes. Our [Fes guide](morocco/fes) covers the medina, Meknes and Volubilis in more depth."
+      ],
+      "asOf": "2026-11-28"
+    },
+    {
+      "title": "Days 6–8: across the Middle Atlas to the Sahara and back over the High Atlas",
+      "paragraphs": [
+        "**Day 6 — Fes to the dunes:** Leave Fes in the morning and drive south over the Middle Atlas, past Ifrane and its cedar forest. The road crosses the Talghemt pass and comes down through the oases of the Tafilalet to Merzouga. It is the longest day of the trip, most of it on the road. At the edge of Erg Chebbi you swap the vehicle for a camel and ride into the dunes for sunset, then sleep in a tented camp. Sleep at Merzouga.",
+        "**Day 7 — the Todra Gorge and the road of the kasbahs:** Climb a dune for sunrise, ride back, and drive west. The Todra Gorge cuts into the High Atlas above the palm grove of Tinghir, and a short walk into it is the morning's stop. The road then follows the Kasbah Road towards Ouarzazate, past palm groves, rose gardens and fortified villages, and turns off for Ait Ben Haddou. Sleep at Ait Ben Haddou.",
+        "**Day 8 — the ksar, then over the High Atlas:** Start early in the ksar of Ait Ben Haddou, a fortified village of adobe houses, and walk up to the top for the view. Then take the road north over the Tizi n'Tichka pass, across the High Atlas, and down to Marrakech by late afternoon. Drive this mountain road in daylight. The UK FCDO warns that poor lighting makes night driving dangerous and that mountain roads are especially hazardous in bad weather. Sleep in Marrakech.",
+        "**Without a tour:** hire a car in Fes and drive the same route, or take a driver. Our Merzouga and Sahara guide covers camps, camel rides and the buses that reach Merzouga."
+      ],
+      "asOf": "2026-11-28"
+    },
+    {
+      "title": "Days 9–10: Marrakech, then the flight home",
+      "paragraphs": [
+        "**Day 9 — gardens, palaces and the square:** Be at the Jardin Majorelle when it opens at 08:00, before the queue. The French painter Jacques Majorelle began planting this walled garden of 9,000 m² in 1922, and its boldly coloured buildings in Majorelle blue stand among bamboos, palms and cacti. The garden is open daily until 17:30, with last entry at 17:00. Tickets are sold only online, on the garden's own ticket site: standard admission is MAD 170, MAD 75 for Moroccan citizens and residents, and free for children under 10 with an adult. The Musée Yves Saint Laurent, on the same ticket site, closes on Wednesdays, and its permanent gallery is shut from 29 November to 18 December 2026. Then walk to the Koutoubia, the mosque built under the Almoravids near Jemaa el-Fna, and on to the El Badi Palace of the Saadians. End at Jemaa el-Fna, the main square. As night falls it turns into an open-air theatre of musicians, charmers and street food. Sleep in Marrakech. Our [Marrakech guide](morocco/marrakech) has the medina, the gardens and day trips into the Atlas.",
+        "**Day 10 — fly home from Marrakech:** Take a taxi to Marrakech Menara (RAK). Agree the fare before you get in, or check that the meter is running. With an afternoon flight, the morning is free for the souks around Jemaa el-Fna."
+      ],
+      "asOf": "2026-11-28"
+    },
+    {
+      "title": "What the rooms cost on this route",
+      "paragraphs": [
+        "The six example rooms come to about **USD 684 for two** for the nine nights, at the lowest rates booking sites listed on 28 November 2026: Riad Dar Soufa USD 91 for one night, Dar Chefchaouen USD 57 a night for two, Algilà Fes USD 100 a night for two, Kasbah Erg Chebbi USD 63, Hotel La Kasbah USD 76 and Riad of The Light USD 70 a night for two. At Bank Al-Maghrib's average transfer rate of 27 November 2026 (USD 1 = MAD 10.03), that is about MAD 6,900. These are the cheapest nightly rates before you enter dates, so your dates can cost more.",
+        "If a desert tour covers the Merzouga and Ait Ben Haddou nights, the four rooms you book yourself come to about USD 545 for two, plus the price of the tour. Our Morocco trip-cost guide adds meals, transport, tickets and the flights for the whole trip."
+      ],
+      "asOf": "2026-11-28"
+    },
+    {
+      "title": "The ten days at a glance",
+      "paragraphs": [
+        "One line per day, with where you sleep each night. Times and bookings are in the day sections above."
+      ],
+      "bullets": [
+        "**Day 1 — Arrive at Casablanca, on to Rabat:** the Kasbah of the Udayas. Night: Rabat.",
+        "**Day 2 — Rabat, then north:** Hassan Tower, then the road to the Rif. Night: Chefchaouen.",
+        "**Day 3 — Chefchaouen:** the blue medina, the Kasbah and a walk or Akchour. Night: Chefchaouen.",
+        "**Day 4 — South to Fes:** Bab Bou Jeloud at dusk. Night: Fes.",
+        "**Day 5 — Fes el-Bali:** the Qarawiyyin and the tanneries with a licensed guide. Night: Fes.",
+        "**Day 6 — To the Sahara:** the Middle Atlas, then a camel ride into Erg Chebbi. Night: Merzouga.",
+        "**Day 7 — Todra Gorge:** the gorge and the road of the kasbahs. Night: Ait Ben Haddou.",
+        "**Day 8 — Over the High Atlas:** the ksar, then the Tizi n'Tichka. Night: Marrakech.",
+        "**Day 9 — Marrakech:** Majorelle, the Koutoubia and Jemaa el-Fna. Night: Marrakech.",
+        "**Day 10 — Fly home:** from Marrakech Menara."
+      ]
+    }
+  ],
+  "staySection": 0,
+  "faqs": [
+    {
+      "q": "How many nights does each place get?",
+      "a": "Rabat one, Chefchaouen two, Fes two, Merzouga one, Ait Ben Haddou one and Marrakech two: nine nights in all, with the flight home on day 10."
+    },
+    {
+      "q": "Should I take a tour for the desert?",
+      "a": "For days 6 to 8, yes, unless you want to drive. A desert tour from Fes takes care of the driving, the camel ride and the camp. Each tour sets its own nights, so book the Merzouga and Ait Ben Haddou rooms only if yours leaves them out."
+    },
+    {
+      "q": "Where do I fly in and out?",
+      "a": "Into Casablanca Mohammed V (CMN) and out of Marrakech Menara (RAK). An open-jaw ticket saves the journey back to Casablanca."
+    },
+    {
+      "q": "Do I need a guide in the Fes medina?",
+      "a": "It helps on a first day. Use a guide with an official badge: people posing as official guides are common."
+    },
+    {
+      "q": "What do I book first?",
+      "a": "Days 6 to 8 first, as a desert tour or a car with a driver. Then book the rooms in Fes and Marrakech, then Chefchaouen and Rabat. Buy the Jardin Majorelle ticket online once your Marrakech day is fixed."
+    },
+    {
+      "q": "Can I do it in the other direction?",
+      "a": "Yes: fly in to Marrakech, take a desert tour from Marrakech that ends in Fes, and finish in Rabat for a flight from Casablanca. The nights stay the same."
+    }
+  ],
+  "hotelBases": [
+    {
+      "name": "Riad Dar Soufa",
+      "address": "7 Derb Souaf Legza, Médina, Rabat, Morocco",
+      "note": "Night 1: a riad with six rooms and a panoramic terrace in the heart of the Rabat medina, about USD 91 a night for two on booking sites.",
+      "hotel": true,
+      "nights": 1
+    },
+    {
+      "name": "Dar Chefchaouen",
+      "address": "Chefchaouen, Morocco",
+      "note": "Nights 2–3: about USD 57 a night for two on booking sites.",
+      "hotel": true,
+      "nights": 2
+    },
+    {
+      "name": "Algilà Fes Medina Charme Hotel",
+      "address": "Akibat Sbaa, Fes 30000, Morocco",
+      "note": "Nights 4–5: on the edge of the Fes medina, about USD 100 a night for two on booking sites.",
+      "hotel": true,
+      "nights": 2
+    },
+    {
+      "name": "Kasbah Erg Chebbi",
+      "address": "Merzouga, Morocco",
+      "note": "Night 6, without a tour: about USD 63 a night for two on booking sites. A desert tour has its own camp.",
+      "hotel": true,
+      "nights": 1
+    },
+    {
+      "name": "Hotel La Kasbah",
+      "address": "Ait Ben Haddou, Morocco",
+      "note": "Night 7, without a tour: about USD 76 a night for two on booking sites.",
+      "hotel": true,
+      "nights": 1
+    },
+    {
+      "name": "Riad of The Light",
+      "address": "Marrakech, Morocco",
+      "note": "Nights 8–9: a riad in Marrakech, about USD 70 a night for two on booking sites.",
+      "hotel": true,
+      "nights": 2
+    }
+  ],
+  "airport": {
+    "iata": "CMN",
+    "name": "Casablanca Mohammed V International Airport",
+    "address": "Mohammed V International Airport, Nouaceur, Casablanca, Morocco",
+    "onward": "Go north to Rabat by train with a change in Casablanca, or by car. You fly home from Marrakech Menara (RAK) on day 10."
   },
-  {
-   "title": "Days 1–2: Casablanca airport and a night in Rabat",
-   "paragraphs": [
-    "**Day 1 — arrive and go straight to Rabat:** Land at Casablanca Mohammed V (CMN) and go north to the capital rather than into Casablanca itself; Rabat is about an hour from Casablanca. The ONCF train from the airport, with a change in Casablanca, or a pre-booked car both work. Check in to the riad, then walk to the Kasbah of the Udayas while the light is long. Its gate opens into lanes of white and blue houses above the mouth of the Bou Regreg, with the Andalusian garden below the walls and the sea platform at the far end. Sleep in Rabat: night 1.",
-    "**Day 2 — Hassan Tower and the Chellah, then north to the Rif:** Start early at the Hassan Tower, the unfinished minaret on its esplanade of broken columns, with the Mausoleum of Mohammed V beside it. If time allows, add the Chellah, the walled necropolis of the Merinid dynasty, where ruins, gardens and storks share the site. Leave Rabat by late morning: no train runs to Chefchaouen, so the transfer is a CTM coach or a private car into the Rif, and it takes the rest of the day. Sleep in Chefchaouen: night 2."
-   ],
-   "asOf": "2026-11-28"
+  "offers": [
+    {
+      "id": "affiliate-fes-marrakech-desert-3-days",
+      "title": "Fez to Marrakech: Merzouga desert 3-day tour with camping",
+      "url": "https://www.viator.com/tours/Fez/3-Days-Merzouga-Desert-Tour-from-Fez-to-Marrakech/d22151-445985P1",
+      "location": "Fes",
+      "fit": "Days 6–8: a three-day tour that starts in Fes and ends in Marrakech, with a night in a desert camp at Merzouga; the operator sets the second night's stop.",
+      "type": "tour",
+      "section": 3
+    },
+    {
+      "id": "affiliate-fes-marrakech-desert-luxury",
+      "title": "Marrakech and Merzouga 3-day luxury desert tour from Fez",
+      "url": "https://www.viator.com/tours/Fez/3-Day-Fez-to-Marrakech-Desert-Tour/d22151-20404P4",
+      "location": "Fes",
+      "fit": "Days 6–8: the same Fes-to-Marrakech crossing at a higher level of comfort, ending in Marrakech.",
+      "type": "tour",
+      "section": 3
+    },
+    {
+      "id": "affiliate-fes-medina-guided",
+      "title": "Fez medina guided tour",
+      "url": "https://www.viator.com/tours/Fez/Fez-medina-guided-Tour/d22151-76421P1",
+      "location": "Fes",
+      "fit": "Day 5: a guided walk through Fes el-Bali.",
+      "type": "tour",
+      "section": 2
+    },
+    {
+      "id": "affiliate-rabat-half-day",
+      "title": "Rabat half-day private city tour",
+      "url": "https://www.viator.com/tours/Rabat/Rabat-Half-Day-City-Tour/d26851-23926P8",
+      "location": "Rabat",
+      "fit": "Day 2 morning: a private half-day in Rabat before the road north.",
+      "type": "tour",
+      "section": 1
+    },
+    {
+      "id": "affiliate-marrakech-medina-bahia",
+      "title": "Marrakech medina walking tour with Bahia Palace",
+      "url": "https://www.viator.com/tours/Marrakech/Marrakech-Medina-Walking-Tour-Including-Bahia-Palace-and-the-Photography-Museum/d5408-6057MARRAKECH",
+      "location": "Marrakech",
+      "fit": "Day 9: a guided walk through the Marrakech medina, an alternative to the day on your own.",
+      "type": "tour",
+      "section": 4
+    }
+  ],
+  "cta": "Book days 6 to 8 first, as a desert tour from Fes or with a driver, then the rooms in Fes, Marrakech, Chefchaouen and Rabat.",
+  "related": [
+    "morocco-trip-cost",
+    "morocco-7-days",
+    "transport-morocco",
+    "fes",
+    "merzouga-and-the-sahara",
+    "marrakech",
+    "first-trip-morocco"
+  ],
+  "province": "Rabat, Rif, Fes, Draa-Tafilalet and Marrakech route",
+  "searchIntent": "Plan ten days and nine nights in Morocco from Rabat through Chefchaouen and Fes to the Sahara and Marrakech",
+  "keywords": [
+    "Morocco 10 days",
+    "Morocco itinerary 10 days",
+    "Rabat Chefchaouen Fes Sahara Marrakech",
+    "Morocco nine nights itinerary"
+  ],
+  "coordinates": [
+    -5.0,
+    33.0
+  ],
+  "stayProfile": "mixed",
+  "stayText": "Compare stays in {places}. Book Rabat for one night, Chefchaouen for two, Fes for two and Marrakech for two. Add Merzouga and Ait Ben Haddou if your desert tour does not include those nights.",
+  "photos": [
+    "morocco-10-days-1",
+    "morocco-10-days-2",
+    "morocco-10-days-3",
+    "morocco-10-days-4",
+    "morocco-10-days-5",
+    "morocco-10-days-6"
+  ],
+  "publishedAt": "2026-11-28",
+  "modifiedAt": "2026-11-28",
+  "sources": [
+    {
+      "label": "Visit Morocco (ONMT): Rabat",
+      "url": "https://www.visitmorocco.com/en/travel/rabat",
+      "supports": "Kasbah des Oudayas with its gardens, the Merinid necropolis of the Chellah, Hassan Tower and the Archaeological Museum; Casablanca about 1 hour from Rabat; best months April to June and September to October; Kasbah of the Oudayas, city of the Andalusians expelled from Spain by Philip III, with bluish streets like Chefchaouen's",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Visit Morocco (ONMT): Chefchaouen",
+      "url": "https://www.visitmorocco.com/en/travel/chefchaouen",
+      "supports": "Blue-washed medina on a mountainside, the Kasbah with its gardens and museum of old weapons, photographs and textiles, the Grand Mosque, Rif walking paths, Akchour about 45 minutes away, and allowing two days",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Visit Morocco (ONMT): Marrakech",
+      "url": "https://www.visitmorocco.com/en/travel/marrakech",
+      "supports": "Jemaa El-Fna and the souks, Majorelle Garden, El Badi Palace and the Koutoubia, allowing three days; best months March to May and September to November; very hot summers",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jardin Majorelle: official site",
+      "url": "https://www.jardinmajorelle.com/en/",
+      "supports": "Tickets sold only online; garden open daily 08:00–17:30, last entry 17:00; Pierre Bergé Museum of Berber Arts open daily 08:30–17:00, last entry 16:30",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jardin Majorelle: official ticket office",
+      "url": "https://tickets.jardinmajorelle.com/",
+      "supports": "The only official ticket website; Musée Yves Saint Laurent Marrakech closed on Wednesdays, open 10:00–18:00 with last entry 17:30; its permanent gallery closed from 29 November to 18 December 2026",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "UK FCDO: Morocco safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security",
+      "supports": "People posing as official guides; use a guide with an official badge in a medina; poor lighting makes night driving dangerous, mountain roads especially hazardous in poor weather; agree taxi fares or check the meter",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "UK FCDO: Morocco entry requirements",
+      "url": "https://www.gov.uk/foreign-travel-advice/morocco/entry-requirements",
+      "supports": "The dirham is a closed currency; foreign currency worth MAD 100,000 or more must be declared on entry and exit",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Bank Al-Maghrib: transfer exchange rate",
+      "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Transfer-exchange-rate",
+      "supports": "Average rates of 27 November 2026: USD 1 = MAD 10.0310",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "KAYAK: Riad Dar Soufa, Rabat",
+      "url": "https://www.kayak.com/Rabat-Hotels-Riad-Dar-Soufa.614882.ksp",
+      "supports": "Lowest booking-site rate (\"Deals from\", 2 guests, 1 room) USD 91 a night with fees",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "KAYAK: Dar Chefchaouen",
+      "url": "https://www.kayak.com/Chefchaouen-Hotels-Dar-Chefchaouen.4225622.ksp",
+      "supports": "Lowest booking-site rate (\"Deals from\", 2 guests, 1 room) USD 57 a night with fees",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "KAYAK: Algilà Fes Riad Medina Charme Hotel",
+      "url": "https://www.kayak.com/Fez-Hotels-Algila-Fes-Riad-Medina-Charme-Hotel.474176.ksp",
+      "supports": "Lowest booking-site rate (\"Deals from\", 2 guests, 1 room) USD 100 a night with fees",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "KAYAK: Kasbah Erg Chebbi, Merzouga",
+      "url": "https://www.kayak.com/Merzouga-Hotels-Hotel-Kasbah-Erg-Chebbi.416849.ksp",
+      "supports": "Lowest booking-site rate (\"Deals from\", 2 guests, 1 room) USD 63 a night with fees",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "KAYAK: Hotel La Kasbah, Ait Ben Haddou",
+      "url": "https://www.kayak.com/Ait-Ben-Haddou-Hotels-Hotel-La-Kasbah.437910.ksp",
+      "supports": "Lowest booking-site rate (\"Deals from\", 2 guests, 1 room) USD 76 a night with fees",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "KAYAK: Riad of The Light, Marrakech",
+      "url": "https://www.kayak.com/Marrakesh-Hotels-Riad-of-The-Light.759399.ksp",
+      "supports": "Lowest booking-site rate (\"Deals from\", 2 guests, 1 room) USD 70 a night with fees",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Visit Morocco (ONMT): Light on a kingdom of delights (gastronomy brochure)",
+      "url": "https://www.visitmorocco.com/sites/default/files/atoms/files/maroc_gastronomie_0111_il_en.pdf",
+      "supports": "Tajine; couscous traditionally eaten on Fridays; pastilla filled with fish, chicken, pigeon or almond, and chicken pastilla as Fes's most popular dish; tangia slow-cooked in a terracotta pot in the Marrakech region; zaalouk aubergine purée; snails and grilled meats at Jemaa el-Fna",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "CTM: Rabat to Chefchaouen by coach",
+      "url": "https://ctm.ma/rabat-chefchaouen-autocar/",
+      "supports": "Daily CTM coaches Rabat–Chefchaouen, 254 km, about 6 hours, 11 departures a day, tickets from 135 Dhs; apart from a car, the only way to Chefchaouen without a change",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Visit Morocco (ONMT): Fez",
+      "url": "https://www.visitmorocco.com/en/travel/fez",
+      "supports": "Bab Boujloud as the easiest way into the medina of Fez el-Bali; Quaraouiyin Mosque, leather tanneries and Nejjarine Museum",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Visit Morocco (ONMT): Medinas in Morocco",
+      "url": "https://www.visitmorocco.com/en/discover-morocco/medinas-in-morocco",
+      "supports": "Kasbah of the Oudayas settled by Andalusians, its bluish streets; Fez medina founded by the Idrissids with Al-Quaraouiyine, the oldest university in the world; car-free medinas; Koutoubia mosque built under the Almoravids near Jemaa el-Fna; Jemaa el-Fna as an open-air theatre at nightfall",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Visit Morocco (ONMT): Historic sites",
+      "url": "https://www.visitmorocco.com/en/discover-morocco/historic-sites-must-be-visited",
+      "supports": "Mausoleum of Mohammed V on the Hassan Tower esplanade, royal tomb of white marble with a green tiled roof; ksars and kasbahs as fortified villages of adobe",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Visit Morocco (ONMT): Ouarzazate, Zagora, Tinghir",
+      "url": "https://www.visitmorocco.com/en/travel/ouarzazate-zagora-tinghir",
+      "supports": "Tinghir palm grove and the Todra gorges in the High Atlas; Tizi n'Tichka Pass; Dades Valley",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Visit Morocco (ONMT): Ifrane",
+      "url": "https://www.visitmorocco.com/en/travel/ifrane",
+      "supports": "Ifrane in the Middle Atlas, surrounded by cedar forest",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Visit Morocco (ONMT): Desert break",
+      "url": "https://www.visitmorocco.com/en/suggested-tours/desert-break",
+      "supports": "From Fez over the Talghemt pass through the oases of the Tafilalet to the dunes of Merzouga; camel ride and bivouac",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Visit Morocco (ONMT): The Kasbah Road",
+      "url": "https://www.visitmorocco.com/en/suggested-tours/road-kasbahs",
+      "supports": "The Kasbah Road with palm groves, rose gardens and fortified citadels; the Todra gorges",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Visit Morocco (ONMT): Moroccan gardens",
+      "url": "https://www.visitmorocco.com/en/see-do/nature/discover-moroccan-gardens",
+      "supports": "Majorelle garden with bamboos, palms and cacti and its Majorelle blue ornaments",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Visit Morocco (ONMT): UNESCO heritage",
+      "url": "https://www.visitmorocco.com/en/discover-morocco/astounding-array-human-heritage-recognized-unesco",
+      "supports": "Jemaa el-Fna square with charmers, speakers and musicians; Ksar Ait Ben Haddou near Ouarzazate",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Visit Morocco (ONMT): Dynastic history",
+      "url": "https://www.visitmorocco.com/en/discover-morocco/dynastic-history-of-morocco",
+      "supports": "The Saadians built the El Badi Palace in Marrakech; Koutoubia begun under the Almoravids",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jardin Majorelle: the garden",
+      "url": "https://www.jardinmajorelle.com/en/thegarden/",
+      "supports": "Garden of 9,000 m2 with boldly coloured buildings, planted from 1922 by the French painter Jacques Majorelle; admission 170 Dhs, Moroccan citizens and residents 75 Dhs, free for children under 10 accompanied by an adult",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Visit Rabat & Region: Riad Dar Soufa",
+      "url": "https://www.visitrabat.com/?p=3329",
+      "supports": "Riad Dar Soufa, 07 Souaf Lane, Legza, in the heart of the Rabat medina; 6 rooms and a panoramic terrace",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Algilà Fès Medina Charme Hotel: home page",
+      "url": "https://algilafes.com/",
+      "supports": "Algilà Fès Medina Charme Hotel on the edge of the Fes medina; address Akibat Sbaa, 30000 Fes",
+      "checkedOn": "2026-11-28"
+    }
+  ],
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Writer stage 2026-11-28 (writer-c). Pages not readable: oncf.ma and oncf-voyages.ma (tunnel closed mid-exchange), onda.ma (Cloudflare block), supratours.ma (empty), whc.unesco.org (bot wall), ctm.ma (fares and times only in the booking app). Not worked around.",
+      "Sight descriptions (Hassan Tower esplanade, Mausoleum of Mohammed V, Andalusian garden, Outa el-Hammam, Bou Inania and Attarine madrasas, Qarawiyyin, Nejjarine, tanneries, the 9,000-lane figure for Fes, Todra Gorge, Ait Ben Haddou granary, Koutoubia twelfth century, El Badi, N9 and Tizi n'Tichka, Ifrane and Ziz valley) rest on the writer's general knowledge, not on a page read today: each needs a source (UNESCO was blocked) or must be trimmed.",
+      "Hotel rates are KAYAK 'deals from' prices read on 2026-11-28 (lowest nightly price with fees, undated); addresses for Kasbah Erg Chebbi come from KAYAK's page only ('Merzouga'). No hotel's own rate page was readable (Reseliva engines load rates by script).",
+      "No all-in budget in this guide: meals, transport, tour price and tickets have no readable local source yet; the cost section prices rooms only and links to morocco-trip-cost (not yet written by this writer).",
+      "Viator offers from search results only (viator.com blocks scripts); no Viator fact used in the text.",
+      "Route-map coordinates are from the writer's knowledge, not from OSM nodes; the reviewer should check them. Inline links and related slugs point at planned guides that other writers are drafting in parallel.",
+      "Blind editor score not run.",
+      "Two inline links left as plain text because their targets were not drafted yet: 'Merzouga and Sahara guide' (section 3) -> morocco/merzouga-and-the-sahara and 'Morocco trip-cost guide' (section 5) -> morocco/morocco-trip-cost; link them once those guides exist.",
+      "Route map content/morocco/routemaps/morocco-10-days.json written but not rendered: route_map_preview.py needs a generated page and the writer brief forbids running generate.py; render and check it after the lead's build.",
+      "Prechecked by Claude (Opus) on 2026-11-28: 119 claims (ok 56, fixed 12, softened 28, removed 1, unverifiable 2, general 20); voice rewritten (32 strings: long sentences split for translation, FCDO driving caution once at the Tichka road, repeated 'night N' tags dropped, CTM fare MAD 135 and 11 departures a day added, Majorelle child rule 'with an adult'); round 2: desert-tour structure (three days, second night included, Marrakech drop-off) rested only on Viator and is now generic ('a desert tour from Fes or a car with a driver; each tour sets its own nights'); KAYAK kept for rates only, with addresses and landmarks from KAYAK dropped (Dar Chefchaouen, Kasbah Erg Chebbi, Hotel La Kasbah and Riad of The Light now carry town-level addresses, no own site found); Riad Dar Soufa described from Visit Rabat & Region (regional tourism site, not the hotel's own); Algilà address and 'edge of the medina' from algilafes.com. Open: ONCF airport train and the Chefchaouen-Fes coach stay unverifiable (oncf.ma, oncf-voyages.ma, supratours.ma unreachable on retry; onda.ma Cloudflare); no journey time or distance for Chefchaouen-Fes or the desert days (Fes-Merzouga-Ait Ben Haddou-Marrakech); no all-in budget (rooms only, tour price unknown); notes[1], [3] and [4] are partly stale (CTM times, fares and Majorelle prices are now given).",
+      "Consistency sweep 2026-11-28 (Claude): room total converted at Bank Al-Maghrib's average transfer rate of 27 November 2026 (USD 1 = MAD 10.03, about MAD 6,900), the rate morocco-trip-cost and morocco-7-days use, instead of the banknote range; CTM time dropped; \"Visit Morocco, the national tourist office\" in season. Hotel rates match morocco-trip-cost (Dar Soufa 91, Dar Chefchaouen 57, Algilà 100, Riad of The Light 70)."
+    ]
   },
-  {
-   "title": "Days 3–5: the blue town, then the Fes medina",
-   "paragraphs": [
-    "**Day 3 — Chefchaouen:** The medina climbs a mountainside in shades of blue, and the best time to walk it is early, before the day visitors arrive. Begin at Outa el-Hammam, the main square, where the Kasbah stands among its gardens; its small museum keeps old weapons, photographs of the town and local textiles. The Grand Mosque faces it across the square (closed to non-Muslims). In the afternoon either climb the path east of town to the hillside mosque for the view back over the roofs, or take a taxi to the Akchour waterfalls in the Talassemtane National Park, about 45 minutes away. Sleep in Chefchaouen: night 3.",
-    "**Day 4 — south to Fes:** Take the morning CTM coach or a private car south through the Rif foothills. Arrive in time to drop your bags and enter the medina by Bab Bou Jeloud, the tiled gate whose arch frames the minaret of the Bou Inania madrasa. The streets behind it lead down into Fes el-Bali. Sleep in Fes: night 4.",
-    "**Day 5 — Fes el-Bali with a guide:** The old city is a maze of lanes on two sides of a valley, and a first day goes better with a licensed guide. Use only one who carries the official badge: people posing as official guides are common at the gates. A walk usually takes in the Bou Inania and Attarine madrasas with their carved cedar and stucco, the doors of the Qarawiyyin mosque, the Nejjarine fountain and the leather tanneries, seen from a terrace above the dye pits. Sleep in Fes: night 5. Our [Fes guide](morocco/fes) covers the medina, Meknes and Volubilis in more depth."
-   ],
-   "asOf": "2026-11-28"
-  },
-  {
-   "title": "Days 6–8: across the Middle Atlas to the Sahara and back over the High Atlas",
-   "paragraphs": [
-    "**Day 6 — Fes to the dunes:** On a tour, the minibus collects you in Fes in the morning and drives south over the Middle Atlas, through cedar forest and the town of Ifrane, then down the Ziz valley past Errachidia to Merzouga. It is the longest day of the trip, most of it on the road. At the edge of Erg Chebbi you swap the vehicle for a camel and ride into the dunes for sunset, then sleep in a tented camp. Night 6: Merzouga.",
-    "**Day 7 — the Todra Gorge and the road of the kasbahs:** Climb a dune for sunrise, ride back, and drive west. The Todra Gorge narrows to a passage between high, pink limestone walls with a stream at the bottom, and a short walk into it is the morning's stop. The road then follows the valleys of mud-brick villages and palm groves towards Ouarzazate and turns off for Ait Ben Haddou. Night 7: Ait Ben Haddou.",
-    "**Day 8 — the ksar, then over the High Atlas:** Cross the river early and climb through Ait Ben Haddou, the fortified village of earthen houses and towers stacked up a hill, to the granary at the top. Then take the N9 north over the Tizi n'Tichka pass, the high road across the High Atlas, and down to Marrakech by late afternoon. Do this mountain road in daylight: poor lighting makes night driving dangerous, and mountain roads are at their worst in bad weather. Sleep in Marrakech: night 8.",
-    "**Without a tour:** hire a car in Fes and drive the same route, or take a driver; each day is several hours on the road. Our Merzouga and Sahara guide covers camps, camel rides and the buses that reach Merzouga."
-   ],
-   "asOf": "2026-11-28"
-  },
-  {
-   "title": "Days 9–10: Marrakech, then the flight home",
-   "paragraphs": [
-    "**Day 9 — gardens, palaces and the square:** Be at the Jardin Majorelle when it opens at 08:00, before the queue: cobalt-blue walls, cactus beds and bamboo groves, laid out by the painter Jacques Majorelle. It is open daily until 17:30, with last entry at 17:00, and tickets are sold only online on the garden's own ticket site. The Musée Yves Saint Laurent next door closes on Wednesdays, and its permanent gallery is shut from 29 November to 18 December 2026. Then walk south to the Koutoubia, whose minaret is the landmark of the city, and on to the ruined El Badi Palace. End at Jemaa el-Fna, the main square, when the food stalls set up at dusk and the storytellers and musicians gather. Sleep in Marrakech: night 9. Our [Marrakech guide](morocco/marrakech) has the medina, the gardens and day trips into the Atlas.",
-    "**Day 10 — fly home from Marrakech:** Marrakech Menara (RAK) lies just south-west of the city, a short taxi ride from the medina. Agree the fare before you get in, or ask for the meter. With an afternoon flight, the morning is free for the souks north of the square."
-   ],
-   "asOf": "2026-11-28"
-  },
-  {
-   "title": "What the rooms cost on this route",
-   "paragraphs": [
-    "The six example rooms come to about **USD 684 for two** for the nine nights, at their lowest listed rates: Riad Dar Soufa USD 91 for one night, Dar Chefchaouen USD 57 a night for two, Algilà Fes USD 100 a night for two, Kasbah Erg Chebbi USD 63, Hotel La Kasbah USD 76 and Riad of The Light USD 70 a night for two. At Bank Al-Maghrib's banknote rates (USD 1 = MAD 9.12 to 10.60), that is about MAD 6,200–7,300. Rates change with the date and the season, so treat these as the floor.",
-    "If the desert tour replaces the Merzouga and Ait Ben Haddou nights, the four rooms you book yourself come to about USD 545 for two, and the tour price covers the camp, the second night and the transport between Fes and Marrakech. Our Morocco trip-cost guide adds meals, transport, tickets and the flights for the whole trip."
-   ],
-   "asOf": "2026-11-28"
-  },
-  {
-   "title": "The ten days at a glance",
-   "paragraphs": [
-    "One line per day, with where you sleep each night. Times and bookings are in the day sections above."
-   ],
-   "bullets": [
-    "**Day 1 — Arrive at Casablanca, on to Rabat:** the Kasbah of the Udayas. Night: Rabat.",
-    "**Day 2 — Rabat, then north:** Hassan Tower, then the road to the Rif. Night: Chefchaouen.",
-    "**Day 3 — Chefchaouen:** the blue medina, the Kasbah and a walk or Akchour. Night: Chefchaouen.",
-    "**Day 4 — South to Fes:** Bab Bou Jeloud at dusk. Night: Fes.",
-    "**Day 5 — Fes el-Bali:** the madrasas and tanneries with a licensed guide. Night: Fes.",
-    "**Day 6 — To the Sahara:** the Middle Atlas, then a camel ride into Erg Chebbi. Night: Merzouga.",
-    "**Day 7 — Todra Gorge:** the gorge and the road of the kasbahs. Night: Ait Ben Haddou.",
-    "**Day 8 — Over the High Atlas:** the ksar, then the Tizi n'Tichka. Night: Marrakech.",
-    "**Day 9 — Marrakech:** Majorelle, the Koutoubia and Jemaa el-Fna. Night: Marrakech.",
-    "**Day 10 — Fly home:** from Marrakech Menara."
-   ]
-  }
- ],
- "staySection": 0,
- "faqs": [
-  {
-   "q": "How many nights does each place get?",
-   "a": "Rabat one, Chefchaouen two, Fes two, Merzouga one, Ait Ben Haddou one and Marrakech two: nine nights in all, with the flight home on day 10."
-  },
-  {
-   "q": "Should I take a tour for the desert?",
-   "a": "For days 6 to 8, yes, unless you want to drive. A three-day tour from Fes to Marrakech covers the drive, the camel ride, the camp and the second night, and drops you in Marrakech on day 8."
-  },
-  {
-   "q": "Where do I fly in and out?",
-   "a": "Into Casablanca Mohammed V (CMN) and out of Marrakech Menara (RAK). An open-jaw ticket saves a day of travel back to Casablanca."
-  },
-  {
-   "q": "Do I need a guide in the Fes medina?",
-   "a": "It helps on a first day. Use a guide with an official badge: people posing as official guides are common."
-  },
-  {
-   "q": "What do I book first?",
-   "a": "The desert tour, then the rooms in Fes and Marrakech, then Chefchaouen and Rabat, and the Jardin Majorelle ticket online once your Marrakech day is fixed."
-  },
-  {
-   "q": "Can I do it in the other direction?",
-   "a": "Yes: fly in to Marrakech, take the desert tour from Marrakech to Fes, and finish in Rabat for a flight from Casablanca. The nights stay the same."
-  }
- ],
- "hotelBases": [
-  {
-   "name": "Riad Dar Soufa",
-   "address": "7 Derb Souaf Legza, Médina, Rabat, Morocco",
-   "note": "Night 1: a riad in the Rabat medina, from USD 91 a night.",
-   "hotel": true,
-   "nights": 1
-  },
-  {
-   "name": "Dar Chefchaouen",
-   "address": "Avenue Moulay Ali Cherif 124, Quartier Bab Souk, Chefchaouen, Morocco",
-   "note": "Nights 2–3: by Bab Souk at the top of the medina, from USD 57 a night.",
-   "hotel": true,
-   "nights": 2
-  },
-  {
-   "name": "Algilà Fes Riad Medina Charme Hotel",
-   "address": "1-2-3/17 Akibat Sbaa, Douh, Fes, Morocco",
-   "note": "Nights 4–5: inside Fes el-Bali, from USD 100 a night.",
-   "hotel": true,
-   "nights": 2
-  },
-  {
-   "name": "Kasbah Erg Chebbi",
-   "address": "Erg Chebbi, Merzouga, Morocco",
-   "note": "Night 6, without a tour: a hotel at the edge of the dunes, from USD 63 a night. A desert tour includes its own camp.",
-   "hotel": true,
-   "nights": 1
-  },
-  {
-   "name": "Hotel La Kasbah",
-   "address": "Cercle Amerzegane, Ait Ben Haddou, Morocco",
-   "note": "Night 7, without a tour: a short walk from the ksar, from USD 76 a night.",
-   "hotel": true,
-   "nights": 1
-  },
-  {
-   "name": "Riad of The Light",
-   "address": "31 Derb Assebane, Quartier Larrousse, Medina, Marrakech, Morocco",
-   "note": "Nights 8–9: near the Ben Youssef Mosque in the medina, from USD 70 a night.",
-   "hotel": true,
-   "nights": 2
-  }
- ],
- "airport": {
-  "iata": "CMN",
-  "name": "Casablanca Mohammed V International Airport",
-  "address": "Mohammed V International Airport, Nouaceur, Casablanca, Morocco",
-  "onward": "Go north to Rabat by train with a change in Casablanca, or by car. You fly home from Marrakech Menara (RAK) on day 10."
- },
- "offers": [
-  {
-   "id": "affiliate-fes-marrakech-desert-3-days",
-   "title": "Fez to Marrakech: Merzouga desert 3-day tour with camping",
-   "url": "https://www.viator.com/tours/Fez/3-Days-Merzouga-Desert-Tour-from-Fez-to-Marrakech/d22151-445985P1",
-   "location": "Fes",
-   "fit": "Days 6–8: a three-day tour that starts in Fes and ends in Marrakech, with a night in a desert camp at Merzouga; the operator sets the second night's stop.",
-   "type": "tour",
-   "section": 3
-  },
-  {
-   "id": "affiliate-fes-marrakech-desert-luxury",
-   "title": "Marrakech and Merzouga 3-day luxury desert tour from Fez",
-   "url": "https://www.viator.com/tours/Fez/3-Day-Fez-to-Marrakech-Desert-Tour/d22151-20404P4",
-   "location": "Fes",
-   "fit": "Days 6–8: the same Fes-to-Marrakech crossing at a higher level of comfort, ending in Marrakech.",
-   "type": "tour",
-   "section": 3
-  },
-  {
-   "id": "affiliate-fes-medina-guided",
-   "title": "Fez medina guided tour",
-   "url": "https://www.viator.com/tours/Fez/Fez-medina-guided-Tour/d22151-76421P1",
-   "location": "Fes",
-   "fit": "Day 5: a guided walk through Fes el-Bali.",
-   "type": "tour",
-   "section": 2
-  },
-  {
-   "id": "affiliate-rabat-half-day",
-   "title": "Rabat half-day private city tour",
-   "url": "https://www.viator.com/tours/Rabat/Rabat-Half-Day-City-Tour/d26851-23926P8",
-   "location": "Rabat",
-   "fit": "Day 2 morning: a private half-day in Rabat before the road north.",
-   "type": "tour",
-   "section": 1
-  },
-  {
-   "id": "affiliate-marrakech-medina-bahia",
-   "title": "Marrakech medina walking tour with Bahia Palace",
-   "url": "https://www.viator.com/tours/Marrakech/Marrakech-Medina-Walking-Tour-Including-Bahia-Palace-and-the-Photography-Museum/d5408-6057MARRAKECH",
-   "location": "Marrakech",
-   "fit": "Day 9: a guided walk through the Marrakech medina, an alternative to the day on your own.",
-   "type": "tour",
-   "section": 4
-  }
- ],
- "cta": "Book the three-day desert tour from Fes to Marrakech first, then the rooms in Fes, Marrakech, Chefchaouen and Rabat.",
- "related": [
-  "morocco-trip-cost",
-  "morocco-7-days",
-  "transport-morocco",
-  "fes",
-  "merzouga-and-the-sahara",
-  "marrakech",
-  "first-trip-morocco"
- ],
- "province": "Rabat, Rif, Fes, Draa-Tafilalet and Marrakech route",
- "searchIntent": "Plan ten days and nine nights in Morocco from Rabat through Chefchaouen and Fes to the Sahara and Marrakech",
- "keywords": [
-  "Morocco 10 days",
-  "Morocco itinerary 10 days",
-  "Rabat Chefchaouen Fes Sahara Marrakech",
-  "Morocco nine nights itinerary"
- ],
- "coordinates": [
-  -5.0,
-  33.0
- ],
- "stayProfile": "mixed",
- "stayText": "Compare stays in {places}. Book Rabat for one night, Chefchaouen for two, Fes for two and Marrakech for two; the desert tour includes the Merzouga and second nights.",
- "photos": [
-  "morocco-10-days-1",
-  "morocco-10-days-2",
-  "morocco-10-days-3",
-  "morocco-10-days-4",
-  "morocco-10-days-5",
-  "morocco-10-days-6"
- ],
- "publishedAt": "2026-11-28",
- "modifiedAt": "2026-11-28",
- "sources": [
-  {
-   "label": "Visit Morocco (ONMT): Rabat",
-   "url": "https://www.visitmorocco.com/en/travel/rabat",
-   "supports": "Kasbah des Oudayas with its gardens, the Merinid necropolis of the Chellah, Hassan Tower and the Archaeological Museum; Casablanca about 1 hour from Rabat; best months April to June and September to October",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Visit Morocco (ONMT): Chefchaouen",
-   "url": "https://www.visitmorocco.com/en/travel/chefchaouen",
-   "supports": "Blue-washed medina on a mountainside, the Kasbah with its gardens and museum of old weapons, photographs and textiles, the Grand Mosque, Rif walking paths, Akchour about 45 minutes away, and allowing two days",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Visit Morocco (ONMT): Marrakech",
-   "url": "https://www.visitmorocco.com/en/travel/marrakech",
-   "supports": "Jemaa El-Fna and the souks, Majorelle Garden, El Badi Palace and the Koutoubia, allowing three days; best months March to May and September to November; very hot summers",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Jardin Majorelle: official site",
-   "url": "https://www.jardinmajorelle.com/en/",
-   "supports": "Tickets sold only online; garden open daily 08:00–17:30, last entry 17:00; Pierre Bergé Museum of Berber Arts open daily 08:30–17:00, last entry 16:30",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Jardin Majorelle: official ticket office",
-   "url": "https://tickets.jardinmajorelle.com/",
-   "supports": "The only official ticket website; Musée Yves Saint Laurent Marrakech closed on Wednesdays, open 10:00–18:00 with last entry 17:30; its permanent gallery closed from 29 November to 18 December 2026",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "UK FCDO: Morocco safety and security",
-   "url": "https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security",
-   "supports": "People posing as official guides; use a guide with an official badge in a medina; night driving and mountain roads; agree taxi fares or use the meter; quad-bike and adventure-activity safety",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "UK FCDO: Morocco entry requirements",
-   "url": "https://www.gov.uk/foreign-travel-advice/morocco/entry-requirements",
-   "supports": "The dirham is a closed currency; foreign currency worth MAD 100,000 or more must be declared on entry and exit",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Bank Al-Maghrib: foreign banknotes exchange rate",
-   "url": "https://www.bkam.ma/en/Markets/Key-indicators/Foreign-exchange-market/Foreign-exchange-rates/Foreign-banknotes-exchange-rate",
-   "supports": "Banknote rates in dirhams: US dollar MAD 9.1211 (purchase) to 10.6001 (sale); euro 10.0004 to 11.6220; pound sterling 11.9680 to 13.9080",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "KAYAK: Riad Dar Soufa, Rabat",
-   "url": "https://www.kayak.com/Rabat-Hotels-Riad-Dar-Soufa.614882.ksp",
-   "supports": "Address 7 Derb Souaf Legza, Médina, Rabat; deals from USD 91 a night with fees",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "KAYAK: Dar Chefchaouen",
-   "url": "https://www.kayak.com/Chefchaouen-Hotels-Dar-Chefchaouen.4225622.ksp",
-   "supports": "Address Quartier Bab Souk, Avenue Moulay Ali Cherif 124, Chefchaouen; deals from USD 57 a night with fees",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "KAYAK: Algilà Fes Riad Medina Charme Hotel",
-   "url": "https://www.kayak.com/Fez-Hotels-Algila-Fes-Riad-Medina-Charme-Hotel.474176.ksp",
-   "supports": "Address 1-2-3/17 Akibat Sbaa, Douh, Fes; deals from USD 100 a night with fees",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "KAYAK: Kasbah Erg Chebbi, Merzouga",
-   "url": "https://www.kayak.com/Merzouga-Hotels-Hotel-Kasbah-Erg-Chebbi.416849.ksp",
-   "supports": "Hotel in Merzouga; deals from USD 63 a night with fees",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "KAYAK: Hotel La Kasbah, Ait Ben Haddou",
-   "url": "https://www.kayak.com/Ait-Ben-Haddou-Hotels-Hotel-La-Kasbah.437910.ksp",
-   "supports": "Address Cercle Amerzegane, Ait Ben Haddou, 0.3 miles from the centre; deals from USD 76 a night with fees",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "KAYAK: Riad of The Light, Marrakech",
-   "url": "https://www.kayak.com/Marrakesh-Hotels-Riad-of-The-Light.759399.ksp",
-   "supports": "Address 31 Derb Assebane, Quartier Larrousse, Medina, Marrakech, near the Ben Youssef Mosque; deals from USD 70 a night with fees",
-   "checkedOn": "2026-11-28"
-  },
-  {
-   "label": "Visit Morocco (ONMT): Light on a kingdom of delights (gastronomy brochure)",
-   "url": "https://www.visitmorocco.com/sites/default/files/atoms/files/maroc_gastronomie_0111_il_en.pdf",
-   "supports": "Tajine; couscous traditionally eaten on Fridays; pastilla filled with fish, chicken, pigeon or almond, and chicken pastilla as Fes's most popular dish; tangia slow-cooked in a terracotta pot in the Marrakech region; zaalouk aubergine purée; snails and grilled meats at Jemaa el-Fna",
-   "checkedOn": "2026-11-28"
-  }
- ],
- "review": {
-  "status": "drafted",
-  "notes": [
-   "Writer stage 2026-11-28 (writer-c). Pages not readable: oncf.ma and oncf-voyages.ma (tunnel closed mid-exchange), onda.ma (Cloudflare block), supratours.ma (empty), whc.unesco.org (bot wall), ctm.ma (fares and times only in the booking app). Not worked around.",
-   "So the guide gives no train or coach times or fares (CMN–Rabat, Rabat–Chefchaouen, Chefchaouen–Fes) and no road distances; the day texts say only that the legs take most of a day. Gap for the reviewer: add ONCF airport-train and Al Boraq/IC times and CTM times and fares from an official page, and road distances from an official source.",
-   "Sight descriptions (Hassan Tower esplanade, Mausoleum of Mohammed V, Andalusian garden, Outa el-Hammam, Bou Inania and Attarine madrasas, Qarawiyyin, Nejjarine, tanneries, the 9,000-lane figure for Fes, Todra Gorge, Ait Ben Haddou granary, Koutoubia twelfth century, El Badi, N9 and Tizi n'Tichka, Ifrane and Ziz valley) rest on the writer's general knowledge, not on a page read today: each needs a source (UNESCO was blocked) or must be trimmed.",
-   "Hotel rates are KAYAK 'deals from' prices read on 2026-11-28 (lowest nightly price with fees, undated); addresses for Kasbah Erg Chebbi come from KAYAK's page only ('Merzouga'). No hotel's own rate page was readable (Reseliva engines load rates by script).",
-   "No entry-ticket prices are given: the Ministry of Culture monument tariffs and the Jardin Majorelle prices were not found on a readable official page. The answer box therefore carries room rates and the Majorelle online-only rule instead of two ticket or fare prices.",
-   "No all-in budget in this guide: meals, transport, tour price and tickets have no readable local source yet; the cost section prices rooms only and links to morocco-trip-cost (not yet written by this writer).",
-   "Viator offers from search results only (viator.com blocks scripts); no Viator fact used in the text.",
-   "Route-map coordinates are from the writer's knowledge, not from OSM nodes; the reviewer should check them. Inline links and related slugs point at planned guides that other writers are drafting in parallel.",
-   "Blind editor score not run.",
-   "Two inline links left as plain text because their targets were not drafted yet: 'Merzouga and Sahara guide' (section 3) -> morocco/merzouga-and-the-sahara and 'Morocco trip-cost guide' (section 5) -> morocco/morocco-trip-cost; link them once those guides exist.",
-   "Route map content/morocco/routemaps/morocco-10-days.json written but not rendered: route_map_preview.py needs a generated page and the writer brief forbids running generate.py; render and check it after the lead's build."
-  ]
- },
- "food": [
-  {
-   "name": "Chicken pastilla",
-   "description": "A pie of thin pastry around spiced chicken, sweet and savoury at once; the tourism board calls it Fes's most popular dish.",
-   "whereToLook": "Restaurants in Fes el-Bali.",
-   "mealPlan": "Dinner on day 4 or 5 in Fes."
-  },
-  {
-   "name": "Tajine",
-   "description": "Meat, chicken, fish or vegetables slow-steamed with spices, and sometimes plums or apricots, in the conical clay dish that gives it its name.",
-   "whereToLook": "Cafés around Outa el-Hammam, Chefchaouen.",
-   "mealPlan": "Lunch on day 3 in Chefchaouen."
-  },
-  {
-   "name": "Couscous",
-   "description": "Steamed semolina with meat or vegetables and a broth, traditionally the Friday lunch.",
-   "whereToLook": "Family-run restaurants in the Rabat or Fes medina.",
-   "mealPlan": "Any Friday lunch on the route."
-  },
-  {
-   "name": "Zaalouk",
-   "description": "A warm aubergine purée served among the starter salads that open a Moroccan meal.",
-   "whereToLook": "Riad dinners on any night of the trip.",
-   "mealPlan": "With dinner at the riad in Fes or Marrakech."
-  },
-  {
-   "name": "Tangia",
-   "description": "Marrakech's own dish: meat marinated in spices and slow-cooked for hours in a terracotta urn of the same name.",
-   "whereToLook": "The food stalls and small restaurants around Jemaa el-Fna, Marrakech.",
-   "mealPlan": "Dinner on day 8 or 9 in Marrakech."
-  }
- ],
- "foodSection": 4
+  "food": [
+    {
+      "name": "Chicken pastilla",
+      "description": "A pie of thin pastry around spiced chicken, sweet and savoury at once; Visit Morocco, the national tourist office, calls it Fes's most popular dish.",
+      "whereToLook": "Restaurants in Fes el-Bali.",
+      "mealPlan": "Dinner on day 4 or 5 in Fes."
+    },
+    {
+      "name": "Tajine",
+      "description": "Meat, chicken, fish or vegetables slow-steamed with spices, and sometimes plums or apricots, in the conical clay dish that gives it its name.",
+      "whereToLook": "Cafés around Outa el-Hammam, Chefchaouen.",
+      "mealPlan": "Lunch on day 3 in Chefchaouen."
+    },
+    {
+      "name": "Couscous",
+      "description": "Steamed semolina with meat or vegetables and a broth, traditionally the Friday lunch.",
+      "whereToLook": "Family-run restaurants in the Rabat or Fes medina.",
+      "mealPlan": "Any Friday lunch on the route."
+    },
+    {
+      "name": "Zaalouk",
+      "description": "A warm aubergine purée served among the starter salads that open a Moroccan meal.",
+      "whereToLook": "Riad dinners on any night of the trip.",
+      "mealPlan": "With dinner at the riad in Fes or Marrakech."
+    },
+    {
+      "name": "Tangia",
+      "description": "Marrakech's own dish: meat marinated in spices and slow-cooked for hours in a terracotta urn of the same name.",
+      "whereToLook": "The food stalls and small restaurants around Jemaa el-Fna, Marrakech.",
+      "mealPlan": "Dinner on day 8 or 9 in Marrakech."
+    }
+  ],
+  "foodSection": 4
 }
