@@ -1,0 +1,43 @@
+{
+ "title": "Průvodci po SAE: Dubaj, Abú Dhabí, Šardžá a poušť | MenaVela",
+ "description": "Průvodci po Spojených arabských emirátech: Dubaj, Abú Dhabí, Šardžá, Al Ajn, Ras al-Chajma, východní pobřeží a poušť Liwa, se vstupem do země, metrem a autobusy, náklady, sezónami, ramadánem, jídlem a itineráři na sedm a deset dní.",
+ "heading": "Spojené arabské emiráty",
+ "intro": "Spojené arabské emiráty jsou sedm emirátů u Zálivu, které přejedete za jedno dopoledne: Dubaj a Šardžá vedle sebe na pobřeží, Abú Dhabí a oázové město Al Ajn na jihozápadě, rudé duny Liwy na okraji pouště Rub al-Chálí a na severu a východě pohoří Hadžar, Ras al-Chajma a pláže Fudžajry u Ománského zálivu. Tito průvodci popisují vstup do země, jak metro, autobusy, taxíky a půjčená auta propojují emiráty, kolik cesta stojí se vším všudy, chladnější měsíce, ramadán a svátky, co jíst, bezpečnost a itineráře na sedm a deset dní.",
+ "regions": [
+  {
+   "slug": "dubai-and-sharjah",
+   "name": "Dubaj a Šardžá",
+   "intro": "Mrakodrapy, súky a Creek v Dubaji a muzea a staré město v sousední Šardžá."
+  },
+  {
+   "slug": "abu-dhabi-and-the-west",
+   "name": "Abú Dhabí, Al Ajn a Liwa",
+   "intro": "Hlavní město s Velkou mešitou, oázové město Al Ajn a vysoké duny Liwy."
+  },
+  {
+   "slug": "north-and-east-coast",
+   "name": "Ras al-Chajma, Hatta a východní pobřeží",
+   "intro": "Pohoří Hadžar, vrchol Jebel Jais, přehrada v Hattě a pláže Fudžajry u Ománského zálivu."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinace",
+   "title": "Kam jet v SAE",
+   "description": "Vyberte si emiráty, kolik nocí každý potřebuje, a metro, autobusy a silnice, které je spojují."
+  },
+  {
+   "slug": "planning",
+   "name": "Naplánujte si cestu",
+   "title": "Nejdřív udělejte důležitá rozhodnutí",
+   "description": "Vstup do země, sezóny, doprava, náklady, ramadán a svátky, jídlo, peníze a bezpečnost."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itineráře",
+   "title": "Trasy s časem na pobyt",
+   "description": "Plány na sedm a deset dní s nocemi a přejezdovými dny."
+  }
+ ]
+}

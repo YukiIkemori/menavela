@@ -1,0 +1,43 @@
+{
+ "title": "Rejseguider til UAE: Dubai, Abu Dhabi, Sharjah og ørkenen | MenaVela",
+ "description": "Guider til De Forenede Arabiske Emirater: Dubai, Abu Dhabi, Sharjah, Al Ain, Ras Al Khaimah, østkysten og Liwa-ørkenen med indrejse, metro og busser, priser, sæsoner, ramadan, mad og rejseruter på syv og ti dage.",
+ "heading": "De Forenede Arabiske Emirater",
+ "intro": "De Forenede Arabiske Emirater er syv emirater ved Golfen, som du kan krydse på en formiddags kørsel: Dubai og Sharjah side om side på kysten, Abu Dhabi og oasebyen Al Ain mod sydvest, Liwas røde klitter i udkanten af Rub al-Khali og Hajar-bjergene, Ras Al Khaimah og Fujairahs strande ved Omanbugten mod nord og øst. Disse guider dækker indrejse, hvordan metroen, busserne, taxaerne og lejebilerne forbinder emiraterne, hvad en rejse koster alt inklusive, de køligere måneder, ramadanen og helligdagene, hvad du skal spise, sikkerhed og rejseruter på syv og ti dage.",
+ "regions": [
+  {
+   "slug": "dubai-and-sharjah",
+   "name": "Dubai og Sharjah",
+   "intro": "Dubais tårne, souks og Dubai Creek samt museerne og den gamle bydel i nabobyen Sharjah."
+  },
+  {
+   "slug": "abu-dhabi-and-the-west",
+   "name": "Abu Dhabi, Al Ain og Liwa",
+   "intro": "Hovedstaden og dens store moské, oasebyen Al Ain og Liwas høje klitter."
+  },
+  {
+   "slug": "north-and-east-coast",
+   "name": "Ras Al Khaimah, Hatta og østkysten",
+   "intro": "Hajar-bjergene, toppen af Jebel Jais, dæmningen ved Hatta og Fujairahs strande ved Omanbugten."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinationer",
+   "title": "Hvor du skal rejse hen i UAE",
+   "description": "Vælg dine emirater, de nætter, hvert af dem kræver, og den metro, de busser og de veje, der forbinder dem."
+  },
+  {
+   "slug": "planning",
+   "name": "Planlæg din rejse",
+   "title": "Træf de vigtige valg først",
+   "description": "Indrejse, sæsoner, transport, priser, ramadan og helligdage, mad, penge og sikkerhed."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Rejseruter",
+   "title": "Ruter med tid til at blive",
+   "description": "Planer på syv og ti dage med deres nætter og transferdage."
+  }
+ ]
+}
