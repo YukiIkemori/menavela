@@ -5,7 +5,7 @@
  "name": "Escala em Istambul",
  "province": "Istambul",
  "title": "Escala em Istambul: o que cabe em 6 horas, numa noite ou em duas",
- "description": "Sair ou não do aeroporto numa escala em Istambul: regras de entrada, visita e hotel gratuitos da Turkish Airlines, bagagens e planos para 6 horas, uma ou duas noites.",
+ "description": "Sair ou não do aeroporto numa escala em Istambul: entrada, visita e hotel grátis da Turkish Airlines, depósito de bagagens e planos para 6 horas, uma ou duas noites.",
  "searchIntent": "escala em Istambul, posso sair do aeroporto de Istambul, visita gratuita Touristanbul, hotel de escala da Turkish Airlines, depósito de bagagens no IST e no SAW, como chegar a Sultanahmet, o que fazer em 6, 12, 24 ou 48 horas",
  "intro": "Istambul é um dos grandes aeroportos de ligação do mundo, e a cidade velha fica suficientemente perto para tentar qualquer pessoa com uma longa espera. Ir ou não depende de três coisas: se o seu passaporte lhe permite entrar na Turquia, quantas horas há entre os seus voos e em qual dos dois aeroportos aterra. Este guia organiza uma paragem de algumas horas, de uma noite e de duas noites, e diz claramente quando ficar no terminal é a melhor forma de usar o tempo.",
  "answer": "Com menos de 6 horas entre voos, fique no terminal. Com 6 a 24 horas numa única reserva da Turkish Airlines via aeroporto de Istambul (IST), faça a visita gratuita Touristanbul da companhia: a mais curta decorre das 08:00 às 11:30. Por conta própria, conte com pelo menos 8 horas, que é a nossa própria estimativa, e apanhe o autocarro de Sultanahmet da Havaist (8 € em cada sentido) até Santa Sofia e à Mesquita Azul. Com uma paragem de 20 horas ou mais, o programa Stopover da Turkish Airlines oferece aos passageiros elegíveis de classe económica uma noite de hotel gratuita, se fizer o pedido pelo menos 72 horas antes de voar. Sair do aeroporto significa entrar na Turquia, por isso verifique primeiro a regra de visto para o seu passaporte. O depósito de bagagens no IST custa 550 TRY por uma mala grande durante 24 horas.",
@@ -41,8 +41,8 @@
   {
    "title": "Menos de 6 horas: fique no terminal",
    "paragraphs": [
-    "Uma ligação curta no aeroporto de Istambul passa-se melhor no lado ar. O terminal é um único edifício muito grande, e ir a pé de uma ponta à outra dos cais de embarque demora bastante, por isso encontre a sua porta antes de se instalar em qualquer lado.",
-    "Se precisar de dormir, o YOTELAIR Istanbul Airport fica dentro da zona de trânsito internacional, na área duty-free, pelo que chega lá sem passar pelo controlo de passaportes. Precisa de um cartão de embarque para um voo internacional. Os quartos, a que o hotel chama cabinas, podem ser reservados para estadias de quatro horas ou mais entre as 04:00 e a meia-noite, bem como para a noite, e há 280 no lado ar. Um segundo YOTEL, com 171 cabinas, fica no lado terra, para viajantes que tenham entrado na Turquia."
+    "Uma ligação curta no aeroporto de Istambul passa-se melhor na zona de trânsito. O terminal é um único edifício muito grande, e ir a pé de uma ponta à outra dos cais de embarque demora bastante, por isso encontre a sua porta antes de se instalar em qualquer lado.",
+    "Se precisar de dormir, o YOTELAIR Istanbul Airport fica dentro da zona de trânsito internacional, na área duty-free, pelo que chega lá sem passar pelo controlo de passaportes. Precisa de um cartão de embarque para um voo internacional. Os quartos, a que o hotel chama cabinas, podem ser reservados para estadias de quatro horas ou mais entre as 04:00 e a meia-noite, bem como para a noite, e há 280 na zona de trânsito. Um segundo YOTEL, com 171 cabinas, fica na zona pública, para viajantes que tenham entrado na Turquia."
    ]
   },
   {
@@ -154,10 +154,10 @@
   },
   {
    "label": "Aeroporto de Istambul: hotel do aeroporto de Istambul (YOTEL)",
-   "supports": "Dois hotéis, um no lado terra e um no lado ar; 451 cabinas, 171 no lado terra e 280 no lado ar; estadias curtas a partir de 4 horas; só os passageiros em viagem internacional podem reservar o YOTELAIR do lado ar"
+   "supports": "Dois hotéis, um na zona pública e um na zona de trânsito; 451 cabinas, 171 na zona pública e 280 na zona de trânsito; estadias curtas a partir de 4 horas; só os passageiros em viagem internacional podem reservar o YOTELAIR da zona de trânsito"
   },
   {
-   "label": "YOTELAIR Istanbul Airport (lado ar)",
+   "label": "YOTELAIR Istanbul Airport (zona de trânsito)",
    "supports": "Dentro da área duty-free da zona de trânsito internacional, acessível sem controlo de passaportes; é necessário um cartão de embarque para um voo internacional; estadias à hora de quatro horas ou mais entre as 04:00 e a meia-noite"
   },
   {
@@ -264,7 +264,7 @@
   },
   "istanbul-stopover-3": {
    "alt": "Lojas e estruturas de treliça de madeira na sala das partidas do aeroporto de Istambul, vistas de cima",
-   "caption": "A galeria comercial do lado ar no aeroporto de Istambul"
+   "caption": "A galeria comercial da zona de trânsito no aeroporto de Istambul"
   },
   "istanbul-stopover-4": {
    "alt": "Um ferry branco da cidade, da Şehir Hatları, a atravessar o Bósforo com o sol baixo",
