@@ -182,3 +182,44 @@
 | cs | 31128412 | 0 / 0 | PASS | 7 |
 | hu | 31128413 | 0 / 0 | PASS | 8 |
 | ro | 31128414 | 1 / 1 | PASS | 7 |
+
+## Cross-country and theme guides (English drafted) (2026-11-28)
+
+Three new English guides, `review.status: "drafted"`, registry rows `drafted`, not translated, not published.
+They need the English precheck and the independent review before translation.
+
+| Slug | Kind | What it is |
+|---|---|---|
+| `morocco-14-days` | itineraries | 13 nights: Rabat 1, Chefchaouen 2, Fes 3 (Volubilis and Meknes day), desert tour 2, Marrakech 2, Essaouira 2, Marrakech 1. Extends `morocco-10-days`; route map `routemaps/morocco-14-days.json`. |
+| `day-trips-from-marrakech` | planning | Imlil, Ourika and Oukaïmeden, Agafay and Lalla Takerkoust, Essaouira, Ouzoud; Ait Ben Haddou as an overnight; Merzouga is not a day trip. |
+| `riad-stays-morocco` | planning (stay type) | Riad, dar and hotel; access, stairs, heating; tourist tax and licensing; by city; booking order. |
+
+Gate (2026-11-28): `article_check.py` for each slug reports only "published without review.factCheckedOn"
+(expected for a draft); `edition_lint.py morocco`: 24 articles, 0 errors, 0 warnings, 0 info; generate + validate
+pass (1981 pages, 0 indexable; drafts are skipped by the build). Photos: 6 + 5 + 4 approved from Wikimedia Commons,
+each Commons page checked for NoFoP templates (none), every converted file opened.
+
+**Not done: the blind editorial score.** The writer's session had no tool to start a fresh worker, so no guide has
+been scored against `menavela-review-english/briefs/editor.md`. The writer reread each guide against that rubric and
+trimmed repeated "ask" advice in the riad guide; that is not a substitute. Score before the review accepts them.
+
+Open items for the checker (details in each guide's `review.notes`):
+
+- `morocco-14-days`: days 1–5, the desert crossing, the Marrakech day and the departure day reuse the ten-day guide's
+  reviewed text with day numbers moved; new text is day 6, days 11–13, the swaps and the budget. Budget about
+  MAD 30,400 for two leaves out Essaouira meals (no dated Essaouira menu read), the airport train and the
+  Chefchaouen–Fes leg, and says so. TourRadar t/284661 "From $53 per person" was read while a Black Friday banner
+  showed: check it is the regular price. Les Matins Bleus (Essaouira) has no own site found; its facts are KAYAK only.
+  56 sources. Route-map coordinates for Essaouira, Volubilis and Meknes are approximate.
+- `day-trips-from-marrakech`: "up to three hours each way" to Ouzoud is the writer's sum of two official figures
+  (Marrakech–Azilal, Azilal–Ouzoud), probably too long; no direct official figure was found. No coach journey time for
+  Essaouira (CTM's page still says 8 hours). Setti Fatma left out (no official page read). The Ourika, Agafay and
+  Ouzoud Viator products come from search results only. A few general statements are unsourced and listed in the notes.
+- `riad-stays-morocco`: no official tourist-tax tariff could be read; the guide gives what three riads publish
+  (Riad Laaroussa MAD 30; Riad O 11 + 15; Riad EspritBleu 10 + 15). Riad O's page also gives EUR 3.60, which does not
+  match its dirham figures. Riad/dar definitions rest on Le Jardin Secret's article. Licensing rests on three MAP
+  dispatches on maroc.ma; no public classification register was found. No offers.
+
+Blocked or unreachable pages, none worked around: alsa.ma (Incapsula), supratours.ma and oncf-voyages.ma (no
+connection), adala.justice.gov.ma (connection reset; laws 47-06 and 80-14), visitmarrakech.com listings (empty on
+retry, rate limit; Oukaïmeden listing has garbled numbers), riadkniza.com home page (no text). viator.com was not opened.

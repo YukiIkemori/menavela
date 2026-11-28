@@ -42,6 +42,20 @@
   "status": "published"
  },
  {
+  "slug": "riad-stays-morocco",
+  "name": "Riad stays in Morocco",
+  "kind": "planning",
+  "region": "",
+  "status": "drafted"
+ },
+ {
+  "slug": "day-trips-from-marrakech",
+  "name": "Day trips from Marrakech",
+  "kind": "planning",
+  "region": "",
+  "status": "drafted"
+ },
+ {
   "slug": "festivals-and-events-morocco",
   "name": "Festivals and events in Morocco",
   "kind": "planning",
@@ -145,5 +159,12 @@
   "kind": "itineraries",
   "region": "",
   "status": "published"
+ },
+ {
+  "slug": "morocco-14-days",
+  "name": "Morocco in 14 days",
+  "kind": "itineraries",
+  "region": "",
+  "status": "drafted"
  }
 ]
