@@ -1,0 +1,43 @@
+{
+ "title": "Maroko, przewodniki: Marrakesz, Fez, Szafszawan i Sahara | MenaVela",
+ "description": "Przewodniki po Maroku: Marrakesz, Fez, Szafszawan, Rabat, Essaouira, Wysoki Atlas i Sahara w Merzoudze, z wjazdem, pociągami i autobusami, kosztami, porami roku, ramadanem, jedzeniem i planami podróży na siedem i dziesięć dni.",
+ "heading": "Maroko",
+ "intro": "Maroko oferuje bardzo różne podróże w odległości kilku dni od siebie: otoczone murami medyny Fezu i Marrakeszu, niebieskie miasteczko Szafszawan w górach Rif, stolicę Rabat nad Atlantykiem, wietrzny port Essaouira, wioski u stóp Tubkalu w Wysokim Atlasie oraz kasby i wydmy południa w Ait Ben Haddou i Merzoudze. Te przewodniki omawiają wjazd, to, jak pociągi, autobusy i kierowcy łączą miasta, ile kosztuje podróż w sumie, najlepsze miesiące, ramadan i święta, co jeść, bezpieczeństwo oraz plany podróży na siedem i dziesięć dni.",
+ "regions": [
+  {
+   "slug": "north-and-imperial-cities",
+   "name": "Rabat, Fez i północ",
+   "intro": "Stolica nad Atlantykiem, stara medyna Fezu i niebieskie miasteczko Szafszawan w górach Rif."
+  },
+  {
+   "slug": "marrakech-atlas-and-coast",
+   "name": "Marrakesz, Wysoki Atlas i Essaouira",
+   "intro": "Czerwone miasto, berberyjskie wioski u stóp Tubkalu i atlantycki port Essaouira."
+  },
+  {
+   "slug": "south-and-sahara",
+   "name": "Południe i Sahara",
+   "intro": "Ouarzazate, ufortyfikowana wioska Ait Ben Haddou i wydmy Erg Chebbi w Merzoudze."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Kierunki",
+   "title": "Dokąd pojechać w Maroku",
+   "description": "Wybierz miasta, liczbę nocy w każdym z nich oraz pociągi, autobusy i drogi, które je łączą."
+  },
+  {
+   "slug": "planning",
+   "name": "Zaplanuj podróż",
+   "title": "Najpierw podejmij najważniejsze decyzje",
+   "description": "Wjazd, pory roku, transport, koszty, ramadan i święta, jedzenie, pieniądze i bezpieczeństwo."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Plany podróży",
+   "title": "Trasy z czasem na pobyt",
+   "description": "Plany na siedem i dziesięć dni z noclegami i dniami przejazdów."
+  }
+ ]
+}
