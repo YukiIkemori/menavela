@@ -31,6 +31,8 @@ HIDDEN_COUNTRIES = frozenset(country for country, state in COUNTRY_STATES.items(
 RETIRED_COUNTRIES = frozenset(country for country, state in COUNTRY_STATES.items() if state == 'retired')
 PAGE_COUNTRIES = PUBLIC_COUNTRIES | HIDDEN_COUNTRIES
 NON_PUBLIC_COUNTRIES = HIDDEN_COUNTRIES | RETIRED_COUNTRIES
+# Site-wide pages are built only once a country is public; before that, hidden reviewed guides may link to them.
+PRELAUNCH_COMMON = frozenset({'editorial-policy', 'privacy', 'terms', 'contact', 'contributors'})
 HOME_HERO = POLICY.get('homeHero')
 RETIRED_ARCHIVE = ROOT / POLICY.get('retiredArchive', '')
 FRONT_IMAGES = json.loads((ROOT / 'site' / 'image-licenses.json').read_text())
@@ -743,12 +745,17 @@ def check_dist(origin, published, live, retired_urls, cal_langs=(), entry_langs=
                 if not href.startswith('/') and not same_origin:
                     continue
                 path = (parsed_href.path if same_origin else href).split('#')[0]
-                if not dist_link_ok(path.lstrip('/')): err(f'{where}: broken link {href}')
+                if not dist_link_ok(path.lstrip('/')) and not (hidden_country and not PUBLIC_COUNTRIES and path.strip('/').split('/')[-1] in PRELAUNCH_COMMON):
+                    err(f'{where}: broken link {href}')
                 target_parts = path.strip('/').split('/')
                 if robots_meta.startswith('index') and len(target_parts) > 1 and target_parts[1] in NON_PUBLIC_COUNTRIES:
                     err(f'{where}: indexable page links to non-public country {href}')
         for src in p.srcs:
             if src and src.startswith('/') and not dist_exists(src.split('?')[0].lstrip('/')): err(f'{where}: missing asset {src}')   # ?v= is the cache-busting hash
+        def id_ok(q, key, value):
+            # An empty partner ID is allowed only on hidden-country pages (pre-launch review); a public country
+            # still fails the build while an ID is empty (partners check).
+            return q.get(key) == [value] or (bool(hidden_country) and not value)
         for a in p.anchors:
             u = urlparse(a['href'])
             target_parts = u.path.strip('/').split('/')
@@ -759,23 +766,23 @@ def check_dist(origin, published, live, retired_urls, cal_langs=(), entry_langs=
             # Provider privacy notices are ordinary references, not commission links.
             if u.netloc == 'www.viator.com' and u.path != '/support/privacyPolicy':
                 q = parse_qs(u.query)
-                if q.get('pid') != [PARTNERS['viator']['pid']] or q.get('mcid') != [PARTNERS['viator']['mcid']] or q.get('medium') != ['link'] or not q.get('campaign'): err(f'{where}: Viator parameters {a["href"]}')
+                if not id_ok(q, 'pid', PARTNERS['viator']['pid']) or not id_ok(q, 'mcid', PARTNERS['viator']['mcid']) or q.get('medium') != ['link'] or not q.get('campaign'): err(f'{where}: Viator parameters {a["href"]}')
                 if 'sponsored' not in a.get('rel', ''): err(f'{where}: Viator link without sponsored')
             if u.netloc == '12go.asia' and (parse_qs(u.query).get('z') or 'sponsored' in a.get('rel', '')):   # a cited 12Go page stays a plain reference
                 q = parse_qs(u.query)
-                if q.get('z') != [PARTNERS['twelveGoId']] or not re.match(r'^/(en|de|fr|es|it)/travel/[a-z-]+/[a-z-]+$', u.path): err(f'{where}: 12Go parameters {a["href"]}')
+                if not id_ok(q, 'z', PARTNERS['twelveGoId']) or not re.match(r'^/(en|de|fr|es|it)/travel/[a-z-]+/[a-z-]+$', u.path): err(f'{where}: 12Go parameters {a["href"]}')
                 if 'sponsored' not in a.get('rel', ''): err(f'{where}: 12Go link without sponsored')
             if u.netloc == 'www.klook.com':
                 q = parse_qs(u.query)
-                if q.get('aid') != [PARTNERS['klookAid']] or not q.get('query'): err(f'{where}: Klook parameters {a["href"]}')
+                if not id_ok(q, 'aid', PARTNERS['klookAid']) or not q.get('query'): err(f'{where}: Klook parameters {a["href"]}')
                 if 'sponsored' not in a.get('rel', ''): err(f'{where}: Klook link without sponsored')
             if u.netloc == 'www.getyourguide.com':
                 q = parse_qs(u.query)
-                if q.get('partner_id') != [PARTNERS['getYourGuidePartnerId']] or not q.get('cmp') or not q.get('q'): err(f'{where}: GetYourGuide parameters {a["href"]}')
+                if not id_ok(q, 'partner_id', PARTNERS['getYourGuidePartnerId']) or not q.get('cmp') or not q.get('q'): err(f'{where}: GetYourGuide parameters {a["href"]}')
                 if 'sponsored' not in a.get('rel', ''): err(f'{where}: GetYourGuide link without sponsored')
             if u.netloc == 'www.stay22.com' and u.path != '/privacy':
                 q = parse_qs(u.query)
-                if q.get('aid') != [PARTNERS['stay22Aid']] or not q.get('address') or not q.get('campaign'): err(f'{where}: Stay22 parameters {a["href"]}')
+                if not id_ok(q, 'aid', PARTNERS['stay22Aid']) or not q.get('address') or not q.get('campaign'): err(f'{where}: Stay22 parameters {a["href"]}')
                 if 'flight' in u.path or 'expedia' in u.path:
                     if not re.match(r'^[A-Z]{3}$', (q.get('toiata') or [''])[0]): err(f'{where}: Stay22 flight without IATA')
                 for key in ('checkin', 'checkout'):   # documented Allez parameters (YYYY-MM-DD); dates come in pairs

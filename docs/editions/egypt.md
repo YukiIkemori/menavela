@@ -51,3 +51,36 @@
   vs "about an hour" elsewhere; where-to-stay street addresses from KAYAK only; Karnak/Luxor hours rest on the 2024
   MoTA ticket PDF; alexandria day-trip train timing is a plan (ENR timetable needs a login); photo issues from the
   writer stage (trip-cost photo 3 watermark; luxor-3 and festivals photo-3 alt text).
+
+## English review (Claude, 2026-11-28)
+
+- Stage: **english-reviewed**. All 21 guides marked reviewed (`review.factCheckedOn`, `photosApprovedOn`,
+  `offersCheckedOn` 2026-11-28; `review.status` and registry `published`). Egypt stays **hidden** (noindex, not in the
+  sitemap); publishing is a separate step (`menavela-publish`). Translations start from the commit that merges this
+  review into `main`.
+- Process (skill `menavela-review-english`): independent audit and sample; offer check (14 writer offers added from
+  /mnt/project-files/menavela/egypt-offers.json where a snippet ties code to title, 32 offers after the sync); two
+  photo checks; five blind editors writing a numbered contract per guide; fix packets; a consistency sync; photo fixes
+  (11 replaced, licences re-read on each Commons file page: 6 "Public domain" entries were really CC BY-SA 4.0 and are
+  corrected); fresh checklist checkers; a second and last fix round. `claims.py check egypt`: 0 problems.
+- Key figures: 7-day plan about EGP 85,300 for two / 42,600 each (Cairo airport ride included), with the flight to
+  Egypt 145,600 for two; first-trip adds a 7-day eSIM (USD 32) for about 44,600 each; 10-day trip-cost EGP 90,900 /
+  99,100 / 141,800 per person before meals off the ship (about 94,700 / 103,900 with them); Abu Simbel road tour
+  04:30-12:30 (operator page) and EgyptAir Aswan-Abu Simbel flights; Giftun island fee USD 5 per foreign visitor
+  (EEAA decree), reported to rise to USD 10.
+- OPEN-OK (no official page; the text gives the reader a step): Luxor public ferry fare, Philae boat fare, tombs on
+  the Valley of the Kings general ticket (ask at the office), tip amounts (ask the hotel or guide), Sofitel Winter
+  Palace rate (check with the box button), taxi fares (app upfront fare or agree first), stay per e-visa entry,
+  Aqaba ferry fare.
+- Excluded by edition decision (travel advice and distance): Sinai (Sharm, Dahab, St Catherine), Siwa and the
+  Western Desert, Marsa Alam. The Hurghada-Sharm ferry is not offered.
+- Open polish items: abu-simbel dimensions and food places (UNESCO 403); alexandria Montaza, al-Mursi, catacomb and
+  pillar detail, sayadeya place, Raml tram; aswan High Dam; cairo Tanoura, Al-Azhar Park, felucca price, molokhiya and
+  hamam places; 10-days dishes; food Nubian dish, ahwa and sugarcane, a Cairo street-food offer; entry extension
+  office and phone rule; festivals moulids and Ramadan places; giza Panorama and named food places, SPX ride; hurghada
+  dive sites, sea temperature; money ATM limits and card-in-app line; solo-female "making it easier" section;
+  where-to-stay Giza drive time; a felucca offer.
+- For Yuki: Viator offers were confirmed by search snippets only; hotel rates are dated KAYAK snapshots;
+  `tools/photos.py` reads the licence from the Commons summary, which says "Public domain" for some Wiki Loves
+  uploads that are CC BY-SA 4.0: new approvals must be checked on the file page until the tool is fixed.
+- Scratch (not committed): `.work/review/egypt/`.

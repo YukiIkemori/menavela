@@ -1,5 +1,36 @@
 {
   "_note": "Official-source box at the top of the entry, health and safety guides (generate.official_box). Entry link comes from entry-table.json 'official'. Advisory pages: UK FCDO, German Auswaertiges Amt (Sicherheit tab), France Diplomatie (securite tab; Hong Kong and Macau have only the alerts page). All URLs answered 200 on checkedOn.",
-  "checkedOn": "2026-10-29",
-  "advisories": {}
+  "checkedOn": "2026-11-28",
+  "advisories": {
+    "uae": {
+      "uk": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+      "de": "https://www.auswaertiges-amt.de/de/service/laender/vereinigtearabischeemirate-node/vereinigtearabischeemiratesicherheit-202332",
+      "fr": "https://www.diplomatie.gouv.fr/fr/information-par-pays/emirats-arabes-unis/conseils-aux-voyageurs-securite"
+    },
+    "oman": {
+      "uk": "https://www.gov.uk/foreign-travel-advice/oman",
+      "de": "https://www.auswaertiges-amt.de/de/service/laender/oman-node/omansicherheit-204160",
+      "fr": "https://www.diplomatie.gouv.fr/fr/information-par-pays/oman/conseils-aux-voyageurs-securite"
+    },
+    "jordan": {
+      "uk": "https://www.gov.uk/foreign-travel-advice/jordan",
+      "de": "https://www.auswaertiges-amt.de/de/service/laender/jordanien-node/jordaniensicherheit-218008",
+      "fr": "https://www.diplomatie.gouv.fr/fr/information-par-pays/jordanie/conseils-aux-voyageurs-securite"
+    },
+    "egypt": {
+      "uk": "https://www.gov.uk/foreign-travel-advice/egypt",
+      "de": "https://www.auswaertiges-amt.de/de/service/laender/aegypten-node/aegyptensicherheit-212622",
+      "fr": "https://www.diplomatie.gouv.fr/fr/information-par-pays/egypte/conseils-aux-voyageurs-securite"
+    },
+    "morocco": {
+      "uk": "https://www.gov.uk/foreign-travel-advice/morocco",
+      "de": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080",
+      "fr": "https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-securite"
+    },
+    "turkey": {
+      "uk": "https://www.gov.uk/foreign-travel-advice/turkey",
+      "de": "https://www.auswaertiges-amt.de/de/service/laender/tuerkei-node/tuerkeisicherheit-201962",
+      "fr": "https://www.diplomatie.gouv.fr/fr/information-par-pays/turquie/conseils-aux-voyageurs-securite"
+    }
+  }
 }
