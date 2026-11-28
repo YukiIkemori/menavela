@@ -46,6 +46,9 @@ project's dots thread.
       separate Clarity button collected almost nothing).
 - [x] Affiliate IDs in `site/partners.json`: AsiaVela's IDs reused for Stay22, Viator, GetYourGuide, Klook and
       12Go (Yuki, 2026-11-29). The per-link campaign (language, country, article) tells MenaVela sales apart.
+      menavela.com is declared in Stay22 (with www) and Klook (dots, 2026-11-29); Klook issued MenaVela its own
+      site AID 145553, which replaced AsiaVela's. Viator and GetYourGuide have a single website field and stay as
+      they are (Yuki); 12Go has no field, Yuki applied himself.
 - [ ] Terms, privacy, contact and editorial policy: copied from AsiaVela (same operator); confirm the public
       contact address and that FormSubmit accepts menavela.com before launch.
 
