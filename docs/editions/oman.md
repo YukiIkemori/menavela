@@ -1,15 +1,5 @@
 # Oman edition log
 
-### City area maps (2026-11-29)
-
-`validate.py` refuses area maps for unpublished guides. While `oman` is hidden these files wait here.
-At publication (skill `menavela-publish`), move `docs/research/oman-staged/areamaps/*.json` into `content/oman/areamaps/`.
-
-- [`muscat`](../research/area-maps/muscat.json), with OSM background `site/geo/cities/muscat.json`. Mutrah, Old Muscat, Qurum and the Grand Mosque. Muscat International Airport is a separate arrival marker.
-
-Re-check `afterSection` against the reviewed guide, then run
-`python3 tools/area_map_preview.py oman <slug> en de fi --mobile --out /absolute/path/to/preview`.
-
 - Stage: english-drafted (2026-11-28), 21 guides; precheck in progress
 - Branch: claude/project-thread-y58e0l
 - Plan: docs/oman-plan.md (21 guides, model AsiaVela Uzbekistan); worker brief docs/oman-writing-brief.md
@@ -250,10 +240,20 @@ Independent checkers who translated none of the strings; statuses stay `translat
 - de fr it es sv (precheck, x-pc1-a ddc5fe41): precheck de/fr/it/es/sv of dubai-to-muscat-overland and oman-14-days: full fidelity read, 15 strings fixed. Booking-critical: de Al Ain bus stations given the right gender (8 strings); it cut-off times "al più tardi verso le" (4). Fuel-price workaround in oman-14-days sources[24] stays (checker reads "Ultimax 98" as a price). Advisories match the English. Samples (seed 7311, 107 long strings per language) 0 errors.
 - nl da no fi pl (precheck, x-pc1-b 20444a28): precheck of dubai-to-muscat-overland and oman-14-days in nl da no fi pl. 29 strings fixed (nl 5, da 1, no 6, fi 4, pl 14). Booking-critical: fi sources[14] stated the single-entry visa rule the wrong way round. no "alle" and pl "wszelkie" removed from Canada's non-essential advice (same pl wording remains in other reviewed Oman pl files: sweep needed). Also "Al-Ajn" to Al Ain, Zayed/sheik spelling, nl Omanieten, pl case errors. Sample seeds 7301–7305, pool seed 9150.
 
+## Area and region maps (Codex, 2026-11-29)
+
+### City area maps (2026-11-29)
+
+`validate.py` refuses area maps for unpublished guides. While `oman` is hidden these files wait here.
+At publication (skill `menavela-publish`), move `docs/research/oman-staged/areamaps/*.json` into `content/oman/areamaps/`.
+
+- [`muscat`](../research/area-maps/muscat.json), with OSM background `site/geo/cities/muscat.json`. Mutrah, Old Muscat, Qurum and the Grand Mosque. Muscat International Airport is a separate arrival marker.
+
+Re-check `afterSection` against the reviewed guide, then run
+`python3 tools/area_map_preview.py oman <slug> en de fi --mobile --out /absolute/path/to/preview`.
+
 ### Region maps (2026-11-29)
 
 - `first-trip-oman`: built and staged in `docs/research/oman-staged/areamaps/`; spec `docs/research/area-maps/regions-oman.json`.
 - `best-time-oman`: built and staged in `docs/research/oman-staged/areamaps/`; spec `docs/research/area-maps/regions-oman.json`.
 - `where-to-stay-oman`: built and staged in `docs/research/oman-staged/areamaps/`; spec `docs/research/area-maps/regions-oman.json`.
-
-- Tool problem found in this round: `translation_batch.py apply` rebuilt each overlay without its top-level `experience` block (Yuki's travel note), so the translated note was lost in six overlays per language; they were restored from HEAD. Fixed in `tools/content_paths.py` (`scalar_entries` and `translated_skeleton` now carry `experience.text` and `experience.alt`; test `tools/test_experience_translation.py`); `claims.py` skips the note. `apply` still leaves out `review` on purpose, so run `--stamp` and, after the independent check, `--mark reviewed`.

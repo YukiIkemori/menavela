@@ -1,15 +1,5 @@
 # Jordan edition log
 
-### City area maps (2026-11-29)
-
-`validate.py` refuses area maps for unpublished guides. While `jordan` is hidden these files wait here.
-At publication (skill `menavela-publish`), move `docs/research/jordan-staged/areamaps/*.json` into `content/jordan/areamaps/`.
-
-- [`amman`](../research/area-maps/amman.json), with OSM background `site/geo/cities/amman.json`. Downtown, Jabal Amman, Jabal al-Weibdeh, Citadel and Jabal al-Hussein/Abdali. The Abdali terminal uses the OSM JETT bus-station way, distinct from the ticket office.
-
-Re-check `afterSection` against the reviewed guide, then run
-`python3 tools/area_map_preview.py jordan <slug> en de fi --mobile --out /absolute/path/to/preview`.
-
 - Stage: translation-prechecked (2026-11-28; see "Translation precheck"). Earlier: english-drafted (2026-11-28). Next: precheck (thread "Verify English articles for 4 countries",
   branch claude/project-thread-gcvzqk, fixes in docs/precheck/jordan/), then review, then merge.
 - Branch: claude/project-thread-jsa4s7 (PR #5, draft). Country stays `hidden`; site noindex.
@@ -423,10 +413,20 @@ Independent checkers who translated none of the strings; statuses stay `translat
 - de fr it es sv (precheck, x-pc1-a ddc5fe41): precheck de/fr/it/es/sv of day-trips-from-amman: 9 fixes. "Through April 2027" made inclusive in de/fr/it/es; St George's Church ticket cell clarified in all five (booking-critical). Samples (seed 7314, 44/lang) 0 errors. Follow-up: transport-jordan fr/es "jusqu'en avril 2027"/"hasta abril de 2027" need "inclus"/"inclusive".
 - nl da no fi pl (precheck, x-pc1-b 20444a28): precheck of day-trips-from-amman in nl da no fi pl. 5 fixes (pl 4, fi 1). Seeds 7601–7605, pool 9150.
 
+## Area and region maps (Codex, 2026-11-29)
+
+### City area maps (2026-11-29)
+
+`validate.py` refuses area maps for unpublished guides. While `jordan` is hidden these files wait here.
+At publication (skill `menavela-publish`), move `docs/research/jordan-staged/areamaps/*.json` into `content/jordan/areamaps/`.
+
+- [`amman`](../research/area-maps/amman.json), with OSM background `site/geo/cities/amman.json`. Downtown, Jabal Amman, Jabal al-Weibdeh, Citadel and Jabal al-Hussein/Abdali. The Abdali terminal uses the OSM JETT bus-station way, distinct from the ticket office.
+
+Re-check `afterSection` against the reviewed guide, then run
+`python3 tools/area_map_preview.py jordan <slug> en de fi --mobile --out /absolute/path/to/preview`.
+
 ### Region maps (2026-11-29)
 
 - `first-trip-jordan`: built and staged in `docs/research/jordan-staged/areamaps/`; spec `docs/research/area-maps/regions-jordan.json`.
 - `best-time-jordan`: built and staged in `docs/research/jordan-staged/areamaps/`; spec `docs/research/area-maps/regions-jordan.json`.
 - `where-to-stay-jordan`: built and staged in `docs/research/jordan-staged/areamaps/`; spec `docs/research/area-maps/regions-jordan.json`.
-
-- `entry-jordan` (English only): the AB Maritime source note read "USD 150 return over two years"; it now reads "USD 150 return for passengers over two years old", as the Aqaba guide. All 14 overlays already gave it as an age; none changed. The same note in `aqaba` (`sources`, "over two years.") is unchanged.

@@ -1,16 +1,5 @@
 # Morocco edition log
 
-### City area maps (2026-11-29)
-
-`validate.py` refuses area maps for unpublished guides. While `morocco` is hidden these files wait here.
-At publication (skill `menavela-publish`), move `docs/research/morocco-staged/areamaps/*.json` into `content/morocco/areamaps/`.
-
-- [`marrakech`](../research/area-maps/marrakech.json), with OSM background `site/geo/cities/marrakech.json`. Jemaa el-Fnaa/Kasbah, Mouassine/Ben Youssef and Gueliz/Hivernage. The Jemaa el-Fnaa marker uses the OSM square rather than a namesake bus stop.
-- [`fes`](../research/area-maps/fes.json), with OSM background `site/geo/cities/fes.json`. Fes el-Bali, Fes el-Jdid and Ville Nouvelle. The railway marker uses the Fès-Ville station in Ville Nouvelle rather than Fès-Médina.
-
-Re-check `afterSection` against the reviewed guide, then run
-`python3 tools/area_map_preview.py morocco <slug> en de fi --mobile --out /absolute/path/to/preview`.
-
 ## english-drafted (2026-11-28)
 
 - Branch `claude/project-thread-rmlhfc`; 21 English guides, all `review.status: drafted`, 112 photos (4-6 per guide).
@@ -432,10 +421,21 @@ Independent checkers who translated none of the strings; statuses stay `translat
 - nl da no fi pl (precheck, x-pc2-b 2104fce5): precheck of northern-morocco-7-days, nl da no fi pl: full read plus complete long-string sample (seed 4817, 39/lang). 6 fixes (da 2, fi 2, pl 2), none booking-critical: calques, fi "slowly" in food[3], pl RBA sentence, pl ONMT label. Hard sentences correct.
 - de fr it es sv (precheck, x-pc2-a 93a9e1a3): precheck of northern-morocco-7-days, de fr it es sv: full read, samples 20 rows/lang (seeds 91128211–91128215). 2 fixes (sv grammar). it sources[3] keeps "12 a 18:" ("da 12 a 18:" breaks the currency check).
 
+## Area and region maps (Codex, 2026-11-29)
+
+### City area maps (2026-11-29)
+
+`validate.py` refuses area maps for unpublished guides. While `morocco` is hidden these files wait here.
+At publication (skill `menavela-publish`), move `docs/research/morocco-staged/areamaps/*.json` into `content/morocco/areamaps/`.
+
+- [`marrakech`](../research/area-maps/marrakech.json), with OSM background `site/geo/cities/marrakech.json`. Jemaa el-Fnaa/Kasbah, Mouassine/Ben Youssef and Gueliz/Hivernage. The Jemaa el-Fnaa marker uses the OSM square rather than a namesake bus stop.
+- [`fes`](../research/area-maps/fes.json), with OSM background `site/geo/cities/fes.json`. Fes el-Bali, Fes el-Jdid and Ville Nouvelle. The railway marker uses the Fès-Ville station in Ville Nouvelle rather than Fès-Médina.
+
+Re-check `afterSection` against the reviewed guide, then run
+`python3 tools/area_map_preview.py morocco <slug> en de fi --mobile --out /absolute/path/to/preview`.
+
 ### Region maps (2026-11-29)
 
 - `first-trip-morocco`: built and staged in `docs/research/morocco-staged/areamaps/`; spec `docs/research/area-maps/regions-morocco.json`.
 - `best-time-morocco`: built and staged in `docs/research/morocco-staged/areamaps/`; spec `docs/research/area-maps/regions-morocco.json`.
 - `where-to-stay-morocco`: built and staged in `docs/research/morocco-staged/areamaps/`; spec `docs/research/area-maps/regions-morocco.json`.
-
-- pl: "Mekines" (43 places in nine overlays, all case forms) corrected to the standard Polish "Meknes"; the province field already had "Fez-Meknes". No English changed, overlays stay `reviewed`.
