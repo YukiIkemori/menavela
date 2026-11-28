@@ -144,6 +144,9 @@ def number_context_text(text, lang='en'):
                 r'(?i:(?:\b(?:exit|gate|platform|terminal|factor)\s*|\b(?:founded|built|established)\s+in\s*|[A-Za-z]|:)\Z)',
                 before):
             return match.group()
+        # The minutes of an "02 h 30" duration followed by a distance: "02 h 30, 112 km".
+        if re.match(r'\s*(?:km|m)\b', after, re.I) and re.search(r'\d\s*h\s*\Z', before):
+            return match.group()
         # Three comma/conjunction-separated prices are a list, not a large
         # amount followed by a second price: "LKR 850, 450 and 220 rupees".
         conjunctions = '|'.join(re.escape(w) for words in CONFIG['list_words'].values() for w in words)
