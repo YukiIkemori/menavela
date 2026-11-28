@@ -67,3 +67,41 @@
   Hijri New Year and the Prophet's birthday).
 - Commit budget: 114 new files, 10.8 MB (photos 96 files, 10.2 MB; everything else 18 files, 0.56 MB), above the
   30-file / 2 MB rule; the coordinator decides how to split it.
+
+## Theme guides: Ramadan and desert camps (english-drafted, 2026-11-28)
+
+- Branch `x-region-themes` (from `claude/project-thread-vr4kum`). Two new guides, `review.status: drafted`,
+  registry rows `planned`, `kind` planning, `region` "", no offers, no food or hotel boxes:
+  - `travel-during-ramadan-middle-east`: 2027 dates and Eid table for the six countries, what changes everywhere,
+    one section per country (UAE, Oman, Jordan, Egypt, Morocco, Turkey), for and against; links to the six
+    festivals guides. 4 photos.
+  - `desert-camps-middle-east`: comparison table (Wadi Rum, Wahiba Sands, Erg Chebbi, Erg Chigaga, Liwa and the
+    Dubai reserve), one section each, Egypt's White Desert and Siwa as an advisory-only section, safety and
+    packing. 5 photos.
+- Facts are reused from the reviewed country guides with their sources; pages the writer opened are listed in
+  each guide's `review.notes`. Photos checked against every country ledger (`edition_lint` shows no new warning).
+- Checks: `article_check.py` reports only the missing `factCheckedOn` (expected for `drafted`); `edition_lint.py
+  middle-east` 0 errors, no warnings on the two guides; generate + validate pass (2161 pages, 0 indexable,
+  unchanged, because drafted guides are not built); unit tests 337 OK. A scratch build with the two guides set
+  to published rendered both pages with their table and photos (reverted).
+
+### Open points for the verifier
+
+- **Blind editor score not run**: the writer had no sub-agent tool. Run `menavela-review-english/briefs/editor.md`
+  on both guides before review.
+- **Egypt section (desert guide)**: UK and Canada except the White/Black Deserts and Siwa (named roads only;
+  UK: permits and an official guide), France allows the Cairo–Farafra–El Kharga triangle with vigilance, Germany
+  warns against "remote areas of the Sahara" without a defined extent. The guide states the advice and gives no
+  booking advice. Decide whether to keep the section or drop it.
+- **Erg Chigaga** has no reviewed country guide; no camp, price or border distance is given. A Morocco guide for
+  Zagora/M'hamid would be needed before it can be recommended like the others.
+- **Al Marmoom** left out (visitdubai.com: Access Denied to the page reader).
+- **Legal wording (Ramadan guide)**: only Germany (Oman: forbidden to non-Muslims too) and the Jordan Tourism Board
+  (prohibited) state a rule; the rest follow the advice wording. No official source on alcohol service in
+  Ramadan outside Jordan; the guide says so once.
+- **Morocco Eid days off** given only as "a public holiday" (no source in the edition gives the count).
+- **Hub copy** in `content/middle-east/country.json` (`title`, `heading`, `intro`, `label`) still says "by month";
+  it should mention the theme guides before they are published (not changed here: overlay files are being
+  translated in another thread).
+- **Yearly refresh**: the Ramadan guide's dated section (2027, with 2028 start) joins the month guides' list.
+- Same publishing rule as the month guides: they stay unbuilt until all six countries are public.
