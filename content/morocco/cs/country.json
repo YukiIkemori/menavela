@@ -1,0 +1,43 @@
+{
+ "title": "Maroko, průvodci: Marrákeš, Fès, Šafšáwan a Sahara | MenaVela",
+ "description": "Průvodci po Maroku: Marrákeš, Fès, Šafšáwan, Rabat, Essaouira, Vysoký Atlas a Sahara u Merzougy, se vstupem, vlaky a autobusy, náklady, sezónami, ramadánem, jídlem a itineráři na sedm a deset dní.",
+ "heading": "Maroko",
+ "intro": "Maroko nabízí velmi rozdílné cesty jen pár dní od sebe: opevněné medíny Fèsu a Marrákeše, modré městečko Šafšáwan v pohoří Rif, hlavní město Rabat na Atlantiku, větrný přístav Essaouira, vesnice pod Toubkalem ve Vysokém Atlasu a kasby a duny jihu v Ait Ben Haddou a u Merzougy. Tito průvodci popisují vstup do země, jak vlaky, autobusy a řidiči spojují města, kolik cesta stojí se vším všudy, nejlepší měsíce, ramadán a svátky, co jíst, bezpečnost a itineráře na sedm a deset dní.",
+ "regions": [
+  {
+   "slug": "north-and-imperial-cities",
+   "name": "Rabat, Fès a sever",
+   "intro": "Hlavní město na Atlantiku, stará medína Fèsu a modré městečko Šafšáwan v pohoří Rif."
+  },
+  {
+   "slug": "marrakech-atlas-and-coast",
+   "name": "Marrákeš, Vysoký Atlas a Essaouira",
+   "intro": "Rudé město, berberské vesnice pod Toubkalem a atlantický přístav Essaouira."
+  },
+  {
+   "slug": "south-and-sahara",
+   "name": "Jih a Sahara",
+   "intro": "Ouarzazate, opevněná vesnice Ait Ben Haddou a duny Erg Chebbi u Merzougy."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinace",
+   "title": "Kam v Maroku vyrazit",
+   "description": "Vyberte si města, počet nocí, který každé potřebuje, a vlaky, autobusy a silnice, které je spojují."
+  },
+  {
+   "slug": "planning",
+   "name": "Naplánujte si cestu",
+   "title": "Nejdřív udělejte důležitá rozhodnutí",
+   "description": "Vstup do země, sezóny, doprava, náklady, ramadán a svátky, jídlo, peníze a bezpečnost."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itineráře",
+   "title": "Trasy s časem na pobyt",
+   "description": "Plány na sedm a deset dní s nocemi a přejezdovými dny."
+  }
+ ]
+}
