@@ -5,7 +5,7 @@
  "name": "Guia de escala no Dubai",
  "province": "Dubai",
  "title": "Escala no Dubai: o que cabe em poucas horas, numa noite ou em duas",
- "description": "Escala no Dubai por duração: quem pode sair do DXB, metro e táxis até à cidade, depósito de bagagem desde AED 35 e planos para poucas horas, uma noite ou duas.",
+ "description": "O que fazer numa escala no Dubai consoante a duração: quem pode sair do DXB, metro e táxis, depósito de bagagem desde AED 35, planos para umas horas, uma noite ou duas.",
  "searchIntent": "escala ou paragem no Dubai: posso sair do aeroporto do Dubai, visto à chegada e visto de trânsito, do DXB à cidade de metro ou de táxi, depósito de bagagem no aeroporto do Dubai, o que fazer no Dubai em 8 horas, 1 noite ou 2 noites",
  "intro": "O Aeroporto Internacional do Dubai (DXB) é um dos grandes aeroportos de ligação do mundo, e a cidade começa logo junto à sua vedação. A Linha Vermelha do metro parte de dois dos três terminais, e o Creek antigo, com os seus barcos de madeira e as ruelas das especiarias, é uma das zonas da cidade que ficam mais perto. Se deve ou não sair do aeroporto depende de três coisas: do seu passaporte, do seu terminal e das horas entre os seus voos. Este guia trata delas por essa ordem e depois dá um plano para uma paragem curta, para uma noite e para duas, com os preços de cada um.",
  "answer": "Com menos de cerca de seis horas entre voos, fique dentro do aeroporto: o Terminal 3 tem duches gratuitos nas portas A e B e um hotel de trânsito que aluga quartos à hora. Com seis a dez horas, deixe as malas no depósito de bagagem (AED 35 a AED 50 por volume, por um máximo de 12 horas) e escolha uma só zona. Downtown tem o Burj Khalifa e a sua fonte, com bilhetes para os miradouros a partir de AED 199. O Creek antigo tem os seus barcos de madeira, onde uma travessia custa AED 1. Esteja de volta ao aeroporto três horas antes do seu voo. Com uma noite, faça as duas coisas; com duas, acrescente um serão no deserto. Os titulares dos passaportes da lista de visto à chegada dos EAU, entre eles os britânicos, os da UE, os dos EUA, os canadianos e os australianos, não pagam nada para entrar.",
@@ -97,9 +97,9 @@
   {
    "title": "Quanto custa uma escala para dois",
    "paragraphs": [
-    "Estes são os custos de uma paragem de um dia para duas pessoas, a partir dos preços acima, sem hotel. Cada plano guarda duas malas no Terminal 1 ou 2, a tarifa mais cara, e compra dois bilhetes vermelhos com duas viagens cada à tarifa mais alta, por isso a linha do metro é um teto.",
+    "Estes são os custos de uma paragem de um dia para duas pessoas, a partir dos preços acima, sem hotel. Cada plano guarda duas malas no Terminal 1 ou 2, a tarifa mais cara, e compra dois bilhetes vermelhos com duas viagens cada à tarifa mais alta, por isso a linha do metro na tabela é um teto.",
     "| Para duas pessoas | Paragem em Downtown | Paragem no Creek |\n| --- | --- | --- |\n| Depósito de bagagem, duas malas normais | AED 80 | AED 80 |\n| Metro: dois bilhetes vermelhos, quatro viagens | AED 38 | AED 38 |\n| Burj Khalifa, pisos 124 e 125, a partir de | AED 398 | – |\n| Abra, ida e volta | – | AED 4 |\n| Al Shindagha Museum, duas casas | – | AED 30 |\n| Almoço: dois machboos de frango | – | AED 124 |\n| Subtotal | AED 516 | AED 276 |\n| Margem, 10% | AED 52 | AED 28 |\n| **Total, cerca de** | **AED 570** | **AED 300** |",
-    "A coluna de Downtown não tem nenhuma refeição, por isso some um almoço aos preços do Dubai Mall; a margem não o cobre. De táxi, substitua a linha do metro por duas viagens com taxímetro que começam cada uma em AED 20 na praça de táxis do aeroporto. Uma noite acrescenta um quarto: o nosso [guia de custos](uae/uae-trip-cost) dá tarifas de hotel em três níveis, e a noite no deserto acrescenta a partir de AED 1590 para dois."
+    "A coluna de Downtown não tem nenhuma refeição, por isso some um almoço aos preços do Dubai Mall; a margem não o cobre. De táxi, substitua a linha do metro na tabela por duas viagens com taxímetro que começam cada uma em AED 20 na praça de táxis do aeroporto. Uma noite acrescenta um quarto: o nosso [guia de custos](uae/uae-trip-cost) dá tarifas de hotel em três níveis, e a noite no deserto acrescenta a partir de AED 1590 para dois."
    ]
   }
  ],
@@ -288,8 +288,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

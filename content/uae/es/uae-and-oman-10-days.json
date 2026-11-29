@@ -5,7 +5,7 @@
  "name": "EAU y Omán en diez días",
  "province": "Dubái y Abu Dabi; Muscat y Ad Dakhiliyah, Omán",
  "title": "EAU y Omán en 10 días: Dubái, Abu Dabi, Muscat y Nizwa",
- "description": "Diez días y nueve noches en dos países: Dubái, Abu Dabi, una hora de vuelo a Muscat y luego Nizwa y Jebel Shams en coche de alquiler, con entrada y presupuesto.",
+ "description": "Diez días en dos países: Dubái, Abu Dabi, una hora de vuelo a Muscat y luego Nizwa y Jebel Shams en coche de alquiler, con las normas de entrada de ambos y presupuesto.",
  "searchIntent": "itinerario EAU y Omán 10 días, Dubái Abu Dabi Muscat Nizwa, cómo ir de Dubái o Abu Dabi a Muscat en avión o en autobús, coche de alquiler por la frontera entre los EAU y Omán, visados para los dos países, presupuesto",
  "intro": "Los Emiratos y Omán comparten una frontera y una costa, y difícilmente podrían ser más distintos. Dubái y Abu Dabi son torres, museos y una mezquita de mármol blanco; Omán, a una hora de avión, es una capital baja y blanca entre montañas desnudas, un fuerte redondo sobre un oasis de palmeras y un cañón de un kilómetro de profundidad. Diez días bastan para los dos si haces en avión el tramo central y vuelves a casa desde Muscat. Pasas tres noches en Dubái y dos en [Abu Dabi](uae/abu-dhabi) moviéndote en metro y en autobús, y después dos en [Muscat](oman/muscat) y dos en Nizwa con un coche de alquiler.",
  "answer": "Reserva nueve noches: tres en Dubái, dos en Abu Dabi, dos en Muscat y dos en Nizwa, con un billete open jaw (multidestino), con llegada a Dubái (DXB) y vuelta a casa desde Muscat (MCT). Cruza el día 6 en el vuelo directo de Abu Dabi a Muscat, de alrededor de 1 hora y 10 minutos; la tarifa de solo ida más baja que encontró KAYAK fue de unos USD 136. Alquila un coche solo en el aeropuerto de Muscat; los coches de alquiler no suelen cruzar la frontera. Reserva el pase de la Gran Mezquita de Abu Dabi (AED 10) para el día 4 y evita que el día 7 caiga en viernes, cuando la Gran Mezquita de Muscat (OMR 8) está cerrada a los visitantes. La mayoría de los pasaportes de Europa, Norteamérica, Australia y Nueva Zelanda no necesitan visado para ninguno de los dos países en esta ruta. Con todo incluido, dos personas gastan unos AED 7.290 en los Emiratos y OMR 365 en Omán, unos USD 3.210 con el vuelo entre ambos.",
@@ -575,8 +575,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

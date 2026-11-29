@@ -400,4 +400,25 @@ Skill menavela-review-translation, step 0b (prechecked). This reviewer did not t
 - Fixes: de `dubai-stopover` offers[0].fit "der Stopp am Creek von oben" ("the creek stop above" read as "from above") -> "der oben beschriebene Stopp am Creek"; pl `uae-and-oman-10-days` sections[0].paragraphs[3] "Kanada odradza wszelkie podróże" -> "odradza podróże" (advisory made stronger than the English). Swept the same sentence in no: "Canada fraråder alle reiser" -> "fraråder reiser" (no overlay stays `translated` until its own sample).
 - Cross-language: "the creek stop above" read in all 14 (others fine); known patterns swept in the three guides: pl "wszelkie", no "alle" (fixed as above; "fraråder alle reiser dit" for Germany's "at all" is correct), fr/es "inclus", cs "hrad/zámek" (Jabrin "hrad" = castle, correct), hu "panorámateraszszal" (not present).
 - Marked `reviewed`: de, cs, pl, three overlays each. `translation_check.py uae` 0 ERROR (de cs pl no); `translation_numbers.py` 0 strings.
-- Open: fr it es sv nl da no fi pt hu ro sampled with seeds 5290102-5290114 (packets in `.work/qa/uae/`), handed to separate workers. The same three `wszelkie`/`alle` Canada sentences are in reviewed overlays of egypt, jordan, oman and middle-east (pl, no); not touched here (outside scope). English `dubai-stopover` still says Ramadan "around 7 February 2027" (the 2026-11-29 correction set 8 February in other guides); translations match the English; English not changed by this stage.
+- Open: The same three `wszelkie`/`alle` Canada sentences are in reviewed overlays of egypt, jordan, oman and middle-east (pl, no); not touched here (outside scope). English `dubai-stopover` still says Ramadan "around 7 February 2027" (the 2026-11-29 correction set 8 February in other guides); translations match the English; English not changed by this stage.
+
+Remaining 11 languages (same scope and sample method, one separate worker per language; seeds 5290102-5290114 as below):
+
+| Lang | Seed | Real errors / booking-critical | Result |
+|---|---|---|---|
+| fr | 5290102 | 2 / 0 | PASS |
+| it | 5290103 | 3 / 0 | PASS |
+| es | 5290104 | 2 / 0 | PASS |
+| sv | 5290105 | 3 / 0 | PASS |
+| nl | 5290106 | 2 / 0 | PASS |
+| da | 5290107 | 3 / 0 | PASS |
+| no | 5290108 | 0 / 0 | PASS |
+| fi | 5290109 | 2 / 1 | PASS |
+| pt | 5290111 | 1 / 0 | PASS |
+| hu | 5290113 | 2 / 0 | PASS |
+| ro | 5290114 | 0 / 0 | PASS |
+
+- Booking-critical fix: fi `day-trips-from-dubai` Sharjah days "lauantain ja torstain välisenä päivänä" ("on the day between Saturday and Thursday") -> "lauantaista torstaihin". Other sample fixes are in the overlays (fr/it description retranslations, fi grammar, no taxi wording).
+- Cross-language sweep in all 14 languages, three guides: (a) `description` compressed until it lost a clause: fr, it, es fixed by the workers; then fr, pt, ro `uae-and-oman-10-days` ("both entry rules": "des deux pays" / "de ambos" / "ale ambelor țări") and pt, hu `dubai-stopover` ("by length": "consoante a duração" / "hossz szerint"); all 50-170 chars. (b) `dubai-stopover` sections[8].paragraphs[0] and [2] "the metro line" = the metro row of the cost table: fr "la ligne du métro" -> "la ligne « métro » du tableau", pt "a linha do metro" -> "a linha do metro na tabela", no "metrolinjen" -> "metroraden (i tabellen)"; the other languages already say row/item (Zeile, voce, partida, rad, rij, række, rivi, wiersz, řádek, sor, rând).
+- Also fixed: morocco hu `morocco-10-days` and `morocco-14-days` hotel note "panorámateraszszal" -> "panorámaterasszal" (spelling; overlays keep their status).
+- Marked `reviewed`: fr it es sv nl da no fi pt hu ro, three overlays each (33); every uae overlay in all 14 languages is now `reviewed`. `translation_check.py uae` 0 ERROR in all 14 languages; `translation_numbers.py uae` 0 strings; `translation_check.py morocco hu` 0 ERROR. Build and validate: 2251 pages, 0 indexable.
