@@ -1,0 +1,157 @@
+{
+ "slug": "doha-stopover",
+ "region": "doha",
+ "name": "A connection in Doha",
+ "kind": "destination",
+ "title": "A Doha stopover or an airside connection: 8, 24 and 48 hours",
+ "description": "Understand Hamad Airport transfers, baggage and missed connections, and distinguish the airline’s stopover package from permission to enter Qatar.",
+ "intro": "A boarding pass for the next flight can keep your day entirely inside Hamad International Airport. A hotel outside the terminal adds immigration and separate booking terms, however long the connection looks on paper.",
+ "answer": "Avoid adding a leisure stopover in Doha under the present travel advice. If you already have an eight-hour connection, confirm the onward flight and where your bags are checked. Qatar limits airside transit to 24 hours between flights, including a stay in the airport transit hotel. A 48-hour connection therefore requires permission to enter Qatar or a change of flights.",
+ "duration": "The connection itself carries risk",
+ "base": "Leisure stays on hold",
+ "season": "Check the current travel advice before committing to dates.",
+ "province": "Qatar",
+ "searchIntent": "A Doha stopover or an airside connection: 8, 24 and 48 hours",
+ "keywords": [
+  "A connection in Doha",
+  "Eight hours at Hamad International",
+  "A 24-hour connection",
+  "A 48-hour stopover and the hotel terms"
+ ],
+ "sections": [
+  {
+   "title": "The connection itself carries risk",
+   "paragraphs": [
+    "Germany advises against travel to Qatar, the US asks travellers to reconsider, Canada calls for a high degree of caution, France urges the greatest vigilance and the UK warns of sudden flight cancellations and airspace closures.",
+    "Germany specifically warns that disruption can affect transit passengers. Staying airside avoids an immigration step. It does not protect an onward flight from a closure of the airspace. If both legs are on one ticket, ask the issuing carrier to quote a connection elsewhere before changing either leg yourself."
+   ],
+   "asOf": "2026-11-29"
+  },
+  {
+   "title": "Eight hours at Hamad International",
+   "paragraphs": [
+    "Follow the signs to the transfer halls in concourses A, B, C and D. Hand baggage is screened. A transfer desk can issue an onward boarding pass, help with a changed flight or rebook a missed connection. The airport has prayer rooms, charging stations and free wireless internet. Allow time to reach the departure gate: the airport says the gate closes 20 minutes before departure."
+   ],
+   "asOf": "2026-11-29"
+  },
+  {
+   "title": "A 24-hour connection",
+   "paragraphs": [
+    "On a through-ticket, ask at departure whether the bag is tagged to your final airport. Under the Qatar Airways stopover programme, checked bags cannot be collected when the transit is under 24 hours. Carry medication and a change of clothes in your cabin bag. At exactly 24 hours, ask how your case will be handled. On separate tickets, ask whether the first airline can check the bag through at all. Baggage reclaim can require entry to Qatar."
+   ],
+   "asOf": "2026-11-29"
+  },
+  {
+   "title": "A 48-hour stopover and the hotel terms",
+   "paragraphs": [
+    "For a 48-hour gap between flights, you cannot spend the whole wait airside, even with a transit-hotel booking. Qatar Airways describes a stopover package for eligible connections of 12–96 hours. The terms distinguish confirmed Qatar Airways or codeshare tickets, and the airline says eligibility depends on the booking. A 48-hour gap alone does not confer a room or permission to cross immigration. For a reservation you already hold, ask who can change the hotel if the connecting flight moves. Leave a new city stay on hold."
+   ],
+   "asOf": "2026-11-29"
+  },
+  {
+   "title": "When you cannot leave the terminal",
+   "paragraphs": [
+    "Hamad International Airport says no Qatar transit visa is required if you remain in the airport. If you need to collect and recheck a bag, or a hotel voucher gives a city address, ask the airline what entry documents you will need. If a connection is missed, take the onward boarding pass to the transfer desk before trying to arrange a city room yourself."
+   ],
+   "asOf": "2026-11-29"
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do I need a transit visa if I stay airside?",
+   "a": "No transit visa is required if you stay airside and your wait between flights is no longer than 24 hours."
+  },
+  {
+   "q": "Is an eight-hour connection enough for the airline’s hotel package?",
+   "a": "The published minimum for that package is 12 hours, and the ticket must also qualify."
+  },
+  {
+   "q": "Can I collect my suitcase for a short airline stopover?",
+   "a": "For its stopover programme, Qatar Airways says it cannot be collected when the transit is under 24 hours."
+  },
+  {
+   "q": "Where do I go if I miss the onward flight?",
+   "a": "Go to one of the airport transfer desks for help with a later flight and boarding pass."
+  }
+ ],
+ "offers": [],
+ "related": [
+  "entry-qatar",
+  "first-trip-qatar",
+  "health-and-safety-qatar",
+  "where-to-stay-qatar"
+ ],
+ "sources": [
+  {
+   "label": "German Federal Foreign Office — Qatar travel advice (29 October 2026)",
+   "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/katarsicherheit-202280",
+   "supports": "Germany advises against travel to Qatar and warns that flight disruption can affect transit passengers.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "label": "US Department of State — Qatar travel advisory (23 October 2026)",
+   "url": "https://travel.state.gov/en/international-travel/travel-advisories/qatar.html",
+   "supports": "Level 3, reconsider travel because of the risk of armed conflict.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "label": "Government of Canada — Qatar travel advice (14 October 2026)",
+   "url": "https://travel.gc.ca/destinations/qatar",
+   "supports": "High degree of caution, regional missile and drone activity, possible flight cancellations.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "label": "France Diplomatie — Qatar security advice (2 November 2026)",
+   "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/qatar/conseils-aux-voyageurs-securite",
+   "supports": "France calls on its nationals in Qatar to exercise the greatest vigilance.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "label": "UK Foreign, Commonwealth & Development Office — warnings and insurance (18 November 2026)",
+   "url": "https://www.gov.uk/foreign-travel-advice/qatar",
+   "supports": "Regional tensions, the possibility of cancellations and airspace closures, shelter and insurance.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "label": "Hamad International Airport — transferring",
+   "url": "https://dohahamadairport.com/airport-guide/at-the-airport/transfers",
+   "supports": "Transfer concourses, assistance with missed flights, security and airside transit visa.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "label": "Qatar Airways — stopover terms",
+   "url": "https://www.qatarairways.com/en/offers/qatar-stopover.html",
+   "supports": "Eligible ticket and minimum connection requirements, limits on baggage collection and immigration conditions.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "label": "Visit Qatar — visa checker",
+   "url": "https://visitqatar.com/intl-en/plan-your-trip/visas",
+   "supports": "Normal-passport nationality and residence questions, Hayya tourist and GCC resident categories.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "label": "UK FCDO — Qatar entry requirements",
+   "url": "https://www.gov.uk/foreign-travel-advice/qatar/entry-requirements",
+   "supports": "British visitor passport and insurance conditions, restricted goods, and the 24-hour limit in the airport transit area including its hotel.",
+   "checkedOn": "2026-11-29"
+  }
+ ],
+ "photos": [
+  "doha-stopover-1",
+  "doha-stopover-2",
+  "doha-stopover-3",
+  "doha-stopover-4"
+ ],
+ "publishedAt": "2026-11-29",
+ "modifiedAt": "2026-11-29",
+ "review": {
+  "status": "drafted",
+  "notes": [
+   "Germany advises against travel throughout Qatar. No leisure route, hotel recommendation or commercial offer is included.",
+   "No airline stopover rate, live operating claim, hotel or excursion offer. Connection lengths are decision examples, not permission or recommended routing.",
+   "Hamad Airport’s transfer page was read in full. A later URL-only probe returned HTTP 503; the airport's airside visa guidance is read together with the FCDO's 24-hour limit.",
+   "The optional airport field would render a flight purchase box for this category. It is omitted while the nationwide advisory applies. Existing-airside facts remain in the text."
+  ]
+ }
+}
