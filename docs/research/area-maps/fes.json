@@ -1,0 +1,224 @@
+{
+  "country": "morocco",
+  "slug": "fes",
+  "city": "fes",
+  "cc": "ma",
+  "bbox": [
+    -5.015,
+    34.023,
+    -4.965,
+    34.075
+  ],
+  "afterSection": 0,
+  "radius": 470,
+  "legend": "ne",
+  "areas": [
+    {
+      "id": "fes-el-bali",
+      "name": "Fes el-Bali",
+      "color": "a",
+      "members": [
+        "bab-boujloud",
+        "al-qarawiyyin-mosque",
+        "chouara-tannery"
+      ],
+      "labelAt": [
+        -4.98482,
+        34.06583
+      ],
+      "fixed": true,
+      "names": {
+        "en": "Fes el-Bali",
+        "de": "Fès el-Bali",
+        "fr": "Fès el-Bali",
+        "it": "Fès el-Bali",
+        "es": "Fez el-Bali",
+        "sv": "Fès el-Bali",
+        "nl": "Fez el-Bali",
+        "da": "Fès el-Bali",
+        "no": "Fès el-Bali",
+        "fi": "Fès el-Bali",
+        "pl": "Fez el-Bali",
+        "pt": "Fez el-Bali",
+        "cs": "Fès el-Bali",
+        "hu": "Fez el-Bali",
+        "ro": "Fes el-Bali"
+      }
+    },
+    {
+      "id": "fes-el-jdid",
+      "name": "Fes el-Jdid",
+      "color": "b",
+      "members": [
+        "ibn-danan-synagogue"
+      ],
+      "labelAt": [
+        -4.99231,
+        34.04862
+      ],
+      "fixed": true,
+      "names": {
+        "en": "Fes el-Jdid",
+        "de": "Fès el-Jdid",
+        "fr": "Fès el-Jdid",
+        "it": "Fès el-Jdid",
+        "es": "Fez el-Jdid",
+        "sv": "Fès el-Jdid",
+        "nl": "Fez el-Jdid",
+        "da": "Fès el-Jdid",
+        "no": "Fès el-Jdid",
+        "fi": "Fès el-Jdid",
+        "pl": "Fez el-Jdid",
+        "pt": "Fez el-Jdid",
+        "cs": "Fès el-Jdid",
+        "hu": "Fez el-Jdid",
+        "ro": "Fes el-Jdid"
+      }
+    },
+    {
+      "id": "ville-nouvelle",
+      "name": "Ville Nouvelle",
+      "color": "c",
+      "members": [
+        "fes-railway-station"
+      ],
+      "labelAt": [
+        -5.00607,
+        34.04335
+      ],
+      "fixed": true
+    }
+  ],
+  "points": [
+    {
+      "id": "bab-boujloud",
+      "name": "Bab Boujloud",
+      "kind": "sight",
+      "q": "Bab Boujloud, Fes",
+      "osm": "way/574667510",
+      "at": [
+        -4.98402,
+        34.0617
+      ],
+      "label": "e"
+    },
+    {
+      "id": "al-qarawiyyin-mosque",
+      "name": "Al-Qarawiyyin Mosque",
+      "kind": "sight",
+      "q": "Al-Qarawiyyin Mosque, Fes",
+      "osm": "way/574668246",
+      "at": [
+        -4.9733,
+        34.06482
+      ],
+      "label": "w",
+      "names": {
+        "en": "Al-Qarawiyyin Mosque",
+        "de": "Al-Qarawiyyin",
+        "fr": "Al-Qarawiyyin",
+        "it": "Al-Qarawiyyin",
+        "es": "Al-Qarawiyyin",
+        "sv": "Al-Qarawiyyin",
+        "nl": "Al-Qarawiyyin",
+        "da": "Al-Qarawiyyin",
+        "no": "Al-Qarawiyyin",
+        "fi": "Al-Qarawiyyin",
+        "pl": "Al-Qarawiyyin",
+        "pt": "Al-Qarawiyyin",
+        "cs": "Al-Qarawiyyin",
+        "hu": "Al-Qarawiyyin",
+        "ro": "Al-Qarawiyyin"
+      }
+    },
+    {
+      "id": "chouara-tannery",
+      "name": "Chouara Tannery",
+      "kind": "sight",
+      "q": "Chouara Tannery, Fes",
+      "osm": "way/123115443",
+      "at": [
+        -4.97099,
+        34.06592
+      ],
+      "label": "n",
+      "names": {
+        "en": "Chouara Tannery",
+        "de": "Gerberei Chouara",
+        "fr": "Tannerie Chouara",
+        "it": "Conceria Chouara",
+        "es": "Curtiduría Chouara",
+        "sv": "Garveriet Chouara",
+        "nl": "Leerlooierij Chouara",
+        "da": "Chouara-garveriet",
+        "no": "Chouara-garveriet",
+        "fi": "Chouaran nahkavärjäämö",
+        "pl": "Garbarnia Chouara",
+        "pt": "Curtume Chouara",
+        "cs": "Koželužna Chouara",
+        "hu": "Chouara cserzőműhely",
+        "ro": "Tăbăcăria Chouara"
+      }
+    },
+    {
+      "id": "ibn-danan-synagogue",
+      "name": "Ibn Danan Synagogue",
+      "kind": "sight",
+      "q": "Ibn Danan Synagogue, Fes",
+      "osm": "way/606168861",
+      "at": [
+        -4.99152,
+        34.05252
+      ],
+      "label": "e",
+      "names": {
+        "en": "Ibn Danan Synagogue",
+        "de": "Ibn-Danan-Synagoge",
+        "fr": "Synagogue Ibn Danan",
+        "it": "Sinagoga Ibn Danan",
+        "es": "Sinagoga Ibn Danan",
+        "sv": "Ibn Danan-synagogan",
+        "nl": "Ibn Danan-synagoge",
+        "da": "Ibn Danan-synagogen",
+        "no": "Ibn Danan-synagogen",
+        "fi": "Ibn Dananin synagoga",
+        "pl": "Synagoga Ibn Danana",
+        "pt": "Sinagoga Ibn Danan",
+        "cs": "Synagoga Ibn Danan",
+        "hu": "Ibn Danan zsinagóga",
+        "ro": "Sinagoga Ibn Danan"
+      }
+    },
+    {
+      "id": "fes-railway-station",
+      "name": "Fes Railway Station",
+      "kind": "station",
+      "q": "Fes Railway Station, Fes",
+      "osm": "way/535025035",
+      "at": [
+        -5.00528,
+        34.04725
+      ],
+      "names": {
+        "en": "Fes Railway Station",
+        "de": "Bahnhof Fès",
+        "fr": "Gare de Fès",
+        "it": "Stazione di Fès",
+        "es": "Estación de Fez",
+        "sv": "Järnvägsstationen i Fès",
+        "nl": "Station Fez",
+        "da": "Fes Station",
+        "no": "Fès stasjon",
+        "fi": "Fèsin rautatieasema",
+        "pl": "Dworzec w Fezie",
+        "pt": "Estação de Fez",
+        "cs": "Nádraží ve Fesu",
+        "hu": "Fez vasútállomása",
+        "ro": "Gara din Fes"
+      },
+      "label": "e"
+    }
+  ],
+  "width": 680,
+  "clipLand": true
+}

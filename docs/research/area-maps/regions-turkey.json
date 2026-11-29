@@ -1,0 +1,366 @@
+{
+  "country": "turkey",
+  "scale": "country",
+  "cc": "tr",
+  "bbox": [
+    25.5,
+    35.6,
+    44.9,
+    42.3
+  ],
+  "legend": "ne",
+  "pages": {
+    "first-trip-turkey": 1,
+    "best-time-turkey": 0,
+    "where-to-stay-turkey": 0
+  },
+  "areas": [
+    {
+      "id": "istanbul",
+      "name": "Istanbul",
+      "color": "a",
+      "provinces": [
+        "TR-34",
+        "TR-17"
+      ],
+      "names": {
+        "en": "Istanbul",
+        "de": "Istanbul",
+        "fr": "Istanbul",
+        "it": "Istanbul",
+        "es": "Estambul",
+        "sv": "Istanbul",
+        "nl": "Istanbul",
+        "da": "Istanbul",
+        "no": "Istanbul",
+        "fi": "Istanbul",
+        "pl": "Stambuł",
+        "pt": "Istambul",
+        "cs": "Istanbul",
+        "hu": "Isztambul",
+        "ro": "Istanbul"
+      },
+      "labelAt": [
+        26.90083,
+        40.67621
+      ],
+      "fixed": true
+    },
+    {
+      "id": "cappadocia",
+      "name": "Cappadocia",
+      "color": "b",
+      "provinces": [
+        "TR-50",
+        "TR-38"
+      ],
+      "names": {
+        "en": "Cappadocia",
+        "de": "Kappadokien",
+        "fr": "Cappadoce",
+        "it": "Cappadocia",
+        "es": "Capadocia",
+        "sv": "Kappadokien",
+        "nl": "Cappadocië",
+        "da": "Kappadokien",
+        "no": "Kappadokia",
+        "fi": "Kappadokia",
+        "pl": "Kapadocja",
+        "pt": "Capadócia",
+        "cs": "Kappadokie",
+        "hu": "Kappadókia",
+        "ro": "Capadocia"
+      },
+      "labelAt": [
+        35.57125,
+        37.81383
+      ],
+      "fixed": true
+    },
+    {
+      "id": "the-aegean",
+      "name": "The Aegean",
+      "color": "c",
+      "provinces": [
+        "TR-35",
+        "TR-09",
+        "TR-20"
+      ],
+      "names": {
+        "en": "The Aegean",
+        "de": "Ägäis",
+        "fr": "Égée",
+        "it": "Egeo",
+        "es": "Egeo",
+        "sv": "Egeiska kusten",
+        "nl": "Egeïsche kust",
+        "da": "Ægæerkysten",
+        "no": "Egeerhavskysten",
+        "fi": "Egeanmeren rannikko",
+        "pl": "Wybrzeże egejskie",
+        "pt": "Egeu",
+        "cs": "Egejské pobřeží",
+        "hu": "Égei-tenger partja",
+        "ro": "Coasta egeeană"
+      },
+      "labelAt": [
+        26.94114,
+        39.16993
+      ],
+      "fixed": true
+    },
+    {
+      "id": "turquoise-coast",
+      "name": "Turquoise Coast",
+      "color": "d",
+      "provinces": [
+        "TR-48",
+        "TR-07"
+      ],
+      "names": {
+        "en": "Turquoise Coast",
+        "de": "Türkisküste",
+        "fr": "Côte turquoise",
+        "it": "Costa Turchese",
+        "es": "Costa Turquesa",
+        "sv": "Turkosa kusten",
+        "nl": "Turkooizen kust",
+        "da": "Den turkise kyst",
+        "no": "Den turkise kysten",
+        "fi": "Turkoosirannikko",
+        "pl": "Turkusowe Wybrzeże",
+        "pt": "Costa Turquesa",
+        "cs": "Tyrkysové pobřeží",
+        "hu": "Türkiz-part",
+        "ro": "Coasta Turcoaz"
+      },
+      "labelAt": [
+        32.44298,
+        36.13202
+      ],
+      "fixed": true
+    }
+  ],
+  "points": [
+    {
+      "id": "istanbul-city",
+      "name": "Istanbul",
+      "q": "Istanbul, turkey",
+      "kind": "gateway",
+      "guide": "turkey/istanbul",
+      "names": {
+        "en": "Istanbul",
+        "de": "Istanbul",
+        "fr": "Istanbul",
+        "it": "Istanbul",
+        "es": "Estambul",
+        "sv": "Istanbul",
+        "nl": "Istanbul",
+        "da": "Istanbul",
+        "no": "Istanbul",
+        "fi": "Istanbul",
+        "pl": "Stambuł",
+        "pt": "Istambul",
+        "cs": "Istanbul",
+        "hu": "Isztambul",
+        "ro": "Istanbul"
+      },
+      "at": [
+        28.97587,
+        41.00638
+      ],
+      "osm": "node/1882099475",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "nev-ehir",
+      "name": "Nevşehir",
+      "q": "Nevşehir, turkey",
+      "kind": "gateway",
+      "guide": "turkey/cappadocia",
+      "osm": "relation/1774226",
+      "at": [
+        34.71507,
+        38.62504
+      ],
+      "label": "w",
+      "fixed": true
+    },
+    {
+      "id": "kayseri",
+      "name": "Kayseri",
+      "q": "Kayseri, turkey",
+      "kind": "gateway",
+      "at": [
+        35.48732,
+        38.7219
+      ],
+      "osm": "node/26482287",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "izmir",
+      "name": "Izmir",
+      "q": "Izmir, turkey",
+      "kind": "gateway",
+      "at": [
+        27.12847,
+        38.41925
+      ],
+      "osm": "node/428039507",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "sel-uk",
+      "name": "Selçuk",
+      "q": "Selçuk, turkey",
+      "kind": "city",
+      "guide": "turkey/ephesus-and-selcuk",
+      "osm": "relation/1841225",
+      "at": [
+        27.3685,
+        37.94796
+      ],
+      "label": "w",
+      "fixed": true
+    },
+    {
+      "id": "pamukkale",
+      "name": "Pamukkale",
+      "q": "Pamukkale, turkey",
+      "kind": "city",
+      "guide": "turkey/pamukkale",
+      "names": {
+        "en": "Pamukkale",
+        "de": "Pamukkale",
+        "fr": "Pamukkale",
+        "it": "Pamukkale",
+        "es": "Pamukkale",
+        "sv": "Pamukkale",
+        "nl": "Pamukkale",
+        "da": "Pamukkale",
+        "no": "Pamukkale",
+        "fi": "Pamukkale",
+        "pl": "Pamukkale",
+        "pt": "Pamukkale",
+        "cs": "Pamukkale",
+        "hu": "Pamukkale",
+        "ro": "Pamukkale"
+      },
+      "at": [
+        29.11902,
+        37.91732
+      ],
+      "osm": "node/11078875126",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "fethiye",
+      "name": "Fethiye",
+      "q": "Fethiye, turkey",
+      "kind": "city",
+      "guide": "turkey/fethiye",
+      "osm": "relation/1827656",
+      "at": [
+        29.11534,
+        36.62212
+      ],
+      "label": "sw",
+      "fixed": true
+    },
+    {
+      "id": "dalaman",
+      "name": "Dalaman",
+      "q": "Dalaman, turkey",
+      "kind": "gateway",
+      "osm": "relation/1827399",
+      "at": [
+        28.80027,
+        36.76721
+      ],
+      "label": "w",
+      "fixed": true
+    },
+    {
+      "id": "antalya",
+      "name": "Antalya",
+      "q": "Antalya, turkey",
+      "kind": "gateway",
+      "guide": "turkey/antalya",
+      "names": {
+        "en": "Antalya",
+        "de": "Antalya",
+        "fr": "Antalya",
+        "it": "Antalya",
+        "es": "Antalya",
+        "sv": "Antalya",
+        "nl": "Antalya",
+        "da": "Antalya",
+        "no": "Antalya",
+        "fi": "Antalya",
+        "pl": "Antalya",
+        "pt": "Antalya",
+        "cs": "Antalya",
+        "hu": "Antalya",
+        "ro": "Antalya"
+      },
+      "at": [
+        30.70302,
+        36.88657
+      ],
+      "osm": "node/428039517",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "ka",
+      "name": "Kaş",
+      "q": "Kaş, turkey",
+      "kind": "city",
+      "guide": "turkey/kas",
+      "names": {
+        "en": "Kaş",
+        "de": "Kaş",
+        "fr": "Kaş",
+        "it": "Kaş",
+        "es": "Kaş",
+        "sv": "Kaş",
+        "nl": "Kaş",
+        "da": "Kaş",
+        "no": "Kaş",
+        "fi": "Kaş",
+        "pl": "Kaş",
+        "pt": "Kaş",
+        "cs": "Kaş",
+        "hu": "Kaş",
+        "ro": "Kaş"
+      },
+      "osm": "relation/1727265",
+      "at": [
+        29.64134,
+        36.19938
+      ],
+      "label": "n",
+      "fixed": true
+    },
+    {
+      "id": "anakkale",
+      "name": "Çanakkale",
+      "q": "Çanakkale, turkey",
+      "kind": "city",
+      "guide": "turkey/canakkale-and-troy",
+      "at": [
+        26.92783,
+        40.05499
+      ],
+      "osm": "relation/223471",
+      "label": "e",
+      "fixed": true
+    }
+  ],
+  "width": 730
+}

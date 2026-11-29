@@ -439,3 +439,22 @@ Independent checkers who translated none of the strings; statuses stay `translat
 ## transport-turkey: Fethiye–Kaş row (2026-11-28)
 
 The bus table row and its source note now give about 110 km and about 2 hours (Pamukkale Turizm page re-read 2026-11-28, as in kas and turkey-14-days), in English and all 14 overlays (numbers and duration unit only). Claims ledger: old table claim moved to resolved as fixed, new one ok.
+
+## Area and region maps (Codex, 2026-11-29)
+
+### City area maps (2026-11-29)
+
+`validate.py` refuses area maps for unpublished guides. While `turkey` is hidden these files wait here.
+At publication (skill `menavela-publish`), move `docs/research/turkey-staged/areamaps/*.json` into `content/turkey/areamaps/`.
+
+- [`istanbul`](../research/area-maps/istanbul.json), with OSM background `site/geo/cities/istanbul.json`. Sultanahmet, Sirkeci, Karaköy/Galata, Beyoğlu and Kadıköy. OSM tram stops and ferry terminals were selected from the respective shore and district. A point for the whole Kadıköy fish market could not be verified; nearby individual shops were excluded.
+- [`cappadocia`](../research/area-maps/cappadocia.json), with OSM background `site/geo/cities/cappadocia.json`. Göreme, Ürgüp, Uçhisar and Avanos, which the guide names in section 0.
+
+Re-check `afterSection` against the reviewed guide, then run
+`python3 tools/area_map_preview.py turkey <slug> en de fi --mobile --out /absolute/path/to/preview`.
+
+### Region maps (2026-11-29)
+
+- `first-trip-turkey`: built and staged in `docs/research/turkey-staged/areamaps/`; spec `docs/research/area-maps/regions-turkey.json`.
+- `best-time-turkey`: built and staged in `docs/research/turkey-staged/areamaps/`; spec `docs/research/area-maps/regions-turkey.json`.
+- `where-to-stay-turkey`: built and staged in `docs/research/turkey-staged/areamaps/`; spec `docs/research/area-maps/regions-turkey.json`.

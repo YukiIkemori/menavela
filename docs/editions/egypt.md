@@ -342,3 +342,22 @@ Independent checkers who translated none of the strings; statuses stay `translat
 - pt cs hu ro (precheck, x-pc1-c 859637fa): precheck (pt cs hu ro) of red-sea-diving-egypt. Booking-critical: cs faqs[5].a advisory reversed, fixed. hu photo 3 alt aranymakréla (mahi-mahi) -> tüskésmakréla. Two hu fitness sentences, one cs grammar, one ro wording. 30 sample rows/lang: 0 errors.
 - de fr it es sv (precheck, x-pc1-a ddc5fe41): precheck de/fr/it/es/sv of red-sea-diving-egypt: 2 fixes (sv English gloss removed, de photo 3 fish name). South Sinai advisory strengths match. Fish names low-confidence. Samples (seed 7312, 50/lang) 0 errors.
 - nl da no fi pl (precheck, x-pc1-b 20444a28): precheck of red-sea-diving-egypt in nl da no fi pl. 19 strings fixed (fi 16, pl 2, nl 1): fi "sukellusvene" (submarine) for dive boat in 9 strings, now "sukellusalus"; fi species names pyörijädelfiini, valkoevähai; fi sources[27] label aligned with Jordan. Seeds 7401–7405, pool 9150.
+
+## Area and region maps (Codex, 2026-11-29)
+
+### City area maps (2026-11-29)
+
+`validate.py` refuses area maps for unpublished guides. While `egypt` is hidden these files wait here.
+At publication (skill `menavela-publish`), move `docs/research/egypt-staged/areamaps/*.json` into `content/egypt/areamaps/`.
+
+- [`cairo`](../research/area-maps/cairo.json), with OSM background `site/geo/cities/cairo.json`. Downtown, Zamalek, Garden City, Islamic Cairo and Coptic Cairo. Giza is outside this map. The Zamalek marker uses the OSM Safaa Hegazy station rather than the opera house on southern Gezira.
+- [`luxor`](../research/area-maps/luxor.json), with OSM background `site/geo/cities/luxor.json`. East bank and West bank. The terminal markers are the two OSM endpoints of the mapped public-ferry route. The area-map check accepts two areas because this guide distinguishes two banks.
+
+Re-check `afterSection` against the reviewed guide, then run
+`python3 tools/area_map_preview.py egypt <slug> en de fi --mobile --out /absolute/path/to/preview`.
+
+### Region maps (2026-11-29)
+
+- `first-trip-egypt`: built and staged in `docs/research/egypt-staged/areamaps/`; spec `docs/research/area-maps/regions-egypt.json`.
+- `best-time-egypt`: built and staged in `docs/research/egypt-staged/areamaps/`; spec `docs/research/area-maps/regions-egypt.json`.
+- `where-to-stay-egypt`: built and staged in `docs/research/egypt-staged/areamaps/`; spec `docs/research/area-maps/regions-egypt.json`.

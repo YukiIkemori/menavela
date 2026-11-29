@@ -1,0 +1,345 @@
+{
+  "country": "egypt",
+  "scale": "country",
+  "cc": "eg",
+  "bbox": [
+    24.6,
+    21.75,
+    37.4,
+    32.05
+  ],
+  "legend": "ne",
+  "pages": {
+    "first-trip-egypt": 1,
+    "best-time-egypt": 0,
+    "where-to-stay-egypt": 0
+  },
+  "areas": [
+    {
+      "id": "cairo-and-giza",
+      "name": "Cairo and Giza",
+      "color": "a",
+      "provinces": [
+        "EG-C",
+        "EG-GZ"
+      ],
+      "names": {
+        "en": "Cairo and Giza",
+        "de": "Kairo und Gizeh",
+        "fr": "Le Caire et Gizeh",
+        "it": "Il Cairo e Giza",
+        "es": "El Cairo y Guiza",
+        "sv": "Kairo och Giza",
+        "nl": "Caïro en Gizeh",
+        "da": "Kairo og Giza",
+        "no": "Kairo og Giza",
+        "fi": "Kairo ja Giza",
+        "pl": "Kair i Giza",
+        "pt": "Cairo e Gizé",
+        "cs": "Káhira a Gíza",
+        "hu": "Kairó és Gíza",
+        "ro": "Cairo și Giza"
+      },
+      "labelAt": [
+        27.50217,
+        27.77063
+      ],
+      "fixed": true
+    },
+    {
+      "id": "upper-egypt",
+      "name": "Upper Egypt",
+      "color": "b",
+      "provinces": [
+        "EG-LX",
+        "EG-ASN",
+        "EG-KN"
+      ],
+      "names": {
+        "en": "Upper Egypt",
+        "de": "Oberägypten",
+        "fr": "Haute-Égypte",
+        "it": "Alto Egitto",
+        "es": "Alto Egipto",
+        "sv": "Övre Egypten",
+        "nl": "Opper-Egypte",
+        "da": "Øvre Egypten",
+        "no": "Øvre Egypt",
+        "fi": "Ylä-Egypti",
+        "pl": "Górny Egipt",
+        "pt": "Alto Egito",
+        "cs": "Horní Egypt",
+        "hu": "Felső-Egyiptom",
+        "ro": "Egiptul de Sus"
+      },
+      "labelAt": [
+        33.09039,
+        23.1194
+      ],
+      "fixed": true
+    },
+    {
+      "id": "red-sea",
+      "name": "Red Sea",
+      "color": "c",
+      "provinces": [
+        "EG-BA"
+      ],
+      "names": {
+        "en": "Red Sea",
+        "de": "Rotes Meer",
+        "fr": "Mer Rouge",
+        "it": "Mar Rosso",
+        "es": "Mar Rojo",
+        "sv": "Röda havet",
+        "nl": "Rode Zee",
+        "da": "Det Røde Hav",
+        "no": "Rødehavet",
+        "fi": "Punainenmeri",
+        "pl": "Morze Czerwone",
+        "pt": "Mar Vermelho",
+        "cs": "Rudé moře",
+        "hu": "Vörös-tenger",
+        "ro": "Marea Roșie"
+      },
+      "labelAt": [
+        31.05048,
+        27.88955
+      ],
+      "fixed": true
+    },
+    {
+      "id": "alexandria",
+      "name": "Alexandria",
+      "color": "d",
+      "provinces": [
+        "EG-ALX"
+      ],
+      "names": {
+        "en": "Alexandria",
+        "de": "Alexandria",
+        "fr": "Alexandrie",
+        "it": "Alessandria",
+        "es": "Alejandría",
+        "sv": "Alexandria",
+        "nl": "Alexandrië",
+        "da": "Alexandria",
+        "no": "Alexandria",
+        "fi": "Aleksandria",
+        "pl": "Aleksandria",
+        "pt": "Alexandria",
+        "cs": "Alexandrie",
+        "hu": "Alexandria",
+        "ro": "Alexandria"
+      },
+      "labelAt": [
+        29.63237,
+        30.45507
+      ],
+      "fixed": true
+    }
+  ],
+  "points": [
+    {
+      "id": "cairo",
+      "name": "Cairo",
+      "q": "Cairo, egypt",
+      "kind": "gateway",
+      "guide": "egypt/cairo",
+      "names": {
+        "en": "Cairo",
+        "de": "Kairo",
+        "fr": "Le Caire",
+        "it": "Il Cairo",
+        "es": "El Cairo",
+        "sv": "Kairo",
+        "nl": "Caïro",
+        "da": "Kairo",
+        "no": "Kairo",
+        "fi": "Kairo",
+        "pl": "Kair",
+        "pt": "Cairo",
+        "cs": "Káhira",
+        "hu": "Kairó",
+        "ro": "Cairo"
+      },
+      "at": [
+        31.23573,
+        30.04439
+      ],
+      "osm": "relation/5466227",
+      "label": "w",
+      "fixed": true
+    },
+    {
+      "id": "giza",
+      "name": "Giza",
+      "q": "Giza, egypt",
+      "kind": "city",
+      "guide": "egypt/giza-pyramids",
+      "at": [
+        31.21181,
+        29.98708
+      ],
+      "osm": "node/27565120",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "luxor",
+      "name": "Luxor",
+      "q": "Luxor, egypt",
+      "kind": "gateway",
+      "guide": "egypt/luxor",
+      "names": {
+        "en": "Luxor",
+        "de": "Luxor",
+        "fr": "Louxor",
+        "it": "Luxor",
+        "es": "Luxor",
+        "sv": "Luxor",
+        "nl": "Luxor",
+        "da": "Luxor",
+        "no": "Luxor",
+        "fi": "Luxor",
+        "pl": "Luksor",
+        "pt": "Luxor",
+        "cs": "Luxor",
+        "hu": "Luxor",
+        "ro": "Luxor"
+      },
+      "at": [
+        32.64719,
+        25.7021
+      ],
+      "osm": "node/1667671370",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "aswan",
+      "name": "Aswan",
+      "q": "Aswan, egypt",
+      "kind": "gateway",
+      "guide": "egypt/aswan",
+      "names": {
+        "en": "Aswan",
+        "de": "Assuan",
+        "fr": "Assouan",
+        "it": "Assuan",
+        "es": "Asuán",
+        "sv": "Assuan",
+        "nl": "Aswan",
+        "da": "Aswan",
+        "no": "Aswan",
+        "fi": "Assuan",
+        "pl": "Asuan",
+        "pt": "Assuão",
+        "cs": "Asuán",
+        "hu": "Asszuán",
+        "ro": "Assuan"
+      },
+      "at": [
+        32.89731,
+        24.09107
+      ],
+      "osm": "node/1667671341",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "abu-simbel",
+      "name": "Abu Simbel",
+      "q": "Abu Simbel, egypt",
+      "kind": "city",
+      "guide": "egypt/abu-simbel",
+      "names": {
+        "en": "Abu Simbel",
+        "de": "Abu Simbel",
+        "fr": "Abou Simbel",
+        "it": "Abu Simbel",
+        "es": "Abu Simbel",
+        "sv": "Abu Simbel",
+        "nl": "Abu Simbel",
+        "da": "Abu Simbel",
+        "no": "Abu Simbel",
+        "fi": "Abu Simbel",
+        "pl": "Abu Simbel",
+        "pt": "Abu Simbel",
+        "cs": "Abú Simbel",
+        "hu": "Abu Szimbel",
+        "ro": "Abu Simbel"
+      },
+      "at": [
+        31.61791,
+        22.36096
+      ],
+      "osm": "way/245291783",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "hurghada",
+      "name": "Hurghada",
+      "q": "Hurghada, egypt",
+      "kind": "gateway",
+      "guide": "egypt/hurghada",
+      "names": {
+        "en": "Hurghada",
+        "de": "Hurghada",
+        "fr": "Hurghada",
+        "it": "Hurghada",
+        "es": "Hurghada",
+        "sv": "Hurghada",
+        "nl": "Hurghada",
+        "da": "Hurghada",
+        "no": "Hurghada",
+        "fi": "Hurghada",
+        "pl": "Hurghada",
+        "pt": "Hurghada",
+        "cs": "Hurghada",
+        "hu": "Hurghada",
+        "ro": "Hurghada"
+      },
+      "at": [
+        33.83071,
+        27.22256
+      ],
+      "osm": "node/27084072",
+      "label": "e",
+      "fixed": true
+    },
+    {
+      "id": "alexandria-city",
+      "name": "Alexandria",
+      "q": "Alexandria, egypt",
+      "kind": "gateway",
+      "guide": "egypt/alexandria",
+      "names": {
+        "en": "Alexandria",
+        "de": "Alexandria",
+        "fr": "Alexandrie",
+        "it": "Alessandria",
+        "es": "Alejandría",
+        "sv": "Alexandria",
+        "nl": "Alexandrië",
+        "da": "Alexandria",
+        "no": "Alexandria",
+        "fi": "Aleksandria",
+        "pl": "Aleksandria",
+        "pt": "Alexandria",
+        "cs": "Alexandrie",
+        "hu": "Alexandria",
+        "ro": "Alexandria"
+      },
+      "at": [
+        29.89517,
+        31.19918
+      ],
+      "osm": "node/27565020",
+      "label": "e",
+      "fixed": true
+    }
+  ],
+  "width": 730
+}

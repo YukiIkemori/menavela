@@ -468,3 +468,22 @@ first-trip-morocco, health-and-safety-morocco, merzouga-and-the-sahara, morocco-
 morocco-trip-cost, solo-female-travel-morocco and where-to-stay-morocco, in all 14 languages (126 overlays;
 morocco-14-days was already `translated`). The translation review must re-read these strings before they are marked
 reviewed again.
+
+## Area and region maps (Codex, 2026-11-29)
+
+### City area maps (2026-11-29)
+
+`validate.py` refuses area maps for unpublished guides. While `morocco` is hidden these files wait here.
+At publication (skill `menavela-publish`), move `docs/research/morocco-staged/areamaps/*.json` into `content/morocco/areamaps/`.
+
+- [`marrakech`](../research/area-maps/marrakech.json), with OSM background `site/geo/cities/marrakech.json`. Jemaa el-Fnaa/Kasbah, Mouassine/Ben Youssef and Gueliz/Hivernage. The Jemaa el-Fnaa marker uses the OSM square rather than a namesake bus stop.
+- [`fes`](../research/area-maps/fes.json), with OSM background `site/geo/cities/fes.json`. Fes el-Bali, Fes el-Jdid and Ville Nouvelle. The railway marker uses the Fès-Ville station in Ville Nouvelle rather than Fès-Médina.
+
+Re-check `afterSection` against the reviewed guide, then run
+`python3 tools/area_map_preview.py morocco <slug> en de fi --mobile --out /absolute/path/to/preview`.
+
+### Region maps (2026-11-29)
+
+- `first-trip-morocco`: built and staged in `docs/research/morocco-staged/areamaps/`; spec `docs/research/area-maps/regions-morocco.json`.
+- `best-time-morocco`: built and staged in `docs/research/morocco-staged/areamaps/`; spec `docs/research/area-maps/regions-morocco.json`.
+- `where-to-stay-morocco`: built and staged in `docs/research/morocco-staged/areamaps/`; spec `docs/research/area-maps/regions-morocco.json`.

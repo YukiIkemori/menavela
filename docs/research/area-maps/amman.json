@@ -1,0 +1,303 @@
+{
+  "country": "jordan",
+  "slug": "amman",
+  "city": "amman",
+  "cc": "jo",
+  "bbox": [
+    35.903,
+    31.937,
+    35.949,
+    31.974
+  ],
+  "afterSection": 0,
+  "radius": 430,
+  "legend": "ne",
+  "areas": [
+    {
+      "id": "downtown",
+      "name": "Downtown",
+      "color": "a",
+      "members": [
+        "roman-theatre",
+        "nymphaeum"
+      ],
+      "names": {
+        "en": "Downtown",
+        "de": "Altstadt",
+        "fr": "Centre-ville",
+        "it": "Centro",
+        "es": "Centro",
+        "sv": "Centrum",
+        "nl": "Centrum",
+        "da": "Centrum",
+        "no": "Sentrum",
+        "fi": "Keskusta",
+        "pl": "Centrum",
+        "pt": "Centro",
+        "cs": "Centrum",
+        "hu": "Belváros",
+        "ro": "Centrul orașului"
+      },
+      "labelAt": [
+        35.93768,
+        31.94677
+      ],
+      "fixed": true
+    },
+    {
+      "id": "jabal-amman",
+      "name": "Jabal Amman",
+      "color": "b",
+      "members": [
+        "rainbow-street"
+      ],
+      "labelAt": [
+        35.92537,
+        31.94598
+      ],
+      "fixed": true
+    },
+    {
+      "id": "jabal-al-weibdeh",
+      "name": "Jabal al-Weibdeh",
+      "color": "c",
+      "members": [
+        "darat-al-funun"
+      ],
+      "labelAt": [
+        35.92981,
+        31.95705
+      ],
+      "fixed": true
+    },
+    {
+      "id": "jabal-al-hussein-and-abdali",
+      "name": "Jabal al-Hussein and Abdali",
+      "color": "d",
+      "members": [
+        "king-abdullah-mosque"
+      ],
+      "names": {
+        "en": "Jabal al-Hussein and Abdali",
+        "de": "Jabal al-Hussein und Abdali",
+        "fr": "Jabal al-Hussein et Abdali",
+        "it": "Jabal al-Hussein e Abdali",
+        "es": "Jabal al-Hussein y Abdali",
+        "sv": "Jabal al-Hussein och Abdali",
+        "nl": "Jabal al-Hussein en Abdali",
+        "da": "Jabal al-Hussein og Abdali",
+        "no": "Jabal al-Hussein og Abdali",
+        "fi": "Jabal al-Hussein ja Abdali",
+        "pl": "Jabal al-Hussein i Abdali",
+        "pt": "Jabal al-Hussein e Abdali",
+        "cs": "Jabal al-Hussein a Abdali",
+        "hu": "Jabal al-Hussein és Abdali",
+        "ro": "Jabal al-Hussein și Abdali"
+      },
+      "labelAt": [
+        35.91217,
+        31.95758
+      ],
+      "fixed": true
+    },
+    {
+      "id": "citadel",
+      "name": "Citadel",
+      "color": "e",
+      "members": [
+        "amman-citadel"
+      ],
+      "names": {
+        "en": "Citadel",
+        "de": "Zitadelle",
+        "fr": "Citadelle",
+        "it": "Cittadella",
+        "es": "Ciudadela",
+        "sv": "Citadellet",
+        "nl": "Citadel",
+        "da": "Citadellet",
+        "no": "Citadellet",
+        "fi": "Sitadelli",
+        "pl": "Cytadela",
+        "pt": "Cidadela",
+        "cs": "Citadela",
+        "hu": "Fellegvár",
+        "ro": "Citadela"
+      },
+      "labelAt": [
+        35.93385,
+        31.95842
+      ],
+      "fixed": true
+    }
+  ],
+  "points": [
+    {
+      "id": "roman-theatre",
+      "name": "Roman Theatre",
+      "kind": "sight",
+      "q": "Roman Theatre, Amman",
+      "osm": "way/608094627",
+      "at": [
+        35.93929,
+        31.95162
+      ],
+      "names": {
+        "en": "Roman Theatre",
+        "de": "Römisches Theater",
+        "fr": "Théâtre romain",
+        "it": "Teatro romano",
+        "es": "Teatro romano",
+        "sv": "Romerska teatern",
+        "nl": "Romeins theater",
+        "da": "Det romerske teater",
+        "no": "Det romerske teateret",
+        "fi": "Roomalainen teatteri",
+        "pl": "Teatr rzymski",
+        "pt": "Teatro Romano",
+        "cs": "Římské divadlo",
+        "hu": "Római színház",
+        "ro": "Teatrul Roman"
+      },
+      "label": "w"
+    },
+    {
+      "id": "rainbow-street",
+      "name": "Rainbow Street",
+      "kind": "sight",
+      "q": "Rainbow Street, Amman",
+      "osm": "way/151463241",
+      "at": [
+        35.9261,
+        31.94955
+      ],
+      "label": "e"
+    },
+    {
+      "id": "darat-al-funun",
+      "name": "Darat al Funun",
+      "kind": "sight",
+      "q": "Darat al Funun, Amman",
+      "osm": "node/3907302486",
+      "at": [
+        35.93046,
+        31.9542
+      ],
+      "label": "w"
+    },
+    {
+      "id": "king-abdullah-mosque",
+      "name": "King Abdullah I Mosque",
+      "kind": "sight",
+      "osm": "way/333946090",
+      "at": [
+        35.91287,
+        31.96117
+      ],
+      "label": "e",
+      "names": {
+        "en": "King Abdullah I Mosque",
+        "de": "König-Abdullah-I.-Moschee",
+        "fr": "Mosquée du Roi-Abdallah-Ier",
+        "it": "Moschea di re Abdallah I",
+        "es": "Mezquita del rey Abdalá I",
+        "sv": "King Abdullah I-moskén",
+        "nl": "Koning Abdullah I-moskee",
+        "da": "King Abdullah I-moské",
+        "no": "Kong Abdullah I-moskeen",
+        "fi": "Kuningas Abdullah I:n moskeija",
+        "pl": "Meczet Króla Abdullaha I",
+        "pt": "Mesquita do Rei Abdullah I",
+        "cs": "Mešita krále Abdalláha I.",
+        "hu": "I. Abdullah király mecset",
+        "ro": "Moscheea Regele Abdullah I"
+      }
+    },
+    {
+      "id": "amman-citadel",
+      "name": "Amman Citadel",
+      "kind": "sight",
+      "q": "Amman Citadel, Amman",
+      "osm": "way/35200952",
+      "at": [
+        35.93433,
+        31.95492
+      ],
+      "names": {
+        "en": "Amman Citadel",
+        "de": "Zitadelle von Amman",
+        "fr": "Citadelle d’Amman",
+        "it": "Cittadella di Amman",
+        "es": "Ciudadela de Amán",
+        "sv": "Ammans citadell",
+        "nl": "Citadel van Amman",
+        "da": "Ammans citadel",
+        "no": "Citadellet i Amman",
+        "fi": "Ammanin sitadelli",
+        "pl": "Cytadela w Ammanie",
+        "pt": "Cidadela de Amã",
+        "cs": "Ammánská citadela",
+        "hu": "Ammáni fellegvár",
+        "ro": "Citadela din Amman"
+      },
+      "label": "e"
+    },
+    {
+      "id": "nymphaeum",
+      "name": "Nymphaeum",
+      "kind": "sight",
+      "osm": "node/2807835007",
+      "at": [
+        35.93618,
+        31.95015
+      ],
+      "label": "e",
+      "names": {
+        "en": "Nymphaeum",
+        "de": "Nymphäum",
+        "fr": "Nymphée",
+        "it": "Ninfeo",
+        "es": "Ninfeo",
+        "sv": "Nymfeet",
+        "nl": "Nymphaeum",
+        "da": "Nymphaeum",
+        "no": "Nymphaeum",
+        "fi": "Nymfaion",
+        "pl": "Nymfeum",
+        "pt": "Ninfeu",
+        "cs": "Nymfeum",
+        "hu": "Nymphaeum",
+        "ro": "Nymphaeum"
+      }
+    },
+    {
+      "id": "jett-terminal",
+      "name": "JETT terminal",
+      "kind": "bus",
+      "osm": "way/319269057",
+      "at": [
+        35.91027,
+        31.96736
+      ],
+      "label": "e",
+      "names": {
+        "en": "JETT terminal",
+        "de": "JETT-Busbahnhof",
+        "fr": "Terminal JETT",
+        "it": "Terminal JETT",
+        "es": "Terminal de JETT",
+        "sv": "JETT-terminalen",
+        "nl": "JETT-terminal",
+        "da": "JETT-terminalen",
+        "no": "JETT-terminalen",
+        "fi": "JETTin terminaali",
+        "pl": "Dworzec JETT",
+        "pt": "Terminal da JETT",
+        "cs": "Terminál JETT",
+        "hu": "JETT buszpályaudvar",
+        "ro": "Terminalul JETT"
+      }
+    }
+  ],
+  "width": 680
+}

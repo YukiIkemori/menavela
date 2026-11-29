@@ -1,0 +1,287 @@
+{
+  "country": "morocco",
+  "slug": "marrakech",
+  "city": "marrakech",
+  "cc": "ma",
+  "bbox": [
+    -8.037,
+    31.602,
+    -7.973,
+    31.647
+  ],
+  "afterSection": 0,
+  "radius": 550,
+  "legend": "ne",
+  "areas": [
+    {
+      "id": "jemaa-el-fnaa-and-kasbah",
+      "name": "Jemaa el-Fnaa and Kasbah",
+      "color": "a",
+      "members": [
+        "jemaa-el-fnaa",
+        "el-badi-palace"
+      ],
+      "names": {
+        "en": "Jemaa el-Fnaa and Kasbah",
+        "de": "Jemaa el-Fnaa und Kasbah",
+        "fr": "Jemaa el-Fna et Kasbah",
+        "it": "Jemaa el-Fnaa e Kasbah",
+        "es": "Jemaa el-Fnaa y Kasbah",
+        "sv": "Jemaa el-Fnaa och Kasbah",
+        "nl": "Jemaa el-Fnaa en Kasbah",
+        "da": "Jemaa el-Fnaa og Kasbah",
+        "no": "Jemaa el-Fnaa og Kasbah",
+        "fi": "Jemaa el-Fnaa ja Kasbah",
+        "pl": "Jemaa el-Fnaa i Kasbah",
+        "pt": "Jemaa el-Fnaa e Kasbah",
+        "cs": "Jemaa el-Fnaa a Kasbah",
+        "hu": "Jemaa el-Fnaa és Kasbah",
+        "ro": "Jemaa el-Fnaa și Kasbah"
+      },
+      "labelAt": [
+        -7.98876,
+        31.61393
+      ],
+      "fixed": true
+    },
+    {
+      "id": "mouassine-and-ben-youssef",
+      "name": "Mouassine and Ben Youssef",
+      "color": "b",
+      "members": [
+        "ben-youssef-madrasa",
+        "mouassine-museum"
+      ],
+      "names": {
+        "en": "Mouassine and Ben Youssef",
+        "de": "Mouassine und Ben Youssef",
+        "fr": "Mouassine et Ben Youssef",
+        "it": "Mouassine e Ben Youssef",
+        "es": "Mouassine y Ben Youssef",
+        "sv": "Mouassine och Ben Youssef",
+        "nl": "Mouassine en Ben Youssef",
+        "da": "Mouassine og Ben Youssef",
+        "no": "Mouassine og Ben Youssef",
+        "fi": "Mouassine ja Ben Youssef",
+        "pl": "Mouassine i Ben Youssef",
+        "pt": "Mouassine e Ben Youssef",
+        "cs": "Mouassine a Ben Youssef",
+        "hu": "Mouassine és Ben Youssef",
+        "ro": "Mouassine și Ben Youssef"
+      },
+      "labelAt": [
+        -7.98411,
+        31.63633
+      ],
+      "fixed": true
+    },
+    {
+      "id": "gueliz-and-hivernage",
+      "name": "Gueliz and Hivernage",
+      "color": "c",
+      "members": [
+        "jardin-majorelle",
+        "marrakech-railway-station"
+      ],
+      "names": {
+        "en": "Gueliz and Hivernage",
+        "de": "Gueliz und Hivernage",
+        "fr": "Gueliz et Hivernage",
+        "it": "Gueliz e Hivernage",
+        "es": "Gueliz y Hivernage",
+        "sv": "Gueliz och Hivernage",
+        "nl": "Gueliz en Hivernage",
+        "da": "Gueliz og Hivernage",
+        "no": "Gueliz og Hivernage",
+        "fi": "Gueliz ja Hivernage",
+        "pl": "Gueliz i Hivernage",
+        "pt": "Gueliz e Hivernage",
+        "cs": "Gueliz a Hivernage",
+        "hu": "Gueliz és Hivernage",
+        "ro": "Gueliz și Hivernage"
+      },
+      "labelAt": [
+        -8.01843,
+        31.63549
+      ],
+      "fixed": true
+    }
+  ],
+  "points": [
+    {
+      "id": "jemaa-el-fnaa",
+      "name": "Jemaa el-Fnaa",
+      "kind": "sight",
+      "q": "Jemaa el-Fnaa, Marrakech",
+      "osm": "way/1132585098",
+      "at": [
+        -7.98892,
+        31.62583
+      ],
+      "label": "e",
+      "names": {
+        "en": "Jemaa el-Fnaa",
+        "de": "Jemaa el-Fnaa",
+        "fr": "Jemaa el-Fna",
+        "it": "Jemaa el-Fnaa",
+        "es": "Jemaa el-Fnaa",
+        "sv": "Jemaa el-Fnaa",
+        "nl": "Jemaa el-Fnaa",
+        "da": "Jemaa el-Fnaa",
+        "no": "Jemaa el-Fnaa",
+        "fi": "Jemaa el-Fnaa",
+        "pl": "Jemaa el-Fnaa",
+        "pt": "Jemaa el-Fnaa",
+        "cs": "Jemaa el-Fnaa",
+        "hu": "Jemaa el-Fnaa",
+        "ro": "Jemaa el-Fnaa"
+      }
+    },
+    {
+      "id": "el-badi-palace",
+      "name": "El Badi Palace",
+      "kind": "sight",
+      "q": "El Badi Palace, Marrakech",
+      "osm": "relation/3241554",
+      "at": [
+        -7.98649,
+        31.61818
+      ],
+      "label": "e",
+      "names": {
+        "en": "El Badi Palace",
+        "de": "El-Badi-Palast",
+        "fr": "Palais El Badi",
+        "it": "Palazzo El Badi",
+        "es": "Palacio El Badi",
+        "sv": "El Badi-palatset",
+        "nl": "El Badi-paleis",
+        "da": "El Badi-paladset",
+        "no": "El Badi-palasset",
+        "fi": "El Badin palatsi",
+        "pl": "Pałac El Badi",
+        "pt": "Palácio El Badi",
+        "cs": "Palác El Badi",
+        "hu": "El Badi-palota",
+        "ro": "Palatul El Badi"
+      }
+    },
+    {
+      "id": "ben-youssef-madrasa",
+      "name": "Ben Youssef Madrasa",
+      "kind": "sight",
+      "q": "Ben Youssef Madrasa, Marrakech",
+      "osm": "relation/1770461",
+      "at": [
+        -7.98604,
+        31.63198
+      ],
+      "label": "w",
+      "names": {
+        "en": "Ben Youssef Madrasa",
+        "de": "Medersa Ben Youssef",
+        "fr": "Médersa Ben Youssef",
+        "it": "Madrasa Ben Youssef",
+        "es": "Madrasa Ben Youssef",
+        "sv": "Ben Youssef-madrasan",
+        "nl": "Ben Youssef-madrassa",
+        "da": "Ben Youssef-madrassaen",
+        "no": "Ben Youssef-madrasaen",
+        "fi": "Ben Youssefin madrasa",
+        "pl": "Medresa Ben Youssef",
+        "pt": "Madraça Ben Youssef",
+        "cs": "Medresa Ben Youssef",
+        "hu": "Ben Youssef medresze",
+        "ro": "Medresa Ben Youssef"
+      }
+    },
+    {
+      "id": "mouassine-museum",
+      "name": "Mouassine Museum",
+      "kind": "sight",
+      "q": "Mouassine Museum, Marrakech",
+      "osm": "node/4595271890",
+      "at": [
+        -7.98878,
+        31.62936
+      ],
+      "label": "e",
+      "names": {
+        "en": "Mouassine Museum",
+        "de": "Mouassine-Museum",
+        "fr": "Musée de Mouassine",
+        "it": "Museo Mouassine",
+        "es": "Museo de Mouassine",
+        "sv": "Mouassinemuseet",
+        "nl": "Mouassinemuseum",
+        "da": "Mouassine-museet",
+        "no": "Mouassine-museet",
+        "fi": "Mouassinen museo",
+        "pl": "Muzeum Mouassine",
+        "pt": "Museu Mouassine",
+        "cs": "Muzeum Mouassine",
+        "hu": "Mouassine Múzeum",
+        "ro": "Muzeul Mouassine"
+      }
+    },
+    {
+      "id": "jardin-majorelle",
+      "name": "Jardin Majorelle",
+      "kind": "sight",
+      "q": "Jardin Majorelle, Marrakech",
+      "osm": "way/41922120",
+      "at": [
+        -8.00291,
+        31.64147
+      ],
+      "label": "e",
+      "names": {
+        "en": "Jardin Majorelle",
+        "de": "Jardin Majorelle",
+        "fr": "Jardin Majorelle",
+        "it": "Jardin Majorelle",
+        "es": "Jardin Majorelle",
+        "sv": "Jardin Majorelle",
+        "nl": "Jardin Majorelle",
+        "da": "Jardin Majorelle",
+        "no": "Jardin Majorelle",
+        "fi": "Jardin Majorelle",
+        "pl": "Jardin Majorelle",
+        "pt": "Jardin Majorelle",
+        "cs": "Jardin Majorelle",
+        "hu": "Majorelle-kert",
+        "ro": "Jardin Majorelle"
+      }
+    },
+    {
+      "id": "marrakech-railway-station",
+      "name": "Marrakech Railway Station",
+      "kind": "station",
+      "q": "Marrakech Railway Station, Marrakech",
+      "osm": "node/1245964366",
+      "at": [
+        -8.01767,
+        31.63043
+      ],
+      "label": "e",
+      "names": {
+        "en": "Marrakech Railway Station",
+        "de": "Bahnhof Marrakesch",
+        "fr": "Gare de Marrakech",
+        "it": "Stazione di Marrakech",
+        "es": "Estación de Marrakech",
+        "sv": "Marrakechs järnvägsstation",
+        "nl": "Station Marrakesh",
+        "da": "Marrakechs banegård",
+        "no": "Marrakech stasjon",
+        "fi": "Marrakechin rautatieasema",
+        "pl": "Dworzec w Marrakeszu",
+        "pt": "Estação de Marraquexe",
+        "cs": "Nádraží v Marrákeši",
+        "hu": "Marrákes vasútállomása",
+        "ro": "Gara din Marrakech"
+      }
+    }
+  ],
+  "width": 680
+}

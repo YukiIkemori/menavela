@@ -1,0 +1,231 @@
+{
+  "country": "turkey",
+  "slug": "cappadocia",
+  "city": "cappadocia",
+  "cc": "tr",
+  "bbox": [
+    34.776,
+    38.606,
+    34.936,
+    38.735
+  ],
+  "afterSection": 0,
+  "radius": 1130,
+  "legend": "ne",
+  "areas": [
+    {
+      "id": "goreme",
+      "name": "Göreme",
+      "color": "a",
+      "members": [
+        "goreme-open-air-museum",
+        "goreme-bus-station"
+      ],
+      "labelAt": [
+        34.82469,
+        38.65273
+      ],
+      "fixed": true
+    },
+    {
+      "id": "urgup",
+      "name": "Ürgüp",
+      "color": "b",
+      "members": [
+        "turasan-winery",
+        "urgup-bus-station"
+      ],
+      "labelAt": [
+        34.91549,
+        38.62112
+      ],
+      "fixed": true
+    },
+    {
+      "id": "uchisar",
+      "name": "Uçhisar",
+      "color": "c",
+      "members": [
+        "uchisar-castle"
+      ],
+      "labelAt": [
+        34.80331,
+        38.62104
+      ],
+      "fixed": true
+    },
+    {
+      "id": "avanos",
+      "name": "Avanos",
+      "color": "d",
+      "members": [
+        "chez-galip"
+      ],
+      "labelAt": [
+        34.8466,
+        38.72924
+      ],
+      "fixed": true
+    }
+  ],
+  "points": [
+    {
+      "id": "goreme-open-air-museum",
+      "name": "Göreme Open Air Museum",
+      "kind": "sight",
+      "q": "Göreme Open Air Museum, Göreme",
+      "osm": "way/26045752",
+      "at": [
+        34.84558,
+        38.63906
+      ],
+      "names": {
+        "en": "Göreme Open Air Museum",
+        "de": "Freilichtmuseum Göreme",
+        "fr": "Musée en plein air de Göreme",
+        "it": "Museo all’aperto di Göreme",
+        "es": "Museo al Aire Libre de Göreme",
+        "sv": "Göremes friluftsmuseum",
+        "nl": "Openluchtmuseum van Göreme",
+        "da": "Göreme Frilandsmuseum",
+        "no": "Göreme friluftsmuseum",
+        "fi": "Göremen ulkomuseo",
+        "pl": "Muzeum na świeżym powietrzu w Göreme",
+        "pt": "Museu a Céu Aberto de Göreme",
+        "cs": "Skanzen Göreme",
+        "hu": "Göreme Szabadtéri Múzeum",
+        "ro": "Muzeul în aer liber Göreme"
+      },
+      "label": "e"
+    },
+    {
+      "id": "goreme-bus-station",
+      "name": "Göreme Bus Station",
+      "kind": "bus",
+      "q": "Göreme Bus Station, Göreme",
+      "osm": "node/284774082",
+      "at": [
+        34.82961,
+        38.64353
+      ],
+      "names": {
+        "en": "Göreme Bus Station",
+        "de": "Göreme (Busbahnhof)",
+        "fr": "Göreme (gare routière)",
+        "it": "Göreme (autostazione)",
+        "es": "Göreme (autobuses)",
+        "sv": "Göreme (busstation)",
+        "nl": "Göreme (busstation)",
+        "da": "Göreme (busstation)",
+        "no": "Göreme (busstasjon)",
+        "fi": "Göreme (linja-autoasema)",
+        "pl": "Göreme (dworzec autobusowy)",
+        "pt": "Göreme (rodoviária)",
+        "cs": "Göreme (autobusové nádraží)",
+        "hu": "Göreme (buszpályaudvar)",
+        "ro": "Göreme (autogară)"
+      },
+      "label": "e"
+    },
+    {
+      "id": "turasan-winery",
+      "name": "Turasan Winery",
+      "kind": "sight",
+      "q": "Turasan Winery, Ürgüp",
+      "osm": "node/347260626",
+      "at": [
+        34.90423,
+        38.63316
+      ],
+      "label": "w",
+      "names": {
+        "en": "Turasan Winery",
+        "de": "Weingut Turasan",
+        "fr": "Domaine viticole Turasan",
+        "it": "Cantina Turasan",
+        "es": "Bodega Turasan",
+        "sv": "Vingården Turasan",
+        "nl": "Wijnhuis Turasan",
+        "da": "Vingården Turasan",
+        "no": "Vingården Turasan",
+        "fi": "Turasan-viinitila",
+        "pl": "Winnica Turasan",
+        "pt": "Adega Turasan",
+        "cs": "Vinařství Turasan",
+        "hu": "Turasan borászat",
+        "ro": "Crama Turasan"
+      }
+    },
+    {
+      "id": "urgup-bus-station",
+      "name": "Ürgüp Bus Station",
+      "kind": "bus",
+      "q": "Ürgüp Bus Station, Ürgüp",
+      "osm": "node/284679031",
+      "at": [
+        34.91223,
+        38.63036
+      ],
+      "names": {
+        "en": "Ürgüp Bus Station",
+        "de": "Ürgüp (Busbahnhof)",
+        "fr": "Ürgüp (gare routière)",
+        "it": "Ürgüp (autostazione)",
+        "es": "Ürgüp (autobuses)",
+        "sv": "Ürgüp (busstation)",
+        "nl": "Ürgüp (busstation)",
+        "da": "Ürgüp (busstation)",
+        "no": "Ürgüp (busstasjon)",
+        "fi": "Ürgüp (linja-autoasema)",
+        "pl": "Ürgüp (dworzec autobusowy)",
+        "pt": "Ürgüp (rodoviária)",
+        "cs": "Ürgüp (autobusové nádraží)",
+        "hu": "Ürgüp (buszpályaudvar)",
+        "ro": "Ürgüp (autogară)"
+      },
+      "label": "s"
+    },
+    {
+      "id": "uchisar-castle",
+      "name": "Uçhisar Castle",
+      "kind": "sight",
+      "q": "Uçhisar Castle, Uçhisar",
+      "osm": "node/707408836",
+      "at": [
+        34.80532,
+        38.63044
+      ],
+      "label": "e",
+      "names": {
+        "en": "Uçhisar Castle",
+        "de": "Burg Uçhisar",
+        "fr": "Citadelle d’Uçhisar",
+        "it": "Castello di Uçhisar",
+        "es": "Castillo de Uçhisar",
+        "sv": "Borgen i Uçhisar",
+        "nl": "Kasteel van Uçhisar",
+        "da": "Borgen i Uçhisar",
+        "no": "Borgen i Uçhisar",
+        "fi": "Uçhisarin linna",
+        "pl": "Zamek w Uçhisar",
+        "pt": "Castelo de Uçhisar",
+        "cs": "Hrad Uçhisar",
+        "hu": "Uçhisar vára",
+        "ro": "Castelul Uçhisar"
+      }
+    },
+    {
+      "id": "chez-galip",
+      "name": "Chez Galip",
+      "kind": "sight",
+      "q": "Chez Galip, Avanos",
+      "osm": "node/842223798",
+      "at": [
+        34.84861,
+        38.71984
+      ],
+      "label": "e"
+    }
+  ],
+  "width": 680
+}

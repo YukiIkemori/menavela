@@ -380,3 +380,9 @@ Independent checkers who translated none of the strings; statuses stay `translat
 - pt cs hu ro (precheck, x-pc2-c 396aac84): fix-round strings (9d5550ba/a8f0ad92/b863d349) prechecked in pt cs hu ro: one fix, pt dubai-stopover sections[7].p0 "Uma noite lá" -> "Um serão lá".
 - nl da no fi pl (precheck, x-pc2-b 2104fce5): fix-round strings (a8f0ad92, b863d349) correct in nl da no fi pl.
 - de fr it es sv (precheck, x-pc2-a 93a9e1a3): fix-round strings correct in de fr it es sv; 3 clarity fixes (de "gegen Mitternacht", comma in the Terminal 2 / AED 35 FAQ in de and sv).
+
+## Area and region maps (Codex, 2026-11-29)
+
+### City area maps (2026-11-29)
+
+- `abu-dhabi`: built and staged in `docs/research/uae-staged/areamaps/`; spec `docs/research/area-maps/abu-dhabi.json`.
