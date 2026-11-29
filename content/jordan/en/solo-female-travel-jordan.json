@@ -234,7 +234,7 @@
     }
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "photos": [
     "solo-female-travel-jordan-2",
     "solo-female-travel-jordan-1",
@@ -256,7 +256,8 @@
       "Not done: blind editor score (time box); no Viator offers or tripNeeds (none chosen; a women-only or small-group Wadi Rum tour could be added after a search).",
       "Prechecked by Claude (Opus) on 2026-11-28: 53 claims (ok 38, fixed 7, softened 1, removed 0, unverifiable 0; general 7); voice rewritten (14 strings: long sentences split, repeated back-seat and lifts cautions cut, 'long skirt' replaced by long trousers because France lists skirts to avoid, RJ shuttle now 'to its terminal near 7th Circle'); open: the answer box's second price is the UK's broken-leg-in-Spain insurance example (JOD 4 shuttle is the first) - the reviewer may prefer a Jordan price such as the JETT Abdali-Petra fare, but saved JETT API data shows JOD 10 for December 2026 and JOD 11 for 5 Jan 2027, so it was not added; camp and Petra-hotel advice remain the guide's own (general).",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, Phase B fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/jordan.md. Blocked, never got around: travel.state.gov, wadirum.jo, whc.unesco.org, customs.gov.jo, jerashfestival.jo, custodia.org.",
-      "Superseded: the hero line above describes the old hero; the review photo fix chose a new hero (see content/jordan/photos.json and .work/review/jordan/photo-fix.md)."
+      "Superseded: the hero line above describes the old hero; the review photo fix chose a new hero (see content/jordan/photos.json and .work/review/jordan/photo-fix.md).",
+      "Re-audit fix (Claude, 2026-11-29): JETT wording aligned with transport-jordan (no Petra-Wadi Rum coach; an Aqaba-Wadi Rum route exists)."
     ],
     "factCheckedOn": "2026-11-28",
     "photosApprovedOn": "2026-11-28",
