@@ -1,14 +1,14 @@
 {
  "lang": "pl",
  "source": "amman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Amman",
  "province": "Amman",
  "title": "Amman: Cytadela, teatr rzymski i dwie noce w stolicy",
  "description": "Zaplanuj dwie noce w Ammanie: Cytadela i świątynia Herkulesa, teatr rzymski, Muzeum Jordanii, jedzenie w centrum, Rainbow Street, lotnisko i autobus do Petry.",
  "searchIntent": "Zaplanuj dwie noce w Ammanie z Cytadelą, teatrem rzymskim, Muzeum Jordanii, jedzeniem w centrum, noclegami, transferem z lotniska i autobusem do Petry",
  "intro": "Amman jest zbudowany na skupisku stromych wzgórz, a najstarsze z nich, Dżabal al-Kala, wciąż nosi kolumny rzymskiej świątyni i pałac Umajjadów nad doliną centrum. Poniżej, na przeciwległym zboczu, wykuto teatr rzymski, suki i lady z hummusem wypełniają ulice wokół Wielkiego Meczetu Husajniego, a kawiarnie przy Rainbow Street i w Dżabal al-Webdeh nocą spoglądają na dolinę. Większość podróży zaczyna się i kończy tutaj, na lotnisku Queen Alia, więc prawdziwe pytanie brzmi, ile nocy dać stolicy przed drogą na południe, a ten przewodnik spędza dwie z nich na starych wzgórzach i w muzeach.",
- "answer": "Zarezerwuj dwie noce w Ammanie, w Dżabal Amman lub Dżabal al-Husajn blisko centrum: popołudnie przyjazdu na Muzeum Jordanii i Rainbow Street, a potem cały dzień na Cytadelę, teatr rzymski i suki albo na wycieczkę jednodniową do [Dżeraszu](jordan/jerash). Cytadela kosztuje JOD 3, a teatr rzymski JOD 2 dla zagranicznych odwiedzających. Jeśli Petra jest na twojej trasie, kup Jordan Pass (od JOD 70) online przed wylotem: obejmuje oba miejsca i zwalnia z opłaty wizowej w wysokości JOD 40, jeśli zostaniesz co najmniej dwie pełne noce (trzy dni), jak wyjaśnia nasz [przewodnik po zasadach wjazdu](jordan/entry-jordan). Bez samochodu zarezerwuj następnie autobus JETT o 06:30 z Abdali do Petry.",
+ "answer": "Zarezerwuj dwie noce w Ammanie, w Dżabal Amman lub Dżabal al-Husajn blisko centrum: popołudnie przyjazdu na Muzeum Jordanii i Rainbow Street, a potem cały dzień na Cytadelę, teatr rzymski i suki albo na wycieczkę jednodniową do [Dżeraszu](jordan/jerash). Cytadela kosztuje JOD 3, a teatr rzymski JOD 2 dla zagranicznych odwiedzających. Jeśli Petra jest na twojej trasie, kup Jordan Pass (od JOD 70) online przed wylotem: obejmuje oba miejsca i zwalnia z opłaty wizowej w wysokości JOD 40, jeśli zostaniesz w Jordanii co najmniej trzy noce, jak zaleca rząd Wielkiej Brytanii (sama strona Jordan Pass wymaga minimum dwóch nocy, czyli trzech dni), jak wyjaśnia nasz [przewodnik po zasadach wjazdu](jordan/entry-jordan). Bez samochodu zarezerwuj następnie autobus JETT o 06:30 z Abdali do Petry.",
  "duration": "2 noce w Ammanie",
  "base": "Dżabal Amman lub Dżabal al-Husajn, niedaleko od centrum, Cytadeli i teatru rzymskiego",
  "season": "Amman leży wysoko, więc jest tu chłodniej niż nad Morzem Martwym i w Akabie, a wiosna i jesień sprzyjają długim spacerom po schodach między jego wzgórzami. Zima przynosi deszcz i od czasu do czasu nagłe ochłodzenia, a rząd brytyjski ostrzega przed gwałtownymi powodziami od listopada do marca. Nasz przewodnik po najlepszej porze na podróż opisuje każdy miesiąc po kolei.",
@@ -215,6 +215,10 @@
   {
    "label": "Beit Sitti: gotuj i jedz",
    "supports": "Menu śniadaniowe z galayet bandora i manakisz, sesja grupowa JOD 15; 16 Mohammad Ali As-Saadi Street, Jabal Al Lweibdeh."
+  },
+  {
+   "label": "Brytyjskie MSZ (FCDO): Jordania – warunki wjazdu",
+   "supports": "Turyści, którzy spędzą w Jordanii co najmniej 3 noce, mogą przed przyjazdem kupić online Jordan Pass; kosztuje on od JOD 70 do 80 i obejmuje opłatę wizową."
   }
  ],
  "airport": {
@@ -243,14 +247,14 @@
    "caption": "Centrum Ammanu, którego domy wspinają się na wzgórza po obu stronach doliny"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "W lutym 2018 roku miałem w Ammanie półtora dnia. W ten jeden pełny dzień, który tam miałem, padało, więc miałem teatr rzymski tylko dla siebie i śpiewałem ze sceny do pustej widowni. Potem schowałem mapę i szedłem uliczkami i schodami, aż dotarłem do punktu widokowego na wzgórza. Dzień wcześniej pytałem kilka osób o drogę do Muzeum Jordanii i więcej niż raz skierowano mnie w złą stronę. Dotarłem tam godzinę przed zamknięciem i przez dwadzieścia minut stałem sam przed zwojami znad Morza Martwego.",
   "alt": "Pusty teatr rzymski w Ammanie w mokry poranek, za nim domy na zboczu wzgórza"
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

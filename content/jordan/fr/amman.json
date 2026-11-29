@@ -1,14 +1,14 @@
 {
  "lang": "fr",
  "source": "amman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Amman",
  "province": "Amman",
  "title": "Amman : la citadelle, le théâtre romain et deux nuits dans la capitale",
  "description": "Deux nuits à Amman : la citadelle et le temple d'Hercule, le théâtre romain, le musée de Jordanie, la cuisine du centre, Rainbow Street, l'aéroport et le bus vers Pétra.",
  "searchIntent": "Préparer deux nuits à Amman avec la citadelle, le théâtre romain, le musée de Jordanie, la cuisine du centre-ville, les chambres, le transfert depuis l'aéroport et le bus vers Pétra",
  "intro": "Amman est bâtie sur un ensemble de collines escarpées, et la plus ancienne d'entre elles, le Jabal al-Qal'a, porte encore les colonnes d'un temple romain et d'un palais omeyyade au-dessus de la vallée du centre-ville. En contrebas, le théâtre romain est taillé dans la colline d'en face, les souks et les comptoirs à houmous remplissent les rues autour de la grande mosquée Husseini, et les cafés de Rainbow Street et de Jabal al-Weibdeh regardent la vallée le soir. La plupart des voyages commencent et se terminent ici, à l'aéroport Queen Alia ; la vraie question est donc de savoir combien de nuits accorder à la capitale avant de prendre la route du sud, et ce guide en consacre deux aux vieilles collines et aux musées.",
- "answer": "Réservez deux nuits à Amman, à Jabal Amman ou à Jabal al-Hussein, près du centre-ville : un après-midi d'arrivée pour le musée de Jordanie et Rainbow Street, puis une journée entière pour la citadelle, le théâtre romain et les souks, ou pour une excursion à [Jerash](jordan/jerash). La citadelle coûte JOD 3 et le théâtre romain JOD 2 pour les visiteurs étrangers. Si Pétra figure sur votre itinéraire, achetez le Jordan Pass (à partir de JOD 70) en ligne avant de partir : il couvre les deux sites et vous dispense des JOD 40 de frais de visa si vous restez au moins deux nuits complètes (trois jours), comme l'explique notre [guide de l'entrée](jordan/entry-jordan). Sans voiture, réservez ensuite le bus JETT de 06:30 d'Abdali à Pétra.",
+ "answer": "Réservez deux nuits à Amman, à Jabal Amman ou à Jabal al-Hussein, près du centre-ville : un après-midi d'arrivée pour le musée de Jordanie et Rainbow Street, puis une journée entière pour la citadelle, le théâtre romain et les souks, ou pour une excursion à [Jerash](jordan/jerash). La citadelle coûte JOD 3 et le théâtre romain JOD 2 pour les visiteurs étrangers. Si Pétra figure sur votre itinéraire, achetez le Jordan Pass (à partir de JOD 70) en ligne avant de partir : il couvre les deux sites et vous dispense des JOD 40 de frais de visa si vous restez au moins trois nuits en Jordanie, comme le conseille le gouvernement britannique (le minimum fixé par le site du pass lui-même est de deux nuits, soit trois jours), ainsi que l'explique notre [guide de l'entrée](jordan/entry-jordan). Sans voiture, réservez ensuite le bus JETT de 06:30 d'Abdali à Pétra.",
  "duration": "2 nuits à Amman",
  "base": "Jabal Amman ou Jabal al-Hussein, à quelques minutes du centre-ville, de la citadelle et du théâtre romain",
  "season": "Amman se trouve en altitude ; il y fait donc plus frais qu'à la mer Morte et à Aqaba, et le printemps et l'automne conviennent aux longues marches dans les escaliers qui relient ses collines. L'hiver apporte de la pluie et quelques vagues de froid, et le gouvernement britannique met en garde contre les crues soudaines de novembre à mars. Notre guide de la meilleure période donne la situation mois par mois.",
@@ -215,6 +215,10 @@
   {
    "label": "Beit Sitti : cuisiner et dîner",
    "supports": "Menu du petit-déjeuner avec galayet bandora et manaqish, séance en groupe JOD 15 ; 16 Mohammad Ali As-Saadi Street, Jabal Al Lweibdeh."
+  },
+  {
+   "label": "FCDO britannique : conditions d'entrée en Jordanie",
+   "supports": "Les touristes qui séjourneront au moins 3 nuits en Jordanie peuvent demander un Jordan Pass en ligne avant leur arrivée ; il coûte de JOD 70 à 80 et comprend les frais de visa."
   }
  ],
  "airport": {
@@ -243,14 +247,14 @@
    "caption": "Le centre-ville d'Amman, dont les maisons grimpent sur les collines des deux côtés de la vallée"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "En février 2018, j'ai passé une journée et demie à Amman. Il a plu pendant ma journée complète, si bien que j'ai eu le théâtre romain pour moi seul et que j'ai chanté depuis la scène devant les gradins vides. Ensuite, j'ai rangé le plan et j'ai suivi des ruelles et des escaliers jusqu'à atteindre un point de vue sur les collines. La veille, j'avais demandé à plusieurs personnes le chemin du musée de Jordanie et l'on m'avait envoyé plus d'une fois dans la mauvaise direction. J'y suis arrivé une heure avant la fermeture et je suis resté seul pendant vingt minutes devant les manuscrits de la mer Morte.",
   "alt": "Le théâtre romain d'Amman, vide par une matinée pluvieuse, avec des maisons à flanc de colline à l'arrière-plan"
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

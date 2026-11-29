@@ -1,7 +1,7 @@
 {
  "lang": "pt",
  "source": "hurghada",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Hurghada",
  "province": "Mar Vermelho",
  "title": "Hurghada: onde ficar, barcos para Giftun, mergulho e Luxor a partir da costa",
@@ -87,7 +87,7 @@
    "title": "Como chegar: o aeroporto de Hurghada e o transfer",
    "paragraphs": [
     "O **Aeroporto Internacional de Hurghada (HRG)** fica nos arredores da cidade e é o segundo aeroporto mais movimentado do Egito. Chegam cerca de 60 voos por dia, de 80 companhias aéreas e de 160 cidades, e o voo a partir das principais capitais europeias demora cerca de quatro horas; a EgyptAir também voa de e para Hurghada. A Uber e a Careem fazem ambas recolhas no aeroporto e mostram o preço na aplicação antes de confirmar; as viagens da Uber a partir do aeroporto demoram em média 18 minutos. A maioria dos hotéis e operadores turísticos também oferece um transfer, por isso pergunte o preço quando reservar o quarto: El Gouna fica a menos de 40 minutos, e os resorts de Sahl Hasheesh ficam a sul do aeroporto.",
-    "Se precisar de visto, o mais simples é tirar um visto eletrónico antes de viajar. Nos aeroportos autorizados vende-se um visto à chegada por USD 30 em dinheiro, válido por até 30 dias; o nosso [guia de entrada](egypt/entry-egypt) explica quem precisa de qual e onde é vendido. O carimbo de entrada gratuito de 15 dias para o Sul do Sinai não abrange Hurghada, que fica na costa continental.",
+    "Se precisar de visto, o mais simples é tirar um visto eletrónico antes de viajar. Nos aeroportos autorizados vende-se um visto à chegada por USD 30 em dinheiro, válido por até 30 dias. Notícias de imprensa descrevem uma alteração das taxas de visto do Egito a partir de janeiro de 2027 que nenhuma página oficial egípcia confirmou, por isso verifique a taxa em visa2egypt.gov.eg antes de pagar. O nosso [guia de entrada](egypt/entry-egypt) explica quem precisa de qual e onde é vendido. O carimbo de entrada gratuito de 15 dias para o Sul do Sinai não abrange Hurghada, que fica na costa continental.",
     "A Go Bus tem autocarros interurbanos, limusinas e shuttles para El Gouna, e a SIXT gere os táxis e os e-cabs de El Gouna, reservados através do seu hotel ou pelo 19670. Para autocarros e voos para o Cairo, Luxor e Assuão, consulte o nosso [guia de transportes](egypt/transport-egypt)."
    ]
   },
@@ -287,6 +287,14 @@
   {
    "label": "Careem Egito: viagens",
    "supports": "Viagens de e para o aeroporto em Hurghada, Luxor e Port Said; preços mostrados antecipadamente."
+  },
+  {
+   "label": "Portal do visto eletrónico do Egito (Ministério do Interior): perguntas frequentes",
+   "supports": "Taxas do visto eletrónico de turismo: entrada única USD 30, entradas múltiplas USD 65; a página não anuncia nenhuma alteração das taxas para 2027."
+  },
+  {
+   "label": "Adventure Travel Trade Association (notícia da imprensa do setor): alteração da taxa de visto do Egito a partir de janeiro de 2027",
+   "supports": "Notícia de imprensa (24 de setembro de 2026, que cita um site de notícias sobre vistos e uma circular das agências de viagens egípcias) sobre uma alteração das taxas do visto de entrada no Egito a partir de 1 de janeiro de 2027; os preços oficiais do visto eletrónico não tinham sido atualizados. Citada apenas pela existência da notícia, não por qualquer valor."
   }
  ],
  "airport": {
@@ -321,8 +329,8 @@
  },
  "review": {
   "status": "reviewed",
-  "translatedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
   "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "reviewedAt": "2026-11-29"
  }
 }

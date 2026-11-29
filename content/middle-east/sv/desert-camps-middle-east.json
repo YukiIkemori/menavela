@@ -1,7 +1,7 @@
 {
  "lang": "sv",
  "source": "desert-camps-middle-east",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Ökenläger i Mellanöstern jämförda",
  "province": "Mellanöstern och Nordafrika",
  "title": "Ökenläger i Mellanöstern jämförda: Wadi Rum, Wahiba, Sahara och Liwa",
@@ -73,7 +73,7 @@
    "title": "Vita öknen och Siwa i Egypten: utelämnade",
    "paragraphs": [
     "Den här jämförelsen utelämnar Egyptens Västra öknen, med Vita öknen och oasen Siwa, eftersom regeringar begränsar ökenresor där eller varnar för dem. Storbritannien avråder från alla resor som inte är nödvändiga väster om Nildalen och Nildeltat. Undantag görs för Vita och Svarta öknen, oasorterna Bahariya och Farafra, Siwa och vägen Marsa Matruh–Siwa, men turister som reser in i områdena Bahariya, Farafra, Vita öknen och Svarta öknen måste enligt Storbritannien ansöka om tillstånd i förväg och anlita en officiell guide, och landet avråder från alla resor som inte är nödvändiga på den stängda vägen mellan Bahariya och Siwa.",
-    "Kanada avråder från alla resor till Västra öknen väster om vägen Giza–Luxor–Assuan–Abu Simbel; undantagen är Vita och Svarta öknen, bara via Oasvägen, och Siwa, bara via vägen Marsa Matruh–Siwa. Frankrike avråder bestämt från resor i öknen mot den libyska gränsen, utom i triangeln mellan Kairo, Farafra och El Kharga, runt Vita öknen, där landet ber om skärpt vaksamhet. Tyskland varnar för resor till avlägsna delar av Sahara, inklusive gränsområdena mot Libyen och Sudan. Vår [guide om hälsa och säkerhet i Egypten](egypt/health-and-safety-egypt) går igenom gränserna för resten av landet."
+    "Kanada avråder från alla resor inom 50 km från den libyska gränsen och till Västra öknen väster om vägen Giza–Luxor–Assuan–Abu Simbel, inklusive oasen Dakhla. Med hög grad av försiktighet undantar landet Marsa Matruh, bara via Marsa Matruh-vägen, Vita och Svarta öknen, bara via Oasvägen, Siwa, bara via vägen Marsa Matruh–Siwa, och oaserna Bahariya, Farafra och Bawati, bara via Oasvägen och vägen Farafra–Dairut. Frankrike avråder bestämt från resor i öknen mot den libyska gränsen, utom i triangeln mellan Kairo, Farafra och El Kharga, runt Vita öknen, där landet ber om skärpt vaksamhet. Tyskland varnar för resor till avlägsna delar av Sahara, inklusive gränsområdena mot Libyen och Sudan. Vår [guide om hälsa och säkerhet i Egypten](egypt/health-and-safety-egypt) går igenom gränserna för resten av landet."
    ]
   },
   {
@@ -276,7 +276,7 @@
   },
   {
    "label": "Kanadas regering: Travel advice and advisories, Egypt (reseråd för Egypten)",
-   "supports": "Undvik alla resor till Västra öknen väster om vägen Giza–Luxor–Assuan–Abu Simbel; undantag: Vita och Svarta öknen bara via Oasvägen, Siwa bara via vägen Marsa Matruh–Siwa, Bahariya, Farafra och Bawati bara via Oasvägen och vägen Farafra–Dairut."
+   "supports": "Undvik alla resor inom 50 km från gränsen mot Libyen och till Västra öknen väster om vägen Giza–Luxor–Assuan–Abu Simbel, inklusive oasen Dakhla; undantag, med hög grad av försiktighet: Marsa Matruh bara via Marsa Matruh-vägen, Vita och Svarta öknen bara via Oasvägen, Siwa bara via vägen Marsa Matruh–Siwa, Bahariya, Farafra och Bawati bara via Oasvägen och vägen Farafra–Dairut."
   },
   {
    "label": "France Diplomatie: Égypte, sécurité (Egypten, säkerhet)",
@@ -311,8 +311,8 @@
  },
  "review": {
   "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude",
   "reviewedAt": "2026-11-29"
  }
 }

@@ -1,14 +1,14 @@
 {
  "lang": "ro",
  "source": "best-time-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Cea mai bună perioadă pentru a vizita Turcia",
  "province": "Turcia",
  "title": "Când să vizitați Turcia: vremea, marea și sărbătorile, lună de lună",
  "description": "Când să mergeți în Turcia: primăvara și toamna pentru Istanbul, Capadocia și Efes, iunie–octombrie pentru mare, iarna zăpadă și baloane, plus sărbătorile din 2027.",
  "searchIntent": "Cele mai bune luni pentru a vizita Turcia: primăvara și toamna pentru Istanbul, Capadocia și Efes, sezonul băilor de mare pe Coasta Turcoaz, căldura verii, zăpada din Capadocia și anularea zborurilor cu balonul, datele Ramadanului și ale bayramurilor din 2027.",
  "intro": "Traseul clasic prin Turcia traversează trei climate într-o săptămână: iernile umede și blânde și verile calde ale Istanbulului, platoul înalt și uscat al Capadociei, cu ierni cu zăpadă și nopți de vară răcoroase, și coastele fierbinți ale Mării Egee și Mării Mediterane. Acest ghid evaluează fiecare lună pentru o călătorie de șapte sau zece zile prin Istanbul, Capadocia, Efes și Pamukkale, cu câteva zile pe Coasta Turcoaz, și adaugă sărbătorile care umplu autobuzele, zborurile și hotelurile.",
- "answer": "Pentru întregul traseu, mergeți în **aprilie–mai sau la sfârșitul lui septembrie–octombrie** și rezervați șase nopți (trei în Istanbul, două în Göreme, una în Selçuk) conform planului de șapte zile. Adăugați Coasta Turcoaz din iunie până în octombrie, când Marea Mediterană are în medie între 23,9°C și 28,1°C. Rezervați mai întâi zborurile interne și balonul, apoi camerele. Rezervați din timp dacă datele dumneavoastră se suprapun cu **Ramazan Bayramı (9–11 martie 2027)** sau cu **Kurban Bayramı (16–19 mai 2027)**. Biletele pentru siturile Ministerului Culturii și Turismului au prețuri în euro tot anul: Muzeul în aer liber Göreme costă €20, iar Efesul €40. Cele mai liniștite luni sunt din noiembrie până în martie, în afara sărbătorilor, cu 2,2 până la 2,8 milioane de vizitatori străini pe lună în 2025, față de 7,1 milioane în iulie. Iulie și august sunt și lunile cele mai fierbinți la Efes și Pamukkale.",
+ "answer": "Pentru întregul traseu, mergeți în **aprilie–mai sau la sfârșitul lui septembrie–octombrie** și rezervați șase nopți (trei în Istanbul, două în Göreme, una în Selçuk) conform planului de șapte zile. Adăugați Coasta Turcoaz din iunie până în octombrie, când Marea Mediterană are în medie între 23,9°C și 28,1°C. Rezervați mai întâi zborurile interne și balonul, apoi camerele. Rezervați din timp dacă datele dumneavoastră se suprapun cu **Ramazan Bayramı (9–11 martie 2027)** sau cu **Kurban Bayramı (16–19 mai 2027)**. Biletele pentru siturile Ministerului Culturii și Turismului au prețuri în euro tot anul: Muzeul în aer liber Göreme costă €20, iar Efesul €40, prețuri care cresc la €22 și €45 la 1 aprilie 2027. Cele mai liniștite luni sunt din noiembrie până în martie, în afara sărbătorilor, cu 2,2 până la 2,8 milioane de vizitatori străini pe lună în 2025, față de 7,1 milioane în iulie. Iulie și august sunt și lunile cele mai fierbinți la Efes și Pamukkale.",
  "duration": "Între 7 și 10 zile pe traseul Istanbul, Capadocia și coasta egeeană",
  "base": "Istanbul, Göreme în Capadocia și Selçuk, cu Pamukkale și Fethiye pe traseul de zece zile",
  "season": "Aprilie–mai și sfârșitul lui septembrie–octombrie se potrivesc întregului traseu; din iunie până în octombrie este sezonul băilor de mare pe Coasta Turcoaz, iar din iunie până în septembrie pe coasta egeeană; iulie și august sunt lunile cele mai fierbinți; din decembrie până în februarie, în Capadocia ninge și se anulează cele mai multe zboruri cu balonul.",
@@ -253,6 +253,10 @@
   {
    "label": "Vigo Tours: excursie cu barca la Kekova din Kaş",
    "supports": "Sezonul (perioada de valabilitate) 1 aprilie – 31 octombrie 2027."
+  },
+  {
+   "label": "Ministerul Culturii și Turismului: tariful biletelor pentru 2027 (Lista I, prin TÜRSAB)",
+   "supports": "Prețuri pentru vizitatorii străini în tariful 2027 (deciziile 208 din 27 august 2026 și 210 din 4 septembrie 2026, scrisoarea ministerului E-21871808-166.06.99-8860139): #291 Göreme Örenyeri €22 de la 1.04.2027; #183 Efes Örenyeri (Dijital Müze ile birlikte) €45 de la 1.04.2027."
   }
  ],
  "airport": {
@@ -279,8 +283,8 @@
  },
  "review": {
   "status": "reviewed",
-  "translatedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
   "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "reviewedAt": "2026-11-29"
  }
 }

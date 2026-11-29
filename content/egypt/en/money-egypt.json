@@ -11,7 +11,7 @@
   "title": "Cash or card in Egypt? Pounds, dollars, ATMs, tickets and baksheesh",
   "description": "Paying in Egypt: the pound and its rate, which cash to bring, card payment at the big sites, ATMs, trains paid in dollars, baksheesh and the border cash limits.",
   "intro": "Egypt pays in two ways at once. The big temples and museums sell their tickets by bank card, while taxis, cafés, market stalls and the many small tips of a day out still run on Egyptian pounds in cash, and a visa bought on arrival or a foreigner's train ticket is paid in US dollars or euros. This guide explains the pound and its rate, which cash to pack, where your card works and which sites take cards only, how to use ATMs, how trains and markets take payment, how baksheesh works, and how much cash you may carry across the border.",
-  "answer": "Pay the big sights by card and everything small in cash. The antiquities ministry's ticket counters, self-service machines and official booking site take Visa and Mastercard. Withdraw Egyptian pounds (EGP) at a bank ATM with a credit card, and keep small notes for taxis, cafés, markets and baksheesh. Bring US dollars for the visa and the trains: the paper visa on arrival is USD 30 in cash at the kiosks, and at Cairo airport the digital visa is USD 36, by card at the machines or in cash at the bank counters. You may carry only EGP 5,000 into or out of Egypt.",
+  "answer": "Pay the big sights by card and everything small in cash. The antiquities ministry's ticket counters, self-service machines and official booking site take Visa and Mastercard. Withdraw Egyptian pounds (EGP) at a bank ATM with a credit card, and keep small notes for taxis, cafés, markets and baksheesh. Bring US dollars for the visa and the trains: the paper visa on arrival is USD 30 in cash at the kiosks, and at Cairo airport the digital visa is USD 36, by card at the machines. You may carry only EGP 5,000 into or out of Egypt.",
   "duration": "Set up before you fly: a Visa or Mastercard credit card for ATMs and tickets, a second card as back-up, and some US dollars in cash",
   "base": "Applies everywhere in Egypt",
   "season": "All year",
@@ -38,10 +38,10 @@
       "title": "Which cash to bring",
       "paragraphs": [
         "Bring US dollars as your foreign cash. Foreign currency is easily exchanged in hotels and banks, and dollars are the preferred currency, particularly around the tourist sites. Euros work for the visa on arrival and for train tickets too, but dollars are the safer single choice.",
-        "Keep the dollars for the payments that ask for them: the paper visa on arrival is USD 30 in cash at the kiosks, and at Cairo airport the digital visa is USD 36, by card at the machines or in cash at the bank counters, a price that includes a USD 6 service fee. Some travel agents and tour operators ask to be paid in US dollars cash, and foreigners' train tickets are priced in dollars or euros. Our [Egypt entry guide](egypt/entry-egypt) explains which visa to choose.",
+        "Keep the dollars for the payments that ask for them: the paper visa on arrival is USD 30 in cash at the kiosks, and at Cairo airport the digital visa is USD 36, by card at the machines, a price that includes a USD 6 service fee. Press reports describe a change to Egypt's visa fees from January 2027 that no official Egyptian page has confirmed, so check the fee on visa2egypt.gov.eg before you pay. Some travel agents and tour operators ask to be paid in US dollars cash, and foreigners' train tickets are priced in dollars or euros. Our [Egypt entry guide](egypt/entry-egypt) explains which visa to choose.",
         "Bring some smaller dollar notes. If you pay for a train ticket in cash, you get your change in Egyptian pounds, and small notes keep those leftover pounds to a minimum. Travellers' cheques are still exchanged in hotels and banks, but a card and a reserve of dollars are simpler."
       ],
-      "asOf": "2026-11-28"
+      "asOf": "2026-11-29"
     },
     {
       "title": "Cards at the sites, hotels and shops",
@@ -99,7 +99,7 @@
     },
     {
       "q": "Which currency should I bring to Egypt?",
-      "a": "US dollars. They are the preferred foreign currency, the paper visa on arrival costs USD 30 in cash (USD 36 for Cairo's digital visa, by card or in cash at the bank counters), and foreigners' train tickets are paid in dollars or euros. Withdraw Egyptian pounds at ATMs for everyday spending."
+      "a": "US dollars. They are the preferred foreign currency, the paper visa on arrival costs USD 30 in cash (USD 36 for Cairo's digital visa, by card at the machines), and foreigners' train tickets are paid in dollars or euros. Withdraw Egyptian pounds at ATMs for everyday spending."
     },
     {
       "q": "Do ATMs in Egypt take foreign cards?",
@@ -118,7 +118,7 @@
     "iata": "CAI",
     "name": "Cairo International Airport",
     "address": "Cairo International Airport, Cairo, Egypt",
-    "onward": "If you need a visa on arrival, buy it before immigration: the paper visa on arrival is USD 30 in cash at the kiosks, and at Cairo airport the digital visa is USD 36, by card at the machines or in cash at the bank counters. Withdraw Egyptian pounds with a credit card for your first taxi and tips."
+    "onward": "If you need a visa on arrival, buy it before immigration: the paper visa on arrival is USD 30 in cash at the kiosks, and at Cairo airport the digital visa is USD 36, by card at the machines. Withdraw Egyptian pounds with a credit card for your first taxi and tips."
   },
   "offers": [],
   "cta": "Put the tickets on a Visa or Mastercard, carry small Egyptian notes for taxis and baksheesh and a reserve of US dollars for the visa and trains, and stay under the EGP 5,000 limit; then plan the route with our [first-trip guide to Egypt](egypt/first-trip-egypt).",
@@ -153,7 +153,7 @@
       "label": "UK Foreign Office (GOV.UK): Egypt entry requirements",
       "url": "https://www.gov.uk/foreign-travel-advice/egypt/entry-requirements",
       "supports": "Visa on arrival at kiosks at approved airports before the immigration counters, 30 US dollars, cash only; from 1 August 2026 digital visas on arrival at Cairo International Airport by card only via self-service machines or the Visa on Arrival portal for 36 US dollars including a 6 US dollar digital service fee; up to 5,000 Egyptian pounds into or out of Egypt; foreign currency worth more than 10,000 US dollars must be declared on arrival, no limit on foreign currency",
-      "checkedOn": "2026-11-28"
+      "checkedOn": "2026-11-29"
     },
     {
       "label": "UK Foreign Office (GOV.UK): Egypt safety and security",
@@ -256,10 +256,22 @@
       "url": "https://www.egypttelegraph.com/article/203054/",
       "supports": "Koshari restaurant prices by box size: small EGP 20, medium 25, special 35, large 40.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Egypt e-Visa Portal (Ministry of Interior): FAQ",
+      "url": "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+      "supports": "Tourist e-visa fees: single entry USD 30, multiple entries USD 65; the page announces no fee change for 2027.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Adventure Travel Trade Association (trade press report): Egypt visa fee change from January 2027",
+      "url": "https://atta.travel/resource/egypt-to-raise-single-entry-visa-fee-to-33-from-january-2027.html",
+      "supports": "Press report (24 September 2026, citing a visa news site and an Egyptian travel agents' circular) of a change to Egypt's entry visa fees from 1 January 2027; the official e-visa prices had not been updated. Cited only for the existence of the report, not for any figure.",
+      "checkedOn": "2026-11-29"
     }
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "photos": [
     "money-egypt-1",
     "money-egypt-2",
@@ -278,7 +290,7 @@
       "Prechecked by Claude (Opus) on 2026-11-28: 73 claims (ok 43, fixed 17, softened 0, removed 0, unverifiable 5, general 8); voice rewritten (19 strings; card-only at the big sites now always attributed to the June 2023 Daily News Egypt report of a ministry statement, section title no longer states it; repeated train-change caution cut). Open: no official page confirms that the named sites still refuse cash (4 attributed sentences unverifiable); baksheesh rests on Rough Guides only; no ATM fee/withdrawal-limit figures; AA page read from saved text (aa.txt), direct read blocked; entry-egypt's cross-guide note about money-egypt 'card only' is now out of date.",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes (licences checked on each Commons file page), checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/egypt.md. Blocked, never got around: whc.unesco.org (403), viator.com (403), onda-style bot walls; Sinai, Siwa/Western Desert and Marsa Alam are outside this edition by decision."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   },

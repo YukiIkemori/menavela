@@ -1,14 +1,14 @@
 {
  "lang": "ro",
  "source": "amman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Amman",
  "province": "Amman",
  "title": "Amman: Citadela, Teatrul Roman și două nopți în capitală",
  "description": "Planificați două nopți în Amman: Citadela și Templul lui Hercule, Teatrul Roman, Jordan Museum, mâncarea din centru, Rainbow Street, aeroportul și autobuzul spre Petra.",
  "searchIntent": "Planificați două nopți în Amman: Citadela, Teatrul Roman, Jordan Museum, mâncarea din centrul vechi, camere, transferul de la aeroport și autobuzul spre Petra",
  "intro": "Ammanul este construit pe un grup de dealuri abrupte, iar cel mai vechi dintre ele, Jabal al-Qal'a, poartă încă coloanele unui templu roman și ale unui palat omeiad deasupra văii din centrul vechi. Dedesubt, Teatrul Roman este săpat în coasta dealului de vizavi, souk-urile și tejghelele cu hummus umplu străzile din jurul Marii Moschei Husseini, iar cafenelele de pe Rainbow Street și din Jabal al-Weibdeh privesc noaptea peste vale. Cele mai multe călătorii încep și se termină aici, la aeroportul Queen Alia, așa că adevărata întrebare este câte nopți să-i acordați capitalei înainte de drumul spre sud, iar acest ghid petrece două dintre ele pe dealurile vechi și în muzee.",
- "answer": "Rezervați două nopți în Amman, în Jabal Amman sau în Jabal al-Hussein, aproape de centrul vechi: o după-amiază de sosire pentru Jordan Museum și Rainbow Street, apoi o zi întreagă pentru Citadelă, Teatrul Roman și souk-uri sau pentru o excursie de o zi la [Jerash](jordan/jerash). Citadela costă JOD 3, iar Teatrul Roman JOD 2 pentru vizitatorii străini. Dacă Petra se află pe traseul dumneavoastră, cumpărați online Jordan Pass (de la JOD 70) înainte de zbor: acoperă ambele obiective și vă scutește de taxa de viză de JOD 40 dacă stați cel puțin două nopți întregi (trei zile), așa cum explică [ghidul nostru despre intrarea în țară](jordan/entry-jordan). Fără mașină, rezervați apoi autobuzul JETT de la 06:30 din Abdali spre Petra.",
+ "answer": "Rezervați două nopți în Amman, în Jabal Amman sau în Jabal al-Hussein, aproape de centrul vechi: o după-amiază de sosire pentru Jordan Museum și Rainbow Street, apoi o zi întreagă pentru Citadelă, Teatrul Roman și souk-uri sau pentru o excursie de o zi la [Jerash](jordan/jerash). Citadela costă JOD 3, iar Teatrul Roman JOD 2 pentru vizitatorii străini. Dacă Petra se află pe traseul dumneavoastră, cumpărați online Jordan Pass (de la JOD 70) înainte de zbor: acoperă ambele obiective și vă scutește de taxa de viză de JOD 40 dacă stați cel puțin trei nopți în Iordania, așa cum recomandă guvernul Regatului Unit (minimul stabilit chiar de site-ul permisului este de două nopți, trei zile), după cum explică [ghidul nostru despre intrarea în țară](jordan/entry-jordan). Fără mașină, rezervați apoi autobuzul JETT de la 06:30 din Abdali spre Petra.",
  "duration": "2 nopți în Amman",
  "base": "Jabal Amman sau Jabal al-Hussein, la un drum scurt de centrul vechi, de Citadelă și de Teatrul Roman",
  "season": "Ammanul se află la altitudine, așa că este mai răcoros decât Marea Moartă și Aqaba, iar primăvara și toamna sunt potrivite pentru plimbările lungi pe scările dintre dealurile sale. Iarna aduce ploi și câte un val de frig, iar guvernul britanic avertizează asupra viiturilor din noiembrie până în martie. Ghidul nostru despre cea mai bună perioadă prezintă situația lună de lună.",
@@ -215,6 +215,10 @@
   {
    "label": "Beit Sitti: gătiți și luați masa",
    "supports": "Meniul de mic dejun cu galayet bandora și manaqeesh, sesiunea de grup JOD 15; 16 Mohammad Ali As-Saadi Street, Jabal Al Lweibdeh."
+  },
+  {
+   "label": "FCDO (Regatul Unit): condiții de intrare în Iordania",
+   "supports": "Turiștii care vor sta cel puțin 3 nopți în Iordania pot solicita online un Jordan Pass înainte de sosire; costă JOD 70-80 și include taxa de viză."
   }
  ],
  "airport": {
@@ -243,14 +247,14 @@
    "caption": "Centrul vechi al Ammanului, cu casele urcând pe dealurile de pe ambele părți ale văii"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "În februarie 2018 am avut o zi și jumătate în Amman. În ziua mea întreagă a plouat, așa că am avut Teatrul Roman doar pentru mine și am cântat de pe scenă pentru locurile goale. După aceea am pus harta deoparte și am urmat străduțe și scări până am ajuns la un punct de belvedere cu vedere peste coline. Cu o zi înainte întrebasem mai mulți oameni care este drumul spre Jordan Museum și fusesem trimis de mai multe ori în direcția greșită. Am ajuns acolo cu o oră înainte de închidere și am stat singur în fața Manuscriselor de la Marea Moartă timp de douăzeci de minute.",
   "alt": "Teatrul Roman din Amman, gol, într-o dimineață ploioasă, cu case pe versantul din spatele lui"
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

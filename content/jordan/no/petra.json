@@ -1,7 +1,7 @@
 {
  "lang": "no",
  "source": "petra",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Petra",
  "province": "Ma'an",
  "title": "Petra: Siq, Skattkammeret og Klosteret på to dager",
@@ -50,7 +50,7 @@
    "title": "Billetter, åpningstider og Petra by Night",
    "paragraphs": [
     "Besøkende som tilbringer minst én natt i Jordan, betaler **JOD 50 for én dag, JOD 55 for to dager og JOD 60 for tre**; to- og tredagersbilletter må brukes på sammenhengende dager. En besøkende som ikke overnatter i Jordan, betaler JOD 90 for én dag. Barn under 12 år går gratis inn om dagen, og billettkontoret ber om å se reisepasset. Betal kontant i jordanske dinarer eller med Visa-kort ved besøkssenteret, eller kjøp på nett via Petra Pass, myndighetens billettside. Innehavere av en billett til JOD 50 kan forlenge besøket for JOD 5 ved besøkssenteret.",
-    "**Jordan Pass** inkluderer Petra: Wanderer til JOD 70 gir én dag, Explorer til JOD 75 to sammenhengende dager og Expert til JOD 80 tre, med gratis inngang til over 40 attraksjoner. Jordan Pass frafaller også turistvisumgebyret på JOD 40 hvis du kjøper det før ankomst og blir i minst to hele netter (tre dager) i Jordan. Hvis du reiser tidligere, ber utlendingsmyndighetene deg betale gebyret når du reiser ut. Alt salg av Jordan Pass er endelig. For to dager i Petra med en natt i Wadi Rum erstatter Explorer til JOD 75 todagersbilletten (JOD 55), visumgebyret (JOD 40) og inngangen til Wadi Rum (JOD 5), som til sammen blir JOD 100. [Innreiseguiden](jordan/entry-jordan) forklarer visumdelen.",
+    "**Jordan Pass** inkluderer Petra: Wanderer til JOD 70 gir én dag, Explorer til JOD 75 to sammenhengende dager og Expert til JOD 80 tre, med gratis inngang til over 40 attraksjoner. Jordan Pass frafaller også turistvisumgebyret på JOD 40 hvis du kjøper det før ankomst og blir i minst tre netter i Jordan, slik britiske myndigheter anbefaler (Jordan Pass-nettstedets eget minimum er to netter, tre dager). Hvis du reiser tidligere, ber utlendingsmyndighetene deg betale gebyret når du reiser ut. Alt salg av Jordan Pass er endelig. For to dager i Petra med en natt i Wadi Rum erstatter Explorer til JOD 75 todagersbilletten (JOD 55), visumgebyret (JOD 40) og inngangen til Wadi Rum (JOD 5), som til sammen blir JOD 100. [Innreiseguiden](jordan/entry-jordan) forklarer visumdelen.",
     "Fram til 1. mars 2027 har området og besøkssenteret åpent fra kl. 06:30 til 17:00; sjekk sommeråpningstidene fra 2. mars på visitpetra.jo (sommeren 2026 var de fra kl. 06:00 til 18:00). Forlat parken før stengetid: Storbritannias utenriksdepartement advarer om at besøkende som blir funnet inne utenom åpningstiden, risikerer arrestasjon. Petra Museum, tre minutters gange fra hovedinngangen, har åpent hver dag fra kl. 08:30 til 19:30; de fem salene har 280 gjenstander om nabateernes liv.",
     "**Petra by Night** arrangeres hver søndag, mandag, tirsdag, onsdag og torsdag fra kl. 20:30 til rundt 22:30: en vandring langs en sti av stearinlys gjennom Siq til Skattkammeret, som da lyses opp med projeksjoner og fortelling. Forestillingen koster JOD 30 per person, og barn under 10 år går gratis. For å kjøpe billett trenger du en dagbillett til Petra eller et Jordan Pass. Petra by Night-kontoret i besøkssenteret selger billetter bare samme dag, og hver billett gjelder bare den dagen den er utstedt. Møt opp ti minutter før start.",
     "Lisensierte guider bestilles ved besøkssenteret: JOD 50 for hovedstien, JOD 100 for hovedstien med Offerplassen eller med Klosteret. Golfbiler venter ved besøkssenteret uten bestilling og går daglig fra kl. 07:00 til 18:00: JOD 15 én vei mellom besøkssenteret og Skattkammeret eller JOD 25 tur-retur, og JOD 10 én vei eller JOD 15 tur-retur mellom Teateret og Qasr al-Bint. Fra utsiktspunktene på klippene overfor Skattkammeret ser du ned på fasaden: JOD 10 for disse utsiktspunktene eller JOD 15 for alle PDTRAs utsiktspunkter, daglig fra kl. 06:30 til 17:00. Bruk bare lisensiert transport inne i parken, og fly ingen drone uten tillatelse."
@@ -295,6 +295,10 @@
   {
    "label": "Visit Petra (PDTRA): Loran's Kitchen",
    "supports": "Loran's Kitchen, kjent som Disco Bakery: baking av taboun-brød etterfulgt av en kulturell frokost."
+  },
+  {
+   "label": "Storbritannias FCDO: innreisekrav for Jordan",
+   "supports": "Turister som skal bli minst 3 netter i Jordan, kan søke om Jordan Pass på nett før ankomst; det koster JOD 70-80 og inkluderer visumgebyret."
   }
  ],
  "airport": {
@@ -327,14 +331,14 @@
    "caption": "Teateret hogd inn i fjellet"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "I februar 2018 bodde jeg to netter i Wadi Musa og gikk inn i Petra på tre ulike dager. Den første dagen gikk jeg videre til Klosteret. Jeg trodde jeg nesten var framme da de på en kafé på vei opp fortalte meg at jeg bare var halvveis, men fasaden på toppen fikk meg til å glemme beina mine. Neste morgen var jeg den første gjennom porten ved åpningstid, og jeg hadde Siq og Skattkammeret for meg selv helt til en mann fra kafeen kom og tok bilde av meg. Den tomme timen var den beste på hele reisen.",
   "alt": "Skattkammeret i Petra om morgenen, med en salet kamel stående foran"
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

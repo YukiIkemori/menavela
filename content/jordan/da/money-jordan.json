@@ -1,14 +1,14 @@
 {
  "lang": "da",
  "source": "money-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Penge i Jordan",
  "province": "Amman",
  "title": "Penge i Jordan: dinarer, kort, hæveautomater og hvad du betaler kontant",
  "description": "Sådan fungerer den jordanske dinar og dens fils, hvor kort og hæveautomater er pålidelige, hvad der kræver kontanter, og hvad visum, Jordan Pass, busser og steder koster.",
  "searchIntent": "Penge i Jordan: jordansk dinar og fils, valutakurs, hæveautomater, kreditkort, kontanter, veksling, priser på Jordan Pass og visum, busbilletter og entré til seværdigheder",
  "intro": "Penge i Jordan er ret enkelt: dinaren er stabil, kort virker på hoteller og større restauranter, og Amman har masser af hæveautomater. Et par ting kræver planlægning: priser står ofte i fils, hæveautomaterne bliver færre uden for byerne, og nogle udgifter kan kun betales kontant. Denne guide dækker valutaen og kursen, veksling, kort og hæveautomater, hvad der betales kontant, og priserne på visum, Jordan Pass, busserne og de vigtigste seværdigheder.",
- "answer": "Jordans valuta er dinaren (JOD). Centralbankens kurs er 708 til 710 fils for en amerikansk dollar, så en dinar er værd omkring USD 1,41. Tag et kort med lave udlandsgebyrer og et ekstra kort med, og hæv dinarer i en hæveautomat i Amman eller i Queen Alia-lufthavnen. Hæveautomater er kun almindelige i Amman og de andre større byer, så hav kontanter med til taxaer, små butikker, basarer, lejren i Wadi Rum og det sydlige Jordan. Jordan Pass koster fra JOD 70 og dækker Petra. Det fritager dig også for visumgebyret på JOD 40, hvis du køber det før ankomsten og bliver mindst to hele nætter (tre dage). JETT's bus fra Ammans Abdali-station til Petra koster JOD 10 pr. sæde, JOD 11 pr. voksen i alt ved booking online på jett.com.jo. Veksl penge i banker, vekselkontorer eller på hoteller, ikke hos gadevekslere. Rejser du ud over land, så gem JOD 10 kontant til udrejseafgiften. Når en kortterminal tilbyder at trække beløbet i din hjemlige valuta, så vælg dinarer.",
+ "answer": "Jordans valuta er dinaren (JOD). Centralbankens kurs er 708 til 710 fils for en amerikansk dollar, så en dinar er værd omkring USD 1,41. Tag et kort med lave udlandsgebyrer og et ekstra kort med, og hæv dinarer i en hæveautomat i Amman eller i Queen Alia-lufthavnen. Hæveautomater er kun almindelige i Amman og de andre større byer, så hav kontanter med til taxaer, små butikker, basarer, lejren i Wadi Rum og det sydlige Jordan. Jordan Pass koster fra JOD 70 og dækker Petra. Det fritager dig også for visumgebyret på JOD 40, hvis du køber det før ankomsten og bliver mindst tre nætter i Jordan, som den britiske regering anbefaler (Jordan Pass' eget websted kræver mindst to nætter, tre dage). JETT's bus fra Ammans Abdali-station til Petra koster JOD 10 pr. sæde, JOD 11 pr. voksen i alt ved booking online på jett.com.jo. Veksl penge i banker, vekselkontorer eller på hoteller, ikke hos gadevekslere. Rejser du ud over land, så gem JOD 10 kontant til udrejseafgiften. Når en kortterminal tilbyder at trække beløbet i din hjemlige valuta, så vælg dinarer.",
  "duration": "Ordn det, før du flyver: et kort med lave udlandsgebyrer, et ekstra kort og nogle amerikanske dollar eller euro",
  "base": "Gælder overalt i Jordan",
  "season": "Hele året; banker, virksomheder og mange butikker holder lukket hele dagen på helligdage",
@@ -97,7 +97,7 @@
   },
   {
    "q": "Kan Jordan Pass betale sig?",
-   "a": "Som regel, hvis du besøger Petra. Jordan Pass koster fra JOD 70 og omfatter én dag i Petra, som alene koster JOD 50. Det fritager dig også for visumgebyret på JOD 40, hvis du køber det før ankomsten og bliver mindst to hele nætter (tre dage); guiden til indrejse har betingelserne."
+   "a": "Som regel, hvis du besøger Petra. Jordan Pass koster fra JOD 70 og omfatter én dag i Petra, som alene koster JOD 50. Det fritager dig også for visumgebyret på JOD 40, hvis du køber det før ankomsten og bliver mindst tre nætter i Jordan, som den britiske regering anbefaler (Jordan Pass' eget websted kræver mindst to nætter, tre dage); guiden til indrejse har betingelserne."
   }
  ],
  "food": [],
@@ -191,14 +191,14 @@
    "caption": "Krydderier sælges løst efter vægt i en kryddeributik i Amman med priserne på små skilte"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "På min sidste dag i Amman i februar 2018 spurgte jeg i en gadebod, hvad en shawarma kostede, og manden sagde »65«. Jeg troede, at han mente 65 dinarer, og diskuterede med ham, indtil han tog min 1-dinarseddel og gav mig mønter tilbage: Prisen var 0,65 dinar. Små priser bliver ofte sagt på den måde, så spørg igen, før du antager det værste. I en tebutik kunne jeg ikke sige, hvor mange gram jeg ville have, så jeg bad om beduin-te for 3 dinarer og fik rakt en fuld bærepose.",
   "alt": "En overdækket gyde med små butikker i centrum af Amman, hvor bælter og andre varer hænger udenfor"
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

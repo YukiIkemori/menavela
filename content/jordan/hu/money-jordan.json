@@ -1,14 +1,14 @@
 {
  "lang": "hu",
  "source": "money-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Pénz Jordániában",
  "province": "Amman",
  "title": "Pénz Jordániában: dinár, kártyák, bankautomaták és mit fizet készpénzben",
  "description": "Hogyan működik a jordániai dinár és a fils, hol megbízhatók a kártyák és automaták, mihez kell készpénz, és mennyibe kerül a vízum, a Jordan Pass, a busz és a belépő.",
  "searchIntent": "Pénz Jordániában: jordániai dinár és fils, árfolyam, bankautomaták, hitelkártyák, készpénz, pénzváltás, a Jordan Pass és a vízum költsége, buszjegyárak és belépődíjak",
  "intro": "A pénzügyek Jordániában elég egyszerűek: a dinár stabil, a kártyák működnek a szállodákban és a nagyobb éttermekben, és Ammanban rengeteg bankautomata van. Néhány dolgot azért meg kell tervezni: az árakat gyakran filsben írják, a városokon kívül ritkulnak a bankautomaták, és egyes költségeket csak készpénzben lehet fizetni. Ez az útmutató a pénznemet és az árfolyamot, a pénzváltást, a kártyákat és a bankautomatákat, a készpénzes fizetéseket, valamint a vízum, a Jordan Pass, a buszok és a fő látnivalók árait ismerteti.",
- "answer": "Jordánia pénzneme a dinár (JOD). A jegybank árfolyama 708–710 fils egy amerikai dollárért, így egy dinár nagyjából USD 1,41-et ér. Vigyen egy alacsony külföldi díjakkal járó kártyát és egy második kártyát, és vegyen fel dinárt egy bankautomatából Ammanban vagy az Alia Királyné repülőtéren. Bankautomata csak Ammanban és a többi nagyobb városban van bőven, ezért a taxikhoz, a kis boltokhoz, a sukokhoz, a Wadi Rum-i táborhoz és a déli részhez tartson magánál készpénzt. A Jordan Pass ára JOD 70-től indul, és Petrát is tartalmazza. A JOD 40-es vízumdíjat is elengedi, ha érkezés előtt megveszi, és legalább két teljes éjszakát (három napot) Jordániában tölt. A JETT busza Amman Abdali állomásáról Petrába egy helyre JOD 10, a jett.com.jo oldalon online foglalva összesen JOD 11 felnőttenként. Pénzt bankokban, pénzváltókban vagy szállodákban váltson, ne utcai pénzváltóknál. Ha szárazföldön távozik, tartson félre JOD 10-et készpénzben a kiutazási illetékre. Ha a kártyaterminál felajánlja, hogy a saját pénznemében terheli meg, válassza a dinárt.",
+ "answer": "Jordánia pénzneme a dinár (JOD). A jegybank árfolyama 708–710 fils egy amerikai dollárért, így egy dinár nagyjából USD 1,41-et ér. Vigyen egy alacsony külföldi díjakkal járó kártyát és egy második kártyát, és vegyen fel dinárt egy bankautomatából Ammanban vagy az Alia Királyné repülőtéren. Bankautomata csak Ammanban és a többi nagyobb városban van bőven, ezért a taxikhoz, a kis boltokhoz, a sukokhoz, a Wadi Rum-i táborhoz és a déli részhez tartson magánál készpénzt. A Jordan Pass ára JOD 70-től indul, és Petrát is tartalmazza. A JOD 40-es vízumdíjat is elengedi, ha érkezés előtt megveszi, és legalább három éjszakát Jordániában tölt, ahogy azt az Egyesült Királyság kormánya tanácsolja (a bérlet saját oldala szerint a minimum két éjszaka, három nap). A JETT busza Amman Abdali állomásáról Petrába egy helyre JOD 10, a jett.com.jo oldalon online foglalva összesen JOD 11 felnőttenként. Pénzt bankokban, pénzváltókban vagy szállodákban váltson, ne utcai pénzváltóknál. Ha szárazföldön távozik, tartson félre JOD 10-et készpénzben a kiutazási illetékre. Ha a kártyaterminál felajánlja, hogy a saját pénznemében terheli meg, válassza a dinárt.",
  "duration": "Indulás előtt intézze el: egy alacsony külföldi díjakkal járó kártya, egy második kártya és némi amerikai dollár vagy euró",
  "base": "Jordánia egész területén érvényes",
  "season": "Egész évben; munkaszüneti napokon a bankok, a vállalkozások és sok bolt egész nap zárva tart",
@@ -97,7 +97,7 @@
   },
   {
    "q": "Megéri a Jordan Pass?",
-   "a": "Általában igen, ha Petrába látogat. JOD 70-től tartalmaz egy petrai napot (önmagában JOD 50). A JOD 40-es vízumdíjat is elengedi, ha érkezés előtt megveszi, és legalább két teljes éjszakát (három napot) Jordániában tölt; a feltételeket a beutazási útmutató ismerteti."
+   "a": "Általában igen, ha Petrába látogat. JOD 70-től tartalmaz egy petrai napot (önmagában JOD 50). A JOD 40-es vízumdíjat is elengedi, ha érkezés előtt megveszi, és legalább három éjszakát Jordániában tölt, ahogy azt az Egyesült Királyság kormánya tanácsolja (a bérlet saját oldala szerint a minimum két éjszaka, három nap); a feltételeket a beutazási útmutató ismerteti."
   }
  ],
  "food": [],
@@ -191,14 +191,14 @@
    "caption": "Ömlesztve, súlyra árult fűszerek egy ammani fűszerboltban, apró árcédulákkal"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "2018 februárjában, utolsó ammani napomon egy utcai árusnál megkérdeztem, mennyibe kerül egy shawarma, és a férfi azt mondta: „65”. Azt hittem, 65 dinárra gondol, és vitatkoztam, mígnem elvette az 1 dináros bankjegyemet, és érméket adott vissza: az ár 0,65 dinár volt. A kis árakat gyakran mondják így, ezért kérdezzen rá még egyszer, mielőtt a legrosszabbat feltételezné. Egy teaboltban nem tudtam megmondani, hány grammot kérek, ezért 3 dinárért kértem beduin teát, és egy teli szatyrot nyomtak a kezembe.",
   "alt": "Kis üzletekkel szegélyezett fedett sikátor Amman belvárosában, kint övek és más áruk lógnak"
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

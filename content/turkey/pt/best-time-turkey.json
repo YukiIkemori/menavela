@@ -1,14 +1,14 @@
 {
  "lang": "pt",
  "source": "best-time-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Melhor altura para visitar a Turquia",
  "province": "Turquia",
  "title": "Melhor altura para visitar a Turquia: tempo, mar e feriados mês a mês",
  "description": "Quando ir à Turquia: primavera e outono para Istambul, Capadócia e Éfeso, de junho a outubro para o mar, neve e balões no inverno, e os feriados de 2027.",
  "searchIntent": "Melhores meses para visitar a Turquia: primavera e outono para Istambul, a Capadócia e Éfeso, a época de praia na Costa Turquesa, o calor do verão, a neve na Capadócia e os cancelamentos de balões, datas do Ramadão e dos bayrams em 2027.",
  "intro": "O percurso clássico pela Turquia atravessa três climas numa semana: os invernos húmidos e amenos e os verões quentes de Istambul, o planalto alto e seco da Capadócia, com invernos de neve e noites de verão frescas, e as costas quentes do Egeu e do Mediterrâneo. Este guia avalia cada mês para uma viagem de sete ou dez dias por Istambul, a Capadócia, Éfeso e Pamukkale com alguns dias na Costa Turquesa, e acrescenta os feriados que enchem autocarros, voos e hotéis.",
- "answer": "Para o percurso completo, vá em **abril–maio ou do fim de setembro a outubro** e reserve seis noites (três em Istambul, duas em Göreme, uma em Selçuk) no plano de sete dias. Acrescente a Costa Turquesa de junho a outubro, quando o Mediterrâneo tem em média 23,9 °C a 28,1 °C. Reserve primeiro os voos domésticos e o balão, e depois os quartos. Reserve cedo se as suas datas coincidirem com o **Ramazan Bayramı (de 9 a 11 de março de 2027)** ou o **Kurban Bayramı (de 16 a 19 de maio de 2027)**. Os bilhetes dos sítios do Ministério da Cultura e Turismo têm preços em euros todo o ano: o Museu ao Ar Livre de Göreme custa 20 € e Éfeso 40 €. Os meses mais tranquilos são de novembro a março, fora dos feriados, com 2,2 a 2,8 milhões de visitantes estrangeiros por mês em 2025, contra 7,1 milhões em julho. Julho e agosto são também os meses mais quentes em Éfeso e Pamukkale.",
+ "answer": "Para o percurso completo, vá em **abril–maio ou do fim de setembro a outubro** e reserve seis noites (três em Istambul, duas em Göreme, uma em Selçuk) no plano de sete dias. Acrescente a Costa Turquesa de junho a outubro, quando o Mediterrâneo tem em média 23,9 °C a 28,1 °C. Reserve primeiro os voos domésticos e o balão, e depois os quartos. Reserve cedo se as suas datas coincidirem com o **Ramazan Bayramı (de 9 a 11 de março de 2027)** ou o **Kurban Bayramı (de 16 a 19 de maio de 2027)**. Os bilhetes dos sítios do Ministério da Cultura e Turismo têm preços em euros todo o ano: o Museu ao Ar Livre de Göreme custa 20 € e Éfeso 40 €, que passam para 22 € e 45 € em 1 de abril de 2027. Os meses mais tranquilos são de novembro a março, fora dos feriados, com 2,2 a 2,8 milhões de visitantes estrangeiros por mês em 2025, contra 7,1 milhões em julho. Julho e agosto são também os meses mais quentes em Éfeso e Pamukkale.",
  "duration": "7 a 10 dias no percurso de Istambul, Capadócia e Egeu",
  "base": "Istambul, Göreme na Capadócia e Selçuk, com Pamukkale e Fethiye no percurso de dez dias",
  "season": "Abril–maio e do fim de setembro a outubro servem para todo o percurso; de junho a outubro é a época de praia na Costa Turquesa e de junho a setembro no Egeu; julho e agosto são os meses mais quentes; de dezembro a fevereiro há neve e o maior número de voos de balão cancelados na Capadócia.",
@@ -253,6 +253,10 @@
   {
    "label": "Vigo Tours: passeio de barco a Kekova a partir de Kaş",
    "supports": "Época (período de validade) de 1 de abril a 31 de outubro de 2027."
+  },
+  {
+   "label": "Ministério da Cultura e do Turismo: tarifário de bilhetes de 2027 (Lista I, via TÜRSAB)",
+   "supports": "Preços para visitantes estrangeiros no tarifário de 2027 (decisões 208 de 27 de agosto de 2026 e 210 de 4 de setembro de 2026, ofício do ministério E-21871808-166.06.99-8860139): #291 Göreme Örenyeri: 22 € a partir de 1.04.2027; #183 Efes Örenyeri (Dijital Müze ile birlikte): 45 € a partir de 1.04.2027."
   }
  ],
  "airport": {
@@ -279,8 +283,8 @@
  },
  "review": {
   "status": "reviewed",
-  "translatedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
   "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "reviewedAt": "2026-11-29"
  }
 }

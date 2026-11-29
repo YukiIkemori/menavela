@@ -1,14 +1,14 @@
 {
  "lang": "pl",
  "source": "best-time-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Najlepsza pora na podróż do Turcji",
  "province": "Turcja",
  "title": "Kiedy jechać do Turcji: pogoda, morze i święta miesiąc po miesiącu",
  "description": "Kiedy jechać do Turcji: wiosna i jesień na Stambuł, Kapadocję i Efez, od czerwca do października nad morze, zimą śnieg i balony, oraz święta w 2027 roku.",
  "searchIntent": "Najlepsze miesiące na podróż do Turcji: wiosna i jesień na Stambuł, Kapadocję i Efez, sezon morski na Turkusowym Wybrzeżu, letnie upały, śnieg w Kapadocji i odwołane loty balonów, daty ramadanu i bayramów w 2027 roku.",
  "intro": "Klasyczna trasa po Turcji w ciągu tygodnia przecina trzy klimaty: wilgotne, łagodne zimy i ciepłe lata Stambułu, wysoki, suchy płaskowyż Kapadocji ze śnieżnymi zimami i chłodnymi letnimi nocami oraz gorące wybrzeża Morza Egejskiego i Śródziemnego. Ten przewodnik ocenia każdy miesiąc pod kątem siedmio- lub dziesięciodniowej podróży przez Stambuł, Kapadocję, Efez i Pamukkale z kilkoma dniami na Turkusowym Wybrzeżu i dodaje święta, które zapełniają autobusy, samoloty i hotele.",
- "answer": "Na całą trasę jedź w **kwietniu–maju lub od końca września do października** i zarezerwuj sześć nocy (trzy w Stambule, dwie w Göreme, jedną w Selçuku) według planu na siedem dni. Turkusowe Wybrzeże dodaj od czerwca do października, gdy Morze Śródziemne ma średnio od 23,9°C do 28,1°C. Najpierw zarezerwuj loty krajowe i balon, potem noclegi. Rezerwuj wcześnie, jeśli twoje daty zahaczają o **Ramazan Bayramı (9–11 marca 2027)** lub **Kurban Bayramı (16–19 maja 2027)**. Bilety na stanowiska Ministerstwa Kultury i Turystyki mają przez cały rok ceny w euro: Muzeum na Wolnym Powietrzu Göreme kosztuje €20, a Efez €40. Najspokojniejsze miesiące to listopad–marzec poza świętami, z 2,2 do 2,8 miliona zagranicznych turystów miesięcznie w 2025 roku, wobec 7,1 miliona w lipcu. Lipiec i sierpień to też najgorętsze miesiące w Efezie i Pamukkale.",
+ "answer": "Na całą trasę jedź w **kwietniu–maju lub od końca września do października** i zarezerwuj sześć nocy (trzy w Stambule, dwie w Göreme, jedną w Selçuku) według planu na siedem dni. Turkusowe Wybrzeże dodaj od czerwca do października, gdy Morze Śródziemne ma średnio od 23,9°C do 28,1°C. Najpierw zarezerwuj loty krajowe i balon, potem noclegi. Rezerwuj wcześnie, jeśli twoje daty zahaczają o **Ramazan Bayramı (9–11 marca 2027)** lub **Kurban Bayramı (16–19 maja 2027)**. Bilety na stanowiska Ministerstwa Kultury i Turystyki mają przez cały rok ceny w euro: Muzeum na Wolnym Powietrzu Göreme kosztuje €20, a Efez €40, a 1 kwietnia 2027 ceny wzrosną do €22 i €45. Najspokojniejsze miesiące to listopad–marzec poza świętami, z 2,2 do 2,8 miliona zagranicznych turystów miesięcznie w 2025 roku, wobec 7,1 miliona w lipcu. Lipiec i sierpień to też najgorętsze miesiące w Efezie i Pamukkale.",
  "duration": "Od 7 do 10 dni na trasie Stambuł, Kapadocja i Morze Egejskie",
  "base": "Stambuł, Göreme w Kapadocji i Selçuk, z Pamukkale i Fethiye na trasie dziesięciodniowej",
  "season": "Kwiecień–maj oraz koniec września–październik pasują do całej trasy; od czerwca do października trwa sezon morski na Turkusowym Wybrzeżu, a od czerwca do września nad Morzem Egejskim; lipiec i sierpień to najgorętsze miesiące; od grudnia do lutego w Kapadocji pada śnieg i najczęściej odwoływane są loty balonów.",
@@ -253,6 +253,10 @@
   {
    "label": "Vigo Tours: rejs łodzią na Kekovę z Kaşu",
    "supports": "Sezon (okres ważności) 1 kwietnia – 31 października 2027 roku."
+  },
+  {
+   "label": "Ministerstwo Kultury i Turystyki: taryfa biletowa na 2027 rok (lista I, za pośrednictwem TÜRSAB)",
+   "supports": "Ceny dla zagranicznych zwiedzających w taryfie na 2027 rok (decyzje nr 208 z 27 sierpnia 2026 i nr 210 z 4 września 2026, pismo ministerstwa E-21871808-166.06.99-8860139): #291 Göreme Örenyeri €22 od 1.04.2027; #183 Efes Örenyeri (Dijital Müze ile birlikte) €45 od 1.04.2027."
   }
  ],
  "airport": {
@@ -279,8 +283,8 @@
  },
  "review": {
   "status": "reviewed",
-  "translatedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
   "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "reviewedAt": "2026-11-29"
  }
 }
