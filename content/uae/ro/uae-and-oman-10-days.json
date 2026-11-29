@@ -1,7 +1,7 @@
 {
  "lang": "ro",
  "source": "uae-and-oman-10-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "EAU și Oman în zece zile",
  "province": "Dubai și Abu Dhabi; Muscat și Ad Dakhiliyah, în Oman",
  "title": "EAU și Oman în 10 zile: Dubai, Abu Dhabi, Muscat și Nizwa",
@@ -48,7 +48,7 @@
     "Treceți de două ori prin controlul de imigrare, iar niciuna dintre cele două țări nu le cere dinainte viză celor mai mulți titulari de pașapoarte occidentale. **EAU** ștampilează o viză la sosire pe aeroportul din Dubai: cetățenii britanici, canadieni, americani, germani, francezi, spanioli și neerlandezi pot rămâne până la 90 de zile în orice interval de 180, iar cetățenii irlandezi 30 de zile. EAU împart celelalte cetățenii eligibile într-o listă de 30 de zile și una de 90 de zile, așa că găsiți-o pe a dumneavoastră în [ghidul nostru de intrare în EAU](uae/entry-uae) înainte să rezervați.",
     "**Omanul** le permite cetățenilor din peste 100 de țări, printre care Regatul Unit, SUA, Canada, Australia, Noua Zeelandă, Japonia și cea mai mare parte a Europei, să rămână până la 14 zile fără viză, iar șederea nu poate fi prelungită. Acest traseu petrece acolo cinci zile. La ghișeul din Muscat trebuie să puteți arăta un bilet de întoarcere sau de continuare a călătoriei, o rezervare de hotel confirmată și o asigurare medicală de călătorie, așa că țineți în bagajul de mână zborul spre casă și confirmarea hotelului din Muscat. Dacă pașaportul dumneavoastră nu este pe lista Omanului, cereți înainte de zbor viza electronică de turist la evisa.rop.gov.om, OMR 20 pentru o singură intrare de până la 30 de zile.",
     "O singură regulă privind pașaportul le acoperă pe amândouă: trebuie să fie valabil cel puțin șase luni. EAU numără cele șase luni din ziua în care sosiți, iar un pașaport valabil șase luni după ce plecați din Oman respectă orice interpretare a regulii Omanului.",
-    "Regulile vamale diferă mai mult decât vizele. Declarați numerarul sau obiectele de valoare de peste AED 60.000 în EAU și de peste OMR 6.000 în Oman. Țigările electronice și vape-urile sunt ilegale în Oman, atât la import, cât și la folosire, așa că nu duceți una din Dubai. Ambele țări tratează unele medicamente obișnuite drept controlate: EAU cer aprobarea Ministerului Sănătății înainte de zbor pentru medicamentele controlate, iar Omanul poate trata somniferele, antidepresivele și analgezicele puternice drept narcotice dacă nu aveți rețetă. Aveți la dumneavoastră rețete pentru toate și citiți secțiunile despre medicamente din ambele ghiduri de intrare dacă luați vreunul dintre acestea.",
+    "Regulile vamale diferă mai mult decât vizele. Declarați numerarul sau obiectele de valoare de peste AED 60.000 în EAU și de peste OMR 6.000 în Oman. Țigările electronice și vape-urile sunt ilegale în Oman, atât la import, cât și la folosire, așa că nu duceți una din Dubai. Ambele țări tratează unele medicamente obișnuite drept controlate: EAU cer rețeta și un raport medical ștampilat pentru medicamentele controlate, iar Regatul Unit recomandă obținerea aprobării online gratuite a EAU înainte de zbor; Omanul poate trata somniferele, antidepresivele și analgezicele puternice drept narcotice dacă nu aveți rețetă. Aveți la dumneavoastră rețete pentru toate și citiți secțiunile despre medicamente din ambele ghiduri de intrare dacă luați vreunul dintre acestea.",
     "Și banii, și condusul se schimbă la graniță. Dirhamul EAU este fixat la AED 3,6725 pentru un dolar american, iar rialul omanez valorează aproximativ USD 2,60, deci un rial înseamnă cam nouă dirhami și jumătate, iar prețurile din Oman par mici. Vizitatorii pot conduce în Oman cu permisul din țara lor timp de până la trei luni; Regatul Unit le spune șoferilor britanici că un permis de tip card cu fotografie acoperă o mașină închiriată în primele șase săptămâni."
    ]
   },
@@ -546,6 +546,10 @@
   {
    "label": "Oman Observer: trasee pe Jabal Shams",
    "supports": "Balcony Walk începe în satul Al Khitaym, se potrivește unei condiții fizice medii și durează aproximativ 3-4 ore; canionul are peste un kilometru adâncime; evitați drumeția la amiază."
+  },
+  {
+   "label": "Emirates Drug Establishment: permis pentru importul medicamentelor de uz personal",
+   "supports": "Aprobarea electronică prealabilă pentru aducerea medicamentelor narcotice și controlate este opțională pentru vizitatori, care le pot aduce în cantitatea necesară pentru cel mult trei luni; rețetă emisă în ultimele trei luni și raport medical emis în ultimul an, ambele ștampilate de unitatea medicală care tratează pacientul, cu numele pacientului, medicamentul, doza, forma farmaceutică și durata; documentele de avut asupra dumneavoastră pentru medicamentele narcotice sau psihotrope; medicamentele care nu sunt narcotice sau psihotrope nu necesită depunere prealabilă; autentificare cu UAE PASS; gratuit; 1 zi lucrătoare; nu este nevoie de aprobare în tranzit, fără ieșire din aeroport"
   }
  ],
  "airport": {
@@ -576,8 +580,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

@@ -471,3 +471,10 @@ Claude fixed translation errors that the batch-2 reviewers found in already-revi
 Stage `public`: every English guide and every reviewed overlay marked `published` in all 15 languages at once
 (Yuki, 2026-11-29: no weekly batches). Travel advice re-read the same day (UK, Germany, France, Canada; the US
 site blocks scripts): no change since 2026-11-28. Live checks: see the publish PR.
+
+## 2026-11-29 Codex High re-audit fix (Sheikh Hussein)
+
+- Codex's High re-audit (relay ca6ed5f2): entry-jordan gave Sheikh Hussein Saturday hours. The Israel Airports
+  Authority's Jordan River page (checked 2026-11-29): Sunday to Thursday 08:30-18:00, last admission 16:30; Friday
+  08:30-16:00, last admission 14:30; Saturday closed. The Jordan Tourism Board's longer hours are named as outdated.
+  Overlays refreshed in 14 languages, prechecked independently, marked reviewed and published again.

@@ -61,7 +61,7 @@
    "paragraphs": [
     "Jordanien har gränsövergångar till Israel, Västbanken, Saudiarabien, Syrien och Irak, och färjor från Aqaba till Egypten. Alla landgränser tar ut en utreseskatt på JOD 10 kontant när du reser ut; flygplatserna gör det inte, och det finns oftast bankomater vid gränsen.",
     "**King Hussein-bron (Allenby), från Västbanken:** cirka 57 km från Amman, öppen söndag till torsdag 08:00–21:00 och fredag och lördag 08:00–12:00 enligt Jordan Tourism Boards tabell. Inga visum utfärdas här, så skaffa ett online från inrikesministeriet innan du passerar. Privatbilar och turistbussar kan inte passera. JETT, bussbolaget, kör en buss från stationen Abdali i Amman till bron 06:45. För att lämna Jordanien den här vägen behöver resenärer med brittiskt pass ingen bokning, säger Storbritannien. Innehavare av andra pass kan behöva boka en plats via JETT, och under hektiska perioder kan platserna vara fullbokade flera dagar i förväg.",
-    "**Sheikh Hussein (norra gränsen):** cirka 90 km från Amman, öppen söndag till torsdag 08:30–19:30 och fredag och lördag 10:00–18:00; visum utfärdas vid ankomsten för nationaliteter utan restriktioner.",
+    "**Sheikh Hussein (norra gränsen):** cirka 90 km från Amman. Israel Airports Authority, som driver den israeliska sidan (gränsövergången Jordan River), håller öppet söndag till torsdag 08:30–18:00 och fredag 08:30–16:00 och håller stängt på lördagar. Båda terminalerna tar emot de sista passagerarna 16:30, eller 14:30 på fredagar. Jordaniens turistråd anger fortfarande längre öppettider, även på lördagar, så planera efter de israeliska tiderna. Visum utfärdas vid ankomsten för nationaliteter utan restriktioner.",
     "**Wadi Araba (Yitzhak Rabin), mellan Eilat och Aqaba:** öppen söndag till torsdag 07:30–21:00 och fredag och lördag 09:00–21:00, stängd på det islamiska nyåret och Jom kippur. Ordna ett Jordan Pass eller ett visum innan du passerar här, eftersom officiella källor är oense om visum vid den här gränsen. Jordan Pass webbplats säger att innehavare av Jordan Pass med nationaliteter utan restriktioner får visum vid ankomsten här. Den säger också att visumavgiften slopas för den som reser in och ut här och stannar minst två nätter, med eller utan Jordan Pass, och att en innehavare av Jordan Pass som reser ut här inom två nätter betalar JOD 60. Jordan Tourism Board säger att inga visum har utfärdats här sedan 1 januari 2016, utom till israeliska turistgrupper och resenärer med inresedokument som ordnats i förväg. Det kostnadsfria visumet för Aqabazonen gäller inte vid den här gränsövergången.",
     "Alla tre gränsövergångarna till Israel och Västbanken ändrar sina öppettider och kan stänga utan förvarning, även på helger. Storbritannien listar attacker vid dessa gränsövergångar 2024 och 2025. Fotografering är inte tillåten vid gränsövergångarna. Jordanska tjänstemän stämplar ditt pass om du inte ber dem att låta bli innan du lämnar över det. Kanada påpekar att vissa länder har nekat inresa för resenärer vars pass hade en jordansk stämpel från en gränsövergång till Israel.",
     "**Saudiarabien:** gränsövergångarna Umari (155 km från Amman), Mudawara och Durra är öppna 24 timmar om dygnet. **Egypten:** AB Maritime kör färjor från Aqaba Passenger Terminal Port till Nuweiba, en överfart på två och en halv till tre och en halv timmar, och en snabbfärja från Marina Tala Bay till Taba Heights, som tar 45 minuter till en timme. Färjan till Nuweiba går varje dag och färjan till Taba enligt ett veckoschema; vår [guide till Aqaba](jordan/aqaba) har avgångstiden och priserna. Var på plats tre timmar före en avgång till Nuweiba och en timme före en avgång till Taba, och betala utreseskatten på JOD 10 kontant. Priserna beror på ålder och biljettyp och listas på AB Maritimes bokningssajt. Spara dina egyptiska in- och utresestämplar, som jordanska tjänstemän enligt Kanada kontrollerar. **Syrien och Irak:** Storbritannien avråder från alla resor till Syrien och Irak och inom 3 km från den syriska gränsen, så den här guiden tar inte upp de gränsövergångarna."
@@ -217,6 +217,10 @@
   {
    "label": "AB Maritime (Arab Bridge Maritime): startsida (på arabiska)",
    "supports": "Regelbundna dagliga passagerarturer mellan Aqabas hamn och Nuweibas hamn i Egypten; passagerare ska vara i hamnen tre timmar före avgång; extra avgifter för bokningar samma dag; den jordanska utreseskatten ingår inte i biljetten; Aqaba–Nuweiba avgår 23:30, ankommer 02:30, dagligen; USD 85 enkel resa och USD 150 tur och retur, för personer över två år."
+  },
+  {
+   "label": "Israel Airports Authority: öppettider för gränsövergången Jordan River",
+   "supports": "Passagerarterminalen söndag till torsdag 08:30–18:00, sista insläpp till den israeliska och den jordanska terminalen 16:30; fredag 08:30–16:00, sista insläpp 14:30; stängt på lördagar; stängt på jom kippur och det islamiska nyåret"
   }
  ],
  "airport": {
@@ -248,7 +252,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

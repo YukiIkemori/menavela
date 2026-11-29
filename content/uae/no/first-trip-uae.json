@@ -8,7 +8,7 @@
  "description": "Velg sju eller ti dager for Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah og Al Ain: netter, busser og metro, årstid, innreise, medisiner, klær og gjeldende reiseråd.",
  "searchIntent": "Velg hvor mange dager du skal tilbringe i Emiratene, rekkefølgen på Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah og Al Ain, bussene mellom dem, årstiden, reglene for innreise og medisiner, og gjeldende reiseråd",
  "intro": "En første reise til De forente arabiske emirater handler om hvor mange emirater du vil overnatte i. Dubai og Abu Dhabi, med Sharjah som en dagstur, passer inn i en uke; fjellene i Ras Al Khaimah og oasebyen Al Ain gjør det til ti dager. Avstandene er korte, busser binder sammen alle stoppene på begge rutene, og avgjørelsene som betyr noe, er årstiden, nettene i hver by og noen regler om medisiner, klær og alkohol som er annerledes enn hjemme.",
- "answer": "For en uke tilbringer du seks netter (Dubai 4, med en dagstur til Sharjah, deretter Abu Dhabi 2); for ti dager tilbringer du ni (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1), mellom oktober og mars. Bestill fly og hotellet for den første natten først. Bestill deretter adgangskortet på nett til Sheikh Zayed-moskeen, en ørkensafari om kvelden med en operatør som er godkjent av Dubai Desert Conservation Reserve, og, hvis du bruker en kontrollert medisin, godkjenningen for å ta den med inn, som normalt behandles innen 5 virkedager. Moskeen koster AED 10 for besøkende fra utenfor Emiratene, og buss E101 fra Dubai til Abu Dhabi koster AED 25.",
+ "answer": "For en uke tilbringer du seks netter (Dubai 4, med en dagstur til Sharjah, deretter Abu Dhabi 2); for ti dager tilbringer du ni (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1), mellom oktober og mars. Bestill fly og hotellet for den første natten først. Bestill deretter adgangskortet på nett til Sheikh Zayed-moskeen, en ørkensafari om kvelden med en operatør som er godkjent av Dubai Desert Conservation Reserve, og, hvis du bruker en kontrollert medisin, den gratis godkjenningen på nett for å ta den med inn, som tar omtrent én virkedag. Moskeen koster AED 10 for besøkende fra utenfor Emiratene, og buss E101 fra Dubai til Abu Dhabi koster AED 25.",
  "duration": "7 dager / 6 netter (Dubai 4, Abu Dhabi 2) eller 10 dager / 9 netter (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1)",
  "base": "Dubai og Abu Dhabi, med Ras Al Khaimah og Al Ain i tillegg for ti dager og Sharjah som dagstur fra Dubai",
  "season": "November til mars; oktober og april er varme, og mai til september er sommer",
@@ -77,7 +77,7 @@
    "title": "Innreise, medisiner og hva du ikke bør pakke",
    "paragraphs": [
     "Britiske statsborgere får et gratis besøksvisum stemplet ved ankomst, gyldig i opptil 90 dager innenfor 180 dager, og trenger et pass som er gyldig i minst seks måneder fra ankomstdatoen. Reglene varierer etter nasjonalitet: [innreiseguiden](uae/entry-uae) har en oversikt over dem.",
-    "Medisiner er regelen du må ordne før du reiser. Noen medisiner som skrives ut på resept eller selges reseptfritt hjemme, er kontrollerte i Emiratene, og disse krever forhåndsgodkjenning fra Emiratenes helsedepartement; søknader behandles normalt innen 5 virkedager. Besøkende kan ta med seg opptil tre måneders forbruk av vanlige medisiner, men bare én måneds forbruk av medisiner på listen over godkjenningspliktige medisiner. Uten godkjenningen slippes medisinen ikke inn, og du kan bli straffeforfulgt.",
+    "Medisiner er regelen du må ordne før du reiser. Noen medisiner som skrives ut på resept eller selges reseptfritt hjemme, er kontrollerte i Emiratene. Besøkende kan ta dem med for opptil tre måneders behandling, med resepten og en legeerklæring stemplet av klinikken som behandler dem. Emiratenes legemiddelmyndighet kaller forhåndsgodkjenning valgfri for besøkende, men Storbritannia sier at du skal skaffe den, så søk på nett: det er gratis og tar omtrent én virkedag.",
     "Ikke pakk svinekjøttprodukter, CBD-olje eller påfyll til e-sigaretter som inneholder CBD. Besittelse av selv små restmengder av ulovlige stoffer gir minst tre måneders fengsel eller en bot på AED 20 000 til 100 000, og stoffer som påvises i blodet, regnes som besittelse."
    ]
   },
@@ -107,7 +107,7 @@
   },
   {
    "q": "Kan jeg ta med meg reseptbelagte medisiner?",
-   "a": "Opptil tre måneders forbruk av vanlige medisiner. Kontrollerte medisiner krever godkjenning fra Emiratenes helsedepartement før du reiser, normalt innen 5 virkedager, og er begrenset til én måneds forbruk."
+   "a": "Opptil tre måneders forbruk. For kontrollerte medisiner må du ha med resepten og en legeerklæring stemplet av klinikken din. Forhåndsgodkjenning er valgfri for besøkende, gratis og tar omtrent én virkedag, og Storbritannia anbefaler å skaffe den."
   },
   {
    "q": "Kan jeg drikke alkohol i Emiratene?",
@@ -285,6 +285,10 @@
   {
    "label": "Abu Dhabi Mobility: ruteplan for Capital Express (PDF)",
    "supports": "Rute CX90 mellom Abu Dhabi Main Bus Station og Al Ain Bus Station; ruteplanlagt 2 t 5 min til 2 t 45 min."
+  },
+  {
+   "label": "Emirates Drug Establishment: tillatelse til å innføre medisiner til personlig bruk",
+   "supports": "Elektronisk forhåndsgodkjenning for å ta med narkotiske og kontrollerte medisiner er valgfri for besøkende, som kan ha dem med for opptil tre måneders behov; resept utstedt i løpet av de siste tre månedene og legeerklæring i løpet av det siste året, begge stemplet av behandlingsstedet, med pasient, medisin, dose, form og varighet; dokumenter du må ha med for narkotiske eller psykotrope medisiner; medisiner som ikke er narkotiske eller psykotrope, krever ingen innsending på forhånd; innlogging med UAE PASS; gratis; 1 virkedag; ingen godkjenning nødvendig ved transitt uten å forlate flyplassen"
   }
  ],
  "airport": {
@@ -315,9 +319,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

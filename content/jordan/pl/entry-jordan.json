@@ -61,7 +61,7 @@
    "paragraphs": [
     "Jordania ma przejścia graniczne z Izraelem, Zachodnim Brzegiem, Arabią Saudyjską, Syrią i Irakiem oraz promy z Akaby do Egiptu. Na każdej granicy lądowej przy wyjeździe pobierany jest podatek wyjazdowy JOD 10 w gotówce; na lotniskach go nie ma, a na granicy zwykle są bankomaty.",
     "**Most Króla Husajna (Allenby), z Zachodniego Brzegu:** około 57 km od Ammanu, według tabeli Jordańskiej Rady Turystyki otwarty od niedzieli do czwartku od 08:00 do 21:00 oraz w piątek i sobotę od 08:00 do 12:00. Nie wydaje się tu wiz, więc przed przekroczeniem granicy uzyskaj ją online w Ministerstwie Spraw Wewnętrznych. Samochody prywatne i autokary wycieczkowe nie mogą tędy przejechać. Firma autobusowa JETT kursuje z dworca Abdali w Ammanie do mostu o 06:45. Aby opuścić Jordanię tą drogą, podróżni z paszportem brytyjskim według Wielkiej Brytanii nie potrzebują rezerwacji. Posiadacze innych paszportów mogą musieć zarezerwować miejsce przez JETT, a w okresach dużego ruchu miejsca bywają wyprzedane z kilkudniowym wyprzedzeniem.",
-    "**Sheikh Hussein (granica północna):** około 90 km od Ammanu, otwarte od niedzieli do czwartku od 08:30 do 19:30 oraz w piątek i sobotę od 10:00 do 18:00; wizy po przyjeździe są wydawane narodowościom nieobjętym ograniczeniami.",
+    "**Sheikh Hussein (granica północna):** około 90 km od Ammanu. Israel Airports Authority, który obsługuje stronę izraelską (przejście Jordan River), otwiera je od niedzieli do czwartku od 08:30 do 18:00 i w piątek od 08:30 do 16:00, a w soboty je zamyka. Oba terminale przyjmują ostatnich pasażerów o 16:30, a w piątek o 14:30. Jordańska organizacja turystyczna nadal podaje dłuższe godziny otwarcia, także w soboty, więc planuj według godzin izraelskich. Wizy po przyjeździe są wydawane narodowościom nieobjętym ograniczeniami.",
     "**Wadi Araba (Icchak Rabin), między Ejlatem a Akabą:** otwarte od niedzieli do czwartku od 07:30 do 21:00 oraz w piątek i sobotę od 09:00 do 21:00, zamknięte w islamski Nowy Rok i w Jom Kipur. Załatw Jordan Pass albo wizę przed przekroczeniem granicy w tym miejscu, bo oficjalne źródła różnią się co do wiz na tym przejściu. Strona Jordan Pass podaje, że posiadacze karty będący obywatelami państw nieobjętych ograniczeniami dostają tu wizę po przyjeździe. Podaje też, że wjazd i wyjazd tędy przy pobycie co najmniej dwóch nocy znosi opłatę wizową, z kartą lub bez niej, a posiadacz karty, który wyjeżdża tędy przed upływem dwóch nocy, płaci JOD 60. Jordańska Rada Turystyki podaje, że od 1 stycznia 2016 roku nie wydaje się tu wiz, z wyjątkiem izraelskich grup wycieczkowych i podróżnych z dokumentami wjazdowymi załatwionymi z wyprzedzeniem. Darmowa wiza strefy Akaby nie obowiązuje na tym przejściu.",
     "Wszystkie trzy przejścia z Izraelem i Zachodnim Brzegiem zmieniają godziny otwarcia i mogą zostać zamknięte bez uprzedzenia, także w weekendy. Wielka Brytania wymienia ataki na tych przejściach w 2024 i 2025 roku. Na przejściach nie wolno fotografować. Jordańscy funkcjonariusze wbijają pieczątkę do paszportu, chyba że przed oddaniem paszportu poprosisz ich, aby tego nie robili. Kanada zaznacza, że niektóre kraje odmawiały wjazdu podróżnym, których paszport zawierał jordańską pieczątkę z przejścia z Izraelem.",
     "**Arabia Saudyjska:** przejścia Umari (155 km od Ammanu), Mudawara i Durra są otwarte 24 godziny na dobę. **Egipt:** AB Maritime obsługuje promy z Aqaba Passenger Terminal Port do Nuwejby, z przeprawą trwającą od dwóch i pół do trzech i pół godziny, oraz szybki prom z Marina Tala Bay do Taba Heights, który płynie od 45 minut do godziny. Prom do Nuwejby pływa codziennie, a prom do Taby według tygodniowego rozkładu; nasz [przewodnik po Akabie](jordan/aqaba) podaje godzinę rejsu i ceny. Przyjedź trzy godziny przed rejsem do Nuwejby i godzinę przed rejsem do Taby oraz zapłać podatek wyjazdowy JOD 10 w gotówce. Ceny zależą od wieku i rodzaju biletu i są podane na stronie rezerwacji AB Maritime. Zachowaj egipskie pieczątki wjazdowe i wyjazdowe, które według Kanady sprawdzają jordańscy funkcjonariusze. **Syria i Irak:** Wielka Brytania odradza wszelkie podróże do Syrii i Iraku oraz w strefę 3 km od granicy syryjskiej, więc ten przewodnik nie opisuje tych przejść."
@@ -217,6 +217,10 @@
   {
    "label": "AB Maritime (Arab Bridge Maritime): strona główna (po arabsku)",
    "supports": "Regularne codzienne rejsy pasażerskie między portem w Akabie a portem Nuweiba w Egipcie; pasażerowie w porcie trzy godziny przed odpłynięciem; dodatkowe opłaty za rezerwacje w dniu rejsu; jordańska opłata wyjazdowa nie jest wliczona w bilet; Akaba–Nuweiba odpływa o 23:30, przypływa o 02:30, codziennie; USD 85 w jedną stronę i USD 150 w obie strony powyżej drugiego roku życia."
+  },
+  {
+   "label": "Israel Airports Authority: godziny otwarcia przejścia Jordan River",
+   "supports": "Terminal pasażerski od niedzieli do czwartku od 08:30 do 18:00, ostatnie wejście do terminalu izraelskiego i jordańskiego o 16:30; w piątek od 08:30 do 16:00, ostatnie wejście o 14:30; w sobotę nieczynne; nieczynne w Jom Kipur i w islamski Nowy Rok"
   }
  ],
  "airport": {
@@ -248,7 +252,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

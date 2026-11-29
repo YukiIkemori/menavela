@@ -61,7 +61,7 @@
    "paragraphs": [
     "Jordániának Izraellel, Ciszjordániával, Szaúd-Arábiával, Szíriával és Irakkal vannak átkelői, Akabából pedig kompok indulnak Egyiptomba. Minden szárazföldi határon távozáskor JOD 10 kiutazási illetéket kell fizetni készpénzben; a repülőtereken nem, és a határon általában vannak bankautomaták.",
     "**Huszein Király-híd (Allenby), Ciszjordánia felől:** Ammantól mintegy 57 km-re, a Jordániai Turisztikai Hivatal táblázata szerint vasárnaptól csütörtökig 08:00–21:00, pénteken és szombaton 08:00–12:00 között tart nyitva. Itt nem adnak ki vízumot, ezért az átkelés előtt szerezze be online a Belügyminisztériumtól. Magánautók és turistabuszok nem kelhetnek át. A JETT buszvállalat 06:45-kor indít buszt Amman Abdali állomásáról a hídhoz. Ha ezen az úton hagyja el Jordániát, brit útlevéllel nem kell foglalni, az Egyesült Királyság szerint. Más útlevelek birtokosainak a JETT-en keresztül helyet kellhet foglalniuk, és forgalmas időszakokban a helyek több nappal előre elfogyhatnak.",
-    "**Sejk Huszein (északi határ):** Ammantól mintegy 90 km-re, vasárnaptól csütörtökig 08:30–19:30, pénteken és szombaton 10:00–18:00 között tart nyitva; a nem korlátozott állampolgárságúak érkezéskor vízumot kapnak.",
+    "**Sejk Huszein (északi határ):** Ammantól mintegy 90 km-re. Az izraeli oldalt (Jordan River átkelő) üzemeltető Israel Airports Authority vasárnaptól csütörtökig 08:30–18:00, pénteken 08:30–16:00 között tartja nyitva, szombaton pedig zárva tartja. Mindkét terminál 16:30-kor, pénteken 14:30-kor fogadja az utolsó utasokat. Jordánia turisztikai hivatala még mindig hosszabb nyitvatartást közöl, a szombatot is beleértve, ezért az izraeli időpontok szerint tervezzen. A nem korlátozott állampolgárságúak érkezéskor vízumot kapnak.",
     "**Wadi Araba (Jichák Rabin), Eilat és Akaba között:** vasárnaptól csütörtökig 07:30–21:00, pénteken és szombaton 09:00–21:00 között tart nyitva, az iszlám újév és a jom kippur napján zárva. Itt az átkelés előtt intézzen Jordan Passt vagy vízumot, mert a hivatalos források ellentmondanak egymásnak a határon kiadott vízumot illetően. A Jordan Pass oldala szerint a nem korlátozott állampolgárságú passtulajdonosok itt érkezéskor vízumot kapnak. Azt is írja, hogy ha itt lép be és itt is távozik, legalább két éjszakás tartózkodással, a vízumdíjat passszal vagy anélkül is elengedik, és az a passtulajdonos, aki két éjszakán belül itt távozik, JOD 60-at fizet. A Jordániai Turisztikai Hivatal szerint 2016. január 1. óta itt nem adnak ki vízumot, kivéve az izraeli turistacsoportoknak és az előre elintézett beutazási dokumentumokkal érkezőknek. Az ingyenes akabai zónavízum ezen az átkelőn nem érvényes.",
     "Az Izraellel és Ciszjordániával közös mindhárom átkelő nyitvatartása változik, és előzetes figyelmeztetés nélkül bezárhatnak, hétvégén is. Az Egyesült Királyság 2024-ben és 2025-ben ezeken az átkelőkön történt támadásokat sorol fel. Az átkelőknél tilos fényképezni. A jordániai tisztviselők lebélyegzik az útlevelét, hacsak nem kéri, hogy ne tegyék, még mielőtt átadja. Kanada megjegyzi, hogy egyes országok megtagadták a belépést olyan utazóktól, akiknek az útlevelében egy Izraellel közös átkelő jordániai bélyegzője volt.",
     "**Szaúd-Arábia:** az Umari (Ammantól 155 km), a Mudawara és a Durra átkelő a nap 24 órájában nyitva tart. **Egyiptom:** az AB Maritime kompokat indít az akabai utasterminál kikötőjéből Nuweibába, az átkelés két és fél–három és fél óra, valamint gyorskompot a Marina Tala Bayből Taba Heightsba, amely 45 perctől egy óráig tart. A nuweibai komp minden nap indul, a tabai komp pedig heti menetrend szerint közlekedik; az indulási időt és a viteldíjakat [Akaba-útmutatónk](jordan/aqaba) tartalmazza. Nuweibai indulás előtt három órával, tabai indulás előtt egy órával érkezzen, és fizesse ki a JOD 10 kiutazási illetéket készpénzben. A viteldíj az életkortól és a jegytípustól függ, és az AB Maritime foglalási oldalán szerepel. Őrizze meg egyiptomi be- és kilépési bélyegzőit, mert Kanada szerint a jordániai tisztviselők ellenőrzik őket. **Szíria és Irak:** az Egyesült Királyság minden utazást ellenez Szíriába és Irakba, valamint a szíriai határ 3 km-es körzetébe, ezért ez az útmutató nem foglalkozik ezekkel az átkelőkkel."
@@ -217,6 +217,10 @@
   {
    "label": "AB Maritime (Arab Bridge Maritime): kezdőlap (arab nyelven)",
    "supports": "Rendszeres napi utasjáratok az akabai kikötő és az egyiptomi Nuweiba kikötője között; az utasok indulás előtt három órával legyenek a kikötőben; az aznapi foglalásokra pótdíj; a jordániai kiutazási illeték nincs benne a jegyárban; Akaba–Nuweiba indulás 23:30, érkezés 02:30, naponta; két év felett USD 85 csak oda és USD 150 oda-vissza."
+  },
+  {
+   "label": "Israel Airports Authority: a Jordan River átkelő nyitvatartása",
+   "supports": "Utasterminál vasárnaptól csütörtökig 08:30–18:00, utolsó beléptetés az izraeli és a jordániai terminálba 16:30-kor; péntek 08:30–16:00, utolsó beléptetés 14:30-kor; szombaton zárva; jom kippurkor és az iszlám újév napján zárva"
   }
  ],
  "airport": {
@@ -248,7 +252,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

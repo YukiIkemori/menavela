@@ -1,18 +1,18 @@
 {
  "lang": "cs",
  "source": "entry-uae",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Vstup do SAE",
  "province": "Dubaj",
  "title": "Vstup do SAE: vízum při příletu, pravidla pro pas, clo a léky",
  "description": "Které pasy dostanou v SAE zdarma vízum při příletu a na jak dlouho, pravidlo šesti měsíců pro pas, hotovostní limit AED 60 000, bezcelní limity a povolení pro léky.",
  "searchIntent": "Podmínky vstupu do SAE pro držitele britských, unijních, amerických, kanadských a australských pasů: vízum při příletu na 30 nebo 90 dní, 90 dní během 180, platnost pasu šest měsíců, celní limity v Dubaji pro alkohol a cigarety, ohlášení hotovosti nad AED 60 000 přes Afseh, povolení pro léky od ministerstva zdravotnictví, žlutá zimnice, cestovní doporučení 2026",
  "intro": "U většiny západních pasů nevyžaduje vstup do SAE před odletem žádné papírování: vízum dostanete razítkem na letišti. Plánování ale vyžaduje datum konce platnosti pasu, případné léky na předpis, které vezete, a celní limity pro hotovost, alkohol a tabák. Tento průvodce je probírá v pořadí, v jakém na ně narazíte, a pak se věnuje zdravotním požadavkům a cestovním doporučením vlád, která mohou ovlivnit rezervaci.",
- "answer": "Držitelé britských, kanadských, amerických, německých, francouzských, španělských a nizozemských pasů nepotřebují před odletem nic a mohou zůstat až 90 dní během jakéhokoli 180denního období. Irští občané dostanou při příletu zdarma vízum na 30 dní a Australané mají nárok na turistické vízum při příletu; jeho délku pro váš pas si ověřte na stránce vlády SAE o vízech při příletu. SAE řadí ostatní oprávněné státní příslušnosti do skupiny na 30 dní a skupiny na 90 dní a všichni ostatní potřebují vstupní povolení, které se před cestou vyřizuje přes sponzora. Váš pas musí být platný alespoň šest měsíců ode dne příjezdu. Hotovost, šeky, zlato nebo drahokamy v hodnotě přes AED 60 000 ohlaste přes systém Afseh. Přes dubajská letiště smějí dospělí bez cla dovézt až 4 litry alkoholu a 200 cigaret, ale v Šardžá je alkohol nezákonný. Kontrolované léky vyžadují před odletem povolení ministerstva zdravotnictví. Cestovní doporučení vlád se liší, od německého doporučení necestovat, pokud to není nezbytné, po britské varování před útoky, které mohou přijít na poslední chvíli, proto si před rezervací přečtěte doporučení své vlády.",
+ "answer": "Držitelé britských, kanadských, amerických, německých, francouzských, španělských a nizozemských pasů nepotřebují před odletem nic a mohou zůstat až 90 dní během jakéhokoli 180denního období. Irští občané dostanou při příletu zdarma vízum na 30 dní a Australané mají nárok na turistické vízum při příletu; jeho délku pro váš pas si ověřte na stránce vlády SAE o vízech při příletu. SAE řadí ostatní oprávněné státní příslušnosti do skupiny na 30 dní a skupiny na 90 dní a všichni ostatní potřebují vstupní povolení, které se před cestou vyřizuje přes sponzora. Váš pas musí být platný alespoň šest měsíců ode dne příjezdu. Hotovost, šeky, zlato nebo drahokamy v hodnotě přes AED 60 000 ohlaste přes systém Afseh. Přes dubajská letiště smějí dospělí bez cla dovézt až 4 litry alkoholu a 200 cigaret, ale v Šardžá je alkohol nezákonný. U omamných nebo psychotropních léků mějte s sebou recept a orazítkovanou lékařskou zprávu; úřad SAE pro léčiva označuje předchozí povolení pro návštěvníky za nepovinné, ale Spojené království říká, že byste ho měli získat, takže podat žádost je bezpečná volba. Cestovní doporučení vlád se liší, od německého doporučení necestovat, pokud to není nezbytné, po britské varování před útoky, které mohou přijít na poslední chvíli, proto si před rezervací přečtěte doporučení své vlády.",
  "duration": "Vstup si naplánujte před rezervací; délku pobytu si vyberte v průvodci první cestou",
  "base": "Přiletíte na Mezinárodní letiště Dubaj (DXB) nebo na Mezinárodní letiště Zayed (AUH) v Abú Dhabí; vízum při příletu dostanete razítkem na pasové kontrole",
- "season": "Pravidla platí celý rok; platnost pasu a případné povolení pro léky si ověřte dřív, než si vyberete termín",
- "cta": "Ověřte si datum konce platnosti pasu a svou státní příslušnost na vízovém seznamu SAE, o případné povolení pro léky požádejte alespoň týden před odletem a pak si naplánujte trasu s naším [průvodcem první cestou do SAE](uae/first-trip-uae).",
+ "season": "Pravidla platí celý rok; platnost pasu a doklady k případnému kontrolovanému léku si ověřte dřív, než si vyberete termín",
+ "cta": "Ověřte si datum konce platnosti pasu a svou státní příslušnost na vízovém seznamu SAE, připravte si doklady k případnému kontrolovanému léku a o jeho povolení požádejte několik dní před odletem a pak si naplánujte trasu s naším [průvodcem první cestou do SAE](uae/first-trip-uae).",
  "keywords": [
   "SAE vízum při příletu",
   "Dubaj podmínky vstupu",
@@ -48,10 +48,10 @@
    ]
   },
   {
-   "title": "Léky: povolení před odletem",
+   "title": "Léky: doklady, které je třeba mít s sebou, a povolení",
    "paragraphs": [
-    "Léky, které SAE řadí mezi omamné, psychotropní, kontrolované nebo částečně kontrolované, vyžadují před cestou povolení ministerstva zdravotnictví a prevence (Ministry of Health and Prevention). Kanada jako příklady uvádí kodein a některé psychiatrické léky: doma se prodávají volně, ale v SAE se počítají jako kontrolované. Požádejte online na webu ministerstva, který kontrolované léky uvádí. Žádosti se obvykle vyřizují do 5 pracovních dnů.",
-    "Bez povolení vám lék na hranici odmítnou a hrozí vám trestní stíhání. Návštěvníci si mohou přivézt zásobu léku až na tři měsíce. U léku ze seznamu podléhajícího povolení je limit zásoba na jeden měsíc. Léky vezte v původním balení v příručním zavazadle, s receptem a lékařskou zprávou v angličtině. Pokud jen přestupujete a neprocházíte imigrační kontrolou, povolení není potřeba.",
+    "Některé léky, které se doma prodávají volně, SAE řadí mezi omamné, psychotropní nebo kontrolované; Kanada jako příklady uvádí kodein a některé psychiatrické léky. Emirates Drug Establishment (EDE), úřad, který v SAE vydává povolení pro léky k osobní potřebě, uvádí, že návštěvníci si takové léky mohou přivézt na léčbu v délce až tří měsíců. Mějte s sebou recept vystavený v posledních třech měsících a lékařskou zprávu vystavenou v posledním roce. Oba dokumenty musí uvádět vaše celé jméno, lék, jeho dávkování a délku léčby a musí být orazítkovány klinikou nebo nemocnicí, která vás léčí.",
+    "Pro návštěvníky EDE své předchozí povolení označuje za nepovinné. Britská doporučení však stále uvádějí, že povolení musíte získat před cestou a že lék, který dorazí bez něj, může být odmítnut a vy můžete být trestně stíháni, takže podat žádost je bezpečná volba. Žádost se podává online, je zdarma a vyřízení trvá asi jeden pracovní den; přihlašujete se přes UAE PASS, digitální identitu SAE. Léky, které nejsou omamné ani psychotropní, žádost nepotřebují. Vše vezte v původním balení v příručním zavazadle. Pokud jen přestupujete a neopouštíte letiště, povolení není potřeba.",
     "Některé kosmetické přípravky a náplně do e-cigaret mohou obsahovat olej CBD, který je v SAE nezákonný. Takové výrobky se zabavují a jejich převážení může vést k trestnímu obvinění. Kanadská doporučení také uvádějí, že vstup do SAE s antiretrovirovými léky proti HIV pro osobní potřebu je zakázán a může vést k zadržení nebo vyhoštění."
    ]
   },
@@ -93,7 +93,7 @@
   },
   {
    "q": "Mohu si do SAE vzít své léky na předpis?",
-   "a": "Ano, zásobu až na tři měsíce. Kontrolované léky, jako je kodein, vyžadují před cestou povolení ministerstva zdravotnictví a jsou omezeny na zásobu na jeden měsíc. Mějte s sebou recept a původní balení."
+   "a": "Ano, zásobu až na tři měsíce. U omamných nebo psychotropních léků, jako je kodein, mějte s sebou recept a lékařskou zprávu orazítkovanou vaší klinikou. Předchozí povolení úřadu SAE pro léčiva je pro návštěvníky nepovinné, ale Spojené království doporučuje si ho opatřit. Léky mějte v původním balení."
   },
   {
    "q": "Je teď bezpečné cestovat do SAE?",
@@ -167,6 +167,10 @@
   {
    "label": "Britské ministerstvo zahraničí (FCDO): podmínky vstupu do Ománu",
    "supports": "Britští občané mohou navštívit Omán bez víza až na 14 dní."
+  },
+  {
+   "label": "Emirates Drug Establishment: povolení k dovozu léků pro osobní potřebu",
+   "supports": "Předchozí elektronické povolení k dovozu omamných a kontrolovaných léků je pro návštěvníky nepovinné, ti si je mohou přivézt až na tři měsíce potřeby; recept vystavený v posledních třech měsících a lékařská zpráva vystavená v posledním roce, obojí orazítkované ošetřujícím zařízením, s uvedením pacienta, léku, dávky, lékové formy a délky léčby; doklady, které je třeba mít u omamných nebo psychotropních léků; léky, které nejsou omamné ani psychotropní, předchozí podání nevyžadují; přihlášení přes UAE PASS; zdarma; 1 pracovní den; v tranzitu bez opuštění letiště povolení není potřeba"
   }
  ],
  "airport": {
@@ -193,9 +197,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

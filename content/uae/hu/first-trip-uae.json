@@ -8,7 +8,7 @@
  "description": "Hét vagy tíz nap Dubajban, Sardzsában, Abu-Dzabiban, Ras Al Khaimah-ban, Al Ain-ben: éjszakák, buszok, metró, évszak, beutazás, gyógyszerek, öltözet, aktuális tanács.",
  "searchIntent": "Hány napot töltsön az EAE-ben, milyen sorrendben járja be Dubajt, Sardzsát, Abu-Dzabit, Ras Al Khaimah-t és Al Ain-t, milyen buszok járnak köztük, mikor utazzon, mik a beutazási és gyógyszerszabályok, és mit mond a jelenlegi utazási tanács",
  "intro": "Az első utazás az Egyesült Arab Emírségekbe azon múlik, hány emírségben szeretne megszállni. Dubaj és Abu-Dzabi, Sardzsával egynapos kirándulásként, belefér egy hétbe; Ras Al Khaimah hegyeivel és Al Ain oázisvárosával tíz nap lesz belőle. A távolságok rövidek, mindkét útvonal minden állomását buszok kötik össze, és a fontos döntések az évszak, az egyes városokban töltött éjszakák, valamint néhány, az otthonitól eltérő szabály a gyógyszerekről, az öltözködésről és az alkoholról.",
- "answer": "Egy hétre hat éjszakát tervezzen (Dubaj 4, egy sardzsai kirándulással, majd Abu-Dzabi 2), tíz napra kilencet (Dubaj 4, Ras Al Khaimah 2, Abu-Dzabi 2, Al Ain 1), október és március között. Először a repülőjegyeket és az első éjszaka szállodáját foglalja le. Ezután foglalja le az online belépőt a Sejk Zájed Nagymecsetbe, egy esti sivatagi szafarit a Dubai Desert Conservation Reserve által engedélyezett szolgáltatónál, és ha ellenőrzött gyógyszert szed, a behozatalához szükséges engedélyt, amelyet általában 5 munkanapon belül bírálnak el. A mecset az EAE-n kívülről érkező látogatóknak AED 10, az E101-es busz Dubajból Abu-Dzabiba pedig AED 25.",
+ "answer": "Egy hétre hat éjszakát tervezzen (Dubaj 4, egy sardzsai kirándulással, majd Abu-Dzabi 2), tíz napra kilencet (Dubaj 4, Ras Al Khaimah 2, Abu-Dzabi 2, Al Ain 1), október és március között. Először a repülőjegyeket és az első éjszaka szállodáját foglalja le. Ezután foglalja le az online belépőt a Sejk Zájed Nagymecsetbe, egy esti sivatagi szafarit a Dubai Desert Conservation Reserve által engedélyezett szolgáltatónál, és ha ellenőrzött gyógyszert szed, a behozatalához szükséges ingyenes online engedélyt, amelynek elbírálása körülbelül egy munkanapot vesz igénybe. A mecset az EAE-n kívülről érkező látogatóknak AED 10, az E101-es busz Dubajból Abu-Dzabiba pedig AED 25.",
  "duration": "7 nap / 6 éjszaka (Dubaj 4, Abu-Dzabi 2) vagy 10 nap / 9 éjszaka (Dubaj 4, Ras Al Khaimah 2, Abu-Dzabi 2, Al Ain 1)",
  "base": "Dubaj és Abu-Dzabi, tíz napra Ras Al Khaimah-val és Al Ain-nel kiegészítve, Sardzsa pedig egynapos kirándulás Dubajból",
  "season": "Novembertől márciusig; október és április meleg, májustól szeptemberig pedig nyár van",
@@ -77,7 +77,7 @@
    "title": "Beutazás, gyógyszerek és mit ne csomagoljon",
    "paragraphs": [
     "A brit állampolgárok érkezéskor ingyenes látogatói vízumot kapnak az útlevelükbe, amely 180 napon belül legfeljebb 90 napig érvényes, és útlevelüknek az érkezés napjától számítva legalább hat hónapig érvényesnek kell lennie. A szabályok állampolgárságonként eltérnek: a [beutazási útmutató](uae/entry-uae) felsorolja őket.",
-    "A gyógyszerekkel kapcsolatos szabályt az indulás előtt kell elintéznie. Egyes otthon receptre vagy vény nélkül kapható gyógyszerek az EAE-ben ellenőrzöttek, és ezekhez előzetesen az EAE egészségügyi minisztériumának engedélye kell; a kérelmeket általában 5 munkanapon belül bírálják el. A látogatók legfeljebb háromhavi adagot hozhatnak be a szokásos gyógyszerekből, az engedélyköteles listán szereplő gyógyszerekből viszont csak egyhavi adagot. Engedély nélkül a gyógyszert nem engedik be, és büntetőeljárás indulhat Ön ellen.",
+    "A gyógyszerekkel kapcsolatos szabályt az indulás előtt kell elintéznie. Egyes otthon receptre vagy vény nélkül kapható gyógyszerek az EAE-ben ellenőrzöttek. A látogatók legfeljebb háromhavi kezeléshez elegendő mennyiséget hozhatnak be belőlük, a recepttel és egy, az őket kezelő klinika által lepecsételt orvosi igazolással. Az EAE gyógyszerhatósága szerint a látogatóknak az előzetes engedély nem kötelező, az Egyesült Királyság viszont azt mondja, hogy szerezze be, ezért kérelmezze online: ingyenes, és körülbelül egy munkanapot vesz igénybe.",
     "Ne csomagoljon sertéshústermékeket, CBD-olajat vagy CBD-t tartalmazó e-cigaretta-utántöltőt. Már tiltott kábítószerek maradványnyi mennyiségének birtoklása is legalább háromhónapos börtönbüntetéssel vagy AED 20 000–100 000 pénzbírsággal jár, és a vérben kimutatott kábítószer birtoklásnak számít."
    ]
   },
@@ -107,7 +107,7 @@
   },
   {
    "q": "Bevihetem a receptre felírt gyógyszereimet?",
-   "a": "A szokásos gyógyszerekből legfeljebb háromhavi adagot. Az ellenőrzött gyógyszerekhez az utazás előtt az EAE egészségügyi minisztériumának engedélye kell, a kérelmet általában 5 munkanapon belül bírálják el, és ezekből legfeljebb egyhavi adag vihető be."
+   "a": "Legfeljebb háromhavi adagot. Az ellenőrzött gyógyszerekhez vigye magával a receptet és egy, a klinikája által lepecsételt orvosi igazolást. Az előzetes engedély a látogatóknak nem kötelező, ingyenes, és körülbelül egy munkanapot vesz igénybe, az Egyesült Királyság pedig azt tanácsolja, hogy szerezze be."
   },
   {
    "q": "Ihatok alkoholt az EAE-ben?",
@@ -285,6 +285,10 @@
   {
    "label": "Abu Dhabi Mobility: a Capital Express menetrendje (PDF)",
    "supports": "A CX90-es járat az Abu Dhabi Main Bus Station és az Al Ain Bus Station között; menetrend szerint 2 óra 5 perctől 2 óra 45 percig."
+  },
+  {
+   "label": "Emirates Drug Establishment: engedély személyes használatú gyógyszerek behozatalához",
+   "supports": "A kábítószernek minősülő és az ellenőrzött gyógyszerek behozatalához szükséges előzetes elektronikus engedély a látogatóknak nem kötelező, ők legfeljebb háromhavi szükségletnek megfelelő mennyiséget hozhatnak be; az elmúlt három hónapban kiállított recept és az elmúlt egy évben kiállított orvosi igazolás, mindkettő a kezelő egészségügyi intézmény pecsétjével, a beteg, a gyógyszer, az adag, a gyógyszerforma és az időtartam megnevezésével; a kábítószernek vagy pszichotróp szernek minősülő gyógyszerekhez magánál tartandó iratok; azokhoz a gyógyszerekhez, amelyek se nem kábítószerek, se nem pszichotróp szerek, nem kell előzetes benyújtás; bejelentkezés UAE PASS-szal; ingyenes; 1 munkanap; tranzitban, a repülőtér elhagyása nélkül nem kell engedély"
   }
  ],
  "airport": {
@@ -315,9 +319,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

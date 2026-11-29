@@ -8,7 +8,7 @@
  "description": "Vælg syv eller ti dage til Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah og Al Ain: nætter, bus og metro, sæson, indrejse, medicin, påklædning og aktuel rejsevejledning.",
  "searchIntent": "Vælg, hvor mange dage du skal bruge i UAE, rækkefølgen for Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah og Al Ain, busserne mellem dem, sæsonen, reglerne for indrejse og medicin og den aktuelle rejsevejledning",
  "intro": "En første rejse til De Forenede Arabiske Emirater handler om, hvor mange emirater du vil overnatte i. Dubai og Abu Dhabi, med Sharjah som en dagstur, kan klares på en uge; med bjergene i Ras Al Khaimah og oasebyen Al Ain bliver det til ti dage. Afstandene er korte, busser forbinder alle stop på begge ruter, og de beslutninger, der betyder noget, er sæsonen, antallet af nætter i hver by og nogle få regler om medicin, påklædning og alkohol, som er anderledes end derhjemme.",
- "answer": "Til en uge skal du bruge seks nætter (4 i Dubai med en dagstur til Sharjah, derefter 2 i Abu Dhabi); til ti dage skal du bruge ni (4 i Dubai, 2 i Ras Al Khaimah, 2 i Abu Dhabi, 1 i Al Ain), mellem oktober og marts. Book fly og hotellet til den første nat først. Book derefter online-adgangskortet til Sheikh Zayed Grand Mosque, en ørkensafari om aftenen med en operatør, der er godkendt af Dubai Desert Conservation Reserve, og, hvis du tager kontrolleret medicin, godkendelsen til at tage den med ind, som normalt behandles inden for 5 arbejdsdage. Moskeen koster AED 10 for besøgende uden for UAE, og bus E101 fra Dubai til Abu Dhabi koster AED 25.",
+ "answer": "Til en uge skal du bruge seks nætter (4 i Dubai med en dagstur til Sharjah, derefter 2 i Abu Dhabi); til ti dage skal du bruge ni (4 i Dubai, 2 i Ras Al Khaimah, 2 i Abu Dhabi, 1 i Al Ain), mellem oktober og marts. Book fly og hotellet til den første nat først. Book derefter online-adgangskortet til Sheikh Zayed Grand Mosque, en ørkensafari om aftenen med en operatør, der er godkendt af Dubai Desert Conservation Reserve, og, hvis du tager kontrolleret medicin, den gratis online-godkendelse til at tage den med ind, som tager omkring én arbejdsdag. Moskeen koster AED 10 for besøgende uden for UAE, og bus E101 fra Dubai til Abu Dhabi koster AED 25.",
  "duration": "7 dage / 6 nætter (4 i Dubai, 2 i Abu Dhabi) eller 10 dage / 9 nætter (4 i Dubai, 2 i Ras Al Khaimah, 2 i Abu Dhabi, 1 i Al Ain)",
  "base": "Dubai og Abu Dhabi, med Ras Al Khaimah og Al Ain på ti dage og Sharjah som dagstur fra Dubai",
  "season": "November til marts; oktober og april er varme, og maj til september er sommer",
@@ -77,7 +77,7 @@
    "title": "Indrejse, medicin og hvad du ikke skal pakke",
    "paragraphs": [
     "Britiske statsborgere får et gratis besøgsvisum stemplet ved ankomst, gyldigt i op til 90 dage inden for 180 dage, og skal have et pas, der er gyldigt i mindst seks måneder fra ankomstdatoen. Reglerne afhænger af nationalitet: [Indrejseguiden](uae/entry-uae) har dem.",
-    "Medicin er den regel, du skal have styr på, før du flyver. Noget medicin, der udskrives eller sælges i håndkøb derhjemme, er kontrolleret i UAE og kræver forhåndsgodkendelse fra UAE's sundhedsministerium; ansøgninger behandles normalt inden for 5 arbejdsdage. Besøgende må medbringe op til tre måneders forbrug af almindelig medicin, men kun én måneds forbrug af medicin på godkendelseslisten. Uden godkendelsen må medicinen ikke komme ind i landet, og du kan blive retsforfulgt.",
+    "Medicin er den regel, du skal have styr på, før du flyver. Noget medicin, der udskrives eller sælges i håndkøb derhjemme, er kontrolleret i UAE. Besøgende må medbringe den til op til tre måneders behandling sammen med recepten og en lægeerklæring stemplet af den klinik, der behandler dem. UAE's lægemiddelmyndighed kalder forhåndsgodkendelse frivillig for besøgende, men Storbritannien siger, at du skal skaffe den, så søg online: det er gratis og tager omkring én arbejdsdag.",
     "Pak ikke svinekødsprodukter, CBD-olie eller refills til e-cigaretter, der indeholder CBD. Besiddelse af selv små rester af ulovlige stoffer giver mindst tre måneders fængsel eller en bøde på AED 20.000 til 100.000, og stoffer, der findes i blodet, regnes som besiddelse."
    ]
   },
@@ -107,7 +107,7 @@
   },
   {
    "q": "Må jeg tage min receptpligtige medicin med?",
-   "a": "Op til tre måneders forbrug af almindelig medicin. Kontrolleret medicin kræver godkendelse fra UAE's sundhedsministerium, før du rejser, normalt inden for 5 arbejdsdage, og er begrænset til én måneds forbrug."
+   "a": "Op til tre måneders forbrug. Til kontrolleret medicin skal du have recepten og en lægeerklæring stemplet af din klinik med. Forhåndsgodkendelse er frivillig for besøgende, gratis og tager omkring én arbejdsdag, og Storbritannien anbefaler at skaffe den."
   },
   {
    "q": "Må jeg drikke alkohol i UAE?",
@@ -285,6 +285,10 @@
   {
    "label": "Abu Dhabi Mobility: køreplan for Capital Express (PDF)",
    "supports": "Rute CX90 mellem Abu Dhabi Main Bus Station og Al Ain Bus Station; planlagt rejsetid 2 t 5 min til 2 t 45 min."
+  },
+  {
+   "label": "Emirates Drug Establishment: tilladelse til at indføre medicin til personligt brug",
+   "supports": "Elektronisk forhåndsgodkendelse til at medbringe narkotisk og kontrolleret medicin er frivillig for besøgende, som må medbringe den til op til tre måneders behov; recept udstedt inden for de seneste tre måneder og lægeerklæring inden for det seneste år, begge stemplet af det behandlende sted og med angivelse af patient, lægemiddel, dosis, form og varighed; dokumenter, der skal medbringes for narkotisk eller psykotrop medicin; medicin, der ikke er narkotisk eller psykotrop, kræver ingen forudgående indsendelse; login med UAE PASS; gratis; 1 arbejdsdag; ingen godkendelse nødvendig ved transit uden at forlade lufthavnen"
   }
  ],
  "airport": {
@@ -315,9 +319,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

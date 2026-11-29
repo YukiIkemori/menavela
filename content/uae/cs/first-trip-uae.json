@@ -8,7 +8,7 @@
  "description": "Vyberte si sedm nebo deset dní pro Dubaj, Šardžá, Abú Dhabí, Ras al-Chajmu a Al Ajn: noci, autobusy a metro, sezóna, vstup, léky, oblékání a aktuální cestovní doporučení.",
  "searchIntent": "Rozhodněte, kolik dní strávit v SAE, v jakém pořadí projet Dubaj, Šardžá, Abú Dhabí, Ras al-Chajmu a Al Ajn, autobusy mezi nimi, sezónu, pravidla pro vstup a léky a aktuální cestovní doporučení",
  "intro": "První cesta do Spojených arabských emirátů se odvíjí od toho, v kolika emirátech chcete přespat. Dubaj a Abú Dhabí, se Šardžá jako jednodenním výletem, se vejdou do týdne; hory Ras al-Chajmy a oázové město Al Ajn z toho udělají deset dní. Vzdálenosti jsou krátké, autobusy spojují všechny zastávky na obou trasách a důležitá rozhodnutí se týkají sezóny, počtu nocí v jednotlivých městech a několika pravidel o lécích, oblékání a alkoholu, která se liší od těch u nás doma.",
- "answer": "Na týden počítejte se šesti nocemi (Dubaj 4 s jednodenním výletem do Šardžá, pak Abú Dhabí 2); na deset dní s devíti (Dubaj 4, Ras al-Chajma 2, Abú Dhabí 2, Al Ajn 1), a to mezi říjnem a březnem. Nejdřív si zarezervujte letenky a hotel na první noc. Potom si zarezervujte online vstupní propustku do Velké mešity šejcha Zájida, večerní pouštní safari s provozovatelem schváleným rezervací Dubai Desert Conservation Reserve a, pokud užíváte kontrolovaný lék, povolení k jeho dovozu, které se obvykle vyřizuje do 5 pracovních dnů. Mešita stojí AED 10 pro návštěvníky ze zahraničí (mimo SAE) a autobus E101 z Dubaje do Abú Dhabí stojí AED 25.",
+ "answer": "Na týden počítejte se šesti nocemi (Dubaj 4 s jednodenním výletem do Šardžá, pak Abú Dhabí 2); na deset dní s devíti (Dubaj 4, Ras al-Chajma 2, Abú Dhabí 2, Al Ajn 1), a to mezi říjnem a březnem. Nejdřív si zarezervujte letenky a hotel na první noc. Potom si zarezervujte online vstupní propustku do Velké mešity šejcha Zájida, večerní pouštní safari s provozovatelem schváleným rezervací Dubai Desert Conservation Reserve a, pokud užíváte kontrolovaný lék, bezplatné online povolení k jeho dovozu, jehož vyřízení trvá asi jeden pracovní den. Mešita stojí AED 10 pro návštěvníky ze zahraničí (mimo SAE) a autobus E101 z Dubaje do Abú Dhabí stojí AED 25.",
  "duration": "7 dní / 6 nocí (Dubaj 4, Abú Dhabí 2) nebo 10 dní / 9 nocí (Dubaj 4, Ras al-Chajma 2, Abú Dhabí 2, Al Ajn 1)",
  "base": "Dubaj a Abú Dhabí, na deset dní navíc Ras al-Chajma a Al Ajn a Šardžá jako jednodenní výlet z Dubaje",
  "season": "Listopad až březen; říjen a duben jsou teplé a od května do září je léto",
@@ -77,7 +77,7 @@
    "title": "Vstup, léky a co si nebalit",
    "paragraphs": [
     "Britští občané dostanou při příletu zdarma návštěvnické vízum, platné až 90 dní během 180 dní, a potřebují pas platný alespoň šest měsíců ode dne příjezdu. Pravidla se liší podle státní příslušnosti: [průvodce vstupem](uae/entry-uae) je uvádí.",
-    "Léky jsou pravidlo, které je třeba vyřešit před odletem. Některé léky, které jsou doma na předpis nebo volně prodejné, jsou v SAE kontrolované a vyžadují předem povolení ministerstva zdravotnictví SAE; žádosti se obvykle vyřizují do 5 pracovních dnů. Návštěvníci si mohou přivézt zásobu běžných léků až na tři měsíce, ale léků ze seznamu podléhajícího povolení jen na jeden měsíc. Bez povolení lék do země nesmí a hrozí vám trestní stíhání.",
+    "Léky jsou pravidlo, které je třeba vyřešit před odletem. Některé léky, které jsou doma na předpis nebo volně prodejné, jsou v SAE kontrolované. Návštěvníci si je mohou přivézt na léčbu v délce až tří měsíců, s receptem a lékařskou zprávou orazítkovanou klinikou, která je léčí. Úřad SAE pro léčiva označuje předchozí povolení pro návštěvníky za nepovinné, ale Spojené království říká, že byste si ho měli opatřit, takže požádejte online: je to zdarma a vyřízení trvá asi jeden pracovní den.",
     "Nebalte si vepřové výrobky, olej CBD ani náplně do e-cigaret, které obsahují CBD. Držení i zbytkového množství nelegálních drog se trestá nejméně tříměsíčním vězením nebo pokutou od AED 20 000 do 100 000 a drogy zjištěné v krvi se počítají jako držení."
    ]
   },
@@ -107,7 +107,7 @@
   },
   {
    "q": "Můžu si vzít své léky na předpis?",
-   "a": "Zásobu běžných léků až na tři měsíce. Kontrolované léky vyžadují před cestou povolení ministerstva zdravotnictví SAE, obvykle do 5 pracovních dnů, a jsou omezeny na zásobu na jeden měsíc."
+   "a": "Zásobu až na tři měsíce. U kontrolovaných léků mějte s sebou recept a lékařskou zprávu orazítkovanou vaší klinikou. Předchozí povolení je pro návštěvníky nepovinné, je zdarma a vyřízení trvá asi jeden pracovní den a Spojené království doporučuje si ho opatřit."
   },
   {
    "q": "Můžu v SAE pít alkohol?",
@@ -285,6 +285,10 @@
   {
    "label": "Abu Dhabi Mobility: jízdní řád Capital Express (PDF)",
    "supports": "Linka CX90 mezi Abu Dhabi Main Bus Station a Al Ain Bus Station; podle jízdního řádu 2 h 5 min až 2 h 45 min."
+  },
+  {
+   "label": "Emirates Drug Establishment: povolení k dovozu léků pro osobní potřebu",
+   "supports": "Předchozí elektronické povolení k dovozu omamných a kontrolovaných léků je pro návštěvníky nepovinné, ti si je mohou přivézt až na tři měsíce potřeby; recept vystavený v posledních třech měsících a lékařská zpráva vystavená v posledním roce, obojí orazítkované ošetřujícím zařízením, s uvedením pacienta, léku, dávky, lékové formy a délky léčby; doklady, které je třeba mít u omamných nebo psychotropních léků; léky, které nejsou omamné ani psychotropní, předchozí podání nevyžadují; přihlášení přes UAE PASS; zdarma; 1 pracovní den; v tranzitu bez opuštění letiště povolení není potřeba"
   }
  ],
  "airport": {
@@ -315,9 +319,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

@@ -8,7 +8,7 @@
  "description": "Wybierz siedem albo dziesięć dni na Dubaj, Szardżę, Abu Zabi, Ras al-Chajmę i Al-Ajn: noce, autobusy i metro, pora roku, wjazd, leki, ubiór i aktualne ostrzeżenia.",
  "searchIntent": "Wybierz, ile dni spędzić w ZEA, w jakiej kolejności zwiedzać Dubaj, Szardżę, Abu Zabi, Ras al-Chajmę i Al-Ajn, jakie autobusy je łączą, porę roku, zasady wjazdu i przewozu leków oraz aktualne ostrzeżenia",
  "intro": "Pierwsza podróż do Zjednoczonych Emiratów Arabskich sprowadza się do tego, w ilu emiratach chcesz nocować. Dubaj i Abu Zabi, z Szardżą jako wycieczką na jeden dzień, mieszczą się w tygodniu; góry Ras al-Chajmy i miasto-oaza Al-Ajn wydłużają podróż do dziesięciu dni. Odległości są niewielkie, autobusy łączą każdy przystanek na obu trasach, a liczą się przede wszystkim pora roku, liczba nocy w każdym mieście i kilka zasad dotyczących leków, ubioru i alkoholu, które różnią się od tych w domu.",
- "answer": "Na tydzień zaplanuj sześć nocy (Dubaj 4, z jednodniową wycieczką do Szardży, potem Abu Zabi 2); na dziesięć dni zaplanuj dziewięć (Dubaj 4, Ras al-Chajma 2, Abu Zabi 2, Al-Ajn 1), w okresie od października do marca. Najpierw zarezerwuj loty i hotel na pierwszą noc. Potem zarezerwuj przepustkę online do Wielkiego Meczetu Szejka Zayeda, wieczorne safari na pustyni u operatora zatwierdzonego przez Dubai Desert Conservation Reserve oraz, jeśli przyjmujesz lek kontrolowany, zgodę na jego wwóz, rozpatrywaną zwykle w ciągu 5 dni roboczych. Meczet kosztuje AED 10 dla odwiedzających spoza ZEA, a autobus E101 z Dubaju do Abu Zabi kosztuje AED 25.",
+ "answer": "Na tydzień zaplanuj sześć nocy (Dubaj 4, z jednodniową wycieczką do Szardży, potem Abu Zabi 2); na dziesięć dni zaplanuj dziewięć (Dubaj 4, Ras al-Chajma 2, Abu Zabi 2, Al-Ajn 1), w okresie od października do marca. Najpierw zarezerwuj loty i hotel na pierwszą noc. Potem zarezerwuj przepustkę online do Wielkiego Meczetu Szejka Zayeda, wieczorne safari na pustyni u operatora zatwierdzonego przez Dubai Desert Conservation Reserve oraz, jeśli przyjmujesz lek kontrolowany, bezpłatną zgodę online na jego wwóz, której uzyskanie trwa około jednego dnia roboczego. Meczet kosztuje AED 10 dla odwiedzających spoza ZEA, a autobus E101 z Dubaju do Abu Zabi kosztuje AED 25.",
  "duration": "7 dni / 6 nocy (Dubaj 4, Abu Zabi 2) albo 10 dni / 9 nocy (Dubaj 4, Ras al-Chajma 2, Abu Zabi 2, Al-Ajn 1)",
  "base": "Dubaj i Abu Zabi, przy dziesięciu dniach także Ras al-Chajma i Al-Ajn, a Szardża jako jednodniowa wycieczka z Dubaju",
  "season": "Od listopada do marca; październik i kwiecień są ciepłe, a od maja do września trwa lato",
@@ -77,7 +77,7 @@
    "title": "Wjazd, leki i czego nie pakować",
    "paragraphs": [
     "Obywatele Wielkiej Brytanii otrzymują po przylocie bezpłatną wizę turystyczną w formie stempla, ważną do 90 dni w ciągu 180 dni, i potrzebują paszportu ważnego co najmniej sześć miesięcy od dnia przyjazdu. Zasady różnią się w zależności od obywatelstwa: wymienia je [przewodnik o wjeździe](uae/entry-uae).",
-    "Leki to sprawa, którą trzeba załatwić przed wylotem. Niektóre leki przepisywane na receptę albo sprzedawane bez recepty w twoim kraju są w ZEA kontrolowane i wymagają wcześniejszej zgody Ministerstwa Zdrowia ZEA; wnioski rozpatruje się zwykle w ciągu 5 dni roboczych. Odwiedzający mogą przywieźć zapas zwykłych leków na maksymalnie trzy miesiące, ale leków z listy wymagającej zgody tylko na jeden miesiąc. Bez zgody lek nie zostanie wpuszczony do kraju, a ty możesz zostać ścigany.",
+    "Leki to sprawa, którą trzeba załatwić przed wylotem. Niektóre leki przepisywane na receptę albo sprzedawane bez recepty w twoim kraju są w ZEA kontrolowane. Odwiedzający mogą je przywieźć na maksymalnie trzy miesiące leczenia, z receptą i zaświadczeniem lekarskim opieczętowanym przez przychodnię, w której się leczą. Urząd ZEA ds. leków uznaje wcześniejszą zgodę za nieobowiązkową dla odwiedzających, ale według Wielkiej Brytanii należy ją uzyskać, więc złóż wniosek online: jest bezpłatny, a jego rozpatrzenie trwa około jednego dnia roboczego.",
     "Nie pakuj produktów z wieprzowiny, olejku CBD ani wkładów do e-papierosów zawierających CBD. Posiadanie nawet śladowych ilości nielegalnych narkotyków grozi karą co najmniej trzech miesięcy więzienia albo grzywną od AED 20 000 do 100 000, a narkotyki wykryte we krwi traktuje się jak posiadanie."
    ]
   },
@@ -107,7 +107,7 @@
   },
   {
    "q": "Czy mogę zabrać swoje leki na receptę?",
-   "a": "Zapas zwykłych leków na maksymalnie trzy miesiące. Leki kontrolowane wymagają przed podróżą zgody Ministerstwa Zdrowia ZEA, o którą wniosek rozpatruje się zwykle w ciągu 5 dni roboczych, i są ograniczone do zapasu na jeden miesiąc."
+   "a": "Zapas na maksymalnie trzy miesiące. W przypadku leków kontrolowanych miej przy sobie receptę i zaświadczenie lekarskie opieczętowane przez przychodnię. Wcześniejsza zgoda jest dla odwiedzających nieobowiązkowa i bezpłatna, a jej uzyskanie trwa około jednego dnia roboczego; Wielka Brytania zaleca, by ją uzyskać."
   },
   {
    "q": "Czy w ZEA można pić alkohol?",
@@ -285,6 +285,10 @@
   {
    "label": "Abu Dhabi Mobility: rozkład Capital Express (PDF)",
    "supports": "Linia CX90 między Abu Dhabi Main Bus Station a Al Ain Bus Station; rozkładowo od 2 h 5 min do 2 h 45 min."
+  },
+  {
+   "label": "Emirates Drug Establishment: zezwolenie na przywóz leków do użytku osobistego",
+   "supports": "Wcześniejsza elektroniczna zgoda na przywóz leków narkotycznych i kontrolowanych jest dla odwiedzających nieobowiązkowa, a mogą oni przywieźć je w ilości na maksymalnie trzy miesiące; recepta wystawiona w ciągu ostatnich trzech miesięcy i zaświadczenie lekarskie w ciągu ostatniego roku, oba opieczętowane przez placówkę prowadzącą leczenie, z danymi pacjenta, nazwą leku, dawką, postacią i czasem trwania leczenia; dokumenty, które trzeba mieć przy lekach narkotycznych lub psychotropowych; leki, które nie są narkotyczne ani psychotropowe, nie wymagają wcześniejszego zgłoszenia; logowanie przez UAE PASS; bezpłatnie; 1 dzień roboczy; w tranzycie bez opuszczania lotniska zgoda nie jest potrzebna"
   }
  ],
  "airport": {
@@ -315,9 +319,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

@@ -1,7 +1,7 @@
 {
  "lang": "no",
  "source": "uae-and-oman-10-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Emiratene og Oman på ti dager",
  "province": "Dubai og Abu Dhabi; Muscat og Ad Dakhiliyah, Oman",
  "title": "Emiratene og Oman på 10 dager: Dubai, Abu Dhabi, Muscat og Nizwa",
@@ -48,7 +48,7 @@
     "Du går gjennom passkontrollen to ganger, og ingen av landene krever visum på forhånd av de fleste med vestlige pass. **Emiratene** stempler et visum ved ankomst på flyplassen i Dubai: britiske, kanadiske, amerikanske, tyske, franske, spanske og nederlandske statsborgere kan bli i opptil 90 dager i løpet av 180, og irske statsborgere i 30 dager. Emiratene deler andre nasjonaliteter som har rett til ordningen, i en 30-dagersliste og en 90-dagersliste, så finn din i [guiden vår om innreise til Emiratene](uae/entry-uae) før du bestiller.",
     "**Oman** lar borgere av mer enn 100 land, blant dem Storbritannia, USA, Canada, Australia, New Zealand, Japan og det meste av Europa, bli i opptil 14 dager uten visum, og oppholdet kan ikke forlenges. Denne ruten tilbringer fem dager der. I skranken i Muscat må du kunne vise en returbillett eller en billett videre, en bekreftet hotellbestilling og en reiseforsikring som dekker helse, så ha billetten hjem og bekreftelsen fra hotellet i Muscat i håndbagasjen. Hvis passet ditt ikke står på Omans liste, søker du før du flyr om turist-e-visumet på evisa.rop.gov.om, OMR 20 for én innreise på opptil 30 dager.",
     "Én passregel gjelder for begge: passet må være gyldig i minst seks måneder. Emiratene regner de seks månedene fra dagen du ankommer, og et pass som er gyldig i seks måneder etter at du forlater Oman, oppfyller enhver tolkning av Omans regel.",
-    "Tollreglene skiller seg mer enn visumreglene. Deklarer kontanter eller verdisaker verdt mer enn AED 60 000 i Emiratene og mer enn OMR 6 000 i Oman. E-sigaretter og vaper er ulovlige å innføre eller bruke i Oman, så ta ikke med en fra Dubai. Begge land behandler noen vanlige medisiner som kontrollerte: Emiratene krever godkjenning fra helsedepartementet før du flyr for kontrollerte medisiner, og Oman kan behandle sovemedisin, antidepressiva og sterke smertestillende som narkotika hvis du ikke har resept. Ha med resept på alt, og les avsnittene om medisiner i begge innreiseguidene hvis du bruker noen av disse.",
+    "Tollreglene skiller seg mer enn visumreglene. Deklarer kontanter eller verdisaker verdt mer enn AED 60 000 i Emiratene og mer enn OMR 6 000 i Oman. E-sigaretter og vaper er ulovlige å innføre eller bruke i Oman, så ta ikke med en fra Dubai. Begge land behandler noen vanlige medisiner som kontrollerte: Emiratene ber om resepten og en stemplet legeerklæring for kontrollerte medisiner, og Storbritannia anbefaler å skaffe Emiratenes gratis godkjenning på nett før du flyr, og Oman kan behandle sovemedisin, antidepressiva og sterke smertestillende som narkotika hvis du ikke har resept. Ha med resept på alt, og les avsnittene om medisiner i begge innreiseguidene hvis du bruker noen av disse.",
     "Penger og bilkjøring endrer seg også ved grensen. Emiratenes dirham er låst til AED 3,6725 per amerikanske dollar, og den omanske rialen er verdt omtrent USD 2,60, så én rial er rundt ni og en halv dirham, og prisene i Oman ser små ut. Besøkende kan kjøre i Oman på førerkortet fra hjemlandet i opptil tre måneder; Storbritannia opplyser til britiske bilførere at et førerkort med bilde (photocard) dekker en leiebil de første seks ukene."
    ]
   },
@@ -546,6 +546,10 @@
   {
    "label": "Oman Observer: fotturer på Jabal Shams",
    "supports": "Balcony Walk starter i landsbyen Al Khitaym, passer for middels god form og tar omtrent 3-4 timer; kløften er mer enn en kilometer dyp; unngå å gå midt på dagen."
+  },
+  {
+   "label": "Emirates Drug Establishment: tillatelse til å innføre medisiner til personlig bruk",
+   "supports": "Elektronisk forhåndsgodkjenning for å ta med narkotiske og kontrollerte medisiner er valgfri for besøkende, som kan ha dem med for opptil tre måneders behov; resept utstedt i løpet av de siste tre månedene og legeerklæring i løpet av det siste året, begge stemplet av behandlingsstedet, med pasient, medisin, dose, form og varighet; dokumenter du må ha med for narkotiske eller psykotrope medisiner; medisiner som ikke er narkotiske eller psykotrope, krever ingen innsending på forhånd; innlogging med UAE PASS; gratis; 1 virkedag; ingen godkjenning nødvendig ved transitt uten å forlate flyplassen"
   }
  ],
  "airport": {
@@ -576,8 +580,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

@@ -8,7 +8,7 @@
  "description": "Seitsemän vai kymmenen päivää: Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah ja Al Ain – yöt, bussit, metro, sesonki, maahantulo, lääkkeet, pukeutuminen ja matkustustiedote.",
  "searchIntent": "Valitse, montako päivää vietät Arabiemiirikunnissa, Dubain, Sharjahin, Abu Dhabin, Ras Al Khaimahin ja Al Ainin järjestys, niiden väliset bussit, sesonki, maahantulo- ja lääkesäännöt sekä ajankohtainen matkustustiedote",
  "intro": "Ensimmäinen matka Yhdistyneisiin arabiemiirikuntiin ratkeaa sen mukaan, monessako emiraatissa haluat yöpyä. Dubai ja Abu Dhabi sekä Sharjah päiväretkenä mahtuvat viikkoon; Ras Al Khaimahin vuoret ja Al Ainin keidaskaupunki tekevät siitä kymmenen päivää. Etäisyydet ovat lyhyitä, bussit yhdistävät kaikki pysähdyspaikat molemmilla reiteillä, ja tärkeät päätökset koskevat sesonkia, öitä kussakin kaupungissa ja muutamia lääkkeitä, pukeutumista ja alkoholia koskevia sääntöjä, jotka poikkeavat kotimaan säännöistä.",
- "answer": "Viikon matkalla vietä kuusi yötä (Dubai 4 ja päiväretki Sharjahiin, sitten Abu Dhabi 2); kymmenen päivän matkalla yhdeksän (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1) lokakuun ja maaliskuun välillä. Varaa ensin lennot ja ensimmäisen yön hotelli. Varaa sitten Sheikh Zayedin suurmoskeijan verkkokulkulupa, iltainen aavikkosafari Dubai Desert Conservation Reserven hyväksymän järjestäjän kanssa ja, jos käytät valvottua lääkettä, lupa sen tuomiseen maahan; lupa käsitellään yleensä 5 arkipäivässä. Moskeija maksaa AED 10 Arabiemiirikuntien ulkopuolelta tuleville vierailijoille, ja bussi E101 Dubaista Abu Dhabiin maksaa AED 25.",
+ "answer": "Viikon matkalla vietä kuusi yötä (Dubai 4 ja päiväretki Sharjahiin, sitten Abu Dhabi 2); kymmenen päivän matkalla yhdeksän (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1) lokakuun ja maaliskuun välillä. Varaa ensin lennot ja ensimmäisen yön hotelli. Varaa sitten Sheikh Zayedin suurmoskeijan verkkokulkulupa, iltainen aavikkosafari Dubai Desert Conservation Reserven hyväksymän järjestäjän kanssa ja, jos käytät valvottua lääkettä, maksuton verkkolupa sen tuomiseen maahan; luvan käsittely vie noin yhden arkipäivän. Moskeija maksaa AED 10 Arabiemiirikuntien ulkopuolelta tuleville vierailijoille, ja bussi E101 Dubaista Abu Dhabiin maksaa AED 25.",
  "duration": "7 päivää / 6 yötä (Dubai 4, Abu Dhabi 2) tai 10 päivää / 9 yötä (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1)",
  "base": "Dubai ja Abu Dhabi; kymmenen päivän matkalla lisäksi Ras Al Khaimah ja Al Ain, ja Sharjah päiväretkenä Dubaista",
  "season": "Marraskuusta maaliskuuhun; loka- ja huhtikuu ovat lämpimiä, ja toukokuusta syyskuuhun on kesä",
@@ -77,7 +77,7 @@
    "title": "Maahantulo, lääkkeet ja mitä ei kannata pakata",
    "paragraphs": [
     "Britannian kansalaiset saavat maksuttoman turistiviisumin leimattuna saapuessaan; se on voimassa enintään 90 päivää 180 päivän aikana, ja passin on oltava voimassa vähintään kuusi kuukautta saapumispäivästä. Säännöt vaihtelevat kansalaisuuden mukaan: [maahantulo-opas](uae/entry-uae) luettelee ne.",
-    "Lääkkeet ovat sääntö, joka on hoidettava ennen lentoa. Jotkin kotimaassa määrätyt tai ilman reseptiä myytävät lääkkeet ovat Arabiemiirikunnissa valvottuja, ja niille tarvitaan etukäteen Arabiemiirikuntien terveysministeriön lupa; hakemukset käsitellään yleensä 5 arkipäivässä. Vierailijat saavat tuoda tavallisia lääkkeitä enintään kolmen kuukauden tarpeen, mutta lupaluettelossa olevia lääkkeitä vain kuukauden tarpeen. Ilman lupaa lääkettä ei päästetä maahan, ja sinut voidaan asettaa syytteeseen.",
+    "Lääkkeet ovat sääntö, joka on hoidettava ennen lentoa. Jotkin kotimaassa määrätyt tai ilman reseptiä myytävät lääkkeet ovat Arabiemiirikunnissa valvottuja. Vierailijat saavat tuoda niitä enintään kolmen kuukauden hoitoon, kun mukana on resepti ja hoitavan klinikan leimaama lääkärinlausunto. Arabiemiirikuntien lääkeviranomaisen mukaan ennakkolupa on vierailijoille vapaaehtoinen, mutta Britannia kehottaa hankkimaan sen, joten hae lupaa verkossa: se on maksuton ja sen käsittely vie noin yhden arkipäivän.",
     "Älä pakkaa sianlihatuotteita, CBD-öljyä tai CBD:tä sisältäviä sähkösavukkeiden täyttöjä. Jo laittomien huumeiden jäämämäärien hallussapidosta seuraa vähintään kolmen kuukauden vankeus tai AED 20 000–100 000 sakko, ja verestä löytyvät huumeet lasketaan hallussapidoksi."
    ]
   },
@@ -107,7 +107,7 @@
   },
   {
    "q": "Voinko ottaa reseptilääkkeeni mukaan?",
-   "a": "Tavallisia lääkkeitä enintään kolmen kuukauden tarpeen. Valvotut lääkkeet tarvitsevat Arabiemiirikuntien terveysministeriön luvan ennen matkaa, yleensä 5 arkipäivän kuluessa, ja niitä saa tuoda vain kuukauden tarpeen."
+   "a": "Enintään kolmen kuukauden tarpeen. Ota valvottuja lääkkeitä varten mukaan resepti ja klinikkasi leimaama lääkärinlausunto. Ennakkolupa on vierailijoille vapaaehtoinen ja maksuton, sen käsittely vie noin yhden arkipäivän, ja Britannia neuvoo hankkimaan sen."
   },
   {
    "q": "Voinko juoda alkoholia Arabiemiirikunnissa?",
@@ -285,6 +285,10 @@
   {
    "label": "Abu Dhabi Mobility: Capital Expressin aikataulu (PDF)",
    "supports": "Linja CX90 Abu Dhabi Main Bus Stationin ja Al Ain Bus Stationin välillä; aikataulun mukaan 2 h 5 min – 2 h 45 min."
+  },
+  {
+   "label": "Emirates Drug Establishment: lupa omaan käyttöön tarkoitettujen lääkkeiden tuontiin",
+   "supports": "Sähköinen ennakkolupa huumaavien ja valvottujen lääkkeiden tuomiseen on vapaaehtoinen vierailijoille, jotka saavat tuoda niitä enintään kolmen kuukauden tarpeen; resepti kirjoitettu viimeisten kolmen kuukauden ja lääkärinlausunto viimeisen vuoden aikana, molemmissa hoitavan laitoksen leima sekä potilaan nimi, lääke, annos, lääkemuoto ja kesto; mukana pidettävät asiakirjat huumaaville tai psykotrooppisille lääkkeille; muut kuin huumaavat tai psykotrooppiset lääkkeet eivät vaadi ennakkoilmoitusta; kirjautuminen UAE PASS -palvelulla; maksuton; 1 työpäivä; lupaa ei tarvita kauttakulussa, jos lentoasemalta ei poistuta"
   }
  ],
  "airport": {
@@ -315,9 +319,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

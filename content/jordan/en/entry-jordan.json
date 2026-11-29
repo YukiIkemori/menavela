@@ -65,11 +65,11 @@
     },
     {
       "title": "Land borders and the ferry",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "paragraphs": [
         "Jordan has crossings with Israel, the West Bank, Saudi Arabia, Syria and Iraq, and ferries from Aqaba to Egypt. Every land border charges a departure tax of JOD 10 in cash when you leave; the airports do not, and there are usually ATMs at the border.",
         "**King Hussein Bridge (Allenby), from the West Bank:** about 57 km from Amman, open Sunday to Thursday 08:00–21:00 and Friday and Saturday 08:00–12:00 on the Jordan Tourism Board's table. No visa is issued here, so get one online from the Interior Ministry before you cross. Private cars and tour buses cannot cross. JETT, the bus company, runs a bus from Amman's Abdali station to the bridge at 06:45. To leave Jordan this way, travellers on a British passport need no booking, the UK says. Other passport holders may need to book a seat through JETT, and at busy times the seats can be booked up several days ahead.",
-        "**Sheikh Hussein (northern border):** about 90 km from Amman, open Sunday to Thursday 08:30–19:30 and Friday and Saturday 10:00–18:00; visas are issued on arrival for non-restricted nationalities.",
+        "**Sheikh Hussein (northern border):** about 90 km from Amman. The Israel Airports Authority, which runs the Israeli side (Jordan River crossing), opens it Sunday to Thursday 08:30–18:00 and Friday 08:30–16:00, and closes it on Saturday. Both terminals take their last passengers at 16:30, or 14:30 on Friday. Jordan's tourism board still lists longer hours, including Saturday, so plan by the Israeli times. Visas are issued on arrival for non-restricted nationalities.",
         "**Wadi Araba (Yitzhak Rabin), between Eilat and Aqaba:** open Sunday to Thursday 07:30–21:00 and Friday and Saturday 09:00–21:00, closed on Islamic New Year and Yom Kippur. Arrange a Jordan Pass or a visa before you cross here, because official sources disagree on visas at this border. The Jordan Pass site says pass holders of non-restricted nationalities get a visa on arrival here. It also says that entering and leaving here with a stay of at least two nights waives the visa fee, with or without a pass, and that a pass holder who leaves here within two nights pays JOD 60. The Jordan Tourism Board says no visas have been issued here since 1 January 2016, except to Israeli tour groups and travellers with entry documents arranged in advance. The free Aqaba zone visa does not apply at this crossing.",
         "All three crossings with Israel and the West Bank change their hours and can close without notice, at weekends too. The UK lists attacks at these crossings in 2024 and 2025. Photography is not allowed at the crossings. Jordanian officers stamp your passport unless you ask them not to before you hand it over. Canada notes that some countries have refused entry to travellers whose passport carried a Jordanian stamp from a crossing with Israel.",
         "**Saudi Arabia:** the Umari (155 km from Amman), Mudawara and Durra crossings are open 24 hours. **Egypt:** AB Maritime runs ferries from the Aqaba Passenger Terminal Port to Nuweiba, a crossing of two and a half to three and a half hours, and a fast ferry from Marina Tala Bay to Taba Heights, which takes 45 minutes to an hour. The Nuweiba ferry sails every day and the Taba ferry to a weekly schedule; our [Aqaba guide](jordan/aqaba) has the sailing time and the fares. Arrive three hours before a Nuweiba sailing and one hour before a Taba sailing, and pay the JOD 10 departure tax in cash. Fares depend on age and ticket type and are listed on AB Maritime's booking site. Keep your Egyptian entry and exit stamps, which Canada says Jordanian officers check. **Syria and Iraq:** the UK advises against all travel to Syria and Iraq and within 3 km of the Syrian border, so this guide does not cover those crossings."
@@ -296,6 +296,12 @@
       "url": "https://abmaritime.com.jo",
       "supports": "Regular daily passenger trips between Aqaba port and Nuweiba port in Egypt; passengers at the port three hours before departure; extra fees for same-day bookings; the Jordanian departure tax is not included in the ticket; Aqaba-Nuweiba departs 23:30, arrives 02:30, daily; USD 85 one way and USD 150 return for passengers over two years old.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Israel Airports Authority: Jordan River crossing opening hours",
+      "url": "https://www.iaa.gov.il/en/land-border-crossings/jordan-river/opening-hours-jorden-river/",
+      "supports": "Passenger terminal Sunday to Thursday 08:30-18:00, last admission to the Israeli and Jordanian terminals 16:30; Friday 08:30-16:00, last admission 14:30; Saturday closed; closed on Yom Kippur and the Islamic New Year",
+      "checkedOn": "2026-11-29"
     }
   ],
   "review": {
@@ -312,7 +318,8 @@
       "Consistency sweep 2026-11-28: advisory paragraph set to the canonical sentences (France's imperative-reason list in the shared order); first-trip-jordan's 'plan three nights' sentence removed so all guides give the same waiver rule.",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, Phase B fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/jordan.md. Blocked, never got around: travel.state.gov, wadirum.jo, whc.unesco.org, customs.gov.jo, jerashfestival.jo, custodia.org.",
       "2026-11-29 corrections: Aqaba-Nuweiba ferry given as daily, as on AB Maritime's home page and in jordan/aqaba (the operator's FAQ page still says 'regular weekly schedule'); home-page source added; the reader is still told to check the sailing.",
-      "2026-11-29 (Codex audit): the issuer's 2-night minimum and the UK's 3-night advice now both appear in reader copy, with 3 nights as the safe plan; this replaces the earlier decision to keep the UK wording out."
+      "2026-11-29 (Codex audit): the issuer's 2-night minimum and the UK's 3-night advice now both appear in reader copy, with 3 nights as the safe plan; this replaces the earlier decision to keep the UK wording out.",
+      "Codex audit fix (Claude, 2026-11-29): Sheikh Hussein hours now follow the Israel Airports Authority's Jordan River page (closed Saturday, last admission 16:30, Friday 14:30); the Jordan Tourism Board's longer Friday and Saturday hours are named as outdated."
     ],
     "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",

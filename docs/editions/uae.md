@@ -443,3 +443,14 @@ The batch-3 Norwegian precheck found "livvakt" (bodyguard) used for lifeguard. C
 Stage `public`: every English guide and every reviewed overlay marked `published` in all 15 languages at once
 (Yuki, 2026-11-29: no weekly batches). Travel advice re-read the same day (UK, Germany, France, Canada; the US
 site blocks scripts): no change since 2026-11-28. Live checks: see the publish PR.
+
+## 2026-11-29 Codex High re-audit fix (medicines)
+
+- Codex's High re-audit (relay ca6ed5f2) found that the guides made advance medicine approval compulsory. The
+  Emirates Drug Establishment's own service page (checked 2026-11-29) makes it optional for visitors carrying up to
+  three months' supply with a prescription (issued within three months) and a medical report (within a year), both
+  stamped by the treating facility; free, 1 working day, UAE PASS login. GOV.UK still says approval is required, so
+  the guides now name both and tell readers to apply anyway. The one-month limit and five working days (GOV.UK only)
+  were dropped. Guides: entry-uae, health-and-safety-uae, first-trip-uae, uae-and-oman-10-days (EDE source added).
+- Overlays: changed strings refreshed in 14 languages (extract --since the publish commit), prechecked by agents
+  that did not translate, then marked reviewed and published again.

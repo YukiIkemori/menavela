@@ -8,7 +8,7 @@
  "description": "Kies zeven of tien dagen voor Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah en Al Ain: nachten, bus en metro, seizoen, inreis, medicijnen, kleding en het actuele reisadvies.",
  "searchIntent": "Kiezen hoeveel dagen je in de VAE doorbrengt, de volgorde van Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah en Al Ain, de bussen ertussen, het seizoen, de regels voor inreis en medicijnen, en het actuele reisadvies",
  "intro": "Een eerste reis naar de Verenigde Arabische Emiraten draait om de vraag in hoeveel emiraten je wilt overnachten. Dubai en Abu Dhabi, met Sharjah als dagtocht, passen in een week; met de bergen van Ras Al Khaimah en de oasestad Al Ain worden het tien dagen. De afstanden zijn kort, bussen verbinden elke halte op beide routes, en de beslissingen die ertoe doen zijn het seizoen, het aantal nachten in elke stad en een paar regels over medicijnen, kleding en alcohol die anders zijn dan thuis.",
- "answer": "Voor een week reken je zes nachten (Dubai 4, met een dagtocht naar Sharjah, daarna Abu Dhabi 2); voor tien dagen negen nachten (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1), tussen oktober en maart. Boek eerst je vluchten en het hotel voor de eerste nacht. Boek daarna de online toegangspas voor de Sheikh Zayed Grand Mosque, een woestijnsafari in de avond bij een aanbieder die door het Dubai Desert Conservation Reserve is erkend, en, als je een medicijn gebruikt dat onder toezicht staat, de toestemming om het mee te nemen, die normaal binnen 5 werkdagen wordt afgehandeld. De moskee kost AED 10 voor bezoekers van buiten de VAE, en de bus E101 van Dubai naar Abu Dhabi kost AED 25.",
+ "answer": "Voor een week reken je zes nachten (Dubai 4, met een dagtocht naar Sharjah, daarna Abu Dhabi 2); voor tien dagen negen nachten (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1), tussen oktober en maart. Boek eerst je vluchten en het hotel voor de eerste nacht. Boek daarna de online toegangspas voor de Sheikh Zayed Grand Mosque, een woestijnsafari in de avond bij een aanbieder die door het Dubai Desert Conservation Reserve is erkend, en, als je een medicijn gebruikt dat onder toezicht staat, de gratis online toestemming om het mee te nemen, die ongeveer één werkdag duurt. De moskee kost AED 10 voor bezoekers van buiten de VAE, en de bus E101 van Dubai naar Abu Dhabi kost AED 25.",
  "duration": "7 dagen / 6 nachten (Dubai 4, Abu Dhabi 2) of 10 dagen / 9 nachten (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1)",
  "base": "Dubai en Abu Dhabi, met Ras Al Khaimah en Al Ain erbij voor tien dagen en Sharjah als dagtocht vanuit Dubai",
  "season": "November tot en met maart; oktober en april zijn warm, en van mei tot en met september is het zomer",
@@ -77,7 +77,7 @@
    "title": "Inreis, medicijnen en wat je niet inpakt",
    "paragraphs": [
     "Britse staatsburgers krijgen bij aankomst een gratis bezoekersvisum in hun paspoort gestempeld, geldig voor maximaal 90 dagen binnen 180 dagen, en hebben een paspoort nodig dat vanaf de aankomstdatum nog minstens zes maanden geldig is. De regels verschillen per nationaliteit: de [gids over inreizen](uae/entry-uae) zet ze op een rij.",
-    "Medicijnen zijn de regel die je vóór je vertrek moet regelen. Sommige medicijnen die thuis worden voorgeschreven of vrij verkrijgbaar zijn, staan in de VAE onder toezicht, en daarvoor heb je vooraf toestemming nodig van het ministerie van Volksgezondheid van de VAE; aanvragen worden normaal binnen 5 werkdagen afgehandeld. Bezoekers mogen een voorraad gewone medicijnen voor maximaal drie maanden meenemen, maar van medicijnen op de toestemmingslijst slechts een voorraad voor één maand. Zonder toestemming mag het medicijn het land niet in, en je kunt worden vervolgd.",
+    "Medicijnen zijn de regel die je vóór je vertrek moet regelen. Sommige medicijnen die thuis worden voorgeschreven of vrij verkrijgbaar zijn, staan in de VAE onder toezicht. Bezoekers mogen ze meenemen voor maximaal drie maanden behandeling, met het recept en een medisch rapport dat is afgestempeld door de kliniek die hen behandelt. De geneesmiddelenautoriteit van de VAE noemt voorafgaande toestemming voor bezoekers optioneel, maar het Verenigd Koninkrijk zegt dat je die moet regelen, dus vraag haar online aan: dat is gratis en duurt ongeveer één werkdag.",
     "Pak geen varkensvleesproducten, CBD-olie of navulling voor e-sigaretten met CBD in. Op het bezit van zelfs restanten van illegale drugs staat een gevangenisstraf van minimaal drie maanden of een boete van AED 20.000 tot 100.000, en drugs die in je bloed worden aangetroffen gelden als bezit."
    ]
   },
@@ -107,7 +107,7 @@
   },
   {
    "q": "Mag ik mijn voorgeschreven medicijnen meenemen?",
-   "a": "Een voorraad gewone medicijnen voor maximaal drie maanden. Voor medicijnen die onder toezicht staan heb je vóór je reis toestemming nodig van het ministerie van Volksgezondheid van de VAE, normaal binnen 5 werkdagen, en ze zijn beperkt tot een voorraad voor één maand."
+   "a": "Een voorraad voor maximaal drie maanden. Voor medicijnen die onder toezicht staan, neem je het recept en een medisch rapport mee dat door je kliniek is afgestempeld. Voorafgaande toestemming is voor bezoekers optioneel en gratis en duurt ongeveer één werkdag, en het Verenigd Koninkrijk raadt aan die te regelen."
   },
   {
    "q": "Mag ik in de VAE alcohol drinken?",
@@ -285,6 +285,10 @@
   {
    "label": "Abu Dhabi Mobility: dienstregeling Capital Express (pdf)",
    "supports": "Route CX90 tussen Abu Dhabi Main Bus Station en Al Ain Bus Station; volgens dienstregeling 2 u 5 min tot 2 u 45 min."
+  },
+  {
+   "label": "Emirates Drug Establishment: vergunning om medicijnen voor eigen gebruik in te voeren",
+   "supports": "Voorafgaande elektronische toestemming om verdovende en gecontroleerde medicijnen mee te nemen is optioneel voor bezoekers, die ze mogen meenemen voor maximaal drie maanden gebruik; recept afgegeven in de afgelopen drie maanden en medisch rapport in het afgelopen jaar, beide afgestempeld door de behandelende instelling, met patiënt, medicijn, dosis, toedieningsvorm en duur; mee te nemen documenten voor verdovende of psychotrope medicijnen; voor medicijnen die niet verdovend of psychotroop zijn hoeft vooraf niets te worden ingediend; inloggen met UAE PASS; gratis; 1 werkdag; geen toestemming nodig bij transit zonder de luchthaven te verlaten"
   }
  ],
  "airport": {
@@ -315,9 +319,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

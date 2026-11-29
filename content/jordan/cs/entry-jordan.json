@@ -61,7 +61,7 @@
    "paragraphs": [
     "Jordánsko má hraniční přechody s Izraelem, Západním břehem, Saúdskou Arábií, Sýrií a Irákem a trajekty z Akaby do Egypta. Každá pozemní hranice vybírá při odjezdu výjezdní daň JOD 10 v hotovosti; letiště ne, a na hranici bývají bankomaty.",
     "**Most krále Husajna (Allenbyho most), ze Západního břehu:** asi 57 km od Ammánu, podle tabulky Jordan Tourism Board otevřeno od neděle do čtvrtka 08:00–21:00 a v pátek a sobotu 08:00–12:00. Víza se zde nevydávají, takže si je před přechodem obstarejte online u ministerstva vnitra. Soukromá auta a zájezdové autobusy přejet nemohou. Autobusová společnost JETT provozuje autobus z ammánského nádraží Abdali k mostu v 06:45. Pro odjezd z Jordánska touto cestou cestující s britským pasem podle Spojeného království rezervaci nepotřebují. Držitelé jiných pasů si možná budou muset rezervovat místo přes JETT a v rušných obdobích mohou být místa vyprodaná několik dní dopředu.",
-    "**Šejch Husajn (severní hranice):** asi 90 km od Ammánu, otevřeno od neděle do čtvrtka 08:30–19:30 a v pátek a sobotu 10:00–18:00; víza se vydávají při příjezdu státním příslušníkům zemí, které nejsou na seznamu omezených národností.",
+    "**Šejch Husajn (severní hranice):** asi 90 km od Ammánu. Israel Airports Authority, která provozuje izraelskou stranu (přechod Jordan River), ho otevírá od neděle do čtvrtka 08:30–18:00 a v pátek 08:30–16:00 a v sobotu ho zavírá. Oba terminály přijímají poslední cestující v 16:30, v pátek ve 14:30. Jordánský turistický úřad stále uvádí delší otevírací dobu, včetně soboty, proto plánujte podle izraelských časů. Víza se vydávají při příjezdu státním příslušníkům zemí, které nejsou na seznamu omezených národností.",
     "**Wadi Araba (Jicchak Rabin), mezi Ejlatem a Akabou:** otevřeno od neděle do čtvrtka 07:30–21:00 a v pátek a sobotu 09:00–21:00, zavřeno o islámském Novém roce a Jom kipur. Než zde přejdete, zajistěte si Jordan Pass nebo vízum, protože oficiální zdroje se v otázce víz na tomto přechodu rozcházejí. Web Jordan Passu uvádí, že držitelé Jordan Passu, jejichž země není na seznamu omezených národností, zde dostanou vízum při příjezdu. Uvádí také, že vstup a odjezd zde s pobytem alespoň dvě noci promíjí poplatek za vízum, s Jordan Passem i bez něj, a že držitel Jordan Passu, který zde odjede do dvou nocí, zaplatí JOD 60. Jordan Tourism Board uvádí, že se zde od 1. ledna 2016 víza nevydávají, s výjimkou izraelských zájezdových skupin a cestujících se vstupními doklady vyřízenými předem. Bezplatné vízum zóny Akaba na tomto přechodu neplatí.",
     "Všechny tři přechody s Izraelem a Západním břehem mění otevírací dobu a mohou se bez ohlášení zavřít, i o víkendech. Spojené království uvádí útoky na těchto přechodech v letech 2024 a 2025. Fotografování na přechodech není povoleno. Jordánští úředníci vám pas orazítkují, pokud je před jeho předáním nepožádáte, aby to nedělali. Kanada upozorňuje, že některé země odmítly vstup cestujícím, kteří měli v pasu jordánské razítko z přechodu s Izraelem.",
     "**Saúdská Arábie:** přechody Umari (155 km od Ammánu), Mudawara a Durra jsou otevřené 24 hodin. **Egypt:** AB Maritime provozuje trajekty z osobního přístavního terminálu v Akabě do Nuweiby, plavba trvá dvě a půl až tři a půl hodiny, a rychlý trajekt z Marina Tala Bay do Taba Heights, který trvá 45 minut až hodinu. Trajekt do Nuweiby pluje každý den a trajekt do Taby podle týdenního jízdního řádu; čas vyplutí a ceny najdete v našem [průvodci Akabou](jordan/aqaba). Přijďte tři hodiny před vyplutím do Nuweiby a hodinu před vyplutím do Taby a zaplaťte výjezdní daň JOD 10 v hotovosti. Jízdné závisí na věku a typu jízdenky a je uvedeno na rezervačním webu AB Maritime. Uschovejte si egyptská vstupní a výstupní razítka, která podle Kanady jordánští úředníci kontrolují. **Sýrie a Irák:** Spojené království nedoporučuje jakékoli cesty do Sýrie a Iráku a do pásma 3 km od syrské hranice, takže tento průvodce tyto přechody nepopisuje."
@@ -217,6 +217,10 @@
   {
    "label": "AB Maritime (Arab Bridge Maritime): domovská stránka (arabsky)",
    "supports": "Pravidelné denní osobní spoje mezi přístavem Akaba a přístavem Nuweiba v Egyptě; cestující v přístavu tři hodiny před odplutím; příplatky za rezervace v den odjezdu; jordánská výjezdní daň není v ceně jízdenky; Akaba–Nuweiba odjezd 23:30, příjezd 02:30, denně; USD 85 jednosměrně a USD 150 zpáteční pro cestující starší dvou let."
+  },
+  {
+   "label": "Israel Airports Authority: otevírací doba přechodu Jordan River",
+   "supports": "Osobní terminál od neděle do čtvrtka 08:30–18:00, poslední vstup do izraelského a jordánského terminálu v 16:30; pátek 08:30–16:00, poslední vstup ve 14:30; v sobotu zavřeno; zavřeno o Jom kipuru a o islámském Novém roce"
   }
  ],
  "airport": {
@@ -248,7 +252,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
