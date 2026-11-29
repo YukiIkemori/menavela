@@ -1,7 +1,7 @@
 {
  "lang": "de",
  "source": "wadi-rum",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Wadi Rum",
  "province": "Aqaba",
  "title": "Wadi Rum: eine Nacht in der Wüste, die Jeeptour und die Camps",
@@ -127,9 +127,9 @@
  ],
  "offers": [
   {
-   "title": "Dreistündige Jeeptour zu den Höhepunkten der Wüste Wadi Rum",
+   "title": "4-stündige Jeeptour (morgens oder zum Sonnenuntergang) zu den Höhepunkten der Wüste Wadi Rum",
    "location": "Wadi Rum",
-   "fit": "Eine dreistündige Jeeptour im Wadi Rum, morgens oder zum Sonnenuntergang; der Transfer ins Wadi Rum ist nicht enthalten."
+   "fit": "Eine Jeeptour von etwa viereinhalb Stunden im Wadi Rum, morgens oder zum Sonnenuntergang; der Transfer ins Wadi Rum ist nicht enthalten, seien Sie bei einer Sonnenuntergangstour deshalb spätestens am frühen Nachmittag im Dorf Rum."
   },
   {
    "title": "Ganztägige Jeeptour im Wadi Rum mit einer Nacht unter den Sternen",
@@ -274,9 +274,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

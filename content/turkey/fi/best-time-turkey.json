@@ -1,14 +1,14 @@
 {
  "lang": "fi",
  "source": "best-time-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Paras aika matkustaa Turkkiin",
  "province": "Turkki",
  "title": "Paras aika matkustaa Turkkiin: sää, meri ja juhlapyhät kuukausittain",
  "description": "Milloin Turkkiin: kevät ja syksy Istanbuliin, Kappadokiaan ja Efesokseen, kesä–lokakuu merelle, lunta ja pallolentoaamuja talvella sekä vuoden 2027 juhlapyhät.",
  "searchIntent": "Parhaat kuukaudet matkustaa Turkkiin: kevät ja syksy Istanbuliin, Kappadokiaan ja Efesokseen, Turkoosin rannikon merikausi, kesähelle, Kappadokian lumi ja peruttavat pallolennot, ramadanin ja bayramien päivämäärät vuonna 2027.",
  "intro": "Turkin klassinen reitti ylittää viikossa kolme ilmastoa: Istanbulin kosteat, leudot talvet ja lämpimät kesät, Kappadokian korkean ja kuivan ylängön lumiset talvet ja viileät kesäyöt sekä kuumat Egeanmeren ja Välimeren rannikot. Tämä opas arvioi jokaisen kuukauden seitsemän tai kymmenen päivän matkalle Istanbulin, Kappadokian, Efesoksen ja Pamukkalen kautta muutamalla Turkoosin rannikon päivällä täydennettynä, ja kertoo lisäksi juhlapyhistä, jotka täyttävät bussit, lennot ja hotellit.",
- "answer": "Koko reitille matkusta **huhti–toukokuussa tai syyskuun lopulla–lokakuussa** ja varaa seitsemän päivän suunnitelmaan kuusi yötä (kolme Istanbulissa, kaksi Göremessä, yksi Selçukissa). Lisää Turkoosi rannikko kesäkuusta lokakuuhun, jolloin Välimeren keskilämpötila on 23,9 °C – 28,1 °C. Varaa ensin kotimaan lennot ja kuumailmapallolento ja sitten huoneet. Varaa ajoissa, jos matkapäiväsi osuvat **Ramazan Bayramıin (9.–11. maaliskuuta 2027)** tai **Kurban Bayramıin (16.–19. toukokuuta 2027)**. Kulttuuri- ja matkailuministeriön kohteiden liput on hinnoiteltu euroissa ympäri vuoden: Göremen ulkoilmamuseo maksaa 20 € ja Efesos 40 €. Hiljaisimmat kuukaudet ovat marraskuusta maaliskuuhun juhlapyhien ulkopuolella: vuonna 2025 ulkomaisia vierailijoita oli 2,2–2,8 miljoonaa kuukaudessa, kun heinäkuussa heitä oli 7,1 miljoonaa. Heinä- ja elokuu ovat myös Efesoksen ja Pamukkalen kuumimmat kuukaudet.",
+ "answer": "Koko reitille matkusta **huhti–toukokuussa tai syyskuun lopulla–lokakuussa** ja varaa seitsemän päivän suunnitelmaan kuusi yötä (kolme Istanbulissa, kaksi Göremessä, yksi Selçukissa). Lisää Turkoosi rannikko kesäkuusta lokakuuhun, jolloin Välimeren keskilämpötila on 23,9 °C – 28,1 °C. Varaa ensin kotimaan lennot ja kuumailmapallolento ja sitten huoneet. Varaa ajoissa, jos matkapäiväsi osuvat **Ramazan Bayramıin (9.–11. maaliskuuta 2027)** tai **Kurban Bayramıin (16.–19. toukokuuta 2027)**. Kulttuuri- ja matkailuministeriön kohteiden liput on hinnoiteltu euroissa ympäri vuoden: Göremen ulkoilmamuseo maksaa 20 € ja Efesos 40 €, ja 1. huhtikuuta 2027 hinnat nousevat 22 €:oon ja 45 €:oon. Hiljaisimmat kuukaudet ovat marraskuusta maaliskuuhun juhlapyhien ulkopuolella: vuonna 2025 ulkomaisia vierailijoita oli 2,2–2,8 miljoonaa kuukaudessa, kun heinäkuussa heitä oli 7,1 miljoonaa. Heinä- ja elokuu ovat myös Efesoksen ja Pamukkalen kuumimmat kuukaudet.",
  "duration": "7–10 päivää Istanbulin, Kappadokian ja Egeanmeren reitillä",
  "base": "Istanbul, Göreme Kappadokiassa ja Selçuk sekä kymmenen päivän reitillä Pamukkale ja Fethiye",
  "season": "Huhti–toukokuu ja syyskuun loppu–lokakuu sopivat koko reitille; kesäkuusta lokakuuhun on Turkoosin rannikon merikausi ja kesäkuusta syyskuuhun Egeanmeren; heinä- ja elokuu ovat kuumimmat kuukaudet; joulukuusta helmikuuhun Kappadokiassa on lunta ja eniten peruttuja pallolentoja.",
@@ -253,6 +253,10 @@
   {
    "label": "Vigo Tours: Kekovan veneretki Kaşista",
    "supports": "Kausi (voimassaoloaika) 1. huhtikuuta – 31. lokakuuta 2027."
+  },
+  {
+   "label": "Kulttuuri- ja matkailuministeriö: vuoden 2027 lipputariffi (luettelo I, TÜRSABin kautta)",
+   "supports": "Ulkomaisten vierailijoiden hinnat vuoden 2027 tariffissa (27. elokuuta 2026 tehty päätös 208 ja 4. syyskuuta 2026 tehty päätös 210, ministeriön kirje E-21871808-166.06.99-8860139): #291 Göreme Örenyeri €22 1.04.2027 alkaen; #183 Efes Örenyeri (Dijital Müze ile birlikte) €45 1.04.2027 alkaen."
   }
  ],
  "airport": {
@@ -278,9 +282,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

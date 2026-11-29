@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "first-trip-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "První cesta do Egypta",
  "province": "Káhira, Gíza, Luxor a Asuán",
  "title": "První cesta do Egypta: sedm, nebo deset dní, vlak, nebo plavba po Nilu",
@@ -55,7 +55,7 @@
     "Zarezervujte si tyto položky v tomto pořadí, jakmile budete mít pevné termíny."
    ],
    "bullets": [
-    "**Vízum.** E-vízum stojí 30 USD na jeden vstup nebo 65 USD na více vstupů, platí se kartou Visa nebo Mastercard na visa2egypt.gov.eg a žádost je nutné podat nejméně 7 dní před odjezdem. [Průvodce vstupem do země](egypt/entry-egypt) vysvětluje místo toho vízum při příletu.",
+    "**Vízum.** E-vízum stojí 30 USD na jeden vstup nebo 65 USD na více vstupů, platí se kartou Visa nebo Mastercard na visa2egypt.gov.eg a žádost je nutné podat nejméně 7 dní před odjezdem. Tiskové zprávy popisují změnu egyptských vízových poplatků od ledna 2027, kterou žádná oficiální egyptská stránka nepotvrdila, proto si před zaplacením poplatek ověřte na visa2egypt.gov.eg. [Průvodce vstupem do země](egypt/entry-egypt) vysvětluje místo toho vízum při příletu.",
     "**Plavba, na deset dní.** Den vyplutí určuje zbytek trasy, takže ho zafixujte před lety.",
     "**Vnitrostátní lety.** Sedmidenní trasa letí na úsecích Káhira–Luxor a Asuán–Káhira, desetidenní trasa na úseku Káhira–Asuán. Jednosměrné letenky na těchto trasách stály na stránkách tras na KAYAKu obvykle zhruba 80–160 USD a mění se podle data.",
     "**Velké egyptské muzeum.** Vstup je na časovou vstupenku na pevně dané datum a čas, rezervovanou předem na tickets.gem.eg, jediném oficiálním prodejním webu muzea. Zahraniční dospělý zaplatí 1 830 EGP a zahraniční student nebo dítě 920 EGP. Vstupenky nelze vrátit ani vyměnit.",
@@ -79,7 +79,7 @@
   {
    "title": "Vízum, pas a hotovost na hranici",
    "paragraphs": [
-    "Většina návštěvníků potřebuje vízum: e-vízum za 30 USD na jeden vstup, placené kartou nejméně 7 dní před odletem, nebo vízum při příletu za 30 USD v hotovosti, případně 36 USD na káhirském letišti, kartou v automatech nebo v hotovosti u bankovních přepážek. Váš pas musí platit nejméně šest měsíců po dni, kdy Egypt opouštíte, a mít jednu prázdnou stranu; [průvodce vstupem do země](egypt/entry-egypt) popisuje, kdo si může koupit které vízum, a bezplatné razítko platné jen pro Sinaj.",
+    "Většina návštěvníků potřebuje vízum: e-vízum za 30 USD na jeden vstup, placené kartou nejméně 7 dní před odletem, nebo vízum při příletu za 30 USD v hotovosti; na káhirském letišti si můžete koupit také digitální vízum za 36 USD, kartou v automatech. Velká Británie požaduje pas platný šest měsíců ode dne příjezdu s prázdnou stranou a egyptský konzulát v Londýně šest měsíců po dni odjezdu, proto se ujistěte, že váš pas bude platit ještě šest měsíců po odjezdu; [průvodce vstupem do země](egypt/entry-egypt) popisuje, kdo si může koupit které vízum, a bezplatné razítko platné jen pro Sinaj.",
     "Dovézt nebo vyvézt můžete až 5 000 EGP v egyptských librách a cizí měnu v hodnotě přes 10 000 USD musíte při příletu přihlásit. Policie pravidelně kontroluje doklady a bude chtít vidět váš pas, takže ho noste u sebe. Pokud nemůžete předložit doklad totožnosti a vízum, nebo jejich digitální či papírovou kopii, mohou vás zadržet."
    ]
   },
@@ -115,7 +115,7 @@
   },
   {
    "q": "Potřebuji do Egypta vízum?",
-   "a": "Většina návštěvníků ano; například držitelé britského pasu ho obvykle potřebují. E-vízum stojí 30 USD na jeden vstup a žádost musíte podat nejméně 7 dní před odjezdem. Britští, unijní, američtí a někteří další cestující si místo toho mohou koupit vízum při příletu: 30 USD v hotovosti, nebo 36 USD na Mezinárodním letišti Káhira, kartou v automatech nebo v hotovosti u bankovních přepážek. Podrobnosti uvádí [průvodce vstupem do země](egypt/entry-egypt)."
+   "a": "Většina návštěvníků ano; například držitelé britského pasu ho obvykle potřebují. E-vízum stojí 30 USD na jeden vstup a žádost musíte podat nejméně 7 dní před odjezdem. Britští, unijní, američtí a někteří další cestující si místo toho mohou koupit vízum při příletu: 30 USD v hotovosti, nebo na Mezinárodním letišti Káhira digitální vízum za 36 USD, kartou v automatech. Podrobnosti uvádí [průvodce vstupem do země](egypt/entry-egypt)."
   },
   {
    "q": "Musím si Velké egyptské muzeum rezervovat předem?",
@@ -293,6 +293,14 @@
   {
    "label": "Airalo: eSIM pro Egypt (prodejce eSIM)",
    "supports": "Balíčky eSIM pro Egypt s neomezenými daty: 7 dní 32 USD, 10 dní 35 USD."
+  },
+  {
+   "label": "Egyptský portál e-víz (ministerstvo vnitra): časté dotazy",
+   "supports": "Poplatky za turistické e-vízum: jeden vstup 30 USD, více vstupů 65 USD; stránka neohlašuje žádnou změnu poplatků pro rok 2027."
+  },
+  {
+   "label": "Adventure Travel Trade Association (zpráva oborového tisku): změna poplatku za egyptské vízum od ledna 2027",
+   "supports": "Tisková zpráva (24. září 2026, s odkazem na zpravodajský web o vízech a oběžník egyptských cestovních kanceláří) o změně poplatků za vstupní vízum do Egypta od 1. ledna 2027; oficiální ceny e-víz nebyly aktualizovány. Citováno pouze jako doklad, že taková zpráva existuje, ne kvůli jakékoli částce."
   }
  ],
  "airport": {
@@ -322,9 +330,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

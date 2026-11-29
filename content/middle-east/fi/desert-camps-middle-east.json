@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "desert-camps-middle-east",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Lähi-idän aavikkoleirit vertailussa",
  "province": "Lähi-itä ja Pohjois-Afrikka",
  "title": "Lähi-idän aavikkoleirit vertailussa: Wadi Rum, Wahiba, Sahara ja Liwa",
@@ -73,7 +73,7 @@
    "title": "Egyptin Valkoinen autiomaa ja Siwa: jätetty pois",
    "paragraphs": [
     "Tästä vertailusta on jätetty pois Egyptin Läntinen autiomaa, Valkoinen autiomaa ja Siwan keidas mukaan lukien, koska hallitukset rajoittavat aavikkomatkailua siellä tai varoittavat siitä. Iso-Britannia kehottaa välttämään kaikkea paitsi välttämätöntä matkustamista Niilin laakson ja Niilin suiston länsipuoliselle alueelle. Se tekee poikkeuksen Valkoiselle ja Mustalle autiomaalle, Bahariyan ja Farafran keidaskaupungeille, Siwalle ja Marsa Matruhin–Siwan tielle, mutta sanoo, että Bahariyan, Farafran, Valkoisen autiomaan ja Mustan autiomaan alueille saapuvien matkailijoiden on haettava luvat etukäteen ja käytettävä virallista opasta, ja se kehottaa välttämään kaikkea paitsi välttämätöntä matkustamista Bahariyan ja Siwan välisellä suljetulla tiellä.",
-    "Kanada kehottaa välttämään kaikkea matkustamista Läntiselle autiomaalle Gizan–Luxorin–Assuanin–Abu Simbelin tien länsipuolella; poikkeuksia ovat Valkoinen ja Musta autiomaa vain Keidastietä pitkin ja Siwa vain Marsa Matruhin–Siwan tietä pitkin. Ranska kehottaa ehdottomasti välttämään aavikkomatkailua Libyan rajan suuntaan paitsi Kairon, Farafran ja El Khargan välisessä kolmiossa Valkoisen autiomaan ympäristössä, jossa se pyytää erityistä valppautta. Saksa varoittaa matkustamasta Saharan syrjäisille alueille, Libyan ja Sudanin vastaiset raja-alueet mukaan lukien. [Egyptin terveys- ja turvallisuusoppaamme](egypt/health-and-safety-egypt) kertoo rajaukset muualle maahan."
+    "Kanada kehottaa välttämään kaikkea matkustamista 50 kilometrin säteellä Libyan rajasta sekä Läntiselle autiomaalle Gizan–Luxorin–Assuanin–Abu Simbelin tien länsipuolella, Dakhlan keidas mukaan lukien. Poikkeuksia, joissa se kehottaa noudattamaan suurta varovaisuutta, ovat Marsa Matruh vain Marsa Matruhin tietä pitkin, Valkoinen ja Musta autiomaa vain Keidastietä pitkin, Siwa vain Marsa Matruhin–Siwan tietä pitkin sekä Bahariyan, Farafran ja Bawatin keitaat vain Keidastietä ja Farafran–Dairutin tietä pitkin. Ranska kehottaa ehdottomasti välttämään aavikkomatkailua Libyan rajan suuntaan paitsi Kairon, Farafran ja El Khargan välisessä kolmiossa Valkoisen autiomaan ympäristössä, jossa se pyytää erityistä valppautta. Saksa varoittaa matkustamasta Saharan syrjäisille alueille, Libyan ja Sudanin vastaiset raja-alueet mukaan lukien. [Egyptin terveys- ja turvallisuusoppaamme](egypt/health-and-safety-egypt) kertoo rajaukset muualle maahan."
    ]
   },
   {
@@ -276,7 +276,7 @@
   },
   {
    "label": "Kanadan hallitus: matkustusneuvot ja -varoitukset, Egypti",
-   "supports": "Vältä kaikkea matkustamista Läntiselle autiomaalle Gizan–Luxorin–Assuanin–Abu Simbelin tien länsipuolella; poikkeukset: Valkoinen ja Musta autiomaa vain Keidastietä pitkin, Siwa vain Marsa Matruhin–Siwan tietä pitkin, Bahariya, Farafra ja Bawati vain Keidastietä ja Farafran–Dairutin tietä pitkin."
+   "supports": "Vältä kaikkea matkustamista 50 kilometrin säteellä Libyan rajasta sekä Läntiselle autiomaalle Gizan–Luxorin–Assuanin–Abu Simbelin tien länsipuolella, Dakhlan keidas mukaan lukien; poikkeukset, joissa on noudatettava suurta varovaisuutta: Marsa Matruh vain Marsa Matruhin tietä pitkin, Valkoinen ja Musta autiomaa vain Keidastietä pitkin, Siwa vain Marsa Matruhin–Siwan tietä pitkin, Bahariya, Farafra ja Bawati vain Keidastietä ja Farafran–Dairutin tietä pitkin."
   },
   {
    "label": "France Diplomatie: Égypte, sécurité",
@@ -310,9 +310,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-29"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

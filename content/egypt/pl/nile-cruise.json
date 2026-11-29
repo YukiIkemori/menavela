@@ -1,7 +1,7 @@
 {
  "lang": "pl",
  "source": "nile-cruise",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Rejs po Nilu z Luksoru do Asuanu",
  "province": "Muhafazy Luksor i Asuan",
  "title": "Rejs po Nilu z Luksoru do Asuanu: statek, dahabija czy pociąg",
@@ -157,9 +157,9 @@
    "fit": "4-nocny rejs pod prąd z Luksoru do Asuanu, z Edfu i Kom Ombo po drodze; statek wybiera sprzedawca."
   },
   {
-   "title": "Rejs po Nilu statkiem 5-gwiazdkowym z Asuanu do Luksoru, 3 noce i 4 dni",
+   "title": "4 dni i 3 noce: rejs po Nilu z Asuanu do Luksoru – wycieczka prywatna",
    "location": "Asuan",
-   "fit": "Krótszy rejs z prądem, z wejściem na pokład w Asuanie i zakończeniem w Luksorze; cenę i dni rejsów ustala sprzedawca."
+   "fit": "Krótszy rejs z prądem, trzy noce z Asuanu do Luksoru, sprzedawany jako wycieczka prywatna; statek wybiera sprzedawca, a cena i dni rejsów są jego własne."
   },
   {
    "title": "5-nocny rejs dahabiją po Nilu z wycieczkami z Luksoru do Asuanu",
@@ -304,14 +304,13 @@
    "caption": "Statki wycieczkowe zacumowane na Nilu w Asuanie, na południowym końcu trasy"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "W lutym 2010 roku spędziłem trzy noce na statku wycieczkowym z Asuanu do Luksoru w ramach taniej wycieczki grupowej. Kabina była znacznie większa i czystsza, niż się spodziewałem. Pewnego ranka obudziłem się, gdy statek stał zacumowany przed świątynią w Kom Ombo, a wejście było jakieś dwadzieścia sekund od trapu. Między świątyniami spędziłem cztery godziny na pokładzie na dachu przy basenie i mocno spaliłem sobie twarz, więc weź krem z filtrem nawet zimą. W porze kolacji patrzyliśmy, jak statek przechodzi przez śluzę w Esnie, a pewnego wieczoru pasażerowie urządzili przyjęcie w galabijach kupionych po drodze.",
   "alt": "Yuki Ikemori na leżaku na pokładzie na dachu statku wycieczkowego na Nilu, w tle brzeg rzeki"
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

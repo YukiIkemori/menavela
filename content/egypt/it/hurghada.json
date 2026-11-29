@@ -1,7 +1,7 @@
 {
  "lang": "it",
  "source": "hurghada",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Hurghada",
  "province": "Mar Rosso",
  "title": "Hurghada: dove dormire, barche per Giftun, immersioni e Luxor dalla costa",
@@ -87,7 +87,7 @@
    "title": "Come arrivare: l'aeroporto di Hurghada e il trasferimento",
    "paragraphs": [
     "L'**Aeroporto internazionale di Hurghada (HRG)** si trova alla periferia della città ed è il secondo aeroporto più trafficato dell'Egitto. Circa 60 voli al giorno di 80 compagnie aeree arrivano da 160 città, e il volo dalle principali capitali europee dura circa quattro ore; anche EgyptAir vola da e per Hurghada. Uber e Careem prelevano entrambi in aeroporto e mostrano la tariffa nell'app prima della conferma; le corse Uber dall'aeroporto durano in media 18 minuti. La maggior parte degli hotel e dei tour operator offre anche un transfer, quindi chiedetene il prezzo quando prenotate la camera: El Gouna dista meno di 40 minuti, e i resort di Sahl Hasheesh si trovano a sud dell'aeroporto.",
-    "Se vi serve un visto, la soluzione più semplice è un visto elettronico prima della partenza. Un visto all'arrivo si vende negli aeroporti autorizzati a USD 30 in contanti ed è valido fino a 30 giorni; la nostra [guida all'ingresso](egypt/entry-egypt) spiega chi ha bisogno di quale visto e dove si vende. Il timbro d'ingresso gratuito di 15 giorni per il Sinai del Sud non copre Hurghada, che si trova sulla costa continentale.",
+    "Se vi serve un visto, la soluzione più semplice è un visto elettronico prima della partenza. Un visto all'arrivo si vende negli aeroporti autorizzati a USD 30 in contanti ed è valido fino a 30 giorni. Alcuni articoli di stampa riferiscono di una modifica delle tariffe dei visti egiziani a partire da gennaio 2027 che nessuna pagina ufficiale egiziana ha confermato, quindi verificate l'importo su visa2egypt.gov.eg prima di pagare. La nostra [guida all'ingresso](egypt/entry-egypt) spiega chi ha bisogno di quale visto e dove si vende. Il timbro d'ingresso gratuito di 15 giorni per il Sinai del Sud non copre Hurghada, che si trova sulla costa continentale.",
     "Go Bus gestisce autobus interurbani, limousine e navette per El Gouna, e SIXT gestisce i taxi e gli e-cab di El Gouna, prenotabili tramite il vostro hotel o al 19670. Per autobus e voli per il Cairo, Luxor e Assuan, consultate la nostra [guida ai trasporti](egypt/transport-egypt)."
    ]
   },
@@ -287,6 +287,14 @@
   {
    "label": "Careem Egitto: corse",
    "supports": "Corse da e per l'aeroporto a Hurghada, Luxor e Porto Said; tariffe mostrate in anticipo."
+  },
+  {
+   "label": "Portale del visto elettronico egiziano (Ministero dell'Interno): domande frequenti",
+   "supports": "Tariffe del visto elettronico turistico: ingresso singolo USD 30, ingressi multipli USD 65; la pagina non annuncia alcuna modifica delle tariffe per il 2027."
+  },
+  {
+   "label": "Adventure Travel Trade Association (articolo della stampa di settore): modifica delle tariffe dei visti per l'Egitto da gennaio 2027",
+   "supports": "Articolo di stampa (24 settembre 2026, che cita un sito di notizie sui visti e una circolare delle agenzie di viaggio egiziane) su una modifica delle tariffe del visto d'ingresso in Egitto a partire dal 1° gennaio 2027; i prezzi ufficiali del visto elettronico non erano stati aggiornati. Citato solo per l'esistenza dell'articolo, non per alcuna cifra."
   }
  ],
  "airport": {
@@ -320,9 +328,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

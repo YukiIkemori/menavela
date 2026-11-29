@@ -1,14 +1,14 @@
 {
  "lang": "fr",
  "source": "money-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "L'argent en Jordanie",
  "province": "Amman",
  "title": "L'argent en Jordanie : dinars, cartes, distributeurs et paiements en espèces",
  "description": "Le dinar jordanien et ses fils, où cartes et distributeurs sont fiables, ce qui se paie en espèces, et le prix du visa, du Jordan Pass, des bus et des sites.",
  "searchIntent": "L'argent en Jordanie : dinar jordanien et fils, taux de change, distributeurs, cartes bancaires, espèces, change, coût du Jordan Pass et du visa, prix des bus et droits d'entrée des sites",
  "intro": "L'argent est assez simple en Jordanie : le dinar est stable, les cartes fonctionnent dans les hôtels et les grands restaurants, et Amman compte de nombreux distributeurs. Quelques points demandent de l'anticipation : les prix sont souvent écrits en fils, les distributeurs se raréfient loin des villes, et certaines dépenses se règlent uniquement en espèces. Ce guide présente la monnaie et le taux de change, le change, les cartes et les distributeurs, ce qui se paie en espèces, et le prix du visa, du Jordan Pass, des bus et des principaux sites.",
- "answer": "La monnaie de la Jordanie est le dinar (JOD). Le taux de la banque centrale est de 708 à 710 fils pour un dollar américain : un dinar vaut donc environ USD 1,41. Emportez une carte à faibles frais à l'étranger et une deuxième carte, et retirez des dinars à un distributeur à Amman ou à l'aéroport Queen Alia. Les distributeurs ne sont nombreux qu'à Amman et dans les autres grandes villes : prévoyez donc des espèces pour les taxis, les petites boutiques, les souks, le camp du Wadi Rum et le sud. Le Jordan Pass coûte à partir de JOD 70 et couvre Pétra. Il dispense aussi des JOD 40 de frais de visa si vous l'achetez avant votre arrivée et restez au moins deux nuits entières (trois jours). Le bus JETT de la gare d'Abdali, à Amman, jusqu'à Pétra coûte JOD 10 la place, soit JOD 11 par adulte au total en réservant en ligne sur jett.com.jo. Changez votre argent dans les banques, les bureaux de change ou les hôtels, pas auprès des changeurs de rue. Si vous partez par voie terrestre, gardez JOD 10 en espèces pour la taxe de départ. Quand un terminal de paiement propose de vous débiter dans votre monnaie, choisissez les dinars.",
+ "answer": "La monnaie de la Jordanie est le dinar (JOD). Le taux de la banque centrale est de 708 à 710 fils pour un dollar américain : un dinar vaut donc environ USD 1,41. Emportez une carte à faibles frais à l'étranger et une deuxième carte, et retirez des dinars à un distributeur à Amman ou à l'aéroport Queen Alia. Les distributeurs ne sont nombreux qu'à Amman et dans les autres grandes villes : prévoyez donc des espèces pour les taxis, les petites boutiques, les souks, le camp du Wadi Rum et le sud. Le Jordan Pass coûte à partir de JOD 70 et couvre Pétra. Il dispense aussi des JOD 40 de frais de visa si vous l'achetez avant votre arrivée et restez au moins trois nuits en Jordanie, comme le conseille le gouvernement britannique (le minimum fixé par le site du pass lui-même est de deux nuits, soit trois jours). Le bus JETT de la gare d'Abdali, à Amman, jusqu'à Pétra coûte JOD 10 la place, soit JOD 11 par adulte au total en réservant en ligne sur jett.com.jo. Changez votre argent dans les banques, les bureaux de change ou les hôtels, pas auprès des changeurs de rue. Si vous partez par voie terrestre, gardez JOD 10 en espèces pour la taxe de départ. Quand un terminal de paiement propose de vous débiter dans votre monnaie, choisissez les dinars.",
  "duration": "À préparer avant le vol : une carte à faibles frais à l'étranger, une deuxième carte et quelques dollars américains ou euros",
  "base": "Valable partout en Jordanie",
  "season": "Toute l'année ; les banques, les entreprises et de nombreux commerces ferment toute la journée les jours fériés",
@@ -97,7 +97,7 @@
   },
   {
    "q": "Le Jordan Pass vaut-il la peine ?",
-   "a": "En général oui, si vous visitez Pétra. À partir de JOD 70, il inclut une journée à Pétra (JOD 50 à elle seule). Il dispense aussi des JOD 40 de frais de visa si vous l'achetez avant votre arrivée et restez au moins deux nuits entières (trois jours) ; le guide de l'entrée détaille les conditions."
+   "a": "En général oui, si vous visitez Pétra. À partir de JOD 70, il inclut une journée à Pétra (JOD 50 à elle seule). Il dispense aussi des JOD 40 de frais de visa si vous l'achetez avant votre arrivée et restez au moins trois nuits en Jordanie, comme le conseille le gouvernement britannique (le minimum fixé par le site du pass lui-même est de deux nuits, soit trois jours) ; le guide de l'entrée détaille les conditions."
   }
  ],
  "food": [],
@@ -191,14 +191,13 @@
    "caption": "Des épices vendues en vrac au poids dans une épicerie d'Amman, avec les prix sur de petites étiquettes"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "Lors de mon dernier jour à Amman, en février 2018, j'ai demandé à un stand de rue le prix d'un shawarma, et l'homme a répondu « 65 ». J'ai cru qu'il voulait dire 65 dinars et j'ai protesté, jusqu'à ce qu'il prenne mon billet de 1 dinar et me rende des pièces : le prix était de 0,65 dinar. Les petits prix sont souvent annoncés de cette façon, alors redemandez avant d'imaginer le pire. Dans une boutique de thé, je ne savais pas dire combien de grammes je voulais, j'ai donc demandé pour 3 dinars de thé bédouin et l'on m'a tendu un sac de courses plein.",
   "alt": "Une ruelle couverte de petites boutiques dans le centre-ville d'Amman, avec des ceintures et d'autres articles suspendus à l'extérieur"
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

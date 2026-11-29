@@ -1,7 +1,7 @@
 {
  "lang": "fr",
  "source": "nile-cruise",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Croisière sur le Nil de Louxor à Assouan",
  "province": "Gouvernorats de Louxor et d'Assouan",
  "title": "Croisière sur le Nil de Louxor à Assouan : bateau, dahabieh ou train",
@@ -157,9 +157,9 @@
    "fit": "La croisière de 4 nuits en remontant le fleuve de Louxor à Assouan, avec Edfou et Kom Ombo en chemin ; le bateau est choisi par le vendeur."
   },
   {
-   "title": "Croisière 5 étoiles de 3 nuits et 4 jours sur le Nil d'Assouan à Louxor",
+   "title": "Croisière de 4 jours et 3 nuits sur le Nil d'Assouan à Louxor - circuit privé",
    "location": "Assouan",
-   "fit": "La croisière plus courte en descendant le fleuve, avec embarquement à Assouan et arrivée à Louxor ; son tarif et ses jours de départ sont propres au vendeur."
+   "fit": "La croisière plus courte en descendant le fleuve, trois nuits d'Assouan à Louxor, vendue comme circuit privé ; le bateau est choisi par le vendeur, et son tarif et ses jours de départ lui sont propres."
   },
   {
    "title": "Dahabieh de 5 nuits sur le Nil avec visites de Louxor à Assouan",
@@ -304,14 +304,13 @@
    "caption": "Des bateaux de croisière amarrés sur le Nil à Assouan, à l'extrémité sud du parcours"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "En février 2010, j'ai passé trois nuits sur un bateau de croisière d'Assouan à Louxor, dans le cadre d'un voyage en groupe à petit prix. La cabine était bien plus grande et bien plus propre que je ne m'y attendais. Un matin, je me suis réveillé alors que le bateau était amarré devant le temple de Kom Ombo, et l'entrée se trouvait à une vingtaine de secondes de la passerelle. Entre les temples, j'ai passé quatre heures sur le pont supérieur, au bord de la piscine, et j'ai pris un gros coup de soleil au visage : emportez donc de la crème solaire, même en hiver. Nous avons regardé le bateau franchir l'écluse d'Esna à l'heure du dîner, et un soir les passagers ont organisé une fête en galabeyas achetées en cours de route.",
   "alt": "Yuki Ikemori sur un transat sur le pont supérieur d'un bateau de croisière sur le Nil, avec la rive du fleuve à l'arrière-plan"
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

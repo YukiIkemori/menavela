@@ -1,14 +1,14 @@
 {
  "lang": "nl",
  "source": "money-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Geld in Jordanië",
  "province": "Amman",
  "title": "Geld in Jordanië: dinars, kaarten, geldautomaten en wat je contant betaalt",
  "description": "Hoe de Jordaanse dinar en fils werken, waar kaarten en geldautomaten betrouwbaar zijn, wat contant moet, en wat visum, Jordan Pass, bussen en sites kosten.",
  "searchIntent": "Geld in Jordanië: Jordaanse dinar en fils, wisselkoers, geldautomaten, creditcards, contant geld, geld wisselen, kosten van Jordan Pass en visum, busprijzen en toegangsprijzen van bezienswaardigheden",
  "intro": "Geld in Jordanië is vrij eenvoudig: de dinar is stabiel, kaarten werken in hotels en grotere restaurants, en Amman heeft volop geldautomaten. Een paar dingen vragen om planning: prijzen staan vaak in fils, geldautomaten worden schaarser buiten de steden, en sommige kosten zijn alleen contant te betalen. Deze gids behandelt de munt en de koers, geld wisselen, kaarten en geldautomaten, wat je contant betaalt, en de prijzen van het visum, de Jordan Pass, de bussen en de belangrijkste bezienswaardigheden.",
- "answer": "De munt van Jordanië is de dinar (JOD). De koers van de centrale bank is 708 tot 710 fils voor een Amerikaanse dollar, dus een dinar is ongeveer USD 1,41 waard. Neem een kaart met lage buitenlandkosten en een tweede kaart mee, en neem dinars op bij een geldautomaat in Amman of op luchthaven Queen Alia. Geldautomaten zijn alleen in Amman en de andere grote plaatsen ruim te vinden, dus houd contant geld bij je voor taxi's, kleine winkels, soeks, het kamp in Wadi Rum en het zuiden. De Jordan Pass kost vanaf JOD 70 en dekt Petra. Hij schrapt ook de visumkosten van JOD 40 als je hem vóór aankomst koopt en minstens twee hele nachten (drie dagen) blijft. De bus van JETT van het station Abdali in Amman naar Petra kost JOD 10 per stoel, JOD 11 per volwassene in totaal bij online boeken op jett.com.jo. Wissel geld bij banken, wisselkantoren of hotels, niet bij wisselaars op straat. Als je over land vertrekt, houd dan JOD 10 contant achter de hand voor de vertrekbelasting. Als een betaalautomaat aanbiedt in je eigen valuta af te rekenen, kies dan dinars.",
+ "answer": "De munt van Jordanië is de dinar (JOD). De koers van de centrale bank is 708 tot 710 fils voor een Amerikaanse dollar, dus een dinar is ongeveer USD 1,41 waard. Neem een kaart met lage buitenlandkosten en een tweede kaart mee, en neem dinars op bij een geldautomaat in Amman of op luchthaven Queen Alia. Geldautomaten zijn alleen in Amman en de andere grote plaatsen ruim te vinden, dus houd contant geld bij je voor taxi's, kleine winkels, soeks, het kamp in Wadi Rum en het zuiden. De Jordan Pass kost vanaf JOD 70 en dekt Petra. Hij schrapt ook de visumkosten van JOD 40 als je hem vóór aankomst koopt en minstens drie nachten in Jordanië blijft, zoals de Britse overheid adviseert (het eigen minimum van de website van de pas is twee nachten, drie dagen). De bus van JETT van het station Abdali in Amman naar Petra kost JOD 10 per stoel, JOD 11 per volwassene in totaal bij online boeken op jett.com.jo. Wissel geld bij banken, wisselkantoren of hotels, niet bij wisselaars op straat. Als je over land vertrekt, houd dan JOD 10 contant achter de hand voor de vertrekbelasting. Als een betaalautomaat aanbiedt in je eigen valuta af te rekenen, kies dan dinars.",
  "duration": "Regel dit voor je vliegt: een kaart met lage buitenlandkosten, een tweede kaart en wat Amerikaanse dollars of euro's",
  "base": "Geldt overal in Jordanië",
  "season": "Het hele jaar; banken, bedrijven en veel winkels zijn op officiële feestdagen de hele dag dicht",
@@ -97,7 +97,7 @@
   },
   {
    "q": "Is de Jordan Pass de moeite waard?",
-   "a": "Meestal wel, als je Petra bezoekt. Vanaf JOD 70 bevat hij één dag in Petra (los JOD 50). Hij schrapt ook de visumkosten van JOD 40 als je hem vóór aankomst koopt en minstens twee hele nachten (drie dagen) blijft; de gids over inreizen geeft de voorwaarden."
+   "a": "Meestal wel, als je Petra bezoekt. Vanaf JOD 70 bevat hij één dag in Petra (los JOD 50). Hij schrapt ook de visumkosten van JOD 40 als je hem vóór aankomst koopt en minstens drie nachten in Jordanië blijft, zoals de Britse overheid adviseert (het eigen minimum van de website van de pas is twee nachten, drie dagen); de gids over inreizen geeft de voorwaarden."
   }
  ],
  "food": [],
@@ -191,14 +191,13 @@
    "caption": "Specerijen die los per gewicht worden verkocht in een specerijenwinkel in Amman, met prijzen op kleine kaartjes"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "Op mijn laatste dag in Amman, in februari 2018, vroeg ik bij een straatkraam wat een shoarma kostte, en de man zei “65”. Ik dacht dat hij 65 dinar bedoelde en ging in discussie, totdat hij mijn biljet van 1 dinar aannam en me munten teruggaf: de prijs was 0,65 dinar. Kleine prijzen worden vaak zo genoemd, dus vraag het nog een keer voordat je van het ergste uitgaat. In een theewinkel kon ik niet zeggen hoeveel gram ik wilde, dus vroeg ik om voor 3 dinar bedoeïenenthee en kreeg ik een volle draagtas in handen.",
   "alt": "Een overdekt steegje met winkeltjes in Downtown Amman, met riemen en andere koopwaar die buiten hangen"
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

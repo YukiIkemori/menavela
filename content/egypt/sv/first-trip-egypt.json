@@ -1,7 +1,7 @@
 {
  "lang": "sv",
  "source": "first-trip-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Första resan till Egypten",
  "province": "Kairo, Giza, Luxor och Assuan",
  "title": "Första resan till Egypten: sju dagar eller tio, tåg eller Nilkryssning",
@@ -55,7 +55,7 @@
     "Boka de här sakerna i den här ordningen så snart dina datum ligger fast."
    ],
    "bullets": [
-    "**Visumet.** E-visumet kostar USD 30 för en inresa eller USD 65 för flera inresor, betalas med Visa eller Mastercard på visa2egypt.gov.eg, och ansökan måste göras minst 7 dagar innan du reser. [Guiden om inresa](egypt/entry-egypt) förklarar visum vid ankomst som alternativ.",
+    "**Visumet.** E-visumet kostar USD 30 för en inresa eller USD 65 för flera inresor, betalas med Visa eller Mastercard på visa2egypt.gov.eg, och ansökan måste göras minst 7 dagar innan du reser. Pressrapporter beskriver en ändring av Egyptens visumavgifter från januari 2027 som ingen officiell egyptisk sida har bekräftat, så kontrollera avgiften på visa2egypt.gov.eg innan du betalar. [Guiden om inresa](egypt/entry-egypt) förklarar visum vid ankomst som alternativ.",
     "**Kryssningen, för tio dagar.** Avgångsdagen styr resten av rutten, så spika den före flygen.",
     "**Inrikesflygen.** Sjudagarsrutten flyger Kairo–Luxor och Assuan–Kairo, tiodagarsrutten Kairo–Assuan. Priserna för enkel resa på de här sträckorna låg vanligen på omkring USD 80–160 på KAYAKs ruttsidor och varierar med datum.",
     "**Grand Egyptian Museum.** Inträdet sker med en tidsbestämd biljett för ett visst datum och en viss tid, som bokas i förväg på tickets.gem.eg, museets enda officiella biljettsajt. En utländsk vuxen betalar EGP 1 830 och en utländsk student eller ett utländskt barn EGP 920. Biljetterna kan inte återbetalas eller bytas.",
@@ -79,7 +79,7 @@
   {
    "title": "Visum, pass och kontanter vid gränsen",
    "paragraphs": [
-    "De flesta besökare behöver visum: e-visumet, USD 30 för en inresa, betalt med kort minst 7 dagar innan du flyger, eller ett visum vid ankomst för USD 30 kontant, eller USD 36 på flygplatsen i Kairo, med kort i automaterna eller kontant vid bankdiskarna. Ditt pass måste vara giltigt i minst sex månader efter den dag du lämnar Egypten och ha en tom sida; [guiden om inresa](egypt/entry-egypt) tar upp vem som kan köpa vilket visum och den kostnadsfria stämpeln som bara gäller Sinai.",
+    "De flesta besökare behöver visum: e-visumet, USD 30 för en inresa, betalt med kort minst 7 dagar innan du flyger, eller ett visum vid ankomst för USD 30 kontant; på flygplatsen i Kairo kan du också köpa ett digitalt visum för USD 36 med kort i automaterna. Storbritannien kräver ett pass som gäller sex månader från den dag du anländer, med en tom sida, och Egyptens konsulat i London sex månader efter den dag du reser ut, så se till att ditt pass gäller sex månader efter din avresa; [guiden om inresa](egypt/entry-egypt) tar upp vem som kan köpa vilket visum och den kostnadsfria stämpeln som bara gäller Sinai.",
     "Du får föra in eller ta ut upp till EGP 5 000 i egyptiska pund och måste deklarera utländsk valuta värd mer än USD 10 000 vid ankomsten. Polisen kontrollerar id-handlingar regelbundet och ber att få se ditt pass, så ha det med dig. De kan hålla kvar dig om du inte kan visa din id-handling och ditt visum, eller en digital kopia eller papperskopia av dem."
    ]
   },
@@ -115,7 +115,7 @@
   },
   {
    "q": "Behöver jag visum till Egypten?",
-   "a": "De flesta besökare gör det; brittiska passinnehavare, till exempel, behöver normalt visum. E-visumet kostar USD 30 för en inresa, och du måste ansöka minst 7 dagar innan du reser. Brittiska, EU-, amerikanska och vissa andra resenärer kan i stället köpa visum vid ankomst: USD 30 kontant, eller USD 36 på Kairos internationella flygplats, med kort i automaterna eller kontant vid bankdiskarna. [Guiden om inresa](egypt/entry-egypt) har detaljerna."
+   "a": "De flesta besökare gör det; brittiska passinnehavare, till exempel, behöver normalt visum. E-visumet kostar USD 30 för en inresa, och du måste ansöka minst 7 dagar innan du reser. Brittiska, EU-, amerikanska och vissa andra resenärer kan i stället köpa visum vid ankomst: USD 30 kontant, eller på Kairos internationella flygplats ett digitalt visum för USD 36, med kort i automaterna. [Guiden om inresa](egypt/entry-egypt) har detaljerna."
   },
   {
    "q": "Behöver jag boka Grand Egyptian Museum i förväg?",
@@ -293,6 +293,14 @@
   {
    "label": "Airalo: eSIM för Egypten (säljare av eSIM)",
    "supports": "eSIM-paket för Egypten med obegränsad data: 7 dagar USD 32, 10 dagar USD 35."
+  },
+  {
+   "label": "Egyptens e-visumportal (inrikesministeriet): vanliga frågor",
+   "supports": "Avgifter för e-visum för turister: en inresa USD 30, flera inresor USD 65; sidan meddelar ingen avgiftsändring för 2027."
+  },
+  {
+   "label": "Adventure Travel Trade Association (rapport i branschpressen): ändrade visumavgifter för Egypten från januari 2027",
+   "supports": "Pressrapport (24 september 2026, med hänvisning till en nyhetssajt om visum och ett cirkulär från egyptiska resebyråer) om en ändring av Egyptens inresevisumavgifter från 1 januari 2027; de officiella priserna för e-visum hade inte uppdaterats. Citeras bara för att rapporten finns, inte för någon siffra."
   }
  ],
  "airport": {
@@ -322,9 +330,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

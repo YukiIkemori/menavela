@@ -1,7 +1,7 @@
 {
  "lang": "pl",
  "source": "first-trip-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Pierwsza podróż do Egiptu",
  "province": "Kair, Giza, Luksor i Asuan",
  "title": "Pierwsza podróż do Egiptu: siedem czy dziesięć dni, pociąg czy rejs po Nilu",
@@ -55,7 +55,7 @@
     "Zarezerwuj to w tej kolejności, gdy tylko twoje daty są ustalone."
    ],
    "bullets": [
-    "**Wiza.** E-wiza kosztuje USD 30 za jednokrotny wjazd lub USD 65 za wielokrotny, płatne kartą Visa lub Mastercard na stronie visa2egypt.gov.eg, a wniosek trzeba złożyć co najmniej 7 dni przed wyjazdem. [Przewodnik o wjeździe](egypt/entry-egypt) wyjaśnia, jak zamiast tego kupić wizę po przylocie.",
+    "**Wiza.** E-wiza kosztuje USD 30 za jednokrotny wjazd lub USD 65 za wielokrotny, płatne kartą Visa lub Mastercard na stronie visa2egypt.gov.eg, a wniosek trzeba złożyć co najmniej 7 dni przed wyjazdem. Doniesienia prasowe opisują zmianę egipskich opłat wizowych od stycznia 2027 roku, której nie potwierdziła żadna oficjalna egipska strona, więc przed zapłatą sprawdź opłatę na visa2egypt.gov.eg. [Przewodnik o wjeździe](egypt/entry-egypt) wyjaśnia, jak zamiast tego kupić wizę po przylocie.",
     "**Rejs, przy dziesięciu dniach.** Dzień wypłynięcia wyznacza resztę trasy, więc ustal go przed lotami.",
     "**Loty krajowe.** Trasa siedmiodniowa obejmuje loty Kair–Luksor i Asuan–Kair, trasa dziesięciodniowa lot Kair–Asuan. Ceny w jedną stronę na tych trasach wynosiły zwykle około USD 80–160 na stronach tras w serwisie KAYAK i zmieniają się w zależności od daty.",
     "**Wielkie Muzeum Egipskie.** Wstęp jest na bilet na określony dzień i godzinę, rezerwowany z wyprzedzeniem na tickets.gem.eg, jedynej oficjalnej stronie biletowej muzeum. Dorosły cudzoziemiec płaci EGP 1830, a student lub dziecko z zagranicy EGP 920. Biletów nie można zwrócić ani wymienić.",
@@ -79,7 +79,7 @@
   {
    "title": "Wiza, paszport i gotówka na granicy",
    "paragraphs": [
-    "Większość odwiedzających potrzebuje wizy: e-wizy za USD 30 za jednokrotny wjazd, płatnej kartą co najmniej 7 dni przed wylotem, albo wizy po przylocie za USD 30 gotówką lub USD 36 na lotnisku w Kairze, płatnej kartą w automatach lub gotówką w okienkach bankowych. Paszport musi być ważny co najmniej sześć miesięcy od dnia wyjazdu z Egiptu i mieć pustą stronę; [przewodnik o wjeździe](egypt/entry-egypt) wyjaśnia, kto może kupić którą wizę, oraz omawia bezpłatny stempel uprawniający tylko do pobytu na Synaju.",
+    "Większość odwiedzających potrzebuje wizy: e-wizy za USD 30 za jednokrotny wjazd, płatnej kartą co najmniej 7 dni przed wylotem, albo wizy po przylocie za USD 30 gotówką; na lotnisku w Kairze możesz też kupić wizę cyfrową za USD 36, płacąc kartą w automatach. Wielka Brytania wymaga paszportu ważnego sześć miesięcy od dnia przyjazdu, z pustą stroną, a konsulat Egiptu w Londynie – sześć miesięcy od dnia wyjazdu, więc upewnij się, że twój paszport będzie ważny jeszcze sześć miesięcy po wyjeździe; [przewodnik o wjeździe](egypt/entry-egypt) wyjaśnia, kto może kupić którą wizę, oraz omawia bezpłatny stempel uprawniający tylko do pobytu na Synaju.",
     "Możesz wwieźć lub wywieźć do EGP 5000 w funtach egipskich, a obcą walutę o wartości ponad USD 10 000 musisz zgłosić po przylocie. Policja regularnie sprawdza dokumenty i poprosi o pokazanie paszportu, więc noś go przy sobie. Może cię zatrzymać, jeśli nie możesz okazać dokumentu tożsamości i wizy albo ich cyfrowej lub papierowej kopii."
    ]
   },
@@ -115,7 +115,7 @@
   },
   {
    "q": "Czy do Egiptu potrzebuję wizy?",
-   "a": "Większość odwiedzających jej potrzebuje; na przykład posiadacze paszportów brytyjskich zwykle muszą ją mieć. E-wiza kosztuje USD 30 za jednokrotny wjazd, a wniosek musisz złożyć co najmniej 7 dni przed wyjazdem. Podróżni z Wielkiej Brytanii, UE, USA i kilku innych krajów mogą zamiast tego kupić wizę po przylocie: za USD 30 gotówką lub USD 36 w Międzynarodowym Porcie Lotniczym Kair, płacąc kartą w automatach lub gotówką w okienkach bankowych. Szczegóły podaje [przewodnik o wjeździe](egypt/entry-egypt)."
+   "a": "Większość odwiedzających jej potrzebuje; na przykład posiadacze paszportów brytyjskich zwykle muszą ją mieć. E-wiza kosztuje USD 30 za jednokrotny wjazd, a wniosek musisz złożyć co najmniej 7 dni przed wyjazdem. Podróżni z Wielkiej Brytanii, UE, USA i kilku innych krajów mogą zamiast tego kupić wizę po przylocie: za USD 30 gotówką albo w Międzynarodowym Porcie Lotniczym Kair wizę cyfrową za USD 36, płacąc kartą w automatach. Szczegóły podaje [przewodnik o wjeździe](egypt/entry-egypt)."
   },
   {
    "q": "Czy do Wielkiego Muzeum Egipskiego trzeba rezerwować bilety z wyprzedzeniem?",
@@ -293,6 +293,14 @@
   {
    "label": "Airalo: eSIM na Egipt (sprzedawca eSIM)",
    "supports": "Pakiety eSIM na Egipt z nielimitowanymi danymi: USD 32 za 7 dni, USD 35 za 10 dni."
+  },
+  {
+   "label": "Portal e-wiz Egiptu (Ministerstwo Spraw Wewnętrznych): najczęstsze pytania",
+   "supports": "Opłaty za turystyczną e-wizę: jednokrotny wjazd USD 30, wielokrotny wjazd USD 65; strona nie zapowiada żadnej zmiany opłat na 2027 rok."
+  },
+  {
+   "label": "Adventure Travel Trade Association (doniesienie prasy branżowej): zmiana opłat za wizę do Egiptu od stycznia 2027",
+   "supports": "Doniesienie prasowe (24 września 2026, powołujące się na serwis z wiadomościami wizowymi i okólnik egipskich biur podróży) o zmianie opłat za wizę wjazdową do Egiptu od 1 stycznia 2027 roku; oficjalne ceny e-wiz nie zostały zaktualizowane. Cytowane wyłącznie jako dowód, że takie doniesienie istnieje, a nie dla jakiejkolwiek kwoty."
   }
  ],
  "airport": {
@@ -322,9 +330,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

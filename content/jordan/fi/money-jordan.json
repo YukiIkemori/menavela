@@ -1,14 +1,14 @@
 {
  "lang": "fi",
  "source": "money-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Raha Jordaniassa",
  "province": "Amman",
  "title": "Raha Jordaniassa: dinaarit, kortit, automaatit ja mitä maksetaan käteisellä",
  "description": "Miten dinaari ja filsit toimivat, missä kortit ja pankkiautomaatit toimivat, mihin tarvitset käteistä ja mitä viisumi, Jordan Pass, bussit ja kohteet maksavat.",
  "searchIntent": "Raha Jordaniassa: Jordanian dinaari ja filsit, vaihtokurssi, pankkiautomaatit, luottokortit, käteinen, rahanvaihto, Jordan Passin ja viisumin hinnat, bussiliput ja kohteiden pääsymaksut",
  "intro": "Raha-asiat Jordaniassa ovat melko yksinkertaisia: dinaari on vakaa, kortit kelpaavat hotelleissa ja suuremmissa ravintoloissa, ja Ammanissa on runsaasti pankkiautomaatteja. Muutama asia vaatii suunnittelua: hinnat on usein merkitty filseinä, pankkiautomaatteja on harvemmassa kaupunkien ulkopuolella, ja jotkin kulut maksetaan vain käteisellä. Tämä opas kertoo valuutasta ja kurssista, rahanvaihdosta, korteista ja pankkiautomaateista, siitä mitä maksetaan käteisellä sekä viisumin, Jordan Passin, bussien ja tärkeimpien kohteiden hinnoista.",
- "answer": "Jordanian valuutta on dinaari (JOD). Keskuspankin kurssi on 708–710 filsiä Yhdysvaltain dollarilta, joten dinaari on noin USD 1,41:n arvoinen. Ota mukaan kortti, jonka ulkomaankulut ovat pienet, sekä toinen kortti, ja nosta dinaareja pankkiautomaatista Ammanissa tai Queen Alian lentoasemalla. Pankkiautomaatteja on laajalti vain Ammanissa ja muissa suurissa kaupungeissa, joten pidä käteistä taksien, pienten kauppojen, basaarien, Wadi Rumin leirin ja etelän varalta. Jordan Pass maksaa alkaen JOD 70 ja kattaa Petran. Se poistaa myös JOD 40:n viisumimaksun, jos ostat sen ennen saapumista ja viivyt vähintään kaksi kokonaista yötä (kolme päivää). JETTin bussi Ammanin Abdalin asemalta Petraan maksaa JOD 10 paikalta, yhteensä JOD 11 aikuiselta, kun varaat verkossa osoitteessa jett.com.jo. Vaihda rahaa pankeissa, rahanvaihtopisteissä tai hotelleissa, älä katuvaihtajilla. Jos lähdet maitse, pidä JOD 10 käteistä maastapoistumisveroa varten. Kun korttipääte tarjoaa veloitusta kotivaluutassasi, valitse dinaarit.",
+ "answer": "Jordanian valuutta on dinaari (JOD). Keskuspankin kurssi on 708–710 filsiä Yhdysvaltain dollarilta, joten dinaari on noin USD 1,41:n arvoinen. Ota mukaan kortti, jonka ulkomaankulut ovat pienet, sekä toinen kortti, ja nosta dinaareja pankkiautomaatista Ammanissa tai Queen Alian lentoasemalla. Pankkiautomaatteja on laajalti vain Ammanissa ja muissa suurissa kaupungeissa, joten pidä käteistä taksien, pienten kauppojen, basaarien, Wadi Rumin leirin ja etelän varalta. Jordan Pass maksaa alkaen JOD 70 ja kattaa Petran. Se poistaa myös JOD 40:n viisumimaksun, jos ostat sen ennen saapumista ja viivyt vähintään kolme yötä Jordaniassa, kuten Britannian hallitus neuvoo (passisivuston oma vähimmäisaika on kaksi yötä, kolme päivää). JETTin bussi Ammanin Abdalin asemalta Petraan maksaa JOD 10 paikalta, yhteensä JOD 11 aikuiselta, kun varaat verkossa osoitteessa jett.com.jo. Vaihda rahaa pankeissa, rahanvaihtopisteissä tai hotelleissa, älä katuvaihtajilla. Jos lähdet maitse, pidä JOD 10 käteistä maastapoistumisveroa varten. Kun korttipääte tarjoaa veloitusta kotivaluutassasi, valitse dinaarit.",
  "duration": "Järjestä ennen lentoa: kortti, jonka ulkomaankulut ovat pienet, toinen kortti ja vähän Yhdysvaltain dollareita tai euroja",
  "base": "Pätee kaikkialla Jordaniassa",
  "season": "Ympäri vuoden; pankit, yritykset ja monet kaupat ovat suljettuina koko päivän yleisinä vapaapäivinä",
@@ -97,7 +97,7 @@
   },
   {
    "q": "Kannattaako Jordan Pass?",
-   "a": "Yleensä, jos käyt Petrassa. Alkaen JOD 70 se sisältää yhden päivän Petrassa (erikseen JOD 50). Se poistaa myös JOD 40:n viisumimaksun, jos ostat sen ennen saapumista ja viivyt vähintään kaksi kokonaista yötä (kolme päivää); maahantulo-oppaassa on ehdot."
+   "a": "Yleensä, jos käyt Petrassa. Alkaen JOD 70 se sisältää yhden päivän Petrassa (erikseen JOD 50). Se poistaa myös JOD 40:n viisumimaksun, jos ostat sen ennen saapumista ja viivyt vähintään kolme yötä Jordaniassa, kuten Britannian hallitus neuvoo (passisivuston oma vähimmäisaika on kaksi yötä, kolme päivää); maahantulo-oppaassa on ehdot."
   }
  ],
  "food": [],
@@ -191,14 +191,13 @@
    "caption": "Irtomausteita myydään painon mukaan ammanilaisessa maustekaupassa, hinnat pienissä lapuissa"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "Viimeisenä päivänäni Ammanissa helmikuussa 2018 kysyin katukojulta shawarman hintaa, ja mies sanoi ”65”. Luulin hänen tarkoittavan 65:tä dinaaria ja väittelin vastaan, kunnes hän otti 1 dinaarin setelini ja antoi minulle kolikoita takaisin: hinta oli 0,65 dinaaria. Pienet hinnat sanotaan usein tällä tavalla, joten kysy uudestaan, ennen kuin oletat pahinta. Teekaupassa en osannut sanoa, kuinka monta grammaa halusin, joten pyysin beduiiniteetä 3 dinaarilla ja sain käteeni täyden kantokassin.",
   "alt": "Katettu pikkukauppojen kuja Ammanin keskustassa, kauppojen edessä roikkuu vöitä ja muuta tavaraa"
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

@@ -1,14 +1,14 @@
 {
  "lang": "es",
  "source": "best-time-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "La mejor época para visitar Turquía",
  "province": "Turquía",
  "title": "La mejor época para visitar Turquía: tiempo, mar y festivos mes a mes",
  "description": "Cuándo ir a Turquía: primavera y otoño para Estambul, Capadocia y Éfeso, de junio a octubre para el mar, nieve y globos en invierno, y los festivos de 2027.",
  "searchIntent": "Los mejores meses para visitar Turquía: primavera y otoño para Estambul, Capadocia y Éfeso, la temporada de mar en la Costa Turquesa, el calor del verano, la nieve de Capadocia y las cancelaciones de globos, fechas del Ramadán y de los bayram de 2027.",
  "intro": "La ruta clásica por Turquía cruza tres climas en una semana: los inviernos húmedos y suaves y los veranos cálidos de Estambul, la meseta alta y seca de Capadocia, con sus inviernos nevados y sus frescas noches de verano, y las calurosas costas del Egeo y del Mediterráneo. Esta guía valora cada mes para un viaje de siete o diez días por Estambul, Capadocia, Éfeso y Pamukkale con unos días en la Costa Turquesa, y añade los festivos que llenan autobuses, vuelos y hoteles.",
- "answer": "Para la ruta completa, ve en **abril–mayo o de finales de septiembre a octubre** y reserva seis noches (tres en Estambul, dos en Göreme, una en Selçuk) con el plan de siete días. Añade la Costa Turquesa de junio a octubre, cuando el Mediterráneo tiene una media de 23,9 °C a 28,1 °C. Reserva primero los vuelos nacionales y el globo, y después las habitaciones. Reserva pronto si tus fechas coinciden con el **Ramazan Bayramı (del 9 al 11 de marzo de 2027)** o el **Kurban Bayramı (del 16 al 19 de mayo de 2027)**. Las entradas a los yacimientos del Ministerio de Cultura y Turismo tienen precio en euros todo el año: el Museo al Aire Libre de Göreme cuesta 20 € y Éfeso 40 €. Los meses más tranquilos son de noviembre a marzo fuera de los festivos, con entre 2,2 y 2,8 millones de visitantes extranjeros al mes en 2025, frente a 7,1 millones en julio. Julio y agosto son además los meses más calurosos en Éfeso y Pamukkale.",
+ "answer": "Para la ruta completa, ve en **abril–mayo o de finales de septiembre a octubre** y reserva seis noches (tres en Estambul, dos en Göreme, una en Selçuk) con el plan de siete días. Añade la Costa Turquesa de junio a octubre, cuando el Mediterráneo tiene una media de 23,9 °C a 28,1 °C. Reserva primero los vuelos nacionales y el globo, y después las habitaciones. Reserva pronto si tus fechas coinciden con el **Ramazan Bayramı (del 9 al 11 de marzo de 2027)** o el **Kurban Bayramı (del 16 al 19 de mayo de 2027)**. Las entradas a los yacimientos del Ministerio de Cultura y Turismo tienen precio en euros todo el año: el Museo al Aire Libre de Göreme cuesta 20 € y Éfeso 40 €, y suben a 22 € y 45 € el 1 de abril de 2027. Los meses más tranquilos son de noviembre a marzo fuera de los festivos, con entre 2,2 y 2,8 millones de visitantes extranjeros al mes en 2025, frente a 7,1 millones en julio. Julio y agosto son además los meses más calurosos en Éfeso y Pamukkale.",
  "duration": "De 7 a 10 días en la ruta de Estambul, Capadocia y el Egeo",
  "base": "Estambul, Göreme en Capadocia y Selçuk, con Pamukkale y Fethiye en la ruta de diez días",
  "season": "Abril–mayo y de finales de septiembre a octubre van bien para toda la ruta; de junio a octubre es la temporada de mar en la Costa Turquesa y de junio a septiembre en el Egeo; julio y agosto son los meses más calurosos; de diciembre a febrero llegan la nieve y la mayoría de las cancelaciones de globos en Capadocia.",
@@ -253,6 +253,10 @@
   {
    "label": "Vigo Tours: excursión en barco a Kekova desde Kaş",
    "supports": "Temporada (periodo de validez) del 1 de abril al 31 de octubre de 2027."
+  },
+  {
+   "label": "Ministerio de Cultura y Turismo: tarifa de entradas de 2027 (Lista I, a través de TÜRSAB)",
+   "supports": "Precios para visitantes extranjeros en la tarifa de 2027 (decisiones 208 del 27 de agosto de 2026 y 210 del 4 de septiembre de 2026, oficio del ministerio E-21871808-166.06.99-8860139): #291 Göreme Örenyeri: 22 € desde el 1.04.2027; #183 Efes Örenyeri (Dijital Müze ile birlikte): 45 € desde el 1.04.2027."
   }
  ],
  "airport": {
@@ -278,9 +282,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

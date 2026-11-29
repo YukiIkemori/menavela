@@ -1,7 +1,7 @@
 {
  "lang": "it",
  "source": "first-trip-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Primo viaggio in Egitto",
  "province": "Il Cairo, Giza, Luxor e Assuan",
  "title": "Primo viaggio in Egitto: sette o dieci giorni, treno o crociera sul Nilo",
@@ -55,7 +55,7 @@
     "Prenotate queste cose in quest'ordine, non appena le vostre date sono fissate."
    ],
    "bullets": [
-    "**Il visto.** Il visto elettronico costa USD 30 per un ingresso singolo o USD 65 per ingressi multipli, pagato con Visa o Mastercard su visa2egypt.gov.eg, e la domanda va presentata almeno 7 giorni prima della partenza. La [guida all'ingresso](egypt/entry-egypt) spiega invece il visto all'arrivo.",
+    "**Il visto.** Il visto elettronico costa USD 30 per un ingresso singolo o USD 65 per ingressi multipli, pagato con Visa o Mastercard su visa2egypt.gov.eg, e la domanda va presentata almeno 7 giorni prima della partenza. Alcuni articoli di stampa riferiscono di una modifica delle tariffe dei visti egiziani a partire da gennaio 2027 che nessuna pagina ufficiale egiziana ha confermato, quindi verificate l'importo su visa2egypt.gov.eg prima di pagare. La [guida all'ingresso](egypt/entry-egypt) spiega invece il visto all'arrivo.",
     "**La crociera, per i dieci giorni.** Il giorno di partenza determina il resto dell'itinerario, quindi fissatelo prima dei voli.",
     "**I voli interni.** L'itinerario di sette giorni vola dal Cairo a Luxor e da Assuan al Cairo, quello di dieci giorni dal Cairo ad Assuan. Le tariffe di sola andata su queste tratte andavano di solito da circa USD 80 a 160 sulle pagine delle rotte di KAYAK, e cambiano secondo la data.",
     "**Il Grande Museo Egizio.** L'ingresso è con biglietto a orario per una data e un'ora stabilite, prenotato in anticipo su tickets.gem.eg, l'unico sito ufficiale di biglietteria del museo. Un adulto straniero paga EGP 1.830 e uno studente o un bambino straniero EGP 920. I biglietti non possono essere rimborsati né cambiati.",
@@ -79,7 +79,7 @@
   {
    "title": "Visto, passaporto e contanti alla frontiera",
    "paragraphs": [
-    "La maggior parte dei visitatori ha bisogno di un visto: il visto elettronico, USD 30 per un ingresso singolo pagato con carta almeno 7 giorni prima del volo, oppure un visto all'arrivo per USD 30 in contanti, o USD 36 all'aeroporto del Cairo, con carta ai distributori automatici o in contanti agli sportelli bancari. Il passaporto deve essere valido per almeno sei mesi oltre il giorno in cui lasciate l'Egitto e avere una pagina libera; la [guida all'ingresso](egypt/entry-egypt) spiega chi può acquistare quale visto e il timbro gratuito valido solo per il Sinai.",
+    "La maggior parte dei visitatori ha bisogno di un visto: il visto elettronico, USD 30 per un ingresso singolo pagato con carta almeno 7 giorni prima del volo, oppure un visto all'arrivo per USD 30 in contanti; all'aeroporto del Cairo potete anche acquistare un visto digitale da USD 36, con carta ai distributori automatici. Il Regno Unito chiede un passaporto valido sei mesi dal giorno dell'arrivo, con una pagina libera, e il consolato egiziano a Londra sei mesi oltre il giorno della partenza, quindi assicuratevi che il vostro sia valido sei mesi dopo la partenza; la [guida all'ingresso](egypt/entry-egypt) spiega chi può acquistare quale visto e il timbro gratuito valido solo per il Sinai.",
     "Potete portare in entrata o in uscita fino a EGP 5.000 in sterline egiziane, e dovete dichiarare all'arrivo la valuta estera di valore superiore a USD 10.000. La polizia controlla regolarmente i documenti e vi chiederà di mostrare il passaporto, quindi portatelo con voi. Gli agenti possono trattenervi se non siete in grado di mostrare il documento d'identità e il visto, oppure una loro copia digitale o cartacea."
    ]
   },
@@ -115,7 +115,7 @@
   },
   {
    "q": "Serve un visto per l'Egitto?",
-   "a": "Alla maggior parte dei visitatori sì; ai titolari di passaporto britannico, per esempio, serve normalmente. Il visto elettronico costa USD 30 per un ingresso singolo, e dovete fare domanda almeno 7 giorni prima della partenza. I viaggiatori britannici, dell'UE, statunitensi e di alcuni altri paesi possono invece acquistare un visto all'arrivo: USD 30 in contanti, o USD 36 all'aeroporto internazionale del Cairo, con carta ai distributori automatici o in contanti agli sportelli bancari. La [guida all'ingresso](egypt/entry-egypt) fornisce i dettagli."
+   "a": "Alla maggior parte dei visitatori sì; ai titolari di passaporto britannico, per esempio, serve normalmente. Il visto elettronico costa USD 30 per un ingresso singolo, e dovete fare domanda almeno 7 giorni prima della partenza. I viaggiatori britannici, dell'UE, statunitensi e di alcuni altri paesi possono invece acquistare un visto all'arrivo: USD 30 in contanti, oppure all'aeroporto internazionale del Cairo un visto digitale da USD 36, con carta ai distributori automatici. La [guida all'ingresso](egypt/entry-egypt) fornisce i dettagli."
   },
   {
    "q": "Bisogna prenotare in anticipo il Grande Museo Egizio?",
@@ -293,6 +293,14 @@
   {
    "label": "Airalo: eSIM per l'Egitto (venditore di eSIM)",
    "supports": "Pacchetti eSIM per l'Egitto con dati illimitati: 7 giorni USD 32, 10 giorni USD 35."
+  },
+  {
+   "label": "Portale del visto elettronico egiziano (Ministero dell'Interno): domande frequenti",
+   "supports": "Tariffe del visto elettronico turistico: ingresso singolo USD 30, ingressi multipli USD 65; la pagina non annuncia alcuna modifica delle tariffe per il 2027."
+  },
+  {
+   "label": "Adventure Travel Trade Association (articolo della stampa di settore): modifica delle tariffe dei visti per l'Egitto da gennaio 2027",
+   "supports": "Articolo di stampa (24 settembre 2026, che cita un sito di notizie sui visti e una circolare delle agenzie di viaggio egiziane) su una modifica delle tariffe del visto d'ingresso in Egitto a partire dal 1° gennaio 2027; i prezzi ufficiali del visto elettronico non erano stati aggiornati. Citato solo per l'esistenza dell'articolo, non per alcuna cifra."
   }
  ],
  "airport": {
@@ -322,9 +330,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

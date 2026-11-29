@@ -1,7 +1,7 @@
 {
  "lang": "pl",
  "source": "petra",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Petra",
  "province": "Ma'an",
  "title": "Petra: Siq, Skarbiec i Klasztor w dwa dni",
@@ -50,7 +50,7 @@
    "title": "Bilety, godziny otwarcia i Petra by Night",
    "paragraphs": [
     "Odwiedzający, którzy spędzają w Jordanii co najmniej jedną noc, płacą **JOD 50 za jeden dzień, JOD 55 za dwa dni i JOD 60 za trzy**; bilety dwu- i trzydniowe trzeba wykorzystać w kolejne dni. Odwiedzający, który nie nocuje w Jordanii, płaci JOD 90 za jeden dzień. Dzieci poniżej 12 lat wchodzą za dnia bezpłatnie, a kasa prosi o paszport. Płać gotówką w dinarach jordańskich lub kartą Visa w centrum dla odwiedzających albo kup bilet online przez Petra Pass, stronę biletową zarządu. Posiadacze biletu za JOD 50 mogą przedłużyć wizytę za JOD 5 w centrum dla odwiedzających.",
-    "**Jordan Pass** obejmuje Petrę: Wanderer za JOD 70 daje jeden dzień, Explorer za JOD 75 dwa kolejne dni, a Expert za JOD 80 trzy, z bezpłatnym wstępem do ponad 40 atrakcji. Karta zwalnia też z opłaty za wizę turystyczną w wysokości JOD 40, jeśli kupisz ją przed przyjazdem i zostaniesz w Jordanii co najmniej dwie pełne noce (trzy dni). Jeśli wyjedziesz wcześniej, urząd imigracyjny poprosi cię o zapłacenie opłaty przy wyjeździe. Wszystkie zakupy Jordan Passa są ostateczne. Na dwa dni w Petrze z nocą w Wadi Rum Explorer za JOD 75 zastępuje bilet dwudniowy (JOD 55), opłatę wizową (JOD 40) i wstęp do Wadi Rum (JOD 5), które razem dają JOD 100. [Przewodnik po zasadach wjazdu](jordan/entry-jordan) wyjaśnia kwestie wizowe.",
+    "**Jordan Pass** obejmuje Petrę: Wanderer za JOD 70 daje jeden dzień, Explorer za JOD 75 dwa kolejne dni, a Expert za JOD 80 trzy, z bezpłatnym wstępem do ponad 40 atrakcji. Karta zwalnia też z opłaty za wizę turystyczną w wysokości JOD 40, jeśli kupisz ją przed przyjazdem i zostaniesz w Jordanii co najmniej trzy noce, jak zaleca rząd Wielkiej Brytanii (sama strona karty wymaga minimum dwóch nocy, czyli trzech dni). Jeśli wyjedziesz wcześniej, urząd imigracyjny poprosi cię o zapłacenie opłaty przy wyjeździe. Wszystkie zakupy Jordan Passa są ostateczne. Na dwa dni w Petrze z nocą w Wadi Rum Explorer za JOD 75 zastępuje bilet dwudniowy (JOD 55), opłatę wizową (JOD 40) i wstęp do Wadi Rum (JOD 5), które razem dają JOD 100. [Przewodnik po zasadach wjazdu](jordan/entry-jordan) wyjaśnia kwestie wizowe.",
     "Do 1 marca 2027 roku stanowisko i centrum dla odwiedzających są otwarte od 06:30 do 17:00; letnie godziny od 2 marca sprawdź na visitpetra.jo (latem 2026 roku było to od 06:00 do 18:00). Opuść park przed zamknięciem: brytyjskie MSZ ostrzega, że odwiedzającym zastanym w środku poza godzinami otwarcia grozi aresztowanie. Muzeum Petry, trzy minuty pieszo od głównej bramy, jest otwarte codziennie od 08:30 do 19:30; w jego pięciu salach znajduje się 280 przedmiotów związanych z życiem Nabatejczyków.",
     "**Petra by Night** odbywa się w każdą niedzielę, poniedziałek, wtorek, środę i czwartek od 20:30 do około 22:30: to spacer ścieżką ze świec przez Siq do Skarbca, który zostaje wtedy oświetlony projekcjami i opatrzony narracją. Pokaz kosztuje JOD 30 za osobę, a dzieci poniżej 10 lat wchodzą bezpłatnie. Aby kupić bilet, potrzebujesz dziennego biletu do Petry lub Jordan Passa. Biuro Petra by Night w centrum dla odwiedzających sprzedaje bilety tylko w dniu pokazu, a każdy bilet jest ważny tylko w dniu wystawienia. Przyjdź dziesięć minut wcześniej.",
     "Licencjonowanych przewodników rezerwuje się w centrum dla odwiedzających: JOD 50 za główny szlak, JOD 100 za główny szlak z Wysokim Miejscem lub z Klasztorem. Wózki golfowe czekają przy centrum dla odwiedzających bez rezerwacji i kursują codziennie od 07:00 do 18:00: JOD 15 w jedną stronę między centrum dla odwiedzających a Skarbcem lub JOD 25 w obie strony oraz JOD 10 w jedną stronę lub JOD 15 w obie strony między teatrem a Kasr al-Bint. Z punktów widokowych na urwiskach naprzeciw Skarbca patrzysz z góry na jego fasadę: JOD 10 za te punkty lub JOD 15 za wszystkie punkty widokowe PDTRA, codziennie od 06:30 do 17:00. Na terenie parku korzystaj tylko z licencjonowanego transportu i nie lataj dronem bez zezwolenia."
@@ -295,6 +295,10 @@
   {
    "label": "Visit Petra (PDTRA): Loran's Kitchen",
    "supports": "Loran's Kitchen, znana jako Disco Bakery: pieczenie chleba taboun, a potem śniadanie w lokalnym stylu."
+  },
+  {
+   "label": "Brytyjskie MSZ (FCDO): Jordania – warunki wjazdu",
+   "supports": "Turyści, którzy spędzą w Jordanii co najmniej 3 noce, mogą przed przyjazdem kupić online Jordan Pass; kosztuje on od JOD 70 do 80 i obejmuje opłatę wizową."
   }
  ],
  "airport": {
@@ -327,14 +331,13 @@
    "caption": "Teatr wykuty w skale"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "W lutym 2018 roku spędziłem dwie noce w Wadi Musie i przez trzy dni wchodziłem do Petry. Pierwszego dnia doszedłem aż do Klasztoru. Myślałem, że jestem już prawie na miejscu, kiedy w kawiarni na podejściu powiedziano mi, że to dopiero połowa drogi, ale fasada na górze sprawiła, że zapomniałem o nogach. Następnego ranka o godzinie otwarcia jako pierwszy przeszedłem przez bramę i miałem Siq i Skarbiec tylko dla siebie, dopóki nie przyszedł mężczyzna z kawiarni i nie zrobił mi zdjęcia. Ta pusta godzina była najlepsza z całej podróży.",
   "alt": "Skarbiec w Petrze rano, przed nim stoi osiodłany wielbłąd"
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

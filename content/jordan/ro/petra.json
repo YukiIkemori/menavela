@@ -1,7 +1,7 @@
 {
  "lang": "ro",
  "source": "petra",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Petra",
  "province": "Ma'an",
  "title": "Petra în două zile: Siq-ul, Tezaurul și Mănăstirea",
@@ -50,7 +50,7 @@
    "title": "Bilete, program și Petra by Night",
    "paragraphs": [
     "Vizitatorii care petrec cel puțin o noapte în Iordania plătesc **JOD 50 pentru o zi, JOD 55 pentru două zile și JOD 60 pentru trei**; biletele de două și trei zile trebuie folosite în zile consecutive. Un vizitator care nu înnoptează în Iordania plătește JOD 90 pentru o zi. Copiii sub 12 ani intră gratuit ziua, iar casa de bilete vă cere pașaportul. Plătiți în numerar, în dinari iordanieni, sau cu cardul Visa la Centrul pentru Vizitatori, ori cumpărați online prin Petra Pass, site-ul de bilete al autorității. Posesorii unui bilet de JOD 50 își pot prelungi vizita pentru JOD 5 la Centrul pentru Vizitatori.",
-    "**Jordan Pass** include Petra: Wanderer, la JOD 70, oferă o zi, Explorer, la JOD 75, două zile consecutive, iar Expert, la JOD 80, trei, cu intrare gratuită la peste 40 de obiective. Permisul vă scutește și de taxa de viză turistică de JOD 40 dacă îl cumpărați înainte de sosire și stați cel puțin două nopți întregi (trei zile) în Iordania. Dacă plecați mai devreme, serviciul de imigrare vă cere să plătiți taxa la plecare. Toate vânzările Jordan Pass sunt definitive. Pentru două zile în Petra cu o noapte în Wadi Rum, Explorer, la JOD 75, înlocuiește biletul de două zile (JOD 55), taxa de viză (JOD 40) și intrarea în Wadi Rum (JOD 5), care însumează JOD 100. [Ghidul despre intrarea în țară](jordan/entry-jordan) explică partea legată de viză.",
+    "**Jordan Pass** include Petra: Wanderer, la JOD 70, oferă o zi, Explorer, la JOD 75, două zile consecutive, iar Expert, la JOD 80, trei, cu intrare gratuită la peste 40 de obiective. Permisul vă scutește și de taxa de viză turistică de JOD 40 dacă îl cumpărați înainte de sosire și stați cel puțin trei nopți în Iordania, așa cum recomandă guvernul Regatului Unit (minimul stabilit chiar de site-ul permisului este de două nopți, trei zile). Dacă plecați mai devreme, serviciul de imigrare vă cere să plătiți taxa la plecare. Toate vânzările Jordan Pass sunt definitive. Pentru două zile în Petra cu o noapte în Wadi Rum, Explorer, la JOD 75, înlocuiește biletul de două zile (JOD 55), taxa de viză (JOD 40) și intrarea în Wadi Rum (JOD 5), care însumează JOD 100. [Ghidul despre intrarea în țară](jordan/entry-jordan) explică partea legată de viză.",
     "Până la 1 martie 2027, situl și Centrul pentru Vizitatori sunt deschise de la 06:30 la 17:00; verificați programul de vară începând cu 2 martie pe visitpetra.jo (în vara lui 2026 a fost de la 06:00 la 18:00). Părăsiți parcul înainte de închidere: Ministerul de Externe britanic avertizează că vizitatorii găsiți înăuntru în afara programului riscă arestarea. Muzeul Petra, la trei minute de mers pe jos de intrarea principală, este deschis în fiecare zi de la 08:30 la 19:30; cele cinci săli ale sale adăpostesc 280 de obiecte despre viața nabateenilor.",
     "**Petra by Night** are loc în fiecare duminică, luni, marți, miercuri și joi, de la 20:30 până la aproximativ 22:30: o plimbare pe o cărare de lumânări prin Siq până la Tezaur, care este apoi luminat cu proiecții și narațiune. Spectacolul costă JOD 30 de persoană, iar copiii sub 10 ani intră gratuit. Pentru a cumpăra un bilet aveți nevoie de un bilet de zi pentru Petra sau de un Jordan Pass. Biroul Petra by Night din Centrul pentru Vizitatori vinde bilete doar în ziua respectivă, iar fiecare bilet este valabil doar în ziua în care a fost emis. Veniți cu zece minute mai devreme.",
     "Ghizii autorizați se rezervă la Centrul pentru Vizitatori: JOD 50 pentru traseul principal, JOD 100 pentru traseul principal cu Locul Înalt sau cu Mănăstirea. Mașinuțele de golf așteaptă la Centrul pentru Vizitatori fără rezervare și circulă zilnic de la 07:00 la 18:00: JOD 15 un drum între Centrul pentru Vizitatori și Tezaur sau JOD 25 dus-întors și JOD 10 un drum sau JOD 15 dus-întors între Teatru și Qasr al-Bint. De la punctele de belvedere de pe falezele din fața Tezaurului priviți de sus spre fațada sa: JOD 10 pentru aceste puncte de belvedere sau JOD 15 pentru toate punctele de belvedere ale PDTRA, zilnic de la 06:30 la 17:00. Folosiți doar transport autorizat în interiorul parcului și nu zburați cu drona fără autorizație."
@@ -295,6 +295,10 @@
   {
    "label": "Visit Petra (PDTRA): Loran's Kitchen",
    "supports": "Loran's Kitchen, cunoscut drept Disco Bakery: coacere de pâine taboun, urmată de un mic dejun cultural."
+  },
+  {
+   "label": "FCDO (Regatul Unit): condiții de intrare în Iordania",
+   "supports": "Turiștii care vor sta cel puțin 3 nopți în Iordania pot solicita online un Jordan Pass înainte de sosire; costă JOD 70-80 și include taxa de viză."
   }
  ],
  "airport": {
@@ -327,14 +331,13 @@
    "caption": "Teatrul tăiat în stâncă"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "În februarie 2018 am stat două nopți în Wadi Musa și am intrat în Petra în trei zile diferite. În prima zi am mers mai departe, până la Mănăstire. Credeam că sunt aproape acolo când, la o cafenea de pe urcuș, mi s-a spus că sunt abia la jumătatea drumului, dar fațada de sus m-a făcut să uit de picioare. A doua zi dimineața am fost primul om care a trecut de poartă la ora deschiderii și am avut Siq-ul și Tezaurul doar pentru mine, până când a sosit un bărbat de la cafenea și mi-a făcut o fotografie. Ora aceea fără nimeni a fost cea mai frumoasă din toată călătoria.",
   "alt": "Tezaurul de la Petra dimineața, cu o cămilă înșeuată stând în fața lui"
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

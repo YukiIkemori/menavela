@@ -1,7 +1,7 @@
 {
  "lang": "es",
  "source": "first-trip-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Primer viaje a Egipto",
  "province": "El Cairo, Guiza, Luxor y Asuán",
  "title": "Primer viaje a Egipto: siete o diez días, tren o crucero por el Nilo",
@@ -55,7 +55,7 @@
     "Reserva esto por orden, en cuanto tengas las fechas fijadas."
    ],
    "bullets": [
-    "**El visado.** El visado electrónico cuesta 30 USD para una sola entrada o 65 USD para entradas múltiples, se paga con Visa o Mastercard en visa2egypt.gov.eg, y la solicitud debe hacerse como mínimo 7 días antes de salir. La [guía de entrada](egypt/entry-egypt) explica la alternativa del visado a la llegada.",
+    "**El visado.** El visado electrónico cuesta 30 USD para una sola entrada o 65 USD para entradas múltiples, se paga con Visa o Mastercard en visa2egypt.gov.eg, y la solicitud debe hacerse como mínimo 7 días antes de salir. Algunas noticias de prensa describen un cambio en las tasas de visado de Egipto a partir de enero de 2027 que ninguna página oficial egipcia ha confirmado, así que comprueba la tasa en visa2egypt.gov.eg antes de pagar. La [guía de entrada](egypt/entry-egypt) explica la alternativa del visado a la llegada.",
     "**El crucero, en el viaje de diez días.** El día de salida determina el resto de la ruta, así que fíjalo antes que los vuelos.",
     "**Los vuelos nacionales.** La ruta de siete días vuela de El Cairo a Luxor y de Asuán a El Cairo; la de diez días, de El Cairo a Asuán. Las tarifas de solo ida en estas rutas solían rondar de 80 a 160 USD en las páginas de rutas de KAYAK, y cambian según la fecha.",
     "**El Gran Museo Egipcio.** La entrada es con billete de horario fijo para una fecha y una hora concretas, reservado con antelación en tickets.gem.eg, la única web oficial de venta de entradas del museo. Un adulto extranjero paga 1.830 EGP, y un estudiante o un niño extranjero, 920 EGP. Las entradas no se pueden reembolsar ni cambiar.",
@@ -79,7 +79,7 @@
   {
    "title": "Visado, pasaporte y efectivo en la frontera",
    "paragraphs": [
-    "La mayoría de los visitantes necesitan visado: el visado electrónico, de 30 USD para una sola entrada, pagado con tarjeta como mínimo 7 días antes de volar, o un visado a la llegada por 30 USD en efectivo, o 36 USD en el aeropuerto de El Cairo, con tarjeta en las máquinas o en efectivo en los mostradores bancarios. Tu pasaporte debe tener una validez de al menos seis meses a partir del día en que salgas de Egipto y una página en blanco; la [guía de entrada](egypt/entry-egypt) explica quién puede obtener cada visado y el sello gratuito válido solo para el Sinaí.",
+    "La mayoría de los visitantes necesitan visado: el visado electrónico, de 30 USD para una sola entrada, pagado con tarjeta como mínimo 7 días antes de volar, o un visado a la llegada por 30 USD en efectivo; en el aeropuerto de El Cairo también puedes comprar un visado digital por 36 USD con tarjeta en las máquinas. El Reino Unido pide un pasaporte válido seis meses desde el día de llegada, con una página en blanco, y el consulado de Egipto en Londres, seis meses más allá del día de salida, así que asegúrate de que el tuyo sea válido seis meses después de tu salida; la [guía de entrada](egypt/entry-egypt) explica quién puede obtener cada visado y el sello gratuito válido solo para el Sinaí.",
     "Puedes entrar o salir con hasta 5.000 EGP en libras egipcias, y debes declarar a la llegada las divisas por valor de más de 10.000 USD. La policía comprueba la documentación con frecuencia y te pedirá el pasaporte, así que llévalo encima. Pueden detenerte si no puedes mostrar tu documento de identidad y tu visado, o una copia digital o en papel."
    ]
   },
@@ -115,7 +115,7 @@
   },
   {
    "q": "¿Necesito visado para Egipto?",
-   "a": "La mayoría de los visitantes sí; los titulares de pasaporte británico, por ejemplo, normalmente lo necesitan. El visado electrónico cuesta 30 USD para una sola entrada, y debes solicitarlo como mínimo 7 días antes de salir. Los viajeros británicos, de la UE, de EE. UU. y de algunos otros países pueden comprar en su lugar un visado a la llegada: 30 USD en efectivo, o 36 USD en el Aeropuerto Internacional de El Cairo, con tarjeta en las máquinas o en efectivo en los mostradores bancarios. La [guía de entrada](egypt/entry-egypt) da los detalles."
+   "a": "La mayoría de los visitantes sí; los titulares de pasaporte británico, por ejemplo, normalmente lo necesitan. El visado electrónico cuesta 30 USD para una sola entrada, y debes solicitarlo como mínimo 7 días antes de salir. Los viajeros británicos, de la UE, de EE. UU. y de algunos otros países pueden comprar en su lugar un visado a la llegada: 30 USD en efectivo o, en el Aeropuerto Internacional de El Cairo, un visado digital por 36 USD, con tarjeta en las máquinas. La [guía de entrada](egypt/entry-egypt) da los detalles."
   },
   {
    "q": "¿Tengo que reservar el Gran Museo Egipcio con antelación?",
@@ -293,6 +293,14 @@
   {
    "label": "Airalo: eSIM para Egipto (vendedor de eSIM)",
    "supports": "Paquetes de eSIM para Egipto con datos ilimitados: 7 días 32 USD, 10 días 35 USD."
+  },
+  {
+   "label": "Portal del visado electrónico de Egipto (Ministerio del Interior): preguntas frecuentes",
+   "supports": "Tasas del visado electrónico de turista: entrada única USD 30, entradas múltiples USD 65; la página no anuncia ningún cambio de tasas para 2027."
+  },
+  {
+   "label": "Adventure Travel Trade Association (noticia de prensa del sector): cambio en la tasa del visado de Egipto a partir de enero de 2027",
+   "supports": "Noticia de prensa (24 de septiembre de 2026, que cita una web de noticias sobre visados y una circular de las agencias de viajes egipcias) sobre un cambio en las tasas del visado de entrada a Egipto a partir del 1 de enero de 2027; los precios oficiales del visado electrónico no se habían actualizado. Se cita solo por la existencia de la noticia, no por ninguna cifra."
   }
  ],
  "airport": {
@@ -322,9 +330,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

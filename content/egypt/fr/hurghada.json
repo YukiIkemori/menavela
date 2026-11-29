@@ -1,7 +1,7 @@
 {
  "lang": "fr",
  "source": "hurghada",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Hurghada",
  "province": "Mer Rouge",
  "title": "Hurghada : où dormir, bateaux pour Giftun, plongée et Louxor depuis la côte",
@@ -87,7 +87,7 @@
    "title": "Y aller : l'aéroport de Hurghada et le transfert",
    "paragraphs": [
     "**L'aéroport international de Hurghada (HRG)** se trouve en périphérie de la ville et c'est le deuxième aéroport le plus fréquenté d'Égypte. Environ 60 vols par jour, assurés par 80 compagnies, y arrivent de 160 villes, et le vol depuis les grandes capitales européennes dure environ quatre heures ; EgyptAir dessert aussi Hurghada. Uber et Careem prennent tous deux en charge à l'aéroport et affichent le prix dans l'application avant que vous confirmiez ; les courses Uber depuis l'aéroport durent en moyenne 18 minutes. La plupart des hôtels et des voyagistes proposent aussi un transfert : demandez-en le prix lorsque vous réservez la chambre ; El Gouna est à moins de 40 minutes, et les complexes de Sahl Hasheesh se trouvent au sud de l'aéroport.",
-    "Si vous avez besoin d'un visa, le plus simple est un e-visa avant le départ. Un visa à l'arrivée est vendu dans les aéroports agréés pour 30 USD en espèces, valable jusqu'à 30 jours ; notre [guide des formalités d'entrée](egypt/entry-egypt) explique qui a besoin de quel visa et où il est vendu. Le tampon d'entrée gratuit de 15 jours pour le Sud-Sinaï ne couvre pas Hurghada, qui se trouve sur la côte continentale.",
+    "Si vous avez besoin d'un visa, le plus simple est un e-visa avant le départ. Un visa à l'arrivée est vendu dans les aéroports agréés pour 30 USD en espèces, valable jusqu'à 30 jours. Des articles de presse font état d'une modification des frais de visa égyptiens à partir de janvier 2027, qu'aucune page officielle égyptienne n'a confirmée ; vérifiez donc le montant sur visa2egypt.gov.eg avant de payer. Notre [guide des formalités d'entrée](egypt/entry-egypt) explique qui a besoin de quel visa et où il est vendu. Le tampon d'entrée gratuit de 15 jours pour le Sud-Sinaï ne couvre pas Hurghada, qui se trouve sur la côte continentale.",
     "Go Bus exploite des autocars interurbains, des limousines et des navettes vers El Gouna, et SIXT gère les taxis et les e-cabs d'El Gouna, à réserver par votre hôtel ou au 19670. Pour les autocars et les vols vers Le Caire, Louxor et Assouan, consultez notre [guide des transports](egypt/transport-egypt)."
    ]
   },
@@ -287,6 +287,14 @@
   {
    "label": "Careem Égypte : courses",
    "supports": "Courses vers l'aéroport à Hurghada, Louxor et Port-Saïd ; prix affichés à l'avance."
+  },
+  {
+   "label": "Portail du visa électronique égyptien (ministère de l'Intérieur) : FAQ",
+   "supports": "Frais du visa électronique touristique : entrée unique USD 30, entrées multiples USD 65 ; la page n'annonce aucun changement de tarif pour 2027."
+  },
+  {
+   "label": "Adventure Travel Trade Association (article de la presse professionnelle) : modification des frais de visa de l'Égypte à partir de janvier 2027",
+   "supports": "Article de presse (24 septembre 2026, citant un site d'actualité sur les visas et une circulaire d'agents de voyages égyptiens) faisant état d'une modification des frais de visa d'entrée en Égypte à partir du 1er janvier 2027 ; les tarifs officiels du visa électronique n'avaient pas été mis à jour. Cité uniquement pour l'existence de l'article, et non pour un quelconque montant."
   }
  ],
  "airport": {
@@ -320,9 +328,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

@@ -1,14 +1,14 @@
 {
  "lang": "no",
  "source": "money-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Penger i Egypt",
  "province": "Egypt",
  "title": "Kontanter eller kort i Egypt? Pund, dollar, minibanker, billetter og bakshish",
  "description": "Betaling i Egypt: pundet og kursen, hvilke kontanter du tar med, kort ved de store severdighetene, minibanker, tog betalt i dollar, bakshish og kontantgrensene.",
  "searchIntent": "kan jeg betale med kort i Egypt, valutakurs egyptiske pund, kontanter eller kort Egypt, billetter bare med kort pyramidene, tar egyptiske severdigheter kontanter, minibank Egypt utenlandsk kort, hvilken valuta ta med til Egypt, amerikanske dollar i Egypt, hvor mange egyptiske pund kan jeg ta med, grense for deklarering av kontanter Egypt, visum ved ankomst kontant USD 30, betale tog i Egypt med dollar, tips i Egypt, bakshish, dynamisk valutaomregning Egypt, kortsvindel Egypt butikker",
  "intro": "I Egypt betaler du på to måter samtidig. De store templene og museene selger billettene sine mot bankkort, mens taxier, kafeer, markedsboder og de mange små tipsene i løpet av en dag ute fortsatt går på egyptiske pund i kontanter, og et visum kjøpt ved ankomst eller en togbillett for utlendinger betales i amerikanske dollar eller euro. Denne guiden forklarer pundet og kursen, hvilke kontanter du bør pakke, hvor kortet ditt fungerer og hvilke severdigheter som bare tar kort, hvordan du bruker minibanker, hvordan tog og markeder tar betaling, hvordan bakshish fungerer, og hvor mye kontanter du kan ta med over grensen.",
- "answer": "Betal de store severdighetene med kort og alt det små med kontanter. Billettlukene, selvbetjeningsautomatene og det offisielle bestillingsnettstedet til antikvitetsdepartementet tar Visa og Mastercard. Ta ut egyptiske pund (EGP) i en minibank i en bank med kredittkort, og ha små sedler til taxi, kafeer, markeder og bakshish. Ta med amerikanske dollar til visumet og togene: papirvisumet ved ankomst koster USD 30 kontant i kioskene, og på flyplassen i Kairo koster det digitale visumet USD 36, med kort i automatene eller kontant ved bankskrankene. Du kan bare ta med deg EGP 5 000 inn i eller ut av Egypt.",
+ "answer": "Betal de store severdighetene med kort og alt det små med kontanter. Billettlukene, selvbetjeningsautomatene og det offisielle bestillingsnettstedet til antikvitetsdepartementet tar Visa og Mastercard. Ta ut egyptiske pund (EGP) i en minibank i en bank med kredittkort, og ha små sedler til taxi, kafeer, markeder og bakshish. Ta med amerikanske dollar til visumet og togene: papirvisumet ved ankomst koster USD 30 kontant i kioskene, og på flyplassen i Kairo koster det digitale visumet USD 36, med kort i automatene. Du kan bare ta med deg EGP 5 000 inn i eller ut av Egypt.",
  "duration": "Ordne før du flyr: et kredittkort fra Visa eller Mastercard til minibanker og billetter, et ekstra kort i reserve og noen amerikanske dollar i kontanter",
  "base": "Gjelder overalt i Egypt",
  "season": "Hele året",
@@ -34,7 +34,7 @@
    "title": "Hvilke kontanter du bør ta med",
    "paragraphs": [
     "Ta med amerikanske dollar som utenlandske kontanter. Utenlandsk valuta er lett å veksle på hoteller og i banker, og dollar er den foretrukne valutaen, særlig rundt turistattraksjonene. Euro fungerer også til visum ved ankomst og til togbilletter, men dollar er det sikreste enkeltvalget.",
-    "Spar dollarene til betalingene som krever dem: papirvisumet ved ankomst koster USD 30 kontant i kioskene, og på flyplassen i Kairo koster det digitale visumet USD 36, med kort i automatene eller kontant ved bankskrankene, en pris som inkluderer en serviceavgift på USD 6. Noen reisebyråer og turoperatører vil ha betaling i amerikanske dollar i kontanter, og togbilletter for utlendinger er priset i dollar eller euro. Vår [innreiseguide for Egypt](egypt/entry-egypt) forklarer hvilket visum du bør velge.",
+    "Spar dollarene til betalingene som krever dem: papirvisumet ved ankomst koster USD 30 kontant i kioskene, og på flyplassen i Kairo koster det digitale visumet USD 36, med kort i automatene, en pris som inkluderer en serviceavgift på USD 6. Presseoppslag beskriver en endring i Egypts visumgebyrer fra januar 2027 som ingen offisiell egyptisk side har bekreftet, så sjekk gebyret på visa2egypt.gov.eg før du betaler. Noen reisebyråer og turoperatører vil ha betaling i amerikanske dollar i kontanter, og togbilletter for utlendinger er priset i dollar eller euro. Vår [innreiseguide for Egypt](egypt/entry-egypt) forklarer hvilket visum du bør velge.",
     "Ta med noen mindre dollarsedler. Hvis du betaler en togbillett kontant, får du vekslepengene i egyptiske pund, og små sedler holder de overskytende pundene på et minimum. Reisesjekker veksles fortsatt på hoteller og i banker, men et kort og en reserve av dollar er enklere."
    ]
   },
@@ -89,7 +89,7 @@
   },
   {
    "q": "Hvilken valuta bør jeg ta med til Egypt?",
-   "a": "Amerikanske dollar. De er den foretrukne utenlandske valutaen, papirvisumet ved ankomst koster USD 30 kontant (USD 36 for det digitale visumet i Kairo, med kort eller kontant ved bankskrankene), og togbilletter for utlendinger betales i dollar eller euro. Ta ut egyptiske pund i minibanker til det daglige forbruket."
+   "a": "Amerikanske dollar. De er den foretrukne utenlandske valutaen, papirvisumet ved ankomst koster USD 30 kontant (USD 36 for det digitale visumet i Kairo, med kort i automatene), og togbilletter for utlendinger betales i dollar eller euro. Ta ut egyptiske pund i minibanker til det daglige forbruket."
   },
   {
    "q": "Tar minibankene i Egypt utenlandske kort?",
@@ -191,11 +191,19 @@
   {
    "label": "Egypt Telegraph: priser på kosharirestauranter (10. desember 2025, på arabisk)",
    "supports": "Priser på kosharirestauranter etter boksstørrelse: liten EGP 20, middels 25, spesial 35, stor 40."
+  },
+  {
+   "label": "Egypts e-visumportal (innenriksdepartementet): ofte stilte spørsmål",
+   "supports": "Gebyrer for turist-e-visum: én innreise USD 30, flere innreiser USD 65; siden varsler ingen gebyrendring for 2027."
+  },
+  {
+   "label": "Adventure Travel Trade Association (bransjepresse): endring i Egypts visumgebyrer fra januar 2027",
+   "supports": "Presseoppslag (24. september 2026, med henvisning til et nettsted for visumnyheter og et rundskriv fra egyptiske reisebyråer) om en endring i Egypts gebyrer for innreisevisum fra 1. januar 2027; de offisielle prisene for e-visum var ikke oppdatert. Brukt bare som kilde for at oppslaget finnes, ikke for noe tall."
   }
  ],
  "airport": {
   "name": "Kairo internasjonale lufthavn",
-  "onward": "Hvis du trenger visum ved ankomst, kjøper du det før passkontrollen: papirvisumet ved ankomst koster USD 30 kontant i kioskene, og på flyplassen i Kairo koster det digitale visumet USD 36, med kort i automatene eller kontant ved bankskrankene. Ta ut egyptiske pund med kredittkort til den første taxien og tipsene."
+  "onward": "Hvis du trenger visum ved ankomst, kjøper du det før passkontrollen: papirvisumet ved ankomst koster USD 30 kontant i kioskene, og på flyplassen i Kairo koster det digitale visumet USD 36, med kort i automatene. Ta ut egyptiske pund med kredittkort til den første taxien og tipsene."
  },
  "photos": {
   "money-egypt-1": {
@@ -219,14 +227,13 @@
    "caption": "En suvenirbod i Luxor, en av mange der et lite kjøp betales kontant"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "I februar 2010, utenfor tempelet i Edfu, dro en suvenirselger oss to inn i butikken sin etter armen og begynte på omtrent femten ganger den prisen vi betalte til slutt. Reisefølget mitt hadde for lite dollar og ville betale den siste delen med 10 egyptiske pund. Selgeren tok sedlene ut av hånden hans og talte selv opp ti av dem. Hver av dem var en 10-pundseddel, så han hadde tatt 100. Vi fikk pengene tilbake først etter at guiden vår kom og kjeftet på ham. Lær deg sedlene før du handler, og tell dem opp selv.",
   "alt": "Yuki Ikemori ved siden av granittstatuen av falken Horus ved tempelet i Edfu"
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

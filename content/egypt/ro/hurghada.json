@@ -1,7 +1,7 @@
 {
  "lang": "ro",
  "source": "hurghada",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Hurghada",
  "province": "Marea Roșie",
  "title": "Hurghada: cazare, vapoare spre Giftun, scufundări și Luxor de pe coastă",
@@ -87,7 +87,7 @@
    "title": "Cum ajungeți: aeroportul din Hurghada și transferul",
    "paragraphs": [
     "**Aeroportul Internațional Hurghada (HRG)** se află la periferia orașului și este al doilea cel mai aglomerat aeroport din Egipt. Aproximativ 60 de zboruri pe zi ale unui număr de 80 de companii aeriene sosesc din 160 de orașe, iar zborul din marile capitale europene durează aproximativ patru ore; și EgyptAir zboară spre și dinspre Hurghada. Atât Uber, cât și Careem preiau pasageri de la aeroport și afișează tariful în aplicație înainte de confirmare; cursele Uber de la aeroport durează în medie 18 minute. Cele mai multe hoteluri și cei mai mulți touroperatori oferă și un transfer, așa că întrebați de prețul lui când rezervați camera: El Gouna se află la mai puțin de 40 de minute, iar stațiunile din Sahl Hasheesh sunt la sud de aeroport.",
-    "Dacă aveți nevoie de viză, cea mai simplă variantă este o viză electronică obținută înainte de călătorie. O viză la sosire se vinde pe aeroporturile autorizate cu 30 USD în numerar și este valabilă până la 30 de zile; [ghidul nostru despre intrarea în țară](egypt/entry-egypt) explică cine are nevoie de care viză și unde se vinde. Ștampila de intrare gratuită de 15 zile pentru Sinaiul de Sud nu acoperă Hurghada, care se află pe coasta continentală.",
+    "Dacă aveți nevoie de viză, cea mai simplă variantă este o viză electronică obținută înainte de călătorie. O viză la sosire se vinde pe aeroporturile autorizate cu 30 USD în numerar și este valabilă până la 30 de zile. Relatări din presă descriu o schimbare a taxelor de viză ale Egiptului din ianuarie 2027, pe care nicio pagină oficială egipteană nu a confirmat-o, așa că verificați taxa pe visa2egypt.gov.eg înainte de a plăti. [Ghidul nostru despre intrarea în țară](egypt/entry-egypt) explică cine are nevoie de care viză și unde se vinde. Ștampila de intrare gratuită de 15 zile pentru Sinaiul de Sud nu acoperă Hurghada, care se află pe coasta continentală.",
     "Go Bus operează autobuze interurbane, limuzine și navete spre El Gouna, iar SIXT operează taxiurile și e-cab-urile din El Gouna, care se rezervă prin hotel sau la 19670. Pentru autobuze și zboruri spre Cairo, Luxor și Assuan, consultați [ghidul nostru de transport](egypt/transport-egypt)."
    ]
   },
@@ -287,6 +287,14 @@
   {
    "label": "Careem Egipt: curse",
    "supports": "Curse de la aeroport în Hurghada, Luxor și Port Said; tarife afișate în avans."
+  },
+  {
+   "label": "Portalul egiptean pentru vize electronice (Ministerul de Interne): întrebări frecvente",
+   "supports": "Taxele pentru viza electronică turistică: o singură intrare USD 30, intrări multiple USD 65; pagina nu anunță nicio schimbare a taxelor pentru 2027."
+  },
+  {
+   "label": "Adventure Travel Trade Association (relatare din presa de specialitate): schimbarea taxelor de viză ale Egiptului din ianuarie 2027",
+   "supports": "Relatare de presă (24 septembrie 2026, care citează un site de știri despre vize și o circulară a agențiilor de turism egiptene) despre o schimbare a taxelor de viză de intrare în Egipt de la 1 ianuarie 2027; prețurile oficiale ale vizei electronice nu fuseseră actualizate. Citată doar pentru existența relatării, nu pentru vreo sumă."
   }
  ],
  "airport": {
@@ -320,9 +328,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

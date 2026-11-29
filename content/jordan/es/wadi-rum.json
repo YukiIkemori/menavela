@@ -1,7 +1,7 @@
 {
  "lang": "es",
  "source": "wadi-rum",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Wadi Rum",
  "province": "Áqaba",
  "title": "Wadi Rum: una noche en el desierto, la excursión en jeep y los campamentos",
@@ -127,9 +127,9 @@
  ],
  "offers": [
   {
-   "title": "Excursión en jeep de tres horas por lo más destacado del desierto de Wadi Rum",
+   "title": "Excursión en jeep de 4 horas (por la mañana o al atardecer): lo más destacado del desierto de Wadi Rum",
    "location": "Wadi Rum",
-   "fit": "Una excursión en jeep de tres horas dentro de Wadi Rum, por la mañana o al atardecer; el traslado a Wadi Rum no está incluido."
+   "fit": "Una excursión en jeep de unas cuatro horas y media dentro de Wadi Rum, por la mañana o al atardecer; el traslado a Wadi Rum no está incluido, así que, en una excursión al atardecer, llega al pueblo de Rum como muy tarde a primera hora de la tarde."
   },
   {
    "title": "Excursión en jeep de día completo por Wadi Rum con una noche bajo las estrellas",
@@ -274,9 +274,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

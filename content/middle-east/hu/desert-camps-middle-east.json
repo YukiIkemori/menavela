@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "source": "desert-camps-middle-east",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Sivatagi táborok a Közel-Keleten összehasonlítva",
  "province": "Közel-Kelet és Észak-Afrika",
  "title": "Közel-keleti sivatagi táborok: Wadi Rum, Wahiba, Szahara és Liwa",
@@ -73,7 +73,7 @@
    "title": "Egyiptom Fehér-sivatagja és Szíva: kimaradnak",
    "paragraphs": [
     "Ez az összehasonlítás kihagyja Egyiptom Nyugati-sivatagát a Fehér-sivataggal és Szíva oázisával, mert a kormányok ott korlátozzák a sivatagi utazást, vagy óva intenek tőle. Az Egyesült Királyság a feltétlenül szükséges utak kivételével minden utazást ellenez a Nílus völgyétől és a Nílus-deltától nyugatra. Kivételt tesz a Fehér- és a Fekete-sivataggal, Baharijja és Farafra oázisvárosokkal, Szívával és a Marsza Matrúh–Szíva úttal, de azt írja, hogy a Baharijja, Farafra, a Fehér-sivatag és a Fekete-sivatag területére belépő turistáknak előre engedélyt kell kérniük és hivatalos vezetőt kell igénybe venniük, és a feltétlenül szükséges utak kivételével minden utazást ellenez a Baharijja és Szíva közötti lezárt úton.",
-    "Kanada minden utazást ellenez a Nyugati-sivatagba a Gíza–Luxor–Asszuán–Abu Szimbel úttól nyugatra; kivételt csak a Fehér- és a Fekete-sivatag jelent kizárólag az Oasis Roadon, valamint Szíva kizárólag a Marsza Matrúh–Szíva úton. Franciaország nyomatékosan ellenzi a sivatagi utazást a líbiai határ felé, kivéve a Kairó, Farafra és El-Hárga közötti háromszöget a Fehér-sivatag körül, ahol fokozott éberséget kér. Németország óva int a Szahara távoli területeire, köztük a líbiai és a szudáni határvidékre tett utazásoktól. Az [egyiptomi egészségügyi és biztonsági útmutatónk](egypt/health-and-safety-egypt) bemutatja a határokat az ország többi részére."
+    "Kanada minden utazást ellenez a líbiai határ 50 km-es sávjába, valamint a Nyugati-sivatagba a Gíza–Luxor–Asszuán–Abu Szimbel úttól nyugatra, a Dahla-oázist is beleértve. Fokozott óvatosság mellett kivételt tesz Marsza Matrúhhal kizárólag a Marsza Matrúh-i úton (Marsa Matruh Road), a Fehér- és a Fekete-sivataggal kizárólag az Oasis Roadon, Szívával kizárólag a Marsza Matrúh–Szíva úton, valamint Baharijja, Farafra és Bawati oázisával kizárólag az Oasis és a Farafra–Dairut úton. Franciaország nyomatékosan ellenzi a sivatagi utazást a líbiai határ felé, kivéve a Kairó, Farafra és El-Hárga közötti háromszöget a Fehér-sivatag körül, ahol fokozott éberséget kér. Németország óva int a Szahara távoli területeire, köztük a líbiai és a szudáni határvidékre tett utazásoktól. Az [egyiptomi egészségügyi és biztonsági útmutatónk](egypt/health-and-safety-egypt) bemutatja a határokat az ország többi részére."
    ]
   },
   {
@@ -276,7 +276,7 @@
   },
   {
    "label": "Kanada kormánya: utazási tanácsok és figyelmeztetések, Egyiptom",
-   "supports": "Kerüljön minden utazást a Nyugati-sivatagba a Gíza–Luxor–Asszuán–Abu Szimbel úttól nyugatra; kivételek: a Fehér- és a Fekete-sivatag kizárólag az Oasis Roadon, Szíva kizárólag a Marsa Matruh–Siwa Roadon, Baharijja, Farafra és Bawati kizárólag az Oasis és a Farafra–Dairut úton."
+   "supports": "Kerüljön minden utazást a líbiai határ 50 km-es sávjába és a Nyugati-sivatagba a Gíza–Luxor–Asszuán–Abu Szimbel úttól nyugatra, a Dahla-oázist is beleértve; kivételek, fokozott óvatosság mellett: Marsa Matruh kizárólag a Marsa Matruh Roadon, a Fehér- és a Fekete-sivatag kizárólag az Oasis Roadon, Szíva kizárólag a Marsa Matruh–Siwa Roadon, Baharijja, Farafra és Bawati kizárólag az Oasis és a Farafra–Dairut úton."
   },
   {
    "label": "France Diplomatie: Égypte, sécurité",
@@ -310,9 +310,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-29"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

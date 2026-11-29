@@ -1,7 +1,7 @@
 {
  "lang": "es",
  "source": "petra",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Petra",
  "province": "Ma'an",
  "title": "Petra: el Siq, el Tesoro y el Monasterio en dos días",
@@ -50,7 +50,7 @@
    "title": "Entradas, horario de apertura y Petra de noche",
    "paragraphs": [
     "Los visitantes que pasan al menos una noche en Jordania pagan **JOD 50 por un día, JOD 55 por dos días y JOD 60 por tres**; las entradas de dos y tres días deben usarse en días consecutivos. Quien no pernocta en Jordania paga JOD 90 por un día. Los menores de 12 años entran gratis de día, y en la taquilla piden el pasaporte. Paga en efectivo en dinares jordanos o con tarjeta Visa en el Centro de Visitantes, o compra por internet a través de Petra Pass, la web de venta de entradas de la autoridad. Quien tenga una entrada de JOD 50 puede ampliar su visita por JOD 5 en el Centro de Visitantes.",
-    "El **Jordan Pass** incluye Petra: el Wanderer, a JOD 70, da un día; el Explorer, a JOD 75, dos días consecutivos, y el Expert, a JOD 80, tres, con entrada gratuita a más de 40 atracciones. El pase también te ahorra la tasa del visado de turista de JOD 40 si lo compras antes de llegar y te quedas al menos dos noches completas (tres días) en Jordania. Si te vas antes, inmigración te pide que pagues la tasa al salir. Todas las ventas del Jordan Pass son definitivas. Para dos días en Petra con una noche en Wadi Rum, el Explorer a JOD 75 sustituye a la entrada de dos días (JOD 55), la tasa de visado (JOD 40) y la entrada a Wadi Rum (JOD 5), que suman JOD 100. La [guía de entrada](jordan/entry-jordan) explica la parte del visado.",
+    "El **Jordan Pass** incluye Petra: el Wanderer, a JOD 70, da un día; el Explorer, a JOD 75, dos días consecutivos, y el Expert, a JOD 80, tres, con entrada gratuita a más de 40 atracciones. El pase también te ahorra la tasa del visado de turista de JOD 40 si lo compras antes de llegar y te quedas al menos tres noches en Jordania, como aconseja el Gobierno británico (el mínimo de la propia web del pase es de dos noches, tres días). Si te vas antes, inmigración te pide que pagues la tasa al salir. Todas las ventas del Jordan Pass son definitivas. Para dos días en Petra con una noche en Wadi Rum, el Explorer a JOD 75 sustituye a la entrada de dos días (JOD 55), la tasa de visado (JOD 40) y la entrada a Wadi Rum (JOD 5), que suman JOD 100. La [guía de entrada](jordan/entry-jordan) explica la parte del visado.",
     "Hasta el 1 de marzo de 2027, el recinto y el Centro de Visitantes abren de 06:30 a 17:00; consulta en visitpetra.jo el horario de verano a partir del 2 de marzo (en el verano de 2026 era de 06:00 a 18:00). Sal del parque antes del cierre: el Foreign Office británico advierte de que los visitantes a los que se encuentra dentro fuera del horario de apertura se exponen a ser detenidos. El Museo de Petra, a tres minutos a pie de la entrada principal, abre todos los días de 08:30 a 19:30; sus cinco salas reúnen 280 objetos sobre la vida nabatea.",
     "**Petra de noche** se celebra todos los domingos, lunes, martes, miércoles y jueves de 20:30 a aproximadamente las 22:30: un paseo por un camino de velas a través del Siq hasta el Tesoro, que entonces se ilumina con proyecciones y una narración. El espectáculo cuesta JOD 30 por persona, y los menores de 10 años no pagan. Para comprar la entrada necesitas una entrada de día a Petra o un Jordan Pass. La oficina de Petra by Night del Centro de Visitantes vende entradas solo para el mismo día, y cada entrada solo es válida el día en que se emite. Llega diez minutos antes.",
     "Los guías con licencia se reservan en el Centro de Visitantes: JOD 50 por el sendero principal, JOD 100 por el sendero principal con el Alto Lugar o con el Monasterio. Los carritos de golf esperan en el Centro de Visitantes sin reserva y funcionan a diario de 07:00 a 18:00: JOD 15 el trayecto de ida entre el Centro de Visitantes y el Tesoro o JOD 25 ida y vuelta, y JOD 10 el trayecto de ida o JOD 15 ida y vuelta entre el Teatro y Qasr al-Bint. Desde los miradores de los acantilados de enfrente del Tesoro se ve su fachada desde arriba: JOD 10 por esos miradores o JOD 15 por todos los miradores de la PDTRA, a diario de 06:30 a 17:00. Usa solo transporte con licencia dentro del parque y no vueles drones sin permiso."
@@ -295,6 +295,10 @@
   {
    "label": "Visit Petra (PDTRA): Loran's Kitchen",
    "supports": "Loran's Kitchen, conocida como Disco Bakery: elaboración de pan taboun seguida de un desayuno cultural."
+  },
+  {
+   "label": "FCDO británico: requisitos de entrada en Jordania",
+   "supports": "Los turistas que vayan a quedarse al menos 3 noches en Jordania pueden solicitar un Jordan Pass en línea antes de llegar; cuesta de JOD 70 a JOD 80 e incluye la tasa del visado."
   }
  ],
  "airport": {
@@ -327,14 +331,13 @@
    "caption": "El teatro tallado en la roca"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "En febrero de 2018 me alojé dos noches en Wadi Musa y entré en Petra tres días. El primer día seguí caminando hasta el Monasterio. Creía que ya casi había llegado cuando en un café de la subida me dijeron que solo era la mitad del camino, pero la fachada de arriba me hizo olvidar las piernas. A la mañana siguiente fui la primera persona en cruzar la entrada a la hora de apertura, y tuve el Siq y el Tesoro para mí solo hasta que llegó un hombre del café y me hizo una foto. Esa hora sin nadie fue la mejor de todo el viaje.",
   "alt": "El Tesoro de Petra por la mañana, con un camello ensillado de pie delante"
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

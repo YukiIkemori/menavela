@@ -1,14 +1,14 @@
 {
  "lang": "hu",
  "source": "money-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Pénz Egyiptomban",
  "province": "Egyiptom",
  "title": "Készpénz vagy kártya Egyiptomban? Font, dollár, automaták, jegyek és baksis",
  "description": "Fizetés Egyiptomban: a font árfolyama, melyik készpénzt vigye, kártya a nagy látnivalóknál, automaták, dollárban fizetett vonatjegy, baksis és készpénzlimitek.",
  "searchIntent": "lehet-e kártyával fizetni Egyiptomban, egyiptomi font árfolyam, készpénz vagy kártya Egyiptom, csak kártyás jegy piramisok, elfogadnak-e készpénzt az egyiptomi látnivalóknál, bankautomata Egyiptom külföldi kártya, milyen valutát vigyek Egyiptomba, amerikai dollár Egyiptomban, mennyi egyiptomi fontot vihetek be, Egyiptom készpénz-bejelentési határ, érkezési vízum készpénz USD 30, vonatjegy fizetése dollárban Egyiptomban, borravaló Egyiptomban, baksis, dinamikus valutaátváltás Egyiptom, kártyás csalások egyiptomi üzletekben",
  "intro": "Egyiptomban egyszerre kétféleképpen fizetnek. A nagy templomok és múzeumok bankkártyával árusítják a jegyeiket, a taxik, kávézók, piaci standok és egy kirándulós nap sok apró borravalója viszont még mindig egyiptomi fontban, készpénzben megy, az érkezéskor vásárolt vízumot vagy egy külföldi vonatjegyét pedig amerikai dollárban vagy euróban fizetik. Ez az útmutató elmagyarázza a fontot és árfolyamát, azt, hogy milyen készpénzt csomagoljon, hol működik a kártyája, és mely látnivalók fogadnak el csak kártyát, hogyan használja a bankautomatákat, hogyan lehet fizetni a vonatokon és a piacokon, hogyan működik a baksis, és mennyi készpénzt vihet át a határon.",
- "answer": "A nagy látnivalókat kártyával fizesse, minden aprót készpénzzel. A régiségügyi minisztérium jegypénztárai, önkiszolgáló automatái és hivatalos foglalási oldala elfogadja a Visát és a Mastercardot. Egyiptomi fontot (EGP) egy bank automatájából vegyen fel hitelkártyával, és tartson kis címleteket taxira, kávézókra, piacokra és baksisra. Hozzon amerikai dollárt a vízumhoz és a vonatokhoz: a papíralapú érkezési vízum a pultoknál USD 30 készpénzben, a kairói repülőtéren pedig a digitális vízum USD 36, az automatáknál kártyával vagy a banki pultoknál készpénzben. Egyiptomba csak EGP 5000-et vihet be, és onnan is csak ennyit vihet ki.",
+ "answer": "A nagy látnivalókat kártyával fizesse, minden aprót készpénzzel. A régiségügyi minisztérium jegypénztárai, önkiszolgáló automatái és hivatalos foglalási oldala elfogadja a Visát és a Mastercardot. Egyiptomi fontot (EGP) egy bank automatájából vegyen fel hitelkártyával, és tartson kis címleteket taxira, kávézókra, piacokra és baksisra. Hozzon amerikai dollárt a vízumhoz és a vonatokhoz: a papíralapú érkezési vízum a pultoknál USD 30 készpénzben, a kairói repülőtéren pedig a digitális vízum USD 36, az automatáknál kártyával. Egyiptomba csak EGP 5000-et vihet be, és onnan is csak ennyit vihet ki.",
  "duration": "Indulás előtt intézze el: Visa vagy Mastercard hitelkártya a bankautomatákhoz és a jegyekhez, egy második kártya tartaléknak, és némi amerikai dollár készpénzben",
  "base": "Egyiptomban mindenhol érvényes",
  "season": "Egész évben",
@@ -34,7 +34,7 @@
    "title": "Milyen készpénzt vigyen",
    "paragraphs": [
     "Külföldi készpénzként amerikai dollárt vigyen. A külföldi valutát a szállodákban és a bankokban könnyű átváltani, és a dollár a kedvelt pénznem, különösen a turisztikai látnivalók környékén. Az euró is megfelel az érkezési vízumhoz és a vonatjegyekhez, de ha csak egyet választ, a dollár a biztosabb.",
-    "A dollárt tartsa meg azokra a kifizetésekre, amelyekhez kérik: a papíralapú érkezési vízum a pultoknál USD 30 készpénzben, a kairói repülőtéren pedig a digitális vízum USD 36, az automatáknál kártyával vagy a banki pultoknál készpénzben, és ez az ár USD 6 szolgáltatási díjat is tartalmaz. Egyes utazási irodák és túraszervezők amerikai dollárban, készpénzben kérik a fizetést, a külföldiek vonatjegyeinek ára pedig dollárban vagy euróban van megadva. [Egyiptomi beutazási útmutatónk](egypt/entry-egypt) elmagyarázza, melyik vízumot válassza.",
+    "A dollárt tartsa meg azokra a kifizetésekre, amelyekhez kérik: a papíralapú érkezési vízum a pultoknál USD 30 készpénzben, a kairói repülőtéren pedig a digitális vízum USD 36, az automatáknál kártyával, és ez az ár USD 6 szolgáltatási díjat is tartalmaz. A sajtóértesülések szerint Egyiptom vízumdíjai 2027 januárjától változnak, ezt azonban egyetlen hivatalos egyiptomi oldal sem erősítette meg, ezért fizetés előtt ellenőrizze a díjat a visa2egypt.gov.eg oldalon. Egyes utazási irodák és túraszervezők amerikai dollárban, készpénzben kérik a fizetést, a külföldiek vonatjegyeinek ára pedig dollárban vagy euróban van megadva. [Egyiptomi beutazási útmutatónk](egypt/entry-egypt) elmagyarázza, melyik vízumot válassza.",
     "Hozzon néhány kisebb címletű dollárbankjegyet is. Ha egy vonatjegyet készpénzzel fizet, a visszajárót egyiptomi fontban kapja, és a kis címletekkel a megmaradó font a lehető legkevesebb lesz. Az utazási csekket a szállodák és bankok még mindig beváltják, de egy kártya és egy dollártartalék egyszerűbb."
    ]
   },
@@ -89,7 +89,7 @@
   },
   {
    "q": "Milyen valutát vigyek Egyiptomba?",
-   "a": "Amerikai dollárt. Ez a kedvelt külföldi pénznem, a papíralapú érkezési vízum USD 30 készpénzben (Kairó digitális vízuma USD 36, kártyával vagy a banki pultoknál készpénzben), a külföldiek vonatjegyeit pedig dollárban vagy euróban fizetik. A mindennapi kiadásokra egyiptomi fontot vegyen fel a bankautomatákból."
+   "a": "Amerikai dollárt. Ez a kedvelt külföldi pénznem, a papíralapú érkezési vízum USD 30 készpénzben (Kairó digitális vízuma USD 36, kártyával az automatáknál), a külföldiek vonatjegyeit pedig dollárban vagy euróban fizetik. A mindennapi kiadásokra egyiptomi fontot vegyen fel a bankautomatákból."
   },
   {
    "q": "Elfogadják az egyiptomi bankautomaták a külföldi kártyákat?",
@@ -191,11 +191,19 @@
   {
    "label": "Egypt Telegraph: a kosarizók árai (2025. december 10., arab nyelvű)",
    "supports": "A kosarizók árai dobozméret szerint: kicsi EGP 20, közepes 25, különleges 35, nagy 40."
+  },
+  {
+   "label": "Egyiptomi e-vízum-portál (Belügyminisztérium): GYIK",
+   "supports": "A turista e-vízum díja: egyszeri belépés USD 30, többszöri belépés USD 65; az oldal nem jelent be díjváltozást 2027-re."
+  },
+  {
+   "label": "Adventure Travel Trade Association (szakmai sajtóbeszámoló): Egyiptom vízumdíjainak változása 2027 januárjától",
+   "supports": "Sajtóbeszámoló (2026. szeptember 24., egy vízumhíroldalra és egy egyiptomi utazási irodáknak szóló körlevélre hivatkozva) arról, hogy Egyiptom beutazási vízumdíjai 2027. január 1-jétől változnak; a hivatalos e-vízumárakat addig nem frissítették. Csak a beszámoló létezésének igazolására hivatkozunk rá, egyetlen összegre sem."
   }
  ],
  "airport": {
   "name": "Kairói nemzetközi repülőtér",
-  "onward": "Ha érkezési vízumra van szüksége, az útlevélkezelés előtt vegye meg: a papíralapú érkezési vízum a pultoknál USD 30 készpénzben, a kairói repülőtéren pedig a digitális vízum USD 36, az automatáknál kártyával vagy a banki pultoknál készpénzben. Az első taxihoz és a borravalókhoz vegyen fel egyiptomi fontot hitelkártyával."
+  "onward": "Ha érkezési vízumra van szüksége, az útlevélkezelés előtt vegye meg: a papíralapú érkezési vízum a pultoknál USD 30 készpénzben, a kairói repülőtéren pedig a digitális vízum USD 36, az automatáknál kártyával. Az első taxihoz és a borravalókhoz vegyen fel egyiptomi fontot hitelkártyával."
  },
  "photos": {
   "money-egypt-1": {
@@ -219,14 +227,13 @@
    "caption": "Szuvenírárus stand Luxorban, egy a sok közül, ahol egy kis vásárlást készpénzzel fizetnek"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "2010 februárjában az edfui templom előtt egy szuvenírárus a karunknál fogva behúzott kettőnket a boltjába, és körülbelül tizenötször annyiról indított, mint amennyit végül fizettünk. Útitársamnak kevés dollárja volt, és az utolsó részt 10 egyiptomi fonttal akarta kifizetni. Az árus kivette a kezéből a bankjegyeket, és maga számolt le belőlük tízet. Mindegyik 10 fontos bankjegy volt, vagyis 100-at vett el. A pénzt csak azután kaptuk vissza, hogy odajött az idegenvezetőnk, és rákiabált. Vásárlás előtt ismerje meg a bankjegyeket, és saját maga számolja le őket.",
   "alt": "Yuki Ikemori Hórusz gránit sólyomszobra mellett az edfui templomban"
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

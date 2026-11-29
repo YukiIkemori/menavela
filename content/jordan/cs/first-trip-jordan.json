@@ -8,7 +8,7 @@
  "description": "Kolik dní potřebuje první cesta do Jordánska, pořadí Ammánu, Petry, Wadi Rum a Mrtvého moře, jak se mezi nimi přesouvat a co rezervovat před odletem.",
  "searchIntent": "První cesta do Jordánska: kolik dní, trasa na 7 nebo 10 dní, Ammán, Džeraš, Petra, Wadi Rum, Mrtvé moře, Madaba, cestování autobusem nebo autem, Jordan Pass, peníze a bezpečnost",
  "intro": "První cesta do Jordánska je okruh z ammánského letiště: hlavní město a římské město Džeraš na severu, do skály vytesané město Petra a poušť Wadi Rum na jihu a Mrtvé moře na zpáteční cestě. Týden pokryje tato čtyři místa; deset dní přidá Madabu a horu Nebo, rezervaci Dana a druhou noc u Mrtvého moře. Tento průvodce popisuje obě délky, pořadí zastávek, autobusy a jízdy mezi nimi, roční období, Jordan Pass a základy o penězích a bezpečnosti.",
- "answer": "Dejte první cestě sedm dní a šest nocí: Ammán 2 (s jednodenním výletem do Džeraše), Petra 2, Wadi Rum 1 a Mrtvé moře 1, s příletem i odletem přes mezinárodní letiště královny Alii. Deset dní a devět nocí přidá Madabu, rezervaci Dana a druhou noc u Mrtvého moře. Nejdřív si ještě před příjezdem kupte Jordan Pass: Wanderer (JOD 70, jeden den v Petře) se hodí pro sedmidenní trasu a Explorer (JOD 75, dva po sobě jdoucí dny v Petře) pro desetidenní. Oba prominou poplatek za vízum JOD 40, pokud je koupíte před příjezdem a zůstanete alespoň dvě celé noci (tři dny). Pak si rezervujte půjčené auto nebo řidiče, nebo místo v denním autobusu JETT z Ammánu do Petry (JOD 10 za místo, celkem JOD 11 za dospělého při online rezervaci na jett.com.jo). Rezervujte také kemp ve Wadi Rum a první noc v Ammánu. Celkem vyjde sedmidenní cesta asi na JOD 440, 630 nebo 1 070 na osobu (levně, střední třída, komfort) při dvou osobách ve sdíleném pokoji, asi JOD 60, 90 nebo 150 na den; zpáteční letenka z Londýna přidá asi GBP 350–650 na osobu. Jezděte jen za denního světla a před rezervací si přečtěte část o bezpečnosti, protože cestovní doporučení vlád pro Jordánsko se liší.",
+ "answer": "Dejte první cestě sedm dní a šest nocí: Ammán 2 (s jednodenním výletem do Džeraše), Petra 2, Wadi Rum 1 a Mrtvé moře 1, s příletem i odletem přes mezinárodní letiště královny Alii. Deset dní a devět nocí přidá Madabu, rezervaci Dana a druhou noc u Mrtvého moře. Nejdřív si ještě před příjezdem kupte Jordan Pass: Wanderer (JOD 70, jeden den v Petře) se hodí pro sedmidenní trasu a Explorer (JOD 75, dva po sobě jdoucí dny v Petře) pro desetidenní. Oba prominou poplatek za vízum JOD 40, pokud je koupíte před příjezdem a zůstanete v Jordánsku alespoň tři noci, jak doporučuje britská vláda (samotný web passu uvádí minimum dvě noci, tedy tři dny). Pak si rezervujte půjčené auto nebo řidiče, nebo místo v denním autobusu JETT z Ammánu do Petry (JOD 10 za místo, celkem JOD 11 za dospělého při online rezervaci na jett.com.jo). Rezervujte také kemp ve Wadi Rum a první noc v Ammánu. Celkem vyjde sedmidenní cesta asi na JOD 440, 630 nebo 1 070 na osobu (levně, střední třída, komfort) při dvou osobách ve sdíleném pokoji, asi JOD 60, 90 nebo 150 na den; zpáteční letenka z Londýna přidá asi GBP 350–650 na osobu. Jezděte jen za denního světla a před rezervací si přečtěte část o bezpečnosti, protože cestovní doporučení vlád pro Jordánsko se liší.",
  "duration": "7 dní / 6 nocí (Ammán 2, Petra 2, Wadi Rum 1, Mrtvé moře 1) nebo 10 dní / 9 nocí (Ammán 2, Madaba 1, Dana 1, Petra 2, Wadi Rum 1, Mrtvé moře 2)",
  "base": "Ammán, Petra (Wadi Musa), Wadi Rum a Mrtvé moře, na deset dní navíc Madaba a Dana; Džeraš jako jednodenní výlet z Ammánu",
  "season": "Jaro a podzim přinášejí do Wadi Rum teplé slunečné dny; období dešťů od listopadu do března přináší riziko bleskových povodní ve vádí a sníh může zablokovat silnice kolem Petry",
@@ -61,14 +61,14 @@
   {
    "title": "Vstupenky, Jordan Pass a denní rozpočet",
    "paragraphs": [
-    "Většina návštěvníků by si měla Jordan Pass koupit online před odletem. Promine poplatek za vízum JOD 40, pokud ho koupíte před příjezdem a zůstanete alespoň dvě celé noci (tři dny), a pokrývá více než 40 atrakcí, mezi nimi Petru, Džeraš, Wadi Rum a Ammánskou citadelu. Na sedmidenní trasu s jedním celým dnem v Petře kupte Jordan Wanderer za JOD 70. Na desetidenní trasu nebo druhý den v Petře kupte Explorer za JOD 75 se dvěma po sobě jdoucími dny v Petře. Expert (tři dny) stojí JOD 80.",
+    "Většina návštěvníků by si měla Jordan Pass koupit online před odletem. Promine poplatek za vízum JOD 40, pokud ho koupíte před příjezdem a zůstanete v Jordánsku alespoň tři noci, jak doporučuje britská vláda (samotný web passu uvádí minimum dvě noci, tedy tři dny), a pokrývá více než 40 atrakcí, mezi nimi Petru, Džeraš, Wadi Rum a Ammánskou citadelu. Na sedmidenní trasu s jedním celým dnem v Petře kupte Jordan Wanderer za JOD 70. Na desetidenní trasu nebo druhý den v Petře kupte Explorer za JOD 75 se dvěma po sobě jdoucími dny v Petře. Expert (tři dny) stojí JOD 80.",
     "Při samostatném nákupu stojí vízum JOD 40 a Petra JOD 50 na jeden den nebo JOD 55 na dva, pokud v Jordánsku přespíte. Oba passy tedy ušetří peníze ještě předtím, než dorazíte do Džeraše (JOD 10) nebo Wadi Rum (JOD 5). Všechny prodeje Jordan Passu jsou konečné a bez vrácení peněz. Petra v noci, od neděle do čtvrtka večer, stojí JOD 30 a v Jordan Passu není. Celkem vyjde sedmidenní cesta asi na JOD 440 na osobu při nízkém rozpočtu, JOD 630 ve střední třídě nebo JOD 1 070 v komfortu, asi JOD 60, 90 nebo 150 na den, při dvou osobách ve sdíleném pokoji. To zahrnuje ubytování, veškeré jídlo, půjčené auto a palivo, Jordan Pass ve variantě Wanderer, výlet džípem ve Wadi Rum s nocí v kempu a SIM kartu pro každého; [průvodce náklady na cestu](jordan/jordan-trip-cost) to rozepisuje. Zpáteční letenka z Londýna v ekonomické třídě přidá asi GBP 350–650 na osobu, typické rozpětí podle KAYAKu, čímž se týden ve střední třídě dostane asi na GBP 1 030–1 330 na osobu."
    ]
   },
   {
    "title": "Vstup a váš pas",
    "paragraphs": [
-    "Držitelé britských, irských, unijních, amerických, kanadských a australských pasů, mezi mnoha dalšími, si mohou koupit jednorázové vízum při příletu na letiště královny Alii za JOD 40. Vízum umožňuje pobyt na jeden měsíc. Jordan Pass poplatek promine, pokud ho koupíte před příjezdem a zůstanete alespoň dvě celé noci (tři dny). Pas by měl být platný ještě šest měsíců po odjezdu. [Průvodce vstupem](jordan/entry-jordan) popisuje omezené národnosti, pozemní hranice a celnici."
+    "Držitelé britských, irských, unijních, amerických, kanadských a australských pasů, mezi mnoha dalšími, si mohou koupit jednorázové vízum při příletu na letiště královny Alii za JOD 40. Vízum umožňuje pobyt na jeden měsíc. Jordan Pass poplatek promine, pokud ho koupíte před příjezdem a zůstanete v Jordánsku alespoň tři noci, jak doporučuje britská vláda (samotný web passu uvádí minimum dvě noci, tedy tři dny). Pas by měl být platný ještě šest měsíců po odjezdu. [Průvodce vstupem](jordan/entry-jordan) popisuje omezené národnosti, pozemní hranice a celnici."
    ]
   },
   {
@@ -103,7 +103,7 @@
   },
   {
    "q": "Potřebuji do Jordánska vízum?",
-   "a": "Většina držitelů západních pasů si ho koupí při příletu za JOD 40. Jordan Pass poplatek promine, pokud ho koupíte před příjezdem a zůstanete alespoň dvě celé noci (tři dny). Podrobnosti uvádí [průvodce vstupem](jordan/entry-jordan)."
+   "a": "Většina držitelů západních pasů si ho koupí při příletu za JOD 40. Jordan Pass poplatek promine, pokud ho koupíte před příjezdem a zůstanete v Jordánsku alespoň tři noci, jak doporučuje britská vláda (samotný web passu uvádí minimum dvě noci, tedy tři dny). Podrobnosti uvádí [průvodce vstupem](jordan/entry-jordan)."
   },
   {
    "q": "Dá se Jordánsko poznat bez auta?",
@@ -290,9 +290,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

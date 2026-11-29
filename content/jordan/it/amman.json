@@ -1,14 +1,14 @@
 {
  "lang": "it",
  "source": "amman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Amman",
  "province": "Amman",
  "title": "Amman: la Cittadella, il Teatro romano e due notti nella capitale",
  "description": "Due notti ad Amman: Cittadella e Tempio di Ercole, Teatro romano, Jordan Museum, cibo in centro, Rainbow Street, l'aeroporto e l'autobus per Petra.",
  "searchIntent": "Pianificare due notti ad Amman con la Cittadella, il Teatro romano, il Jordan Museum, il cibo del centro, gli alloggi, il trasferimento dall'aeroporto e l'autobus per Petra",
  "intro": "Amman è costruita su un gruppo di colline ripide, e la più antica, il Jabal al-Qal'a, porta ancora le colonne di un tempio romano e di un palazzo omayyade sopra la valle del centro. Sotto, il Teatro romano è scavato nel fianco della collina di fronte, i suk e i banconi dell'hummus riempiono le strade intorno alla Grande moschea Husseini, e la sera i caffè di Rainbow Street e di Jabal al-Weibdeh guardano la valle dall'alto. La maggior parte dei viaggi inizia e finisce qui, all'aeroporto Queen Alia, quindi la vera domanda è quante notti dedicare alla capitale prima della strada verso sud, e questa guida ne passa due sulle colline antiche e nei musei.",
- "answer": "Prenotate due notti ad Amman, a Jabal Amman o a Jabal al-Hussein vicino al centro: un pomeriggio di arrivo per il Jordan Museum e Rainbow Street, poi una giornata intera per la Cittadella, il Teatro romano e i suk, oppure per una gita a [Jerash](jordan/jerash). La Cittadella costa JOD 3 e il Teatro romano JOD 2 per i visitatori stranieri. Se Petra è nel vostro itinerario, comprate online il Jordan Pass (a partire da JOD 70) prima di partire: copre entrambi i siti e vi esonera dalla tassa del visto di JOD 40 se restate almeno due notti intere (tre giorni), come spiega la nostra [guida all'ingresso](jordan/entry-jordan). Senza auto, prenotate poi il pullman JETT delle 06:30 da Abdali per Petra.",
+ "answer": "Prenotate due notti ad Amman, a Jabal Amman o a Jabal al-Hussein vicino al centro: un pomeriggio di arrivo per il Jordan Museum e Rainbow Street, poi una giornata intera per la Cittadella, il Teatro romano e i suk, oppure per una gita a [Jerash](jordan/jerash). La Cittadella costa JOD 3 e il Teatro romano JOD 2 per i visitatori stranieri. Se Petra è nel vostro itinerario, comprate online il Jordan Pass (a partire da JOD 70) prima di partire: copre entrambi i siti e vi esonera dalla tassa del visto di JOD 40 se restate in Giordania almeno tre notti, come consiglia il governo britannico (il minimo indicato dal sito del pass stesso è di due notti, cioè tre giorni), come spiega la nostra [guida all'ingresso](jordan/entry-jordan). Senza auto, prenotate poi il pullman JETT delle 06:30 da Abdali per Petra.",
  "duration": "2 notti ad Amman",
  "base": "Jabal Amman o Jabal al-Hussein, a breve distanza dal centro, dalla Cittadella e dal Teatro romano",
  "season": "Amman si trova in alto, quindi è più fresca del Mar Morto e di Aqaba, e primavera e autunno sono ideali per le lunghe camminate sulle scalinate tra le sue colline. L'inverno porta pioggia e qualche ondata di freddo, e il governo britannico avverte del rischio di piene improvvise da novembre a marzo. La nostra guida su quando andare riporta il quadro mese per mese.",
@@ -215,6 +215,10 @@
   {
    "label": "Beit Sitti: cucinare e cenare",
    "supports": "Menu della colazione con galayet bandora e manaqeesh, sessione di gruppo JOD 15; 16 Mohammad Ali As-Saadi Street, Jabal Al Lweibdeh."
+  },
+  {
+   "label": "FCDO britannico: Giordania, requisiti d'ingresso",
+   "supports": "I turisti che resteranno in Giordania almeno 3 notti possono richiedere online un Jordan Pass prima dell'arrivo; costa da JOD 70 a 80 e comprende la tassa del visto."
   }
  ],
  "airport": {
@@ -243,14 +247,13 @@
    "caption": "Il centro di Amman, con le case che salgono sulle colline ai due lati della valle"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "Nel febbraio 2018 ho avuto un giorno e mezzo ad Amman. Nell'unica giornata intera che avevo ha piovuto, così ho avuto il Teatro romano tutto per me e ho cantato dal palcoscenico verso le gradinate vuote. Dopo ho messo via la mappa e ho seguito vicoli e scalinate fino a raggiungere un punto panoramico sulle colline. Il giorno prima avevo chiesto a diverse persone la strada per il Jordan Museum ed ero stato mandato nella direzione sbagliata più di una volta. Ci sono arrivato un'ora prima della chiusura e sono rimasto da solo per venti minuti davanti ai Rotoli del Mar Morto.",
   "alt": "Il Teatro romano di Amman vuoto in una mattina di pioggia, con le case sul fianco della collina alle spalle"
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

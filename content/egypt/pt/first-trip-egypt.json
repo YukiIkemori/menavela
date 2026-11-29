@@ -1,7 +1,7 @@
 {
  "lang": "pt",
  "source": "first-trip-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Primeira viagem ao Egito",
  "province": "Cairo, Gizé, Luxor e Assuão",
  "title": "Primeira viagem ao Egito: sete ou dez dias, comboio ou cruzeiro no Nilo",
@@ -55,7 +55,7 @@
     "Reserve estas coisas por esta ordem, assim que as suas datas estiverem fixadas."
    ],
    "bullets": [
-    "**O visto.** O visto eletrónico custa USD 30 para uma entrada única ou USD 65 para entradas múltiplas, pagos com Visa ou Mastercard em visa2egypt.gov.eg, e o pedido tem de ser feito pelo menos 7 dias antes da partida. O [guia de entrada](egypt/entry-egypt) explica, em alternativa, o visto à chegada.",
+    "**O visto.** O visto eletrónico custa USD 30 para uma entrada única ou USD 65 para entradas múltiplas, pagos com Visa ou Mastercard em visa2egypt.gov.eg, e o pedido tem de ser feito pelo menos 7 dias antes da partida. Notícias de imprensa descrevem uma alteração das taxas de visto do Egito a partir de janeiro de 2027 que nenhuma página oficial egípcia confirmou, por isso verifique a taxa em visa2egypt.gov.eg antes de pagar. O [guia de entrada](egypt/entry-egypt) explica, em alternativa, o visto à chegada.",
     "**O cruzeiro, para dez dias.** O dia de partida define o resto da rota, por isso fixe-o antes dos voos.",
     "**Os voos domésticos.** A rota de sete dias voa Cairo–Luxor e Assuão–Cairo, a rota de dez dias Cairo–Assuão. As tarifas só de ida nestas rotas andavam normalmente por cerca de USD 80–160 nas páginas de rotas do KAYAK e variam consoante a data.",
     "**O Grande Museu Egípcio.** A entrada faz-se com bilhete de horário marcado, para uma data e uma hora definidas, reservado com antecedência em tickets.gem.eg, o único site oficial de bilhetes do museu. Um adulto estrangeiro paga EGP 1830 e um estudante ou uma criança estrangeiros EGP 920. Os bilhetes não podem ser reembolsados nem trocados.",
@@ -79,7 +79,7 @@
   {
    "title": "Visto, passaporte e dinheiro na fronteira",
    "paragraphs": [
-    "A maioria dos visitantes precisa de visto: o visto eletrónico, USD 30 para uma entrada única, pago com cartão pelo menos 7 dias antes do voo, ou um visto à chegada por USD 30 em dinheiro, ou USD 36 no aeroporto do Cairo, com cartão nas máquinas ou em dinheiro nos balcões dos bancos. O seu passaporte tem de ser válido por pelo menos seis meses depois do dia em que sai do Egito e ter uma página em branco; o [guia de entrada](egypt/entry-egypt) explica quem pode comprar cada visto e o carimbo gratuito válido só para o Sinai.",
+    "A maioria dos visitantes precisa de visto: o visto eletrónico, USD 30 para uma entrada única, pago com cartão pelo menos 7 dias antes do voo, ou um visto à chegada por USD 30 em dinheiro; no aeroporto do Cairo também pode comprar um visto digital por USD 36, pago com cartão nas máquinas. O Reino Unido pede um passaporte válido por seis meses a contar do dia da chegada, com uma página em branco, e o consulado do Egito em Londres por seis meses para além do dia da saída, por isso certifique-se de que o seu é válido seis meses depois da partida; o [guia de entrada](egypt/entry-egypt) explica quem pode comprar cada visto e o carimbo gratuito válido só para o Sinai.",
     "Pode trazer ou levar até EGP 5000 em libras egípcias e tem de declarar à chegada moeda estrangeira de valor superior a USD 10 000. A polícia verifica a identificação com frequência e vai pedir-lhe o passaporte, por isso ande com ele. Pode detê-lo se não conseguir mostrar a identificação e o visto, ou uma cópia digital ou em papel."
    ]
   },
@@ -115,7 +115,7 @@
   },
   {
    "q": "Preciso de visto para o Egito?",
-   "a": "A maioria dos visitantes precisa; os titulares de passaporte britânico, por exemplo, normalmente precisam. O visto eletrónico custa USD 30 para uma entrada única e tem de o pedir pelo menos 7 dias antes da partida. Os viajantes britânicos, da UE, dos EUA e de alguns outros países podem, em alternativa, comprar um visto à chegada: USD 30 em dinheiro, ou USD 36 no Aeroporto Internacional do Cairo, com cartão nas máquinas ou em dinheiro nos balcões dos bancos. O [guia de entrada](egypt/entry-egypt) tem os pormenores."
+   "a": "A maioria dos visitantes precisa; os titulares de passaporte britânico, por exemplo, normalmente precisam. O visto eletrónico custa USD 30 para uma entrada única e tem de o pedir pelo menos 7 dias antes da partida. Os viajantes britânicos, da UE, dos EUA e de alguns outros países podem, em alternativa, comprar um visto à chegada: USD 30 em dinheiro ou, no Aeroporto Internacional do Cairo, um visto digital por USD 36, pago com cartão nas máquinas. O [guia de entrada](egypt/entry-egypt) tem os pormenores."
   },
   {
    "q": "Preciso de reservar o Grande Museu Egípcio com antecedência?",
@@ -293,6 +293,14 @@
   {
    "label": "Airalo: eSIM para o Egito (vendedor de eSIM)",
    "supports": "Pacotes de eSIM para o Egito com dados ilimitados: 7 dias USD 32, 10 dias USD 35."
+  },
+  {
+   "label": "Portal do visto eletrónico do Egito (Ministério do Interior): perguntas frequentes",
+   "supports": "Taxas do visto eletrónico de turismo: entrada única USD 30, entradas múltiplas USD 65; a página não anuncia nenhuma alteração das taxas para 2027."
+  },
+  {
+   "label": "Adventure Travel Trade Association (notícia da imprensa do setor): alteração da taxa de visto do Egito a partir de janeiro de 2027",
+   "supports": "Notícia de imprensa (24 de setembro de 2026, que cita um site de notícias sobre vistos e uma circular das agências de viagens egípcias) sobre uma alteração das taxas do visto de entrada no Egito a partir de 1 de janeiro de 2027; os preços oficiais do visto eletrónico não tinham sido atualizados. Citada apenas pela existência da notícia, não por qualquer valor."
   }
  ],
  "airport": {
@@ -322,9 +330,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

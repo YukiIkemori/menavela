@@ -1,14 +1,14 @@
 {
  "lang": "it",
  "source": "money-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Denaro in Giordania",
  "province": "Amman",
  "title": "Denaro in Giordania: dinari, carte, bancomat e cosa si paga in contanti",
  "description": "Come funzionano il dinaro giordano e i fils, dove carte e bancomat sono affidabili, cosa si paga in contanti e quanto costano visto, Jordan Pass, autobus e siti.",
  "searchIntent": "Denaro in Giordania: dinaro giordano e fils, tasso di cambio, bancomat, carte di credito, contanti, cambiare valuta, costi del Jordan Pass e del visto, tariffe degli autobus e biglietti d'ingresso ai siti",
  "intro": "In Giordania il denaro è piuttosto semplice: il dinaro è stabile, le carte funzionano negli hotel e nei ristoranti più grandi, e ad Amman ci sono molti bancomat. Alcune cose vanno pianificate: i prezzi sono spesso scritti in fils, i bancomat si diradano lontano dalle città e alcune spese si pagano solo in contanti. Questa guida spiega la valuta e il cambio, come cambiare denaro, carte e bancomat, cosa si paga in contanti e i prezzi del visto, del Jordan Pass, degli autobus e dei siti principali.",
- "answer": "La valuta della Giordania è il dinaro (JOD). Il cambio della banca centrale è da 708 a 710 fils per un dollaro statunitense, quindi un dinaro vale circa USD 1,41. Portate una carta con commissioni estere basse e una seconda carta, e prelevate dinari a un bancomat di Amman o all'aeroporto Queen Alia. I bancomat sono diffusi solo ad Amman e nelle altre città principali, quindi tenete contanti per taxi, piccoli negozi, suq, il campo nel Wadi Rum e il sud. Il Jordan Pass costa da JOD 70 e comprende Petra. Abbuona anche la tassa del visto di JOD 40 se lo acquistate prima dell'arrivo e restate almeno due notti intere (tre giorni). Il bus JETT dalla stazione Abdali di Amman a Petra costa JOD 10 a posto, JOD 11 in totale per adulto se prenotato online su jett.com.jo. Cambiate denaro in banca, negli uffici di cambio o in hotel, non con i cambiavalute di strada. Se uscite via terra, tenete JOD 10 in contanti per la tassa d'uscita. Quando un terminale di pagamento vi propone l'addebito nella vostra valuta, scegliete i dinari.",
+ "answer": "La valuta della Giordania è il dinaro (JOD). Il cambio della banca centrale è da 708 a 710 fils per un dollaro statunitense, quindi un dinaro vale circa USD 1,41. Portate una carta con commissioni estere basse e una seconda carta, e prelevate dinari a un bancomat di Amman o all'aeroporto Queen Alia. I bancomat sono diffusi solo ad Amman e nelle altre città principali, quindi tenete contanti per taxi, piccoli negozi, suq, il campo nel Wadi Rum e il sud. Il Jordan Pass costa da JOD 70 e comprende Petra. Abbuona anche la tassa del visto di JOD 40 se lo acquistate prima dell'arrivo e restate in Giordania almeno tre notti, come consiglia il governo britannico (il minimo indicato dal sito del pass stesso è di due notti, cioè tre giorni). Il bus JETT dalla stazione Abdali di Amman a Petra costa JOD 10 a posto, JOD 11 in totale per adulto se prenotato online su jett.com.jo. Cambiate denaro in banca, negli uffici di cambio o in hotel, non con i cambiavalute di strada. Se uscite via terra, tenete JOD 10 in contanti per la tassa d'uscita. Quando un terminale di pagamento vi propone l'addebito nella vostra valuta, scegliete i dinari.",
  "duration": "Da sistemare prima del volo: una carta con commissioni estere basse, una seconda carta e qualche dollaro statunitense o euro",
  "base": "Vale ovunque in Giordania",
  "season": "Tutto l'anno; nei giorni festivi banche, aziende e molti negozi restano chiusi tutto il giorno",
@@ -97,7 +97,7 @@
   },
   {
    "q": "Conviene il Jordan Pass?",
-   "a": "Di solito sì, se visitate Petra. Da JOD 70 comprende un giorno a Petra (JOD 50 da solo). Abbuona anche la tassa del visto di JOD 40 se lo acquistate prima dell'arrivo e restate almeno due notti intere (tre giorni); la guida all'ingresso riporta le condizioni."
+   "a": "Di solito sì, se visitate Petra. Da JOD 70 comprende un giorno a Petra (JOD 50 da solo). Abbuona anche la tassa del visto di JOD 40 se lo acquistate prima dell'arrivo e restate in Giordania almeno tre notti, come consiglia il governo britannico (il minimo indicato dal sito del pass stesso è di due notti, cioè tre giorni); la guida all'ingresso riporta le condizioni."
   }
  ],
  "food": [],
@@ -191,14 +191,13 @@
    "caption": "Spezie vendute sfuse a peso in una bottega di spezie di Amman, con i prezzi su piccoli cartellini"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "Nel mio ultimo giorno ad Amman, nel febbraio 2018, ho chiesto a un chiosco di strada il prezzo di uno shawarma, e l'uomo ha detto «65». Ho pensato che intendesse 65 dinari e ho discusso, finché non ha preso la mia banconota da 1 dinaro e mi ha dato indietro delle monete: il prezzo era 0,65 dinari. I prezzi piccoli vengono detti spesso così, quindi chiedete di nuovo prima di pensare al peggio. In un negozio di tè non sapevo dire quanti grammi volevo, così ho chiesto 3 dinari di tè beduino e mi hanno consegnato un sacchetto della spesa pieno.",
   "alt": "Un vicolo coperto di piccoli negozi nel centro di Amman, con cinture e altra merce appese all'esterno"
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

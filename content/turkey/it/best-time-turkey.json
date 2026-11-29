@@ -1,14 +1,14 @@
 {
  "lang": "it",
  "source": "best-time-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Il periodo migliore per visitare la Turchia",
  "province": "Turchia",
  "title": "Quando andare in Turchia: clima, mare e festività mese per mese",
  "description": "Quando andare in Turchia: primavera e autunno per Istanbul, Cappadocia ed Efeso, da giugno a ottobre per il mare, neve e mongolfiere d'inverno, e le festività 2027.",
  "searchIntent": "Mesi migliori per visitare la Turchia: primavera e autunno per Istanbul, Cappadocia ed Efeso, la stagione balneare sulla Costa Turchese, il caldo estivo, la neve in Cappadocia e le cancellazioni delle mongolfiere, le date di Ramadan e bayram del 2027.",
  "intro": "L'itinerario classico in Turchia attraversa tre climi in una settimana: gli inverni umidi e miti e le estati calde di Istanbul, l'altopiano alto e secco della Cappadocia con i suoi inverni nevosi e le fresche notti estive, e le calde coste dell'Egeo e del Mediterraneo. Questa guida valuta ogni mese per un viaggio di sette o dieci giorni tra Istanbul, Cappadocia, Efeso e Pamukkale con qualche giorno sulla Costa Turchese, e aggiunge le festività che riempiono pullman, voli e hotel.",
- "answer": "Per l'intero itinerario andate **ad aprile–maggio o tra fine settembre e ottobre** e prenotate sei notti (tre a Istanbul, due a Göreme, una a Selçuk) con il programma di sette giorni. Aggiungete la Costa Turchese da giugno a ottobre, quando il Mediterraneo ha una media da 23,9°C a 28,1°C. Prenotate prima i voli interni e la mongolfiera, poi le camere. Prenotate presto se le vostre date toccano il **Ramazan Bayramı (dal 9 all'11 marzo 2027)** o il **Kurban Bayramı (dal 16 al 19 maggio 2027)**. I biglietti dei siti del Ministero della Cultura e del Turismo hanno prezzi in euro tutto l'anno: il Museo all'aperto di Göreme costa €20 ed Efeso €40. I mesi più tranquilli vanno da novembre a marzo, al di fuori delle festività, con da 2,2 a 2,8 milioni di visitatori stranieri al mese nel 2025, contro i 7,1 milioni di luglio. Luglio e agosto sono anche i mesi più caldi a Efeso e Pamukkale.",
+ "answer": "Per l'intero itinerario andate **ad aprile–maggio o tra fine settembre e ottobre** e prenotate sei notti (tre a Istanbul, due a Göreme, una a Selçuk) con il programma di sette giorni. Aggiungete la Costa Turchese da giugno a ottobre, quando il Mediterraneo ha una media da 23,9°C a 28,1°C. Prenotate prima i voli interni e la mongolfiera, poi le camere. Prenotate presto se le vostre date toccano il **Ramazan Bayramı (dal 9 all'11 marzo 2027)** o il **Kurban Bayramı (dal 16 al 19 maggio 2027)**. I biglietti dei siti del Ministero della Cultura e del Turismo hanno prezzi in euro tutto l'anno: il Museo all'aperto di Göreme costa €20 ed Efeso €40, che salgono a €22 e €45 il 1 aprile 2027. I mesi più tranquilli vanno da novembre a marzo, al di fuori delle festività, con da 2,2 a 2,8 milioni di visitatori stranieri al mese nel 2025, contro i 7,1 milioni di luglio. Luglio e agosto sono anche i mesi più caldi a Efeso e Pamukkale.",
  "duration": "Da 7 a 10 giorni sull'itinerario Istanbul, Cappadocia ed Egeo",
  "base": "Istanbul, Göreme in Cappadocia e Selçuk, con Pamukkale e Fethiye nell'itinerario di dieci giorni",
  "season": "Aprile–maggio e fine settembre–ottobre vanno bene per tutto l'itinerario; da giugno a ottobre è la stagione balneare sulla Costa Turchese e da giugno a settembre sull'Egeo; luglio e agosto sono i mesi più caldi; da dicembre a febbraio arrivano la neve e il maggior numero di cancellazioni delle mongolfiere in Cappadocia.",
@@ -253,6 +253,10 @@
   {
    "label": "Vigo Tours: gita in barca a Kekova da Kaş",
    "supports": "Stagione (periodo di validità) dal 1° aprile al 31 ottobre 2027."
+  },
+  {
+   "label": "Ministero della Cultura e del Turismo: tariffe dei biglietti 2027 (elenco I, tramite TÜRSAB)",
+   "supports": "Prezzi per i visitatori stranieri nella tariffa 2027 (decisioni 208 del 27 agosto 2026 e 210 del 4 settembre 2026, lettera del ministero E-21871808-166.06.99-8860139): #291 Göreme Örenyeri €22 dal 1 aprile 2027; #183 Efes Örenyeri (Dijital Müze ile birlikte) €45 dal 1 aprile 2027."
   }
  ],
  "airport": {
@@ -278,9 +282,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

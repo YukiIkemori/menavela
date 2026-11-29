@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "nile-cruise",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Niilin risteily Luxorista Assuaniin",
  "province": "Luxorin ja Assuanin kuvernoraatit",
  "title": "Niilin risteily Luxorista Assuaniin: risteilyalus, dahabiya vai juna",
@@ -157,9 +157,9 @@
    "fit": "Vastavirtaan kulkeva 4 yön purjehdus Luxorista Assuaniin, Edfu ja Kom Ombo matkan varrella; myyjä valitsee aluksen."
   },
   {
-   "title": "3 yön ja 4 päivän Niilin risteily 5 tähden aluksella Assuanista Luxoriin",
+   "title": "4 päivän ja 3 yön Niilin risteily Assuanista Luxoriin – yksityinen retki",
    "location": "Assuan",
-   "fit": "Lyhyempi myötävirtaan kulkeva purjehdus, joka alkaa Assuanista ja päättyy Luxoriin; sen hinta ja purjehduspäivät ovat myyjän omia."
+   "fit": "Lyhyempi myötävirtaan kulkeva purjehdus, kolme yötä Assuanista Luxoriin, myydään yksityisretkenä; myyjä valitsee aluksen, ja sen hinta ja purjehduspäivät ovat sen omia."
   },
   {
    "title": "5 yön Niilin dahabiya-matka retkineen Luxorista Assuaniin",
@@ -304,14 +304,13 @@
    "caption": "Risteilyalukset kiinnitettyinä Niilillä Assuanissa, reitin eteläpäässä"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "Helmikuussa 2010 vietin kolme yötä risteilyaluksella Assuanista Luxoriin osana edullista ryhmämatkaa. Hytti oli paljon suurempi ja siistimpi kuin olin odottanut. Eräänä aamuna heräsin, ja laiva oli kiinnitettynä Kom Ombon temppelin edessä, ja sisäänkäynti oli noin kahdenkymmenen sekunnin päässä laskusillalta. Temppelien välillä vietin neljä tuntia kattokannella uima-altaan äärellä ja poltin kasvoni pahasti, joten ota aurinkovoidetta mukaan talvellakin. Katselimme illallisaikaan, kuinka laiva kulki Esnan sulun läpi, ja eräänä iltana matkustajat pitivät juhlat matkan varrelta ostetuissa galabeyoissa.",
   "alt": "Yuki Ikemori aurinkotuolissa Niilin risteilyaluksen kattokannella, taustalla joen ranta"
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "nile-cruise",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Plavba po Nilu z Luxoru do Asuánu",
  "province": "Gubernie Luxor a Asuán",
  "title": "Plavba po Nilu z Luxoru do Asuánu: výletní loď, dahabíja, nebo vlak",
@@ -157,9 +157,9 @@
    "fit": "Plavba proti proudu na 4 noci z Luxoru do Asuánu, s Edfu a Kom Ombo po cestě; loď vybírá prodejce."
   },
   {
-   "title": "Plavba po Nilu na 3 noci a 4 dny na 5hvězdičkové lodi z Asuánu do Luxoru",
+   "title": "Plavba po Nilu na 4 dny a 3 noci z Asuánu do Luxoru – soukromý zájezd",
    "location": "Asuán",
-   "fit": "Kratší plavba po proudu, s naloděním v Asuánu a koncem v Luxoru; cenu a dny vyplutí si stanovuje sám prodejce."
+   "fit": "Kratší plavba po proudu, tři noci z Asuánu do Luxoru, prodávaná jako soukromý zájezd; loď vybírá prodejce a cena i dny vyplutí jsou jeho vlastní."
   },
   {
    "title": "Plavba dahabíjou po Nilu na 5 nocí s výlety z Luxoru do Asuánu",
@@ -304,14 +304,13 @@
    "caption": "Výletní lodě kotvící na Nilu v Asuánu, na jižním konci plavby"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "V únoru 2010 jsem v rámci levného skupinového zájezdu strávil tři noci na výletní lodi z Asuánu do Luxoru. Kajuta byla mnohem větší a čistší, než jsem čekal. Jednoho rána jsem se probudil a loď kotvila před chrámem v Kom Ombu a vchod byl asi dvacet vteřin od lodní lávky. Mezi chrámy jsem strávil čtyři hodiny na střešní palubě u bazénu a ošklivě jsem si spálil obličej, takže si vezměte opalovací krém i v zimě. V době večeře jsme sledovali, jak loď proplouvá zdymadlem v Esně, a jednoho večera uspořádali cestující večírek v galabíjích koupených po cestě.",
   "alt": "Yuki Ikemori na lehátku na střešní palubě výletní lodi na Nilu, v pozadí břeh řeky"
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

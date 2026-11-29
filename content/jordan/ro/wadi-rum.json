@@ -1,7 +1,7 @@
 {
  "lang": "ro",
  "source": "wadi-rum",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Wadi Rum",
  "province": "Aqaba",
  "title": "Wadi Rum: o noapte în deșert, turul cu jeepul și taberele",
@@ -127,9 +127,9 @@
  ],
  "offers": [
   {
-   "title": "Tur cu jeepul de trei ore la principalele obiective din deșertul Wadi Rum",
+   "title": "Tur cu jeepul de 4 ore (dimineața sau la apus) - principalele obiective din deșertul Wadi Rum",
    "location": "Wadi Rum",
-   "fit": "Un tur cu jeepul de trei ore în interiorul Wadi Rum, dimineața sau la apus; transferul până la Wadi Rum nu este inclus."
+   "fit": "Un tur cu jeepul de aproximativ patru ore și jumătate în interiorul Wadi Rum, dimineața sau la apus; transferul până la Wadi Rum nu este inclus, așa că, pentru un tur la apus, ajungeți în satul Rum cel târziu la începutul după-amiezii."
   },
   {
    "title": "Tur cu jeepul de o zi întreagă în Wadi Rum, cu o noapte sub stele",
@@ -274,9 +274,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

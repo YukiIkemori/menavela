@@ -1,7 +1,7 @@
 {
  "lang": "pl",
  "source": "hurghada",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Hurghada",
  "province": "Morze Czerwone",
  "title": "Hurghada: gdzie spać, rejsy na Giftun, nurkowanie i Luksor z wybrzeża",
@@ -87,7 +87,7 @@
    "title": "Dojazd: lotnisko w Hurghadzie i transfer",
    "paragraphs": [
     "**Międzynarodowy port lotniczy Hurghada (HRG)** leży na obrzeżach miasta i jest drugim najruchliwszym lotniskiem Egiptu. Codziennie ląduje tu około 60 lotów 80 linii lotniczych ze 160 miast, a lot z głównych stolic Europy trwa około czterech godzin; do i z Hurghady lata także EgyptAir. Uber i Careem odbierają pasażerów z lotniska i pokazują cenę w aplikacji, zanim potwierdzisz; przejazdy Uberem z lotniska trwają średnio 18 minut. Większość hoteli i touroperatorów oferuje też transfer, więc zapytaj o jego cenę przy rezerwacji pokoju: El Gouna jest niecałe 40 minut drogi stąd, a kurorty Sahl Hasheesh leżą na południe od lotniska.",
-    "Jeśli potrzebujesz wizy, najprościej jest uzyskać e-wizę przed podróżą. Wizę po przylocie sprzedaje się na wyznaczonych lotniskach za USD 30 gotówką, ważną do 30 dni; nasz [przewodnik po zasadach wjazdu](egypt/entry-egypt) wyjaśnia, kto potrzebuje której i gdzie się ją kupuje. Bezpłatny 15-dniowy stempel wjazdowy na Synaj Południowy nie obejmuje Hurghady, która leży na wybrzeżu stałego lądu.",
+    "Jeśli potrzebujesz wizy, najprościej jest uzyskać e-wizę przed podróżą. Wizę po przylocie sprzedaje się na wyznaczonych lotniskach za USD 30 gotówką, ważną do 30 dni. Doniesienia prasowe opisują zmianę egipskich opłat wizowych od stycznia 2027 roku, której nie potwierdziła żadna oficjalna egipska strona, więc przed zapłatą sprawdź opłatę na visa2egypt.gov.eg. Nasz [przewodnik po zasadach wjazdu](egypt/entry-egypt) wyjaśnia, kto potrzebuje której i gdzie się ją kupuje. Bezpłatny 15-dniowy stempel wjazdowy na Synaj Południowy nie obejmuje Hurghady, która leży na wybrzeżu stałego lądu.",
     "Go Bus obsługuje autobusy międzymiastowe, limuzyny i busy wahadłowe do El Gouna, a SIXT obsługuje taksówki i e-taksówki w El Gouna, które zamawiasz przez hotel lub pod numerem 19670. Autobusy i loty do Kairu, Luksoru i Asuanu opisuje nasz [przewodnik po transporcie](egypt/transport-egypt)."
    ]
   },
@@ -287,6 +287,14 @@
   {
    "label": "Careem Egipt: przejazdy",
    "supports": "Przejazdy z lotnisk w Hurghadzie, Luksorze i Port Saidzie; ceny podawane z góry."
+  },
+  {
+   "label": "Portal e-wiz Egiptu (Ministerstwo Spraw Wewnętrznych): najczęstsze pytania",
+   "supports": "Opłaty za turystyczną e-wizę: jednokrotny wjazd USD 30, wielokrotny wjazd USD 65; strona nie zapowiada żadnej zmiany opłat na 2027 rok."
+  },
+  {
+   "label": "Adventure Travel Trade Association (doniesienie prasy branżowej): zmiana opłat za wizę do Egiptu od stycznia 2027",
+   "supports": "Doniesienie prasowe (24 września 2026, powołujące się na serwis z wiadomościami wizowymi i okólnik egipskich biur podróży) o zmianie opłat za wizę wjazdową do Egiptu od 1 stycznia 2027 roku; oficjalne ceny e-wiz nie zostały zaktualizowane. Cytowane wyłącznie jako dowód, że takie doniesienie istnieje, a nie dla jakiejkolwiek kwoty."
   }
  ],
  "airport": {
@@ -320,9 +328,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

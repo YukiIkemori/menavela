@@ -1,14 +1,14 @@
 {
  "lang": "sv",
  "source": "best-time-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Bästa tiden att resa till Turkiet",
  "province": "Turkiet",
  "title": "Bästa tiden att resa till Turkiet: väder, hav och helgdagar månad för månad",
  "description": "När du ska åka till Turkiet: vår och höst för Istanbul, Kappadokien och Efesos, juni till oktober för havet, snö och ballongmorgnar på vintern, och helgdagarna 2027.",
  "searchIntent": "Bästa månaderna att resa till Turkiet: vår och höst för Istanbul, Kappadokien och Efesos, badsäsongen på Turkosa kusten, sommarvärmen, snö i Kappadokien och inställda ballongturer, datum för ramadan och bayram 2027.",
  "intro": "Turkiets klassiska rutt korsar tre klimat på en vecka: Istanbuls fuktiga, milda vintrar och varma somrar, Kappadokiens höga, torra platå med snöiga vintrar och svala sommarnätter, och de heta kusterna vid Egeiska havet och Medelhavet. Den här guiden betygsätter varje månad för en resa på sju eller tio dagar genom Istanbul, Kappadokien, Efesos och Pamukkale med några dagar på Turkosa kusten, och lägger till de helgdagar som fyller bussar, flyg och hotell.",
- "answer": "För hela rutten åker du i **april–maj eller i slutet av september–oktober** och bokar sex nätter (tre i Istanbul, två i Göreme, en i Selçuk) enligt planen på sju dagar. Lägg till Turkosa kusten från juni till oktober, när Medelhavet i genomsnitt håller från 23,9°C till 28,1°C. Boka inrikesflygen och ballongen först, sedan rummen. Boka tidigt om dina datum sammanfaller med **Ramazan Bayramı (9–11 mars 2027)** eller **Kurban Bayramı (16–19 maj 2027)**. Kultur- och turismministeriets biljetter till platserna är prissatta i euro året runt: Göreme friluftsmuseum kostar €20 och Efesos €40. De lugnaste månaderna är november till mars utanför helgerna, med 2,2 till 2,8 miljoner utländska besökare per månad 2025, mot 7,1 miljoner i juli. Juli och augusti är också de hetaste månaderna i Efesos och Pamukkale.",
+ "answer": "För hela rutten åker du i **april–maj eller i slutet av september–oktober** och bokar sex nätter (tre i Istanbul, två i Göreme, en i Selçuk) enligt planen på sju dagar. Lägg till Turkosa kusten från juni till oktober, när Medelhavet i genomsnitt håller från 23,9°C till 28,1°C. Boka inrikesflygen och ballongen först, sedan rummen. Boka tidigt om dina datum sammanfaller med **Ramazan Bayramı (9–11 mars 2027)** eller **Kurban Bayramı (16–19 maj 2027)**. Kultur- och turismministeriets biljetter till platserna är prissatta i euro året runt: Göreme friluftsmuseum kostar €20 och Efesos €40, och priserna höjs till €22 och €45 den 1 april 2027. De lugnaste månaderna är november till mars utanför helgerna, med 2,2 till 2,8 miljoner utländska besökare per månad 2025, mot 7,1 miljoner i juli. Juli och augusti är också de hetaste månaderna i Efesos och Pamukkale.",
  "duration": "7 till 10 dagar på rutten Istanbul, Kappadokien och Egeiska kusten",
  "base": "Istanbul, Göreme i Kappadokien och Selçuk, med Pamukkale och Fethiye på rutten på tio dagar",
  "season": "April–maj och slutet av september–oktober passar hela rutten; juni till oktober är badsäsong på Turkosa kusten och juni till september vid Egeiska havet; juli och augusti är de hetaste månaderna; december till februari för med sig snö och flest inställda ballongturer i Kappadokien.",
@@ -253,6 +253,10 @@
   {
    "label": "Vigo Tours: båttur till Kekova från Kaş",
    "supports": "Säsong (giltighetsperiod) 1 april – 31 oktober 2027."
+  },
+  {
+   "label": "Kultur- och turismministeriet: biljettaxan för 2027 (lista I, via TÜRSAB)",
+   "supports": "Priser för utländska besökare i biljettaxan för 2027 (beslut 208 av den 27 augusti 2026 och 210 av den 4 september 2026, ministeriets skrivelse E-21871808-166.06.99-8860139): #291 Göreme Örenyeri €22 från 1.04.2027; #183 Efes Örenyeri (Dijital Müze ile birlikte) €45 från 1.04.2027."
   }
  ],
  "airport": {
@@ -278,9 +282,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

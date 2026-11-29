@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "petra",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Petra",
  "province": "Ma'an",
  "title": "Petra: Siq, Aarrekammio ja Luostari kahdessa päivässä",
@@ -50,7 +50,7 @@
    "title": "Liput, aukioloajat ja Petra by Night",
    "paragraphs": [
     "Kävijät, jotka viettävät Jordaniassa vähintään yhden yön, maksavat **JOD 50 yhdestä päivästä, JOD 55 kahdesta päivästä ja JOD 60 kolmesta**; kahden ja kolmen päivän liput on käytettävä peräkkäisinä päivinä. Kävijä, joka ei yövy Jordaniassa, maksaa yhdestä päivästä JOD 90. Alle 12-vuotiaat pääsevät päivällä ilmaiseksi, ja lipputoimisto pyytää passiasi. Maksa vierailukeskuksessa käteisellä Jordanian dinaareissa tai Visa-kortilla tai osta verkosta viranomaisen lippusivuston Petra Passin kautta. JOD 50:n lipun haltijat voivat jatkaa käyntiään JOD 5:llä vierailukeskuksessa.",
-    "**Jordan Pass** sisältää Petran: Wanderer hintaan JOD 70 antaa yhden päivän, Explorer hintaan JOD 75 kaksi peräkkäistä päivää ja Expert hintaan JOD 80 kolme, ja niihin sisältyy ilmainen sisäänpääsy yli 40 nähtävyyteen. Jordan Passilla vältät myös JOD 40:n turistiviisumimaksun, jos ostat sen ennen saapumista ja oleskelet Jordaniassa vähintään kaksi kokonaista yötä (kolme päivää). Jos lähdet aiemmin, maahanmuuttoviranomaiset pyytävät sinua maksamaan maksun maasta poistuessasi. Kaikki Jordan Pass -kaupat ovat lopullisia. Kahteen päivään Petrassa ja yöhön Wadi Rumissa Explorer hintaan JOD 75 korvaa kahden päivän lipun (JOD 55), viisumimaksun (JOD 40) ja Wadi Rumin pääsymaksun (JOD 5), jotka tekevät yhteensä JOD 100. [Maahantulo-opas](jordan/entry-jordan) selittää viisumipuolen.",
+    "**Jordan Pass** sisältää Petran: Wanderer hintaan JOD 70 antaa yhden päivän, Explorer hintaan JOD 75 kaksi peräkkäistä päivää ja Expert hintaan JOD 80 kolme, ja niihin sisältyy ilmainen sisäänpääsy yli 40 nähtävyyteen. Jordan Passilla vältät myös JOD 40:n turistiviisumimaksun, jos ostat sen ennen saapumista ja oleskelet vähintään kolme yötä Jordaniassa, kuten Britannian hallitus neuvoo (passisivuston oma vähimmäisaika on kaksi yötä, kolme päivää). Jos lähdet aiemmin, maahanmuuttoviranomaiset pyytävät sinua maksamaan maksun maasta poistuessasi. Kaikki Jordan Pass -kaupat ovat lopullisia. Kahteen päivään Petrassa ja yöhön Wadi Rumissa Explorer hintaan JOD 75 korvaa kahden päivän lipun (JOD 55), viisumimaksun (JOD 40) ja Wadi Rumin pääsymaksun (JOD 5), jotka tekevät yhteensä JOD 100. [Maahantulo-opas](jordan/entry-jordan) selittää viisumipuolen.",
     "1. maaliskuuta 2027 asti alue ja vierailukeskus ovat avoinna klo 06:30–17:00; tarkista kesän aukioloajat 2. maaliskuuta alkaen osoitteesta visitpetra.jo (kesällä 2026 ne olivat klo 06:00–18:00). Poistu puistosta ennen sulkemista: Ison-Britannian ulkoministeriö varoittaa, että aukioloaikojen ulkopuolella sisältä tavattuja kävijöitä uhkaa pidätys. Petran museo, kolmen minuutin kävelymatkan päässä pääportilta, on avoinna joka päivä klo 08:30–19:30; sen viidessä salissa on 280 nabatealaisten elämää esittelevää esinettä.",
     "**Petra by Night** järjestetään joka sunnuntai, maanantai, tiistai, keskiviikko ja torstai klo 20:30:sta noin klo 22:30:een: kävely kynttiläpolkua pitkin Siqin läpi Aarrekammiolle, joka valaistaan sitten projisoinnein ja kerronnan säestyksellä. Esitys maksaa JOD 30 hengeltä, ja alle 10-vuotiaat pääsevät ilmaiseksi. Lipun ostamiseen tarvitset Petran päivälipun tai Jordan Passin. Vierailukeskuksen Petra by Night -toimisto myy lippuja vain samalle päivälle, ja kukin lippu on voimassa vain myöntämispäivänään. Saavu kymmenen minuuttia etuajassa.",
     "Lisensoidut oppaat varataan vierailukeskuksesta: JOD 50 pääreitistä, JOD 100 pääreitistä Uhrikukkulan tai Luostarin kanssa. Golfautot odottavat vierailukeskuksessa ilman varausta ja kulkevat päivittäin klo 07:00–18:00: JOD 15 yhteen suuntaan vierailukeskuksen ja Aarrekammion välillä tai JOD 25 meno-paluu, ja JOD 10 yhteen suuntaan tai JOD 15 meno-paluu teatterin ja Qasr al-Bintin välillä. Aarrekammiota vastapäätä olevien jyrkänteiden näköalapaikoilta katsot alas sen julkisivulle: JOD 10 näistä näköalapaikoista tai JOD 15 kaikista PDTRA:n näköalapaikoista, päivittäin klo 06:30–17:00. Käytä puiston sisällä vain luvallisia kulkuneuvoja äläkä lennätä droonia ilman lupaa."
@@ -295,6 +295,10 @@
   {
    "label": "Visit Petra (PDTRA): Loran's Kitchen",
    "supports": "Loran's Kitchen, tunnetaan nimellä Disco Bakery: taboun-leivän paistoa ja sen jälkeen kulttuuriaamiainen."
+  },
+  {
+   "label": "Britannian FCDO: Jordanian maahantulovaatimukset",
+   "supports": "Matkailijat, jotka oleskelevat Jordaniassa vähintään 3 yötä, voivat hakea Jordan Passia verkossa ennen saapumista; se maksaa JOD 70-80 ja sisältää viisumimaksun."
   }
  ],
  "airport": {
@@ -327,14 +331,13 @@
    "caption": "Kallioon hakattu teatteri"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "Helmikuussa 2018 yövyin kaksi yötä Wadi Musassa ja kävin Petrassa kolmena päivänä. Ensimmäisenä päivänä jatkoin kävellen Luostarille asti. Luulin olevani melkein perillä, kun nousun varrella olevassa kahvilassa minulle kerrottiin, että se oli vasta puoliväli, mutta ylhäällä odottanut julkisivu sai minut unohtamaan jalkani. Seuraavana aamuna olin avaamisaikaan ensimmäinen, joka kulki portista, ja sain pitää Siqin ja Aarrekammion itselläni, kunnes kahvilan mies saapui ja otti minusta kuvan. Se tyhjä tunti oli koko matkan paras.",
   "alt": "Petran Aarrekammio aamulla, edessään seisova satuloitu kameli"
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

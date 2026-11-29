@@ -1,14 +1,14 @@
 {
  "lang": "fi",
  "source": "turkey-trip-cost",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Turkin matkan hinta",
  "province": "Turkki",
  "title": "Paljonko viikko Turkissa maksaa? Kolme budjettia kahdelle",
- "description": "Seitsemän päivää Istanbulissa, Kappadokiassa ja Selçukissa kotimaan lentoineen: noin TRY 44 300 hengeltä edullisesti, 69 400 keskitasolla tai 101 000 mukavasti.",
+ "description": "Seitsemän päivää Istanbulissa, Kappadokiassa ja Selçukissa kotimaan lentoineen: noin TRY 44 800 hengeltä edullisesti, 69 900 keskitasolla tai 101 500 mukavasti.",
  "searchIntent": "Paljonko 7 päivän matka Turkkiin maksaa: kaiken kattava budjetti Istanbuliin, Kappadokiaan ja Efesokseen edullisella, keski- ja mukavuustasolla, huoneineen, ruokineen, kuljetuksineen, museolippuineen ja SIM-kortteineen, liiroina ja euroina.",
  "intro": "Klassinen ensimmäinen viikko Turkissa sisältää kolme yötä Istanbulissa, kaksi Kappadokian luolahotellien keskellä ja yhden Selçukissa Efesoksen vieressä, ja niitä yhdistää kaksi kotimaan lentoa. Huoneet vaikuttavat kokonaissummaan eniten. Huoneet, kulttuuri- ja matkailuministeriön museo- ja kohdeliput ja Kayserin kuljetukset on hinnoiteltu euroina; Topkapın palatsi, jota hallinnoi National Palaces, hinnoittelee lippunsa liiroina. Ateriat, kaupunkiliikenne ja junat on hinnoiteltu liiroina, ja liiran arvo laskee kuukausi kuukaudelta. Tämä opas hinnoittelee koko viikon kolmella tasolla, ja mukana on jokainen huone, ateria, lento Turkin sisällä, kuljetus, lippu ja SIM-kortti. Lontoon-lento lisätään lopuksi.",
- "answer": "Seitsemän päivää ja kuusi yötä Turkissa maksavat noin **TRY 44 300 hengeltä edullisesti**, **69 400 keskitasolla** tai **101 000 mukavasti** (noin EUR 800, 1 250 tai 1 800) kahdelle huonetta jakavalle. Siihen sisältyvät jokainen huone, kolme ateriaa päivässä, kaksi kotimaan lentoa, metro ja lautta Sabiha Gökçenin lentoasemalta, liikkuminen Istanbulissa, Kayserin kuljetukset, İZBAN-junat, Hagia Sofian, Topkapın, Basilikasäiliön, Göremen ja Efesoksen liput, SIM-kortti ja 10 %:n puskuri. Mukavuustasoon sisältyy myös kuumailmapallolento. Varaa kaksi kotimaan lentoa ensin, sitten Kappadokian huone. Kaksi keskeistä hintaa: Efesos maksaa ulkomaisille vierailijoille EUR 40, ja jaettu kuljetus Kayserin lentoasemalta Göremeen maksaa EUR 10 hengeltä suuntaansa. Lontoon-lento Sabiha Gökçenille ja kotiin Izmiristä lisää noin TRY 9 500–12 000 hengeltä.",
+ "answer": "Seitsemän päivää ja kuusi yötä Turkissa maksavat noin **TRY 44 800 hengeltä edullisesti**, **69 900 keskitasolla** tai **101 500 mukavasti** (noin EUR 810, 1 260 tai 1 830) kahdelle huonetta jakavalle 1. huhtikuuta 2027 alkaen voimassa olevilla lippujen hinnoilla; sitä ennen kukin summa on noin TRY 500 pienempi. Siihen sisältyvät jokainen huone, kolme ateriaa päivässä, kaksi kotimaan lentoa, metro ja lautta Sabiha Gökçenin lentoasemalta, liikkuminen Istanbulissa, Kayserin kuljetukset, İZBAN-junat, Hagia Sofian, Topkapın, Basilikasäiliön, Göremen ja Efesoksen liput, SIM-kortti ja 10 %:n puskuri. Mukavuustasoon sisältyy myös kuumailmapallolento. Varaa kaksi kotimaan lentoa ensin, sitten Kappadokian huone. Kaksi keskeistä hintaa: Efesos maksaa ulkomaisille vierailijoille EUR 40 (1. huhtikuuta 2027 alkaen EUR 45), ja jaettu kuljetus Kayserin lentoasemalta Göremeen maksaa EUR 10 hengeltä suuntaansa. Lontoon-lento Sabiha Gökçenille ja kotiin Izmiristä lisää noin TRY 9 500–12 000 hengeltä.",
  "duration": "7 päivää, 6 yötä: 3 Istanbulissa, 2 Kappadokiassa (Göreme) ja 1 Selçukissa.",
  "base": "Istanbul (Sultanahmet), Göreme Kappadokiassa ja Selçuk Efesosta varten.",
  "season": "Hinnoiteltu tavallisille päiville bayram-juhlapyhien ulkopuolella sesongin ulkopuolisilla huonehinnoilla; lentohinnat ovat joulukuun alulle.",
@@ -26,8 +26,8 @@
   {
    "title": "Kokonaissummat",
    "paragraphs": [
-    "| Taso | Hengeltä, noin | Kahdelle, noin |\n| --- | ---: | ---: |\n| Edullinen | TRY 44 300 (EUR 800) | TRY 88 600 (EUR 1 600) |\n| Keskitaso | TRY 69 400 (EUR 1 250) | TRY 138 800 (EUR 2 500) |\n| Mukava | TRY 101 000 (EUR 1 800) | TRY 202 100 (EUR 3 600) |",
-    "Nämä summat kattavat koko viikon Turkissa: huoneet, aamiaisen, lounaan, illallisen ja juomat, lennot Sabiha Gökçeniltä Kayseriin ja Kayserista Izmiriin, metron ja lautan Sabiha Gökçenin ja vanhan kaupungin välillä, kummallekin İstanbulkartin ja kymmenen kaupunkimatkaa, Kayserin lentoasemakuljetukset, İZBAN-junan Selçukiin ja takaisin, kyydin Efesokseen, Topkapın, Hagia Sofian, Basilikasäiliön, Göremen ja Efesoksen liput, kummallekin Turkcellin turisti-SIM-kortin ja 10 %:n puskurin välipaloja, tippejä ja pieniä matkamaksuja varten. Vain kansainvälinen lento on erikseen; se hinnoitellaan lopussa. Eurot on muunnettu Turkin tasavallan keskuspankin 27. marraskuuta 2026 valuutan ostokurssilla: EUR 1 = TRY 55,51. Kulttuuri- ja matkailuministeriön museo- ja kohdeliput on listattu euroina, ja ne maksetaan liiroina keskuspankin edellisen arkipäivän efektiivisellä myyntikurssilla. Summat on pyöristetty TRY 100:aan ja eurot EUR 10:een.",
+    "| Taso | Hengeltä, noin | Kahdelle, noin |\n| --- | ---: | ---: |\n| Edullinen | TRY 44 800 (EUR 810) | TRY 89 500 (EUR 1 610) |\n| Keskitaso | TRY 69 900 (EUR 1 260) | TRY 139 800 (EUR 2 520) |\n| Mukava | TRY 101 500 (EUR 1 830) | TRY 203 000 (EUR 3 660) |",
+    "Nämä summat kattavat koko viikon Turkissa: huoneet, aamiaisen, lounaan, illallisen ja juomat, lennot Sabiha Gökçeniltä Kayseriin ja Kayserista Izmiriin, metron ja lautan Sabiha Gökçenin ja vanhan kaupungin välillä, kummallekin İstanbulkartin ja kymmenen kaupunkimatkaa, Kayserin lentoasemakuljetukset, İZBAN-junan Selçukiin ja takaisin, kyydin Efesokseen, Topkapın, Hagia Sofian, Basilikasäiliön, Göremen ja Efesoksen liput, kummallekin Turkcellin turisti-SIM-kortin ja 10 %:n puskurin välipaloja, tippejä ja pieniä matkamaksuja varten. Vain kansainvälinen lento on erikseen; se hinnoitellaan lopussa. Eurot on muunnettu Turkin tasavallan keskuspankin 27. marraskuuta 2026 valuutan ostokurssilla: EUR 1 = TRY 55,51. Liput on laskettu ministeriön 1. huhtikuuta 2027 alkaen voimassa olevilla hinnoilla (Göremen ulkomuseo EUR 22, Efesos EUR 45 ja Rinnetalot EUR 16); ennen tätä päivää ne maksavat EUR 8 vähemmän hengeltä, joten kukin hengeltä laskettu summa on noin TRY 500 pienempi. Kulttuuri- ja matkailuministeriön museo- ja kohdeliput on listattu euroina, ja ne maksetaan liiroina keskuspankin edellisen arkipäivän efektiivisellä myyntikurssilla. Summat on pyöristetty TRY 100:aan ja eurot EUR 10:een.",
     "Turkin kuluttajahinnat nousivat 29,77 % lokakuuhun 2026 päättyneiden kahdentoista kuukauden aikana. Liirarivit (ateriat, kaupunkiliikenne, junat, SIM-kortti) ovat siksi muutaman kuukauden päästä korkeampia, kun taas eurorivit (huoneet, liput, Kayserin kuljetukset) muuttuvat vähemmän. [Raha-oppaamme](turkey/money-turkey) selittää kortit, pankkiautomaatit ja eurohintaiset liput."
    ]
   },
@@ -40,7 +40,7 @@
    ]
   },
   {
-   "title": "Edullinen: noin TRY 88 600 kahdelle",
+   "title": "Edullinen: noin TRY 89 500 kahdelle",
    "paragraphs": [
     "Tällä tasolla käytetään yksinkertaisia hotelleja vanhassa kaupungissa ja kylissä, katuruokaa ja vaatimattomia ravintoloita, busseja, jaettuja kuljetuksia ja minibussia Efesokseen."
    ],
@@ -48,14 +48,14 @@
     "**Huoneet, noin TRY 17 000.** Lalinn Hotel Istanbulissa (noin EUR 48 yöltä), Relic House Göremessä (noin EUR 55) ja Nicea Hotel Selçukissa (noin EUR 52): EUR 306 kuudelta yöltä, TRY 2 700–3 100 yöltä huoneelta.",
     "**Ruoka, noin TRY 28 000.** Noin TRY 2 000 päivässä hengeltä. Kaikkien kolmen tason päivittäiset ruokaluvut ovat arvioitamme, jotka perustuvat reitin ruokalistoihin. Edullinen päivä on noin TRY 300 simitin ja teen aamiaisesta, noin TRY 600 lounaasta, noin TRY 900 illallisesta ja TRY 200 vedestä ja teestä. Meşhur Sultanahmet Köftecisi Divan Yolulla listaa annoksen grillattuja lihapullia hintaan TRY 620 ja papusalaatin hintaan TRY 180. Gurme Kebab Göremessä listaa juustopiden hintaan TRY 450 ja linssikeiton hintaan TRY 280. Tolga Çöp Şiş Selçukissa on listattu hintaluokkaan TRY 400–600.",
     "**Liikkuminen, noin TRY 11 400.** Kaksi kotimaan lentoa maksaa yhteensä noin TRY 3 100 hengeltä (katso lento-osio). Istanbulissa kumpikin ostaa İstanbulkartin, kortti TRY 165. Päivinä 1 ja 4 M4-metro kulkee Sabiha Gökçenin ja Kadıköyn välillä ja lautta Kadıköyn ja Eminönün välillä, hintaan TRY 46,20 ja TRY 65,21 matkalta, kaupungin hinnat 20. heinäkuuta 2026 alkaen. Kymmenen muuta kaupunkimatkaa kummallekin on laskettu hintaan TRY 46,20. Kayserin lentoasemalta jaettu kuljetus Göremeen maksaa EUR 10 hengeltä suuntaansa. İZBAN-juna Izmirin lentoaseman ja Selçukin välillä, vaihto Tepeköyssä, on laskettu hintaan TRY 214 matkalta, mikä on 136 km:n radan korkein täysi hinta 1. huhtikuuta 2026 alkaen. Selçuk–Pamucak-minibussi Efesoksen alemmalle portille maksaa TRY 100 suuntaansa.",
-    "**Nähtävyydet, noin TRY 20 500.** Noin TRY 10 300 hengeltä. Topkapın palatsin, haaremin ja Hagia Irenen yhdistelmälippu maksaa ulkomaisille vierailijoille TRY 2 750. Hagia Sofiassa ulkomaiset vierailijat maksavat EUR 25 ylägallerian vierailusta 15. tammikuuta 2024 käyttöön otetun järjestelyn mukaan. Göremen ulkomuseo maksaa EUR 20, Efesos EUR 40 ja sen Rinnetalot EUR 15. Basilikasäiliö on laskettu noin TRY 1 950:een, sen viimeisimpään julkaistuun päivähintaan ulkomaisille vierailijoille.",
+    "**Nähtävyydet, noin TRY 21 400.** Noin TRY 10 700 hengeltä 1. huhtikuuta 2027 alkaen (sitä ennen noin TRY 10 300). Topkapın palatsin, haaremin ja Hagia Irenen yhdistelmälippu maksaa ulkomaisille vierailijoille TRY 2 750. Hagia Sofiassa ulkomaiset vierailijat maksavat EUR 25 ylägallerian vierailusta 15. tammikuuta 2024 käyttöön otetun järjestelyn mukaan. Göremen ulkomuseo maksaa EUR 20, Efesos EUR 40 ja sen Rinnetalot EUR 15; 1. huhtikuuta 2027 alkaen ne maksavat EUR 22, EUR 45 ja EUR 16. Basilikasäiliö on laskettu noin TRY 1 950:een, sen viimeisimpään julkaistuun päivähintaan ulkomaisille vierailijoille.",
     "**SIM-kortti ja lisät, noin TRY 3 600.** Kummallekin Turkcellin Tourist Welcome Pack, TRY 1 800 20 Gt:sta ja 200 kotimaan minuutista 28 päivän ajan.",
     "**Puskuri, noin TRY 8 100.**",
     "**Kuumailmapallolento, jos lisäät sen: noin TRY 7 200 kahdelle.** Luvan saanut kappadokialainen kuumailmapalloyhtiö Skyway Balloons myy lentoja noin EUR 65:stä EUR 180:een hengeltä marraskuun lopun päivinä. Sen 45 minuutin – tunnin klassinen lento maksaa noina päivinä EUR 65 ja alkaa muina päivinä EUR 100:sta."
    ]
   },
   {
-   "title": "Keskitaso: noin TRY 138 800 kahdelle",
+   "title": "Keskitaso: noin TRY 139 800 kahdelle",
    "paragraphs": [
     "Tämä taso noudattaa [Turkki 7 päivässä](turkey/turkey-7-days) -reittisuunnitelmaamme: butiikkihotelli Sultanahmetissa, luolahotelli Göremessä, ravintola-ateriat ja samat lennot, liikkuminen ja liput kuin edullisella tasolla."
    ],
@@ -63,14 +63,14 @@
     "**Huoneet, noin TRY 47 200.** Hotel Amira Istanbulissa (noin EUR 107 yöltä), Kelebek Special Cave Hotel Göremessä (noin EUR 210) ja Akay Hotel Selçukissa (EUR 110): EUR 851 kuudelta yöltä, TRY 5 900–11 700 yöltä huoneelta.",
     "**Ruoka, noin TRY 43 400.** Noin TRY 3 100 päivässä hengeltä: noin TRY 400 aamiaisesta, noin TRY 900 pide- tai köftelounaasta, noin TRY 1 500 illallisesta ja TRY 300 juomista. Illallinen on tässä pääruoka ja alkuruoka, esimerkiksi Gurme Kebabin saviruukussa valmistettu testi kebab hintaan TRY 1 100.",
     "**Liikkuminen, noin TRY 11 400.** Samat lennot, Istanbulin matkat, Kayserin kuljetukset, İZBAN-junat ja Efesoksen minibussi kuin edullisella tasolla.",
-    "**Nähtävyydet, noin TRY 20 500.** Samat liput kuin edullisella tasolla.",
+    "**Nähtävyydet, noin TRY 21 400.** Samat liput kuin edullisella tasolla.",
     "**SIM-kortti ja lisät, noin TRY 3 600.**",
-    "**Puskuri, noin TRY 12 600.**",
+    "**Puskuri, noin TRY 12 700.**",
     "**Kuumailmapallolento, jos lisäät sen: noin TRY 7 200 kahdelle** Skywayn klassisesta lennosta hintaan EUR 65 hengeltä, sen marraskuun lopun hinta."
    ]
   },
   {
-   "title": "Mukava: noin TRY 202 100 kahdelle",
+   "title": "Mukava: noin TRY 203 000 kahdelle",
    "paragraphs": [
     "Tällä tasolla käytetään majoitusoppaamme ylemmän hintaluokan hotelleja, ravintolaillallisia, yksityisautoja ja pidempää kuumailmapallolentoa."
    ],
@@ -78,20 +78,20 @@
     "**Huoneet, noin TRY 51 100.** Hotel Dersaadet Istanbulissa (noin EUR 124 yöltä), Sultan Cave Suites Göremessä (noin EUR 217) ja Hotel Kalehan Selçukissa (noin EUR 115): EUR 921 kuudelta yöltä, TRY 6 400–12 000 yöltä huoneelta.",
     "**Ruoka, noin TRY 65 800.** Noin TRY 4 700 päivässä hengeltä: noin TRY 500 aamiaisesta, noin TRY 1 200 lounaasta, noin TRY 2 500 ravintolaillallisesta ja TRY 500 juomista. Göremessä Cratus Premium Restaurant listaa kylmät alkuruoat hintaan TRY 480 ja pääruoat TRY 850–2 100.",
     "**Liikkuminen, noin TRY 22 700.** Samat lennot, Istanbulin matkat, İZBAN-junat ja Efesoksen minibussi kuin edullisella tasolla. Yksityisauto Kayserin lentoaseman ja Göremen välillä vie noin 1 h 50 ja maksaa Suntransfersilla alkaen noin EUR 108 suuntaansa autolta. Efesoksessa taksi alemman ja ylemmän portin välillä maksaa noin TRY 1 500. Jos otat taksin Selçukista, sovi hinta vanhan linja-autoaseman vieressä olevalla taksitolpalla ennen lähtöä.",
-    "**Nähtävyydet ja kuumailmapallo, noin TRY 40 500.** Samat liput kuin edullisella tasolla ja Skyway Balloonsin vähintään tunnin comfort-lento hintaan EUR 180 hengeltä.",
+    "**Nähtävyydet ja kuumailmapallo, noin TRY 41 400.** Samat liput kuin edullisella tasolla ja Skyway Balloonsin vähintään tunnin comfort-lento hintaan EUR 180 hengeltä.",
     "**SIM-kortti ja lisät, noin TRY 3 600.**",
-    "**Puskuri, noin TRY 18 400.**"
+    "**Puskuri, noin TRY 18 500.**"
    ]
   },
   {
    "title": "Yksi päivä kullakin tasolla",
    "paragraphs": [
-    "Päivä 5 on Göreme-päivä: Göremen ulkomuseo (EUR 20, noin TRY 1 110) ja kävely kylää ympäröivissä laaksoissa. Kustannukset ovat hengeltä, ja niihin sisältyy puolet huoneesta."
+    "Päivä 5 on Göreme-päivä: Göremen ulkomuseo (1. huhtikuuta 2027 alkaen EUR 22, noin TRY 1 220; sitä ennen EUR 20) ja kävely kylää ympäröivissä laaksoissa. Kustannukset ovat hengeltä, ja niihin sisältyy puolet huoneesta."
    ],
    "bullets": [
-    "**Edullinen, noin TRY 5 100.** Puolet Relic Housen huoneesta (TRY 1 530), ruoka (TRY 2 000) ja museolippu tekevät TRY 4 640; 10 %:n puskurin kanssa noin TRY 5 100.",
-    "**Keskitaso, noin TRY 11 000.** Puolet Kelebekin huoneesta (TRY 5 830), ruoka (TRY 3 100) ja lippu tekevät TRY 10 040; puskurin kanssa noin TRY 11 000.",
-    "**Mukava, noin TRY 24 000.** Puolet Sultan Cave Suitesin huoneesta (TRY 6 020), ruoka (TRY 4 700), lippu ja comfort-kuumailmapallolento hintaan EUR 180 (TRY 9 990) tekevät TRY 21 820; puskurin kanssa noin TRY 24 000."
+    "**Edullinen, noin TRY 5 200.** Puolet Relic Housen huoneesta (TRY 1 530), ruoka (TRY 2 000) ja museolippu tekevät TRY 4 750; 10 %:n puskurin kanssa noin TRY 5 200.",
+    "**Keskitaso, noin TRY 11 200.** Puolet Kelebekin huoneesta (TRY 5 830), ruoka (TRY 3 100) ja lippu tekevät TRY 10 150; puskurin kanssa noin TRY 11 200.",
+    "**Mukava, noin TRY 24 100.** Puolet Sultan Cave Suitesin huoneesta (TRY 6 020), ruoka (TRY 4 700), lippu ja comfort-kuumailmapallolento hintaan EUR 180 (TRY 9 990) tekevät TRY 21 930; puskurin kanssa noin TRY 24 100."
    ]
   },
   {
@@ -100,7 +100,7 @@
     "Kaksi kotimaan lentoa sisältyy summiin. Turkish Airlines lentää Kayseriin Istanbulin lentoasemalta, ja AJet ja Pegasus lentävät Sabiha Gökçeniltä. Pegasus ilmoittaa Sabiha Gökçen–Kayseri-lennon kestoksi 1 h 25 ja listaa 29 lentoa viikossa paluusuuntaan Kayserista. Varaa Kayseri–Izmir-osuus ensin. SunExpress lentää Kayseri–Izmir, ja Pegasus myy kahta lentoa viikossa, joiden sen reittisivu kertoo kulkevan vaihdolla Sabiha Gökçenin kautta. Valitse päivämäärä ensin sivustolla sunexpress.com ja sovita sitten Istanbul–Kayseri-lento siihen; päivänä, jona SunExpressin lentoa ei ole, matkalla vaihdetaan konetta Istanbulissa, ja se vie suurimman osan päivästä. Joulukuun alun halvimmat yhdensuuntaiset hinnat olivat TRY 1 459 Sabiha Gökçeniltä Kayseriin ja TRY 1 665–2 394 Kayserista Izmiriin. Budjetissa on laskettu kahdesta lennosta TRY 3 124 hengeltä. Jos lennät sen sijaan Turkish Airlinesilla Istanbulin lentoasemalta, Havaistin Sultanahmetin linja tuolle lentoasemalle maksaa EUR 8.",
     "Ilman lentoa bussimatka vie päivän ja yön: Nevşehir–Selçuk kestää keskimäärin noin 13 tuntia Metro Turizmilla, Kamil Koçilla ja Beydağı Turizmilla, alkaen TRY 1 300, ja Nevşehir–Izmir alkaa TRY 1 100:sta. Bussi säästää rahaa, mutta se maksaa sinulle Selçukin yön tai kokonaisen päivän.",
     "Kansainvälinen lento on ainoa pois jätetty rivi. Reitti saapuu Istanbuliin ja lähtee Izmiristä, joten varaa open jaw -lippu. Lontoosta joulukuun alun halvimmat yhdensuuntaiset hinnat olivat TRY 4 579–6 229 Stanstedilta Sabiha Gökçenille (AJet ja Pegasus) ja TRY 4 974–5 715 Izmiristä Stanstediin (Pegasus). Kaksi lentoa maksavat yhteensä **noin TRY 9 500–12 000 hengeltä** (noin EUR 170–220).",
-    "| Taso | Hengeltä Lontoon-lennon kanssa | Kahdelle |\n| --- | ---: | ---: |\n| Edullinen | TRY 53 800–56 200 | TRY 107 700–112 400 |\n| Keskitaso | TRY 78 900–81 300 | TRY 157 900–162 700 |\n| Mukava | TRY 110 600–113 000 | TRY 221 200–226 000 |",
+    "| Taso | Hengeltä Lontoon-lennon kanssa | Kahdelle |\n| --- | ---: | ---: |\n| Edullinen | TRY 54 300–56 700 | TRY 108 600–113 400 |\n| Keskitaso | TRY 79 400–81 800 | TRY 158 900–163 600 |\n| Mukava | TRY 111 100–113 500 | TRY 222 100–226 900 |",
     "[Liikenneoppaamme](turkey/transport-turkey) käsittelee lentoasemat ja İZBAN-junan Selçukiin."
    ]
   }
@@ -108,11 +108,11 @@
  "faqs": [
   {
    "q": "Paljonko 7 päivää Turkissa maksaa?",
-   "a": "Kahdelle huonetta jakavalle noin TRY 44 300 hengeltä edullisesti (EUR 800), TRY 69 400 keskitasolla (EUR 1 250) tai TRY 101 000 mukavasti (EUR 1 800). Siihen sisältyvät jokainen huone, ateria, kotimaan lento, kuljetus, lippu ja SIM-kortti. Lontoon-lento Sabiha Gökçenille ja kotiin Izmiristä lisää noin TRY 9 500–12 000 hengeltä."
+   "a": "Kahdelle huonetta jakavalle noin TRY 44 800 hengeltä edullisesti (EUR 810), TRY 69 900 keskitasolla (EUR 1 260) tai TRY 101 500 mukavasti (EUR 1 830) 1. huhtikuuta 2027 alkaen voimassa olevilla lippujen hinnoilla; sitä ennen kukin noin TRY 500 vähemmän. Siihen sisältyvät jokainen huone, ateria, kotimaan lento, kuljetus, lippu ja SIM-kortti. Lontoon-lento Sabiha Gökçenille ja kotiin Izmiristä lisää noin TRY 9 500–12 000 hengeltä."
   },
   {
    "q": "Paljonko Turkissa kannattaa budjetoida päivässä?",
-   "a": "Noin TRY 6 300 hengeltä päivässä edullisesti, TRY 9 900 keskitasolla ja TRY 14 400 mukavasti (noin EUR 110, 180 ja 260). Nämä ovat 7 päivän summat jaettuina 7:llä, ja niihin sisältyy kaikki paitsi kansainvälinen lento."
+   "a": "Noin TRY 6 400 hengeltä päivässä edullisesti, TRY 10 000 keskitasolla ja TRY 14 500 mukavasti (noin EUR 115, 180 ja 260) 1. huhtikuuta 2027 alkaen voimassa olevilla lippujen hinnoilla; sitä ennen noin TRY 70 vähemmän päivässä. Nämä ovat 7 päivän summat jaettuina 7:llä, ja niihin sisältyy kaikki paitsi kansainvälinen lento."
   },
   {
    "q": "Paljonko ruoka maksaa päivässä Turkissa?",
@@ -120,7 +120,7 @@
   },
   {
    "q": "Paljonko nähtävyydet maksavat Turkissa?",
-   "a": "Noin TRY 10 300 hengeltä tällä viikolla: Topkapın palatsin, haaremin ja Hagia Irenen yhdistelmälippu TRY 2 750, Basilikasäiliö noin TRY 1 950, Hagia Sofian ylägalleria EUR 25, Göremen ulkomuseo EUR 20, Efesos EUR 40 ja sen Rinnetalot EUR 15."
+   "a": "Noin TRY 10 700 hengeltä tällä viikolla 1. huhtikuuta 2027 alkaen (sitä ennen noin TRY 10 300): Topkapın palatsin, haaremin ja Hagia Irenen yhdistelmälippu TRY 2 750, Basilikasäiliö noin TRY 1 950, Hagia Sofian ylägalleria EUR 25, Göremen ulkomuseo EUR 20 (1. huhtikuuta 2027 alkaen EUR 22), Efesos EUR 40 (EUR 45) ja sen Rinnetalot EUR 15 (EUR 16)."
   },
   {
    "q": "Paljonko kuumailmapallolento Kappadokiassa maksaa?",
@@ -327,6 +327,10 @@
   {
    "label": "Kulttuuri- ja matkailuministeriö (lehdistötiedote): uusi järjestely Hagia Sofiassa 15. tammikuuta alkaen (turkiksi)",
    "supports": "Galleriatason lippukoju Ahmed III:n suihkulähdettä vastapäätä 15. tammikuuta alkaen; turistit pääsevät galleriaan ja näkevät bysanttilaiset mosaiikit; turistitarkoituksessa vierailevien ulkomaalaisten pääsymaksu €25."
+  },
+  {
+   "label": "Kulttuuri- ja matkailuministeriö: vuoden 2027 lipputariffi (luettelo I, TÜRSABin kautta)",
+   "supports": "Ulkomaisten vierailijoiden hinnat vuoden 2027 tariffissa (27. elokuuta 2026 tehty päätös 208 ja 4. syyskuuta 2026 tehty päätös 210, ministeriön kirje E-21871808-166.06.99-8860139): #291 Göreme Örenyeri €22 1.04.2027 alkaen; #183 Efes Örenyeri (Dijital Müze ile birlikte) €45 1.04.2027 alkaen; #184 Yamaçevler (Rinnetalot) €16 1.04.2027 alkaen."
   }
  ],
  "airport": {
@@ -352,9 +356,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

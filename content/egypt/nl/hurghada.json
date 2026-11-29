@@ -1,7 +1,7 @@
 {
  "lang": "nl",
  "source": "hurghada",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Hurghada",
  "province": "Rode Zee",
  "title": "Hurghada: waar overnachten, boten naar Giftun, duiken en Luxor vanaf de kust",
@@ -87,7 +87,7 @@
    "title": "Erheen: de luchthaven van Hurghada en de transfer",
    "paragraphs": [
     "**Hurghada International Airport (HRG)** ligt aan de rand van de stad en is de op een na drukste luchthaven van Egypte. Ongeveer 60 vluchten per dag van 80 luchtvaartmaatschappijen komen aan uit 160 steden, en de vlucht vanuit de grote Europese hoofdsteden duurt ongeveer vier uur; ook EgyptAir vliegt van en naar Hurghada. Uber en Careem halen allebei op de luchthaven op en tonen de ritprijs in de app voordat je bevestigt; ritten met Uber vanaf de luchthaven duren gemiddeld 18 minuten. De meeste hotels en touroperators bieden ook een transfer aan, dus vraag naar de prijs wanneer je de kamer boekt: El Gouna ligt op minder dan 40 minuten, en de resorts van Sahl Hasheesh liggen ten zuiden van de luchthaven.",
-    "Als je een visum nodig hebt, is een e-visum vóór vertrek de eenvoudigste weg. Een visum bij aankomst wordt op erkende luchthavens verkocht voor USD 30 contant en is maximaal 30 dagen geldig; onze [gids over de inreis](egypt/entry-egypt) legt uit wie welk visum nodig heeft en waar het wordt verkocht. Het gratis inreisstempel van 15 dagen voor Zuid-Sinaï geldt niet voor Hurghada, dat aan de kust van het vasteland ligt.",
+    "Als je een visum nodig hebt, is een e-visum vóór vertrek de eenvoudigste weg. Een visum bij aankomst wordt op erkende luchthavens verkocht voor USD 30 contant en is maximaal 30 dagen geldig. Persberichten beschrijven een wijziging van de Egyptische visumtarieven vanaf januari 2027 die geen enkele officiële Egyptische pagina heeft bevestigd, dus controleer het tarief op visa2egypt.gov.eg voordat je betaalt. Onze [gids over de inreis](egypt/entry-egypt) legt uit wie welk visum nodig heeft en waar het wordt verkocht. Het gratis inreisstempel van 15 dagen voor Zuid-Sinaï geldt niet voor Hurghada, dat aan de kust van het vasteland ligt.",
     "Go Bus rijdt met intercitybussen, limousines en shuttles naar El Gouna, en SIXT exploiteert de taxi's en e-cabs van El Gouna, te boeken via je hotel of op 19670. Voor bussen en vluchten naar Caïro, Luxor en Aswan, zie onze [vervoersgids](egypt/transport-egypt)."
    ]
   },
@@ -287,6 +287,14 @@
   {
    "label": "Careem Egypte: ritten",
    "supports": "Ritten van en naar de luchthaven in Hurghada, Luxor en Port Said; vooraf getoonde ritprijzen."
+  },
+  {
+   "label": "Egyptisch e-visumportaal (ministerie van Binnenlandse Zaken): veelgestelde vragen",
+   "supports": "Kosten van het toeristische e-visum: één binnenkomst USD 30, meerdere binnenkomsten USD 65; de pagina kondigt geen tariefwijziging voor 2027 aan."
+  },
+  {
+   "label": "Adventure Travel Trade Association (bericht in de vakpers): wijziging van de Egyptische visumtarieven vanaf januari 2027",
+   "supports": "Persbericht (24 september 2026, met een beroep op een nieuwssite over visa en een circulaire van Egyptische reisagenten) over een wijziging van de Egyptische tarieven voor inreisvisa vanaf 1 januari 2027; de officiële prijzen van het e-visum waren niet bijgewerkt. Alleen aangehaald voor het bestaan van het bericht, niet voor enig bedrag."
   }
  ],
  "airport": {
@@ -320,9 +328,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

@@ -1,14 +1,14 @@
 {
  "lang": "cs",
  "source": "money-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Peníze v Jordánsku",
  "province": "Ammán",
  "title": "Peníze v Jordánsku: dináry, karty, bankomaty a co platit v hotovosti",
  "description": "Jak fungují jordánský dinár a jeho filsy, kde jsou karty a bankomaty spolehlivé, co se platí hotově a kolik stojí vízum, Jordan Pass, autobusy a památky.",
  "searchIntent": "Peníze v Jordánsku: jordánský dinár a filsy, směnný kurz, bankomaty, kreditní karty, hotovost, směna peněz, cena Jordan Passu a víza, jízdné v autobusech a vstupné na památky",
  "intro": "Peníze jsou v Jordánsku poměrně jednoduché: dinár je stabilní, karty fungují v hotelech a větších restauracích a Ammán má bankomatů dost. Několik věcí vyžaduje plánování: ceny se často píšou ve filsech, mimo města bankomatů ubývá a některé výdaje se platí jen hotově. Tento průvodce se věnuje měně a kurzu, směně peněz, kartám a bankomatům, tomu, co se platí v hotovosti, a cenám víza, Jordan Passu, autobusů a hlavních památek.",
- "answer": "Měnou Jordánska je dinár (JOD). Kurz centrální banky je 708 až 710 filsů za americký dolar, takže dinár má hodnotu asi USD 1,41. Vezměte si kartu s nízkými poplatky v zahraničí a druhou kartu a dináry si vyberte z bankomatu v Ammánu nebo na letišti královny Alii. Bankomaty jsou běžně k dispozici jen v Ammánu a dalších hlavních městech, takže na taxi, malé obchody, súky, kemp ve Wadi Rum a jih mějte hotovost. Jordan Pass stojí od JOD 70 a pokrývá Petru. Promine také poplatek za vízum JOD 40, pokud ho koupíte před příjezdem a zůstanete alespoň dvě celé noci (tři dny). Autobus JETT z ammánského nádraží Abdali do Petry stojí JOD 10 za místo, celkem JOD 11 za dospělého při online rezervaci na jett.com.jo. Peníze měňte v bankách, směnárnách nebo hotelech, ne u pouličních směnárníků. Pokud odjíždíte po souši, mějte na výjezdní daň JOD 10 v hotovosti. Když vám platební terminál nabídne platbu v domácí měně, zvolte dináry.",
+ "answer": "Měnou Jordánska je dinár (JOD). Kurz centrální banky je 708 až 710 filsů za americký dolar, takže dinár má hodnotu asi USD 1,41. Vezměte si kartu s nízkými poplatky v zahraničí a druhou kartu a dináry si vyberte z bankomatu v Ammánu nebo na letišti královny Alii. Bankomaty jsou běžně k dispozici jen v Ammánu a dalších hlavních městech, takže na taxi, malé obchody, súky, kemp ve Wadi Rum a jih mějte hotovost. Jordan Pass stojí od JOD 70 a pokrývá Petru. Promine také poplatek za vízum JOD 40, pokud ho koupíte před příjezdem a zůstanete v Jordánsku alespoň tři noci, jak doporučuje britská vláda (samotný web passu uvádí minimum dvě noci, tedy tři dny). Autobus JETT z ammánského nádraží Abdali do Petry stojí JOD 10 za místo, celkem JOD 11 za dospělého při online rezervaci na jett.com.jo. Peníze měňte v bankách, směnárnách nebo hotelech, ne u pouličních směnárníků. Pokud odjíždíte po souši, mějte na výjezdní daň JOD 10 v hotovosti. Když vám platební terminál nabídne platbu v domácí měně, zvolte dináry.",
  "duration": "Připravte před odletem: kartu s nízkými poplatky v zahraničí, druhou kartu a nějaké americké dolary nebo eura",
  "base": "Platí v celém Jordánsku",
  "season": "Celý rok; banky, firmy a mnoho obchodů mají o státních svátcích celý den zavřeno",
@@ -97,7 +97,7 @@
   },
   {
    "q": "Vyplatí se Jordan Pass?",
-   "a": "Obvykle ano, pokud navštívíte Petru. Od JOD 70 zahrnuje jeden den v Petře (samostatně JOD 50). Promine také poplatek za vízum JOD 40, pokud ho koupíte před příjezdem a zůstanete alespoň dvě celé noci (tři dny); podmínky uvádí průvodce vstupem."
+   "a": "Obvykle ano, pokud navštívíte Petru. Od JOD 70 zahrnuje jeden den v Petře (samostatně JOD 50). Promine také poplatek za vízum JOD 40, pokud ho koupíte před příjezdem a zůstanete v Jordánsku alespoň tři noci, jak doporučuje britská vláda (samotný web passu uvádí minimum dvě noci, tedy tři dny); podmínky uvádí průvodce vstupem."
   }
  ],
  "food": [],
@@ -191,14 +191,13 @@
    "caption": "Koření prodávané volně na váhu v ammánském obchodě s kořením, s cenami na malých štítcích"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "Poslední den v Ammánu v únoru 2018 jsem se u pouličního stánku zeptal na cenu šawarmy a muž řekl „65“. Myslel jsem, že má na mysli 65 dinárů, a dohadoval jsem se, dokud si nevzal mou 1dinárovou bankovku a nevrátil mi mince: cena byla 0,65 dináru. Malé ceny se takto říkají často, takže se zeptejte znovu, než začnete předpokládat to nejhorší. V obchodě s čajem jsem nedokázal říct, kolik gramů chci, a tak jsem požádal o beduínský čaj za 3 dináry a dostal jsem plnou igelitku.",
   "alt": "Krytá ulička s malými obchody v centru Ammánu, před nimiž visí opasky a další zboží"
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

@@ -1,7 +1,7 @@
 {
  "lang": "es",
  "source": "desert-camps-middle-east",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Campamentos en el desierto de Oriente Medio comparados",
  "province": "Oriente Medio y norte de África",
  "title": "Campamentos en el desierto de Oriente Medio: Wadi Rum, Wahiba, Sáhara y Liwa",
@@ -73,7 +73,7 @@
    "title": "El Desierto Blanco y Siwa en Egipto: fuera de la comparación",
    "paragraphs": [
     "Esta comparación deja fuera el Desierto Occidental de Egipto, con el Desierto Blanco y el oasis de Siwa, porque los gobiernos restringen allí los viajes por el desierto o advierten contra ellos. El Reino Unido desaconseja todos los viajes salvo los esenciales al oeste del valle del Nilo y del delta del Nilo. Exceptúa el Desierto Blanco y el Desierto Negro, las localidades de los oasis de Bahariya y Farafra, Siwa y la carretera Marsa Matruh–Siwa, pero dice que los turistas que entren en las zonas de Bahariya, Farafra, el Desierto Blanco y el Desierto Negro deben solicitar permisos con antelación e ir con un guía oficial, y desaconseja todos los viajes salvo los esenciales por la carretera cerrada entre Bahariya y Siwa.",
-    "Canadá desaconseja todos los viajes al Desierto Occidental al oeste de la carretera Guiza–Luxor–Asuán–Abu Simbel; sus excepciones son el Desierto Blanco y el Desierto Negro, solo por la Carretera de los Oasis, y Siwa, solo por la carretera Marsa Matruh–Siwa. Francia desaconseja formalmente los viajes por el desierto hacia la frontera con Libia, salvo en el triángulo entre El Cairo, Farafra y El Kharga, alrededor del Desierto Blanco, donde pide una vigilancia reforzada. Alemania advierte contra los viajes a zonas remotas del Sáhara, incluidas las zonas fronterizas con Libia y Sudán. Nuestra [guía de salud y seguridad en Egipto](egypt/health-and-safety-egypt) explica los límites para el resto del país."
+    "Canadá desaconseja todos los viajes a menos de 50 km de la frontera con Libia y al Desierto Occidental al oeste de la carretera Guiza–Luxor–Asuán–Abu Simbel, incluido el oasis de Dajla. Exceptúa, con un alto grado de precaución, Marsa Matruh solo por la Marsa Matruh Road, el Desierto Blanco y el Desierto Negro solo por la Carretera de los Oasis, Siwa solo por la carretera Marsa Matruh–Siwa, y los oasis de Bahariya, Farafra y Bawati solo por la Carretera de los Oasis y la carretera Farafra–Dairut. Francia desaconseja formalmente los viajes por el desierto hacia la frontera con Libia, salvo en el triángulo entre El Cairo, Farafra y El Kharga, alrededor del Desierto Blanco, donde pide una vigilancia reforzada. Alemania advierte contra los viajes a zonas remotas del Sáhara, incluidas las zonas fronterizas con Libia y Sudán. Nuestra [guía de salud y seguridad en Egipto](egypt/health-and-safety-egypt) explica los límites para el resto del país."
    ]
   },
   {
@@ -276,7 +276,7 @@
   },
   {
    "label": "Gobierno de Canadá: consejos y advertencias para viajar, Egipto",
-   "supports": "Evitar todos los viajes al Desierto Occidental al oeste de la carretera Guiza–Luxor–Asuán–Abu Simbel; excepciones: el Desierto Blanco y el Desierto Negro solo por la Carretera de los Oasis, Siwa solo por la carretera Marsa Matruh–Siwa, Bahariya, Farafra y Bawati solo por la Carretera de los Oasis y la carretera Farafra–Dairut."
+   "supports": "Evitar todos los viajes a menos de 50 km de la frontera con Libia y al Desierto Occidental al oeste de la carretera Guiza–Luxor–Asuán–Abu Simbel, incluido el oasis de Dajla; excepciones, con un alto grado de precaución: Marsa Matruh solo por la Marsa Matruh Road, el Desierto Blanco y el Desierto Negro solo por la Carretera de los Oasis, Siwa solo por la carretera Marsa Matruh–Siwa, Bahariya, Farafra y Bawati solo por la Carretera de los Oasis y la carretera Farafra–Dairut."
   },
   {
    "label": "France Diplomatie: Égypte, sécurité (Egipto, seguridad; en francés)",
@@ -310,9 +310,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-29"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "hurghada",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Hurghada",
  "province": "Rudé moře",
  "title": "Hurghada: kde bydlet, lodě na Giftun, potápění a Luxor z pobřeží",
@@ -87,7 +87,7 @@
    "title": "Cesta sem: letiště Hurghada a transfer",
    "paragraphs": [
     "**Mezinárodní letiště Hurghada (HRG)** je na okraji města a je druhým nejrušnějším letištěm Egypta. Denně sem přilétá kolem 60 letů 80 leteckých společností ze 160 měst a let z hlavních evropských metropolí trvá asi čtyři hodiny; do Hurghady a zpět létá také EgyptAir. Uber i Careem vyzvedávají na letišti a jízdné ukážou v aplikaci, než jízdu potvrdíte; jízdy Uberem z letiště trvají v průměru 18 minut. Většina hotelů a touroperátorů nabízí i transfer, takže se na jeho cenu zeptejte při rezervaci pokoje: El Gouna je necelých 40 minut daleko a rezorty Sahl Hašíše leží jižně od letiště.",
-    "Pokud potřebujete vízum, nejjednodušší je vyřídit si e-vízum před cestou. Vízum při příletu se prodává na schválených letištích za 30 USD v hotovosti a platí až 30 dní; náš [průvodce vstupem](egypt/entry-egypt) vysvětluje, kdo potřebuje které a kde se prodává. Bezplatné 15denní vstupní razítko pro Jižní Sinaj nepokrývá Hurghadu, která leží na pevninském pobřeží.",
+    "Pokud potřebujete vízum, nejjednodušší je vyřídit si e-vízum před cestou. Vízum při příletu se prodává na schválených letištích za 30 USD v hotovosti a platí až 30 dní. Tiskové zprávy popisují změnu egyptských vízových poplatků od ledna 2027, kterou žádná oficiální egyptská stránka nepotvrdila, proto si před zaplacením poplatek ověřte na visa2egypt.gov.eg. Náš [průvodce vstupem](egypt/entry-egypt) vysvětluje, kdo potřebuje které a kde se prodává. Bezplatné 15denní vstupní razítko pro Jižní Sinaj nepokrývá Hurghadu, která leží na pevninském pobřeží.",
     "Go Bus provozuje meziměstské autobusy, limuzíny a kyvadlovou dopravu do El Gouny a SIXT provozuje taxíky a elektrické vozy (e-cabs) v El Gouně, objednávané přes váš hotel nebo na čísle 19670. Autobusy a lety do Káhiry, Luxoru a Asuánu najdete v našem [průvodci dopravou](egypt/transport-egypt)."
    ]
   },
@@ -287,6 +287,14 @@
   {
    "label": "Careem Egypt: jízdy",
    "supports": "Jízdy z letiště v Hurghadě, Luxoru a Port Saidu; jízdné zobrazené předem."
+  },
+  {
+   "label": "Egyptský portál e-víz (ministerstvo vnitra): časté dotazy",
+   "supports": "Poplatky za turistické e-vízum: jeden vstup 30 USD, více vstupů 65 USD; stránka neohlašuje žádnou změnu poplatků pro rok 2027."
+  },
+  {
+   "label": "Adventure Travel Trade Association (zpráva oborového tisku): změna poplatku za egyptské vízum od ledna 2027",
+   "supports": "Tisková zpráva (24. září 2026, s odkazem na zpravodajský web o vízech a oběžník egyptských cestovních kanceláří) o změně poplatků za vstupní vízum do Egypta od 1. ledna 2027; oficiální ceny e-víz nebyly aktualizovány. Citováno pouze jako doklad, že taková zpráva existuje, ne kvůli jakékoli částce."
   }
  ],
  "airport": {
@@ -320,9 +328,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

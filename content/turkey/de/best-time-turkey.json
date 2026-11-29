@@ -1,14 +1,14 @@
 {
  "lang": "de",
  "source": "best-time-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Beste Reisezeit für die Türkei",
  "province": "Türkei",
  "title": "Beste Reisezeit für die Türkei: Wetter, Meer und Feiertage nach Monat",
  "description": "Wann in die Türkei: Frühling und Herbst für Istanbul, Kappadokien und Ephesos, Juni bis Oktober fürs Meer, Schnee und Ballonmorgen im Winter, Feiertage 2027.",
  "searchIntent": "Beste Monate für eine Türkeireise: Frühling und Herbst für Istanbul, Kappadokien und Ephesos, die Badesaison an der Türkisküste, Sommerhitze, Schnee in Kappadokien und Ballonabsagen, Termine für Ramadan und die Bayrams 2027.",
  "intro": "Die klassische Türkeiroute durchquert in einer Woche drei Klimazonen: die feuchten, milden Winter und warmen Sommer Istanbuls, die hohe, trockene Hochebene Kappadokiens mit ihren schneereichen Wintern und kühlen Sommernächten und die heißen Küsten an Ägäis und Mittelmeer. Dieser Ratgeber bewertet jeden Monat für eine sieben- oder zehntägige Reise durch Istanbul, Kappadokien, Ephesos und Pamukkale mit einigen Tagen an der Türkisküste und nennt die Feiertage, an denen Busse, Flüge und Hotels voll sind.",
- "answer": "Für die ganze Route reisen Sie am besten **im April und Mai oder von Ende September bis Oktober** und buchen beim Sieben-Tage-Plan sechs Nächte (drei in Istanbul, zwei in Göreme, eine in Selçuk). Hängen Sie die Türkisküste von Juni bis Oktober an, wenn das Mittelmeer im Schnitt 23,9 °C bis 28,1 °C hat. Buchen Sie zuerst die Inlandsflüge und den Ballon, dann die Zimmer. Buchen Sie früh, wenn sich Ihre Reisedaten mit dem **Ramazan Bayramı (9. bis 11. März 2027)** oder dem **Kurban Bayramı (16. bis 19. Mai 2027)** überschneiden. Die Tickets für die Stätten des Ministeriums für Kultur und Tourismus kosten das ganze Jahr über einen Preis in Euro: Das Freilichtmuseum Göreme kostet 20 € und Ephesos 40 €. Die ruhigsten Monate sind außerhalb der Feiertage November bis März, mit 2,2 bis 2,8 Millionen ausländischen Besuchern pro Monat im Jahr 2025, gegenüber 7,1 Millionen im Juli. Juli und August sind in Ephesos und Pamukkale außerdem die heißesten Monate.",
+ "answer": "Für die ganze Route reisen Sie am besten **im April und Mai oder von Ende September bis Oktober** und buchen beim Sieben-Tage-Plan sechs Nächte (drei in Istanbul, zwei in Göreme, eine in Selçuk). Hängen Sie die Türkisküste von Juni bis Oktober an, wenn das Mittelmeer im Schnitt 23,9 °C bis 28,1 °C hat. Buchen Sie zuerst die Inlandsflüge und den Ballon, dann die Zimmer. Buchen Sie früh, wenn sich Ihre Reisedaten mit dem **Ramazan Bayramı (9. bis 11. März 2027)** oder dem **Kurban Bayramı (16. bis 19. Mai 2027)** überschneiden. Die Tickets für die Stätten des Ministeriums für Kultur und Tourismus kosten das ganze Jahr über einen Preis in Euro: Das Freilichtmuseum Göreme kostet 20 € und Ephesos 40 €; am 1. April 2027 steigen die Preise auf 22 € und 45 €. Die ruhigsten Monate sind außerhalb der Feiertage November bis März, mit 2,2 bis 2,8 Millionen ausländischen Besuchern pro Monat im Jahr 2025, gegenüber 7,1 Millionen im Juli. Juli und August sind in Ephesos und Pamukkale außerdem die heißesten Monate.",
  "duration": "7 bis 10 Tage auf der Route Istanbul, Kappadokien und Ägäis",
  "base": "Istanbul, Göreme in Kappadokien und Selçuk, auf der Zehn-Tage-Route dazu Pamukkale und Fethiye",
  "season": "April bis Mai und Ende September bis Oktober passen für die ganze Route; Juni bis Oktober ist Badesaison an der Türkisküste und Juni bis September an der Ägäis; Juli und August sind die heißesten Monate; Dezember bis Februar bringt in Kappadokien Schnee und die meisten Ballonabsagen.",
@@ -253,6 +253,10 @@
   {
    "label": "Vigo Tours: Bootstour nach Kekova ab Kaş",
    "supports": "Saison (Gültigkeitszeitraum) 1. April bis 31. Oktober 2027."
+  },
+  {
+   "label": "Ministerium für Kultur und Tourismus: Eintrittstarif 2027 (Liste I, über TÜRSAB)",
+   "supports": "Preise für ausländische Besucher im Tarif 2027 (Beschlüsse 208 vom 27. August 2026 und 210 vom 4. September 2026, Schreiben des Ministeriums E-21871808-166.06.99-8860139): #291 Göreme Örenyeri 22 € ab 1.4.2027; #183 Efes Örenyeri (Dijital Müze ile birlikte) 45 € ab 1.4.2027."
   }
  ],
  "airport": {
@@ -278,9 +282,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

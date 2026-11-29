@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "source": "hurghada",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Hurghada",
  "province": "Vörös-tenger",
  "title": "Hurghada: hol szálljon meg, Giftun-hajóutak, búvárkodás és Luxor a partról",
@@ -87,7 +87,7 @@
    "title": "Odajutás: a hurghadai repülőtér és a transzfer",
    "paragraphs": [
     "A **Hurghadai nemzetközi repülőtér (HRG)** a város szélén fekszik, és Egyiptom második legforgalmasabb repülőtere. Naponta körülbelül 60 járat érkezik ide 80 légitársaságtól 160 városból, és Európa nagy fővárosaiból a repülés körülbelül négy órát tart; az EgyptAir is repül Hurghadába és onnan. Az Uber és a Careem is vesz fel utasokat a repülőtéren, és a megerősítés előtt megmutatja a viteldíjat az alkalmazásban; az Uber repülőtéri fuvarjai átlagosan 18 percig tartanak. A legtöbb szálloda és utazásszervező transzfert is kínál, ezért a szobafoglaláskor kérdezze meg az árát: El Gouna kevesebb mint 40 percre van, a Sahl Hasheesh-i üdülőszállodák pedig a repülőtértől délre fekszenek.",
-    "Ha vízumra van szüksége, a legegyszerűbb, ha utazás előtt e-vízumot intéz. Érkezési vízumot az erre kijelölt repülőtereken lehet venni USD 30-ért, készpénzben, legfeljebb 30 napig érvényes; [beutazási útmutatónk](egypt/entry-egypt) elmagyarázza, kinek melyikre van szüksége, és hol árusítják. A Dél-Sínaira szóló ingyenes, 15 napos beutazási bélyegző nem érvényes Hurghadára, amely a szárazföldi partvidéken fekszik.",
+    "Ha vízumra van szüksége, a legegyszerűbb, ha utazás előtt e-vízumot intéz. Érkezési vízumot az erre kijelölt repülőtereken lehet venni USD 30-ért, készpénzben, legfeljebb 30 napig érvényes. A sajtóértesülések szerint Egyiptom vízumdíjai 2027 januárjától változnak, ezt azonban egyetlen hivatalos egyiptomi oldal sem erősítette meg, ezért fizetés előtt ellenőrizze a díjat a visa2egypt.gov.eg oldalon. [Beutazási útmutatónk](egypt/entry-egypt) elmagyarázza, kinek melyikre van szüksége, és hol árusítják. A Dél-Sínaira szóló ingyenes, 15 napos beutazási bélyegző nem érvényes Hurghadára, amely a szárazföldi partvidéken fekszik.",
     "A Go Bus helyközi buszokat, limuzinokat és El Gounába tartó transzferbuszokat üzemeltet, a SIXT pedig El Gouna taxijait és elektromos kisautóit, amelyeket a szállodáján keresztül vagy a 19670-es számon foglalhat. A Kairóba, Luxorba és Asszuánba tartó buszokhoz és járatokhoz lásd [közlekedési útmutatónkat](egypt/transport-egypt)."
    ]
   },
@@ -287,6 +287,14 @@
   {
    "label": "Careem Egypt: fuvarok",
    "supports": "Reptéri fuvarok Hurghadában, Luxorban és Port Szaidban; előre megmutatott viteldíjak."
+  },
+  {
+   "label": "Egyiptomi e-vízum-portál (Belügyminisztérium): GYIK",
+   "supports": "A turista e-vízum díja: egyszeri belépés USD 30, többszöri belépés USD 65; az oldal nem jelent be díjváltozást 2027-re."
+  },
+  {
+   "label": "Adventure Travel Trade Association (szakmai sajtóbeszámoló): Egyiptom vízumdíjainak változása 2027 januárjától",
+   "supports": "Sajtóbeszámoló (2026. szeptember 24., egy vízumhíroldalra és egy egyiptomi utazási irodáknak szóló körlevélre hivatkozva) arról, hogy Egyiptom beutazási vízumdíjai 2027. január 1-jétől változnak; a hivatalos e-vízumárakat addig nem frissítették. Csak a beszámoló létezésének igazolására hivatkozunk rá, egyetlen összegre sem."
   }
  ],
  "airport": {
@@ -320,9 +328,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }

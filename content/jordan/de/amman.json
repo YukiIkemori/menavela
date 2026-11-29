@@ -1,14 +1,14 @@
 {
  "lang": "de",
  "source": "amman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Amman",
  "province": "Amman",
  "title": "Amman: die Zitadelle, das Römische Theater und zwei Nächte in der Hauptstadt",
  "description": "Zwei Nächte in Amman: Zitadelle und Herkulestempel, Römisches Theater, Jordan Museum, Essen in der Altstadt, Rainbow Street, Flughafen und Bus nach Petra.",
  "searchIntent": "Zwei Nächte in Amman planen, mit der Zitadelle, dem Römischen Theater, dem Jordan Museum, Essen in der Altstadt, Zimmern, dem Flughafentransfer und dem Bus nach Petra",
  "intro": "Amman ist über eine Gruppe steiler Hügel gebaut, und der älteste von ihnen, der Jabal al-Qal'a, trägt über dem Tal der Altstadt noch immer die Säulen eines römischen Tempels und einen Umayyadenpalast. Darunter ist gegenüber das Römische Theater in den Hang gehauen, die Souks und Hummus-Theken füllen die Straßen rund um die Große Husseini-Moschee, und die Cafés der Rainbow Street und von Jabal al-Weibdeh blicken abends über das Tal. Die meisten Reisen beginnen und enden hier am Flughafen Queen Alia; die eigentliche Frage ist also, wie viele Nächte Sie der Hauptstadt vor der Straße nach Süden geben, und dieser Ratgeber verbringt zwei davon auf den alten Hügeln und in den Museen.",
- "answer": "Buchen Sie zwei Nächte in Amman, in Jabal Amman oder Jabal al-Hussein nahe der Altstadt: einen Ankunftsnachmittag für das Jordan Museum und die Rainbow Street, dann einen ganzen Tag für die Zitadelle, das Römische Theater und die Souks oder für einen Tagesausflug nach [Jerash](jordan/jerash). Die Zitadelle kostet für ausländische Besucher JOD 3 und das Römische Theater JOD 2. Wenn Petra auf Ihrer Route liegt, kaufen Sie den Jordan Pass (ab JOD 70) vor dem Abflug online: Er deckt beide Stätten ab und erlässt die Visumgebühr von JOD 40, wenn Sie mindestens zwei volle Nächte (drei Tage) bleiben, wie unser [Ratgeber zur Einreise](jordan/entry-jordan) erklärt. Ohne Auto buchen Sie als Nächstes den JETT-Bus um 06:30 Uhr von Abdali nach Petra.",
+ "answer": "Buchen Sie zwei Nächte in Amman, in Jabal Amman oder Jabal al-Hussein nahe der Altstadt: einen Ankunftsnachmittag für das Jordan Museum und die Rainbow Street, dann einen ganzen Tag für die Zitadelle, das Römische Theater und die Souks oder für einen Tagesausflug nach [Jerash](jordan/jerash). Die Zitadelle kostet für ausländische Besucher JOD 3 und das Römische Theater JOD 2. Wenn Petra auf Ihrer Route liegt, kaufen Sie den Jordan Pass (ab JOD 70) vor dem Abflug online: Er deckt beide Stätten ab und erlässt die Visumgebühr von JOD 40, wenn Sie mindestens drei Nächte in Jordanien bleiben, wie es die britische Regierung empfiehlt (das eigene Minimum der Pass-Website sind zwei Nächte, drei Tage), wie unser [Ratgeber zur Einreise](jordan/entry-jordan) erklärt. Ohne Auto buchen Sie als Nächstes den JETT-Bus um 06:30 Uhr von Abdali nach Petra.",
  "duration": "2 Nächte in Amman",
  "base": "Jabal Amman oder Jabal al-Hussein, eine kurze Fahrt von der Altstadt, der Zitadelle und dem Römischen Theater entfernt",
  "season": "Amman liegt hoch und ist daher kühler als das Tote Meer und Aqaba, und Frühling und Herbst eignen sich für lange Spaziergänge über die Treppen zwischen seinen Hügeln. Der Winter bringt Regen und gelegentliche Kälteeinbrüche, und die britische Regierung warnt von November bis März vor Sturzfluten. Unser Ratgeber zur besten Reisezeit zeigt das Bild Monat für Monat.",
@@ -215,6 +215,10 @@
   {
    "label": "Beit Sitti: kochen und essen",
    "supports": "Frühstücksmenü mit Galayet Bandora und Manaqeesh, Gruppenkurs JOD 15; 16 Mohammad Ali As-Saadi Street, Jabal Al Lweibdeh."
+  },
+  {
+   "label": "UK FCDO: Einreisebestimmungen für Jordanien",
+   "supports": "Touristen, die mindestens 3 Nächte in Jordanien bleiben, können vor der Ankunft online einen Jordan Pass beantragen; er kostet JOD 70-80 und schließt die Visumgebühr ein."
   }
  ],
  "airport": {
@@ -243,14 +247,13 @@
    "caption": "Die Altstadt von Amman, deren Häuser zu beiden Seiten des Tals die Hügel hinaufklettern"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "Im Februar 2018 hatte ich anderthalb Tage in Amman. An meinem einzigen ganzen Tag regnete es, deshalb hatte ich das Römische Theater für mich allein und sang von der Bühne aus für die leeren Ränge. Danach steckte ich den Stadtplan weg und folgte Gassen und Treppen, bis ich einen Aussichtspunkt mit Blick über die Hügel erreichte. Am Tag davor hatte ich mehrere Leute nach dem Weg zum Jordan Museum gefragt und war mehr als einmal in die falsche Richtung geschickt worden. Ich kam eine Stunde vor der Schließung dort an und stand zwanzig Minuten lang allein vor den Schriftrollen vom Toten Meer.",
   "alt": "Das leere Römische Theater in Amman an einem nassen Morgen, dahinter Häuser am Hang"
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude"
  }
 }
