@@ -124,11 +124,11 @@
     },
     {
       "title": "Abu Simbel and what is extra",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "paragraphs": [
         "**Abu Simbel.** To add it, our ten-day itinerary spends two nights in Aswan and one in Hurghada. Moving that night from Hurghada to Aswan costs USD 25 more per room at budget, about the same at mid-range and USD 27 less in comfort. The drive from Aswan is about 280 km each way. Luxor and Aswan Travel's private road tour from Aswan, from the 04:30 hotel pickup to the return at 12:30, with an Egyptologist guide and the entrance fees, costs USD 200 per adult when two book together (EGP 10,980), so the day adds about EGP 22,000 for two. If you go on your own, the ticket is EGP 750 for a foreign adult, or EGP 1,200 on 22 February and 22 October, when the sun reaches the inner sanctuary. That road tour starts in the dark, and the UK and French governments advise against road travel outside towns at night; our [Abu Simbel guide](egypt/abu-simbel) compares the road and the air.",
         "**Meals off the ship.** Meals on the six days on land are extra at every level. Street food is cheap: an order of ful wi ta'ameya costs EGP 10 at a downtown Cairo cart and a box of koshari EGP 20 to 40 in a koshari restaurant, so a street-food day comes to about EGP 90 per person. For the six days we count about EGP 625 a person a day on a budget, the price of a sit-down Egyptian lunch and dinner at a Luxor restaurant in our food guide, with breakfast at the hotel: EGP 3,750 each, which brings the budget level to about EGP 94,700 per person. Mid-range counts EGP 800 a day, the estimate of our seven-day itinerary: EGP 4,800 each, or about EGP 103,900 per person, as in our ten-day itinerary. In comfort, add the hotel restaurants' own prices to at least that EGP 4,800. Taxis in Cairo, such as the ride from Downtown to Giza and back on day 2, are not in the totals: Uber and Careem show each fare in the app before you confirm. The last ride from a Hurghada hotel to the airport is extra too; your hotel quotes the airport car.",
-        "**The flights and the visa.** A London–Cairo return is from about GBP 300 on KAYAK's route page, and about GBP 400 on average; with it, the trip comes to about GBP 1,660 per person on a budget, GBP 1,780 mid-range and GBP 2,370 in comfort. Flying home from Hurghada needs an open-jaw ticket, or a domestic flight from Hurghada to Cairo on day 10, typically USD 72–115 one way. British passport holders normally need a visa: USD 30 in cash at the kiosks at other airports, or at Cairo International Airport a digital visa for USD 36, by card at the machines or in cash at the bank counters; the [entry guide](egypt/entry-egypt) explains the e-visa and the other options."
+        "**The flights and the visa.** A London–Cairo return is from about GBP 300 on KAYAK's route page, and about GBP 400 on average; with it, the trip comes to about GBP 1,660 per person on a budget, GBP 1,780 mid-range and GBP 2,370 in comfort. Flying home from Hurghada needs an open-jaw ticket, or a domestic flight from Hurghada to Cairo on day 10, typically USD 72–115 one way. British passport holders normally need a visa: USD 30 in cash at the kiosks at approved airports, or at Cairo International Airport also a digital visa for USD 36, by card at the machines. Press reports describe a change to Egypt's visa fees from January 2027 that no official Egyptian page has confirmed, so check the fee on visa2egypt.gov.eg before you pay. The [entry guide](egypt/entry-egypt) explains the e-visa and the other options."
       ],
       "bullets": []
     }
@@ -156,7 +156,7 @@
     },
     {
       "q": "Does the budget include Abu Simbel and the visa?",
-      "a": "No. Luxor and Aswan Travel's private road tour to Abu Simbel from Aswan costs USD 200 per adult when two book together, entrance fees included; on your own, the ticket is EGP 750 for a foreign adult, plus the car or flight. The visa is not included either: at Cairo International Airport the digital visa costs USD 36, by card at the machines or in cash at the bank counters."
+      "a": "No. Luxor and Aswan Travel's private road tour to Abu Simbel from Aswan costs USD 200 per adult when two book together, entrance fees included; on your own, the ticket is EGP 750 for a foreign adult, plus the car or flight. The visa is not included either: it is USD 30 in cash on arrival, or USD 36 for the digital visa at Cairo International Airport, by card at the machines."
     }
   ],
   "sources": [
@@ -398,7 +398,7 @@
       "label": "UK FCDO: Egypt entry requirements",
       "url": "https://www.gov.uk/foreign-travel-advice/egypt/entry-requirements",
       "supports": "British passport holders normally need a visa; visa on arrival at kiosks at approved airports for USD 30 in cash; from 1 August 2026 a digital visa on arrival at Cairo International Airport costs USD 36 by card, including a USD 6 digital service fee.",
-      "checkedOn": "2026-11-28"
+      "checkedOn": "2026-11-29"
     },
     {
       "label": "Ministry of Tourism and Antiquities: Cairo Citadel",
@@ -495,6 +495,18 @@
       "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/egypte/conseils-aux-voyageurs-securite",
       "supports": "Night travel outside urban centres and tourist sites, by private car or by bus even when booked through a reputable agency, formally advised against; the whole Sudan border zone, including the road towards Sudan south of Abu Simbel, advised against.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Egypt e-Visa Portal (Ministry of Interior): FAQ",
+      "url": "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+      "supports": "Tourist e-visa fees: single entry USD 30, multiple entries USD 65; the page announces no fee change for 2027.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Adventure Travel Trade Association (trade press report): Egypt visa fee change from January 2027",
+      "url": "https://atta.travel/resource/egypt-to-raise-single-entry-visa-fee-to-33-from-january-2027.html",
+      "supports": "Press report (24 September 2026, citing a visa news site and an Egyptian travel agents' circular) of a change to Egypt's entry visa fees from 1 January 2027; the official e-visa prices had not been updated. Cited only for the existence of the report, not for any figure.",
+      "checkedOn": "2026-11-29"
     }
   ],
   "publishedAt": "2026-11-28",
@@ -512,10 +524,10 @@
     },
     {
       "id": "egypt-trip-cost-cruise-aswan-luxor",
-      "title": "3 Nights 4 Days Nile River Cruise 5 stars from Aswan to Luxor",
-      "url": "https://www.viator.com/tours/Aswan/3-Nights-4-Days-Nile-River-Cruise-5-stars-from-Aswan-to-Luxor/d796-38481P5",
+      "title": "4-Day 3-Night Nile Cruise from Aswan to Luxor - Private Tour",
+      "url": "https://www.viator.com/tours/Aswan/4-Day-3-Night-Nile-Cruise-from-Aswan-to-Luxor-Private-Tour/d796-57870P4",
       "location": "Aswan",
-      "fit": "A three-night sailing from Aswan to Luxor for days 5 to 8 of the route; the ship is chosen by the seller, and its fare is its own, not the Luxor and Aswan Travel fare priced above.",
+      "fit": "A three-night sailing from Aswan to Luxor for days 5 to 8 of the route, sold as a private tour; the ship is chosen by the seller, and its fare is its own, not the Luxor and Aswan Travel fare priced above.",
       "type": "tour",
       "section": 1
     }
@@ -549,7 +561,7 @@
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes (licences checked on each Commons file page), checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/egypt.md. Blocked, never got around: whc.unesco.org (403), viator.com (403), onda-style bot walls; Sinai, Siwa/Western Desert and Marsa Alam are outside this edition by decision.",
       "2026-11-29 corrections: the UK and French advice against road travel outside towns at night is now stated beside the pre-dawn road trip to Abu Simbel, with the flight (or a daylight drive and a night there) as the alternative; wording and sources as in abu-simbel and health-and-safety-egypt, no page re-read."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   },

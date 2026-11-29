@@ -1,7 +1,7 @@
 {
  "lang": "sv",
  "source": "hurghada",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Hurghada",
  "province": "Röda havet",
  "title": "Hurghada: var du ska bo, båtar till Giftun, dykning och Luxor från kusten",
@@ -87,7 +87,7 @@
    "title": "Ta sig dit: Hurghadas flygplats och transfern",
    "paragraphs": [
     "**Hurghadas internationella flygplats (HRG)** ligger i utkanten av staden och är Egyptens näst största flygplats. Omkring 60 flyg om dagen med 80 flygbolag kommer från 160 städer, och flygningen från Europas stora huvudstäder tar ungefär fyra timmar; EgyptAir flyger också till och från Hurghada. Både Uber och Careem hämtar upp vid flygplatsen och visar priset i appen innan du bekräftar; Ubers resor från flygplatsen tar i genomsnitt 18 minuter. De flesta hotell och researrangörer erbjuder också transfer, så fråga vad den kostar när du bokar rummet: El Gouna ligger mindre än 40 minuter bort, och resorthotellen i Sahl Hasheesh ligger söder om flygplatsen.",
-    "Om du behöver visum är det enklaste att skaffa ett e-visum innan du reser. Visum vid ankomst säljs på godkända flygplatser för USD 30 kontant och gäller i upp till 30 dagar; vår [inreseguide](egypt/entry-egypt) förklarar vem som behöver vilket och var det säljs. Den kostnadsfria inresestämpeln på 15 dagar för södra Sinai gäller inte Hurghada, som ligger på fastlandskusten.",
+    "Om du behöver visum är det enklaste att skaffa ett e-visum innan du reser. Visum vid ankomst säljs på godkända flygplatser för USD 30 kontant och gäller i upp till 30 dagar. Pressrapporter beskriver en ändring av Egyptens visumavgifter från januari 2027 som ingen officiell egyptisk sida har bekräftat, så kontrollera avgiften på visa2egypt.gov.eg innan du betalar. Vår [inreseguide](egypt/entry-egypt) förklarar vem som behöver vilket och var det säljs. Den kostnadsfria inresestämpeln på 15 dagar för södra Sinai gäller inte Hurghada, som ligger på fastlandskusten.",
     "Go Bus kör fjärrbussar, limousiner och skyttelbussar till El Gouna, och SIXT driver El Gounas taxibilar och elektriska taxibilar, som du bokar via ditt hotell eller på 19670. För bussar och flyg till Kairo, Luxor och Assuan, se vår [transportguide](egypt/transport-egypt)."
    ]
   },
@@ -287,6 +287,14 @@
   {
    "label": "Careem Egypten: resor",
    "supports": "Flygplatsresor i Hurghada, Luxor och Port Said; priser i förväg."
+  },
+  {
+   "label": "Egyptens e-visumportal (inrikesministeriet): vanliga frågor",
+   "supports": "Avgifter för e-visum för turister: en inresa USD 30, flera inresor USD 65; sidan meddelar ingen avgiftsändring för 2027."
+  },
+  {
+   "label": "Adventure Travel Trade Association (rapport i branschpressen): ändrade visumavgifter för Egypten från januari 2027",
+   "supports": "Pressrapport (24 september 2026, med hänvisning till en nyhetssajt om visum och ett cirkulär från egyptiska resebyråer) om en ändring av Egyptens inresevisumavgifter från 1 januari 2027; de officiella priserna för e-visum hade inte uppdaterats. Citeras bara för att rapporten finns, inte för någon siffra."
   }
  ],
  "airport": {
@@ -321,8 +329,8 @@
  },
  "review": {
   "status": "reviewed",
-  "translatedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
   "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "reviewedAt": "2026-11-29"
  }
 }

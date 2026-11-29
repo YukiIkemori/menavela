@@ -1,14 +1,14 @@
 {
  "lang": "ro",
  "source": "money-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Banii în Iordania",
  "province": "Amman",
  "title": "Banii în Iordania: dinari, carduri, bancomate și ce plătiți în numerar",
  "description": "Cum funcționează dinarul și fils-ii, unde sunt sigure cardurile și bancomatele, ce se plătește în numerar și cât costă viza, Jordan Pass, autobuzele și obiectivele.",
  "searchIntent": "Banii în Iordania: dinarul iordanian și fils-ii, cursul de schimb, bancomate, carduri de credit, numerar, schimbul valutar, costul Jordan Pass și al vizei, tarifele autobuzelor și taxele de intrare la obiective",
  "intro": "Banii în Iordania sunt destul de simpli: dinarul este stabil, cardurile funcționează la hoteluri și în restaurantele mai mari, iar Ammanul are multe bancomate. Câteva lucruri cer planificare: prețurile sunt adesea scrise în fils, bancomatele se răresc departe de orașe, iar unele costuri se plătesc doar în numerar. Acest ghid explică moneda și cursul, schimbul valutar, cardurile și bancomatele, ce se plătește în numerar și prețurile vizei, ale Jordan Pass, ale autobuzelor și ale principalelor obiective.",
- "answer": "Moneda Iordaniei este dinarul (JOD). Cursul băncii centrale este de 708 până la 710 fils pentru un dolar american, așa că un dinar valorează aproximativ USD 1,41. Luați un card cu comisioane mici în străinătate și un al doilea card și scoateți dinari de la un bancomat din Amman sau de pe aeroportul Queen Alia. Bancomatele sunt răspândite doar în Amman și în celelalte orașe principale, așa că aveți numerar pentru taxiuri, magazine mici, souk-uri, tabăra din Wadi Rum și sud. Jordan Pass costă de la JOD 70 și acoperă Petra. De asemenea, scutește taxa de viză de JOD 40 dacă îl cumpărați înainte de sosire și stați cel puțin două nopți întregi (trei zile). Autobuzul JETT de la stația Abdali din Amman la Petra costă JOD 10 locul, JOD 11 de adult în total la rezervarea online pe jett.com.jo. Schimbați bani la bănci, case de schimb sau hoteluri, nu la schimbătorii de pe stradă. Dacă plecați pe uscat, păstrați JOD 10 în numerar pentru taxa de ieșire. Când un terminal de card vă oferă să plătiți în moneda țării dumneavoastră, alegeți dinari.",
+ "answer": "Moneda Iordaniei este dinarul (JOD). Cursul băncii centrale este de 708 până la 710 fils pentru un dolar american, așa că un dinar valorează aproximativ USD 1,41. Luați un card cu comisioane mici în străinătate și un al doilea card și scoateți dinari de la un bancomat din Amman sau de pe aeroportul Queen Alia. Bancomatele sunt răspândite doar în Amman și în celelalte orașe principale, așa că aveți numerar pentru taxiuri, magazine mici, souk-uri, tabăra din Wadi Rum și sud. Jordan Pass costă de la JOD 70 și acoperă Petra. De asemenea, scutește taxa de viză de JOD 40 dacă îl cumpărați înainte de sosire și stați cel puțin trei nopți în Iordania, așa cum recomandă guvernul Regatului Unit (minimul stabilit chiar de site-ul permisului este de două nopți, trei zile). Autobuzul JETT de la stația Abdali din Amman la Petra costă JOD 10 locul, JOD 11 de adult în total la rezervarea online pe jett.com.jo. Schimbați bani la bănci, case de schimb sau hoteluri, nu la schimbătorii de pe stradă. Dacă plecați pe uscat, păstrați JOD 10 în numerar pentru taxa de ieșire. Când un terminal de card vă oferă să plătiți în moneda țării dumneavoastră, alegeți dinari.",
  "duration": "Pregătiți înainte de zbor: un card cu comisioane mici în străinătate, un al doilea card și câțiva dolari americani sau euro",
  "base": "Se aplică peste tot în Iordania",
  "season": "Tot anul; băncile, firmele și multe magazine sunt închise toată ziua în sărbătorile legale",
@@ -97,7 +97,7 @@
   },
   {
    "q": "Merită Jordan Pass?",
-   "a": "De obicei, da, dacă vizitați Petra. De la JOD 70, include o zi la Petra (JOD 50 separat). De asemenea, scutește taxa de viză de JOD 40 dacă îl cumpărați înainte de sosire și stați cel puțin două nopți întregi (trei zile); ghidul despre intrare prezintă condițiile."
+   "a": "De obicei, da, dacă vizitați Petra. De la JOD 70, include o zi la Petra (JOD 50 separat). De asemenea, scutește taxa de viză de JOD 40 dacă îl cumpărați înainte de sosire și stați cel puțin trei nopți în Iordania, așa cum recomandă guvernul Regatului Unit (minimul stabilit chiar de site-ul permisului este de două nopți, trei zile); ghidul despre intrare prezintă condițiile."
   }
  ],
  "food": [],
@@ -191,14 +191,14 @@
    "caption": "Condimente vândute la vrac, la cântar, într-un magazin de condimente din Amman, cu prețurile pe etichete mici"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "În ultima mea zi în Amman, în februarie 2018, am întrebat la o tarabă de pe stradă cât costă o shawarma, iar omul a spus „65”. Am crezut că vrea să spună 65 de dinari și m-am certat cu el, până când mi-a luat bancnota de 1 dinar și mi-a dat rest în monede: prețul era 0,65 dinari. Prețurile mici sunt spuse adesea în felul acesta, așa că întrebați încă o dată înainte de a presupune ce este mai rău. Într-un magazin de ceai nu am știut să spun câte grame vreau, așa că am cerut ceai beduin de 3 dinari și mi s-a dat o sacoșă plină.",
   "alt": "O străduță acoperită cu prăvălii mici în centrul vechi al Ammanului, cu curele și alte mărfuri atârnate afară"
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

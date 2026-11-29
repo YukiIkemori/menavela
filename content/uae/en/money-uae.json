@@ -131,7 +131,7 @@
       "Prechecked by Claude (Opus) on 2026-11-28: 69 claims (ok 48, fixed 12, softened 1, removed 0, unverifiable 0, general 8); voice rewritten (15 strings; long VAT-refund and Tourism Dirham sentences split for translation, ambiguous 'it' removed, cash rule worded as in entry-uae); 'VAT included in shop prices' replaced by the MoF standard-rate wording (new source mof.gov.ae). Open: the Tourism Dirham range and RAK AED 15 rest on u.ae 'Taxes in tourist facilities', read once via WebFetch because readpage.py gets nothing from u.ae (quote saved in .work/precheck/uae/pages/u-ae-taxes-in-tourist-facilities.txt; Dubai range also in the DLP resolutions); Abu Dhabi hotel fees remain a gap; nol section unchanged (RTA fare figures do not render); no per-day budget here by design (uae-trip-cost).",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/uae.md. Blocked or unreadable, never got around: louvreabudhabi.ae and zayednationalmuseum.ae (403), visitdubai.com (403), salik.ae (Cloudflare), zayedinternationalairport.ae (Cloudflare), qasralwatan.ae and etihadrail.ae (JavaScript only), u.ae (connection reset; saved copies used)."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   },
@@ -161,10 +161,10 @@
       "checkedOn": "2026-11-28"
     },
     {
-      "label": "UAE government portal: taxes in tourist facilities",
-      "url": "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/where-to-stay-in-the-uae/taxes-in-tourist-facilities",
+      "label": "UAE government portal: where to stay (taxes at tourist facilities)",
+      "url": "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Arrival-and-accommodation/where-to-stay-in-the-uae#taxes-in-tourist-facilities",
       "supports": "Dubai Tourism Dirham fee per room per night of AED 7 to 20 by hotel category or grade, for up to 30 consecutive nights; Ras Al Khaimah tourism fee of AED 15 per room per night",
-      "checkedOn": "2026-11-28"
+      "checkedOn": "2026-11-29"
     },
     {
       "label": "Dubai Legislation Portal: Executive Council Resolution No. (2) of 2014 approving the Tourism Dirham Fee",

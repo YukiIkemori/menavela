@@ -1,14 +1,14 @@
 {
  "lang": "no",
  "source": "amman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Amman",
  "province": "Amman",
  "title": "Amman: Citadellet, Det romerske teateret og to netter i hovedstaden",
  "description": "Planlegg to netter i Amman: Citadellet og Herkulestempelet, Det romerske teateret, Jordan Museum, mat i sentrum, Rainbow Street, flyplassen og bussen til Petra.",
  "searchIntent": "Planlegg to netter i Amman med Citadellet, Det romerske teateret, Jordan Museum, mat i sentrum, rom, flyplasstransfer og bussen til Petra",
  "intro": "Amman er bygget over en klynge bratte åser, og den eldste av dem, Jabal al-Qal'a, bærer fortsatt søylene til et romersk tempel og et umayyadisk palass over dalen i sentrum. Nedenfor er Det romerske teateret hogd inn i åssiden på den andre siden, sukene og hummusdiskene fyller gatene rundt Grand Husseini-moskeen, og kafeene i Rainbow Street og Jabal al-Weibdeh ser ut over dalen om kvelden. De fleste reiser begynner og slutter her på Queen Alia-flyplassen, så det egentlige spørsmålet er hvor mange netter du skal gi hovedstaden før veien sørover, og denne guiden bruker to av dem på de gamle åsene og museene.",
- "answer": "Bestill to netter i Amman, i Jabal Amman eller Jabal al-Hussein nær sentrum: en ankomstettermiddag til Jordan Museum og Rainbow Street, og deretter en hel dag til Citadellet, Det romerske teateret og sukene, eller til en dagstur til [Jerash](jordan/jerash). Citadellet koster JOD 3 og Det romerske teateret JOD 2 for utenlandske besøkende. Hvis Petra er med på ruten, kjøper du Jordan Pass (fra JOD 70) på nett før du flyr: det dekker begge stedene og frafaller visumgebyret på JOD 40 hvis du blir i minst to hele netter (tre dager), slik [innreiseguiden vår](jordan/entry-jordan) forklarer. Uten bil bestiller du deretter JETT-bussen kl. 06:30 fra Abdali til Petra.",
+ "answer": "Bestill to netter i Amman, i Jabal Amman eller Jabal al-Hussein nær sentrum: en ankomstettermiddag til Jordan Museum og Rainbow Street, og deretter en hel dag til Citadellet, Det romerske teateret og sukene, eller til en dagstur til [Jerash](jordan/jerash). Citadellet koster JOD 3 og Det romerske teateret JOD 2 for utenlandske besøkende. Hvis Petra er med på ruten, kjøper du Jordan Pass (fra JOD 70) på nett før du flyr: det dekker begge stedene og frafaller visumgebyret på JOD 40 hvis du blir i minst tre netter i Jordan, slik britiske myndigheter anbefaler (Jordan Pass-nettstedets eget minimum er to netter, tre dager); [innreiseguiden vår](jordan/entry-jordan) forklarer dette. Uten bil bestiller du deretter JETT-bussen kl. 06:30 fra Abdali til Petra.",
  "duration": "2 netter i Amman",
  "base": "Jabal Amman eller Jabal al-Hussein, en kort tur fra sentrum, Citadellet og Det romerske teateret",
  "season": "Amman ligger høyt, så byen er kjøligere enn Dødehavet og Aqaba, og vår og høst passer til lange turer opp trappene mellom åsene. Vinteren gir regn og en og annen kuldeperiode, og britiske myndigheter advarer om flom fra november til mars. Guiden vår om beste reisetid har bildet måned for måned.",
@@ -215,6 +215,10 @@
   {
    "label": "Beit Sitti: lag mat og spis",
    "supports": "Frokostmeny med galayet bandora og manaqeesh, gruppeøkt JOD 15; 16 Mohammad Ali As-Saadi Street, Jabal Al Lweibdeh."
+  },
+  {
+   "label": "Storbritannias FCDO: innreisekrav for Jordan",
+   "supports": "Turister som skal bli minst 3 netter i Jordan, kan søke om Jordan Pass på nett før ankomst; det koster JOD 70-80 og inkluderer visumgebyret."
   }
  ],
  "airport": {
@@ -243,14 +247,14 @@
    "caption": "Sentrum av Amman, der husene klatrer oppover åsene på begge sider av dalen"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "I februar 2018 hadde jeg halvannen dag i Amman. Det regnet den ene hele dagen jeg hadde, så jeg hadde Det romerske teateret for meg selv og sang fra scenen for de tomme benkeradene. Etterpå la jeg bort kartet og fulgte smug og trapper til jeg kom til et utsiktspunkt over åsene. Dagen før hadde jeg spurt flere mennesker om veien til Jordan Museum og blitt sendt i feil retning mer enn én gang. Jeg kom fram en time før stengetid og sto alene foran Dødehavsrullene i tjue minutter.",
   "alt": "Det tomme romerske teateret i Amman en våt morgen, med hus i åssiden bak"
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

@@ -1,14 +1,14 @@
 {
  "lang": "no",
  "source": "best-time-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Beste tid å reise til Tyrkia",
  "province": "Tyrkia",
  "title": "Beste tid å reise til Tyrkia: vær, sjø og helligdager måned for måned",
  "description": "Når du bør reise til Tyrkia: vår og høst for Istanbul, Kappadokia og Efesos, juni til oktober for sjøen, snø og ballongmorgener om vinteren, og helligdagene i 2027.",
  "searchIntent": "Beste måneder å reise til Tyrkia: vår og høst for Istanbul, Kappadokia og Efesos, badesesongen på Turkiskysten, sommervarmen, snø i Kappadokia og innstilte ballongferder, datoer for ramadan og bayram i 2027.",
  "intro": "Tyrkias klassiske rute krysser tre klimaer på en uke: de fuktige, milde vintrene og varme somrene i Istanbul, det høye, tørre platået i Kappadokia med snørike vintre og kjølige sommernetter, og de varme kystene ved Egeerhavet og Middelhavet. Denne guiden vurderer hver måned for en tur på sju eller ti dager gjennom Istanbul, Kappadokia, Efesos og Pamukkale med noen dager på Turkiskysten, og tar med helligdagene som fyller busser, fly og hoteller.",
- "answer": "For hele ruten bør du reise i **april–mai eller i slutten av september–oktober** og bestille seks netter (tre i Istanbul, to i Göreme, én i Selçuk) etter planen på sju dager. Legg til Turkiskysten fra juni til oktober, når Middelhavet i gjennomsnitt holder 23,9°C til 28,1°C. Bestill innenlandsflyene og ballongferden først, og deretter rom. Bestill tidlig hvis datoene dine berører **Ramazan Bayramı (9.–11. mars 2027)** eller **Kurban Bayramı (16.–19. mai 2027)**. Billettene til Kultur- og turismedepartementets steder er priset i euro hele året: Göreme friluftsmuseum koster €20 og Efesos €40. De roligste månedene er november til mars utenom helligdagene, med 2,2 til 2,8 millioner utenlandske besøkende i måneden i 2025, mot 7,1 millioner i juli. Juli og august er også de varmeste månedene i Efesos og Pamukkale.",
+ "answer": "For hele ruten bør du reise i **april–mai eller i slutten av september–oktober** og bestille seks netter (tre i Istanbul, to i Göreme, én i Selçuk) etter planen på sju dager. Legg til Turkiskysten fra juni til oktober, når Middelhavet i gjennomsnitt holder 23,9°C til 28,1°C. Bestill innenlandsflyene og ballongferden først, og deretter rom. Bestill tidlig hvis datoene dine berører **Ramazan Bayramı (9.–11. mars 2027)** eller **Kurban Bayramı (16.–19. mai 2027)**. Billettene til Kultur- og turismedepartementets steder er priset i euro hele året: Göreme friluftsmuseum koster €20 og Efesos €40, og fra 1. april 2027 stiger prisene til €22 og €45. De roligste månedene er november til mars utenom helligdagene, med 2,2 til 2,8 millioner utenlandske besøkende i måneden i 2025, mot 7,1 millioner i juli. Juli og august er også de varmeste månedene i Efesos og Pamukkale.",
  "duration": "7 til 10 dager på ruten Istanbul, Kappadokia og Egeerhavet",
  "base": "Istanbul, Göreme i Kappadokia og Selçuk, med Pamukkale og Fethiye på ruten på ti dager",
  "season": "April–mai og slutten av september–oktober passer for hele ruten; juni til oktober er badesesongen på Turkiskysten og juni til september ved Egeerhavet; juli og august er de varmeste månedene; desember til februar gir snø og flest innstilte ballongferder i Kappadokia.",
@@ -253,6 +253,10 @@
   {
    "label": "Vigo Tours: båttur til Kekova fra Kaş",
    "supports": "Sesong (gyldighetsperiode) 1. april – 31. oktober 2027."
+  },
+  {
+   "label": "Kultur- og turismedepartementet: billettariffen for 2027 (liste I, via TÜRSAB)",
+   "supports": "Priser for utenlandske besøkende i tariffen for 2027 (vedtak 208 av 27. august 2026 og 210 av 4. september 2026, departementets brev E-21871808-166.06.99-8860139): #291 Göreme Örenyeri €22 fra 1.04.2027; #183 Efes Örenyeri (Dijital Müze ile birlikte) €45 fra 1.04.2027."
   }
  ],
  "airport": {
@@ -279,8 +283,8 @@
  },
  "review": {
   "status": "reviewed",
-  "translatedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
   "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "reviewedAt": "2026-11-29"
  }
 }

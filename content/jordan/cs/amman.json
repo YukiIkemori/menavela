@@ -1,14 +1,14 @@
 {
  "lang": "cs",
  "source": "amman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Ammán",
  "province": "Ammán",
  "title": "Ammán: citadela, Římské divadlo a dvě noci v hlavním městě",
  "description": "Naplánujte si dvě noci v Ammánu: citadela a Herkulův chrám, Římské divadlo, Jordánské muzeum, jídlo v centru, Rainbow Street, letiště a autobus do Petry.",
  "searchIntent": "Naplánujte si dvě noci v Ammánu: citadela, Římské divadlo, Jordánské muzeum, jídlo v centru, ubytování, transfer z letiště a autobus do Petry",
  "intro": "Ammán je postaven na shluku strmých kopců a nejstarší z nich, Džabal al-Kala, dosud nese nad údolím centra sloupy římského chrámu a umajjovského paláce. Pod ním je do protějšího svahu vytesáno Římské divadlo, ulice kolem Velké Husajniho mešity plní súky a pulty s hummusem a kavárny na Rainbow Street a v Jabal al-Weibdeh hledí v noci přes údolí. Většina cest tady začíná i končí na letišti královny Alii, takže skutečnou otázkou je, kolik nocí dát hlavnímu městu před cestou na jih, a tento průvodce dvě z nich věnuje starým kopcům a muzeím.",
- "answer": "Zarezervujte si dvě noci v Ammánu, ve čtvrti Jabal Amman nebo Jabal al-Hussein blízko centra: odpoledne po příjezdu na Jordánské muzeum a Rainbow Street, pak celý den na citadelu, Římské divadlo a súky, nebo na výlet do [Džeraše](jordan/jerash). Citadela stojí pro zahraniční návštěvníky JOD 3 a Římské divadlo JOD 2. Pokud máte na trase Petru, kupte si ještě před odletem online Jordan Pass (od JOD 70): pokrývá obě místa a odpouští vízový poplatek JOD 40, pokud zůstanete nejméně dvě celé noci (tři dny), jak vysvětluje náš [průvodce vstupem do země](jordan/entry-jordan). Bez auta si pak zarezervujte autobus JETT v 06:30 z Abdali do Petry.",
+ "answer": "Zarezervujte si dvě noci v Ammánu, ve čtvrti Jabal Amman nebo Jabal al-Hussein blízko centra: odpoledne po příjezdu na Jordánské muzeum a Rainbow Street, pak celý den na citadelu, Římské divadlo a súky, nebo na výlet do [Džeraše](jordan/jerash). Citadela stojí pro zahraniční návštěvníky JOD 3 a Římské divadlo JOD 2. Pokud máte na trase Petru, kupte si ještě před odletem online Jordan Pass (od JOD 70): pokrývá obě místa a odpouští vízový poplatek JOD 40, pokud v Jordánsku zůstanete nejméně tři noci, jak doporučuje britská vláda (samotný web Jordan Passu uvádí minimum dvě noci, tedy tři dny), jak vysvětluje náš [průvodce vstupem do země](jordan/entry-jordan). Bez auta si pak zarezervujte autobus JETT v 06:30 z Abdali do Petry.",
  "duration": "2 noci v Ammánu",
  "base": "Jabal Amman nebo Jabal al-Hussein, kousek jízdy od centra, citadely a Římského divadla",
  "season": "Ammán leží vysoko, takže je chladnější než Mrtvé moře a Akaba, a jaro a podzim se hodí na dlouhé procházky po schodištích mezi jeho kopci. Zima přináší déšť a občas prudké ochlazení a britská vláda varuje před bleskovými povodněmi od listopadu do března. Obrázek měsíc po měsíci najdete v průvodci nejlepší dobou k cestě.",
@@ -215,6 +215,10 @@
   {
    "label": "Beit Sitti: vaření a stolování",
    "supports": "Snídaňové menu s galajet bandora a manakíš, skupinová snídaně JOD 15; 16 Mohammad Ali As-Saadi Street, Jabal Al Lweibdeh."
+  },
+  {
+   "label": "Britské FCDO: podmínky vstupu do Jordánska",
+   "supports": "Turisté, kteří v Jordánsku stráví nejméně 3 noci, si mohou před příjezdem online pořídit Jordan Pass; stojí JOD 70–80 a zahrnuje poplatek za vízum."
   }
  ],
  "airport": {
@@ -243,14 +247,14 @@
    "caption": "Centrum Ammánu s domy stoupajícími po kopcích na obou stranách údolí"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "V únoru 2018 jsem měl v Ammánu den a půl. Ten jediný celý den, který jsem tam měl, pršelo, takže jsem měl Římské divadlo jen pro sebe a zpíval jsem z jeviště prázdným sedadlům. Potom jsem schoval mapu a šel uličkami a schodišti, až jsem došel na vyhlídku na kopce. Den předtím jsem se několika lidí ptal na cestu do Jordánského muzea a víc než jednou mě poslali špatným směrem. Dorazil jsem tam hodinu před zavírací dobou a dvacet minut jsem stál sám před svitky od Mrtvého moře.",
   "alt": "Prázdné Římské divadlo v Ammánu za mokrého rána, za ním domy na svahu"
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

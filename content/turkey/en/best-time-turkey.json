@@ -6,7 +6,7 @@
   "title": "Best time to visit Turkey: weather, sea and holidays by month",
   "description": "When to go to Turkey: spring and autumn for Istanbul, Cappadocia and Ephesus, June to October for the sea, snow and balloon mornings in winter, and the 2027 holidays.",
   "intro": "Turkey's classic route crosses three climates in a week: the damp, mild winters and warm summers of Istanbul, the high, dry plateau of Cappadocia with its snowy winters and cool summer nights, and the hot Aegean and Mediterranean coasts. This guide rates each month for a seven- or ten-day trip through Istanbul, Cappadocia, Ephesus and Pamukkale with a few days on the Turquoise Coast, and adds the holidays that fill buses, flights and hotels.",
-  "answer": "For the whole route, go in **April–May or late September–October** and book six nights (three in Istanbul, two in Göreme, one in Selçuk) on the seven-day plan. Add the Turquoise Coast from June to October, when the Mediterranean averages 23.9°C to 28.1°C. Book the domestic flights and the balloon first, then rooms. Book early if your dates touch **Ramazan Bayramı (9–11 March 2027)** or **Kurban Bayramı (16–19 May 2027)**. The Ministry of Culture and Tourism's site tickets are priced in euros all year: the Göreme Open Air Museum is €20 and Ephesus €40. The quietest months are November to March outside the holidays, with 2.2 to 2.8 million foreign visitors a month in 2025, against 7.1 million in July. July and August are also the hottest months at Ephesus and Pamukkale.",
+  "answer": "For the whole route, go in **April–May or late September–October** and book six nights (three in Istanbul, two in Göreme, one in Selçuk) on the seven-day plan. Add the Turquoise Coast from June to October, when the Mediterranean averages 23.9°C to 28.1°C. Book the domestic flights and the balloon first, then rooms. Book early if your dates touch **Ramazan Bayramı (9–11 March 2027)** or **Kurban Bayramı (16–19 May 2027)**. The Ministry of Culture and Tourism's site tickets are priced in euros all year: the Göreme Open Air Museum is €20 and Ephesus €40, rising to €22 and €45 on 1 April 2027. The quietest months are November to March outside the holidays, with 2.2 to 2.8 million foreign visitors a month in 2025, against 7.1 million in July. July and August are also the hottest months at Ephesus and Pamukkale.",
   "duration": "7 days to 10 days on the Istanbul, Cappadocia and Aegean route",
   "base": "Istanbul, Göreme in Cappadocia and Selçuk, with Pamukkale and Fethiye on the ten-day route",
   "season": "April–May and late September–October suit the whole route; June to October is the sea season on the Turquoise Coast and June to September on the Aegean; July and August are the hottest months; December to February brings snow and the most balloon cancellations in Cappadocia.",
@@ -149,7 +149,7 @@
     "best-time-turkey-5"
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "sources": [
     {
       "label": "Turkish State Meteorological Service (MGM): Istanbul climate statistics",
@@ -348,6 +348,12 @@
       "url": "https://vigotours.com/kas-turkey/boat-trip-along-the-sunken-city-and-kekova-island",
       "supports": "Season (validity period) 1 April – 31 October 2027.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Ministry of Culture and Tourism: 2027 ticket tariff (List I, via TÜRSAB)",
+      "url": "https://www.tursab.org.tr/apps/Files/Content/e4f4bdd9-e4f6-4533-87e0-f6df44ff1f86.pdf",
+      "supports": "Foreign-visitor prices in the 2027 tariff (decisions 208 of 27 August 2026 and 210 of 4 September 2026, ministry letter E-21871808-166.06.99-8860139): #291 Göreme Örenyeri €22 from 1.04.2027; #183 Efes Örenyeri (Dijital Müze ile birlikte) €45 from 1.04.2027.",
+      "checkedOn": "2026-11-29"
     }
   ],
   "review": {
@@ -363,7 +369,7 @@
       "Consistency fix 2026-11-28 (Claude): Ephesus hours in one wording across guides (owner decision, safe side): muze.gov.tr EFS01 shows 08:00-18:00, box office 17:30, while the ministry brochure PDF gives 1 April-31 October 08:00-19:30 and 31 October-1 April 08:30-17:00 (box office 16:30); readers plan on the earliest closing and check the day's hours.",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/turkey.md. Unreachable from here, never got around: tcdd.gov.tr / ebilet (script shell), sehirhatlari.istanbul (403), viator.com (403), HavaUlasim and Havas fare pages (connection reset / script)."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   }

@@ -1,7 +1,7 @@
 {
  "lang": "de",
  "source": "hurghada",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Hurghada",
  "province": "Rotes Meer",
  "title": "Hurghada: Unterkünfte, Boote nach Giftun, Tauchen und Luxor von der Küste",
@@ -87,7 +87,7 @@
    "title": "Anreise: der Flughafen Hurghada und der Transfer",
    "paragraphs": [
     "Der **Flughafen Hurghada (HRG)** liegt am Stadtrand und ist der zweitgrößte Flughafen Ägyptens. Rund 60 Flüge am Tag von 80 Fluggesellschaften kommen aus 160 Städten an, und der Flug aus den großen europäischen Hauptstädten dauert etwa vier Stunden; auch EgyptAir fliegt von und nach Hurghada. Uber und Careem holen beide am Flughafen ab und zeigen den Fahrpreis vor der Bestätigung in der App an; die Uber-Fahrten vom Flughafen dauern im Schnitt 18 Minuten. Die meisten Hotels und Reiseveranstalter bieten auch einen Transfer an; fragen Sie daher bei der Zimmerbuchung nach dessen Preis: El Gouna ist weniger als 40 Minuten entfernt, und die Hotels von Sahl Hasheesh liegen südlich des Flughafens.",
-    "Wenn Sie ein Visum brauchen, ist ein E-Visum vor der Reise der einfachste Weg. Ein Visum bei Ankunft wird an zugelassenen Flughäfen für USD 30 in bar verkauft und gilt bis zu 30 Tage; unser [Einreise-Ratgeber](egypt/entry-egypt) erklärt, wer was braucht und wo es verkauft wird. Der kostenlose 15-Tage-Einreisestempel für den Südsinai gilt nicht für Hurghada, das an der Festlandküste liegt.",
+    "Wenn Sie ein Visum brauchen, ist ein E-Visum vor der Reise der einfachste Weg. Ein Visum bei Ankunft wird an zugelassenen Flughäfen für USD 30 in bar verkauft und gilt bis zu 30 Tage. Presseberichte beschreiben eine Änderung der ägyptischen Visagebühren ab Januar 2027, die keine offizielle ägyptische Seite bestätigt hat; prüfen Sie die Gebühr deshalb auf visa2egypt.gov.eg, bevor Sie bezahlen. Unser [Einreise-Ratgeber](egypt/entry-egypt) erklärt, wer was braucht und wo es verkauft wird. Der kostenlose 15-Tage-Einreisestempel für den Südsinai gilt nicht für Hurghada, das an der Festlandküste liegt.",
     "Go Bus betreibt Fernbusse, Limousinen und Shuttles nach El Gouna, und SIXT betreibt die Taxis und E-Cabs von El Gouna, die Sie über Ihr Hotel oder unter 19670 buchen. Zu Bussen und Flügen nach Kairo, Luxor und Assuan siehe unseren [Verkehrs-Ratgeber](egypt/transport-egypt)."
    ]
   },
@@ -287,6 +287,14 @@
   {
    "label": "Careem Ägypten: Fahrten",
    "supports": "Flughafenfahrten in Hurghada, Luxor und Port Said; vorab angezeigte Fahrpreise."
+  },
+  {
+   "label": "Ägyptisches E-Visum-Portal (Innenministerium): FAQ",
+   "supports": "Gebühren für das touristische E-Visum: einmalige Einreise USD 30, mehrfache Einreise USD 65; die Seite kündigt keine Gebührenänderung für 2027 an."
+  },
+  {
+   "label": "Adventure Travel Trade Association (Bericht der Fachpresse): Änderung der ägyptischen Visagebühren ab Januar 2027",
+   "supports": "Pressebericht (24. September 2026, unter Berufung auf eine Visa-Nachrichtenseite und ein Rundschreiben ägyptischer Reisebüros) über eine Änderung der ägyptischen Einreisevisagebühren ab dem 1. Januar 2027; die offiziellen Preise für das E-Visum waren nicht aktualisiert worden. Nur als Beleg dafür zitiert, dass es den Bericht gibt, nicht für irgendeinen Betrag."
   }
  ],
  "airport": {
@@ -321,8 +329,8 @@
  },
  "review": {
   "status": "reviewed",
-  "translatedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
   "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "reviewedAt": "2026-11-29"
  }
 }

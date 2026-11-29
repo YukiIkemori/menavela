@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "hurghada",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Hurghada",
  "province": "Punainenmeri",
  "title": "Hurghada: majoitus, Giftun-veneretket, sukellus ja Luxor rannikolta",
@@ -87,7 +87,7 @@
    "title": "Perille pääseminen: Hurghadan lentoasema ja kuljetus",
    "paragraphs": [
     "**Hurghadan kansainvälinen lentoasema (HRG)** sijaitsee kaupungin laitamilla ja on Egyptin toiseksi vilkkain lentoasema. Noin 60 lentoa päivässä 80 lentoyhtiöltä saapuu 160 kaupungista, ja lento Euroopan suurista pääkaupungeista kestää noin neljä tuntia; myös EgyptAir lentää Hurghadaan ja sieltä pois. Sekä Uber että Careem noutavat matkustajia lentoasemalta ja näyttävät hinnan sovelluksessa ennen kuin vahvistat; Uberin kyydit lentoasemalta kestävät keskimäärin 18 minuuttia. Useimmat hotellit ja matkanjärjestäjät tarjoavat myös kuljetuksen, joten kysy sen hintaa huonetta varatessasi: El Gounaan on alle 40 minuuttia, ja Sahl Hasheeshin lomakohteet sijaitsevat lentoaseman eteläpuolella.",
-    "Jos tarvitset viisumin, yksinkertaisinta on hankkia sähköinen viisumi ennen matkaa. Saapumisviisumia myydään hyväksytyillä lentoasemilla USD 30:lla käteisellä, ja se on voimassa enintään 30 päivää; [maahantulo-oppaamme](egypt/entry-egypt) selittää, kuka tarvitsee minkäkin ja missä sitä myydään. Etelä-Siinain maksuton 15 päivän maahantuloleima ei kata Hurghadaa, joka on mantereen rannikolla.",
+    "Jos tarvitset viisumin, yksinkertaisinta on hankkia sähköinen viisumi ennen matkaa. Saapumisviisumia myydään hyväksytyillä lentoasemilla USD 30:lla käteisellä, ja se on voimassa enintään 30 päivää. Lehtitiedot kertovat Egyptin viisumimaksujen muutoksesta tammikuusta 2027 alkaen, mutta mikään Egyptin virallinen sivu ei ole vahvistanut sitä, joten tarkista maksu sivustolta visa2egypt.gov.eg ennen kuin maksat. [Maahantulo-oppaamme](egypt/entry-egypt) selittää, kuka tarvitsee minkäkin ja missä sitä myydään. Etelä-Siinain maksuton 15 päivän maahantuloleima ei kata Hurghadaa, joka on mantereen rannikolla.",
     "Go Bus liikennöi kaupunkien välisiä linja-autoja, limusiineja ja sukkulakuljetuksia El Gounaan, ja SIXT ylläpitää El Gounan takseja ja sähkötakseja, jotka varataan hotellisi kautta tai numerosta 19670. Linja-autot ja lennot Kairoon, Luxoriin ja Assuaniin löydät [liikenneoppaastamme](egypt/transport-egypt)."
    ]
   },
@@ -287,6 +287,14 @@
   {
    "label": "Careem Egypt: kyydit",
    "supports": "Lentokenttäkyydit Hurghadassa, Luxorissa ja Port Saidissa; etukäteen näytettävät hinnat."
+  },
+  {
+   "label": "Egyptin e-viisumiportaali (sisäministeriö): usein kysytyt kysymykset",
+   "supports": "Turistin e-viisumin maksut: kertamaahantulo USD 30, monikertainen maahantulo USD 65; sivu ei ilmoita maksumuutoksesta vuodelle 2027."
+  },
+  {
+   "label": "Adventure Travel Trade Association (alan ammattilehden uutinen): Egyptin viisumimaksujen muutos tammikuusta 2027",
+   "supports": "Lehtiuutinen (24. syyskuuta 2026; lähteinä viisumiuutissivusto ja egyptiläisten matkatoimistojen kiertokirje) Egyptin maahantuloviisumien maksujen muutoksesta 1. tammikuuta 2027 alkaen; sähköisen viisumin virallisia hintoja ei ollut päivitetty. Mainitaan vain uutisen olemassaolon vuoksi, ei minkään luvun lähteenä."
   }
  ],
  "airport": {
@@ -321,8 +329,8 @@
  },
  "review": {
   "status": "reviewed",
-  "translatedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
   "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "reviewedAt": "2026-11-29"
  }
 }

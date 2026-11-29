@@ -505,3 +505,8 @@ Re-check `afterSection` against the reviewed guide, then run
 ## Post-review sweep (2026-11-29)
 
 Claude fixed translation errors that the batch-2 reviewers found in already-reviewed overlays (branch `x-sweep-reviewed`, applied with `tools/patch_strings.py list`, each checked against the English; no English and no review status changed). 10 strings (fi 4, no 5, sv 1): no "turkist" -> "turkis" (antalya, fethiye, health-and-safety-turkey, transport-turkey); sv fethiye s3p0 Dockyard Island "med lämningarna av ett gammalt varv"; fi money-turkey s5p1, turkey-trip-cost s2b3 + faqs[3].a, first-trip-turkey s3p0: the Topkapı combined ticket now names the palace with the Harem and Hagia Irene. These are the pending rows of the residual samples no-91129408, sv-91129405 and fi-91129409. translation_check 0 ERROR; generate + validate pass, 0 indexable.
+
+## 2026-11-29 Codex audit fixes (PR #43)
+
+- English fixed from Codex's report-only audit (branch codex/audit @ 7ee540fb): see PR #43 for the list (Türkiye 2027 ticket tariff, Nile cruise and Wadi Rum offers, Egypt visa/digital visa/passport validity, Menkaure rotation, Giza 07:00 or 08:00, Jordan Pass 2 vs 3 nights, residence report, Western Desert exceptions, moved sources). English independently prechecked.
+- Overlays: only the changed strings refreshed in 14 languages (translation_batch extract --since 3393b67f), applied on top of PR #40, independently prechecked by agents that did not translate (every changed string read; booking-critical fix: "the pass site" read as passport site in de da sv no fi pl cs pt). translation_check 0 errors; overlays that were reviewed on main marked reviewed again.
