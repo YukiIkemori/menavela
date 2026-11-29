@@ -5,7 +5,10 @@
     "jordan": "hidden",
     "egypt": "hidden",
     "morocco": "hidden",
-    "turkey": "hidden"
+    "turkey": "hidden",
+    "saudi-arabia": "hidden",
+    "qatar": "hidden",
+    "bahrain": "hidden"
   },
   "countriesNote": "hidden until an edition is reviewed and published (skill menavela-publish). Order and slugs follow SLUGS in generate.py; slugs never change after launch.",
   "homeHero": "jordan",
@@ -16,7 +19,10 @@
       "id": "arabian-peninsula",
       "countries": [
         "uae",
-        "oman"
+        "oman",
+        "saudi-arabia",
+        "qatar",
+        "bahrain"
       ],
       "name": {
         "en": "Arabian Peninsula",
