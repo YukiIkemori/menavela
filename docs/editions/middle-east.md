@@ -187,3 +187,30 @@ Independent checkers who translated none of the strings; statuses stay `translat
 - pt cs hu ro (precheck, x-pc2-c 396aac84): precheck of travel-during-ramadan-middle-east and desert-camps-middle-east, pt cs hu ro (~300 paths/lang; month guides not touched). Fixes: hu 3 (France "formally": "hivatalosan" -> "nyomatékosan" in desert sections[5].p1 and sources[41]; Ramadan faqs[1].a Ön form). Dates and advisories correct. Open: pt/ro descriptions shorten "on or around" to "around". Sample seed 1128241 (71): 0/71 after fixes.
 - nl da no fi pl (precheck, x-pc2-b 2104fce5): precheck of the two theme guides, nl da no fi pl (month guides untouched): full read plus sample (seed 6203, 71/lang). 20 fixes (Ramadan fi 4, pl 2, no 2, nl 2; desert fi 2, pl 6, no 1). Advice-critical: fi France "formally" virallisesti -> ehdottomasti. Also pl licensed -> approved operators, no labour act name, Sheikh Zayed forms, fi "expected" restored, fi bayram dates, pl case errors.
 - de fr it es sv (precheck, x-pc2-a 93a9e1a3): precheck of the two theme guides, de fr it es sv (month guides untouched): samples 30 rows/lang (seeds 91128221–91128225). 12 fixes (de 3, fr 4, es 4, sv 3). Booking-relevant: camp arrival "by midday" had become "around midday" in fr/es/sv; sv Laylat al-Qadr date ("natten den 5 mars 2027"). Also de description articles, es "a primera hora de la noche"/"segundo semestre", fr 24-hour times, camp access roads (de, fr).
+
+
+## Batch 3: travel-with-kids-middle-east (English drafted, 2026-11-28)
+
+- Branch `x-batch3-write` (from `origin/main` 427710e5). New guide `review.status: drafted`, registry row `planned`,
+  `kind` planning, `region` "", no offers, no food or hotel boxes, no coordinates. Writer: Claude; the verifier must be
+  another agent.
+- `travel-with-kids-middle-east`: which country suits which family (table), passports, consent letters and custody
+  rules for all six countries, children's prices at the main sights (table), season and heat, cars, taxis and car seats,
+  beaches, wadis and boats, vaccines, animals and camels (MERS), desert nights (Wadi Rum, Wahiba, the Dubai reserve;
+  Merzouga with Canada's 20 km warning; Erg Chigaga, the White Desert and Siwa left out), and the UK/Canada/Germany/France
+  lines for the six countries (table). Five new photos (Giza, Wadi Rum, Perge, the Siq, the Giza plateau).
+- Codex's notes (`origin/codex/research-batch2:docs/research/travel-with-kids-middle-east.md`) were leads only; the
+  writer opened the pages listed in the guide's `review.notes`.
+
+### Open points for the verifier
+
+- **cdc.gov blocked** (Access Denied): no CDC advice is used; heat and sun rest on GOV.UK Oman health and the
+  Auswärtiges Amt Oman page.
+- **Advisory table** condenses the six health-and-safety guides; France's Turkey line (immediate Syrian and Iraqi border
+  areas formally; seven provinces except for an imperative reason) is new from the security page of 15 September 2026.
+  Wadi Rum: France's "Aqaba and its surroundings" is not repeated here (desert-camps has it).
+- **Perge age wording**: page "Children ages 0-8" (non-Turkish) vs the Turkey guides' "under 8"; settle one wording.
+- Editorial cells in the first table ("why children like it", "what to plan around") and the intro's general statements
+  carry no source; check the tone.
+- No train child fares (TCDD shell page, ONCF 503 for Codex), no stroller, nappy or family-room advice (no source).
+- No blind editor score; no claims ledger entries; hub copy in `country.json` still says "by month".

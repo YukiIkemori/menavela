@@ -239,3 +239,39 @@ Independent checkers who translated none of the strings; statuses stay `translat
 - pt cs hu ro (precheck, x-pc1-c 859637fa): independent translation precheck (pt cs hu ro) of dubai-to-muscat-overland and oman-14-days. Booking-critical: cs dubai sections[0].paragraphs[3] advisory reversed ("does not advise against" read as "does not recommend"), fixed. ro two advisory sentences weakened "advises against" to "nu recomandă", now "recomandă evitarea". Also hu Day 9 order and two idioms, four cs grammar/consistency fixes (Hadžar), two ro grammar fixes. cs "USD 60–61" workaround undone; oman-14-days sources[24]/[34] workarounds remain (checker still rejects "Ultimax 98 OMR 0,399" and "OMR 3 over 12" natural forms). Sample 150 rows/lang (oman 64): 0 errors (seeds 4101-4104).
 - de fr it es sv (precheck, x-pc1-a ddc5fe41): precheck de/fr/it/es/sv of dubai-to-muscat-overland and oman-14-days: full fidelity read, 15 strings fixed. Booking-critical: de Al Ain bus stations given the right gender (8 strings); it cut-off times "al più tardi verso le" (4). Fuel-price workaround in oman-14-days sources[24] stays (checker reads "Ultimax 98" as a price). Advisories match the English. Samples (seed 7311, 107 long strings per language) 0 errors.
 - nl da no fi pl (precheck, x-pc1-b 20444a28): precheck of dubai-to-muscat-overland and oman-14-days in nl da no fi pl. 29 strings fixed (nl 5, da 1, no 6, fi 4, pl 14). Booking-critical: fi sources[14] stated the single-entry visa rule the wrong way round. no "alle" and pl "wszelkie" removed from Canada's non-essential advice (same pl wording remains in other reviewed Oman pl files: sweep needed). Also "Al-Ajn" to Al Ain, Zayed/sheik spelling, nl Omanieten, pl case errors. Sample seeds 7301–7305, pool seed 9150.
+
+
+## Batch 3: day-trips-from-muscat (English drafted, 2026-11-28)
+
+- Stage for this guide only: **english-drafted** (`review.status: "drafted"`, no `factCheckedOn`, registry row `planned`,
+  not translated, not built). Branch `x-batch3-write` (from `origin/main` 427710e5). Writer: Claude; the verifier must be
+  another agent.
+- `day-trips-from-muscat` (kind planning, region ""), modelled on `jordan/day-trips-from-amman` and
+  `egypt/day-trips-from-cairo`: four trips from a Muscat hotel (Nizwa with the Friday market; the Bimmah Sinkhole and
+  Wadi Shab; SeaOman's Daymaniyat snorkelling boat; Nakhal Fort and Ain Al Thowarah), a comparison table, a cost table
+  for two, and the trips that need a night (Wahiba Sands, Ras al Jinz, Jebel Akhdar, Jebel Shams) or are left out under
+  the advice (Musandam, Salalah). No hotel or food box; three Viator offers in `tripNeeds`. Five new photos.
+- Research leads from Codex (`origin/codex/research-batch2:docs/research/day-trips-from-muscat.md`) were used as leads
+  only; every page cited was opened by the writer or is reused from a reviewed Oman guide with its check date (list in
+  the guide's `review.notes`).
+
+### Open points for the verifier
+
+- **Buses not covered**: mwasalat.om (and www.) returned an empty response today, as for Codex (503); the guide says
+  it does not cover Mwasalat's intercity buses.
+- **Nakhal distance**: "about 120 km" rests on Oman Observer (2024); its 2018 and 2017 articles say 100 km and 150 km.
+  Drop the number if no official page gives one. Nakhal Fort and Ain Al Thowarah publish no fee.
+- **Nizwa Fort OMR 5** is the 2017 Oman Observer fee (edition decision); Friday hours as printed by Experience Oman.
+- **Daymaniyat wording**: EA's service page says "Entering or camping is prohibited from May to October"; the EA news,
+  SeaOman and the reviewed muscat guide say landing is prohibited and boats still snorkel. The guide follows muscat.
+- **Sea advisory**: UK (maritime attack risk in the Gulf of Oman; life jackets) and Canada (caution at sea in the Gulf
+  of Oman, including recreational trips) are stated at the boat section; no government advises against the trip.
+- **Swimwear sentence** (Wadi Shab) rests on an operator package on Experience Oman's booking site that cites a
+  ministry guideline; soften if needed.
+- Cost table: car USD 41.65/2.6, fuel 10 l/100 km, lunch OMR 8 for two (edition estimates); Wadi Shab boat, Nakhal ticket
+  and the Al Mouj taxi are named as extra.
+- Viator: d4389-446550P1 (Wadi Shab and Bimmah) found by web search as a Viator partner URL; the other two are the
+  reviewed nizwa/muscat products. viator.com not opened.
+- No blind editor score (no tool to start a fresh worker). No claims ledger entries. `related` links from muscat and
+  nizwa not added (reviewed guides untouched; add at publishing).
+- `edition_lint` warns that `sources[16].supports` has "SeaOman" (a company name; keep).
