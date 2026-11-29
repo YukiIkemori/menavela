@@ -16,7 +16,8 @@ them as models once they exist.
 
 ## Countries and paths
 
-- Countries (Yuki, 2026-11-28): `uae`, `oman`, `jordan`, `egypt`, `morocco`, `turkey`. Their order is
+- Countries (Yuki, 2026-11-29): `uae`, `oman`, `jordan`, `egypt`, `morocco`, `turkey`,
+  `saudi-arabia`, `qatar`, `bahrain`. Their order is
   `SLUGS` in `site/generate.py` (card colours follow it); their state (`hidden` / `public`) is
   `site/country-policy.json`. Slugs never change after a country is public.
 - Region-wide guides (AsiaVela's `/asia/`): `content/middle-east/`, served at `/<lang>/middle-east/<slug>/`

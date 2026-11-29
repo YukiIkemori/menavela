@@ -12,6 +12,9 @@ files through `CLAUDE.md` and `.claude/skills/`.
 3. The skill for your task (below). Open its `SKILL.md` and follow it step by step; files in its
    `briefs/` folder are ready-made instructions for parallel workers.
 
+Countries (Yuki, 2026-11-29): `uae`, `oman`, `jordan`, `egypt`, `morocco`, `turkey`,
+`saudi-arabia`, `qatar`, `bahrain`.
+
 ## Skills (paths relative to the repository root)
 
 | Task | Usually done by | Skill file |
