@@ -96,7 +96,7 @@
   },
   {
    "q": "Onko Troija päiväretki Istanbulista?",
-   "a": "Ei hyvä sellainen. Bussi Çanakkaleen kulkee noin 4 tuntia tai enemmän suuntaansa. Vietä kaksi yötä Çanakkalessa ja käy Troijassa ja Gallipolissa sieltä käsin."
+   "a": "Ei kovin hyvä. Bussi Çanakkaleen kulkee noin 4 tuntia tai enemmän suuntaansa. Vietä kaksi yötä Çanakkalessa ja käy Troijassa ja Gallipolissa sieltä käsin."
   },
   {
    "q": "Kannattaako Edirneen tehdä päiväretki?",
@@ -229,8 +229,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

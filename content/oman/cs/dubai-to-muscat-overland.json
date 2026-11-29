@@ -101,7 +101,7 @@
    "title": "Místo toho letadlem",
    "paragraphs": [
     "Let z mezinárodního letiště Dubaj (DXB) na mezinárodní letiště Muscat (MCT) trvá asi 1 hodinu 10 minut. Přímé lety na této trase provozují Oman Air, flydubai a Emirates a Etihad létá přímo z Abú Dhabí (AUH). Na KAYAKu se zpáteční letenky z Dubaje obvykle pohybovaly od USD 184 do USD 273 a jednosměrné začínaly na USD 83; zpáteční letenky z Abú Dhabí se obvykle pohybovaly od USD 154 do USD 275.",
-    "Let se hodí pro cestu, která začíná půjčeným autem na letišti v Muscatu, jako naše ománské trasy, a odpadá u něj otázka převozu auta přes hranici. Autobus stojí méně a ukáže vám krajinu mezi oběma hlavními městy. Spojené království varuje, že regionální napětí může bez předchozího upozornění uzavřít vzdušný prostor, proto si v obou případech rezervujte jízdenku nebo letenku, kterou lze změnit."
+    "Let se hodí pro cestu, která začíná půjčeným autem na letišti v Muscatu, jako naše ománské trasy, a odpadá u něj otázka převozu auta přes hranici. Autobus stojí méně a ukáže vám krajinu mezi oběma hlavními městy. Spojené království varuje, že regionální napětí může v krátké lhůtě uzavřít vzdušný prostor, proto si v obou případech rezervujte jízdenku nebo letenku, kterou lze změnit."
    ]
   },
   {
@@ -273,7 +273,7 @@
   },
   {
    "label": "Britské ministerstvo zahraničí (FCDO): cestovní doporučení pro Omán",
-   "supports": "Regionální napětí; letiště a vzdušný prostor se mohou uzavřít bez předchozího upozornění."
+   "supports": "Regionální napětí; letiště a vzdušný prostor se mohou uzavřít v krátké lhůtě."
   },
   {
    "label": "RTA Wojhati: plánovač cest (meziměstské autobusy)",
@@ -451,8 +451,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }
