@@ -73,7 +73,7 @@
    "title": "Clo: hotovost, fotoaparáty, drony a léky",
    "paragraphs": [
     "Do země i ze země můžete vézt až 5 000 EGP v egyptských librách. Na cizí měnu žádný limit neplatí, ale částku vyšší než 10 000 USD nebo její ekvivalent musíte při příjezdu přihlásit; částky nad tuto hranici lze znovu vyvézt, jen pokud byly přihlášeny. [Průvodce penězi](egypt/money-egypt) popisuje karty, bankomaty a to, kolik hotovosti mít u sebe.",
-    "Cennou elektroniku a záznamovou techniku při příjezdu přihlaste. Drony se do země nesmějí dovézt bez předchozího povolení egyptského úřadu pro civilní letectví: celníci je zabavují a majitelé mohou být zatčeni a stíháni. Bez schválení ministerstvem telekomunikací vám satelitní telefony, radiostanice a vysílačky pravděpodobně zabaví. Totéž platí pro podvodní drony, dalekohledy a některá zařízení GPS.",
+    "Cennou elektroniku a záznamovou techniku při příjezdu přihlaste. Drony se do země nesmějí dovézt bez předchozího souhlasu egyptského ministerstva obrany. Podle oběžníku z ledna 2026 celníci bez tohoto souhlasu nevydají dron nikomu, ani soukromým cestovatelům. Drony bez souhlasu jsou zabaveny a majitelé mohou být zatčeni a stíháni. Létání s dronem vyžaduje samostatné povolení ministerstva civilního letectví, o které můžete požádat teprve poté, co dron schválí ministerstvo obrany. Bez schválení ministerstvem telekomunikací vám satelitní telefony, radiostanice a vysílačky pravděpodobně zabaví. Totéž platí pro podvodní drony, dalekohledy a některá zařízení GPS.",
     "Léky na předpis vozte v původním balení s originálním receptem a nejvýše v množství na tři měsíce. Egyptské úřady zabavují omamné a psychotropní léky i s receptem, proto se před cestou zeptejte svého lékaře na alternativy.",
     "Při odjezdu z Egypta nesmíte vyvážet starožitnosti, korály, mušle ani zkamenělé dřevo, i kdyby vám je obchod prodal zcela otevřeně."
    ]
@@ -82,7 +82,7 @@
    "title": "Zdravotní pravidla na hranici",
    "paragraphs": [
     "Egypt vyžaduje očkovací průkaz proti žluté zimnici od cestujících ve věku od devíti měsíců, kteří přijíždějí ze země s rizikem žluté zimnice nebo z Eritreje, Rwandy, Somálska, Tanzanie či Zambie, nebo tam strávili v tranzitu více než 12 hodin; bez něj můžete být drženi v karanténě až šest dní. Pokud přijíždíte přímo z Evropy, žádný průkaz nepotřebujete.",
-    "Cestující přijíždějící z Demokratické republiky Kongo, Keni, Nigeru nebo Sýrie musí prokázat očkování proti dětské obrně podané v době od 12 měsíců do čtyř týdnů před vstupem, zapsané v mezinárodním očkovacím průkazu.",
+    "Podle cestovních doporučení Německa musí cestující přijíždějící z Demokratické republiky Kongo, Keni, Nigeru nebo Sýrie prokázat očkování proti dětské obrně podané v době od 12 měsíců do čtyř týdnů před vstupem, zapsané v mezinárodním očkovacím průkazu. Seznam se mění podle ohnisek dětské obrny a zdroje se liší: oznámení EgyptAir z roku 2024 jmenovalo také Afghánistán, Pákistán, Malawi, Mosambik a Madagaskar, a to pro obyvatele těchto zemí i pro návštěvníky, kteří v nich pobyli déle než čtyři týdny. Pokud jste pobývali v zemi s případy dětské obrny, ověřte si před odletem aktuální pravidlo u své letecké společnosti nebo na egyptském velvyslanectví.",
     "Doporučená očkování, horko, vodu a cestovní pojištění popisuje [průvodce zdravím a bezpečností](egypt/health-and-safety-egypt)."
    ]
   },
@@ -180,6 +180,18 @@
   {
    "label": "Adventure Travel Trade Association (zpráva oborového tisku): změna poplatku za egyptské vízum od ledna 2027",
    "supports": "Tisková zpráva (24. září 2026, s odkazem na zpravodajský web o vízech a oběžník egyptských cestovních kanceláří) o změně poplatků za vstupní vízum do Egypta od 1. ledna 2027; oficiální ceny e-víz nebyly aktualizovány. Citováno pouze jako doklad, že taková zpráva existuje, ne kvůli jakékoli částce."
+  },
+  {
+   "label": "Egyptský celní úřad: oběžník o kontrole dovozu č. 2 z roku 2026 (arabsky)",
+   "supports": "Ze dne 10. ledna 2026: celníci nesmějí vydat drony žádnému ministerstvu, úřadu, společnosti ani soukromé či fyzické osobě, leda po schválení ministerstvem obrany; přísnější kontroly proti nezákonnému dovozu."
+  },
+  {
+   "label": "Ministerstvo civilního letectví: časté dotazy (arabsky)",
+   "supports": "Chcete-li si ze zahraničí přivézt dron pro osobní potřebu, požádejte ministerstvo obrany (mod.gov.eg); po jeho schválení požádejte v zákaznickém centru ministerstva civilního letectví o povolení k letu dronem."
+  },
+  {
+   "label": "EgyptAir: zdravotní požadavky pro cestující (oznámení z roku 2024)",
+   "supports": "Oznámení ze dne 3. října 2024: země s rizikem polioviru Afghánistán, Malawi, Mosambik, Pákistán, Madagaskar, DR Kongo; obyvatelé a návštěvníci s pobytem delším než 4 týdny potřebují dávku bOPV nebo IPV 4 týdny až 12 měsíců před cestou do Egypta, zapsanou v mezinárodním očkovacím průkazu."
   }
  ],
  "airport": {
@@ -211,7 +223,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

@@ -1,7 +1,7 @@
 {
  "lang": "fr",
  "source": "cairo",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Le Caire",
  "province": "Le Caire",
  "title": "Le Caire : Caire islamique, Caire copte et musées en trois nuits",
@@ -49,7 +49,7 @@
    "paragraphs": [
     "Le Vieux Caire s'est développé à partir de **Fustat**, première capitale islamique de l'Égypte, fondée par ‘Amr ibn al-‘As après la conquête de 640–641. Le métro vous y mène : la station Mar Girgis, sur la ligne 1, se trouve à côté de l'Église suspendue et de l'église Saint-Georges. L'**Église suspendue** doit son nom à son emplacement : elle a été bâtie sur les ruines du fort romain du Vieux Caire. À l'intérieur, trois rangées de colonnes de marbre, une charpente de bois en forme d'arche de Noé et une chaire de marbre du XIe siècle reposant sur dix colonnes encadrent des murs d'icônes, dont les plus anciennes datent du XVe siècle. Elle est ouverte tous les jours de 09:00 à 16:00.",
     "Près de l'église, le **Musée copte**, ouvert en 1910, abrite la plus grande collection d'art copte au monde : bois sculptés, icônes, manuscrits enluminés et fresques provenant de monastères et d'églises. Le billet coûte EGP 280 pour un adulte étranger et EGP 140 pour un étudiant. Le musée est ouvert tous les jours de 09:00 à 17:00. Toujours dans le Vieux Caire, la **synagogue Ben Ezra**, la plus ancienne d'Égypte, possède un hékhal incrusté de nacre. Sa réserve, la Guenizah du Caire, renfermait des documents couvrant 850 ans, aujourd'hui conservés dans des bibliothèques du monde entier. La synagogue est ouverte tous les jours de 09:00 à 16:00. La **mosquée d'‘Amr ibn al-‘As**, premier édifice de Fustat, subsiste sous la forme d'une reconstruction du XXe siècle.",
-    "Le **Musée national de la civilisation égyptienne (NMEC)**, également à Fustat, raconte l'histoire de l'Égypte de la préhistoire à nos jours. Sa **galerie des momies royales** présente les 22 momies royales transférées depuis le Musée égyptien lors d'un défilé télévisé en 2021. Le billet coûte EGP 550 pour un adulte étranger et EGP 300 pour un étudiant. Le musée est ouvert tous les jours de 09:00 à 17:00, puis de nouveau le soir de 18:00 à 21:00, avec une dernière vente de billets à 20:00."
+    "Le **Musée national de la civilisation égyptienne (NMEC)**, également à Fustat, raconte l'histoire de l'Égypte de la préhistoire à nos jours. Sa **galerie des momies royales** présente les 22 momies royales transférées depuis le Musée égyptien lors d'un défilé télévisé en 2021. Le billet coûte EGP 550 pour un adulte étranger et EGP 300 pour un étudiant. Le musée est ouvert tous les jours de 09:00 à 17:00, avec une dernière vente de billets à 16:00. Le vendredi seulement, il rouvre le soir de 18:00 à 21:00, avec une dernière vente de billets à 20:00."
    ]
   },
   {
@@ -346,6 +346,10 @@
   {
    "label": "Experience Egypt (Office égyptien du tourisme) : informations pratiques",
    "supports": "Les taxis sont légalement tenus d'avoir un compteur en état de marche ; assurez-vous que le compteur est allumé dès le début de la course."
+  },
+  {
+   "label": "NMEC : préparer sa visite (horaires d'ouverture)",
+   "supports": "Du samedi au jeudi de 09:00 à 17:00, dernier billet à 16:00 ; le vendredi de 09:00 à 17:00 (dernier billet à 16:00) et de 18:00 à 21:00 (dernier billet à 20:00)."
   }
  ],
  "airport": {
@@ -386,15 +390,15 @@
    "caption": "La mosquée de Méhémet Ali sur la Citadelle"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "En février 2010, j'ai quitté mon voyage organisé pour une journée et je me suis promené à pied dans le Vieux Caire. Les églises se trouvent du côté est de la station. J'ai interrogé un policier sur les rues du côté ouest, et il m'a répondu qu'elles étaient sales mais sûres. Elles étaient pauvres et pleines de mouches, on y vendait du poisson dans des bassines en pleine chaleur, et partout les gens se sont montrés aimables avec moi. Plus tard, dans un taxi à compteur pris pour traverser la ville, le compteur a été arrêté, le chauffeur n'a cessé de réclamer des pourboires et la course a duré une heure et demie. Le taxi qu'un hôtel a appelé pour le retour a mis 40 minutes et a coûté environ trois fois moins cher.",
   "alt": "Une rue du Vieux Caire avec des boutiques fermées peintes en bleu et des hommes assis devant un café"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

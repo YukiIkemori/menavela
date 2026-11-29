@@ -90,7 +90,7 @@
   {
    "title": "Quanto dinheiro pode levar para dentro e para fora",
    "paragraphs": [
-    "Não há limite para o dinheiro que traz para a Turquia. À saída, declare-o ao funcionário da alfândega se levar mais de 25 000 TRY em liras ou mais de 10 000 € ou o equivalente em moeda estrangeira; abaixo desses valores não é preciso declarar. Os dois limites não são cumuláveis: a alfândega conta as suas liras e a moeda estrangeira em conjunto para o limite e não indica um valor separado para uma mistura, por isso, se levar liras e moeda estrangeira, o mais seguro é declarar tudo à saída. O nosso [guia de entrada na Turquia](turkey/entry-turkey) tem o resto das regras de chegada."
+    "Não há limite para o dinheiro que traz para a Turquia para a sua viagem, mas o dinheiro destinado a pagar uma dívida pessoal, ou trazido como presente, doação, dote ou herança, só pode entrar através de um banco. À saída, declare-o ao funcionário da alfândega se levar mais de 185 000 TRY em liras ou mais de 10 000 € ou o equivalente em moeda estrangeira. O limite em liras subiu de 25 000 TRY em março de 2025, mas algumas páginas da alfândega ainda mostram o valor antigo; a declaração não custa nada. Os dois limites não são cumuláveis: a alfândega conta as suas liras e a moeda estrangeira em conjunto para o limite e não indica um valor separado para uma mistura, por isso, se levar liras e moeda estrangeira, o mais seguro é declarar tudo à saída. O nosso [guia de entrada na Turquia](turkey/entry-turkey) tem o resto das regras de chegada."
    ]
   }
  ],
@@ -121,7 +121,7 @@
   },
   {
    "q": "Quanto dinheiro posso levar para fora da Turquia?",
-   "a": "Até 25 000 TRY em liras ou 10 000 € ou o equivalente em moeda estrangeira sem declaração. Acima de qualquer desses valores, declare-o à alfândega quando sair. Os dois limites não são cumuláveis: a alfândega conta as liras e a moeda estrangeira em conjunto, por isso, se levar as duas, o mais seguro é declarar."
+   "a": "Até 185 000 TRY em liras ou 10 000 € ou o equivalente em moeda estrangeira sem declaração. Algumas páginas da alfândega ainda mostram o antigo limite em liras de 25 000 TRY. Acima de qualquer desses valores, declare-o à alfândega quando sair. Os dois limites não são cumuláveis: a alfândega conta as liras e a moeda estrangeira em conjunto, por isso, se levar as duas, o mais seguro é declarar."
   }
  ],
  "food": [],
@@ -182,7 +182,7 @@
   },
   {
    "label": "Ministério do Comércio, fiscalização aduaneira: perguntas frequentes (em turco)",
-   "supports": "Os viajantes que levem para fora mais de 25 000 TRY em moeda turca ou mais de 10 000 EUR ou o equivalente em moeda estrangeira têm de o declarar ao funcionário da alfândega, quantias menores não precisam de declaração, e os dois valores não podem ser levados em conjunto."
+   "supports": "Ainda indica 25 000 TRY (valor substituído pela Decisão 9595) e 10 000 EUR ou o equivalente em moeda estrangeira como limiares de declaração à saída; os dois montantes não podem ser levados em conjunto; nenhuma taxa sobre o dinheiro declarado; o dinheiro para dívidas pessoais, presentes, doações, dote, herança e fins semelhantes só pode entrar através de bancos."
   },
   {
    "label": "Ministério dos Negócios Estrangeiros britânico (GOV.UK): Turquia, requisitos de entrada",
@@ -247,6 +247,10 @@
   {
    "label": "Ministério da Cultura e do Turismo: tarifário de bilhetes de 2027 (Lista I, via TÜRSAB)",
    "supports": "Preços para visitantes estrangeiros no tarifário de 2027 (decisões 208 de 27 de agosto de 2026 e 210 de 4 de setembro de 2026, ofício do ministério E-21871808-166.06.99-8860139): #183 Efes Örenyeri (Dijital Müze ile birlikte): 45 € a partir de 1.04.2027; #291 Göreme Örenyeri: 22 € a partir de 1.04.2027; #156 Ayasofya Tarih ve Deneyim Müzesi: 30 € a partir de 1.01.2027."
+  },
+  {
+   "label": "Ministério do Tesouro e das Finanças: Decisão n.º 32 sobre a Proteção do Valor da Moeda Turca, texto consolidado (em turco, PDF)",
+   "supports": "Art. 3(d): a moeda turca acima de 185 000 TRY levada para o estrangeiro está sujeita às regras do ministério; nota de rodapé: a Decisão Presidencial 9595 de 14 de março de 2025 (Diário Oficial de 15 de março de 2025) substituiu «25 000 TRY» por «185 000 TRY»."
   }
  ],
  "airport": {
@@ -274,7 +278,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

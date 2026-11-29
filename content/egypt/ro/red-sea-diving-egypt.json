@@ -1,7 +1,7 @@
 {
  "lang": "ro",
  "source": "red-sea-diving-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Scufundări în Marea Roșie, Egipt",
  "province": "Marea Roșie",
  "title": "Scufundări în Marea Roșie, Egipt: Hurghada, Safaga, Marsa Alam și croaziere",
@@ -102,7 +102,7 @@
    "paragraphs": [
     "Un decret din 2025 ridică taxele la 10 USD pentru Insulele Giftun și la 15 USD pentru Dolphin House, dar intrarea lui în vigoare a fost amânată până la jumătatea lui decembrie 2026, așa că întrebați compania de vapoare ce taxă se aplică la data dumneavoastră și dacă prețul ei o include. O croazieră de scufundări poate încasa taxele parcului și cele portuare la bord, cum face Master Liveaboards.",
     "Cumpărați o asigurare de scufundări pe lângă asigurarea de călătorie cu acoperire medicală și repatriere și nu vă scufundați sub limita de adâncime din polița dumneavoastră: dacă mergeți mai adânc, acoperirea se anulează. Camerele de recompresie deservesc coasta continentală la Hurghada (două), El Gouna, Safaga și Marsa Alam. Atacurile rechinilor sunt rare, dar au avut loc în Marea Roșie, așa că urmați instrucțiunile centrului de scufundări. Tratați serios tăieturile de corali, pentru că se infectează ușor, și nu rupeți și nu luați niciodată corali: Egiptul îi protejează și pedepsește distrugerea lor. [Ghidul nostru despre sănătate și siguranță](egypt/health-and-safety-egypt) tratează spitalele, asigurarea și numerele de urgență.",
-    "Planificați zborul spre casă în funcție de ultima scufundare. Divers Alert Network recomandă cel puțin 12 ore între o singură scufundare fără decompresie și un zbor și cel puțin 18 ore după mai multe zile de scufundări repetate, așa că o săptămână de scufundări se încheie cu o zi fără scufundări la piscină sau cu snorkeling."
+    "Planificați zborul spre casă în funcție de ultima scufundare. Pentru scafandrii fără simptome, Divers Alert Network recomandă cel puțin 12 ore între o singură scufundare fără decompresie și un zbor. După mai multe scufundări într-o zi sau după mai multe zile de scufundări, recomandă cel puțin 18 ore, iar după scufundări care au necesitat opriri de decompresie, cel puțin 24 de ore. O zi obișnuită cu barca are două scufundări, așa că socotiți 18 ore. Cel mai simplu plan este o ultimă zi fără scufundări, la piscină sau cu snorkeling."
    ]
   },
   {
@@ -148,7 +148,7 @@
   },
   {
    "q": "Cât trebuie să aștept să zbor după scufundări?",
-   "a": "Divers Alert Network recomandă cel puțin 12 ore după o singură scufundare fără decompresie și cel puțin 18 ore după mai multe zile de scufundări, așa că păstrați ultima zi dinaintea zborului fără scufundări."
+   "a": "Dacă nu aveți simptome, Divers Alert Network recomandă cel puțin 12 ore după o singură scufundare fără decompresie, cel puțin 18 ore după două sau mai multe scufundări într-o zi ori după mai multe zile de scufundări și cel puțin 24 de ore după scufundări cu opriri de decompresie. O zi cu barca cu două scufundări cere 18 ore, așa că păstrați ultima zi dinaintea zborului fără scufundări."
   }
  ],
  "food": [],
@@ -208,7 +208,7 @@
   },
   {
    "label": "Divers Alert Network: recomandări pentru zborul după scufundări",
-   "supports": "Un interval minim la suprafață de 12 ore recomandat după o singură scufundare fără decompresie și de 18 ore după scufundări repetate pe mai multe zile; mult mai lung după scufundări cu decompresie obligatorie."
+   "supports": "Pentru scafandrii fără simptome: cel puțin 12 ore după o singură scufundare fără decompresie; cel puțin 18 ore după mai multe scufundări pe zi sau mai multe zile de scufundări; cel puțin 24 de ore după scufundări care necesită opriri de decompresie."
   },
   {
    "label": "Master Liveaboards: Brothers, Daedalus și Elphinstone",
@@ -277,6 +277,10 @@
   {
    "label": "France Diplomatie: Jordanie, sécurité",
    "supports": "Actualizat la 30 octombrie 2026: orașul Aqaba și împrejurimile sale nerecomandate, cu excepția unui motiv imperativ."
+  },
+  {
+   "label": "Divers Alert Network: ghid medical pentru călători, snorkeling și scufundări",
+   "supports": "Scafandrii fără simptome de DCI: interval la suprafață înainte de zbor de cel puțin 12 ore după o singură scufundare fără opriri de decompresie, de cel puțin 18 ore după mai multe scufundări pe zi sau mai multe zile de scufundări, de cel puțin 24 de ore după scufundări care necesită opriri de decompresie."
   }
  ],
  "airport": {
@@ -307,8 +311,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

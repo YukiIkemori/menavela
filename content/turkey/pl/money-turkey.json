@@ -90,7 +90,7 @@
   {
    "title": "Ile gotówki możesz wwieźć i wywieźć",
    "paragraphs": [
-    "Nie ma limitu gotówki, którą wwozisz do Turcji. Przy wyjeździe zgłoś ją celnikowi, jeśli masz przy sobie więcej niż TRY 25 000 w lirach lub więcej niż €10 000 albo równowartość tej kwoty w obcej gotówce; poniżej tych kwot zgłoszenie nie jest potrzebne. Te dwa limity nie sumują się: urząd celny liczy twoje liry i obcą gotówkę łącznie względem limitu i nie podaje osobnej kwoty dla połączenia obu, więc jeśli masz przy sobie i liry, i obcą gotówkę, bezpieczniej jest zgłosić całość przy wyjeździe. Nasz [przewodnik po wjeździe do Turcji](turkey/entry-turkey) podaje pozostałe zasady przyjazdu."
+    "Nie ma limitu gotówki, którą wwozisz do Turcji na swoją podróż, ale gotówkę przeznaczoną na spłatę prywatnego długu albo przywożoną jako prezent, darowiznę, posag lub spadek można wprowadzić tylko przez bank. Przy wyjeździe zgłoś ją celnikowi, jeśli masz przy sobie więcej niż TRY 185 000 w lirach lub więcej niż €10 000 albo równowartość tej kwoty w obcej gotówce. Limit dla lir podniesiono z TRY 25 000 w marcu 2025, ale niektóre strony urzędu celnego wciąż podają starą kwotę; zgłoszenie nic nie kosztuje. Te dwa limity nie sumują się: urząd celny liczy twoje liry i obcą gotówkę łącznie względem limitu i nie podaje osobnej kwoty dla połączenia obu, więc jeśli masz przy sobie i liry, i obcą gotówkę, bezpieczniej jest zgłosić całość przy wyjeździe. Nasz [przewodnik po wjeździe do Turcji](turkey/entry-turkey) podaje pozostałe zasady przyjazdu."
    ]
   }
  ],
@@ -121,7 +121,7 @@
   },
   {
    "q": "Ile gotówki mogę wywieźć z Turcji?",
-   "a": "Do TRY 25 000 w lirach lub €10 000 albo równowartości tej kwoty w obcej gotówce bez zgłoszenia. Powyżej którejkolwiek z tych kwot zgłoś ją celnikom przy wyjeździe. Te dwa limity się nie sumują: urząd celny liczy liry i obcą gotówkę łącznie, więc jeśli masz jedno i drugie, bezpieczniej jest je zgłosić."
+   "a": "Do TRY 185 000 w lirach lub €10 000 albo równowartości tej kwoty w obcej gotówce bez zgłoszenia. Niektóre strony urzędu celnego wciąż podają stary limit dla lir, TRY 25 000. Powyżej którejkolwiek z tych kwot zgłoś gotówkę celnikom przy wyjeździe. Te dwa limity się nie sumują: urząd celny liczy liry i obcą gotówkę łącznie, więc jeśli masz jedno i drugie, bezpieczniej jest je zgłosić."
   }
  ],
  "food": [],
@@ -182,7 +182,7 @@
   },
   {
    "label": "Ministerstwo Handlu, egzekucja celna: najczęściej zadawane pytania (po turecku)",
-   "supports": "Podróżni wywożący więcej niż TRY 25 000 w tureckiej walucie lub więcej niż EUR 10 000 albo jej równowartość w obcej gotówce muszą zgłosić to celnikowi, mniejsze kwoty nie wymagają zgłoszenia, a obu tych kwot nie można wywieźć jednocześnie."
+   "supports": "Wciąż podaje TRY 25 000 (zastąpione decyzją 9595) i EUR 10 000 lub równowartość w obcej gotówce jako progi zgłoszenia przy wyjeździe; obu kwot nie można wywieźć jednocześnie; brak opłaty od zgłoszonej gotówki; gotówkę na prywatne długi, prezenty, darowizny, posag, spadek i podobne cele można wprowadzić tylko przez banki."
   },
   {
    "label": "Brytyjskie MSZ (GOV.UK): Turcja, wymogi wjazdowe",
@@ -247,6 +247,10 @@
   {
    "label": "Ministerstwo Kultury i Turystyki: taryfa biletowa na 2027 rok (lista I, za pośrednictwem TÜRSAB)",
    "supports": "Ceny dla zagranicznych zwiedzających w taryfie na 2027 rok (decyzje nr 208 z 27 sierpnia 2026 i nr 210 z 4 września 2026, pismo ministerstwa E-21871808-166.06.99-8860139): #183 Efes Örenyeri (Dijital Müze ile birlikte) €45 od 1.04.2027; #291 Göreme Örenyeri €22 od 1.04.2027; #156 Ayasofya Tarih ve Deneyim Müzesi €30 od 1.01.2027."
+  },
+  {
+   "label": "Ministerstwo Skarbu i Finansów: decyzja nr 32 w sprawie ochrony wartości waluty tureckiej, tekst jednolity (po turecku, PDF)",
+   "supports": "Art. 3 lit. d: wywóz za granicę tureckich pieniędzy powyżej TRY 185 000 podlega przepisom ministerstwa; przypis: decyzja prezydenta nr 9595 z 14 marca 2025 (Dziennik Urzędowy z 15 marca 2025) zastąpiła „TRY 25 000” kwotą „TRY 185 000”."
   }
  ],
  "airport": {
@@ -274,7 +278,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

@@ -1,7 +1,7 @@
 {
  "lang": "ro",
  "source": "northern-morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Nordul Marocului în 7 zile",
  "province": "Tanger-Tetouan-Al Hoceima, Fes-Meknes și Rabat-Salé-Kenitra",
  "title": "Nordul Marocului în 7 zile: Tanger, Chefchaouen, Fes, Volubilis și Rabat",
@@ -33,7 +33,7 @@
   {
    "title": "Ziua 1: Tanger, Grand Socco și Kasbahul",
    "paragraphs": [
-    "**Ziua 1 — sosirea la Tanger.** De la aeroportul Ibn Battouta luați un taxi spre oraș și stabiliți prețul înainte de plecare. Din portul de feriboturi Tanger Med, aflat în afara orașului, circulă spre Tanger taxiuri, autobuze și trenuri. Lăsați bagajele, mergeți pe jos până la **Grand Socco**, marea piață de la poalele zidurilor Kasbahului, și urcați pe ulițele văruite ale medinei până la **Kasbah**, fortăreața care o domină.",
+    "**Ziua 1 — sosirea la Tanger.** De la aeroportul Ibn Battouta luați un taxi spre oraș și stabiliți prețul înainte de plecare. Din portul de feriboturi Tanger Med, aflat în afara orașului, circulă spre Tanger taxiuri și autobuze ALSA, cu plecare din gara maritimă. Portul are și o gară feroviară, dar verificați la ONCF dacă există un tren în data dumneavoastră înainte să vă bazați pe el. Lăsați bagajele, mergeți pe jos până la **Grand Socco**, marea piață de la poalele zidurilor Kasbahului, și urcați pe ulițele văruite ale medinei până la **Kasbah**, fortăreața care o domină.",
     "**Muzeul Kasbah al Culturilor Mediteraneene** ocupă vechiul Dar el-Makhzen, palatul sultanului din partea de est a Kasbahului, construit în 1737–1738 în jurul unei curți cu o grădină mare. Colecțiile sale arheologice și etnografice spun povestea orașului Tanger și a Mediteranei. Este deschis zilnic de la 10:00 la 18:00, cu excepția zilei de marți, iar adulții de peste 18 ani plătesc MAD 30. Încheiați ziua cu un ceai de mentă la **Café Hafa**, unde și-au băut odinioară ceaiul Sean Connery și Rolling Stones. Dormiți la Tanger, noaptea 1.",
     "Dacă aterizați devreme, luați un taxi până la **Capul Spartel** și la **Peșterile lui Hercule**, săpate în granitul capului, acolo unde acesta întâlnește Atlanticul."
    ]
@@ -199,7 +199,7 @@
   },
   {
    "label": "Autoritatea Portuară Tanger Med: pasageri",
-   "supports": "Servicii de taxi, autobuz și tren spre și dinspre Tanger; gară și autogară la terminalul de feriboturi."
+   "supports": "Servicii de taxi, autobuz și tren listate pentru pasagerii pietoni spre și dinspre Tanger; gară și autogară la terminalul de feriboturi (nicio plecare actuală de tren verificată)."
   },
   {
    "label": "CTM: Tanger–Chefchaouen cu autocarul",
@@ -352,6 +352,10 @@
   {
    "label": "Dar El Kebira, Rabat: restaurant",
    "supports": "Restaurant pe Rue des Consuls, 1 Impasse Belghazi, medina din Rabat; masă completă (antreu, fel principal, desert) 300 dh; tajine de vițel sau de pui cu prune uscate și migdale."
+  },
+  {
+   "label": "Tanger Med Passagers: sosirea la Tanger Med",
+   "supports": "Pietonii iau autobuzul-navetă până la gara maritimă pentru vamă; mai departe cu taxiul sau cu autobuzul urban ALSA de la gara maritimă."
   }
  ],
  "airport": {
@@ -382,8 +386,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

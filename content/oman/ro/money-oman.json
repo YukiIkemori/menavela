@@ -1,7 +1,7 @@
 {
  "lang": "ro",
  "source": "money-oman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Bani și plăți în Oman",
  "province": "Oman",
  "title": "Numerar sau card în Oman? Riali, baisa, bancomate și TVA",
@@ -64,7 +64,7 @@
    "title": "Înainte de zborul spre casă: amenzi, note de plată și vamă",
    "paragraphs": [
     "Achitați totul înainte de plecare. Vizitatorii străini trebuie să plătească toate datoriile și amenzile de circulație înainte de plecare. Puteți verifica amenzile unei mașini închiriate prin aplicația Poliției Regale a Omanului sau prin serviciul său online de plată a contravențiilor rutiere. Notele de plată neachitate la hotel sau la firma de închirieri auto pot duce la amendă, închisoare sau interdicția de a părăsi țara. Facturile medicale funcționează la fel: clinicile private cer de obicei un depozit substanțial sau o garanție înainte de tratament, iar un vizitator care nu poate plăti poate fi împiedicat să plece până la achitarea facturii. Aveți la dumneavoastră numărul de urgență al asigurătorului și un card cu suficient credit.",
-    "Numerarul, metalele prețioase sau pietrele prețioase cu o valoare de peste OMR 6.000 trebuie declarate la vamă, atât la sosire, cât și la plecare. Cheltuiți sau schimbați monedele de baisa și bancnotele mici rămase la aeroport, înainte de plecare."
+    "Numerarul, metalele prețioase sau pietrele prețioase în valoare de OMR 6.000 sau mai mult ori aceeași valoare în alte valute trebuie declarate la vamă, atât la sosire, cât și la plecare. Cheltuiți sau schimbați monedele de baisa și bancnotele mici rămase la aeroport, înainte de plecare."
    ]
   }
  ],
@@ -172,7 +172,7 @@
   },
   {
    "label": "Poliția Regală a Omanului, Direcția Generală a Vămilor: servicii pentru călători",
-   "supports": "Declararea valutei, a metalelor prețioase sau a pietrelor prețioase cu o valoare de peste 6.000 de riali la sosire și la plecare"
+   "supports": "Călătorii declară valuta, titlurile de valoare la purtător, metalele prețioase sau pietrele prețioase de peste 6.000 de riali, iar formularul de declarație trebuie completat de oricine are asupra sa 6.000 de riali omanezi sau mai mult ori echivalentul; culoarul verde sau roșu valorează ca declarație; cadouri de până la 300 de riali; 2 litri de vin și 48 de doze de bere pentru nemusulmani"
   },
   {
    "label": "Oman Observer: Fuel prices in Oman set to continue at October 2021 rates (1 ianuarie 2024)",
@@ -197,6 +197,10 @@
   {
    "label": "Ooredoo Oman: pachetul Tourist",
    "supports": "Tourist 5: 8 GB de date, 50 de minute locale, valabilitate 10 zile, 5 + 5% TVA; Tourist 10: 18 GB, 15 zile, 10 + 5% TVA."
+  },
+  {
+   "label": "Gov.om (Poliția Regală a Omanului): depunerea unei cereri de declarație vamală",
+   "supports": "Sumele în valoare de 6.000 OMR sau mai mult ori echivalentul în alte valute, bijuteriile sau pietrele prețioase se declară la export, import sau tranzit"
   }
  ],
  "airport": {
@@ -223,9 +227,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

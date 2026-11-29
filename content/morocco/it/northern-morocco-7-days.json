@@ -1,7 +1,7 @@
 {
  "lang": "it",
  "source": "northern-morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Il Marocco del nord in 7 giorni",
  "province": "Tanger-Tétouan-Al Hoceïma, Fès-Meknès e Rabat-Salé-Kénitra",
  "title": "Il Marocco del nord in 7 giorni: Tangeri, Chefchaouen, Fès, Volubilis e Rabat",
@@ -33,7 +33,7 @@
   {
    "title": "Giorno 1: Tangeri, il Grand Socco e la Kasbah",
    "paragraphs": [
-    "**Giorno 1 — arrivo a Tangeri.** Dall'aeroporto Ibn Battouta prendete un taxi per la città e concordate la tariffa prima di partire. Dal porto dei traghetti di Tanger Med, fuori città, taxi, autobus e treni portano a Tangeri. Lasciate i bagagli, raggiungete a piedi il **Grand Socco**, la grande piazza ai piedi delle mura della Kasbah, e salite per i vicoli imbiancati a calce della medina fino alla **Kasbah**, la fortezza che la domina.",
+    "**Giorno 1 — arrivo a Tangeri.** Dall'aeroporto Ibn Battouta prendete un taxi per la città e concordate la tariffa prima di partire. Dal porto dei traghetti di Tanger Med, fuori città, taxi e autobus ALSA portano a Tangeri dalla stazione marittima. Il porto ha anche una stazione ferroviaria, ma prima di contare su un treno verificate sull'ONCF che ce ne sia uno nella vostra data. Lasciate i bagagli, raggiungete a piedi il **Grand Socco**, la grande piazza ai piedi delle mura della Kasbah, e salite per i vicoli imbiancati a calce della medina fino alla **Kasbah**, la fortezza che la domina.",
     "Il **Museo della Kasbah delle culture mediterranee** occupa l'antico Dar el-Makhzen, il palazzo del sultano sul lato est della Kasbah, costruito nel 1737–1738 intorno a un cortile con un grande giardino. Le sue collezioni archeologiche ed etnografiche raccontano la storia di Tangeri e del Mediterraneo. È aperto tutti i giorni dalle 10:00 alle 18:00, tranne il martedì, e gli adulti sopra i 18 anni pagano MAD 30. Concludete la giornata con un tè alla menta al **Café Hafa**, dove Sean Connery e i Rolling Stones bevvero un tempo il loro. Si dorme a Tangeri, notte 1.",
     "Se atterrate presto, prendete un taxi fino a **Capo Spartel** e alle **Grotte di Ercole**, scavate nel granito del capo dove incontra l'Atlantico."
    ]
@@ -199,7 +199,7 @@
   },
   {
    "label": "Autorità portuale di Tanger Med: passeggeri",
-   "supports": "Servizi di taxi, autobus e treno da e per Tangeri; stazione ferroviaria e autostazione al terminal dei traghetti."
+   "supports": "Servizi di taxi, autobus e treno indicati per i passeggeri a piedi da e per Tangeri; stazione ferroviaria e autostazione al terminal dei traghetti (nessuna partenza di treno attuale verificata)."
   },
   {
    "label": "CTM: Tangeri–Chefchaouen in pullman",
@@ -352,6 +352,10 @@
   {
    "label": "Dar El Kebira, Rabat: ristorante",
    "supports": "Ristorante in Rue des Consuls, 1 Impasse Belghazi, medina di Rabat; pasto completo (antipasto, piatto principale, dessert) 300 dh; tajine di vitello o di pollo con prugne secche e mandorle."
+  },
+  {
+   "label": "Tanger Med Passagers: arrivare a Tanger Med",
+   "supports": "I passeggeri a piedi prendono la navetta fino alla stazione marittima per la dogana; da lì si prosegue in taxi o con l'autobus urbano ALSA dalla stazione marittima."
   }
  ],
  "airport": {
@@ -382,8 +386,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

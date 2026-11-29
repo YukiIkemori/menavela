@@ -1,7 +1,7 @@
 {
  "lang": "pl",
  "source": "cairo",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Kair",
  "province": "Kair",
  "title": "Kair: islamski Kair, koptyjski Kair i muzea w trzy noce",
@@ -49,7 +49,7 @@
    "paragraphs": [
     "Stary Kair wyrósł z **Fustatu**, pierwszej islamskiej stolicy Egiptu, założonej przez ‘Amra ibn al-‘Asa po podboju w latach 640–641. Dojedziesz tam metrem: stacja Mar Girgis na linii 1 leży przy Kościele Wiszącym i kościele św. Jerzego. **Kościół Wiszący** zawdzięcza nazwę swojemu położeniu, bo zbudowano go na ruinach rzymskiego fortu Starego Kairu. Wewnątrz trzy rzędy marmurowych kolumn, drewniany dach w kształcie arki Noego i jedenastowieczna marmurowa ambona na dziesięciu kolumnach otaczają ściany z ikonami, z których najstarsze pochodzą z XV wieku. Kościół jest otwarty codziennie od 09:00 do 16:00.",
     "W pobliżu kościoła **Muzeum Koptyjskie**, otwarte w 1910 roku, ma największą na świecie kolekcję sztuki koptyjskiej: rzeźbione drewno, ikony, iluminowane rękopisy i freski z klasztorów i kościołów. Bilety kosztują EGP 280 dla dorosłego obcokrajowca i EGP 140 dla studenta. Muzeum jest otwarte codziennie od 09:00 do 17:00. Również w Starym Kairze stoi **synagoga Ben Ezra**, najstarsza w Egipcie, z hechalem inkrustowanym masą perłową. W jej magazynie, kairskiej genizie, przechowywano dokumenty z 850 lat, które dziś znajdują się w bibliotekach na całym świecie. Synagoga jest otwarta codziennie od 09:00 do 16:00. **Meczet ‘Amra ibn al-‘Asa**, pierwsza budowla Fustatu, przetrwał w postaci dwudziestowiecznej rekonstrukcji.",
-    "**Narodowe Muzeum Cywilizacji Egipskiej (NMEC)**, także w Fustacie, opowiada historię Egiptu od prehistorii po dzień dzisiejszy. Jego **Galeria Mumii Królewskich** pokazuje 22 mumie królewskie przeniesione tu z Muzeum Egipskiego w transmitowanej przez telewizję procesji w 2021 roku. Bilety kosztują EGP 550 dla dorosłego obcokrajowca i EGP 300 dla studenta. Muzeum jest otwarte codziennie od 09:00 do 17:00 i ponownie wieczorem od 18:00 do 21:00, przy czym ostatnie bilety sprzedawane są o 20:00."
+    "**Narodowe Muzeum Cywilizacji Egipskiej (NMEC)**, także w Fustacie, opowiada historię Egiptu od prehistorii po dzień dzisiejszy. Jego **Galeria Mumii Królewskich** pokazuje 22 mumie królewskie przeniesione tu z Muzeum Egipskiego w transmitowanej przez telewizję procesji w 2021 roku. Bilety kosztują EGP 550 dla dorosłego obcokrajowca i EGP 300 dla studenta. Muzeum jest otwarte codziennie od 09:00 do 17:00, a ostatnie bilety sprzedawane są o 16:00. Tylko w piątki otwiera się ponownie wieczorem od 18:00 do 21:00, a ostatnie bilety sprzedawane są wtedy o 20:00."
    ]
   },
   {
@@ -346,6 +346,10 @@
   {
    "label": "Experience Egypt (Egipski Urząd Turystyki): przydatne informacje",
    "supports": "Taksówki muszą zgodnie z prawem mieć działający taksometr; po rozpoczęciu jazdy upewnij się, że taksometr jest włączony."
+  },
+  {
+   "label": "NMEC: zaplanuj wizytę (godziny otwarcia)",
+   "supports": "Od soboty do czwartku od 09:00 do 17:00, ostatni bilet o 16:00; w piątek od 09:00 do 17:00 (ostatni bilet o 16:00) i od 18:00 do 21:00 (ostatni bilet o 20:00)."
   }
  ],
  "airport": {
@@ -386,15 +390,15 @@
    "caption": "Meczet Muhammada Alego na Cytadeli"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "W lutym 2010 roku odłączyłem się na jeden dzień od wycieczki i chodziłem po Starym Kairze. Po wschodniej stronie stacji są kościoły. Zapytałem policjanta o ulice po zachodniej stronie, a on powiedział, że są brudne, ale bezpieczne. Były biedne i pełne much, ryby sprzedawano tam w upale z balii, a ludzie wszędzie byli dla mnie życzliwi. Później w taksówce z taksometrem, którą jechałem przez miasto, wyłączono licznik, kierowca wciąż dopominał się o napiwki, a przejazd trwał półtorej godziny. Taksówka, którą na drogę powrotną wezwano z hotelu, jechała 40 minut i kosztowała mniej więcej jedną trzecią tej kwoty.",
   "alt": "Ulica w Starym Kairze z zamkniętymi sklepami pomalowanymi na niebiesko i mężczyznami siedzącymi przed kawiarnią"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

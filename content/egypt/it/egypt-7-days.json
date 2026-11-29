@@ -64,7 +64,7 @@
    "paragraphs": [
     "Cominciate da **Philae**, che si raggiunge solo con barche noleggiate per la gita: concordate con il barcaiolo un unico prezzo per andata e ritorno e per il tempo di attesa prima di salire a bordo, oppure prenotate la giornata privata di sei ore di Luxor and Aswan Travel a Philae, alla Grande Diga e all'Obelisco Incompiuto a USD 125 per adulto se prenotate in due, con guida, trasporto e biglietti d'ingresso. Il tempio di Iside, iniziato da Tolomeo II, fu uno degli ultimi templi antichi a restare in uso. L'ultima iscrizione geroglifica datata vi fu incisa nel 394 d.C. L'intero complesso fu spostato sull'isola di Agilkia durante la campagna UNESCO per la Nubia degli anni 1960. Philae è aperta dalle 07:00 alle 16:00, e gli adulti stranieri pagano EGP 550.",
     "Nel pomeriggio prendete una barca per l'**isola Elefantina**, l'antica porta meridionale dell'Egitto. La sua città scavata comprende il tempio di Khnum, dio della piena annuale del Nilo, il nilometro che misurava la piena e un piccolo museo con i reperti della missione tedesca. Il sito è aperto dalle 08:00 alle 16:00, e gli adulti stranieri pagano EGP 200. Poi proseguite in barca fino al villaggio nubiano di **Gharb Soheil** sulla riva occidentale, con le sue case dipinte a colori vivaci, e bevete un tè di ibisco, servito in Nubia fin dall'antichità. La gita in barca di quattro ore di Luxor and Aswan Travel a un villaggio nubiano, con tè in una casa nubiana e transfer dall'hotel, costa USD 85 per adulto se prenotate in due. Dormite ad Assuan, notte 6.",
-    "Se preferite vedere **Abu Simbel**, dedicatele questo giorno e spostate Philae al pomeriggio del giorno 5. Il Grande Tempio di Ramses II, con i suoi quattro colossi seduti, e il Piccolo Tempio della regina Nefertari sorgono vicino al confine meridionale dell'Egitto. Entrambi furono spostati nel 1968, dopo la costruzione della Grande Diga. I templi sono aperti dalle 06:00 alle 17:00. Gli adulti stranieri pagano EGP 750, oppure EGP 1.200 il 22 febbraio e il 22 ottobre, quando il sole raggiunge il santuario interno. Le gite in giornata su strada partono da Assuan prima dell'alba, e i governi britannico e francese sconsigliano di viaggiare su strada di notte fuori dai centri abitati, quindi prendete l'aereo se volete evitare la partenza al buio. La [guida ad Abu Simbel](egypt/abu-simbel) tratta la strada e i voli da Assuan."
+    "Se preferite vedere **Abu Simbel**, dedicatele questo giorno e spostate Philae al pomeriggio del giorno 5. Il Grande Tempio di Ramses II, con i suoi quattro colossi seduti, e il Piccolo Tempio della regina Nefertari sorgono vicino al confine meridionale dell'Egitto. Entrambi furono spostati nel 1968, dopo la costruzione della Grande Diga. I templi sono aperti dalle 06:00 alle 17:00. Gli adulti stranieri pagano EGP 750 secondo il listino del ministero (EGP 822 sul sito ufficiale di prenotazione), oppure EGP 1.200 (EGP 1.272) il 22 febbraio e il 22 ottobre, quando il sole raggiunge il santuario interno. Le gite in giornata su strada partono da Assuan prima dell'alba, e i governi britannico e francese sconsigliano di viaggiare su strada di notte fuori dai centri abitati, quindi prendete l'aereo se volete evitare la partenza al buio. La [guida ad Abu Simbel](egypt/abu-simbel) tratta la strada e i voli da Assuan."
    ]
   },
   {
@@ -116,7 +116,7 @@
   },
   {
    "q": "Posso aggiungere Abu Simbel?",
-   "a": "Sì, al posto del giorno 6 ad Assuan, spostando Philae al pomeriggio del giorno 5. Il biglietto costa EGP 750 per un adulto straniero; la [guida ad Abu Simbel](egypt/abu-simbel) tratta la strada e i voli."
+   "a": "Sì, al posto del giorno 6 ad Assuan, spostando Philae al pomeriggio del giorno 5. Il biglietto costa EGP 750 per un adulto straniero, oppure EGP 822 sul sito ufficiale di prenotazione; la [guida ad Abu Simbel](egypt/abu-simbel) tratta la strada e i voli."
   },
   {
    "q": "Conviene fare una crociera sul Nilo invece di prendere il treno?",
@@ -391,6 +391,10 @@
   {
    "label": "Egymonuments (sito ufficiale dei biglietti): piramidi di Giza",
    "supports": "Adulto di altra nazionalità EGP 700, studente EGP 350; orario estivo e invernale dalle 07:00, ultimo ingresso alle 16:00 (durante il Ramadan dalle 08:00, ultimo ingresso alle 15:30)."
+  },
+  {
+   "label": "EgyMonuments (piattaforma ufficiale dei biglietti): Abu Simbel",
+   "supports": "Prezzi online EGP 822 per un adulto straniero ed EGP 445,50 per uno studente straniero; EGP 1.272 ed EGP 670,50 il 22 febbraio e il 22 ottobre (anche sulla pagina di prenotazione egymonuments.com/book-date/9); apertura alle 06:00, ultimo ingresso alle 16:00 in estate, in inverno e durante il Ramadan."
   }
  ],
  "airport": {
@@ -418,7 +422,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

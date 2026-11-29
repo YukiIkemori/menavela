@@ -1,7 +1,7 @@
 {
  "lang": "da",
  "source": "dead-sea",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Det Døde Hav",
  "province": "Balqa og Madaba",
  "title": "Det Døde Hav: at flyde, Wadi Mujib og de varme kilder i Ma'in",
@@ -57,7 +57,7 @@
   {
    "title": "Sådan kommer du til Det Døde Hav og videre til Petra",
    "paragraphs": [
-    "Der kører ingen daglig bus til Det Døde Hav: JETT's rute fra Abdali og 7th Circle til JOD 10 pr. voksen havde ingen afgange til salg fra december 2026 til april 2027. Kom i lejebil, taxa eller via app, på en dagstur fra Amman eller med en transfer, som dit hotel arrangerer. Hotellerne ligger omkring 65 km ad vej fra Queen Alia-lufthavnen, den afstand Kempinski Hotel Ishtar angiver for sin egen køretur. Der er ikke offentliggjort nogen officiel køretid fra Amman eller lufthavnen: tjek ruten i en kortapp, før du tager af sted, og kør, så du er fremme senest tidligt på eftermiddagen i dagslys. Vores [guide til transport](jordan/transport-jordan) dækker billeje og færdselsreglerne.",
+    "Der kører ingen daglig bus til Det Døde Hav: JETT's rute fra Abdali og 7th Circle til JOD 10 pr. voksen havde ingen afgange til salg for december 2026. JETT sælger kun pladser omkring en måned i forvejen, så tjek jett.com.jo for dine datoer. Kom i lejebil, taxa eller via app, på en dagstur fra Amman eller med en transfer, som dit hotel arrangerer. Hotellerne ligger omkring 65 km ad vej fra Queen Alia-lufthavnen, den afstand Kempinski Hotel Ishtar angiver for sin egen køretur. Der er ikke offentliggjort nogen officiel køretid fra Amman eller lufthavnen: tjek ruten i en kortapp, før du tager af sted, og kør, så du er fremme senest tidligt på eftermiddagen i dagslys. Vores [guide til transport](jordan/transport-jordan) dækker billeje og færdselsreglerne.",
     "Fra Det Døde Hav til [Petra](jordan/petra) er der omkring 188 km og omkring tre timer: sydpå ad Dead Sea Highway forbi Wadi Mujib og derefter op til Desert Highway. Kør efter morgenmaden, så hele køreturen foregår i dagslys. Frankrig fraråder kørsel om natten, medmindre der er en tvingende grund, især på vejen ved Det Døde Hav. [Madaba og Nebobjerget](jordan/madaba-and-mount-nebo) ligger på vejen op til plateauet igen og giver en naturlig halv dag på vej ind eller ud."
    ]
   },
@@ -235,6 +235,10 @@
   {
    "label": "Petra News Agency: brændstofpriser for november 2026",
    "supports": "Oktan 90-benzin med en maksimalpris på JOD 1,080 pr. liter for november 2026."
+  },
+  {
+   "label": "JETT: offentlig ruteliste (data fra den aktuelle køreplan)",
+   "supports": "Amman Daily Tours–Det Døde Hav og Det Døde Hav–Abdali opført til JOD 10; opførte ruter bekræfter ikke afgange."
   }
  ],
  "airport": {
@@ -263,15 +267,15 @@
    "caption": "Parasoller på en strand ved Det Døde Hav på den jordanske kyst"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "I februar 2018 tog jeg til Det Døde Hav i taxa fra Amman samme morgen, som jeg landede, fordi der var varslet regn til næste dag. Jeg brugte den offentlige strand Amman Tourist Beach, som havde pool, skabe og brusere. Vandet var køligt, men jeg kunne godt gå i, og min krop flød simpelthen, selv med arme og ben i vejret. Jeg betalte for at blive smurt ind i mudder, og det tog lang tid at vaske det af i havet. En enkelt dråbe af vandet på tungen var langt mere salt, end jeg havde ventet. Jeg tabte også nøglen til mit skab i havet og fandt den først på bunden efter lang tids søgen, så brug en lomme, der kan lukkes.",
   "alt": "Yuki Ikemori flyder i Det Døde Hav med arme og fødder løftet op af vandet"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

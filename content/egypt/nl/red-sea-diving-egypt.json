@@ -1,7 +1,7 @@
 {
  "lang": "nl",
  "source": "red-sea-diving-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Duiken in de Rode Zee in Egypte",
  "province": "Rode Zee",
  "title": "Duiken in de Rode Zee in Egypte: Hurghada, Safaga, Marsa Alam en liveaboards",
@@ -102,7 +102,7 @@
    "paragraphs": [
     "Een besluit uit 2025 verhoogt de bijdragen naar USD 10 voor de Giftun-eilanden en USD 15 voor Dolphin House, maar de ingangsdatum is uitgesteld tot half december 2026; vraag het bootbedrijf dus welke bijdrage op jouw datum geldt en of die in de prijs is inbegrepen. Een liveaboard kan de bijdragen voor de zeeparken en de havengelden aan boord innen, zoals Master Liveaboards doet.",
     "Sluit naast een reisverzekering met medische dekking en repatriëring ook een duikverzekering af, en duik niet dieper dan de dieptegrens in je polis: wie dieper gaat, verliest de dekking. Decompressiekamers bedienen de vastelandskust in Hurghada (twee), El Gouna, Safaga en Marsa Alam. Aanvallen door haaien zijn zeldzaam, maar ze zijn in de Rode Zee wel voorgekomen, dus volg de instructies van het duikcentrum. Neem snijwonden door koraal serieus, want die raken gemakkelijk ontstoken, en breek of neem nooit koraal mee: Egypte beschermt het en bestraft beschadiging. Onze [gids over gezondheid en veiligheid](egypt/health-and-safety-egypt) behandelt ziekenhuizen, verzekering en de alarmnummers.",
-    "Plan de vlucht naar huis rond je laatste duik. Het Divers Alert Network raadt minstens 12 uur aan tussen één duik zonder decompressiestops en een vlucht, en minstens 18 uur na meerdere dagen met herhaalde duiken; een duikweek eindigt dus met een droge dag bij het zwembad of met snorkelen."
+    "Plan de vlucht naar huis rond je laatste duik. Voor duikers zonder klachten raadt het Divers Alert Network minstens 12 uur aan tussen één duik zonder decompressiestops en een vlucht. Na meer dan één duik op een dag, of na meerdere dagen duiken, raadt het minstens 18 uur aan, en na duiken waarbij decompressiestops nodig waren minstens 24 uur. Een gewone dag op de boot telt twee duiken, dus reken op 18 uur. Het eenvoudigste plan is een droge laatste dag bij het zwembad of met snorkelen."
    ]
   },
   {
@@ -148,7 +148,7 @@
   },
   {
    "q": "Hoe lang moet ik na het duiken wachten met vliegen?",
-   "a": "Het Divers Alert Network raadt minstens 12 uur aan na één duik zonder decompressiestops en minstens 18 uur na meerdere dagen duiken; duik dus niet meer op de laatste dag voor je vlucht."
+   "a": "Als je geen klachten hebt, raadt het Divers Alert Network minstens 12 uur aan na één duik zonder decompressiestops, minstens 18 uur na twee of meer duiken op een dag of na meerdere dagen duiken, en minstens 24 uur na duiken met decompressiestops. Een bootdag met twee duiken vraagt 18 uur, dus houd de laatste dag voor je vlucht vrij van duiken."
   }
  ],
  "food": [],
@@ -208,7 +208,7 @@
   },
   {
    "label": "Divers Alert Network: richtlijnen voor vliegen na het duiken",
-   "supports": "Een minimaal oppervlakte-interval van 12 uur aanbevolen na één duik zonder decompressiestops en van 18 uur na meerdere dagen met herhaalde duiken; aanzienlijk langer na duiken met verplichte decompressie."
+   "supports": "Voor duikers zonder klachten: minstens 12 uur na één duik zonder decompressiestops; minstens 18 uur na meerdere duiken per dag of meerdere dagen duiken; minstens 24 uur na duiken met verplichte decompressiestops."
   },
   {
    "label": "Master Liveaboards: Brothers, Daedalus en Elphinstone",
@@ -277,6 +277,10 @@
   {
    "label": "France Diplomatie: Jordanie, sécurité (Jordanië, veiligheid)",
    "supports": "Bijgewerkt op 30 oktober 2026: reizen naar de stad Aqaba en omgeving afgeraden behalve om dwingende redenen."
+  },
+  {
+   "label": "Divers Alert Network: medische gids voor reizigers, snorkelen en duiken",
+   "supports": "Duikers zonder symptomen van decompressieziekte: oppervlakte-interval vóór de vlucht van minstens 12 uur na één duik zonder decompressiestops, minstens 18 uur na meerdere duiken per dag of meerdere dagen duiken, minstens 24 uur na duiken met verplichte decompressiestops."
   }
  ],
  "airport": {
@@ -307,8 +311,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

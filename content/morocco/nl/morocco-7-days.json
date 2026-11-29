@@ -1,14 +1,14 @@
 {
  "lang": "nl",
  "source": "morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Marokko in 7 dagen",
  "province": "Marrakech-Safi, Drâa-Tafilalet en Fès-Meknès",
  "title": "Marokko in 7 dagen: Marrakech, de Sahara bij Merzouga en Fez",
  "description": "Zeven dagen en zes nachten van Marrakech over de Hoge Atlas naar een woestijnkamp bij Merzouga en verder naar Fez: de nachten, de woestijntour en de riads.",
  "searchIntent": "Zeven dagen in Marokko plannen van Marrakech naar Fez met een nacht in de Sahara bij Merzouga: nachten, de woestijntour, hotels en wat je elke dag ziet",
  "intro": "Zeven dagen is genoeg voor de twee grote medina's van Marokko en een nacht in de Sahara, als je in één richting reist. Je landt in Marrakech, steekt de Hoge Atlas over via de Tizi n'Tichka-pas naar de kasba's van het zuiden, slaapt een nacht onderweg op de plek die de organisator kiest en daarna in een kamp tussen de duinen van Erg Chebbi bij [Merzouga](morocco/merzouga-and-the-sahara), en eindigt in [Fez](morocco/fes), vanwaar je naar huis vliegt. De drie dagen onderweg zijn het hart van de reis, en die boek je het makkelijkst als één tour.",
- "answer": "Boek zes nachten: twee in Marrakech, twee tijdens een driedaagse woestijntour van Marrakech naar Fez en twee in Fez, en vlieg dan op dag 7 vanuit Fez naar huis. De tour dekt nacht 3 en 4: een nacht onderweg op de plek die de organisator kiest en een nacht in een woestijnkamp bij Merzouga. Boek eerst een open-jawvlucht heen naar Marrakech (RAK) en terug vanuit Fez (FEZ), en daarna de tour; een driedaagse groepstour van Marrakech naar Fez staat op TourRadar vanaf ongeveer USD 312 per persoon. In Marrakech kost de Jardin Majorelle MAD 170 voor standaardtoegang, en de tuin verkoopt zijn kaartjes alleen online. Voor twee personen die samen reizen kosten de zeven dagen ter plaatse ongeveer MAD 20.900, dus ongeveer MAD 10.500 per persoon: de tour, vier nachten in een riad, de luchthaventaxi in Marrakech, de toegangskaartjes in Marrakech, maaltijden op elke dag, voor ieder een simkaart en een buffer van 10%. Vluchten en de transfer naar de luchthaven van Fez komen er nog bij.",
+ "answer": "Boek zes nachten: twee in Marrakech, twee tijdens een driedaagse woestijntour van Marrakech naar Fez en twee in Fez, en vlieg dan op dag 7 vanuit Fez naar huis. De tour dekt nacht 3 en 4: een nacht onderweg op de plek die de organisator kiest en een nacht in een woestijnkamp bij Merzouga. Merzouga en de woestijnkampen daar liggen binnen de strook van 20 km langs de Algerijnse grens waarvoor Canada alle reizen afraadt; andere regeringen oordelen anders, dus controleer vóór het boeken het reisadvies van je eigen regering, je reisverzekering en de precieze locatie van het kamp. Boek eerst een open-jawvlucht heen naar Marrakech (RAK) en terug vanuit Fez (FEZ), en daarna de tour; een driedaagse groepstour van Marrakech naar Fez staat op TourRadar vanaf ongeveer USD 312 per persoon. In Marrakech kost de Jardin Majorelle MAD 170 voor standaardtoegang, en de tuin verkoopt zijn kaartjes alleen online. Voor twee personen die samen reizen kosten de zeven dagen ter plaatse ongeveer MAD 20.900, dus ongeveer MAD 10.500 per persoon: de tour, vier nachten in een riad, de luchthaventaxi in Marrakech, de toegangskaartjes in Marrakech, maaltijden op elke dag, voor ieder een simkaart en een buffer van 10%. Vluchten en de transfer naar de luchthaven van Fez komen er nog bij.",
  "duration": "7 dagen / 6 nachten: Marrakech 2, woestijntour 2 (een nacht onderweg, daarna een woestijnkamp bij Merzouga), Fez 2",
  "base": "Nacht 1–2 in de medina van Marrakech; nacht 3 onderweg op de plek die de organisator kiest en nacht 4 in een kamp in de duinen van Erg Chebbi, allebei tijdens de tour; nacht 5–6 in de medina van Fez",
  "season": "Het best van maart tot en met mei en van september tot en met november. In de zomer zijn de dagen in de woestijn erg heet, en in de winter zijn de nachten in het kamp koud, met kans op sneeuw op de Tizi n'Tichka.",
@@ -303,7 +303,7 @@
   },
   {
    "label": "Regering van Canada (travel.gc.ca): reisadvies Marokko",
-   "supports": "Canada raadt alle reizen binnen 20 km van de Algerijnse grens af."
+   "supports": "Vermijd alle reizen binnen 20 km van de grens met Algerije (militaire aanwezigheid, onstabiele veiligheidssituatie, de precieze grens is moeilijk te bepalen); de grens is gesloten."
   }
  ],
  "airport": {
@@ -334,8 +334,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

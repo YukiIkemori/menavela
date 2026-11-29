@@ -1,14 +1,14 @@
 {
  "lang": "de",
  "source": "morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Marokko in 7 Tagen",
  "province": "Marrakesch-Safi, Drâa-Tafilalet und Fès-Meknès",
  "title": "Marokko in 7 Tagen: Marrakesch, die Sahara bei Merzouga und Fès",
  "description": "Sieben Tage und sechs Nächte von Marrakesch über den Hohen Atlas zu einem Wüstencamp bei Merzouga und weiter nach Fès: Nächte, Wüstentour und Riads.",
  "searchIntent": "Sieben Tage in Marokko von Marrakesch nach Fès mit einer Nacht in der Sahara bei Merzouga planen: Nächte, Wüstentour, Hotels und was Sie an jedem Tag sehen",
  "intro": "Sieben Tage reichen für die zwei großen Medinas Marokkos und eine Nacht in der Sahara, wenn Sie in eine Richtung reisen. Sie landen in Marrakesch, überqueren den Hohen Atlas über den Tizi-n'Tichka-Pass zu den Kasbahs des Südens, schlafen eine Nacht unterwegs an dem Halt, den der Veranstalter festlegt, und dann in einem Camp zwischen den Dünen des Erg Chebbi bei [Merzouga](morocco/merzouga-and-the-sahara) und beenden die Reise in [Fès](morocco/fes), von wo Sie nach Hause fliegen. Die drei Tage auf der Straße sind das Herz der Reise, und am einfachsten buchen Sie sie als eine einzige Tour.",
- "answer": "Buchen Sie sechs Nächte: zwei in Marrakesch, zwei auf einer dreitägigen Wüstentour von Marrakesch nach Fès und zwei in Fès, dann fliegen Sie am Tag 7 ab Fès nach Hause. Die Tour umfasst die Nächte 3 und 4: eine Nacht unterwegs an dem Halt, den der Veranstalter festlegt, und eine Nacht in einem Wüstencamp bei Merzouga. Buchen Sie zuerst einen Gabelflug nach Marrakesch (RAK) und ab Fès (FEZ), dann die Tour; eine dreitägige Gruppentour von Marrakesch nach Fès wird auf TourRadar ab etwa USD 312 pro Person angeboten. In Marrakesch kostet der Jardin Majorelle MAD 170 regulären Eintritt und verkauft seine Eintrittskarten nur online. Für zwei Personen im Doppelzimmer kosten die sieben Tage vor Ort etwa MAD 20.900, also etwa MAD 10.500 pro Person: die Tour, vier Nächte im Riad, das Flughafentaxi in Marrakesch, die Eintrittskarten in Marrakesch, Mahlzeiten an jedem Tag, eine SIM-Karte pro Person und 10 % Reserve. Flüge und der Transfer zum Flughafen Fès kommen hinzu.",
+ "answer": "Buchen Sie sechs Nächte: zwei in Marrakesch, zwei auf einer dreitägigen Wüstentour von Marrakesch nach Fès und zwei in Fès, dann fliegen Sie am Tag 7 ab Fès nach Hause. Die Tour umfasst die Nächte 3 und 4: eine Nacht unterwegs an dem Halt, den der Veranstalter festlegt, und eine Nacht in einem Wüstencamp bei Merzouga. Merzouga und seine Wüstencamps liegen innerhalb des 20 km breiten Streifens entlang der algerischen Grenze, für den Kanada von allen Reisen abrät; andere Regierungen sehen das unterschiedlich, prüfen Sie daher vor der Buchung die Hinweise Ihrer eigenen Regierung, Ihre Reiseversicherung und die genaue Lage des Camps. Buchen Sie zuerst einen Gabelflug nach Marrakesch (RAK) und ab Fès (FEZ), dann die Tour; eine dreitägige Gruppentour von Marrakesch nach Fès wird auf TourRadar ab etwa USD 312 pro Person angeboten. In Marrakesch kostet der Jardin Majorelle MAD 170 regulären Eintritt und verkauft seine Eintrittskarten nur online. Für zwei Personen im Doppelzimmer kosten die sieben Tage vor Ort etwa MAD 20.900, also etwa MAD 10.500 pro Person: die Tour, vier Nächte im Riad, das Flughafentaxi in Marrakesch, die Eintrittskarten in Marrakesch, Mahlzeiten an jedem Tag, eine SIM-Karte pro Person und 10 % Reserve. Flüge und der Transfer zum Flughafen Fès kommen hinzu.",
  "duration": "7 Tage / 6 Nächte: Marrakesch 2, Wüstentour 2 (eine Nacht unterwegs, dann ein Wüstencamp bei Merzouga), Fès 2",
  "base": "Nächte 1–2 in der Medina von Marrakesch; Nacht 3 unterwegs an dem Halt, den der Veranstalter festlegt, und Nacht 4 in einem Camp in den Dünen des Erg Chebbi, beide im Rahmen der Tour; Nächte 5–6 in der Medina von Fès",
  "season": "Am besten von März bis Mai und von September bis November. Im Sommer sind die Tage in der Wüste sehr heiß, und im Winter sind die Nächte im Camp kalt, auf dem Tizi n'Tichka ist Schnee möglich.",
@@ -303,7 +303,7 @@
   },
   {
    "label": "Regierung von Kanada (travel.gc.ca): Reisehinweise für Marokko",
-   "supports": "Kanada rät von allen Reisen in einen Streifen von 20 km entlang der algerischen Grenze ab."
+   "supports": "Alle Reisen im Umkreis von 20 km um die Grenze zu Algerien vermeiden (Militärpräsenz, instabile Sicherheitslage, der genaue Grenzverlauf ist schwer auszumachen); die Grenze ist geschlossen."
   }
  ],
  "airport": {
@@ -334,8 +334,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

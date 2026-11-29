@@ -33,7 +33,7 @@
    "title": "Schimbul valutar",
    "paragraphs": [
     "Dolarii americani și euro sunt monedele cel mai ușor de schimbat. Marile bănci, casele de schimb și majoritatea hotelurilor schimbă bani, iar pe aeroporturi și la granițele terestre există ghișee de schimb. Evitați schimbătorii de bani de pe stradă. Declarați la sosire numerarul și obiectele de valoare care depășesc JOD 10.000, pe formularul de declarație transfrontalieră al Vămii Iordaniei.",
-    "Viza cu o singură intrare costă JOD 40, plătiți în dinari iordanieni, și permite un sejur de o lună. Aeroporturile au ghișee de schimb valutar și bancomate, iar Germania spune că de obicei se acceptă și cardul. Dacă nu folosiți un Jordan Pass, scoateți sau schimbați cei JOD 40 înainte de a vă așeza la coadă. [Ghidul despre intrare](jordan/entry-jordan) explică când Jordan Pass înlocuiește taxa de viză."
+    "Viza cu o singură intrare costă JOD 40, plătiți în dinari iordanieni. Vizitatorii primesc acum un sejur de trei luni, ștampilat la graniță. Aeroporturile au ghișee de schimb valutar și bancomate, iar Germania spune că de obicei se acceptă și cardul. Dacă nu folosiți un Jordan Pass, scoateți sau schimbați cei JOD 40 înainte de a vă așeza la coadă. [Ghidul despre intrare](jordan/entry-jordan) explică când Jordan Pass înlocuiește taxa de viză."
    ]
   },
   {
@@ -54,7 +54,7 @@
    "title": "Ce plătiți în numerar",
    "paragraphs": [
     "**Taxa de ieșire:** JOD 10 în numerar la fiecare graniță terestră, la plecare; pe aeroporturi nu există.",
-    "**Taxiurile:** taxiurile galbene au aparat de taxat, care nu este folosit întotdeauna după 23:00; taxiurile albe „service” sunt în comun și circulă de obicei pe trasee fixe. La aeroportul Queen Alia, tarifele taxiurilor sunt fixate de Comisia de Reglementare a Transportului Terestru și afișate la stații; Jordan Tourism Board estimează cursa până în centrul vechi al Ammanului la 30 până la 45 de minute și aproximativ JOD 15. Jordan Tourism Board indică autobuzul Sariyah Airport Express la JOD 3, așa că păstrați bancnote mici în dinari pentru prima cursă. [Ghidul despre transport](jordan/transport-jordan) acoperă autobuzele și taxiurile dintre orașe.",
+    "**Taxiurile:** taxiurile galbene au aparat de taxat, care nu este folosit întotdeauna după 23:00; taxiurile albe „service” sunt în comun și circulă de obicei pe trasee fixe. La aeroportul Queen Alia, tarifele taxiurilor sunt fixate de Comisia de Reglementare a Transportului Terestru și afișate la stații; tabelul publicat de autoritatea de reglementare indică JOD 21,50 până în centrul vechi al Ammanului, Jabal Amman și Jabal al-Hussein, dar tariful de la stație este cel care contează. Autobuzul Sariyah Airport Express costă JOD 3,40 și acceptă carduri Visa; păstrați totuși și bancnote mici în dinari. [Ghidul despre transport](jordan/transport-jordan) acoperă autobuzele și taxiurile dintre orașe.",
     "**Souk-uri, mâncare stradală și magazine mici:** numerar în dinari, ideal în bancnote mici.",
     "**Amenzi:** Regatul Unit spune că poliția aplică pe loc amenzi între JOD 15 și 150 pentru abaterile rutiere."
    ]
@@ -134,7 +134,7 @@
   },
   {
    "label": "Ministerul de Externe britanic (GOV.UK): condiții de intrare în Iordania",
-   "supports": "Taxă de ieșire de JOD 10 în numerar la toate granițele terestre; de obicei bancomate la graniță."
+   "supports": "Taxă de ieșire de JOD 10 în numerar la toate granițele terestre; de obicei bancomate la graniță. Viză de vizită cu o singură intrare JOD 40, valabilă 3 luni; poate fi prelungită online pentru până la 6 luni; test HIV pentru șederi de peste 30 de zile."
   },
   {
    "label": "Guvernul Canadei: consiliere de călătorie pentru Iordania",
@@ -167,6 +167,18 @@
   {
    "label": "Jordan Tourism Board: aeroporturi",
    "supports": "Aeroportul Internațional Queen Alia, la 35 km sud de Amman; taxiul până în centrul vechi al Ammanului durează aproximativ 30-45 de minute și costă aproximativ JOD 15; autobuze-navetă la fiecare jumătate de oră. Biletul de autobuz Sariyah JOD 3."
+  },
+  {
+   "label": "Ministerul de Interne al Iordaniei: sejur de trei luni acordat la graniță (știre, în arabă)",
+   "supports": "Străinilor care intră prin punctele de frontieră li se acordă o ședere temporară de trei luni în loc de o lună, înregistrată în pașaport la graniță, cu excepția celor care intră cu viză de muncă; anterior, o lună plus o prelungire de două luni la o secție de poliție."
+  },
+  {
+   "label": "Sariyah Express: Airport Express",
+   "supports": "Bilet JOD 3,4 pentru pasageri, plata cu Visa este posibilă; orarul pe pagină; la fiecare oră vinerea."
+  },
+  {
+   "label": "Comisia de Reglementare a Transportului Terestru: tarifele taxiurilor de aeroport (PDF în arabă)",
+   "supports": "Tarif fix pentru taxiul de aeroport JOD 21,5 până în Ammanul Mare (centrul vechi, Jabal Amman, Jabal al-Hussein și alte cartiere), JOD 19 până la Sahab, Khirbet, Naour, Yadouda și Marj al-Hamam; PDF datat februarie 2018."
   }
  ],
  "airport": {
@@ -198,7 +210,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "money-oman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Peníze a placení v Ománu",
  "province": "Omán",
  "title": "Hotovost, nebo karta v Ománu? Riály, baisa, bankomaty a DPH",
@@ -64,7 +64,7 @@
    "title": "Před odletem domů: pokuty, účty a clo",
    "paragraphs": [
     "Než odjedete, vše vyrovnejte. Zahraniční návštěvníci musí před odjezdem zaplatit všechny dluhy a dopravní pokuty. Pokuty na půjčené auto si můžete ověřit v aplikaci Královské ománské policie nebo v její online službě pro placení dopravních přestupků. Nezaplacené účty za hotel nebo půjčení auta mohou vést k pokutě, uvěznění nebo zákazu opustit zemi. Stejně je to s účty za lékařskou péči: soukromé kliniky obvykle před ošetřením žádají vysokou zálohu nebo záruku a návštěvníkovi, který nemůže zaplatit, mohou zabránit v odjezdu, dokud účet neuhradí. Mějte u sebe nouzové číslo své pojišťovny a kartu s dostatečným limitem.",
-    "Hotovost, drahé kovy nebo drahokamy v hodnotě přes OMR 6 000 musíte na celnici přiznat, a to při příletu i při odletu. Zbylé mince baisa a drobné bankovky před odletem utraťte nebo vyměňte na letišti."
+    "Hotovost, drahé kovy nebo drahokamy v hodnotě OMR 6 000 a více, nebo ve stejné hodnotě v jiných měnách, musíte na celnici přiznat, a to při příletu i při odletu. Zbylé mince baisa a drobné bankovky před odletem utraťte nebo vyměňte na letišti."
    ]
   }
  ],
@@ -172,7 +172,7 @@
   },
   {
    "label": "Královská ománská policie, Generální ředitelství cel: služby pro cestující",
-   "supports": "Přiznání měny, drahých kovů nebo drahokamů nad 6 000 riálů při příletu i odletu"
+   "supports": "Cestující ohlašují měny, cenné papíry na doručitele, drahé kovy nebo drahokamy nad 6 000 riálů a celní prohlášení musí vyplnit každý, kdo veze 6 000 ománských riálů a více nebo jejich ekvivalent; zelený nebo červený koridor se počítá jako prohlášení; dárky do 300 riálů; 2 litry vína a 48 plechovek piva pro lidi, kteří nejsou muslimové"
   },
   {
    "label": "Oman Observer: Fuel prices in Oman set to continue at October 2021 rates (1. ledna 2024)",
@@ -197,6 +197,10 @@
   {
    "label": "Ooredoo Oman: Tourist Pack",
    "supports": "Tourist 5: 8 GB dat, 50 místních minut, platnost 10 dní, 5 + 5 % DPH; Tourist 10: 18 GB, 15 dní, 10 + 5 % DPH."
+  },
+  {
+   "label": "Gov.om (Královská ománská policie): podání žádosti o celní prohlášení",
+   "supports": "Částky v hodnotě 6 000 OMR a více, nebo ekvivalent v jiných měnách, šperky či drahé kameny se ohlašují při vývozu, dovozu nebo tranzitu"
   }
  ],
  "airport": {
@@ -223,9 +227,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

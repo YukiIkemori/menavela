@@ -8,7 +8,7 @@
  "description": "Kymmenen päivää Rabatista Chefchaouenin ja Fèsin kautta Saharaan ja Marrakechiin: noin MAD 9 600 hengeltä edullisesti, 11 200 keskitasolla tai 18 400 mukavasti.",
  "searchIntent": "paljonko Marokon matka maksaa, Marokko 10 päivää budjetti, Marokko hinta päivässä, aavikkoretki Fès Marrakech hinta, riadin hinta Marrakech Fès, Marokko budjetti kahdelle, nähtävyyksien pääsyliput Marokko, CTM-bussin hinta Rabat Chefchaouen",
  "intro": "Klassinen ensimmäinen Marokon-matka ylittää maan kerran: yö Rabatissa, kaksi sinisessä Chefchaouenin kaupungissa, kaksi Fèsissä, kolmen päivän aavikkoretki Fèsistä Saharan yli Marrakechiin ja kaksi yötä Marrakechissa ennen kotilentoa. Laskun ratkaisee kaksi asiaa: aavikkoretki, joka on jokaisella tasolla suurin yksittäinen kuluerä, ja riadit, jotka valitset Fèsistä ja Marrakechista. Tämä opas hinnoittelee reitin kolmella tasolla ilmoitettujen huone-, retki- ja ruokalistahintojen perusteella, ateriat joka päivältä mukaan lukien, ja nimeää ne kaksi matkahintaa, jotka sinun on tarkistettava omalle päivällesi.",
- "answer": "Kymmenen päivää ja yhdeksän yötä Marokossa maksaa noin **MAD 9 600 hengeltä edullisesti**, **MAD 11 200 keskitasolla** tai **MAD 18 400 mukavasti** (noin EUR 870, 1 020 tai 1 670), kun kaksi henkeä jakaa huoneen, ilman lentoja. Hintaan sisältyvät seitsemän yötä riadeissa Rabatissa, Chefchaouenissa, Fèsissä ja Marrakechissa, kolmen päivän aavikkoretki Fèsistä Marrakechiin kahden yönsä kanssa, bussi Chefchaoueniin, taksi Marrakechin lentoasemalle, tärkeimpien nähtävyyksien pääsyliput ja Jardin Majorelle -puutarha, ateriat joka päivältä, paikallinen SIM-kortti ja 10 %:n varaus. Kaksi avainhintaa ovat jaettu kolmen päivän aavikkoretki Fèsistä Marrakechiin, jonka hinta TourRadarissa 28. marraskuuta 2026 oli noin USD 274 alkaen hengeltä, ja CTM-bussi Rabatista Chefchaoueniin, alkaen MAD 135. Varaa ensin aavikkoretki ja sitten huoneet Fèsistä ja Marrakechista. Meno-paluulennot Lontoosta Casablancaan lisäävät noin MAD 2 000–4 900 hengeltä, ja kaksi matkahintaa riippuu päivästäsi: lentoasemajuna Rabatiin ja osuus Chefchaouenista Fèsiin.",
+ "answer": "Kymmenen päivää ja yhdeksän yötä Marokossa maksaa noin **MAD 9 600 hengeltä edullisella tasolla**, **MAD 11 200 keskitasolla** tai **MAD 18 400 mukavalla tasolla** (noin EUR 870, 1 020 tai 1 670), kun kaksi henkeä jakaa huoneen, ilman lentoja. Hintaan sisältyvät seitsemän yötä riadeissa Rabatissa, Chefchaouenissa, Fèsissä ja Marrakechissa, kolmen päivän aavikkoretki Fèsistä Marrakechiin kahden yönsä kanssa, bussi Chefchaoueniin, taksi Marrakechin lentoasemalle, tärkeimpien nähtävyyksien pääsyliput ja Jardin Majorelle -puutarha, ateriat joka päivältä, paikallinen SIM-kortti ja 10 %:n varaus. Merzouga ja sen aavikkoleirit sijaitsevat Algerian rajan suuntaisella 20 km:n vyöhykkeellä, jolle Kanada kehottaa välttämään kaikkea matkustamista; muiden maiden hallitusten neuvot poikkeavat tästä, joten tarkista oman hallituksesi matkustustiedote, matkavakuutuksesi ja leirin tarkka sijainti ennen varaamista. Kaksi avainhintaa ovat jaettu kolmen päivän aavikkoretki Fèsistä Marrakechiin, jonka hinta TourRadarissa 28. marraskuuta 2026 oli noin USD 274 alkaen hengeltä, ja CTM-bussi Rabatista Chefchaoueniin, alkaen MAD 135. Varaa ensin aavikkoretki ja sitten huoneet Fèsistä ja Marrakechista. Meno-paluulennot Lontoosta Casablancaan lisäävät noin MAD 2 000–4 900 hengeltä, ja kaksi matkahintaa riippuu päivästäsi: lentoasemajuna Rabatiin ja osuus Chefchaouenista Fèsiin.",
  "duration": "10 päivää, 9 yötä: Rabat 1, Chefchaouen 2, Fès 2, aavikkoretki 2 yöllä, Marrakech 2",
  "base": "Rabat, Chefchaouen, Fès ja Marrakech; Merzougan leiri ja retken toinen yö sisältyvät aavikkoretkeen",
  "season": "Huone-, retki- ja ruokalistahinnat luettu 28. marraskuuta 2026",
@@ -307,7 +307,7 @@
   },
   {
    "label": "Kanadan hallitus (travel.gc.ca): Marokon matkustustiedote",
-   "supports": "Kanada kehottaa välttämään kaikkea matkustamista 20 km:n säteelle Algerian rajasta."
+   "supports": "Vältä kaikkea matkustamista 20 km:n etäisyydellä Algerian rajasta (sotilaallista läsnäoloa, epävakaa turvallisuustilanne, tarkkaa rajalinjaa on vaikea paikantaa); raja on suljettu."
   }
  ],
  "airport": {
@@ -338,8 +338,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

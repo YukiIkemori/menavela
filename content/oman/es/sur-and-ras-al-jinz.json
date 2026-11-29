@@ -8,12 +8,12 @@
  "description": "Planifica una noche para las tortugas de Ras al Jinz: entradas y horarios, la reserva o un hotel en Sur, el astillero de dhows, el Fath Al Khair y Wadi Shab.",
  "searchIntent": "Planificar una noche en Sur y en Ras al Jinz: entradas y horarios de las visitas de la reserva de tortugas, dormir en la reserva o en Sur, el astillero de dhows, el Fath Al Khair, Wadi Shab, Bibi Maryam y la dolina de Bimmah",
  "intro": "Sur es la antigua ciudad de construcción naval en el extremo oriental de la carretera de la costa de Omán, donde una fábrica de dhows sigue en funcionamiento y un viejo faro se alza sobre las callejuelas de Al Ayjah. Unos 35 km más allá, Ras al Hadd es el primer lugar de la península arábiga en ver salir el sol, y en la playa de Ras al Jinz, justo después, las tortugas verdes salen del mar al caer la noche para cavar sus nidos. Una noche cubre las dos cosas: una tarde en Sur, la visita a las tortugas después de las 21:00, la visita del amanecer si duermes en la reserva, y la carretera de la costa de vuelta a Muscat con un baño en Wadi Shab por el camino.",
- "answer": "Reserva una noche. Duerme en las habitaciones de la propia reserva en Ras al Jinz, donde están incluidos el desayuno, las visitas a las tortugas de la noche y del amanecer y el centro de visitantes, o bien en la ciudad de Sur. Desde Sur, conduce hasta pasado Ras al Hadd, a unos 35 km del centro de Sur, para la visita nocturna. Sin habitación en la reserva, la visita a las tortugas cuesta OMR 12 por turista adulto (12 años o más) y OMR 6 por niño (de 6 a 12 años según la lista de precios de la reserva); llega a la reserva como muy tarde a las 20:30 para la visita de las 21:00. El Fath Al Khair, el museo marítimo de Sur, cuesta OMR 3 para los visitantes no omaníes de 12 años o más. Reserva primero la habitación o la visita, a través de la oficina de reservas de la reserva, porque la noche es el motivo para quedarte.",
+ "answer": "Reserva una noche. Si puedes, duerme en las habitaciones de la propia reserva en Ras al Jinz: están incluidos el desayuno, las visitas a las tortugas de la noche y del amanecer y el centro de visitantes, y no conduces después de que oscurezca. La ciudad de Sur es la alternativa; desde allí, la visita nocturna supone conducir unos 35 km en cada sentido hasta pasado Ras al Hadd, con la vuelta a oscuras. Sin habitación en la reserva, la visita a las tortugas cuesta OMR 12 por turista adulto (12 años o más) y OMR 6 por niño (de 6 a 12 años según la lista de precios de la reserva); llega a la reserva como muy tarde a las 20:30 para la visita de las 21:00. El Fath Al Khair, el museo marítimo de Sur, cuesta OMR 3 para los visitantes no omaníes de 12 años o más. Reserva primero la habitación o la visita, a través de la oficina de reservas de la reserva, porque la noche es el motivo para quedarte.",
  "duration": "1 noche: una tarde en Sur, las tortugas al caer la noche y al amanecer",
  "base": "Las habitaciones de la propia Reserva de Tortugas de Ras al Jinz, o la ciudad de Sur y un trayecto en coche hasta pasado Ras al Hadd",
  "season": "La reserva organiza visitas guiadas a las tortugas todas las noches. Su jefe de guías sitúa la temporada de anidación de junio a octubre, y en invierno salen a la playa menos tortugas. La reserva indica de mayo a septiembre como la mejor época para ver crías, y califica el clima de Ras al Hadd de agradable todo el año, con una media de 25 °C a 36 °C en verano.",
  "cta": "Reserva una habitación en la Reserva de Tortugas de Ras al Jinz, o la visita nocturna con una habitación en Sur, y luego planifica en torno a ello la tarde en Sur y la carretera de la costa de vuelta.",
- "stayText": "Compara habitaciones en {places}. Duerme en Ras al Jinz para hacer las dos visitas a las tortugas, o en Sur para la ciudad y la visita nocturna.",
+ "stayText": "Compara habitaciones en {places}. Duerme en Ras al Jinz para hacer las dos visitas a las tortugas sin conducir de noche, o en Sur para la ciudad.",
  "keywords": [
   "reserva de tortugas de Ras al Jinz",
   "entradas Ras al Jinz",
@@ -36,7 +36,7 @@
    "title": "Dormir en la reserva o en Sur",
    "paragraphs": [
     "**Duerme en la reserva** si las tortugas son el motivo del viaje. La Reserva de Tortugas de Ras al Jinz tiene 17 habitaciones propias dobles o con dos camas y aire acondicionado y dos habitaciones con literas, además de 15 ecotiendas con aire acondicionado en una pequeña colina cercana, todas con baño propio. Sus tarifas incluyen el desayuno bufé, las dos visitas a las tortugas y el centro de visitantes, y varían según la temporada y el día de la semana. Así, la visita del amanecer queda a un corto paseo de tu habitación.",
-    "**Duerme en Sur** si quieres la ciudad y sus restaurantes, o si la reserva está llena. Desde Sur conduces hasta pasado Ras al Hadd, a unos 35 km del centro de la ciudad, para la visita de las 21:00, y vuelves después, a oscuras, así que conduce despacio; pocos lectores querrán repetir el trayecto también para la visita de las 05:00.",
+    "**Duerme en Sur** solo si la reserva está llena o si quieres la ciudad y sus restaurantes. Desde Sur conduces, pasado Ras al Hadd, hasta la reserva, a unos 35 km del centro de la ciudad, para la visita de las 21:00, y vuelves después, a oscuras. Alemania desaconseja conducir de noche fuera de Muscat, y los camellos y las cabras se meten en estas carreteras, así que conduce muy despacio o renuncia a la visita; pocos lectores querrán repetir el trayecto también para la visita de las 05:00.",
     "Nuestra [guía de dónde alojarse](oman/where-to-stay-oman) recoge hoteles en Sur con sus tarifas, y la [ruta de siete días](oman/oman-7-days) sitúa esta noche entre Wahiba Sands y la carretera de la costa de vuelta a Muscat."
    ]
   },
@@ -96,7 +96,7 @@
   },
   {
    "q": "¿Me alojo en la reserva o en Sur?",
-   "a": "En la reserva, si las tortugas son el motivo de tu viaje: el desayuno y las dos visitas están incluidos y la visita del amanecer empieza a la puerta de tu habitación. Alójate en Sur por sus restaurantes y la ciudad, y conduce hasta pasado Ras al Hadd para la visita nocturna."
+   "a": "En la reserva, si las tortugas son el motivo de tu viaje: el desayuno y las dos visitas están incluidos y la visita del amanecer empieza a la puerta de tu habitación. Alójate en Sur por sus restaurantes y la ciudad, pero entonces la visita nocturna termina con un trayecto de vuelta a oscuras, algo que Alemania desaconseja fuera de Muscat."
   },
   {
    "q": "¿Puedo hacer fotos de las tortugas?",
@@ -144,7 +144,7 @@
   },
   {
    "name": "La ciudad de Sur",
-   "note": "La ciudad de los dhows, para los restaurantes, con un trayecto en coche hasta pasado Ras al Hadd para la visita nocturna."
+   "note": "La ciudad de los dhows, para los restaurantes; la visita nocturna termina entonces con 35 km de vuelta en coche a oscuras."
   }
  ],
  "offers": [
@@ -262,6 +262,10 @@
   {
    "label": "Experience Oman (Ministerio de Patrimonio y Turismo): paquete de excursión a Sur y Wadi Shab",
    "supports": "Los visitantes cruzan el remanso en una barca de pescadores y luego caminan unos 45 minutos desde la carretera principal hasta la poza de Wadi Shab."
+  },
+  {
+   "label": "Ministerio Federal de Asuntos Exteriores de Alemania: recomendaciones de viaje y seguridad para Omán (en alemán)",
+   "supports": "Mayor riesgo de accidentes fuera del área metropolitana de Muscat, sobre todo de noche, en parte por los camellos sueltos; se aconseja evitar conducir de noche fuera de Muscat (situación a 29 de noviembre de 2026)"
   }
  ],
  "airport": {
@@ -296,9 +300,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

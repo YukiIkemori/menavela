@@ -73,7 +73,7 @@
    "title": "Tulli: käteinen, kamerat, droonit ja lääkkeet",
    "paragraphs": [
     "Saat viedä maahan tai maasta enintään EGP 5 000 Egyptin puntina. Ulkomaiselle valuutalle ei ole rajaa, mutta yli USD 10 000 tai vastaava summa on ilmoitettava saapuessa; sen ylittäviä summia voi viedä maasta uudelleen vain, jos ne on ilmoitettu. [Raha-opas](egypt/money-egypt) kertoo korteista, pankkiautomaateista ja siitä, kuinka paljon käteistä kannattaa kantaa mukana.",
-    "Ilmoita arvokas elektroniikka ja tallennuslaitteet saapuessasi. Drooneja ei saa tuoda maahan ilman Egyptin siviili-ilmailuviranomaisen ennakkolupaa: tulli takavarikoi ne, ja omistajat voidaan pidättää ja asettaa syytteeseen. Ilman televiestintäministeriön lupaa satelliittipuhelimet, radiolaitteet ja radiopuhelimet todennäköisesti takavarikoidaan. Sama koskee sukellusdrooneja, kaukoputkia ja joitakin GPS-laitteita.",
+    "Ilmoita arvokas elektroniikka ja tallennuslaitteet saapuessasi. Drooneja ei saa tuoda maahan ilman Egyptin puolustusministeriön ennakkohyväksyntää. Tammikuussa 2026 annetun tullikiertokirjeen jälkeen tulli ei luovuta droonia ilman sitä kenellekään, ei myöskään yksityisille matkailijoille. Ilman hyväksyntää tuodut droonit takavarikoidaan, ja omistajat voidaan pidättää ja asettaa syytteeseen. Lentämiseen tarvitaan erillinen lupa siviili-ilmailuministeriöltä, ja sitä voi hakea vasta, kun puolustusministeriö on antanut hyväksyntänsä. Ilman televiestintäministeriön lupaa satelliittipuhelimet, radiolaitteet ja radiopuhelimet todennäköisesti takavarikoidaan. Sama koskee sukellusdrooneja, kaukoputkia ja joitakin GPS-laitteita.",
     "Kuljeta reseptilääkkeet alkuperäispakkauksissaan alkuperäisen reseptin kanssa, ja ota mukaan enintään kolmen kuukauden tarve. Egyptin viranomaiset takavarikoivat huumausaineiksi ja psykotrooppisiksi aineiksi luokiteltavat lääkkeet reseptistä huolimatta, joten kysy lääkäriltäsi vaihtoehdoista ennen matkaa.",
     "Egyptistä lähtiessäsi et saa viedä maasta muinaisesineitä, korallia, simpukankuoria tai kivettynyttä puuta, vaikka kauppa olisi myynyt niitä sinulle avoimesti."
    ]
@@ -82,7 +82,7 @@
    "title": "Rajan terveysmääräykset",
    "paragraphs": [
     "Egypti vaatii keltakuumerokotustodistuksen vähintään yhdeksän kuukauden ikäisiltä matkustajilta, jotka saapuvat keltakuumeriskimaasta tai Eritreasta, Ruandasta, Somaliasta, Tansaniasta tai Sambiasta tai jotka ovat viettäneet niissä yli 12 tuntia kauttakulussa; ilman sitä sinut voidaan pitää karanteenissa enintään kuusi päivää. Jos saavut suoraan Euroopasta, et tarvitse todistusta.",
-    "Kongon demokraattisesta tasavallasta, Keniasta, Nigeristä tai Syyriasta saapuvien matkustajien on osoitettava saaneensa poliorokotuksen aikaisintaan 12 kuukautta ja viimeistään neljä viikkoa ennen maahantuloa, merkittynä kansainväliseen rokotustodistukseen.",
+    "Saksan matkustustiedotteen mukaan Kongon demokraattisesta tasavallasta, Keniasta, Nigeristä tai Syyriasta saapuvien matkustajien on osoitettava saaneensa poliorokotuksen aikaisintaan 12 kuukautta ja viimeistään neljä viikkoa ennen maahantuloa, merkittynä kansainväliseen rokotustodistukseen. Luettelo muuttuu polioepidemioiden mukaan, ja lähteet poikkeavat toisistaan: EgyptAirin vuoden 2024 tiedotteessa mainittiin lisäksi Afganistan, Pakistan, Malawi, Mosambik ja Madagaskar, ja se koski näissä maissa asuvia sekä vierailijoita, jotka olivat oleskelleet niissä yli neljä viikkoa. Jos olet oleskellut maassa, jossa on poliotapauksia, tarkista voimassa oleva sääntö lentoyhtiöltäsi tai Egyptin suurlähetystöstä ennen lentoa.",
     "Suositelluista rokotuksista, helteestä, vedestä ja matkavakuutuksesta kerrotaan [terveys- ja turvallisuusoppaassa](egypt/health-and-safety-egypt)."
    ]
   },
@@ -180,6 +180,18 @@
   {
    "label": "Adventure Travel Trade Association (alan ammattilehden uutinen): Egyptin viisumimaksujen muutos tammikuusta 2027",
    "supports": "Lehtiuutinen (24. syyskuuta 2026; lähteinä viisumiuutissivusto ja egyptiläisten matkatoimistojen kiertokirje) Egyptin maahantuloviisumien maksujen muutoksesta 1. tammikuuta 2027 alkaen; sähköisen viisumin virallisia hintoja ei ollut päivitetty. Mainitaan vain uutisen olemassaolon vuoksi, ei minkään luvun lähteenä."
+  },
+  {
+   "label": "Egyptin tullilaitos: tuontivalvontaa koskeva kiertokirje nro 2/2026 (arabiaksi)",
+   "supports": "Päivätty 10. tammikuuta 2026: tulli ei saa luovuttaa drooneja millekään ministeriölle, viranomaiselle, yritykselle tai yksityis- tai luonnolliselle henkilölle muuten kuin puolustusministeriön hyväksynnän jälkeen; laittoman tuonnin vastaista tarkastusta tiukennetaan."
+  },
+  {
+   "label": "Siviili-ilmailuministeriö: usein kysytyt kysymykset (arabiaksi)",
+   "supports": "Kun tuot droonin ulkomailta henkilökohtaiseen käyttöön, hae lupaa puolustusministeriöltä (mod.gov.eg); sen hyväksynnän jälkeen hae droonin lentolupaa siviili-ilmailuministeriön asiakaspalvelukeskuksesta."
+  },
+  {
+   "label": "EgyptAir: matkustajia koskevat terveysvaatimukset (vuoden 2024 tiedote)",
+   "supports": "Tiedote päivätty 3. lokakuuta 2024: polioviruksen riskimaat Afganistan, Malawi, Mosambik, Pakistan, Madagaskar ja Kongon demokraattinen tasavalta; näissä asuvat ja yli 4 viikkoa oleskelleet vierailijat tarvitsevat bOPV- tai IPV-annoksen 4 viikkoa – 12 kuukautta ennen matkaa Egyptiin, merkittynä kansainväliseen todistukseen."
   }
  ],
  "airport": {
@@ -211,7 +223,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

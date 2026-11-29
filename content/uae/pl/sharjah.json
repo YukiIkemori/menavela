@@ -1,7 +1,7 @@
 {
  "lang": "pl",
  "source": "sharjah",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Szardża",
  "province": "Szardża",
  "title": "Szardża z Dubaju: stary fort, muzea i suki",
@@ -41,7 +41,7 @@
   {
    "title": "Meczety, Blue Souk i laguna o zmierzchu",
    "paragraphs": [
-    "Nowsze oblicze Szardży skupia się wokół Khalid Lagoon. **Al Noor Mosque**, przy Buhaira Corniche, ma kaskadowo ułożone kopuły i dwa minarety w stylu osmańskim, a jej wnętrze zdobi kaligrafia z wersetami Koranu. Niemuzułmanie mogą wejść do środka z przewodnikiem, a przy wejściu oferuje się tradycyjny strój emiracki. Rozkład zwiedzania nie jest publikowany, więc podczas jednodniowej wycieczki zaplanuj oglądanie meczetu z Corniche. Po zmroku meczet jest podświetlony, co czyni go jednym z popularnych wieczornych przystanków w mieście.",
+    "Nowsze oblicze Szardży skupia się wokół Khalid Lagoon. **Al Noor Mosque**, przy Buhaira Corniche, ma kaskadowo ułożone kopuły i dwa minarety w stylu osmańskim, a jej wnętrze zdobi kaligrafia z wersetami Koranu. Niemuzułmanie mogą wejść do środka z przewodnikiem, a przy wejściu oferuje się tradycyjny strój emiracki. Urząd turystyki Szardży podaje, że Sharjah Centre for Cultural Communication prowadzi zwiedzanie w poniedziałki o 10:00, trwające około godziny. Sprawdź to przed wizytą; w inne dni oglądaj meczet z Corniche. Po zmroku meczet jest podświetlony, co czyni go jednym z popularnych wieczornych przystanków w mieście.",
     "**Central Souk**, nazywany też Blue Souk, leży między King Faisal Road a Khalid Lagoon. Budynek pokryty niebieskimi płytkami widnieje na banknocie AED 5 i mieści ponad 600 sklepów na dwóch poziomach, w których kupisz wszystko, od zegarków i ubrań po pamiątki: na górnym poziomie dywany, kilimy i rękodzieło, a od strony laguny rząd sklepów z biżuterią beduińską i złotem. Jest otwarty codziennie do 22:00.",
     "**Al Qasba** to kilometrowy kanał między Khalid Lagoon a Al Khan Lagoon, otoczony kawiarniami i restauracjami, z Maraya Art Centre i rejsami abrą po wodzie. **Al Noor Island**, po drugiej stronie laguny naprzeciwko meczetu, ma Butterfly House z ponad 500 gatunkami motyli, ogrody i wieczorne instalacje świetlne.",
     "**Sharjah Mosque**, największy meczet emiratu, otwarto w 2019 roku i mieści ponad 25 000 wiernych. Ma przestrzenie dla odwiedzających niemuzułmanów, bibliotekę i ścieżkę spacerową wokół budynku. Meczet leży około 20 minut jazdy samochodem od miasta, więc lepiej pasuje do dnia z taksówką niż do dnia z autobusem."
@@ -109,7 +109,7 @@
   },
   {
    "q": "Czy niemuzułmanie mogą zwiedzać Al Noor Mosque?",
-   "a": "Tak, z przewodnikiem; rozkład zwiedzania nie jest publikowany, więc zapytaj w meczecie. Przy wejściu oferuje się tradycyjny strój emiracki, a meczet stoi przy Buhaira Corniche nad Khalid Lagoon."
+   "a": "Tak, z przewodnikiem; urząd turystyki Szardży podaje zwiedzanie w poniedziałki o 10:00, trwające około godziny; sprawdź to przed wizytą. Przy wejściu oferuje się tradycyjny strój emiracki, a meczet stoi przy Buhaira Corniche nad Khalid Lagoon."
   }
  ],
  "food": [
@@ -233,6 +233,10 @@
   {
    "label": "Visit Sharjah: kulinarny przewodnik po Szardży",
    "supports": "Al Arsa Cafe w Souq Al Arsah, najstarszym suku Szardży: biryani, dal i chana gotowane w dużych garnkach, popularne wśród miejscowych pracowników na herbatę; lokal Al Fanar w Szardży w Al Majaz z widokiem na Khalid Lagoon, serwujący machboos, saloonę i harees."
+  },
+  {
+   "label": "Visit Sharjah (Urząd ds. Rozwoju Handlu i Turystyki Szardży): najczęściej zadawane pytania",
+   "supports": "Sharjah Centre for Cultural Communication (SCCC) organizuje zwiedzanie Al Noor Mosque przy Buhaira Corniche z przewodnikiem w poniedziałki o 10:00; zwiedzanie trwa około godziny."
   }
  ],
  "airport": {
@@ -263,9 +267,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

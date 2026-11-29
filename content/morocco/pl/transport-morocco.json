@@ -1,14 +1,14 @@
 {
  "lang": "pl",
  "source": "transport-morocco",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Transport w Maroku",
  "province": "Maroko",
  "title": "Transport w Maroku: Al Boraq, pociągi ONCF, autobusy CTM i drogi",
  "description": "Jak poruszać się po Maroku: Al Boraq i pociągi ONCF, autokary CTM do Szafszawanu i na południe, grands taxis, kierowcy, wynajem aut, loty i tramwaje.",
  "searchIntent": "jak poruszać się po Maroku: szybki pociąg Al Boraq Tanger Rabat Casablanca, pociągi ONCF do Marrakeszu i Fezu, autobus CTM do Szafszawanu, grand taxi, kierowca do Merzougi, zasady wynajmu samochodu, loty krajowe",
  "intro": "Marokańskie pociągi dobrze radzą sobie na prostych odcinkach: Al Boraq jeździ z dużą prędkością z Tangeru do Casablanki, a konwencjonalne pociągi ONCF docierają do Marrakeszu, Fezu i Meknesu. Miejsca, które sprawiają, że pierwsza podróż zapada w pamięć, leżą jednak z dala od torów: Szafszawan w górach Rif, Essaouira nad Atlantykiem oraz kasby i wydmy południa. Ten przewodnik porządkuje, które odcinki pokonać pociągiem, które autokarem, a kiedy warto wziąć samochód z kierowcą lub polecieć samolotem.",
- "answer": "Między dużymi miastami jedź pociągiem: Al Boraq pokonuje trasę Tanger–Casablanca w 2 h 10 min, a Tanger–Rabat w 1 h 20 min, a pociągi ONCF Al Atlas jadą dalej do Marrakeszu i Fezu; sprawdź godziny i ceny na swój dzień na oncf-voyages.ma. Do Szafszawanu (Rabat–Szafszawan od MAD 135, 11 kursów dziennie, około 6 godzin) i Essaouiry (Marrakesz–Essaouira, około pięciu kursów dziennie, od MAD 205 w jedną stronę) jedź autokarami CTM. Na Saharę weź samochód z kierowcą lub wycieczkę: wspólne trzydniowe wycieczki między Fezem a Marrakeszem są wystawione na TourRadar za USD 274 od osoby. Ouarzazate leży 194,1 km i około 3 h 45 min drogą od Marrakeszu, a Royal Air Maroc lata na trasie Casablanca–Ouarzazate z biletami w obie strony w klasie ekonomicznej od MAD 840.",
+ "answer": "Między dużymi miastami jedź pociągiem: Al Boraq pokonuje trasę Tanger–Casablanca w 2 h 10 min, a Tanger–Rabat w 1 h 20 min, a pociągi ONCF Al Atlas jadą dalej do Marrakeszu i Fezu; sprawdź godziny i ceny na swój dzień na oncf-voyages.ma. Do Szafszawanu (Rabat–Szafszawan od MAD 135, 11 kursów dziennie, około 6 godzin) i Essaouiry (Marrakesz–Essaouira, około pięciu kursów dziennie, od MAD 205 w jedną stronę) jedź autokarami CTM. Merzouga, wioska przy wydmach Erg Chebbi, leży w pasie 20 km wzdłuż granicy z Algierią, w którym Kanada odradza wszelkie podróże, więc najpierw sprawdź zalecenia własnego rządu i swoje ubezpieczenie. Na Saharę weź samochód z kierowcą lub wycieczkę: wspólne trzydniowe wycieczki między Fezem a Marrakeszem są wystawione na TourRadar za USD 274 od osoby. Ouarzazate leży 194,1 km i około 3 h 45 min drogą od Marrakeszu, a Royal Air Maroc lata na trasie Casablanca–Ouarzazate z biletami w obie strony w klasie ekonomicznej od MAD 840.",
  "duration": "Pociągi, autokary, taksówki i kierowcy na trasę od 7 do 10 dni z Tangeru lub Casablanki do Fezu, Marrakeszu i na Saharę",
  "base": "Casablanca lub Tanger na przyjazd; Fez i Marrakesz jako końcowe stacje kolei na północy i na południu",
  "season": "Pociągi i autokary kursują przez cały rok; ONCF zmienia rozkłady w czasie ramadanu oraz na czas budowy linii dużych prędkości Kenitra–Marrakesz.",
@@ -58,7 +58,7 @@
    "paragraphs": [
     "Visit Morocco, narodowy urząd turystyczny, podaje poniższe odległości i czasy jazdy między miejscami na klasycznej trasie; dwa wiersze dotyczące Merzougi to własne dane Merzouga Luxury Desert Camps dla dojazdu do ich obozu. Zaplanuj dodatkowy czas na postoje, górskie drogi i ruch w miastach.",
     "| Droga | Odległość | Czas jazdy |\n| --- | --- | --- |\n| Casablanca–Rabat | 86,9 km | 1 h 00 min |\n| Rabat–Fez | 207,1 km | 2 h 16 min |\n| Fez–Szafszawan | 194 km | 3 h 24 min |\n| Tanger–Szafszawan | 112,4 km | 2 h 11 min |\n| Marrakesz–Ouarzazate | 194,1 km | 3 h 45 min |\n| Z Fezu do obozu w Merzoudze | Około 470 km | Około 8 h |\n| Z Marrakeszu do obozu w Merzoudze | Około 565 km | Około 9 h |",
-    "Na południu najwięcej czasu oszczędza samochód z kierowcą lub wycieczka. Do [Ouarzazate](morocco/ouarzazate-and-ait-ben-haddou) jest z Marrakeszu pół dnia drogi przez Wysoki Atlas. Merzouga leży za Errachidią, na skraju wydm Erg Chebbi, cały dzień drogi z Fezu lub Marrakeszu. Wycieczki na pustynię między Fezem a Marrakeszem trwają trzy dni, z dwiema nocami po drodze, jedną w obozie na wydmach, a drugą w miejscu, które wyznacza organizator. Wspólne trzydniowe wycieczki są wystawione na TourRadar za USD 274 od osoby, a prywatne za USD 531 od osoby. Za prywatny samochód Kasbah du Toubkal podaje EUR 90 za samochód dla maksymalnie czterech osób, w jedną stronę między Marrakeszem a Imlilem, oddalonym o 65 km; na pustynię zapytaj kierowców o cenę za dzień albo za całą trasę, zanim zarezerwujesz. Nasz [przewodnik po Merzoudze i Saharze](morocco/merzouga-and-the-sahara) porównuje obie możliwości.",
+    "Na południu najwięcej czasu oszczędza samochód z kierowcą lub wycieczka. Do [Ouarzazate](morocco/ouarzazate-and-ait-ben-haddou) jest z Marrakeszu pół dnia drogi przez Wysoki Atlas. Merzouga leży za Errachidią, na skraju wydm Erg Chebbi, cały dzień drogi z Fezu lub Marrakeszu. Merzouga i jej pustynne obozy leżą w pasie 20 km wzdłuż granicy z Algierią, w którym Kanada odradza wszelkie podróże; inne rządy mają odmienne zalecenia, więc przed rezerwacją sprawdź zalecenia własnego rządu, swoje ubezpieczenie podróżne i dokładne położenie obozu. Niemcy podają, że wycieczki na pustynię do Erg Chebbi można odbywać z lokalnym organizatorem, najlepiej w grupie. Wycieczki na pustynię między Fezem a Marrakeszem trwają trzy dni, z dwiema nocami po drodze, jedną w obozie na wydmach, a drugą w miejscu, które wyznacza organizator. Wspólne trzydniowe wycieczki są wystawione na TourRadar za USD 274 od osoby, a prywatne za USD 531 od osoby. Za prywatny samochód Kasbah du Toubkal podaje EUR 90 za samochód dla maksymalnie czterech osób, w jedną stronę między Marrakeszem a Imlilem, oddalonym o 65 km; na pustynię zapytaj kierowców o cenę za dzień albo za całą trasę, zanim zarezerwujesz. Nasz [przewodnik po Merzoudze i Saharze](morocco/merzouga-and-the-sahara) porównuje obie możliwości.",
     "Grands taxis to wspólne samochody dalekobieżne, które czekają na postoju taksówek w mieście i odjeżdżają, gdy się zapełnią. Wypełniają luki między miejscowościami, do których autokary jeżdżą rzadko; uzgodnij cenę za miejsce na postoju, zanim wsiądziesz. Rząd Wielkiej Brytanii zauważa, że taksówkarze czasem przekraczają prędkość i ignorują przepisy ruchu drogowego, zwłaszcza w dużych miastach."
    ]
   },
@@ -84,7 +84,7 @@
     "**Przylot do Casablanki (CMN):** pociąg wahadłowy z lotniska do Casablanki, a potem Al Boraq na północ albo pociąg Al Atlas do Marrakeszu lub Fezu.",
     "**Rabat lub Tanger → Szafszawan:** autokar CTM, zarezerwowany na ctm.ma.",
     "**Szafszawan → Fez:** 194 km i około 3 h 24 min drogą, autokarem lub prywatnym samochodem.",
-    "**Fez → Merzouga → Marrakesz:** prywatny kierowca lub trzydniowa wycieczka na pustynię, z nocą w obozie na wydmach.",
+    "**Fez → Merzouga → Marrakesz:** prywatny kierowca lub trzydniowa wycieczka na pustynię, z nocą w obozie na wydmach; najpierw sprawdź podane wyżej zalecenia dotyczące granicy z Algierią.",
     "**Marrakesz → Casablanca lub Tanger:** pociąg Al Atlas, z przesiadką na Al Boraq na północ."
    ]
   }
@@ -100,7 +100,7 @@
   },
   {
    "q": "Jak dostać się z Fezu lub Marrakeszu do Merzougi?",
-   "a": "Jedź z prywatnym kierowcą albo w ramach wycieczki na pustynię. Według Merzouga Luxury Desert Camps ich obóz na wydmach leży około 470 km i 8 godzin drogą od Fezu oraz około 565 km i 9 godzin od Marrakeszu. Z Marrakeszu trasa przecina Wysoki Atlas do Ouarzazate (194,1 km, około 3 h 45 min), a wycieczki trwają trzy dni z dwiema nocami po drodze."
+   "a": "Jedź z prywatnym kierowcą albo w ramach wycieczki na pustynię, po sprawdzeniu zaleceń dotyczących granicy: Merzouga i jej obozy leżą w pasie 20 km wzdłuż granicy z Algierią, w którym Kanada odradza wszelkie podróże, a inne rządy mają odmienne zalecenia. Według Merzouga Luxury Desert Camps ich obóz na wydmach leży około 470 km i 8 godzin drogą od Fezu oraz około 565 km i 9 godzin od Marrakeszu. Z Marrakeszu trasa przecina Wysoki Atlas do Ouarzazate (194,1 km, około 3 h 45 min), a wycieczki trwają trzy dni z dwiema nocami po drodze."
   },
   {
    "q": "Czy mogę zwrócić bilet na autobus CTM?",
@@ -222,6 +222,14 @@
   {
    "label": "ONCF: przewodnik pasażera Al Atlas",
    "supports": "Strona rezerwacji online ONCF z godzinami, cenami i biletami kolejowymi to www.oncf-voyages.ma (s. 9)"
+  },
+  {
+   "label": "Rząd Kanady (travel.gc.ca): zalecenia dla podróżnych do Maroka",
+   "supports": "Unikaj wszelkich podróży w pasie 20 km od granicy z Algierią (obecność wojska, niestabilna sytuacja bezpieczeństwa, dokładny przebieg granicy trudno ustalić); granica jest zamknięta."
+  },
+  {
+   "label": "Niemieckie Federalne Ministerstwo Spraw Zagranicznych: Marokko, Reise- und Sicherheitshinweise",
+   "supports": "Unikaj regionu przygranicznego z Algierią, z wyjątkiem tras turystycznych; wycieczki na pustynię do Erg Chebbi na południe od Merzougi można odbywać z lokalnym organizatorem, najlepiej w grupie; przed każdym wyjazdem sprawdź u organizatora aktualną sytuację bezpieczeństwa."
   }
  ],
  "airport": {
@@ -250,15 +258,15 @@
    "caption": "Grands taxis czekające na postoju taksówek zbiorowych w Tiznicie, na południu Maroka"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "W marcu 2010 roku pojechałem pociągiem z Casablanki do Marrakeszu pierwszą klasą. Pociągi odjeżdżały co godzinę lub dwie, przedział miał sześć miejsc i we dwójkę mieliśmy go tylko dla siebie, a podróż trwała około trzech i pół godziny. Maroko opuściłem w ciągu jednego długiego dnia: lot o 05:45 z Ouarzazate do Casablanki, autokar od 09:00 do 15:00 do Tangeru i szybki prom o 16:00, który płynął dwie godziny do Algeciras w Hiszpanii. Było już wtedy za późno na dalszy pociąg do Grenady, więc przenocowałem w Algeciras.",
   "alt": "Yuki Ikemori jedzący kanapkę w przedziale pierwszej klasy w pociągu z Casablanki do Marrakeszu"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

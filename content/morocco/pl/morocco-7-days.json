@@ -1,14 +1,14 @@
 {
  "lang": "pl",
  "source": "morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Maroko w 7 dni",
  "province": "Marrakesz-Safi, Draa-Tafilalet i Fez-Meknes",
  "title": "Maroko w 7 dni: Marrakesz, Sahara w Merzoudze i Fez",
  "description": "Siedem dni i sześć nocy z Marrakeszu przez Wysoki Atlas do obozu na pustyni w Merzoudze i dalej do Fezu: noclegi, wycieczka na pustynię i riady.",
  "searchIntent": "Zaplanuj siedem dni w Maroku z Marrakeszu do Fezu z nocą na Saharze w Merzoudze: noclegi, wycieczka na pustynię, hotele i co zobaczyć każdego dnia",
  "intro": "Siedem dni wystarczy na dwie wielkie medyny Maroka i noc na Saharze, jeśli podróżujesz w jednym kierunku. Lądujesz w Marrakeszu, przejeżdżasz przez Wysoki Atlas przełęczą Tizi n'Tichka do kasb na południu, śpisz jedną noc w drodze, w miejscu, które wyznacza organizator, a potem w obozie wśród wydm Erg Chebbi w [Merzoudze](morocco/merzouga-and-the-sahara) i kończysz w [Fezie](morocco/fes), skąd lecisz do domu. Trzy dni w drodze to serce podróży i najłatwiej zarezerwować je jako jedną wycieczkę.",
- "answer": "Zarezerwuj sześć nocy: dwie w Marrakeszu, dwie podczas trzydniowej wycieczki na pustynię z Marrakeszu do Fezu i dwie w Fezie, a w dniu 7 wróć do domu samolotem z Fezu. Wycieczka obejmuje noce 3 i 4: noc w drodze, w miejscu, które wyznacza organizator, i noc w pustynnym obozie w Merzoudze. Najpierw zarezerwuj lot z przylotem do Marrakeszu (RAK) i wylotem z Fezu (FEZ), a potem wycieczkę; wspólna trzydniowa wycieczka z Marrakeszu do Fezu jest wystawiona na TourRadar od około USD 312 za osobę. W Marrakeszu bilet standardowy do Jardin Majorelle kosztuje MAD 170, a ogród sprzedaje bilety wyłącznie online. Dla dwóch osób dzielących pokój siedem dni na miejscu kosztuje około MAD 20 900, czyli około MAD 10 500 na osobę: wycieczka, cztery noce w riadach, taksówka z lotniska w Marrakeszu, bilety wstępu w Marrakeszu, posiłki każdego dnia, karta SIM dla każdego i 10% rezerwy. Loty i transfer na lotnisko w Fezie są dodatkowo płatne.",
+ "answer": "Zarezerwuj sześć nocy: dwie w Marrakeszu, dwie podczas trzydniowej wycieczki na pustynię z Marrakeszu do Fezu i dwie w Fezie, a w dniu 7 wróć do domu samolotem z Fezu. Wycieczka obejmuje noce 3 i 4: noc w drodze, w miejscu, które wyznacza organizator, i noc w pustynnym obozie w Merzoudze. Merzouga i jej pustynne obozy leżą w pasie 20 km wzdłuż granicy z Algierią, w którym Kanada odradza wszelkie podróże; inne rządy mają odmienne zalecenia, więc przed rezerwacją sprawdź zalecenia własnego rządu, swoje ubezpieczenie podróżne i dokładne położenie obozu. Najpierw zarezerwuj lot z przylotem do Marrakeszu (RAK) i wylotem z Fezu (FEZ), a potem wycieczkę; wspólna trzydniowa wycieczka z Marrakeszu do Fezu jest wystawiona na TourRadar od około USD 312 za osobę. W Marrakeszu bilet standardowy do Jardin Majorelle kosztuje MAD 170, a ogród sprzedaje bilety wyłącznie online. Dla dwóch osób dzielących pokój siedem dni na miejscu kosztuje około MAD 20 900, czyli około MAD 10 500 na osobę: wycieczka, cztery noce w riadach, taksówka z lotniska w Marrakeszu, bilety wstępu w Marrakeszu, posiłki każdego dnia, karta SIM dla każdego i 10% rezerwy. Loty i transfer na lotnisko w Fezie są dodatkowo płatne.",
  "duration": "7 dni / 6 nocy: Marrakesz 2, wycieczka na pustynię 2 (noc w drodze, potem pustynny obóz w Merzoudze), Fez 2",
  "base": "Noce 1–2 w medynie Marrakeszu; noc 3 w drodze, w miejscu, które wyznacza organizator, i noc 4 w obozie na wydmach Erg Chebbi, obie w ramach wycieczki; noce 5–6 w medynie Fezu",
  "season": "Najlepiej od marca do maja i od września do listopada. Latem dni na pustyni są bardzo gorące, a zimą noce w obozie są zimne, a na przełęczy Tizi n'Tichka może padać śnieg.",
@@ -303,7 +303,7 @@
   },
   {
    "label": "Rząd Kanady (travel.gc.ca): ostrzeżenia dla podróżujących do Maroka",
-   "supports": "Kanada odradza wszelkie podróże w pasie 20 km od granicy z Algierią."
+   "supports": "Unikaj wszelkich podróży w pasie 20 km od granicy z Algierią (obecność wojska, niestabilna sytuacja bezpieczeństwa, dokładny przebieg granicy trudno ustalić); granica jest zamknięta."
   }
  ],
  "airport": {
@@ -334,8 +334,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

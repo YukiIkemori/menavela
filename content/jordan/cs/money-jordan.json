@@ -33,7 +33,7 @@
    "title": "Směna peněz",
    "paragraphs": [
     "Nejsnáze se mění americké dolary a eura. Peníze mění velké banky, směnárny a většina hotelů a směnárenské přepážky jsou na letištích i na pozemních hranicích. Pouličním směnárníkům se vyhněte. Hotovost a cennosti v hodnotě přes JOD 10 000 přihlaste při příjezdu na formuláři přeshraničního prohlášení jordánské celní správy.",
-    "Jednorázové vízum stojí JOD 40, platí se v jordánských dinárech a umožňuje pobyt na jeden měsíc. Na letištích jsou směnárny a bankomaty a podle Německa se obvykle přijímá i karta. Pokud nemáte Jordan Pass, vyberte nebo vyměňte si JOD 40, než se postavíte do fronty. [Průvodce vstupem](jordan/entry-jordan) vysvětluje, kdy Jordan Pass nahradí poplatek za vízum."
+    "Jednorázové vízum stojí JOD 40, platí se v jordánských dinárech. Návštěvníci nyní dostávají pobyt na tři měsíce, vyznačený razítkem na hranici. Na letištích jsou směnárny a bankomaty a podle Německa se obvykle přijímá i karta. Pokud nemáte Jordan Pass, vyberte nebo vyměňte si JOD 40, než se postavíte do fronty. [Průvodce vstupem](jordan/entry-jordan) vysvětluje, kdy Jordan Pass nahradí poplatek za vízum."
    ]
   },
   {
@@ -54,7 +54,7 @@
    "title": "Co platíte v hotovosti",
    "paragraphs": [
     "**Výjezdní daň:** JOD 10 v hotovosti na každé pozemní hranici při odjezdu; na letištích se neplatí.",
-    "**Taxi:** žlutá taxi mají taxametry, které po 23:00 ne vždy běží; bílá servisní taxi jsou sdílená a obvykle jezdí po pevných trasách. Na letišti královny Alii stanovuje ceny taxi Komise pro regulaci pozemní dopravy a jsou vyvěšené na stanovištích; Jordan Tourism Board uvádí jízdu do centra Ammánu asi za JOD 15 a 30 až 45 minut. Jordan Tourism Board uvádí autobus Sariyah Airport Express za JOD 3, proto si na první jízdu nechte drobné dinárové bankovky. [Průvodce dopravou](jordan/transport-jordan) popisuje autobusy a taxi mezi městy.",
+    "**Taxi:** žlutá taxi mají taxametry, které po 23:00 ne vždy běží; bílá servisní taxi jsou sdílená a obvykle jezdí po pevných trasách. Na letišti královny Alii stanovuje ceny taxi Komise pro regulaci pozemní dopravy a jsou vyvěšené na stanovištích; zveřejněná tabulka regulátora uvádí JOD 21,50 do centra Ammánu, na Džabal Ammán a Džabal al-Husajn, ale platí cena vyvěšená na stanovišti. Autobus Sariyah Airport Express stojí JOD 3,40 a přijímá karty Visa; přesto si nechte i drobné dinárové bankovky. [Průvodce dopravou](jordan/transport-jordan) popisuje autobusy a taxi mezi městy.",
     "**Súky, pouliční jídlo a malé obchody:** hotovost v dinárech, ideálně v drobných bankovkách.",
     "**Pokuty:** podle Spojeného království policie ukládá za dopravní přestupky pokuty na místě od JOD 15 do 150."
    ]
@@ -134,7 +134,7 @@
   },
   {
    "label": "Britské FCDO: podmínky vstupu do Jordánska",
-   "supports": "Výjezdní daň JOD 10 v hotovosti na všech pozemních hranicích; na hranici obvykle bankomaty."
+   "supports": "Výjezdní daň JOD 10 v hotovosti na všech pozemních hranicích; na hranici obvykle bankomaty. Jednorázové návštěvnické vízum JOD 40, platné 3 měsíce; lze ho online prodloužit až na 6 měsíců; test na HIV při pobytu přes 30 dní."
   },
   {
    "label": "Vláda Kanady: cestovní doporučení pro Jordánsko",
@@ -167,6 +167,18 @@
   {
    "label": "Jordan Tourism Board: letiště",
    "supports": "Mezinárodní letiště královny Alii 35 km jižně od Ammánu; taxi do centra Ammánu asi 30–45 minut a asi JOD 15; kyvadlové autobusy každou půlhodinu. Jízdenka na autobus Sariyah JOD 3."
+  },
+  {
+   "label": "Ministerstvo vnitra Jordánska: pobyt na tři měsíce udělovaný na hranici (zpráva, arabsky)",
+   "supports": "Cizincům vstupujícím přes hraniční přechody se uděluje dočasný pobyt na tři měsíce místo jednoho měsíce, vyznačený v pasu na hranici, s výjimkou těch, kdo vstupují na pracovní vízum; dříve jeden měsíc plus prodloužení o dva měsíce na policejní stanici."
+  },
+  {
+   "label": "Sariyah Express: Airport Express",
+   "supports": "Jízdenka JOD 3,4 pro cestující, možnost platby kartou Visa; jízdní řád na stránce; v pátek každou hodinu."
+  },
+  {
+   "label": "Komise pro regulaci pozemní dopravy: ceny letištních taxi (PDF v arabštině)",
+   "supports": "Pevná cena letištního taxi JOD 21,5 do Velkého Ammánu (centrum, Džabal Ammán, Džabal al-Husajn a další čtvrti), JOD 19 do Sahabu, Chirbetu, Naouru, Jadoudy a Mardž al-Hamamu; PDF z února 2018."
   }
  ],
  "airport": {
@@ -198,7 +210,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

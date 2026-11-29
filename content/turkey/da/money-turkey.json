@@ -90,7 +90,7 @@
   {
    "title": "Hvor mange kontanter du må tage ind og ud",
    "paragraphs": [
-    "Der er ingen grænse for, hvor mange kontanter du tager med ind i Tyrkiet. På vej ud skal du angive dem til tolderen, hvis du har mere end TRY 25.000 i lira eller mere end €10.000 eller tilsvarende i udenlandske kontanter; under de beløb kræves ingen angivelse. De to grænser kan ikke lægges sammen: tolden tæller dine lira og udenlandske kontanter sammen mod grænsen og angiver intet særskilt beløb for en blanding, så hvis du har både lira og udenlandske kontanter, er det sikreste at angive det hele på vej ud. Vores [indrejseguide til Tyrkiet](turkey/entry-turkey) har resten af reglerne ved ankomst."
+    "Der er ingen grænse for, hvor mange kontanter du tager med ind i Tyrkiet til din rejse, men kontanter, der skal bruges til at betale en personlig gæld, eller som medbringes som gave, donation, medgift eller arv, må kun komme ind gennem en bank. På vej ud skal du angive dem til tolderen, hvis du har mere end TRY 185.000 i lira eller mere end €10.000 eller tilsvarende i udenlandske kontanter. Grænsen for lira blev hævet fra TRY 25.000 i marts 2025, men nogle af toldens sider viser stadig det gamle beløb; en angivelse koster ingenting. De to grænser kan ikke lægges sammen: tolden tæller dine lira og udenlandske kontanter sammen mod grænsen og angiver intet særskilt beløb for en blanding, så hvis du har både lira og udenlandske kontanter, er det sikreste at angive det hele på vej ud. Vores [indrejseguide til Tyrkiet](turkey/entry-turkey) har resten af reglerne ved ankomst."
    ]
   }
  ],
@@ -121,7 +121,7 @@
   },
   {
    "q": "Hvor mange kontanter må jeg tage ud af Tyrkiet?",
-   "a": "Op til TRY 25.000 i lira eller €10.000 eller tilsvarende i udenlandske kontanter uden angivelse. Over et af beløbene skal du angive dem til tolden, når du rejser ud. De to grænser kan ikke lægges sammen: tolden tæller lira og udenlandske kontanter sammen, så hvis du har begge dele, er det sikreste at angive dem."
+   "a": "Op til TRY 185.000 i lira eller €10.000 eller tilsvarende i udenlandske kontanter uden angivelse. Nogle af toldens sider viser stadig den gamle grænse for lira på TRY 25.000. Over et af beløbene skal du angive dem til tolden, når du rejser ud. De to grænser kan ikke lægges sammen: tolden tæller lira og udenlandske kontanter sammen, så hvis du har begge dele, er det sikreste at angive dem."
   }
  ],
  "food": [],
@@ -182,7 +182,7 @@
   },
   {
    "label": "Handelsministeriet, toldkontrol: ofte stillede spørgsmål (tyrkisk)",
-   "supports": "Rejsende, der tager mere end TRY 25.000 i tyrkiske penge eller mere end EUR 10.000 eller tilsvarende i udenlandske kontanter ud, skal angive det til tolderen, mindre beløb kræver ingen angivelse, og de to beløb kan ikke tages ud samtidig."
+   "supports": "Angiver stadig TRY 25.000 (afløst af beslutning 9595) og EUR 10.000 eller tilsvarende i udenlandske kontanter som grænserne for angivelse ved udrejse; de to beløb kan ikke tages ud samtidig; intet gebyr på angivne kontanter; kontanter til personlig gæld, gaver, donationer, medgift, arv og lignende formål må kun bringes ind gennem banker."
   },
   {
    "label": "Det britiske udenrigsministerium (GOV.UK): indrejsekrav for Tyrkiet",
@@ -247,6 +247,10 @@
   {
    "label": "Kultur- og Turismeministeriet: billettaksterne for 2027 (liste I, via TÜRSAB)",
    "supports": "Priser for udenlandske besøgende i billettaksterne for 2027 (beslutning 208 af 27. august 2026 og 210 af 4. september 2026, ministeriets skrivelse E-21871808-166.06.99-8860139): #183 Efes Örenyeri (Dijital Müze ile birlikte) €45 fra 1.04.2027; #291 Göreme Örenyeri €22 fra 1.04.2027; #156 Ayasofya Tarih ve Deneyim Müzesi €30 fra 1.01.2027."
+  },
+  {
+   "label": "Finans- og Skatteministeriet: beslutning nr. 32 om beskyttelse af den tyrkiske valutas værdi, konsolideret tekst (på tyrkisk, PDF)",
+   "supports": "Art. 3(d): tyrkiske penge over TRY 185.000, der tages ud af landet, er underlagt ministeriets regler; fodnote: præsidentbeslutning 9595 af 14. marts 2025 (Lovtidende 15. marts 2025) erstattede „TRY 25.000“ med „TRY 185.000“."
   }
  ],
  "airport": {
@@ -274,7 +278,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

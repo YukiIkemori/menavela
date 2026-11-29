@@ -73,7 +73,7 @@
    "title": "Tull: kontanter, kameror, drönare och mediciner",
    "paragraphs": [
     "Du får ta med dig upp till EGP 5 000 i egyptiska pund in i eller ut ur landet. Det finns ingen gräns för utländsk valuta, men du måste deklarera mer än USD 10 000, eller motsvarande, vid ankomsten; belopp över det får bara föras ut igen om de har deklarerats. [Guiden till pengar](egypt/money-egypt) går igenom kort, bankomater och hur mycket kontanter du ska ha med dig.",
-    "Deklarera dyr elektronik och inspelningsutrustning vid ankomsten. Drönare får inte föras in utan förhandstillstånd från Egyptens luftfartsmyndighet: tullen beslagtar dem, och ägarna kan gripas och åtalas. Utan godkännande från telekommunikationsministeriet blir satellittelefoner, radioutrustning och walkie-talkies sannolikt beslagtagna. Detsamma gäller för undervattensdrönare, teleskop och vissa GPS-enheter.",
+    "Deklarera dyr elektronik och inspelningsutrustning vid ankomsten. Drönare får inte föras in utan förhandsgodkännande från Egyptens försvarsministerium. Sedan ett tullcirkulär från januari 2026 lämnar tullen inte ut en drönare till någon utan det, inte heller till privatresenärer. Drönare utan godkännande beslagtas, och ägarna kan gripas och åtalas. För att flyga en drönare behövs ett separat tillstånd från luftfartsministeriet, som du kan söka först när försvarsministeriet har godkänt den. Utan godkännande från telekommunikationsministeriet blir satellittelefoner, radioutrustning och walkie-talkies sannolikt beslagtagna. Detsamma gäller för undervattensdrönare, teleskop och vissa GPS-enheter.",
     "Ha receptbelagda mediciner i originalförpackningen tillsammans med originalreceptet, och inte mer än tre månaders förbrukning. Egyptiska myndigheter beslagtar narkotiska och psykotropa läkemedel även med recept, så fråga din läkare om alternativ innan du reser.",
     "När du lämnar Egypten får du inte föra ut antikviteter, koraller, snäckskal eller förstenat trä, även om en butik har sålt dem till dig helt öppet."
    ]
@@ -82,7 +82,7 @@
    "title": "Hälsoregler vid gränsen",
    "paragraphs": [
     "Egypten kräver ett intyg om vaccination mot gula febern av resenärer som är nio månader eller äldre och som kommer från ett land med risk för gula febern eller från Eritrea, Rwanda, Somalia, Tanzania eller Zambia, eller som har tillbringat mer än 12 timmar i transit där; utan intyget kan du hållas i karantän i upp till sex dagar. Kommer du direkt från Europa behöver du inget intyg.",
-    "Resenärer som kommer från Demokratiska republiken Kongo, Kenya, Niger eller Syrien måste visa en poliovaccination som getts mellan 12 månader och fyra veckor före inresan, införd i det internationella vaccinationsintyget.",
+    "Enligt Tysklands reseråd måste resenärer som kommer från Demokratiska republiken Kongo, Kenya, Niger eller Syrien visa en poliovaccination som getts mellan 12 månader och fyra veckor före inresan, införd i det internationella vaccinationsintyget. Listan ändras med polioutbrotten, och källorna skiljer sig åt: ett meddelande från EgyptAir från 2024 nämnde också Afghanistan, Pakistan, Malawi, Moçambique och Madagaskar, för invånare och för besökare som har vistats där mer än fyra veckor. Om du har tillbringat tid i ett land med poliofall, kontrollera den gällande regeln med ditt flygbolag eller en egyptisk ambassad innan du flyger.",
     "För rekommenderade vaccinationer, värme, vatten och reseförsäkring, se [guiden till hälsa och säkerhet](egypt/health-and-safety-egypt)."
    ]
   },
@@ -180,6 +180,18 @@
   {
    "label": "Adventure Travel Trade Association (rapport i branschpressen): ändrade visumavgifter för Egypten från januari 2027",
    "supports": "Pressrapport (24 september 2026, med hänvisning till en nyhetssajt om visum och ett cirkulär från egyptiska resebyråer) om en ändring av Egyptens inresevisumavgifter från 1 januari 2027; de officiella priserna för e-visum hade inte uppdaterats. Citeras bara för att rapporten finns, inte för någon siffra."
+  },
+  {
+   "label": "Egyptens tullmyndighet: cirkulär nr 2 från 2026 om importkontroll (på arabiska)",
+   "supports": "Daterat 10 januari 2026: tullen får inte lämna ut drönare till något ministerium, någon myndighet, något företag eller någon privatperson eller fysisk person utom efter godkännande från försvarsministeriet; skärpt kontroll mot olaglig import."
+  },
+  {
+   "label": "Luftfartsministeriet: vanliga frågor (på arabiska)",
+   "supports": "För att föra in en drönare från utlandet för personligt bruk ansöker du hos försvarsministeriet (mod.gov.eg); efter dess godkännande ansöker du vid luftfartsministeriets kundtjänstcenter om tillstånd att flyga drönaren."
+  },
+  {
+   "label": "EgyptAir: hälsokrav för passagerare (meddelande från 2024)",
+   "supports": "Meddelande daterat 3 oktober 2024: länder med risk för poliovirus är Afghanistan, Malawi, Moçambique, Pakistan, Madagaskar och DR Kongo; invånare och besökare som har vistats där mer än 4 veckor behöver en dos bOPV eller IPV 4 veckor till 12 månader före resan till Egypten, införd i ett internationellt intyg."
   }
  ],
  "airport": {
@@ -211,7 +223,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

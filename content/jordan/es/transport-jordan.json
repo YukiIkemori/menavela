@@ -1,14 +1,14 @@
 {
  "lang": "es",
  "source": "transport-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "El transporte en Jordania",
  "province": "Amán, Ma'an, Áqaba y Balqa",
  "title": "Transporte en Jordania: JETT, coche de alquiler, carreteras y aeropuerto",
  "description": "Muévete por Jordania: bus JETT a Petra, carreteras del Desierto, del Rey y del mar Muerto en coche de alquiler, buses y taxis del aeropuerto, apps y adónde no va el bus.",
  "searchIntent": "cómo moverse por Jordania: horarios y precios del autobús JETT de Amán a Petra, alquiler de coche y normas de circulación, Autopista del Desierto o Carretera del Rey, del aeropuerto Reina Alia a Amán, taxis y Careem o Uber",
  "intro": "Jordania se recorre de punta a punta en un día de coche, y una sola carretera, la Autopista del Desierto, lleva la mayor parte del tráfico desde Amán hacia el sur, hasta Petra. No hay trenes de pasajeros, así que la elección es entre un coche de alquiler y los autocares de JETT, con taxis y traslados para cubrir los huecos. Esta guía da los horarios y las tarifas de JETT, las tres carreteras hacia el sur con sus distancias, las normas de circulación y cómo llegar a los lugares a los que no llega JETT: Wadi Rum, el mar Muerto, Jerash y Madaba.",
- "answer": "Para una semana que incluya Petra, Wadi Rum y el mar Muerto, alquila un coche en el aeropuerto internacional Reina Alia y conduce solo de día. El centro de visitantes de Petra está a unos 209 km del aeropuerto, unas dos horas y media por la Autopista del Desierto, y la gasolina de 90 octanos cuesta JOD 1,080 el litro al precio máximo de noviembre de 2026. KAYAK mostraba allí coches medianos de USD 12 a 22 al día. Sin coche, toma el autocar de JETT de las 06:30 desde la terminal de Abdali, en Amán: llega a Petra a las 10:30 y cuesta JOD 10 la plaza, JOD 11 por adulto en total si reservas en línea en jett.com.jo, y la vuelta sale de Petra a las 17:00. JETT no tiene servicio a Wadi Rum; una lanzadera privada (el Rum Bus) y los taxis unen Wadi Musa y Wadi Rum. JETT no tiene autocar diario al mar Muerto, así que ve en coche o con una excursión de un día.",
+ "answer": "Para una semana que incluya Petra, Wadi Rum y el mar Muerto, alquila un coche en el aeropuerto internacional Reina Alia y conduce solo de día. El centro de visitantes de Petra está a unos 209 km del aeropuerto, unas dos horas y media por la Autopista del Desierto, y la gasolina de 90 octanos cuesta JOD 1,080 el litro al precio máximo de noviembre de 2026. KAYAK mostraba allí coches medianos de USD 12 a 22 al día. Sin coche, toma el autocar de JETT de las 06:30 desde la terminal de Abdali, en Amán: llega a Petra a las 10:30 y cuesta JOD 10 la plaza, JOD 11 por adulto en total si reservas en línea en jett.com.jo, y la vuelta sale de Petra a las 17:00. JETT no tiene autocar entre Petra y Wadi Rum; una lanzadera privada (el Rum Bus) y los taxis unen Wadi Musa y Wadi Rum. JETT no tiene autocar diario al mar Muerto, así que ve en coche o con una excursión de un día.",
  "duration": "Autobuses, coches de alquiler, taxis y traslados para un viaje de 7 a 10 días desde Amán",
  "base": "Amán para la llegada y las terminales de JETT; Wadi Musa (Petra), Wadi Rum y los hoteles del mar Muerto a lo largo de la ruta",
  "season": "Las riadas son un riesgo en los wadis de noviembre a marzo, y en invierno la nieve puede cerrar las carreteras de montaña alrededor de Petra.",
@@ -50,8 +50,8 @@
   {
    "title": "Del aeropuerto Reina Alia a Amán",
    "paragraphs": [
-    "El aeropuerto internacional Reina Alia está a unos 35 km al sur de Amán. El autobús Sariyah Airport Express sale de la acera frente a la terminal de llegadas y circula con un horario regular por los círculos Séptimo, Sexto, Quinto y Cuarto y el Housing Bank Complex hasta la estación de autobuses de Amán Norte. El Jordan Tourism Board dice que salen lanzaderas del aeropuerto hacia la estación de autobuses del centro cada media hora. Para la tarifa y el horario completo, el aeropuerto remite a la web de Sariyah. Para los pasajeros de Royal Jordanian, la aerolínea tiene su propio City Terminal Shuttle cada 30 minutos hasta su terminal cerca del 7th Circle por JOD 4 por pasajero.",
-    "Los taxis del aeropuerto esperan en la acera de llegadas (puerta 2), con un mostrador a la salida de la aduana. Sus tarifas las fija la Comisión Reguladora del Transporte Terrestre y están expuestas en las paradas de taxis. El Jordan Tourism Board calcula el trayecto al centro de Amán en unos JOD 15 y de 30 a 45 minutos; lee el panel antes de subir. Los coches con conductor por app pueden reservarse en el móvil o en un puesto de la puerta 3 de llegadas.",
+    "El aeropuerto internacional Reina Alia está a unos 35 km al sur de Amán. El autobús Sariyah Airport Express sale de la acera frente a la terminal de llegadas y circula con un horario regular por los círculos Séptimo, Sexto, Quinto y Cuarto y el Housing Bank Complex hasta la estación de autobuses de Amán Norte. La propia web de Sariyah indica la tarifa, JOD 3,40, que se puede pagar con tarjeta Visa, y el horario: los autobuses pasan aproximadamente cada media hora durante el día y cada hora los viernes. Para los pasajeros de Royal Jordanian, la aerolínea tiene su propio City Terminal Shuttle cada 30 minutos hasta su terminal cerca del 7th Circle por JOD 4 por pasajero.",
+    "Los taxis del aeropuerto esperan en la acera de llegadas (puerta 2), con un mostrador a la salida de la aduana. Sus tarifas las fija la Comisión Reguladora del Transporte Terrestre y están expuestas en las paradas de taxis. La tabla publicada por el organismo regulador indica JOD 21,50 hasta el centro de Amán, Jabal Amman y Jabal al-Hussein; la tabla es antigua, así que lee el panel de la parada antes de subir. Los coches con conductor por app pueden reservarse en el móvil o en un puesto de la puerta 3 de llegadas.",
     "El aeropuerto está en la carretera principal entre Amán y Áqaba, así que un coche de alquiler recogido allí te deja directamente en la Autopista del Desierto hacia el sur, sin tener que entrar antes en la ciudad."
    ]
   },
@@ -76,8 +76,8 @@
   {
    "title": "Wadi Rum, el mar Muerto, Jerash y Madaba sin coche",
    "paragraphs": [
-    "**[Wadi Rum](jordan/wadi-rum).** JETT no tiene servicio a Wadi Rum; una lanzadera privada (el Rum Bus) y los taxis unen Wadi Musa y Wadi Rum. El Rum Bus recoge en los hoteles de Wadi Musa entre las 06:00 y las 06:30 y llega a la aldea de Rum hacia las 09:00 por JOD 10 por persona; un taxi cuesta JOD 40 por coche y tarda unas 2 horas. Los campamentos también organizan traslados privados para los 107 km, a un precio acordado al reservar la noche. Para en el Centro de Visitantes de Wadi Rum, en la carretera de entrada, para pagar la entrada de JOD 5 o enseñar tu Jordan Pass. Los coches normales se quedan en la aldea de Rum, y la mayoría de los campamentos dentro del área protegida te recogen allí en 4x4.",
-    "**El [mar Muerto](jordan/dead-sea).** JETT incluye una excursión al mar Muerto entre sus circuitos diarios desde Amán a JOD 10 por trayecto, pero no vende ninguna salida hasta abril de 2027. Sin coche, toma un taxi o un coche por app, reserva una excursión de un día desde Amán o deja que tu hotel del mar Muerto organice el traslado. El Lugar del Bautismo está a unos 50 minutos en coche de Amán y a 20 minutos de los hoteles del mar Muerto.",
+    "**[Wadi Rum](jordan/wadi-rum).** JETT no tiene autocar entre Petra y Wadi Rum. Tiene una ruta Áqaba–Wadi Rum a JOD 5, pero no tenía plazas a la venta en ella para diciembre de 2026, así que consulta jett.com.jo para tus fechas. Una lanzadera privada (el Rum Bus) y los taxis unen Wadi Musa y Wadi Rum. El Rum Bus recoge en los hoteles de Wadi Musa entre las 06:00 y las 06:30 y llega a la aldea de Rum hacia las 09:00 por JOD 10 por persona; un taxi cuesta JOD 40 por coche y tarda unas 2 horas. Los campamentos también organizan traslados privados para los 107 km, a un precio acordado al reservar la noche. Para en el Centro de Visitantes de Wadi Rum, en la carretera de entrada, para pagar la entrada de JOD 5 o enseñar tu Jordan Pass. Los coches normales se quedan en la aldea de Rum, y la mayoría de los campamentos dentro del área protegida te recogen allí en 4x4.",
+    "**El [mar Muerto](jordan/dead-sea).** JETT incluye una excursión al mar Muerto entre sus circuitos diarios desde Amán a JOD 10 por trayecto, pero no tenía salidas a la venta para diciembre de 2026. Consulta jett.com.jo para tus fechas. Sin coche, toma un taxi o un coche por app, reserva una excursión de un día desde Amán o deja que tu hotel del mar Muerto organice el traslado. El Lugar del Bautismo está a unos 50 minutos en coche de Amán y a 20 minutos de los hoteles del mar Muerto.",
     "**Jerash y Madaba.** [Jerash](jordan/jerash) está a unos 45 km al norte de Amán y Madaba a unos 35 km al sur, pero ninguna de las dos tiene ruta de JETT. Un coche de Careem o Uber, o un conductor reservado a través del hotel, es la forma sencilla de llegar a ambas.",
     "**Los wadis en la temporada de lluvias.** De noviembre a marzo, las riadas pueden llenar los wadis y cortar carreteras, sobre todo a lo largo del valle del Jordán y del mar Muerto. Consulta la previsión y las alertas de inundación de las autoridades antes de entrar en coche en un cañón o recorrerlo a pie."
    ]
@@ -103,7 +103,7 @@
   },
   {
    "q": "¿Debo alquilar un coche en Jordania?",
-   "a": "Sí, si tu ruta incluye Wadi Rum, el mar Muerto o la Carretera del Rey, a los que JETT no llega. KAYAK mostraba coches medianos en el Reina Alia de USD 12 a 22 al día."
+   "a": "Sí, si tu ruta incluye Wadi Rum, el mar Muerto o la Carretera del Rey, donde JETT no tiene ningún autocar con el que puedas contar. KAYAK mostraba coches medianos en el Reina Alia de USD 12 a 22 al día."
   },
   {
    "q": "¿Cuánto se tarda en coche de Amán a Petra?",
@@ -111,11 +111,11 @@
   },
   {
    "q": "¿Cómo voy del aeropuerto Reina Alia a Amán?",
-   "a": "Toma el Sariyah Airport Express hasta la estación de autobuses de Amán Norte, el City Terminal Shuttle de Royal Jordanian hasta el 7th Circle por JOD 4 si has volado con Royal Jordanian, un taxi del aeropuerto a la tarifa expuesta en la parada (unos JOD 15 hasta el centro de Amán, según el Jordan Tourism Board) o un coche por app reservado en el móvil o en el puesto de la puerta 3."
+   "a": "Toma el Sariyah Airport Express hasta la estación de autobuses de Amán Norte, el City Terminal Shuttle de Royal Jordanian hasta el 7th Circle por JOD 4 si has volado con Royal Jordanian, un taxi del aeropuerto a la tarifa expuesta en la parada (JOD 21,50 hasta el centro de Amán según la tabla del organismo regulador) o un coche por app reservado en el móvil o en el puesto de la puerta 3."
   },
   {
    "q": "¿Hay autobús de Petra a Wadi Rum?",
-   "a": "JETT no tiene servicio a Wadi Rum; una lanzadera privada (el Rum Bus) y los taxis unen Wadi Musa y Wadi Rum. El Rum Bus recoge en los hoteles de Wadi Musa entre las 06:00 y las 06:30 y llega a la aldea de Rum hacia las 09:00 por JOD 10 por persona; un taxi cuesta JOD 40 por coche y tarda unas 2 horas. Los campamentos también organizan traslados privados."
+   "a": "JETT no tiene autocar entre Petra y Wadi Rum; una lanzadera privada (el Rum Bus) y los taxis unen Wadi Musa y Wadi Rum. El Rum Bus recoge en los hoteles de Wadi Musa entre las 06:00 y las 06:30 y llega a la aldea de Rum hacia las 09:00 por JOD 10 por persona; un taxi cuesta JOD 40 por coche y tarda unas 2 horas. Los campamentos también organizan traslados privados."
   },
   {
    "q": "¿Puedo usar Uber o Careem en Jordania?",
@@ -240,6 +240,18 @@
   {
    "label": "Wadi Rum Nomads: cómo llegar a Wadi Rum",
    "supports": "El Rum Bus (Petra-Wadi Rum) recoge en los alojamientos de Wadi Musa de 06:00 a 06:30 y llega a la oficina de la aldea de Wadi Rum hacia las 09:00, JOD 10 por persona; taxi Wadi Musa-Wadi Rum 2 horas, JOD 40 por coche."
+  },
+  {
+   "label": "Sariyah Express: Airport Express",
+   "supports": "Billete de JOD 3,4 por pasajero, con pago con Visa disponible; horario en la página; cada hora los viernes."
+  },
+  {
+   "label": "Comisión Reguladora del Transporte Terrestre: tarifas de taxi del aeropuerto (PDF en árabe)",
+   "supports": "Tarifa fija de taxi del aeropuerto de JOD 21,5 hasta el centro, Jabal Amman y Jabal al-Hussein; PDF con fecha de febrero de 2018."
+  },
+  {
+   "label": "JETT: lista pública de rutas (datos de horarios en tiempo real)",
+   "supports": "Rutas Aqaba–Wadi Rum y Wadi Rum–Aqaba (JOD 5), Amman Daily Tours–Dead Sea y Dead Sea–Abdali (JOD 10); ninguna ruta Petra–Wadi Rum. Las rutas listadas no confirman salidas."
   }
  ],
  "airport": {
@@ -268,14 +280,14 @@
    "caption": "Un taxi amarillo en Amán"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "En febrero de 2018 tomé el autobús JETT de las 06:30 de Amán a Petra. Era un autocar normal y cómodo, hizo una sola parada para ir al baño y llegó al cabo de unas tres horas, lo bastante pronto para pasar un día entero en el recinto. Dos días después tomé el autobús de las 16:00 de vuelta y llegué a Amán a las 19:30. La primera mañana me bajé del autobús del aeropuerto y decidí ir andando los quince minutos hasta mi hotel. No pude cruzar las avenidas principales y me perdí, y al final un taxi me llevó hasta allí por 2 dinares. Yo tomaría el taxi desde la parada del autobús."
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

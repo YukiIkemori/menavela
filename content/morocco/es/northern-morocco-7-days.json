@@ -1,7 +1,7 @@
 {
  "lang": "es",
  "source": "northern-morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "El norte de Marruecos en 7 días",
  "province": "Tánger-Tetuán-Alhucemas, Fez-Mequinez y Rabat-Salé-Kenitra",
  "title": "El norte de Marruecos en 7 días: Tánger, Chefchaouen, Fez, Volubilis y Rabat",
@@ -33,7 +33,7 @@
   {
    "title": "Día 1: Tánger, el Gran Zoco y la Kasbah",
    "paragraphs": [
-    "**Día 1 — llegada a Tánger.** Desde el aeropuerto Ibn Battouta toma un taxi a la ciudad y acuerda la tarifa antes de salir. Desde el puerto de ferris de Tanger Med, fuera de la ciudad, hay taxis, autobuses y trenes a Tánger. Deja el equipaje, camina hasta el **Gran Zoco**, la gran plaza al pie de las murallas de la Kasbah, y sube por los callejones encalados de la medina hasta la **Kasbah**, la fortaleza que la domina.",
+    "**Día 1 — llegada a Tánger.** Desde el aeropuerto Ibn Battouta toma un taxi a la ciudad y acuerda la tarifa antes de salir. Desde el puerto de ferris de Tanger Med, fuera de la ciudad, salen taxis y autobuses de ALSA hacia Tánger desde la estación marítima. El puerto también tiene estación de tren, pero comprueba en ONCF que haya un tren en tu fecha antes de contar con él. Deja el equipaje, camina hasta el **Gran Zoco**, la gran plaza al pie de las murallas de la Kasbah, y sube por los callejones encalados de la medina hasta la **Kasbah**, la fortaleza que la domina.",
     "El **Museo de la Kasbah de las Culturas Mediterráneas** ocupa el antiguo Dar el-Makhzen, el palacio del sultán en el lado este de la Kasbah, construido en 1737–1738 alrededor de un patio con un gran jardín. Sus colecciones arqueológicas y etnográficas cuentan la historia de Tánger y del Mediterráneo. Abre todos los días de 10:00 a 18:00 excepto los martes, y los adultos mayores de 18 años pagan MAD 30. Termina el día con un té de menta en el **Café Hafa**, donde Sean Connery y los Rolling Stones tomaron el suyo en su día. Noche en Tánger, noche 1.",
     "Si aterrizas temprano, toma un taxi hasta el **cabo Espartel** y las **Cuevas de Hércules**, excavadas en el granito del cabo, donde se encuentra con el Atlántico."
    ]
@@ -199,7 +199,7 @@
   },
   {
    "label": "Autoridad Portuaria de Tanger Med: pasajeros",
-   "supports": "Servicios de taxi, autobús y tren desde y hacia Tánger; estación de tren y estación de autobuses en la terminal de ferris."
+   "supports": "Servicios de taxi, autobús y tren indicados para los pasajeros a pie desde y hacia Tánger; estación de tren y estación de autobuses en la terminal de ferris (no se ha verificado ninguna salida de tren actual)."
   },
   {
    "label": "CTM: Tánger–Chefchaouen en autocar",
@@ -352,6 +352,10 @@
   {
    "label": "Dar El Kebira, Rabat: restaurante",
    "supports": "Restaurante en la Rue des Consuls, 1 Impasse Belghazi, medina de Rabat; comida completa (entrante, plato principal, postre) 300 dh; tajín de ternera o de pollo con ciruelas pasas y almendras."
+  },
+  {
+   "label": "Tanger Med Passagers: llegada a Tanger Med",
+   "supports": "Los pasajeros a pie toman el autobús lanzadera hasta la estación marítima para pasar la aduana; desde la estación marítima se continúa en taxi o en el autobús urbano de ALSA."
   }
  ],
  "airport": {
@@ -382,8 +386,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

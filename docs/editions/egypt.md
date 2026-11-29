@@ -458,3 +458,16 @@ English only (content/egypt/en/); the 14 overlays of the changed strings are now
 - EG-07 Abu Simbel prices (fixed by channel): ministry list 750/375 (1,200/600) and egymonuments.com 822/445.50 (1,272/670.50) both given, budget for the higher, in abu-simbel, aswan, festivals, best-time, first-trip, 7/10/14-day itineraries and trip-cost.
 - EG-08 polio (qualified): entry-egypt and health-and-safety attribute the four-country list to Germany, cite EgyptAir's different 2024 list, and tell readers with time in a polio country to check with their airline.
 - Kept as before: the hedged Egypt visa fee 2027 and Giza 07:00 vs 08:00 sentences.
+
+### Re-audit translation (2026-11-29)
+
+- Changed strings translated into all 14 languages from the re-audit English (`translation_batch.py --since`), then a
+  full independent review per language (every changed record read against the English) and cross-language sweeps for
+  31 patterns (`.work/translations/BRIEF-rv.md`): Oman "they must arrive" = visitors, the 35 km belongs to Ras al Jinz,
+  "asks" ≠ "requires", "lists no" ≠ "does not require", the third night covers all three Turkish coast items, the beach
+  signs "on the day" = the day of your visit, sentence order of inserted warnings.
+- Late English edits (Istanbul age 9, JETT, Palace in Motion, first-trip-oman OMR 420/839, Wadi Rum Nomads 09:30)
+  in a second round, read by a second agent.
+- Source notes: German "Stand dd.mm.yyyy" in English notes is now "as of <date>"; the internal "Re-audit 2026-11-29:"
+  label was removed from notes in all 15 languages.
+- translation_check passes with no errors; overlays marked reviewed, then published.

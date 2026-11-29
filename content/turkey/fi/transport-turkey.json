@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "transport-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Liikkuminen Turkissa",
  "province": "Istanbul, Nevşehir, Kayseri, Izmir, Denizli ja Muğla",
  "title": "Liikkuminen Turkissa: kotimaan lennot, bussit, junat ja lentokenttäkuljetukset",
@@ -36,7 +36,7 @@
    "title": "Saapuminen IST:lle tai SAW:lle: matka kaupunkiin",
    "paragraphs": [
     "| Mistä | Vanhaan kaupunkiin (Sultanahmet) | Hinta |\n| --- | --- | --- |\n| Istanbulin lentoasema (IST) | Havaistin bussi, Sultanahmetin linja, Çatladıkapıhin (Sultanahmet) | 8 € |\n| Istanbulin lentoasema (IST) | M11-metro itään Gayrettepeen, sitten kaupungin metro ja raitiovaunu | M11: asemien määrän mukaan 37,40 TRY:stä 73,19 TRY:hen. Kaupungin metro ja raitiovaunu: 46,20 TRY matkalta |\n| Sabiha Gökçen (SAW) | M4-metro Kadıköyhyn, sitten lautta Eminönüön | Metro 46,20 TRY, lautta 65,21 TRY |",
-    "**Istanbulin lentoasema (IST)** sijaitsee kaupungin pohjoispuolella. **Havaistin** bussit lähtevät tasolta −2 11 reitillä. Sultanahmetin linja maksaa 8 € ja kulkee Şişhanen ja Eminönün laiturin kautta Çatladıkapıhin Sultanahmetissa; busseissa voi maksaa luottokortilla. **M11**-metro kulkee lentoasemalta itään Gayrettepeen, jossa se kohtaa kaupungin metroverkon; 20. kesäkuuta 2026 lähtien se kulkee myös länteen Halkalıhin. Hinta määräytyy asemien määrän mukaan, 37,40 TRY:stä 73,19 TRY:hen: portti veloittaa korkeimman hinnan ja palauttaa erotuksen, kun poistut.",
+    "**Istanbulin lentoasema (IST)** sijaitsee kaupungin pohjoispuolella. **Havaistin** bussit lähtevät tasolta −2 11 reitillä. Sultanahmetin linja maksaa 8 € ja kulkee Şişhanen ja Eminönün laiturin kautta Çatladıkapıhin Sultanahmetissa; busseissa voi maksaa luottokortilla. **M11**-metro kulkee lentoasemalta itään Gayrettepeen, jossa se kohtaa kaupungin metroverkon; 20. kesäkuuta 2026 lähtien se kulkee myös länteen Halkalıhin. Hinta määräytyy asemien määrän mukaan, 37,40 TRY:stä 73,19 TRY:hen: portti veloittaa korkeimman hinnan, kun tulet sisään. Kaupunki palauttaa erotuksen vain henkilöidylle İstanbulkartille, joten lentoasemalta ostetulla kortilla varaudu maksamaan korkein hinta.",
     "**Sabiha Gökçen (SAW)** on Pendikissä Aasian puolella, 40 km:n päässä Kadıköystä ja 50 km:n päässä Taksimista. **M4**-metro kulkee lentoaseman omalta asemalta Kadıköyhyn, josta kaupungin lautat ylittävät salmen Eminönüön; Havabusin bussit kulkevat Kadıköyhyn hintaan 300 TRY ja Taksimiin hintaan 485 TRY.",
     "Molemmissa metroissa, raitiovaunuissa, kaupungin busseissa ja lautoilla käy **Istanbulkart**. Kortti maksaa 165 TRY, ja täysi matkahinta on 46,20 TRY kaupunginvaltuuston 20. heinäkuuta 2026 voimaan tulleen taksan mukaan. Jos viivyt vain muutaman päivän, ONgeç-lipulla saat kymmenen matkaa hintaan 530 TRY. Kadıköy–Eminönü-lautta maksaa saman taksan mukaan 65,21 TRY. Lautta on miellyttävin tapa ylittää Bosporinsalmi.",
     "Taksia varten **BiTaksi**-sovellus kutsuu taksin ovellesi, ja maksaa voi käteisellä, kortilla tai Istanbulkartilla. Myöhään illalla tai painavien laukkujen kanssa taksi on helpompi kuin metro. Missä kaupunginosassa kannattaa yöpyä, kerrotaan [majoitusoppaassamme](turkey/where-to-stay-turkey)."
@@ -341,9 +341,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

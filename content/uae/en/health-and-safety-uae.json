@@ -253,7 +253,7 @@
   "review": {
     "status": "published",
     "notes": [
-      "Writer stage 2026-11-28. Read with tools/readpage.py: GOV.UK UAE advice (print version of the whole guide), travel.gc.ca, Auswärtiges Amt (Stand 28.11.2026), TravelHealthPro, RTA metro and taxi-fare pages.",
+      "Writer stage 2026-11-28. Read with tools/readpage.py: GOV.UK UAE advice (print version of the whole guide), travel.gc.ca, Auswärtiges Amt (as of 28 November 2026), TravelHealthPro, RTA metro and taxi-fare pages.",
       "Could not be opened: travel.state.gov and smartraveller.gov.au (empty response to readpage), so the US and Australian levels are not given; entry-uae now reuses this guide's advisory paragraph and no longer gives Australia's level. mohap.gov.ae medicine-permit pages render only a shell, so the five working days and the supply limits rest on GOV.UK; u.ae (proxy drop). Snippet-only claims: none.",
       "Advisory scope: Germany's line (against non-essential travel, whole country) is the strictest and is stated in the answer and section 1; Canada's Al Minhad Air Base area is given with its bounding roads; the UK names no area. The 'spring 2026' airspace closures are Germany's wording.",
       "Oil-leak beach closures: from the German page only, undated within the page; the precheck should check whether they still apply (MOCCAE).",

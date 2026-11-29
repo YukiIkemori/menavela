@@ -8,7 +8,7 @@
  "description": "Kymmenen päivää ja yhdeksän yötä Rabatista Chefchaouenin ja Fèsin kautta Merzougan dyyneille, Ait Ben Haddouhun ja Marrakechiin: nimetyt majoitukset ja aavikkopäivät.",
  "searchIntent": "Suunnittele kymmenen päivän ja yhdeksän yön Marokon-matka Rabatista Chefchaouenin ja Fèsin kautta Saharaan ja Marrakechiin",
  "intro": "Kymmenessä päivässä ehdit ylittää Marokon kerran Atlantin rannikon pääkaupungista Saharaan ja edelleen Marrakechiin ilman, että joudut palaamaan samaa tietä. Lennä Casablancaan ja kotiin Marrakechista. Reitillä vietetään yksi yö Rabatissa, kaksi sinisessä Chefchaouenin kaupungissa ja kaksi Fèsissä, sitten kaksi yötä kolmen päivän aavikkoretkellä Fèsistä, joista ensimmäinen leirissä Merzougan dyyneillä, ja lopuksi kaksi yötä Marrakechissa. Päivät 6–8 ovat pitkä ajomatka Atlasvuorten yli, joko aavikkoretkellä Fèsistä, kuljettajan kanssa tai vuokra-autolla.",
- "answer": "Varaa yhdeksän yötä: Rabatissa yksi, Chefchaouenissa kaksi, Fèsissä kaksi, kaksi kolmen päivän aavikkoretkellä Fèsistä Marrakechiin ja Marrakechissa kaksi. Retki kattaa yöt 6 ja 7: leirin Erg Chebbin dyyneillä Merzougassa ja sen jälkeen yön matkan varrella länteen siinä pysähdyspaikassa, jonka järjestäjä määrää. Lennä Casablancaan (CMN) ja kotiin Marrakechista (RAK) päivänä 10. Varaa retki ensimmäisenä; yhteisretken hinta alkaa TourRadarissa noin USD 274:stä per henkilö. CTM:n linja-auto Rabatista Chefchaoueniin maksaa alkaen MAD 135, ja Jardin Majorellen liput myydään vain verkossa (perushintainen sisäänpääsy MAD 170). Kahdelle samaa huonetta jakavalle matka maksaa ilman lentoja noin MAD 22 400 eli noin MAD 11 200 per henkilö, kun mukana ovat keskitason huoneet, yhteinen aavikkoretki, linja-auto ja taksi Marrakechin lentoasemalle, pääsyliput, ateriat joka päivältä, SIM-kortti kummallekin ja 10 %:n varaus; lisää tähän lentoasemajunan hinta sivustolta oncf-voyages.ma sekä Chefchaouenin ja Fèsin välinen osuus omalle päivällesi.",
+ "answer": "Varaa yhdeksän yötä: Rabatissa yksi, Chefchaouenissa kaksi, Fèsissä kaksi, kaksi kolmen päivän aavikkoretkellä Fèsistä Marrakechiin ja Marrakechissa kaksi. Retki kattaa yöt 6 ja 7: leirin Erg Chebbin dyyneillä Merzougassa ja sen jälkeen yön matkan varrella länteen siinä pysähdyspaikassa, jonka järjestäjä määrää. Merzouga ja sen aavikkoleirit sijaitsevat Algerian rajan suuntaisella 20 km:n vyöhykkeellä, jolle Kanada kehottaa välttämään kaikkea matkustamista; muiden maiden hallitusten neuvot poikkeavat tästä, joten tarkista oman hallituksesi matkustustiedote, matkavakuutuksesi ja leirin tarkka sijainti ennen varaamista. Lennä Casablancaan (CMN) ja kotiin Marrakechista (RAK) päivänä 10. Varaa retki ensimmäisenä; yhteisretken hinta alkaa TourRadarissa noin USD 274:stä per henkilö. CTM:n linja-auto Rabatista Chefchaoueniin maksaa alkaen MAD 135, ja Jardin Majorellen liput myydään vain verkossa (perushintainen sisäänpääsy MAD 170). Kahdelle samaa huonetta jakavalle matka maksaa ilman lentoja noin MAD 22 400 eli noin MAD 11 200 per henkilö, kun mukana ovat keskitason huoneet, yhteinen aavikkoretki, linja-auto ja taksi Marrakechin lentoasemalle, pääsyliput, ateriat joka päivältä, SIM-kortti kummallekin ja 10 %:n varaus; lisää tähän lentoasemajunan hinta sivustolta oncf-voyages.ma sekä Chefchaouenin ja Fèsin välinen osuus omalle päivällesi.",
  "duration": "10 päivää / 9 yötä: Rabat 1, Chefchaouen 2, Fès 2, aavikkoretki 2 (leiri Merzougassa ja sitten yö matkan varrella), Marrakech 2",
  "base": "Rabat yö 1; Chefchaouen yöt 2–3; Fès yöt 4–5; aavikkoretki yöt 6–7 (leiri Merzougassa ja sitten yö matkan varrella järjestäjän määräämässä pysähdyspaikassa); Marrakech yöt 8–9.",
  "season": "Kevät ja syksy sopivat koko reitille: Marokon kansallinen matkailutoimisto Visit Morocco suosittelee Rabatiin ja Chefchaoueniin huhti–kesäkuuta ja syys–lokakuuta ja Marrakechiin maalis–toukokuuta ja syys–marraskuuta. Kesät ovat Marrakechissa ja aavikolla hyvin kuumia, ja talvi voi olla pohjoisessa sateinen.",
@@ -360,7 +360,7 @@
   },
   {
    "label": "Kanadan hallitus (travel.gc.ca): Marokon matkustustiedote",
-   "supports": "Kanada kehottaa välttämään kaikkea matkustamista 20 km:n säteelle Algerian rajasta."
+   "supports": "Vältä kaikkea matkustamista 20 km:n etäisyydellä Algerian rajasta (sotilaallista läsnäoloa, epävakaa turvallisuustilanne, tarkkaa rajalinjaa on vaikea paikantaa); raja on suljettu."
   }
  ],
  "airport": {
@@ -395,8 +395,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

@@ -1,7 +1,7 @@
 {
  "lang": "es",
  "source": "dubai-stopover",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Guía de la escala en Dubái",
  "province": "Dubái",
  "title": "Escala en Dubái: qué cabe en unas horas, una noche o dos",
@@ -28,7 +28,7 @@
    "paragraphs": [
     "Si solo cambias de avión y te quedas en la zona de tránsito, no pasas por inmigración y no necesitas visado. El Reino Unido señala que, en ese caso, tu pasaporte debe ser válido al menos tres meses después de la fecha del tránsito.",
     "Para ir a la ciudad tienes que entrar en los EAU. Dubai Airports enumera los pasaportes que obtienen un visado gratuito a la llegada: los del Reino Unido, Irlanda, Estados Unidos, Canadá, Australia, Nueva Zelanda, Japón, Corea del Sur, Singapur, Malasia, China, Hong Kong, Rusia, Suiza, Noruega, Islandia y los países de la UE, entre otros. No tienes que rellenar nada antes de volar. Los titulares de estos pasaportes que tengan un pasaporte biométrico pueden usar las Smart Gates en el control de pasaportes, y el pasaporte debe ser válido al menos seis meses desde el día de tu llegada. La estancia es de 30 o de 90 días según la nacionalidad, mucho más de lo que necesita una escala; nuestra [guía de entrada](uae/entry-uae) da la norma para cada pasaporte y los límites de aduana.",
-    "Los viajeros con otros pasaportes necesitan un visado antes de aterrizar. Para una escala, los EAU tienen dos visados de tránsito, uno de 48 horas, que es gratuito, y otro de 96 horas, que cuesta AED 50. Solo pueden tramitarlos las aerolíneas con sede en los EAU, y deben hacerlo antes de tu viaje, así que pregunta a Emirates, flydubai o Etihad al reservar. Necesitas un pasaporte válido durante tres meses para el visado de 48 horas o durante seis meses para el de 96 horas, y un billete de continuación a un tercer país. Ninguno de los dos visados se puede prorrogar.",
+    "Los viajeros con otros pasaportes necesitan un visado antes de aterrizar. Para una escala, los EAU tienen dos visados de tránsito, uno de 48 horas y otro de 96 horas. El visado de 48 horas no tiene tasa del gobierno y el de 96 horas cuesta AED 50, pero la aerolínea añade su propio cargo. Emirates, por ejemplo, cobra US$10 y US$49, y solo a los pasajeros que continúan el viaje con Emirates. Solo pueden tramitar estos visados las aerolíneas con sede en los EAU, y deben hacerlo antes de tu viaje, así que pregunta a Emirates, flydubai o Etihad al reservar. Emirates pide que lo solicites al menos cuatro días hábiles antes de aterrizar. Cuenta con un pasaporte válido durante seis meses. Emirates exige seis meses para ambos visados, y la oficina de inmigración de Dubái para el de 96 horas, aunque el portal del gobierno indica tres meses para el visado de 48 horas. También necesitas un billete de continuación a un tercer país. Ninguno de los dos visados se puede prorrogar.",
     "Desde el conflicto regional que comenzó a principios de 2026, Alemania desaconseja los viajes no esenciales a los EAU. El Reino Unido no lo hace, pero advierte de cancelaciones de vuelos y cierres del espacio aéreo con poca antelación, algo que importa sobre todo a un pasajero que tiene una conexión que tomar. Lee nuestra [guía de salud y seguridad](uae/health-and-safety-uae) antes de planear tiempo en la ciudad, y ten la app de tu aerolínea en el móvil por si hay cambios en el vuelo siguiente."
    ]
   },
@@ -263,6 +263,14 @@
   {
    "label": "Diyanet (Turquía): días religiosos de 2027",
    "supports": "Calendario calculado: el Ramadán de 1448 empieza el 8 de febrero de 2027; Eid al-Fitr el 9 de marzo de 2027; Eid al-Adha el 16 de mayo de 2027."
+  },
+  {
+   "label": "Emirates: información sobre visados para los EAU (visados de tránsito)",
+   "supports": "Visado de tránsito de 48 horas US$10 y de 96 horas US$49, IVA incluido, válidos para viajar con billetes de Emirates con salida desde Dubái, no prorrogables; pasaporte con una validez de al menos seis meses; solicitudes en línea al menos cuatro días hábiles internacionales antes de la llegada; tasas no reembolsables."
+  },
+  {
+   "label": "GDRFA Dubái: expedición de un visado de tránsito de 96 horas",
+   "supports": "AED 50 más la tasa de servicio de la aerolínea (intermediaria); pasaporte o documento de viaje con una validez de al menos seis meses; sin restricción para entrar en el país."
   }
  ],
  "airport": {
@@ -289,8 +297,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

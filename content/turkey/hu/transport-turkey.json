@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "source": "transport-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Közlekedés Törökországban",
  "province": "Isztambul, Nevşehir, Kayseri, Izmir, Denizli és Muğla",
  "title": "Közlekedés Törökországban: belföldi járatok, buszok, vonatok, reptéri transzfer",
@@ -36,7 +36,7 @@
    "title": "Érkezés az IST-re vagy a SAW-ra: út a városba",
    "paragraphs": [
     "| Honnan | Az óvárosba (Sultanahmet) | Viteldíj |\n| --- | --- | --- |\n| Isztambuli repülőtér (IST) | Havaist busz, Sultanahmet vonal, Çatladıkapıig (Sultanahmet) | 8 € |\n| Isztambuli repülőtér (IST) | M11-es metró kelet felé Gayrettepéig, majd a városi metró és villamos | M11: a megállók száma szerint 37,40 TRY-tól 73,19 TRY-ig. Városi metró és villamos: utanként 46,20 TRY |\n| Sabiha Gökçen (SAW) | M4-es metró Kadıköyig, majd a komp Eminönübe | A metró 46,20 TRY, a komp 65,21 TRY |",
-    "Az **Isztambuli repülőtér (IST)** a várostól északra fekszik. A **Havaist** buszai a −2. szintről indulnak 11 útvonalon. A Sultanahmet vonal 8 €-ba kerül, és Şişhanén és az eminönüi kikötőn át a sultanahmeti Çatladıkapıig közlekedik; a buszokon hitelkártyával is lehet fizetni. Az **M11**-es metró a repülőtérről kelet felé Gayrettepéig jár, ahol a városi metróhálózathoz csatlakozik; 2026. június 20. óta nyugat felé is közlekedik, Halkalıig. A megállók száma szerint számol fel díjat, 37,40 TRY-tól 73,19 TRY-ig: a beléptető kapu a legmagasabb díjat vonja le, és a különbözetet kilépéskor visszatéríti.",
+    "Az **Isztambuli repülőtér (IST)** a várostól északra fekszik. A **Havaist** buszai a −2. szintről indulnak 11 útvonalon. A Sultanahmet vonal 8 €-ba kerül, és Şişhanén és az eminönüi kikötőn át a sultanahmeti Çatladıkapıig közlekedik; a buszokon hitelkártyával is lehet fizetni. Az **M11**-es metró a repülőtérről kelet felé Gayrettepéig jár, ahol a városi metróhálózathoz csatlakozik; 2026. június 20. óta nyugat felé is közlekedik, Halkalıig. A megállók száma szerint számol fel díjat, 37,40 TRY-tól 73,19 TRY-ig: belépéskor a beléptető kapu a legmagasabb díjat vonja le. A város csak személyre szóló Istanbulkart esetén téríti vissza a különbözetet, így a repülőtéren vett kártyánál a legmagasabb díjjal számoljon.",
     "A **Sabiha Gökçen (SAW)** az ázsiai oldalon, Pendikben van, Kadıköytől 40 km-re, Taksimtól 50 km-re. Az **M4**-es metró a repülőtér saját állomásáról Kadıköyig jár, ahonnan városi kompok mennek át Eminönübe; a Havabus buszai Kadıköybe 300 TRY-ért, Taksimba 485 TRY-ért közlekednek.",
     "Mindkét metró, a villamosok, a városi buszok és a kompok elfogadják az **Istanbulkartot**. A kártya 165 TRY-ba kerül, a teljes viteldíj pedig a városi önkormányzat 2026. július 20. óta érvényes díjszabása szerint 46,20 TRY. Ha csak néhány napig marad, az ONgeç jegy tíz utazást ad 530 TRY-ért. A Kadıköy–Eminönü komp ugyanezen díjszabás szerint 65,21 TRY. A komp a legkellemesebb módja a Boszporuszon való átkelésnek.",
     "Taxihoz a **BiTaksi** alkalmazás az ajtajához hív egy taxit, és készpénzt, kártyát vagy Istanbulkartot is elfogad. Késő éjszaka vagy nehéz csomagokkal a taxi kényelmesebb, mint a metró. Hogy melyik negyedben aludjon, azt [szállásútmutatónk](turkey/where-to-stay-turkey) tárgyalja."
@@ -341,9 +341,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

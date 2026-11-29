@@ -8,7 +8,7 @@
  "description": "Deset dní z Rabatu přes Šafšáwan a Fès na Saharu a do Marrákeše: asi MAD 9 600 na osobu levně, 11 200 ve střední třídě nebo 18 400 v pohodlí.",
  "searchIntent": "kolik stojí cesta do Maroka, Maroko 10 dní rozpočet, Maroko náklady na den, cena pouštního výletu Fès Marrákeš, cena riadu Marrákeš Fès, Maroko rozpočet pro dva, vstupné do památek Maroko, jízdenka autobus CTM Rabat Šafšáwan",
  "intro": "Klasická první cesta do Maroka projede zemi jednou napříč: noc v Rabatu, dvě v modrém městě Šafšáwan, dvě ve Fèsu, třídenní pouštní výlet z Fèsu přes Saharu do Marrákeše a dvě noci v Marrákeši před odletem domů. O výši účtu rozhodují dvě věci: pouštní výlet, který je na každé úrovni největší jednotlivou položkou, a riady, které si vyberete ve Fèsu a Marrákeši. Tento průvodce vyčísluje náklady na tuto trasu ve třech úrovních podle uvedených cen pokojů, výletů a jídelních lístků, s jídlem na každý den, a uvádí dvoje jízdné, které si musíte vyhledat pro své datum.",
- "answer": "Deset dní a devět nocí v Maroku stojí asi **MAD 9 600 na osobu při nízkém rozpočtu**, **MAD 11 200 ve střední třídě** nebo **MAD 18 400 v pohodlí** (asi EUR 870, 1 020 nebo 1 670), pro dva lidi ve společném pokoji, bez letenek. To zahrnuje sedm nocí v riadech v Rabatu, Šafšáwanu, Fèsu a Marrákeši, třídenní pouštní výlet z Fèsu do Marrákeše s jeho dvěma nocemi, dálkový autobus do Šafšáwanu, taxi na letiště v Marrákeši, vstupné do hlavních památek a do Jardin Majorelle, jídlo na každý den, místní SIM kartu a 10% rezervu. Dvě klíčové ceny jsou společný třídenní pouštní výlet z Fèsu do Marrákeše, který TourRadar 28. listopadu 2026 uváděl od asi USD 274 na osobu, a autobus CTM z Rabatu do Šafšáwanu od MAD 135. Nejdřív rezervujte pouštní výlet, potom pokoje ve Fèsu a Marrákeši. Zpáteční letenky z Londýna do Casablanky přidají asi MAD 2 000 až 4 900 na osobu a dvoje jízdné závisí na vašem datu: vlak z letiště do Rabatu a úsek Šafšáwan–Fès.",
+ "answer": "Deset dní a devět nocí v Maroku stojí asi **MAD 9 600 na osobu při nízkém rozpočtu**, **MAD 11 200 ve střední třídě** nebo **MAD 18 400 v pohodlí** (asi EUR 870, 1 020 nebo 1 670), pro dva lidi ve společném pokoji, bez letenek. To zahrnuje sedm nocí v riadech v Rabatu, Šafšáwanu, Fèsu a Marrákeši, třídenní pouštní výlet z Fèsu do Marrákeše s jeho dvěma nocemi, dálkový autobus do Šafšáwanu, taxi na letiště v Marrákeši, vstupné do hlavních památek a do Jardin Majorelle, jídlo na každý den, místní SIM kartu a 10% rezervu. Merzouga a její pouštní kempy leží v pásmu 20 km podél alžírské hranice, kde Kanada nedoporučuje jakékoli cesty; jiné vlády uvádějí jiná doporučení, proto si před rezervací ověřte doporučení své vlastní vlády, své cestovní pojištění a přesnou polohu kempu. Dvě klíčové ceny jsou společný třídenní pouštní výlet z Fèsu do Marrákeše, který TourRadar 28. listopadu 2026 uváděl od asi USD 274 na osobu, a autobus CTM z Rabatu do Šafšáwanu od MAD 135. Nejdřív rezervujte pouštní výlet, potom pokoje ve Fèsu a Marrákeši. Zpáteční letenky z Londýna do Casablanky přidají asi MAD 2 000 až 4 900 na osobu a dvoje jízdné závisí na vašem datu: vlak z letiště do Rabatu a úsek Šafšáwan–Fès.",
  "duration": "10 dní, 9 nocí: Rabat 1, Šafšáwan 2, Fès 2, pouštní výlet se 2 nocemi, Marrákeš 2",
  "base": "Rabat, Šafšáwan, Fès a Marrákeš, přičemž tábor v Merzouze a druhá noc výletu jsou zahrnuty v pouštním výletu",
  "season": "Ceny pokojů, výletů a jídelních lístků zjištěny 28. listopadu 2026",
@@ -307,7 +307,7 @@
   },
   {
    "label": "Vláda Kanady (travel.gc.ca): cestovní doporučení pro Maroko",
-   "supports": "Kanada nedoporučuje jakékoli cesty do pásma 20 km od alžírské hranice."
+   "supports": "Vyhněte se jakýmkoli cestám do pásma 20 km od hranice s Alžírskem (vojenská přítomnost, nestabilní bezpečnostní situace, přesný průběh hranice je těžké určit); hranice je uzavřená."
   }
  ],
  "airport": {
@@ -338,8 +338,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

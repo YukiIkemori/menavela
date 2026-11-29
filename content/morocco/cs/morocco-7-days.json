@@ -1,14 +1,14 @@
 {
  "lang": "cs",
  "source": "morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Maroko za 7 dní",
  "province": "Marrákeš-Safi, Drâa-Tafilalet a Fès-Meknès",
  "title": "Maroko za 7 dní: Marrákeš, Sahara u Merzougy a Fès",
  "description": "Sedm dní a šest nocí z Marrákeše přes Vysoký Atlas do pouštního kempu u Merzougy a dál do Fèsu: noci, pouštní zájezd a riady.",
  "searchIntent": "Naplánovat sedm dní v Maroku z Marrákeše do Fèsu s nocí na Sahaře u Merzougy: noci, pouštní zájezd, hotely a co vidět každý den",
  "intro": "Sedm dní stačí na dvě velké marocké medíny a noc na Sahaře, pokud cestujete jedním směrem. Přistanete v Marrákeši, přes průsmyk Tizi n'Tichka překročíte Vysoký Atlas ke kasbám na jihu, jednu noc přespíte na cestě v místě, které určí pořadatel, a pak v kempu mezi dunami Erg Chebbi u [Merzougy](morocco/merzouga-and-the-sahara) a cestu zakončíte ve [Fèsu](morocco/fes), odkud odletíte domů. Tři dny na cestě jsou jádrem výletu a nejsnáze se rezervují jako jeden zájezd.",
- "answer": "Rezervujte šest nocí: dvě v Marrákeši, dvě na třídenním pouštním zájezdu z Marrákeše do Fèsu a dvě ve Fèsu, a 7. den odletíte z Fèsu domů. Zájezd pokrývá noci 3 a 4: noc na cestě v místě, které určí pořadatel, a noc v pouštním kempu u Merzougy. Nejprve si rezervujte let s příletem do Marrákeše (RAK) a odletem z Fèsu (FEZ), potom zájezd; skupinový třídenní zájezd z Marrákeše do Fèsu je na TourRadaru nabízen zhruba od USD 312 za osobu. V Marrákeši stojí základní vstupné do Jardin Majorelle MAD 170 a vstupenky se prodávají pouze online. Pro dvě osoby ve sdíleném pokoji vyjde sedm dní na místě přibližně na MAD 20 900, tedy asi MAD 10 500 na osobu: zájezd, čtyři noci v riadu, taxi z letiště v Marrákeši, vstupenky v Marrákeši, jídlo na každý den, SIM karta pro každého a 10% rezerva. Letenky a transfer na letiště ve Fèsu se platí zvlášť.",
+ "answer": "Rezervujte šest nocí: dvě v Marrákeši, dvě na třídenním pouštním zájezdu z Marrákeše do Fèsu a dvě ve Fèsu, a 7. den odletíte z Fèsu domů. Zájezd pokrývá noci 3 a 4: noc na cestě v místě, které určí pořadatel, a noc v pouštním kempu u Merzougy. Merzouga a její pouštní kempy leží v pásmu 20 km podél alžírské hranice, kde Kanada nedoporučuje jakékoli cesty; jiné vlády uvádějí jiná doporučení, proto si před rezervací ověřte doporučení své vlastní vlády, své cestovní pojištění a přesnou polohu kempu. Nejprve si rezervujte let s příletem do Marrákeše (RAK) a odletem z Fèsu (FEZ), potom zájezd; skupinový třídenní zájezd z Marrákeše do Fèsu je na TourRadaru nabízen zhruba od USD 312 za osobu. V Marrákeši stojí základní vstupné do Jardin Majorelle MAD 170 a vstupenky se prodávají pouze online. Pro dvě osoby ve sdíleném pokoji vyjde sedm dní na místě přibližně na MAD 20 900, tedy asi MAD 10 500 na osobu: zájezd, čtyři noci v riadu, taxi z letiště v Marrákeši, vstupenky v Marrákeši, jídlo na každý den, SIM karta pro každého a 10% rezerva. Letenky a transfer na letiště ve Fèsu se platí zvlášť.",
  "duration": "7 dní / 6 nocí: Marrákeš 2, pouštní zájezd 2 (noc na cestě, pak pouštní kemp u Merzougy), Fès 2",
  "base": "1.–2. noc v marrákešské medíně; 3. noc na cestě v místě, které určí pořadatel, a 4. noc v kempu v dunách Erg Chebbi, obě v rámci zájezdu; 5.–6. noc ve fèské medíně",
  "season": "Nejlépe od března do května a od září do listopadu. V létě jsou dny v poušti velmi horké a v zimě jsou noci v kempu chladné a na Tizi n'Tichka může sněžit.",
@@ -303,7 +303,7 @@
   },
   {
    "label": "Vláda Kanady (travel.gc.ca): cestovní doporučení pro Maroko",
-   "supports": "Kanada nedoporučuje jakékoli cesty do pásma 20 km od alžírské hranice."
+   "supports": "Vyhněte se jakýmkoli cestám do pásma 20 km od hranice s Alžírskem (vojenská přítomnost, nestabilní bezpečnostní situace, přesný průběh hranice je těžké určit); hranice je uzavřená."
   }
  ],
  "airport": {
@@ -334,8 +334,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

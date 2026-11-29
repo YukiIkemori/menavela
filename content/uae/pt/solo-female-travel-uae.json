@@ -1,7 +1,7 @@
 {
  "lang": "pt",
  "source": "solo-female-travel-uae",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Viajar sozinha como mulher nos EAU",
  "province": "Emirados Árabes Unidos",
  "title": "Mulher a viajar sozinha nos EAU: táxis, metro, roupa, saídas à noite e ajuda",
@@ -69,7 +69,7 @@
    "title": "Se algo acontecer: a lei e os números a guardar",
    "paragraphs": [
     "Se for agredida, estes são os factos legais que deve conhecer antes de apresentar queixa. Um homem condenado por violação arrisca prisão perpétua, mas a lei dos EAU impõe à vítima um ónus da prova elevado para mostrar que o ato sexual não foi consentido, sobretudo se ela tiver bebido ou já conhecer o agressor. Se o ato sexual for considerado consentido, qualquer das pessoas pode, ainda assim, ser processada por sexo fora do casamento. O Canadá alerta que as autoridades locais podem não responder de forma adequada às denúncias de violência sexual e assédio, e que as autoridades emiradenses já detiveram mulheres que denunciaram agressões sexuais. Contacte a sua embaixada ou consulado, além da polícia; o FCDO tem uma lista de advogados, tradutores e intérpretes de língua inglesa nos EAU.",
-    "Os hospitais podem recusar tratamento a quem não tenha seguro de viagem nem meios para pagar, por isso confirme a sua cobertura antes de voar; o nosso guia de saúde e segurança trata dos seguros. Guarde estes números antes de aterrar."
+    "Numa emergência, os serviços de urgência dos hospitais têm de lhe prestar tratamento, seja qual for o seu seguro. Outros cuidados podem ser recusados sem seguro ou meios para pagar, por isso confirme a sua cobertura antes de voar; o nosso guia de saúde e segurança trata dos seguros. Guarde estes números antes de aterrar."
    ],
    "bullets": [
     "**999:** polícia, em todos os EAU.",
@@ -180,6 +180,14 @@
   {
    "label": "RTA: Dubai Bus",
    "supports": "Os autocarros têm um compartimento separado para mulheres, uma secção própria para mulheres, crianças e famílias; entra-se pela porta da frente e sai-se pela de trás, e as senhoras e as crianças podem sair pela porta da frente."
+  },
+  {
+   "label": "Dubai Health Authority: Standards for Urgent Care and Emergency Department Services (2022)",
+   "supports": "Secção 5.13: os doentes têm de receber cuidados de emergência imediatos, independentemente da rede de estabelecimentos das seguradoras de saúde; 5.14.1(b): os doentes de nível 1 e de nível 2 têm de ser estabilizados imediatamente, antes de se resolver a questão do pagamento."
+  },
+  {
+   "label": "Department of Health Abu Dhabi: todos os doentes devem receber cuidados de emergência, independentemente da situação do seguro (11 de dezembro de 2019)",
+   "supports": "Os estabelecimentos têm de tratar os casos de emergência independentemente da situação ou da validade do seguro dos doentes, e estão estritamente proibidos de recusar cuidados de emergência com base na validade ou na falta de cobertura de seguro de saúde."
   }
  ],
  "airport": {
@@ -206,9 +214,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

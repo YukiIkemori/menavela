@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "source": "sharjah",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Sardzsa",
  "province": "Sardzsa",
  "title": "Sardzsa Dubajból: a régi erőd, a múzeumok és a szukok",
@@ -41,7 +41,7 @@
   {
    "title": "Mecsetek, a Kék Szuk és a lagúna alkonyatkor",
    "paragraphs": [
-    "Sardzsa újabb arca a Khalid Lagoon körül látható. A Buhaira Corniche-on álló **Al Noor-mecsetnek** lépcsőzetes kupolái és két oszmán stílusú minaretje van, belsejét pedig Korán-versek kalligráfiái borítják. A nem muszlimok vezetett túrán mehetnek be, a bejáratnál hagyományos emírségekbeli öltözetet kínálnak. Túrabeosztást nem tesznek közzé, ezért egy egynapos kiránduláson tervezze úgy, hogy a mecsetet a Corniche-ról nézi meg. Sötétedés után a mecsetet kivilágítják, ezért a város egyik kedvelt esti megállója.",
+    "Sardzsa újabb arca a Khalid Lagoon körül látható. A Buhaira Corniche-on álló **Al Noor-mecsetnek** lépcsőzetes kupolái és két oszmán stílusú minaretje van, belsejét pedig Korán-versek kalligráfiái borítják. A nem muszlimok vezetett túrán mehetnek be, a bejáratnál hagyományos emírségekbeli öltözetet kínálnak. Sardzsa turisztikai hatósága szerint a Sardzsai Kulturális Kommunikációs Központ hétfőnként 10:00-kor vezet túrákat, nagyjából egyórásakat. Indulás előtt ellenőrizze; más napokon a mecsetet a Corniche-ról nézze meg. Sötétedés után a mecsetet kivilágítják, ezért a város egyik kedvelt esti megállója.",
     "A **Central Souk**, más néven Kék Szuk, a King Faisal Road és a Khalid Lagoon között fekszik. A kék csempés épület az AED 5-ös bankjegyen is szerepel, és két szinten több mint 600 üzletnek ad otthont, amelyek az óráktól és ruháktól a szuvenírekig mindent árulnak: a felső szinten szőnyegeket, kilimeket és kézműves termékeket, a lagúna felőli soron pedig beduin ékszereket és aranyat. Minden nap 22:00-ig tart nyitva.",
     "Az **Al Qasba** egy kilométer hosszú csatorna a Khalid Lagoon és az Al Khan Lagoon között, kávézókkal és éttermekkel szegélyezve; itt található a Maraya Art Centre, a vízen pedig abrás utak vannak. A mecsettel szemben, a lagúna túlpartján fekvő **Al Noor Island** szigeten több mint 500 fajjal benépesített pillangóház, kertek és esténként fényinstallációk várják.",
     "A 2019-ben megnyílt **Sharjah Mosque**, az emírség legnagyobb mecsete, több mint 25 000 hívőt fogad be. Vannak terei a nem muszlim látogatóknak, könyvtára és az épületet körülölelő gyalogos pályája. A mecset körülbelül 20 percnyi autóútra van a várostól, ezért inkább egy taxis naphoz illik, mint egy buszos naphoz."
@@ -109,7 +109,7 @@
   },
   {
    "q": "Meglátogathatják a nem muszlimok az Al Noor-mecsetet?",
-   "a": "Igen, vezetett túrán; túrabeosztást nem tesznek közzé, ezért kérdezzen a mecsetnél. A bejáratnál hagyományos emírségekbeli öltözetet kínálnak, a mecset pedig a Buhaira Corniche-on áll, a Khalid Lagoon mellett."
+   "a": "Igen, vezetett túrán, amelyet Sardzsa turisztikai hatósága hétfőnként 10:00-ra, nagyjából egyórás időtartammal tüntet fel; indulás előtt ellenőrizze. A bejáratnál hagyományos emírségekbeli öltözetet kínálnak, a mecset pedig a Buhaira Corniche-on áll, a Khalid Lagoon mellett."
   }
  ],
  "food": [
@@ -233,6 +233,10 @@
   {
    "label": "Visit Sharjah: gasztronómiai kalauz Sardzsához",
    "supports": "Az Al Arsa Cafe a Souq Al Arsah-ban, Sardzsa legrégebbi szukjában: nagy fazekakban főzött biryanik, dal és chana, a helyi munkások kedvelt teázóhelye; az Al Fanar sardzsai étterme Al Majazban, kilátással a Khalid Lagoonra, machboost, saloonát és hareest szolgál fel."
+  },
+  {
+   "label": "Visit Sharjah (Sardzsai Kereskedelmi és Turisztikai Fejlesztési Hatóság): gyakran ismételt kérdések",
+   "supports": "A Sardzsai Kulturális Kommunikációs Központ (SCCC) hétfőnként 10:00-kor vezetett túrákat szervez a Buhaira Corniche-on álló Al Noor-mecsetben; a túra nagyjából egy óráig tart."
   }
  ],
  "airport": {
@@ -263,9 +267,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

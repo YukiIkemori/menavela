@@ -1,7 +1,7 @@
 {
  "lang": "de",
  "source": "northern-morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Nordmarokko in 7 Tagen",
  "province": "Tanger-Tétouan-Al Hoceïma, Fès-Meknès und Rabat-Salé-Kénitra",
  "title": "Nordmarokko in 7 Tagen: Tanger, Chefchaouen, Fès, Volubilis und Rabat",
@@ -33,7 +33,7 @@
   {
    "title": "Tag 1: Tanger, der Grand Socco und die Kasbah",
    "paragraphs": [
-    "**Tag 1 – Ankunft in Tanger.** Nehmen Sie vom Flughafen Ibn Battouta ein Taxi in die Stadt und vereinbaren Sie den Fahrpreis, bevor Sie losfahren. Vom Fährhafen Tanger Med, der außerhalb der Stadt liegt, fahren Taxis, Busse und Züge nach Tanger. Lassen Sie Ihr Gepäck in der Unterkunft, gehen Sie zum **Grand Socco**, dem großen Platz am Fuß der Mauern der Kasbah, und steigen Sie durch die gekalkten Gassen der Medina zur **Kasbah** hinauf, der Festung, die über ihr thront.",
+    "**Tag 1 – Ankunft in Tanger.** Nehmen Sie vom Flughafen Ibn Battouta ein Taxi in die Stadt und vereinbaren Sie den Fahrpreis, bevor Sie losfahren. Vom Fährhafen Tanger Med, der außerhalb der Stadt liegt, fahren Taxis und ALSA-Busse ab der Gare Maritime nach Tanger. Der Hafen hat auch einen Bahnhof, prüfen Sie aber bei der ONCF, ob an Ihrem Datum ein Zug fährt, bevor Sie sich darauf verlassen. Lassen Sie Ihr Gepäck in der Unterkunft, gehen Sie zum **Grand Socco**, dem großen Platz am Fuß der Mauern der Kasbah, und steigen Sie durch die gekalkten Gassen der Medina zur **Kasbah** hinauf, der Festung, die über ihr thront.",
     "Das **Kasbah-Museum der Mittelmeerkulturen** füllt den alten Dar el-Makhzen, den Sultanspalast an der Ostseite der Kasbah, der 1737–1738 um einen Hof mit einem großen Garten erbaut wurde. Seine archäologischen und ethnografischen Sammlungen erzählen die Geschichte Tangers und des Mittelmeers. Es ist täglich außer dienstags von 10:00 bis 18:00 Uhr geöffnet, und Erwachsene über 18 Jahre zahlen MAD 30. Beschließen Sie den Tag mit einem Minztee im **Café Hafa**, wo Sean Connery und die Rolling Stones einst ihren tranken. Übernachtung in Tanger, Nacht 1.",
     "Wenn Sie früh landen, fahren Sie mit dem Taxi hinaus zum **Kap Spartel** und zu den **Herkules-Grotten**, die in den Granit des Kaps gegraben sind, dort, wo es auf den Atlantik trifft."
    ]
@@ -199,7 +199,7 @@
   },
   {
    "label": "Hafenbehörde Tanger Med: Passagiere",
-   "supports": "Taxi-, Bus- und Zugverbindungen von und nach Tanger; Bahnhof und Busbahnhof am Fährterminal."
+   "supports": "Für Fußpassagiere aufgeführte Taxi-, Bus- und Zugverbindungen von und nach Tanger; Bahnhof und Busbahnhof am Fährterminal (keine aktuelle Zugabfahrt überprüft)."
   },
   {
    "label": "CTM: Tanger–Chefchaouen mit dem Bus",
@@ -352,6 +352,10 @@
   {
    "label": "Dar El Kebira, Rabat: Restaurant",
    "supports": "Restaurant an der Rue des Consuls, 1 Impasse Belghazi, Medina von Rabat; komplettes Menü (Vorspeise, Hauptgericht, Dessert) 300 dh; Tajine mit Kalb oder Hähnchen, Backpflaumen und Mandeln."
+  },
+  {
+   "label": "Tanger Med Passagers: Ankunft in Tanger Med",
+   "supports": "Fußgänger nehmen den Shuttlebus zur Gare Maritime für den Zoll; weiter mit dem Taxi oder dem ALSA-Stadtbus ab der Gare Maritime."
   }
  ],
  "airport": {
@@ -382,8 +386,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

@@ -65,7 +65,7 @@
    "paragraphs": [
     "**Dag 4 — bussen til Abu Dhabi.** Tag metroen til Ibn Battuta, og stig på rute **E101** ved Ibn Battuta Bus Station mod Abu Dhabi Main Bus Station; turen koster **AED 25** hver vej og tager omkring 1 time og 45 minutter. Etihad Rails tog forbinder også de to byer på 57 minutter, fra AED 39, men begge stationer ligger langt fra denne plans hoteller; [guiden til transport i UAE](uae/transport-uae) sammenligner dem. Fra busstationen kører en taxa dig til hotellet ved Corniche.",
     "Når du har tjekket ind, ser du **Qasr Al Hosn**, fortet, som Abu Dhabi voksede ud fra: et vagttårn fra 1790, der blev til Det Indre Fort i 1795. Stedet har åbent fra kl. 09:00 til 20:00 fra lørdag til torsdag og fra kl. 14:00 om fredagen; billetten til fortet koster AED 31,5 for voksne, og personer under 18 år kommer gratis ind. Tag derefter en taxa til **Sheikh Zayed Grand Mosque**, så du er der omkring kl. 16:00 med dit online-adgangskort, og bliv til efter solnedgang, når den hvide marmor og de 82 kupler bliver gyldne og derefter blå. Besøgende fra lande uden for UAE betaler AED 10. Besøgstiderne er fra kl. 09:00 til 20:30 fra lørdag til torsdag og om fredagen fra kl. 09:00 til 11:30 og fra kl. 14:30 til 20:30; under ramadanen gælder der særlige tider. Mænd og kvinder bærer lange, løse klæder, der går til anklerne, og kvinder dækker håret. Du sover i Abu Dhabi, nat 4.",
-    "**Dag 5 — Louvre og Qasr Al Watan.** Tag en taxa til Saadiyat Island og **Louvre Abu Dhabi**, når det åbner kl. 10:00. Jean Nouvel placerede udstillingssalene under en sølvfarvet kuppel, der er 180 meter bred og består af 7.850 stjerner i otte lag, som lader skiftende mønstre af sollys falde på rummene nedenunder. Personer under 18 år kommer gratis ind, og billetter til voksne sælges på museets egen hjemmeside. Det har lukket om mandagen. Efter frokost tager du en taxa til **Qasr Al Watan**, præsidentpaladset, der stadig er i brug, for at se Den Store Sal, præsidentens gaver og biblioteket. Billetter koster AED 65 for voksne og omfatter lysshowet Palace in Motion, der vises hver aften fra kl. 20:00 i omkring 15 minutter. Knæ og skuldre skal være dækket. Du sover i Abu Dhabi, nat 5."
+    "**Dag 5 — Louvre og Qasr Al Watan.** Tag en taxa til Saadiyat Island og **Louvre Abu Dhabi**, når det åbner kl. 10:00. Jean Nouvel placerede udstillingssalene under en sølvfarvet kuppel, der er 180 meter bred og består af 7.850 stjerner i otte lag, som lader skiftende mønstre af sollys falde på rummene nedenunder. Personer under 18 år kommer gratis ind, og billetter til voksne sælges på museets egen hjemmeside. Det har lukket om mandagen. Efter frokost tager du en taxa til **Qasr Al Watan**, præsidentpaladset, der stadig er i brug, for at se Den Store Sal, præsidentens gaver og biblioteket. Billetter koster AED 65 for voksne og omfatter lysshowet Palace in Motion, der normalt vises fra kl. 20:00 i omkring 15 minutter; der er intet show under ramadanen eller på islamiske helligdage. Knæ og skuldre skal være dækket. Du sover i Abu Dhabi, nat 5."
    ]
   },
   {
@@ -116,7 +116,7 @@
     "**Dag 2 — det gamle Dubai:** Al Fahidi, en abra over Dubai Creek og soukerne i Deira. Nat: Dubai.",
     "**Dag 3 — Downtown og ørkenen:** Burj Khalifa, derefter en aften i klitterne. Nat: Dubai.",
     "**Dag 4 — E101 til Abu Dhabi:** Qasr Al Hosn, derefter Sheikh Zayed Grand Mosque til efter solnedgang. Nat: Abu Dhabi.",
-    "**Dag 5 — Abu Dhabi:** Louvre Abu Dhabi, derefter Qasr Al Watan og dets lysshow kl. 20:00. Nat: Abu Dhabi.",
+    "**Dag 5 — Abu Dhabi:** Louvre Abu Dhabi, derefter Qasr Al Watan og dets lysshow kl. 20:00, hvis det kører den dag. Nat: Abu Dhabi.",
     "**Dag 6 — flyv til Muscat:** hent bilen, derefter Corniche og souken i Mutrah. Nat: Muscat.",
     "**Dag 7 — Muscat:** Sultan Qaboos Grand Mosque før kl. 11:00, derefter Gamle Muscat og Nationalmuseet. Nat: Muscat.",
     "**Dag 8 — kør til Nizwa:** det runde fort og souken. Nat: Nizwa.",
@@ -550,6 +550,10 @@
   {
    "label": "Emirates Drug Establishment: tilladelse til at indføre medicin til personligt brug",
    "supports": "Elektronisk forhåndsgodkendelse til at medbringe narkotisk og kontrolleret medicin er frivillig for besøgende, som må medbringe den til op til tre måneders behov; recept udstedt inden for de seneste tre måneder og lægeerklæring inden for det seneste år, begge stemplet af det behandlende sted og med angivelse af patient, lægemiddel, dosis, form og varighed; dokumenter, der skal medbringes for narkotisk eller psykotrop medicin; medicin, der ikke er narkotisk eller psykotrop, kræver ingen forudgående indsendelse; login med UAE PASS; gratis; 1 arbejdsdag; ingen godkendelse nødvendig ved transit uden at forlade lufthavnen"
+  },
+  {
+   "label": "Qasr Al Watan: billetvilkår",
+   "supports": "Billetten omfatter kun showet Palace in Motion, hvis det finder sted på besøgsdatoen; intet show under ramadanen og på islamiske helligdage (datoer afhænger af, hvornår månen ses); showet kan af og til blive aflyst af andre grunde; adgang afhænger af kapaciteten."
   }
  ],
  "airport": {

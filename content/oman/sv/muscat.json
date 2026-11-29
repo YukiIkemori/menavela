@@ -1,14 +1,14 @@
 {
  "lang": "sv",
  "source": "muscat",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Muscat",
  "province": "Muscat",
  "title": "Muscat på två dagar: stora moskén, Mutrah och gamla Muscat",
  "description": "Planera två nätter i Muscat: stora moskéns besökstider på förmiddagen, souken och strandpromenaden i Mutrah, gamla Muscats fort och museum, Qurum och var du ska bo.",
  "searchIntent": "Planera två nätter i Muscat med öppettider och avgift för Sultan Qaboos stora moské, Mutrah Souq och strandpromenaden, gamla Muscat, Nationalmuseet, Qurum och Daymaniyatöarna",
  "intro": "Muscat är ett pärlband av vikar mellan kala, bruna berg och Omanviken, och stadens sevärdheter ligger i tre av dem. Sultan Qaboos stora moské ligger inåt land vid huvudvägen in till huvudstaden, byggd av indisk sandsten under en 50 meter hög kupol. Mutrah är den gamla hamnen, en svängd strandpromenad (corniche) med en souk bakom och ett fort ovanför. Gamla Muscat, en kort bilresa längre österut, är en liten vik omgiven av murar med Al Alam-palatset, två fort från den portugisiska tiden och Nationalmuseet. Med två nätter får du tid för var och en av dem och har kvällarna kvar för strandpromenaden, innan du åker inåt land till Nizwa eller längs kusten ner till Sur.",
- "answer": "Boka två nätter i **Mutrah**, för souken och strandpromenaden till fots, eller i **Qurum**, för stranden och operahuset. Spara en förmiddag för stora moskén: besökare som inte är muslimer släpps in från lördag till torsdag från 08:30 till 11:00, och entrén kostar **OMR 8**. Tillbringa den andra dagen i Mutrah och gamla Muscat, där Nationalmuseet öppnar varje dag 10:00 och tar **OMR 5** av turister. Använd taxi i staden och hämta hyrbilen för resten av Oman när du åker vidare. Från november till april kan du lägga till en tredje natt för en båtdag till Daymaniyatöarna.",
+ "answer": "Boka två nätter i **Mutrah**, för souken och strandpromenaden till fots, eller i **Qurum**, för stranden och operahuset. Spara en förmiddag för stora moskén: besökare som inte är muslimer släpps in från lördag till torsdag från 08:30 till 11:00, och entrén kostar **OMR 8**. Tillbringa den andra dagen i Mutrah och gamla Muscat, där Nationalmuseet öppnar 10:00 (från 14:00 på fredagar, enligt dess egna vanliga frågor) och tar **OMR 5** av turister. Använd taxi i staden och hämta hyrbilen för resten av Oman när du åker vidare. Från november till april kan du lägga till en tredje natt för en båtdag till Daymaniyatöarna.",
  "duration": "2 nätter i Muscat",
  "base": "Mutrah, vid strandpromenaden och souken, eller Qurum, vid stranden och Royal Opera House",
  "season": "November till början av mars är den milda säsongen, då Muscat har en medeltemperatur på runt 26 °C, och den bästa tiden att promenera längs strandpromenaden och i gamla stan; från juni till augusti når temperaturen i låglandet i regel 35–45 °C, så begränsa sightseeingen till tidig morgon och kväll.",
@@ -48,7 +48,7 @@
    "title": "Gamla Muscat: palatset, forten och Nationalmuseet",
    "paragraphs": [
     "Gamla Muscat ligger runt en liten hamn. **Al Alam-palatset**, ceremonipalatset med sin blå och guldfärgade fasad, vetter mot ett brett stenlagt torg. **Fortet Al Mirani** står på klipporna ovanför hamnen. Det började som ett torn, som portugiserna 1588 byggde om till en fästning med kanonplattformar. I dag rymmer fortet ett vapenmuseum, en friluftsteater och teleskop riktade mot de skepp som har ristats in i klipporna. Det har öppet varje dag från 08:00 till midnatt; biljetter säljs i receptionen, och ingen avgift är publicerad, så ha några rial med dig. Fortet Al Jalali, det andra fortet från den portugisiska tiden, vaktar också viken; det syns bäst från vattnet, och dhowkryssningarna vid solnedgången seglar förbi båda forten och palatset.",
-    "**Nationalmuseet**, mittemot palatset, berättar Omans historia från de tidigaste bosättningarna och framåt i 14 salar med mer än 7 000 föremål, från sjöfartsinstrument till tidiga islamiska manuskript. Museet har öppet varje dag från 10:00 till 18:00, och biljettkassan stänger 17:30. Museet är stängt den första och andra dagen av eid al-fitr och eid al-adha. Turister betalar OMR 5 och bara med Visa eller Mastercard (inga kontanter), och behöver legitimation.",
+    "**Nationalmuseet**, mittemot palatset, berättar Omans historia från de tidigaste bosättningarna och framåt i 14 salar med mer än 7 000 föremål, från sjöfartsinstrument till tidiga islamiska manuskript. Museet har öppet varje dag från 10:00 till 18:00, och biljettkassan stänger 17:30. Enligt dess egna vanliga frågor är öppettiderna på fredagar 14:00 till 18:00, så planera inte ett besök en fredagsförmiddag. Museet är stängt den första och andra dagen av eid al-fitr och eid al-adha. Turister betalar OMR 5 och bara med Visa eller Mastercard (inga kontanter), och behöver legitimation.",
     "**Bait Al Zubair**, ett familjemuseum som öppnade 1998, fyller flera traditionella hus med omanska vapen, smycken, kläder och hushållsföremål. Det har öppet från lördag till torsdag från 09:30 till 18:00, och utländska besökare betalar OMR 3. Tillsammans fyller Nationalmuseet, palatstorget, Al Mirani och Bait Al Zubair en eftermiddag. Gamla Muscat ligger cirka 4 km från Mutrah; ta en taxi mellan de två."
    ]
   },
@@ -164,7 +164,7 @@
   },
   {
    "label": "Nationalmuseet: vanliga frågor",
-   "supports": "Läge mittemot Al Alam-palatset, cirka 35 km från Muscat International Airport; Mattrah Suq 4 km från museet; Mwasalats buss 1B och sedan 4 från flygplatsen; flygplatstaxi; betalning bara med Visa och Mastercard; stängt den första och andra dagen av eid al-fitr och eid al-adha."
+   "supports": "Fredagar 14:00 till 18:00 (biljettkassan stänger 17:30); öppet året runt utom den första och andra dagen av eid al-fitr och eid al-adha"
   },
   {
    "label": "Experience Oman: Nationalmuseet",
@@ -311,9 +311,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

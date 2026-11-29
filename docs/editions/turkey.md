@@ -528,3 +528,16 @@ Claude checked each Türkiye finding of Codex's re-audit (run on 5bdb8c9e, befor
 - Itineraries: answers and cost FAQs name the minibus and the optional balloon as extra; the TRY 1,800 SIM flagged as a campaign ending 31 December 2026; Antique Pool swim no longer promised.
 - Health and safety: Şanlıurfa and Mardin are Turkish provinces along the Syrian border; yellow-fever certificate conflict (TravelHealthPro vs US State Department) told to the reader; fethiye US advisory source corrected (Level 2, Level 4 within 10 km; no Level 3 provinces).
 - Photos: entry-turkey-1, -2 and istanbul-stopover-3 (modern airport interiors) replaced by exteriors entry-turkey-5, -6 and istanbul-stopover-5; entry-turkey hero now entry-turkey-4. Overlay alt/caption for the new ids still to be translated.
+
+### Re-audit translation (2026-11-29)
+
+- Changed strings translated into all 14 languages from the re-audit English (`translation_batch.py --since`), then a
+  full independent review per language (every changed record read against the English) and cross-language sweeps for
+  31 patterns (`.work/translations/BRIEF-rv.md`): Oman "they must arrive" = visitors, the 35 km belongs to Ras al Jinz,
+  "asks" ≠ "requires", "lists no" ≠ "does not require", the third night covers all three Turkish coast items, the beach
+  signs "on the day" = the day of your visit, sentence order of inserted warnings.
+- Late English edits (Istanbul age 9, JETT, Palace in Motion, first-trip-oman OMR 420/839, Wadi Rum Nomads 09:30)
+  in a second round, read by a second agent.
+- Source notes: German "Stand dd.mm.yyyy" in English notes is now "as of <date>"; the internal "Re-audit 2026-11-29:"
+  label was removed from notes in all 15 languages.
+- translation_check passes with no errors; overlays marked reviewed, then published.

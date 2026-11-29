@@ -1,7 +1,7 @@
 {
  "lang": "de",
  "source": "solo-female-travel-uae",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Als Frau allein in den VAE reisen",
  "province": "Vereinigte Arabische Emirate",
  "title": "Als Frau allein in den VAE: Taxis, Metro, Kleidung, Ausgehen und Hilfe",
@@ -69,7 +69,7 @@
    "title": "Wenn etwas passiert: das Gesetz und die Nummern zum Speichern",
    "paragraphs": [
     "Wenn Sie angegriffen werden, sind dies die rechtlichen Fakten, die Sie kennen sollten, bevor Sie Anzeige erstatten. Einem wegen Vergewaltigung verurteilten Mann droht lebenslange Haft, aber das Recht der VAE legt dem Opfer eine hohe Beweislast auf, zu zeigen, dass der Sex nicht einvernehmlich war, besonders wenn sie getrunken hatte oder den Täter kannte. Wird der Sex als einvernehmlich eingestuft, kann jede der beiden Personen dennoch wegen Sex außerhalb der Ehe strafrechtlich verfolgt werden. Kanada warnt, dass die örtlichen Behörden auf Anzeigen sexueller Gewalt und Belästigung möglicherweise nicht angemessen reagieren und dass emiratische Behörden Frauen festgehalten haben, die einen sexuellen Übergriff angezeigt hatten. Wenden Sie sich neben der Polizei auch an Ihre Botschaft oder Ihr Konsulat; das FCDO führt eine Liste englischsprachiger Anwälte, Übersetzer und Dolmetscher in den VAE.",
-    "Krankenhäuser können ohne Reiseversicherung oder die Mittel zum Bezahlen die Behandlung verweigern, prüfen Sie also Ihren Versicherungsschutz vor dem Abflug; unser Ratgeber zu Gesundheit und Sicherheit behandelt die Versicherung. Speichern Sie diese Nummern vor der Landung."
+    "Im Notfall müssen die Notaufnahmen der Krankenhäuser Sie behandeln, ganz gleich, wie Sie versichert sind. Andere Behandlungen können Ihnen ohne Versicherung oder die Mittel zum Bezahlen verweigert werden, prüfen Sie also Ihren Versicherungsschutz vor dem Abflug; unser Ratgeber zu Gesundheit und Sicherheit behandelt die Versicherung. Speichern Sie diese Nummern vor der Landung."
    ],
    "bullets": [
     "**999:** Polizei, in den ganzen VAE.",
@@ -180,6 +180,14 @@
   {
    "label": "RTA: Dubai Bus",
    "supports": "Die Busse haben ein eigenes Frauenabteil, einen eigenen Bereich für Frauen, Kinder und Familien; vorne einsteigen und hinten aussteigen, Frauen und Kinder dürfen vorne aussteigen."
+  },
+  {
+   "label": "Gesundheitsbehörde Dubai (DHA): Standards für Urgent Care und Notaufnahmen (2022)",
+   "supports": "Abschnitt 5.13: Patienten muss unabhängig vom Einrichtungsnetz der Krankenversicherer sofort Notfallversorgung gewährt werden; 5.14.1(b): Patienten der Stufen 1 und 2 müssen sofort stabilisiert werden, bevor die Zahlungsfrage geklärt wird."
+  },
+  {
+   "label": "Gesundheitsministerium Abu Dhabi (DoH): Alle Patienten erhalten Notfallversorgung unabhängig vom Versicherungsstatus (11. Dezember 2019)",
+   "supports": "Einrichtungen müssen Notfälle unabhängig vom Versicherungsstatus der Patienten oder dessen Gültigkeit behandeln, und es ist ihnen streng verboten, Notfallversorgung wegen der Gültigkeit oder des Fehlens einer Krankenversicherung zu verweigern."
   }
  ],
  "airport": {
@@ -206,9 +214,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "sharjah",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Sharjah",
  "province": "Sharjah",
  "title": "Sharjah Dubaista: vanha linnake, museot ja souqit",
@@ -41,7 +41,7 @@
   {
    "title": "Moskeijat, Blue Souk ja laguuni hämärissä",
    "paragraphs": [
-    "Sharjahin uudempi puoli on Khalid Lagoonin ympärillä. Buhaira Cornichella olevassa **Al Noor -moskeijassa** on porrastetut kupolit ja kaksi osmanityylistä minareettia, ja sen sisätiloja koristaa Koraanin jakeiden kalligrafia. Ei-muslimit pääsevät sisään opastetulla kierroksella, ja sisäänkäynnillä tarjotaan perinteisiä emiraattilaisia asuja. Kierrosten aikataulua ei julkaista, joten päiväretkellä kannattaa katsoa moskeijaa Cornichelta käsin. Pimeän tultua moskeija valaistaan, mikä tekee siitä yhden kaupungin suosituista iltakohteista.",
+    "Sharjahin uudempi puoli on Khalid Lagoonin ympärillä. Buhaira Cornichella olevassa **Al Noor -moskeijassa** on porrastetut kupolit ja kaksi osmanityylistä minareettia, ja sen sisätiloja koristaa Koraanin jakeiden kalligrafia. Ei-muslimit pääsevät sisään opastetulla kierroksella, ja sisäänkäynnillä tarjotaan perinteisiä emiraattilaisia asuja. Sharjahin matkailuviranomaisen mukaan Sharjah Centre for Cultural Communication järjestää kierroksia maanantaisin klo 10:00, ja ne kestävät noin tunnin. Tarkista asia ennen lähtöä; muina päivinä katso moskeijaa Cornichelta käsin. Pimeän tultua moskeija valaistaan, mikä tekee siitä yhden kaupungin suosituista iltakohteista.",
     "**Central Souk**, jota kutsutaan myös Blue Soukiksi, on King Faisal Roadin ja Khalid Lagoonin välissä. Sinilaattainen rakennus on AED 5:n setelissä, ja siinä on yli 600 kauppaa kahdessa kerroksessa; ne myyvät kaikkea kelloista ja vaatteista matkamuistoihin: yläkerrassa on mattoja, kelimejä ja käsitöitä, ja laguunin puolella on rivi beduiinikoruja ja kultaa myyviä liikkeitä. Se on auki joka päivä klo 22:00 asti.",
     "**Al Qasba** on kilometrin pituinen kanava Khalid Lagoonin ja Al Khan Lagoonin välissä; sen varrella on kahviloita ja ravintoloita sekä Maraya Art Centre, ja vedellä tehdään abra-ajeluja. Laguunin toisella puolella moskeijaa vastapäätä olevalla **Al Noor Islandilla** on Butterfly House, jossa on yli 500 lajia, puutarhoja ja iltaisin valoinstallaatioita.",
     "Emiraatin suurin moskeija, **Sharjah Mosque**, avattiin vuonna 2019, ja sinne mahtuu yli 25 000 rukoilijaa. Siellä on tiloja ei-muslimivierailijoille, kirjasto ja rakennuksen ympäri kulkeva kävelyrata. Moskeija on noin 20 minuutin ajomatkan päässä kaupungista, joten se sopii paremmin taksipäivään kuin bussipäivään."
@@ -109,7 +109,7 @@
   },
   {
    "q": "Voivatko ei-muslimit vierailla Al Noor -moskeijassa?",
-   "a": "Kyllä, opastetulla kierroksella; kierrosten aikataulua ei julkaista, joten kysy moskeijalta. Sisäänkäynnillä tarjotaan perinteisiä emiraattilaisia asuja, ja moskeija on Buhaira Cornichella Khalid Lagoonin rannalla."
+   "a": "Kyllä, opastetulla kierroksella, jonka Sharjahin matkailuviranomainen ilmoittaa järjestettävän maanantaisin klo 10:00 noin tunnin ajan; tarkista asia ennen lähtöä. Sisäänkäynnillä tarjotaan perinteisiä emiraattilaisia asuja, ja moskeija on Buhaira Cornichella Khalid Lagoonin rannalla."
   }
  ],
  "food": [
@@ -233,6 +233,10 @@
   {
    "label": "Visit Sharjah: herkuttelijan opas Sharjahiin",
    "supports": "Al Arsa Cafe Souq Al Arsahissa, Sharjahin vanhimmalla souqilla: biryaneja, dalia ja chanaa isoissa padoissa, suosittu paikallisten työläisten teepaikka; Al Fanarin Sharjahin toimipiste Al Majazissa näkymin Khalid Lagoonille, tarjolla machboosia, saloonaa ja hareesia."
+  },
+  {
+   "label": "Visit Sharjah (Sharjah Commerce and Tourism Development Authority): usein kysytyt kysymykset",
+   "supports": "Sharjah Centre for Cultural Communication (SCCC) järjestää opastettuja kierroksia Buhaira Cornichella sijaitsevaan Al Noor -moskeijaan maanantaisin klo 10:00; kierros kestää noin tunnin."
   }
  ],
  "airport": {
@@ -263,9 +267,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

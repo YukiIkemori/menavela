@@ -1,14 +1,14 @@
 {
  "lang": "ro",
  "source": "morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Marocul în 7 zile",
  "province": "Marrakech-Safi, Drâa-Tafilalet și Fès-Meknès",
  "title": "Marocul în 7 zile: Marrakech, Sahara la Merzouga și Fes",
  "description": "Șapte zile și șase nopți din Marrakech, peste Atlasul Înalt, până la o tabără în deșert la Merzouga și mai departe la Fes: nopțile, circuitul în deșert și riadurile.",
  "searchIntent": "Planificați șapte zile în Maroc, de la Marrakech la Fes, cu o noapte în Sahara la Merzouga: nopțile, circuitul în deșert, hotelurile și ce vedeți în fiecare zi",
  "intro": "Șapte zile sunt suficiente pentru cele două mari medine ale Marocului și pentru o noapte în Sahara, dacă mergeți într-o singură direcție. Aterizați la Marrakech, traversați Atlasul Înalt prin pasul Tizi n'Tichka până la kasbahurile din sud, dormiți o noapte pe drum, în locul de oprire stabilit de operator, apoi într-o tabără printre dunele Erg Chebbi de la [Merzouga](morocco/merzouga-and-the-sahara) și încheiați la [Fes](morocco/fes), de unde zburați acasă. Cele trei zile pe drum sunt inima călătoriei și se rezervă cel mai ușor ca un singur circuit.",
- "answer": "Rezervați șase nopți: două la Marrakech, două în cadrul unui circuit de trei zile prin deșert de la Marrakech la Fes și două la Fes, apoi zburați acasă din Fes în ziua 7. Circuitul acoperă nopțile 3 și 4: o noapte pe drum, în locul de oprire stabilit de operator, și o noapte într-o tabără în deșert la Merzouga. Rezervați mai întâi un zbor cu sosire la Marrakech (RAK) și plecare din Fes (FEZ), apoi circuitul; un circuit în comun de trei zile de la Marrakech la Fes este listat pe TourRadar de la aproximativ USD 312 de persoană. La Marrakech, Jardin Majorelle costă MAD 170 pentru intrarea standard și își vinde biletele doar online. Pentru două persoane care împart camera, cele șapte zile costă la fața locului aproximativ MAD 20.900, adică aproximativ MAD 10.500 de persoană: circuitul, patru nopți în riad, taxiul de la aeroport la Marrakech, biletele din Marrakech, mesele din fiecare zi, câte o cartelă SIM de persoană și o rezervă de 10%. Zborurile și transferul la aeroportul din Fes se plătesc separat.",
+ "answer": "Rezervați șase nopți: două la Marrakech, două în cadrul unui circuit de trei zile prin deșert de la Marrakech la Fes și două la Fes, apoi zburați acasă din Fes în ziua 7. Circuitul acoperă nopțile 3 și 4: o noapte pe drum, în locul de oprire stabilit de operator, și o noapte într-o tabără în deșert la Merzouga. Merzouga și taberele sale din deșert se află în interiorul fâșiei de 20 km de-a lungul frontierei cu Algeria, unde Canada recomandă evitarea oricărei călătorii; alte guverne au alte recomandări, așa că verificați recomandările propriului guvern, asigurarea de călătorie și amplasarea exactă a taberei înainte de a rezerva. Rezervați mai întâi un zbor cu sosire la Marrakech (RAK) și plecare din Fes (FEZ), apoi circuitul; un circuit în comun de trei zile de la Marrakech la Fes este listat pe TourRadar de la aproximativ USD 312 de persoană. La Marrakech, Jardin Majorelle costă MAD 170 pentru intrarea standard și își vinde biletele doar online. Pentru două persoane care împart camera, cele șapte zile costă la fața locului aproximativ MAD 20.900, adică aproximativ MAD 10.500 de persoană: circuitul, patru nopți în riad, taxiul de la aeroport la Marrakech, biletele din Marrakech, mesele din fiecare zi, câte o cartelă SIM de persoană și o rezervă de 10%. Zborurile și transferul la aeroportul din Fes se plătesc separat.",
  "duration": "7 zile / 6 nopți: Marrakech 2, circuitul în deșert 2 (o noapte pe drum, apoi o tabără în deșert la Merzouga), Fes 2",
  "base": "Nopțile 1–2 în medina din Marrakech; noaptea 3 pe drum, în locul de oprire stabilit de operator, și noaptea 4 într-o tabără în dunele Erg Chebbi, ambele incluse în circuit; nopțile 5–6 în medina din Fes",
  "season": "Cel mai bine din martie până în mai și din septembrie până în noiembrie. Vara, zilele sunt foarte calde în deșert, iar iarna nopțile în tabără sunt reci, cu posibilă ninsoare pe Tizi n'Tichka.",
@@ -303,7 +303,7 @@
   },
   {
    "label": "Guvernul Canadei (travel.gc.ca): recomandări de călătorie pentru Maroc",
-   "supports": "Canada recomandă evitarea oricărei călătorii pe o rază de 20 km de frontiera algeriană."
+   "supports": "Evitați orice călătorie pe o rază de 20 km de frontiera cu Algeria (prezență militară, securitate instabilă, frontiera exactă este greu de localizat); frontiera este închisă."
   }
  ],
  "airport": {
@@ -334,8 +334,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

@@ -1,7 +1,7 @@
 {
  "lang": "pl",
  "source": "money-oman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Pieniądze i płatności w Omanie",
  "province": "Oman",
  "title": "Gotówka czy karta w Omanie? Riale, baisa, bankomaty i VAT",
@@ -64,7 +64,7 @@
    "title": "Przed powrotem do domu: mandaty, rachunki i cło",
    "paragraphs": [
     "Ureguluj wszystko przed wyjazdem. Zagraniczni goście muszą przed wylotem zapłacić wszystkie długi i mandaty drogowe. Mandaty nałożone na wynajęty samochód sprawdzisz w aplikacji Królewskiej Policji Omanu lub w jej internetowym serwisie płatności za wykroczenia drogowe. Niezapłacone rachunki za hotel lub wynajem samochodu mogą skończyć się grzywną, więzieniem albo zakazem opuszczenia kraju. Tak samo jest z rachunkami za leczenie: prywatne kliniki zwykle żądają przed leczeniem wysokiego depozytu lub gwarancji, a odwiedzający, który nie może zapłacić, może zostać zatrzymany w kraju do czasu uregulowania rachunku. Miej przy sobie numer alarmowy ubezpieczyciela i kartę z wystarczającym limitem.",
-    "Gotówkę, metale szlachetne lub kamienie szlachetne o wartości powyżej OMR 6 000 trzeba zgłosić na kontroli celnej, zarówno przy przylocie, jak i przy wylocie. Pozostałe monety baisa i drobne banknoty wydaj lub wymień na lotnisku przed wylotem."
+    "Gotówkę, metale szlachetne lub kamienie szlachetne o wartości OMR 6 000 lub więcej albo równowartości tej kwoty w innych walutach trzeba zgłosić na kontroli celnej, zarówno przy przylocie, jak i przy wylocie. Pozostałe monety baisa i drobne banknoty wydaj lub wymień na lotnisku przed wylotem."
    ]
   }
  ],
@@ -172,7 +172,7 @@
   },
   {
    "label": "Królewska Policja Omanu, Generalna Dyrekcja Ceł: usługi dla podróżnych",
-   "supports": "Zgłaszanie walut, metali szlachetnych lub kamieni szlachetnych o wartości powyżej 6 000 riali przy przylocie i wylocie"
+   "supports": "Podróżni deklarują waluty, papiery wartościowe na okaziciela, metale szlachetne lub kamienie szlachetne powyżej 6 000 riali, a formularz deklaracji musi wypełnić każdy, kto ma przy sobie 6 000 riali omańskich lub więcej albo równowartość; zielony lub czerwony korytarz liczy się jako deklaracja; prezenty do 300 riali; 2 litry wina i 48 puszek piwa dla osób niebędących muzułmanami"
   },
   {
    "label": "Oman Observer: Ceny paliwa w Omanie pozostaną na poziomie z października 2021 (1 stycznia 2024)",
@@ -197,6 +197,10 @@
   {
    "label": "Ooredoo Oman: pakiet turystyczny",
    "supports": "Tourist 5: 8 GB danych, 50 minut na połączenia lokalne, ważność 10 dni, 5 + 5% VAT; Tourist 10: 18 GB, 15 dni, 10 + 5% VAT."
+  },
+  {
+   "label": "Gov.om (Królewska Policja Omanu): złożenie wniosku o deklarację celną",
+   "supports": "Kwoty o wartości 6 000 OMR lub więcej albo równowartość w innych walutach, biżuterii lub kamieniach szlachetnych zgłasza się przy wywozie, przywozie lub tranzycie"
   }
  ],
  "airport": {
@@ -223,9 +227,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

@@ -1,7 +1,7 @@
 {
  "lang": "sv",
  "source": "health-and-safety-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Hälsa och säkerhet i Turkiet",
  "province": "Turkiet",
  "title": "Är Turkiet säkert? Gränsråd, jordbävningar, bedrägerier, sjukhus och lagar",
@@ -81,7 +81,7 @@
   {
    "title": "Vaccin, rabies, gatuhundar och fästingar",
    "paragraphs": [
-    "Inget vaccinationsintyg krävs för inresa till Turkiet. Hepatit A rekommenderas för de flesta resenärer, de vanliga vaccinationerna bör vara uppdaterade (särskilt mässling, eftersom risken är högre än i Storbritannien), och hepatit B, rabies och tyfoid gäller vissa resenärer, beroende på resan. Kontrollera vaccinationsråden med en reshälsoexpert minst åtta veckor innan du reser. Malariarisken är mycket låg och ingen profylax rekommenderas.",
+    "TravelHealthPro anger inget krav på vaccinationsintyg för Turkiet, men det amerikanska utrikesdepartementet säger att resenärer som kommer från ett land med gula febern måste visa intyg om vaccination, så ta med ditt intyg om du kommer från ett sådant land. Hepatit A rekommenderas för de flesta resenärer, de vanliga vaccinationerna bör vara uppdaterade (särskilt mässling, eftersom risken är högre än i Storbritannien), och hepatit B, rabies och tyfoid gäller vissa resenärer, beroende på resan. Kontrollera vaccinationsråden med en reshälsoexpert minst åtta veckor innan du reser. Malariarisken är mycket låg och ingen profylax rekommenderas.",
     "De flesta städer har gatuhundar, och flockar i parker och på ödetomter kan vara aggressiva. Rabies förekommer i Turkiet, så rör inte och mata inte gatudjur, katter inräknade. Efter ett bett eller en rivskada, rengör såret noga och sök vård direkt, även om det ser obetydligt ut.",
     "Insekter och fästingar sprider sjukdomar som krim-kongoblödarfeber, leishmaniasis och West Nile-virus i delar av Västasien. På vandringar på landsbygden bär du långbyxor, använder myggmedel och letar efter fästingar på kroppen när dagen är slut."
    ]
@@ -240,6 +240,10 @@
   {
    "label": "Fethiyes statliga sjukhus (hälsoministeriet)",
    "supports": "Statligt sjukhus i Fethiye med akutmottagning (Acil Servis)."
+  },
+  {
+   "label": "USA:s utrikesdepartement: resevägledning för Turkiet",
+   "supports": "Nivå 2, utfärdad 9 juni 2026; nivå 4 inom 10 km från gränserna mot Syrien och Irak; vaccination krävs i regel inte, men resenärer som kommer från ett land där gula febern är endemisk måste visa intyg om vaccination (läst med ett verktyg som renderar sidan; curl nekas)."
   }
  ],
  "airport": {
@@ -266,9 +270,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

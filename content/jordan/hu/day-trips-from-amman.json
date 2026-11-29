@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "source": "day-trips-from-amman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Egynapos kirándulások Ammanból",
  "province": "Amman, Dzseras, Adzslún, Madaba és Balqa",
  "title": "Kirándulások Ammanból: Dzseras és Adzslún, Madaba és a Holt-tenger, Salt",
@@ -70,7 +70,7 @@
   {
    "title": "Odajutás: bérautó, alkalmazással rendelt autó, sofőr vagy túra",
    "paragraphs": [
-    "A Petrába és Akabába járó JETT buszvállalatnak nincs járata Dzserasba vagy Madabába, és 2027 áprilisáig nem árul jegyet holt-tengeri indulásokra. Így négy módon teheti meg ezeket a kirándulásokat: maga vezet, alkalmazással rendel autót, sofőrt fogad, vagy egynapos túrát foglal.",
+    "A Petrába és Akabába járó JETT buszvállalatnak nincs járata Dzserasba vagy Madabába, és 2026 decemberére nem árult jegyet holt-tengeri indulásokra. Így négy módon teheti meg ezeket a kirándulásokat: maga vezet, alkalmazással rendel autót, sofőrt fogad, vagy egynapos túrát foglal.",
     "**Bérautó.** Az Alia Királyné repülőtéren nemzetközi autókölcsönzők működnek, és a KAYAK szerinti szokásos ár ott egy kis autóra napi mintegy USD 19. A 90-es oktánszámú benzin 2026 novemberére megszabott maximális ára literenként JOD 1,080 volt. Egy hétnyi körutazásra kibérelt autó ezeket a napokat is lefedi.",
     "**Alkalmazással rendelt autó vagy sofőr.** A Careem Ammanban, Madabában és Saltban engedéllyel működik, és a turisztikai hivatal az Ubert is felsorolja. Az Egyesült Királyság azt tanácsolja, hogy a sárga taxik helyett Ubert vagy Careemet használjon, a hosszabb utakhoz pedig kérje meg a szállodáját, hogy ajánljon megbízható sofőrt. Sem az alkalmazással rendelt utakra, sem az egész napra fogadott sofőrre nincsenek közzétett díjak, ezért a sofőr árában, a várakozási időt is beleértve, a foglaláskor állapodjon meg.",
     "**Egynapos túra.** Egy lefoglalt túra a legegyszerűbb módja annak, hogy vezetés nélkül egy nap alatt lássa Dzserast és Adzslúnt, vagy Madabát, a Nebót és a Holt-tengert: az ezen az oldalon ajánlott túrák Ammanban indulnak és ott érnek véget.",
@@ -276,6 +276,10 @@
   {
    "label": "Kanada kormánya (travel.gc.ca): jordániai utazási tanácsok",
    "supports": "Utolsó frissítés: 2026. október 28.: kerüljön minden utazást az iraki és a szíriai határtól 5 km-en belül és Ruwaishedtől keletre; kerülje a nem feltétlenül szükséges utazást Zarqa kormányzóságba és Mafraq kormányzóságnak a Ruwaishedtől nyugatra eső részébe, Ruwaishedet is beleértve; rendszeresen vannak tüntetések, gyakran péntek délután; további városok, ahol nagy tüntetések lehetnek: Irbid, Karak, Ma'an, Madaba, Mafraq, Salt és Zarqa."
+  },
+  {
+   "label": "JETT: nyilvános járatlista (élő menetrendi adatok)",
+   "supports": "Nincs dzserasi vagy madabai járat; az Amman Daily Tours–Holt-tenger járat JOD 10-zel szerepel; a listán szereplő járatok nem igazolják az indulásokat."
   }
  ],
  "airport": {
@@ -302,8 +306,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "source": "northern-morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Észak-Marokkó 7 nap alatt",
  "province": "Tanger-Tetuán-Al Hoceima, Fez-Meknész és Rabat-Szalé-Kénitra",
  "title": "Észak-Marokkó 7 nap alatt: Tanger, Chefchaouen, Fez, Volubilis és Rabat",
@@ -33,7 +33,7 @@
   {
    "title": "1. nap: Tanger, a Grand Socco és a kasba",
    "paragraphs": [
-    "**1. nap – érkezés Tangerbe.** Az Ibn Battouta repülőtérről taxival menjen be a városba, és indulás előtt egyezzen meg a viteldíjban. A városon kívül fekvő Tanger Med kompkikötőből taxik, buszok és vonatok járnak Tangerbe. Tegye le a csomagjait, sétáljon el a **Grand Soccóig**, a kasba falai alatti nagy térig, majd a medina fehérre meszelt sikátorain kapaszkodjon fel a **kasbáig**, a fölötte magasodó erődig.",
+    "**1. nap – érkezés Tangerbe.** Az Ibn Battouta repülőtérről taxival menjen be a városba, és indulás előtt egyezzen meg a viteldíjban. A városon kívül fekvő Tanger Med kompkikötőből a tengeri állomásról taxik és ALSA-buszok járnak Tangerbe. A kikötőnek vasútállomása is van, de mielőtt vonatra számítana, nézze meg az ONCF-nél, közlekedik-e vonat az Ön dátumán. Tegye le a csomagjait, sétáljon el a **Grand Soccóig**, a kasba falai alatti nagy térig, majd a medina fehérre meszelt sikátorain kapaszkodjon fel a **kasbáig**, a fölötte magasodó erődig.",
     "A **Mediterrán Kultúrák Kasba Múzeuma** a régi Dar el-Makhzenben, a szultán palotájában kapott helyet a kasba keleti oldalán; az épület 1737–1738-ban épült egy nagy kerttel rendelkező udvar köré. Régészeti és néprajzi gyűjteményei Tanger és a Földközi-tenger történetét mesélik el. Kedd kivételével minden nap 10:00-tól 18:00-ig tart nyitva, a 18 év feletti felnőttek MAD 30-at fizetnek. A napot egy mentateával zárja a **Café Hafában**, ahol egykor Sean Connery és a Rolling Stones is megitta a magáét. Az 1. éjszakát Tangerben tölti.",
     "Ha korán száll le, menjen ki taxival a **Spartel-fokhoz** és a **Herkules-barlangokhoz**, amelyek a fok gránitjába vájódnak ott, ahol a fok az Atlanti-óceánnal találkozik."
    ]
@@ -199,7 +199,7 @@
   },
   {
    "label": "Tanger Med kikötői hatóság: utasok",
-   "supports": "Taxi-, busz- és vonatjáratok Tangerbe és Tangerből; vasútállomás és buszpályaudvar a kompterminálnál."
+   "supports": "A gyalogos utasok számára feltüntetett taxi-, busz- és vonatjáratok Tangerbe és Tangerből; vasútállomás és buszpályaudvar a kompterminálnál (aktuális vonatindulást nem sikerült ellenőrizni)."
   },
   {
    "label": "CTM: Tanger–Chefchaouen busszal",
@@ -352,6 +352,10 @@
   {
    "label": "Dar El Kebira, Rabat: étterem",
    "supports": "Étterem a Rue des Consulsnál, 1 Impasse Belghazi, a rabati medinában; teljes menü (előétel, főétel, desszert) 300 dh; borjú- vagy csirketádzsin aszalt szilvával és mandulával."
+  },
+  {
+   "label": "Tanger Med Passagers: érkezés Tanger Medbe",
+   "supports": "A gyalogosok transzferbusszal mennek a tengeri állomásra a vámkezeléshez; onnan taxival vagy ALSA városi busszal lehet továbbutazni."
   }
  ],
  "airport": {
@@ -382,8 +386,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

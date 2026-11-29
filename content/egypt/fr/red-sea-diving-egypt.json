@@ -1,7 +1,7 @@
 {
  "lang": "fr",
  "source": "red-sea-diving-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Plongée en mer Rouge en Égypte",
  "province": "Mer Rouge",
  "title": "Plongée en mer Rouge : Hurghada, Safaga, Marsa Alam et croisières plongée",
@@ -102,7 +102,7 @@
    "paragraphs": [
     "Un décret de 2025 porte les droits à 10 USD pour les îles Giftun et 15 USD pour Dolphin House, mais son entrée en vigueur a été reportée à la mi-décembre 2026 : demandez donc à la compagnie de bateaux quel droit s'applique à votre date et si son prix l'inclut. Une croisière plongée peut percevoir les droits du parc et du port à bord, comme le fait Master Liveaboards.",
     "Souscrivez une assurance plongée en plus d'une assurance voyage couvrant les frais médicaux et le rapatriement, et ne plongez pas au-delà de la profondeur maximale prévue par votre contrat : descendre plus bas annule la couverture. Des caissons de recompression desservent la côte continentale à Hurghada (deux), El Gouna, Safaga et Marsa Alam. Les attaques de requins sont rares mais se sont produites en mer Rouge : suivez donc les consignes du centre de plongée. Prenez les coupures de corail au sérieux, car elles s'infectent facilement, et ne cassez ni ne prélevez jamais de corail : l'Égypte le protège et sanctionne les dégradations. Notre [guide santé et sécurité](egypt/health-and-safety-egypt) présente les hôpitaux, l'assurance et les numéros d'urgence.",
-    "Prévoyez le vol du retour en fonction de votre dernière plongée. Le Divers Alert Network recommande au moins 12 heures entre une plongée unique sans palier de décompression et un vol, et au moins 18 heures après plusieurs jours de plongées successives : une semaine de plongée se termine donc par une journée sans plongée au bord de la piscine ou en snorkeling."
+    "Prévoyez le vol du retour en fonction de votre dernière plongée. Pour les plongeurs sans symptômes, le Divers Alert Network recommande au moins 12 heures entre une plongée unique sans palier de décompression et un vol. Après plus d'une plongée dans la journée, ou plusieurs jours de plongée, il recommande au moins 18 heures, et après des plongées qui ont nécessité des paliers de décompression, au moins 24 heures. Une journée normale en bateau compte deux plongées : comptez donc 18 heures. Le plus simple est de prévoir une dernière journée sans plongée, au bord de la piscine ou en snorkeling."
    ]
   },
   {
@@ -148,7 +148,7 @@
   },
   {
    "q": "Combien de temps attendre avant de prendre l'avion après une plongée ?",
-   "a": "Le Divers Alert Network recommande au moins 12 heures après une plongée unique sans palier de décompression et au moins 18 heures après plusieurs jours de plongée : gardez donc la dernière journée avant votre vol libre de toute plongée."
+   "a": "Si vous n'avez aucun symptôme, le Divers Alert Network recommande au moins 12 heures après une plongée unique sans palier de décompression, au moins 18 heures après deux plongées ou plus dans la journée ou plusieurs jours de plongée, et au moins 24 heures après des plongées avec paliers de décompression. Une journée en bateau à deux plongées demande 18 heures : gardez donc la dernière journée avant votre vol libre de toute plongée."
   }
  ],
  "food": [],
@@ -208,7 +208,7 @@
   },
   {
    "label": "Divers Alert Network : recommandations pour prendre l'avion après la plongée",
-   "supports": "Un intervalle de surface minimal de 12 heures recommandé après une plongée unique sans palier de décompression et de 18 heures après des plongées successives sur plusieurs jours ; nettement plus long après des plongées avec paliers de décompression obligatoires."
+   "supports": "Pour les plongeurs sans symptômes : au moins 12 heures après une plongée unique sans palier de décompression ; au moins 18 heures après plusieurs plongées par jour ou plusieurs jours de plongée ; au moins 24 heures après des plongées nécessitant des paliers de décompression."
   },
   {
    "label": "Master Liveaboards : Brothers, Daedalus et Elphinstone",
@@ -277,6 +277,10 @@
   {
    "label": "France Diplomatie : Jordanie, sécurité",
    "supports": "Mis à jour le 30 octobre 2026 : la ville d'Aqaba et ses environs sont déconseillés sauf raison impérative."
+  },
+  {
+   "label": "Divers Alert Network : guide médical du voyageur, snorkeling et plongée sous-marine",
+   "supports": "Plongeurs sans symptômes d'accident de décompression : intervalle de surface avant le vol d'au moins 12 heures après une plongée unique sans palier de décompression, d'au moins 18 heures après plusieurs plongées par jour ou plusieurs jours de plongée, d'au moins 24 heures après des plongées nécessitant des paliers de décompression."
   }
  ],
  "airport": {
@@ -307,8 +311,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

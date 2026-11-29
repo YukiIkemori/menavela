@@ -90,7 +90,7 @@
   {
    "title": "Kuinka paljon käteistä saat tuoda maahan ja viedä maasta",
    "paragraphs": [
-    "Turkkiin tuotavalle käteiselle ei ole ylärajaa. Lähtiessäsi ilmoita se tullivirkailijalle, jos sinulla on mukanasi yli TRY 25 000 liiroina tai yli €10 000 tai vastaava summa ulkomaan valuuttana; näitä pienemmistä summista ei tarvitse tehdä ilmoitusta. Kahta rajaa ei voi käyttää yhtä aikaa: tulli laskee liirasi ja ulkomaan käteisesi yhteen rajaa vastaan eikä anna erillistä lukua yhdistelmälle, joten jos sinulla on mukanasi sekä liiroja että ulkomaan käteistä, turvallisinta on ilmoittaa kaikki lähtiessä. [Turkin maahantulo-oppaassamme](turkey/entry-turkey) ovat muut saapumista koskevat säännöt."
+    "Matkaasi varten Turkkiin tuotavalle käteiselle ei ole ylärajaa, mutta henkilökohtaisen velan maksuun tarkoitetun käteisen tai lahjaksi, lahjoitukseksi, myötäjäisiksi tai perintönä tuodun käteisen saa tuoda maahan vain pankin kautta. Lähtiessäsi ilmoita se tullivirkailijalle, jos sinulla on mukanasi yli TRY 185 000 liiroina tai yli €10 000 tai vastaava summa ulkomaan valuuttana. Liiraraja nostettiin TRY 25 000:sta maaliskuussa 2025, mutta joillakin tullin sivuilla näkyy yhä vanha luku; ilmoitus on maksuton. Kahta rajaa ei voi käyttää yhtä aikaa: tulli laskee liirasi ja ulkomaan käteisesi yhteen rajaa vastaan eikä anna erillistä lukua yhdistelmälle, joten jos sinulla on mukanasi sekä liiroja että ulkomaan käteistä, turvallisinta on ilmoittaa kaikki lähtiessä. [Turkin maahantulo-oppaassamme](turkey/entry-turkey) ovat muut saapumista koskevat säännöt."
    ]
   }
  ],
@@ -121,7 +121,7 @@
   },
   {
    "q": "Paljonko käteistä saan viedä Turkista?",
-   "a": "Enintään TRY 25 000 liiroina tai €10 000 tai vastaava summa ulkomaan valuuttana ilman ilmoitusta. Kumman tahansa summan ylittyessä ilmoita se tullille lähtiessäsi. Kahta rajaa ei voi käyttää yhtä aikaa: tulli laskee liirat ja ulkomaan käteisen yhteen, joten jos sinulla on molempia, turvallisinta on tehdä ilmoitus."
+   "a": "Enintään TRY 185 000 liiroina tai €10 000 tai vastaava summa ulkomaan valuuttana ilman ilmoitusta. Joillakin tullin sivuilla näkyy yhä vanha liiraraja TRY 25 000. Kumman tahansa summan ylittyessä ilmoita se tullille lähtiessäsi. Kahta rajaa ei voi käyttää yhtä aikaa: tulli laskee liirat ja ulkomaan käteisen yhteen, joten jos sinulla on molempia, turvallisinta on tehdä ilmoitus."
   }
  ],
  "food": [],
@@ -182,7 +182,7 @@
   },
   {
    "label": "Kauppaministeriö, tullivalvonta: usein kysytyt kysymykset (turkiksi)",
-   "supports": "Matkustajien, jotka vievät maasta yli TRY 25 000 Turkin rahana tai yli EUR 10 000 tai vastaavan summan ulkomaan valuuttana, on ilmoitettava se tullivirkailijalle, pienemmät summat eivät vaadi ilmoitusta, eikä kahta summaa voi viedä maasta yhdessä."
+   "supports": "Mainitsee yhä maasta lähtiessä tehtävän ilmoituksen rajoiksi TRY 25 000 (korvattu päätöksellä 9595) ja EUR 10 000 tai vastaavan summan ulkomaan valuuttana; kahta summaa ei voi viedä maasta yhdessä; ilmoitetusta käteisestä ei peritä maksua; henkilökohtaisten velkojen maksuun, lahjoiksi, lahjoituksiksi, myötäjäisiksi, perintönä tai vastaaviin tarkoituksiin tarkoitetun käteisen saa tuoda maahan vain pankkien kautta."
   },
   {
    "label": "Ison-Britannian ulkoministeriö (GOV.UK): Turkin maahantulovaatimukset",
@@ -247,6 +247,10 @@
   {
    "label": "Kulttuuri- ja matkailuministeriö: vuoden 2027 lipputariffi (luettelo I, TÜRSABin kautta)",
    "supports": "Ulkomaisten vierailijoiden hinnat vuoden 2027 tariffissa (27. elokuuta 2026 tehty päätös 208 ja 4. syyskuuta 2026 tehty päätös 210, ministeriön kirje E-21871808-166.06.99-8860139): #183 Efes Örenyeri (Dijital Müze ile birlikte) €45 1.04.2027 alkaen; #291 Göreme Örenyeri €22 1.04.2027 alkaen; #156 Ayasofya Tarih ve Deneyim Müzesi €30 1.01.2027 alkaen."
+  },
+  {
+   "label": "Valtiovarainministeriö: päätös nro 32 Turkin valuutan arvon suojaamisesta, konsolidoitu teksti (turkiksi, PDF)",
+   "supports": "3 artiklan d kohta: ulkomaille vietävään yli TRY 185 000:n Turkin rahaan sovelletaan ministeriön sääntöjä; alaviite: presidentin päätös 9595 14. maaliskuuta 2025 (virallinen lehti 15. maaliskuuta 2025) korvasi luvun ”TRY 25 000” luvulla ”TRY 185 000”."
   }
  ],
  "airport": {
@@ -274,7 +278,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

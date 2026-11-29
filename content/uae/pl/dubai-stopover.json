@@ -1,7 +1,7 @@
 {
  "lang": "pl",
  "source": "dubai-stopover",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Przesiadka w Dubaju: poradnik",
  "province": "Dubaj",
  "title": "Przesiadka w Dubaju: co zmieścisz w kilka godzin, jedną noc albo dwie",
@@ -28,7 +28,7 @@
    "paragraphs": [
     "Jeśli tylko przesiadasz się na inny samolot i zostajesz w strefie tranzytowej, nie przechodzisz kontroli paszportowej i nie potrzebujesz wizy. Wielka Brytania zaznacza, że paszport musi być wtedy ważny co najmniej trzy miesiące po dacie tranzytu.",
     "Żeby pojechać do miasta, musisz wjechać do ZEA. Dubai Airports wymienia paszporty, które dostają bezpłatną wizę po przylocie: między innymi paszporty Wielkiej Brytanii, Irlandii, Stanów Zjednoczonych, Kanady, Australii, Nowej Zelandii, Japonii, Korei Południowej, Singapuru, Malezji, Chin, Hongkongu, Rosji, Szwajcarii, Norwegii, Islandii i krajów UE. Przed lotem niczego nie wypełniasz. Posiadacze tych paszportów, którzy mają paszport biometryczny, mogą korzystać z bramek Smart Gates przy kontroli paszportowej, a paszport musi być ważny co najmniej sześć miesięcy od dnia przylotu. Pobyt trwa 30 lub 90 dni zależnie od obywatelstwa, znacznie dłużej, niż wymaga przesiadka; nasz [poradnik o wjeździe](uae/entry-uae) podaje zasadę dla każdego paszportu i limity celne.",
-    "Podróżni z innymi paszportami potrzebują wizy przed lądowaniem. Na przesiadkę ZEA mają dwie wizy tranzytowe, jedną na 48 godzin, która jest bezpłatna, i jedną na 96 godzin, która kosztuje AED 50. Załatwić je mogą tylko linie lotnicze z siedzibą w ZEA i muszą to zrobić przed twoją podróżą, więc przy rezerwacji zapytaj Emirates, flydubai albo Etihad. Potrzebujesz paszportu ważnego trzy miesiące przy wizie 48-godzinnej albo sześć miesięcy przy wizie 96-godzinnej oraz biletu na dalszą podróż do państwa trzeciego. Żadnej z tych wiz nie można przedłużyć.",
+    "Podróżni z innymi paszportami potrzebują wizy przed lądowaniem. Na przesiadkę ZEA mają dwie wizy tranzytowe, jedną na 48 godzin i jedną na 96 godzin. Za wizę 48-godzinną nie ma opłaty rządowej, a za 96-godzinną wynosi ona AED 50, ale linia lotnicza dolicza własną opłatę. Emirates na przykład pobiera US$10 i US$49, i to tylko od pasażerów, którzy lecą dalej z Emirates. Załatwić te wizy mogą tylko linie lotnicze z siedzibą w ZEA i muszą to zrobić przed twoją podróżą, więc przy rezerwacji zapytaj Emirates, flydubai albo Etihad. Emirates prosi o złożenie wniosku co najmniej cztery dni robocze przed lądowaniem. Licz się z koniecznością posiadania paszportu ważnego sześć miesięcy. Emirates wymaga sześciu miesięcy przy obu wizach, a urząd imigracyjny Dubaju przy wizie 96-godzinnej, choć portal rządowy podaje trzy miesiące dla wizy 48-godzinnej. Potrzebujesz też biletu na dalszą podróż do państwa trzeciego. Żadnej z tych wiz nie można przedłużyć.",
     "Od czasu konfliktu w regionie, który zaczął się na początku 2026 roku, Niemcy odradzają podróże do ZEA, które nie są konieczne. Wielka Brytania ich nie odradza, ale ostrzega przed odwoływaniem lotów i zamykaniem przestrzeni powietrznej z krótkim wyprzedzeniem, co ma największe znaczenie dla pasażera, który musi zdążyć na kolejny lot. Zanim zaplanujesz czas w mieście, przeczytaj nasz [poradnik o zdrowiu i bezpieczeństwie](uae/health-and-safety-uae) i miej w telefonie aplikację swojej linii lotniczej, żeby widzieć zmiany dotyczące dalszego lotu."
    ]
   },
@@ -263,6 +263,14 @@
   {
    "label": "Diyanet (Turcja): święta religijne w 2027 roku",
    "supports": "Kalendarz obliczeniowy: ramadan 1448 zaczyna się 8 lutego 2027 roku; Id al-Fitr 9 marca 2027 roku; Id al-Adha 16 maja 2027 roku."
+  },
+  {
+   "label": "Emirates: informacje o wizach do ZEA (wizy tranzytowe)",
+   "supports": "Wiza tranzytowa US$10 na 48 godzin i US$49 na 96 godzin z VAT, ważna przy podróży z biletami Emirates z wylotem z Dubaju, bez możliwości przedłużenia; paszport ważny co najmniej sześć miesięcy; wnioski online co najmniej cztery międzynarodowe dni robocze przed przylotem; opłaty bezzwrotne."
+  },
+  {
+   "label": "GDRFA Dubaj: wydanie wizy tranzytowej na 96 godzin",
+   "supports": "AED 50 plus opłata serwisowa linii lotniczej (pośrednika); paszport lub dokument podróży ważny co najmniej sześć miesięcy; brak zakazu wjazdu do kraju."
   }
  ],
  "airport": {
@@ -289,8 +297,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

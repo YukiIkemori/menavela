@@ -1,7 +1,7 @@
 {
  "lang": "de",
  "source": "health-and-safety-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Gesundheit und Sicherheit in der Türkei",
  "province": "Türkei",
  "title": "Ist die Türkei sicher? Grenzhinweise, Erdbeben, Betrug, Kliniken, Gesetze",
@@ -81,7 +81,7 @@
   {
    "title": "Impfungen, Tollwut, Straßenhunde und Zecken",
    "paragraphs": [
-    "Für die Einreise in die Türkei ist kein Impfnachweis vorgeschrieben. Hepatitis A wird für die meisten Reisenden empfohlen, die Standardimpfungen sollten aktuell sein (vor allem Masern, da das Risiko höher ist als in Großbritannien), und Hepatitis B, Tollwut und Typhus kommen je nach Reise für manche Reisende in Frage. Klären Sie die Impfempfehlungen mindestens acht Wochen vor der Abreise mit einer reisemedizinischen Fachkraft. Das Malariarisiko ist sehr gering, und es wird keine Tablettenprophylaxe empfohlen.",
+    "TravelHealthPro nennt für die Türkei keine Pflicht zu einem Impfnachweis, laut dem US-Außenministerium müssen Reisende aus einem Land mit Gelbfieber aber einen Impfnachweis vorlegen; führen Sie Ihre Bescheinigung also mit, wenn Sie aus einem solchen Land kommen. Hepatitis A wird für die meisten Reisenden empfohlen, die Standardimpfungen sollten aktuell sein (vor allem Masern, da das Risiko höher ist als in Großbritannien), und Hepatitis B, Tollwut und Typhus kommen je nach Reise für manche Reisende in Frage. Klären Sie die Impfempfehlungen mindestens acht Wochen vor der Abreise mit einer reisemedizinischen Fachkraft. Das Malariarisiko ist sehr gering, und es wird keine Tablettenprophylaxe empfohlen.",
     "In den meisten Städten gibt es Straßenhunde, und Rudel in Parks und auf Brachflächen können aggressiv sein. In der Türkei kommt Tollwut vor; berühren oder füttern Sie daher keine Straßentiere, auch keine Katzen. Reinigen Sie nach jedem Biss oder Kratzer die Wunde gründlich und holen Sie sofort ärztliche Hilfe, auch wenn sie harmlos aussieht.",
     "Insekten und Zecken übertragen in Teilen Westasiens Krankheiten wie das Krim-Kongo-Hämorrhagische Fieber, Leishmaniose und das West-Nil-Virus. Tragen Sie bei Wanderungen auf dem Land lange Hosen, verwenden Sie Insektenschutzmittel und suchen Sie sich am Ende des Tages nach Zecken ab."
    ]
@@ -240,6 +240,10 @@
   {
    "label": "Staatskrankenhaus Fethiye (Gesundheitsministerium)",
    "supports": "Staatskrankenhaus in Fethiye mit einer Notaufnahme (Acil Servis)."
+  },
+  {
+   "label": "US-Außenministerium: Reisehinweise für Türkiye",
+   "supports": "Stufe 2, herausgegeben am 9. Juni 2026; Stufe 4 in einem Streifen von 10 km entlang der Grenzen zu Syrien und dem Irak; Impfung grundsätzlich nicht vorgeschrieben, Reisende aus einem Land, in dem Gelbfieber endemisch ist, müssen aber einen Impfnachweis vorlegen (gelesen über ein Werkzeug zur Seitendarstellung; curl wird abgewiesen)."
   }
  ],
  "airport": {
@@ -266,9 +270,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

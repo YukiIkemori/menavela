@@ -73,7 +73,7 @@
    "title": "Cło: gotówka, aparaty, drony i leki",
    "paragraphs": [
     "Możesz wwieźć do kraju lub wywieźć z niego do EGP 5000 w funtach egipskich. Waluty obcej nie obejmuje żaden limit, ale kwotę powyżej USD 10 000 lub jej równowartości musisz zadeklarować przy przyjeździe; kwoty powyżej tego progu można ponownie wywieźć tylko wtedy, gdy zostały zadeklarowane. [Przewodnik po pieniądzach](egypt/money-egypt) omawia karty, bankomaty i to, ile gotówki mieć przy sobie.",
-    "Drogi sprzęt elektroniczny i sprzęt do nagrywania zadeklaruj przy przyjeździe. Drony nie mogą być wwożone bez wcześniejszej zgody egipskiego urzędu lotnictwa cywilnego: celnicy je konfiskują, a właściciele mogą zostać aresztowani i postawieni przed sądem. Bez zgody ministerstwa telekomunikacji telefony satelitarne, sprzęt radiowy i krótkofalówki zostaną najpewniej zatrzymane. To samo dotyczy podwodnych dronów, teleskopów i niektórych urządzeń GPS.",
+    "Drogi sprzęt elektroniczny i sprzęt do nagrywania zadeklaruj przy przyjeździe. Drony nie mogą być wwożone bez wcześniejszej zgody egipskiego Ministerstwa Obrony. Od okólnika celnego ze stycznia 2026 celnicy nie wydają bez niej drona nikomu, także podróżnym prywatnym. Drony bez zgody są konfiskowane, a właściciele mogą zostać aresztowani i postawieni przed sądem. Latanie dronem wymaga osobnego pozwolenia ministerstwa lotnictwa cywilnego, o które możesz wystąpić dopiero po wydaniu zgody przez Ministerstwo Obrony. Bez zgody ministerstwa telekomunikacji telefony satelitarne, sprzęt radiowy i krótkofalówki zostaną najpewniej zatrzymane. To samo dotyczy podwodnych dronów, teleskopów i niektórych urządzeń GPS.",
     "Leki na receptę przewoź w oryginalnych opakowaniach, z oryginalną receptą i w ilości nie większej niż na trzy miesiące. Egipskie władze konfiskują leki narkotyczne i psychotropowe nawet z receptą, więc przed podróżą zapytaj lekarza o zamienniki.",
     "Wyjeżdżając z Egiptu, nie możesz wywozić zabytków, koralowców, muszli ani skamieniałego drewna, nawet jeśli sklep sprzedał ci je zupełnie otwarcie."
    ]
@@ -82,7 +82,7 @@
    "title": "Przepisy zdrowotne na granicy",
    "paragraphs": [
     "Egipt wymaga świadectwa szczepienia przeciw żółtej febrze od podróżnych w wieku od dziewięciu miesięcy, którzy przybywają z kraju zagrożonego żółtą febrą albo z Erytrei, Rwandy, Somalii, Tanzanii lub Zambii, lub którzy spędzili tam ponad 12 godzin w tranzycie; bez niego możesz zostać zatrzymany w kwarantannie na maksymalnie sześć dni. Jeśli przylatujesz bezpośrednio z Europy, nie potrzebujesz świadectwa.",
-    "Podróżni przybywający z Demokratycznej Republiki Konga, Kenii, Nigru lub Syrii muszą okazać szczepienie przeciw polio podane między 12 miesiącami a czterema tygodniami przed wjazdem, wpisane do międzynarodowego świadectwa szczepień.",
+    "Według niemieckich zaleceń dla podróżnych osoby przybywające z Demokratycznej Republiki Konga, Kenii, Nigru lub Syrii muszą okazać szczepienie przeciw polio podane między 12 miesiącami a czterema tygodniami przed wjazdem, wpisane do międzynarodowego świadectwa szczepień. Lista zmienia się wraz z ogniskami polio, a źródła się różnią: komunikat EgyptAir z 2024 roku wymieniał też Afganistan, Pakistan, Malawi, Mozambik i Madagaskar, w odniesieniu do mieszkańców i do odwiedzających, którzy przebywali tam dłużej niż cztery tygodnie. Jeśli spędziłeś czas w kraju, w którym występują przypadki polio, przed lotem sprawdź aktualne zasady w swojej linii lotniczej lub w ambasadzie Egiptu.",
     "Zalecane szczepienia, upał, wodę i ubezpieczenie podróżne omawia [przewodnik po zdrowiu i bezpieczeństwie](egypt/health-and-safety-egypt)."
    ]
   },
@@ -180,6 +180,18 @@
   {
    "label": "Adventure Travel Trade Association (doniesienie prasy branżowej): zmiana opłat za wizę do Egiptu od stycznia 2027",
    "supports": "Doniesienie prasowe (24 września 2026, powołujące się na serwis z wiadomościami wizowymi i okólnik egipskich biur podróży) o zmianie opłat za wizę wjazdową do Egiptu od 1 stycznia 2027 roku; oficjalne ceny e-wiz nie zostały zaktualizowane. Cytowane wyłącznie jako dowód, że takie doniesienie istnieje, a nie dla jakiejkolwiek kwoty."
+  },
+  {
+   "label": "Egipski Urząd Celny: okólnik w sprawie kontroli przywozu nr 2 z 2026 roku (po arabsku)",
+   "supports": "Z datą 10 stycznia 2026: celnicy nie mogą wydawać dronów żadnemu ministerstwu, urzędowi, firmie ani osobie prywatnej lub fizycznej inaczej niż po zgodzie Ministerstwa Obrony; zaostrzona kontrola przeciw nielegalnemu przywozowi."
+  },
+  {
+   "label": "Ministerstwo Lotnictwa Cywilnego: FAQ (po arabsku)",
+   "supports": "Aby przywieźć z zagranicy drona do użytku osobistego, złóż wniosek do Ministerstwa Obrony (mod.gov.eg); po jego zgodzie złóż w centrum obsługi klienta ministerstwa lotnictwa cywilnego wniosek o pozwolenie na loty dronem."
+  },
+  {
+   "label": "EgyptAir: wymagania zdrowotne dla pasażerów (komunikat z 2024 roku)",
+   "supports": "Komunikat z 3 października 2024: kraje z ryzykiem wirusa polio to Afganistan, Malawi, Mozambik, Pakistan, Madagaskar, DR Konga; mieszkańcy i odwiedzający przebywający tam ponad 4 tygodnie potrzebują dawki bOPV lub IPV podanej od 4 tygodni do 12 miesięcy przed podróżą do Egiptu, wpisanej do międzynarodowego świadectwa."
   }
  ],
  "airport": {
@@ -211,7 +223,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

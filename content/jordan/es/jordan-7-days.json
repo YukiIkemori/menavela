@@ -26,7 +26,7 @@
    "paragraphs": [
     "Un hotel por parada: **Amán para las noches 1-2**, **Wadi Musa para las noches 3-4**, **un campamento de Wadi Rum para la noche 5** y **el mar Muerto para la noche 6**. Los días 3, 5 y 6 son de conducción, y el día 7 termina en el aeropuerto, no en otro hotel. El circuito empieza y termina en el aeropuerto internacional Reina Alia (AMM), así que basta con un coche de alquiler para todo.",
     "Los hoteles son de gama media. El Toledo Hotel es un hotel de cuatro estrellas en el 37 de Al Razi Street, en Jabal Al-Hussein, a diez minutos a pie de Abdali Boulevard. El Petra Moon Hotel está en Tourism Street, en Wadi Musa, a un paso de la entrada de Petra. El Holiday Inn Resort Dead Sea tiene playa privada en la carretera del mar Muerto. En Wadi Rum, la noche forma parte de la excursión, como se describe en el día 5. El Toledo Hotel anuncia en su propia web dobles deluxe desde JOD 60 la noche; la [guía de dónde alojarse](jordan/where-to-stay-jordan) da las tarifas de los demás hoteles.",
-    "Conduce tú. JETT tiene un autocar al día en cada sentido entre la estación de Abdali, en Amán, y Petra. JETT no tiene servicio a Wadi Rum; una lanzadera privada (el Rum Bus) y los taxis unen Wadi Musa con Wadi Rum. JETT no tiene autocar entre Wadi Rum y el mar Muerto. El gobierno británico pide a los conductores británicos su carné y un permiso internacional de conducción de 1949, y todo coche debe llevar un extintor y un triángulo de emergencia. Planifica cada trayecto con luz de día: Francia desaconseja conducir de noche, sobre todo por la Autopista del Desierto y la carretera del mar Muerto, y Reino Unido advierte contra las carreteras sin iluminar después del anochecer. La [guía de transporte](jordan/transport-jordan) trata los autobuses, los taxis y las normas de circulación.",
+    "Conduce tú. JETT tiene un autocar al día en cada sentido entre la estación de Abdali, en Amán, y Petra. JETT no tiene autocar entre Petra y Wadi Rum; una lanzadera privada (el Rum Bus) y los taxis unen Wadi Musa con Wadi Rum. JETT no tiene autocar entre Wadi Rum y el mar Muerto. El gobierno británico pide a los conductores británicos su carné y un permiso internacional de conducción de 1949, y todo coche debe llevar un extintor y un triángulo de emergencia. Planifica cada trayecto con luz de día: Francia desaconseja conducir de noche, sobre todo por la Autopista del Desierto y la carretera del mar Muerto, y Reino Unido advierte contra las carreteras sin iluminar después del anochecer. La [guía de transporte](jordan/transport-jordan) trata los autobuses, los taxis y las normas de circulación.",
     "Compra el **Jordan Pass** por internet antes de volar. El pase Wanderer (JOD 70) incluye un día en Petra, Jerash, la Ciudadela de Amán, el castillo de Kerak y la entrada a Wadi Rum, y te ahorra la tasa de visado de JOD 40 si lo compras antes de llegar y te quedas al menos tres noches en Jordania, como aconseja el Gobierno británico (el mínimo de la propia web del pase es de dos noches, tres días); la [guía de entrada](jordan/entry-jordan) tiene las normas de visado por nacionalidad. El monte Nebo (JOD 3) y la iglesia de San Jorge de Madaba no están incluidos en el pase, y sus entradas se compran aparte.",
     "Alemania desaconseja los viajes no esenciales al resto de Jordania, y Francia desaconseja algunos lugares cercanos a esta ruta salvo por un motivo imperativo: los días 5 y 6 explican qué significa eso para Wadi Rum y el mar Muerto. [Salud y seguridad](jordan/health-and-safety-jordan) compara las recomendaciones de cada gobierno."
    ]
@@ -117,7 +117,7 @@
   },
   {
    "q": "¿Puedo hacer esta ruta sin coche?",
-   "a": "Solo en parte. JETT tiene un autocar al día de Amán a Petra, que sale de Abdali a las 06:30. JETT no tiene servicio a Wadi Rum; una lanzadera privada (el Rum Bus) y los taxis unen Wadi Musa con Wadi Rum. El Rum Bus recoge en los hoteles de Wadi Musa entre las 06:00 y las 06:30 y llega a la aldea de Rum hacia las 09:00 por JOD 10 por persona; un taxi cuesta JOD 40 por coche y tarda unas 2 horas. JETT no tiene autocar de Wadi Rum al mar Muerto, así que sin coche necesitas un conductor privado para ese tramo."
+   "a": "Solo en parte. JETT tiene un autocar al día de Amán a Petra, que sale de Abdali a las 06:30. JETT no tiene autocar entre Petra y Wadi Rum; una lanzadera privada (el Rum Bus) y los taxis unen Wadi Musa con Wadi Rum. El Rum Bus recoge en los hoteles de Wadi Musa entre las 06:00 y las 06:30 y llega a la aldea de Rum hacia las 09:00 por JOD 10 por persona; un taxi cuesta JOD 40 por coche y tarda unas 2 horas. JETT no tiene autocar de Wadi Rum al mar Muerto, así que sin coche necesitas un conductor privado para ese tramo."
   },
   {
    "q": "¿Qué Jordan Pass necesito?",
@@ -271,7 +271,7 @@
   },
   {
    "label": "JETT: horarios en tiempo real",
-   "supports": "Autocar diario entre Amán (Abdali) y Petra en cada sentido, de Abdali a las 06:30 a Petra a las 10:30 y de Petra a las 17:00 a Abdali a las 21:00; rutas Áqaba-Wadi Rum y mar Muerto-Abdali; sin ruta Petra-Wadi Rum ni Wadi Rum-mar Muerto."
+   "supports": "Autocar diario entre Amán (Abdali) y Petra en cada sentido, de Abdali a las 06:30 a Petra a las 10:30 y de Petra a las 17:00 a Abdali a las 21:00; rutas Áqaba-Wadi Rum y mar Muerto-Abdali; sin ruta Petra-Wadi Rum ni Wadi Rum-mar Muerto. Ninguna ruta Petra–Wadi Rum ni Wadi Rum–mar Muerto; figura una ruta Áqaba–Wadi Rum (JOD 5)."
   },
   {
    "label": "Jordan Pass: preguntas frecuentes",
@@ -379,7 +379,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

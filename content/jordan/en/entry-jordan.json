@@ -180,7 +180,7 @@
     {
       "label": "UK FCDO: Jordan entry requirements",
       "url": "https://www.gov.uk/foreign-travel-advice/jordan/entry-requirements",
-      "supports": "Passport valid 6 months after arrival; visa needed; single-entry visa on arrival at airports and Sheikh Hussein for JOD 40; Jordan Pass JOD 70-80 with at least 3 nights; online extension up to 6 months; 14-day police reporting for entries after 1 October 2025 with JOD 200 fine, not applying to tourists, pilgrims, transit or annual-residency visa holders; King Hussein Bridge issues no visas; no pre-booking needed on a British passport to leave via King Hussein Bridge, other passports may need to pre-book through JETT; closures at no notice; stamps on request; no photography at crossings; Saudi crossings open 24 hours; ferries to Taba Heights and Nuweiba; JOD 10 departure tax at land borders with ATMs; HIV test over 30 days at JOD 20; drone approval 10 working days ahead. Re-audit 2026-11-29: Single-entry visit visa JOD 40, valid for 3 months; can be extended online for up to 6 months; HIV test for stays over 30 days.",
+      "supports": "Passport valid 6 months after arrival; visa needed; single-entry visa on arrival at airports and Sheikh Hussein for JOD 40; Jordan Pass JOD 70-80 with at least 3 nights; online extension up to 6 months; 14-day police reporting for entries after 1 October 2025 with JOD 200 fine, not applying to tourists, pilgrims, transit or annual-residency visa holders; King Hussein Bridge issues no visas; no pre-booking needed on a British passport to leave via King Hussein Bridge, other passports may need to pre-book through JETT; closures at no notice; stamps on request; no photography at crossings; Saudi crossings open 24 hours; ferries to Taba Heights and Nuweiba; JOD 10 departure tax at land borders with ATMs; HIV test over 30 days at JOD 20; drone approval 10 working days ahead. Single-entry visit visa JOD 40, valid for 3 months; can be extended online for up to 6 months; HIV test for stays over 30 days.",
       "checkedOn": "2026-11-29"
     },
     {
@@ -222,7 +222,7 @@
     {
       "label": "Government of Canada: Jordan travel advice",
       "url": "https://travel.gc.ca/destinations/jordan",
-      "supports": "Passport valid 6 months beyond departure; visa on arrival at international airports, Sheikh Hussein and Wadi Araba; none at King Hussein Bridge; registration exemption for tourist-visa holders during the first 30 days; stamps from crossings with Israel; Egyptian stamps checked; luggage searched for antiquities on departure. Re-audit 2026-11-29: Tourist visa required and valid for 3 months.",
+      "supports": "Passport valid 6 months beyond departure; visa on arrival at international airports, Sheikh Hussein and Wadi Araba; none at King Hussein Bridge; registration exemption for tourist-visa holders during the first 30 days; stamps from crossings with Israel; Egyptian stamps checked; luggage searched for antiquities on departure. Tourist visa required and valid for 3 months.",
       "checkedOn": "2026-11-29"
     },
     {
@@ -300,7 +300,7 @@
     {
       "label": "Israel Airports Authority: Jordan River crossing opening hours",
       "url": "https://www.iaa.gov.il/en/land-border-crossings/jordan-river/opening-hours-jorden-river/",
-      "supports": "Passenger terminal Sunday to Thursday 08:30-18:00, last admission to the Israeli and Jordanian terminals 16:30; Friday 08:30-16:00, last admission 14:30; Saturday closed; closed on Yom Kippur and the Islamic New Year Re-audit 2026-11-29: Sunday–Thursday 08:30–18:00, Friday 08:30–16:00, Saturday closed; both terminals admit passengers until 16:30 (Friday 14:30).",
+      "supports": "Passenger terminal Sunday to Thursday 08:30-18:00, last admission to the Israeli and Jordanian terminals 16:30; Friday 08:30-16:00, last admission 14:30; Saturday closed; closed on Yom Kippur and the Islamic New Year. Sunday–Thursday 08:30–18:00, Friday 08:30–16:00, Saturday closed; both terminals admit passengers until 16:30 (Friday 14:30).",
       "checkedOn": "2026-11-29"
     },
     {
@@ -343,7 +343,7 @@
   "review": {
     "status": "published",
     "notes": [
-      "Writer draft 2026-11-28 (jo-entry). Read myself with readpage: jordanpass.jo prices and FAQs; moi.gov.jo restricted-nationality list and visit-visa e-service (Arabic pages; the English versions return no content); gov.uk entry requirements, warnings, safety and regional risks; auswaertiges-amt.de Jordan (Stand 28.11.2026); diplomatie.gouv.fr entry/stay, security (30 Oct 2026) and useful information; travel.gc.ca (last updated 28 Oct 2026); visitaqaba.com visa page; international.visitjordan.com border crossing, airports and entrance fees.",
+      "Writer draft 2026-11-28 (jo-entry). Read myself with readpage: jordanpass.jo prices and FAQs; moi.gov.jo restricted-nationality list and visit-visa e-service (Arabic pages; the English versions return no content); gov.uk entry requirements, warnings, safety and regional risks; auswaertiges-amt.de Jordan (as of 28 November 2026); diplomatie.gouv.fr entry/stay, security (30 Oct 2026) and useful information; travel.gc.ca (last updated 28 Oct 2026); visitaqaba.com visa page; international.visitjordan.com border crossing, airports and entrance fees.",
       "Not opened directly: travel.state.gov (Cloudflare block, not worked around; no US-specific rule stated). customs.gov.jo resets the connection for scripts; the JOD 10,000 threshold comes from the Customs news page read through WebFetch (page dated 06/01/2021). amlu.gov.jo PDF also reset. Smartraveller (Australia) failed (HTTP/2 error). eservices.moi.gov.jo (e-visa portal) is a login app; no e-visa fee is stated in reader copy.",
       "Pages I did not read myself and rely on the transport owner's shared file: jett.com.jo (King Hussein Bridge 06:45), qaiairport.com and rj.com airport wording.",
       "Source differences moved out of reader copy or stated once: Jordan Pass minimum stay (jordanpass.jo: two consecutive nights / 3 days; UK and France: 3 nights) -> text gives the jordanpass.jo rule (buy before arrival, at least two whole nights, three days); the UK/France three nights are kept out of reader copy in every guide. Departure tax: UK and JTB JOD 10, France JOD 8 -> text gives JOD 10. Cash declaration: Jordan Customs JOD 10,000 (2021 page), Germany JOD 15,000 -> text leads with 10,000, names Germany. Visa validity: UK says the visa is 'valid for 3 months', JTB and Jordan Pass say one month's stay; every guide says the visa allows a stay of one month, and none states a validity period. Wadi Araba: Jordan Pass FAQ (VOA for pass holders) vs JTB border page (no visas except groups, from 2016) vs Germany (VOA at Aqaba/Yitzhak Rabin) vs Visit Aqaba (ASEZ free visa excludes Wadi Araba) -> text states the disagreement once and advises arranging visa/pass in advance. Drones: UK permit vs France/Germany ban -> text says leave it at home.",

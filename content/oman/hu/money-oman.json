@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "source": "money-oman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Pénz és fizetés Ománban",
  "province": "Omán",
  "title": "Készpénz vagy kártya Ománban? Rial, baisa, ATM-ek és áfa",
@@ -64,7 +64,7 @@
    "title": "Mielőtt hazarepül: bírságok, számlák és vám",
    "paragraphs": [
     "Távozás előtt mindent rendezzen. A külföldi látogatóknak indulás előtt minden tartozásukat és közlekedési bírságukat ki kell fizetniük. Egy bérautó bírságait a Királyi Ománi Rendőrség alkalmazásában vagy az online közlekedési szabálysértési befizetési szolgáltatásában ellenőrizheti. A ki nem fizetett szállodai vagy autóbérlési számlák bírsághoz, szabadságvesztéshez vagy ahhoz vezethetnek, hogy nem hagyhatja el az országot. Az orvosi számlákkal ugyanez a helyzet: a magánklinikák a kezelés előtt általában jelentős előleget vagy garanciát kérnek, és egy olyan látogatót, aki nem tud fizetni, a számla rendezéséig visszatarthatnak az ország elhagyásától. Tartsa magánál a biztosítója sürgősségi telefonszámát és egy elegendő kerettel rendelkező kártyát.",
-    "Az OMR 6000-nél nagyobb értékű készpénzt, nemesfémet vagy drágakövet a vámnál be kell jelenteni, érkezéskor és távozáskor egyaránt. A megmaradt baisa érméket és kis címletű bankjegyeket indulás előtt költse el vagy váltsa be a repülőtéren."
+    "Az OMR 6000 vagy annál nagyobb értékű, illetve más valutában ugyanilyen értékű készpénzt, nemesfémet vagy drágakövet a vámnál be kell jelenteni, érkezéskor és távozáskor egyaránt. A megmaradt baisa érméket és kis címletű bankjegyeket indulás előtt költse el vagy váltsa be a repülőtéren."
    ]
   }
  ],
@@ -172,7 +172,7 @@
   },
   {
    "label": "Királyi Ománi Rendőrség, Vámügyi Főigazgatóság: utasoknak szóló szolgáltatások",
-   "supports": "A 6000 rialt meghaladó értékű pénznemek, nemesfémek vagy drágakövek bejelentése érkezéskor és távozáskor"
+   "supports": "Az utazók bejelentik a 6000 riált meghaladó valutát, bemutatóra szóló értékpapírokat, nemesfémeket vagy drágaköveket, a nyilatkozati űrlapot pedig mindenkinek ki kell töltenie, aki 6000 ománi riált vagy annál többet, illetve annak megfelelő összeget visz magánál; a zöld vagy a piros folyosó nyilatkozatnak számít; ajándékok legfeljebb 300 riál értékben; nem muszlimoknak 2 liter bor és 48 doboz sör"
   },
   {
    "label": "Oman Observer: Fuel prices in Oman set to continue at October 2021 rates (2024. január 1.)",
@@ -197,6 +197,10 @@
   {
    "label": "Ooredoo Oman: turistacsomag",
    "supports": "Tourist 5: 8 GB adat, 50 belföldi perc, 10 napos érvényesség, 5 + 5% áfa; Tourist 10: 18 GB, 15 nap, 10 + 5% áfa."
+  },
+  {
+   "label": "Gov.om (Királyi Ománi Rendőrség): vámnyilatkozat benyújtása",
+   "supports": "A 6000 OMR vagy annál nagyobb értékű összegeket, illetve más valutában ennek megfelelő összeget, ékszereket vagy drágaköveket kivitelkor, behozatalkor vagy átutazáskor be kell jelenteni"
   }
  ],
  "airport": {
@@ -223,9 +227,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

@@ -1,7 +1,7 @@
 {
  "lang": "sv",
  "source": "health-and-safety-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Hälsa och säkerhet i Egypten",
  "province": "Egypten",
  "title": "Är Egypten säkert? Reseråd, värme, vatten, bedrägerier och försäkring",
@@ -53,7 +53,7 @@
    "title": "Vaccin, malaria och de mediciner du packar",
    "paragraphs": [
     "Kontrollera dina vaccinationer minst 8 veckor före resan och boka en tid för resemedicinsk rådgivning, helst fyra till sex veckor innan du reser. Basvaccinationerna, bland annat mot mässling, påssjuka och röda hund, ska vara aktuella. Hepatit A rekommenderas för de flesta resenärer, och en påfyllnadsdos mot stelkramp om din senaste dos togs för mer än tio år sedan. Hepatit B, rabies och tyfoidfeber gäller vissa resenärer, beroende på hur länge du stannar och vad du ska göra, och ett vaccin mot dengue kan diskuteras med en vaccinationsläkare.",
-    "Det finns ingen malaria: WHO förklarade Egypten malariafritt 2024. Dengue förekommer, främst längs Röda havets kust runt Hurghada och ibland i El Gouna och El Quseir, och sprids av myggor som biter på dagen, så använd myggmedel på stranden och inte bara på kvällen. Det finns inte heller någon gula febern i Egypten, men Egypten kräver intyg om vaccination mot gula febern av resenärer som är nio månader eller äldre och som kommer från ett land med risk för gula febern eller från Eritrea, Rwanda, Somalia, Tanzania eller Zambia, eller som har tillbringat mer än 12 timmar i transit där. Resenärer som kommer från Demokratiska republiken Kongo, Kenya, Niger eller Syrien måste visa en poliovaccination som getts mellan 12 månader och fyra veckor före inresan. [Inreseguiden](egypt/entry-egypt) tar upp de övriga reglerna vid gränsen.",
+    "Det finns ingen malaria: WHO förklarade Egypten malariafritt 2024. Dengue förekommer, främst längs Röda havets kust runt Hurghada och ibland i El Gouna och El Quseir, och sprids av myggor som biter på dagen, så använd myggmedel på stranden och inte bara på kvällen. Det finns inte heller någon gula feber i Egypten, men Egypten kräver intyg om vaccination mot gula febern av resenärer som är nio månader eller äldre och som kommer från ett land med risk för gula febern eller från Eritrea, Rwanda, Somalia, Tanzania eller Zambia, eller som har tillbringat mer än 12 timmar i transit där. Tysklands reseråd ber resenärer som kommer från Demokratiska republiken Kongo, Kenya, Niger eller Syrien om en poliovaccination som getts mellan 12 månader och fyra veckor före inresan. Listan ändras, så om du har tillbringat tid i ett land med poliofall, kontrollera den gällande regeln med ditt flygbolag. [Inreseguiden](egypt/entry-egypt) tar upp de övriga reglerna vid gränsen.",
     "Rabies förekommer och sprids främst av hundar, så håll dig borta från herrelösa hundar och katter, hur vänliga de än ser ut. Efter ett bett, en rivning eller en slick på skadad hud ska du tvätta såret med tvål och vatten i ungefär 15 minuter och söka vård så snart som möjligt, även om du är vaccinerad. I Egypten är det bara statliga sjukhus och vårdcentraler, 317 stycken, som ger behandlingen efter exponering, fem injektioner under fyra veckor.",
     "Det är med mediciner som besökare oftast hamnar i trubbel. Vissa receptbelagda och receptfria mediciner är kontrollerade i Egypten och kan kräva tillstånd från hälsoministeriet innan du anländer; narkotiska läkemedel och psykofarmaka kan beslagtas även med originalreceptet. Tramadol behandlas som en heroinersättning och är helt förbjudet, och CBD-produkter är också förbjudna. Ha alla andra mediciner i originalförpackningen tillsammans med ett intyg från din läkare. Intyget anger sjukdomen och mängden du har med dig och att medicinen är för personligt bruk. Mediciner som innehåller kortison kräver ett recept på engelska eller med arabisk översättning. Om du är osäker på en viss medicin, fråga Egyptens ambassad eller konsulat i ditt land innan du packar den."
    ]
@@ -119,7 +119,7 @@
   },
   {
    "q": "Vilka vaccinationer behöver jag för Egypten?",
-   "a": "Inget vaccin krävs om du kommer från Europa eller Nordamerika. Hepatit A och ett aktuellt skydd mot stelkramp rekommenderas för de flesta resenärer, och hepatit B, rabies och tyfoidfeber för vissa. Det finns ingen malaria. Ett intyg om vaccination mot gula febern behövs bara efter vistelse i ett land med risk för gula febern eller i Eritrea, Rwanda, Somalia, Tanzania eller Zambia, och bevis på poliovaccination bara för den som kommer från Demokratiska republiken Kongo, Kenya, Niger eller Syrien."
+   "a": "Inget vaccin krävs om du kommer från Europa eller Nordamerika. Hepatit A och ett aktuellt skydd mot stelkramp rekommenderas för de flesta resenärer, och hepatit B, rabies och tyfoidfeber för vissa. Det finns ingen malaria. Ett intyg om vaccination mot gula febern behövs bara efter vistelse i ett land med risk för gula febern eller i Eritrea, Rwanda, Somalia, Tanzania eller Zambia, och bevis på poliovaccination för den som kommer från länder med poliofall, som Tysklands råd för närvarande anger som Demokratiska republiken Kongo, Kenya, Niger och Syrien; kontrollera listan med ditt flygbolag."
   },
   {
    "q": "Får jag ta med mina mediciner till Egypten?",
@@ -213,6 +213,10 @@
   {
    "label": "EgyMonuments (ministeriet för turism och antikviteter): vanliga frågor",
    "supports": "Officiella bokningskanaler för biljetter till monument (plattformen, appen Experience Egypt, biljettluckor på plats); Visa och Mastercard accepteras."
+  },
+  {
+   "label": "EgyptAir: hälsokrav för passagerare (meddelande från 2024)",
+   "supports": "Meddelandet daterat 3 oktober 2024 anger en annan poliolista (Afghanistan, Malawi, Moçambique, Pakistan, Madagaskar, DR Kongo) för invånare och besökare som har vistats där mer än 4 veckor: listorna ändras och skiljer sig åt mellan källorna."
   }
  ],
  "airport": {
@@ -243,9 +247,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

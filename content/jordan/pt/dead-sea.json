@@ -1,7 +1,7 @@
 {
  "lang": "pt",
  "source": "dead-sea",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "O mar Morto",
  "province": "Balqa e Madaba",
  "title": "O mar Morto: flutuar, o Wadi Mujib e as fontes termais de Ma'in",
@@ -57,7 +57,7 @@
   {
    "title": "Chegar ao mar Morto e seguir para Petra",
    "paragraphs": [
-    "Não há autocarro diário para o mar Morto: a linha da JETT a partir de Abdali e do 7th Circle, a JOD 10 por adulto, não tinha partidas à venda de dezembro de 2026 a abril de 2027. Venha de carro de aluguer, de táxi ou de carro por aplicação, numa excursão de um dia a partir de Amã, ou com um transporte organizado pelo hotel. Os hotéis ficam a cerca de 65 km por estrada do aeroporto Rainha Alia, a distância que o Kempinski Hotel Ishtar indica para o seu próprio percurso. Não há tempo de viagem oficial publicado a partir de Amã ou do aeroporto: confirme o percurso numa aplicação de mapas antes de partir, e saia de modo a chegar, o mais tardar, ao início da tarde, ainda de dia. O nosso [guia de transportes](jordan/transport-jordan) trata do aluguer de carros e das regras de trânsito.",
+    "Não há autocarro diário para o mar Morto: a linha da JETT a partir de Abdali e do 7th Circle, a JOD 10 por adulto, não tinha partidas à venda para dezembro de 2026. A JETT só vende lugares com cerca de um mês de antecedência, por isso consulte jett.com.jo para as suas datas. Venha de carro de aluguer, de táxi ou de carro por aplicação, numa excursão de um dia a partir de Amã, ou com um transporte organizado pelo hotel. Os hotéis ficam a cerca de 65 km por estrada do aeroporto Rainha Alia, a distância que o Kempinski Hotel Ishtar indica para o seu próprio percurso. Não há tempo de viagem oficial publicado a partir de Amã ou do aeroporto: confirme o percurso numa aplicação de mapas antes de partir, e saia de modo a chegar, o mais tardar, ao início da tarde, ainda de dia. O nosso [guia de transportes](jordan/transport-jordan) trata do aluguer de carros e das regras de trânsito.",
     "Do mar Morto a [Petra](jordan/petra) são cerca de 188 km e cerca de três horas: para sul pela estrada do mar Morto, passando pelo Wadi Mujib, e depois para cima até à autoestrada do Deserto. Saia depois do pequeno-almoço para fazer toda a viagem de dia. A França desaconselha a condução noturna salvo por motivo imperativo, sobretudo na estrada do mar Morto. [Madaba e o monte Nebo](jordan/madaba-and-mount-nebo) ficam na subida de regresso ao planalto e dão naturalmente meio dia à ida ou à volta."
    ]
   },
@@ -235,6 +235,10 @@
   {
    "label": "Agência Petra: preços dos combustíveis de novembro de 2026",
    "supports": "Gasolina de 90 octanas com preço máximo de JOD 1,080 por litro em novembro de 2026."
+  },
+  {
+   "label": "JETT: lista pública de linhas (dados de horários em tempo real)",
+   "supports": "Amman Daily Tours–Mar Morto e Mar Morto–Abdali indicadas a JOD 10; as linhas indicadas não confirmam partidas."
   }
  ],
  "airport": {
@@ -263,15 +267,15 @@
    "caption": "Guarda-sóis numa praia do mar Morto, na margem jordana"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "Em fevereiro de 2018 fui ao mar Morto de táxi, a partir de Amã, na manhã em que aterrei, porque estava prevista chuva para o dia seguinte. Usei a praia pública Amman Tourist Beach, que tinha piscina, cacifos e duches. A água estava fresca, mas consegui entrar, e o meu corpo flutuava simplesmente, mesmo com os braços e as pernas no ar. Paguei para me cobrirem de lama, e tirá-la no mar demorou muito tempo. Uma gota daquela água na língua era muito mais salgada do que eu esperava. Também deixei cair a chave do cacifo ao mar e só a encontrei no fundo depois de muito procurar, por isso use um bolso que feche.",
   "alt": "Yuki Ikemori a flutuar no mar Morto, com os braços e os pés levantados fora de água"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

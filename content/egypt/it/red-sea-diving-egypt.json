@@ -1,7 +1,7 @@
 {
  "lang": "it",
  "source": "red-sea-diving-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Immersioni nel Mar Rosso in Egitto",
  "province": "Mar Rosso",
  "title": "Immersioni nel Mar Rosso: Hurghada, Safaga, Marsa Alam e crociere sub",
@@ -102,7 +102,7 @@
    "paragraphs": [
     "Un decreto del 2025 porta le tariffe a USD 10 per le isole Giftun e USD 15 per Dolphin House, ma la sua entrata in vigore è stata rinviata a metà dicembre 2026, quindi chiedete alla compagnia della barca quale tariffa si applica nella vostra data e se il suo prezzo la include. Una crociera subacquea può riscuotere a bordo le tariffe del parco e del porto, come fa Master Liveaboards.",
     "Stipulate un'assicurazione subacquea oltre a un'assicurazione di viaggio con copertura sanitaria e rimpatrio, e non immergetevi oltre il limite di profondità della vostra polizza: scendere più in profondità invalida la copertura. Le camere iperbariche servono la costa continentale a Hurghada (due), El Gouna, Safaga e Marsa Alam. Gli attacchi di squali sono rari ma nel Mar Rosso sono avvenuti, quindi seguite le istruzioni del diving. Prendete sul serio i tagli da corallo, che si infettano facilmente, e non rompete né prelevate mai il corallo: l'Egitto lo protegge e punisce i danni. La nostra [guida a salute e sicurezza](egypt/health-and-safety-egypt) tratta ospedali, assicurazione e numeri di emergenza.",
-    "Programmate il volo di ritorno in base all'ultima immersione. Il Divers Alert Network raccomanda almeno 12 ore tra una singola immersione senza decompressione e un volo, e almeno 18 ore dopo diversi giorni di immersioni ripetute, quindi una settimana di immersioni si chiude con una giornata asciutta in piscina o con lo snorkeling."
+    "Programmate il volo di ritorno in base all'ultima immersione. Per i subacquei senza sintomi, il Divers Alert Network raccomanda almeno 12 ore tra una singola immersione senza decompressione e un volo. Dopo più di un'immersione in un giorno, o dopo diversi giorni di immersioni, raccomanda almeno 18 ore, e dopo immersioni che hanno richiesto soste di decompressione almeno 24 ore. Una normale giornata in barca comprende due immersioni, quindi contate 18 ore. La soluzione più semplice è un ultimo giorno asciutto in piscina o con lo snorkeling."
    ]
   },
   {
@@ -148,7 +148,7 @@
   },
   {
    "q": "Quanto devo aspettare per volare dopo le immersioni?",
-   "a": "Il Divers Alert Network raccomanda almeno 12 ore dopo una singola immersione senza decompressione e almeno 18 ore dopo diversi giorni di immersioni, quindi lasciate libero da immersioni l'ultimo giorno prima del volo."
+   "a": "Se non avete sintomi, il Divers Alert Network raccomanda almeno 12 ore dopo una singola immersione senza decompressione, almeno 18 ore dopo due o più immersioni in un giorno o dopo diversi giorni di immersioni, e almeno 24 ore dopo immersioni con soste di decompressione. Una giornata in barca con due immersioni richiede 18 ore, quindi lasciate libero da immersioni l'ultimo giorno prima del volo."
   }
  ],
  "food": [],
@@ -208,7 +208,7 @@
   },
   {
    "label": "Divers Alert Network: indicazioni per volare dopo le immersioni",
-   "supports": "Un intervallo di superficie minimo di 12 ore raccomandato dopo una singola immersione senza decompressione e di 18 ore dopo immersioni ripetute per più giorni; molto più lungo dopo immersioni con decompressione obbligatoria."
+   "supports": "Per i subacquei senza sintomi: almeno 12 ore dopo una singola immersione senza decompressione; almeno 18 ore dopo più immersioni al giorno o più giorni di immersioni; almeno 24 ore dopo immersioni che richiedono soste di decompressione."
   },
   {
    "label": "Master Liveaboards: Brothers, Daedalus ed Elphinstone",
@@ -277,6 +277,10 @@
   {
    "label": "France Diplomatie: Jordanie, sécurité",
    "supports": "Aggiornato il 30 ottobre 2026: la città di Aqaba e i dintorni sconsigliati salvo motivo imperativo."
+  },
+  {
+   "label": "Divers Alert Network: guida medica per i viaggiatori, snorkeling e immersioni subacquee",
+   "supports": "Subacquei senza sintomi di MDD: intervallo di superficie prima del volo di almeno 12 ore dopo una singola immersione senza soste di decompressione, almeno 18 ore dopo più immersioni al giorno o più giorni di immersioni, almeno 24 ore dopo immersioni che richiedono soste di decompressione."
   }
  ],
  "airport": {
@@ -307,8 +311,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

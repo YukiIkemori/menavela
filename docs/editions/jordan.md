@@ -511,3 +511,16 @@ the 14 overlays of the changed strings still need refreshing (translate -> prech
   29.10.2026) and Canada (Zarqa/Mafraq non-essential): still accurate; no change.
 - Open: Wadi Rum entry fee is JOD 5 on MoTA's fee list and JOD 7 on Wadi Rum Nomads' page; jordan-7-days uses JOD 7,
   the other guides JOD 5. RJ's entry rules still show the old one-month stay for UK passports.
+
+### Re-audit translation (2026-11-29)
+
+- Changed strings translated into all 14 languages from the re-audit English (`translation_batch.py --since`), then a
+  full independent review per language (every changed record read against the English) and cross-language sweeps for
+  31 patterns (`.work/translations/BRIEF-rv.md`): Oman "they must arrive" = visitors, the 35 km belongs to Ras al Jinz,
+  "asks" ≠ "requires", "lists no" ≠ "does not require", the third night covers all three Turkish coast items, the beach
+  signs "on the day" = the day of your visit, sentence order of inserted warnings.
+- Late English edits (Istanbul age 9, JETT, Palace in Motion, first-trip-oman OMR 420/839, Wadi Rum Nomads 09:30)
+  in a second round, read by a second agent.
+- Source notes: German "Stand dd.mm.yyyy" in English notes is now "as of <date>"; the internal "Re-audit 2026-11-29:"
+  label was removed from notes in all 15 languages.
+- translation_check passes with no errors; overlays marked reviewed, then published.

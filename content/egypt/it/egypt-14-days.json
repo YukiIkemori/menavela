@@ -69,7 +69,7 @@
     "**Giorno 5 — volo verso sud:** L'orario di EgyptAir riporta voli giornalieri tra il Cairo e Assuan, e il volo dura da 1 h 20 a 1 h 25. La pagina della rotta su KAYAK riporta tariffe tipiche di sola andata da USD 82 a 158. Prendete una partenza al mattino per arrivare ad Assuan entro l'ora di pranzo.",
     "Assuan è la tappa più dolce dell'itinerario: massi di granito nel fiume, il verde dell'isola Elefantina e le colline desertiche sulla riva occidentale. Passate il tardo pomeriggio su una feluca, una delle barche dalle vele bianche che aspettano lungo la Corniche. Una feluca si noleggia per intero al pontile, oppure si prenota in anticipo: la gita in feluca di due ore di Luxor and Aswan Travel, con prelievo in hotel e circa un'ora sull'acqua, costa USD 60 per adulto quando prenotano in due. Andate a letto presto. Dormite ad Assuan: notte 5. La nostra [guida ad Assuan](egypt/aswan) copre le isole e i villaggi nubiani.",
     "**Giorno 6 — Abu Simbel:** Andate e tornate in aereo. L'orario di EgyptAir riporta tre voli al giorno da Assuan, dal lunedì al sabato, alle 06:55, alle 09:40 e alle 12:15, e il volo dura 45 minuti. La giornata in aereo di Luxor and Aswan Travel dura circa sei ore e costa USD 625 per adulto quando prenotano in due, con i voli, un minivan privato tra l'aeroporto e i templi e il biglietto del tempio.",
-    "Il **Grande Tempio** fu scavato nella roccia viva per Ramses II intorno al 1264 a.C. Quattro colossi seduti del re ne occupano la facciata e, all'interno, statue in piedi di Ramses fiancheggiano la sala che conduce al santuario. A pochi passi verso nord, il **Piccolo Tempio** onora Hathor e la regina Nefertari, le cui statue sono alte quanto quelle del re. Entrambi furono spostati più in alto nel 1968, quando la Grande Diga minacciava di sommergerli. Il sito è aperto dalle 06:00 alle 17:00, e il solo biglietto costa EGP 750 per un adulto straniero, oppure EGP 1.200 il 22 febbraio e il 22 ottobre, i due giorni della festa del sole.",
+    "Il **Grande Tempio** fu scavato nella roccia viva per Ramses II intorno al 1264 a.C. Quattro colossi seduti del re ne occupano la facciata e, all'interno, statue in piedi di Ramses fiancheggiano la sala che conduce al santuario. A pochi passi verso nord, il **Piccolo Tempio** onora Hathor e la regina Nefertari, le cui statue sono alte quanto quelle del re. Entrambi furono spostati più in alto nel 1968, quando la Grande Diga minacciava di sommergerli. Il sito è aperto dalle 06:00 alle 17:00, e il solo biglietto costa EGP 750 per un adulto straniero (EGP 822 sul sito ufficiale di prenotazione), oppure EGP 1.200 (EGP 1.272) il 22 febbraio e il 22 ottobre, i due giorni della festa del sole.",
     "La strada è la soluzione più economica. Corre per circa 280 km verso sud da Assuan attraverso il deserto, tre ore di viaggio per tratta. La gita privata su strada di Luxor and Aswan Travel costa USD 200 per adulto quando prenotano in due, con il biglietto del tempio, ma parte da Assuan alle 04:30 e percorre il primo tratto al buio. I governi di Regno Unito, Francia e Germania sconsigliano i viaggi su strada di notte fuori dalle città, e la Francia lo dice anche per un autobus prenotato tramite un'agenzia affidabile. Se andate su strada, noleggiate un'auto privata con autista tramite il vostro hotel di Assuan, partite alle prime luci e ripartite al più tardi nel primo pomeriggio, in modo che entrambi i tragitti avvengano con la luce del giorno. I templi restano aperti fino alle 17:00. Con una partenza della crociera di lunedì, il giorno 6 è una domenica, quando EgyptAir non opera la tratta, e questo viaggio su strada di giorno è il modo per andarci.",
     "Riposate dopo pranzo, poi visitate il **Museo della Nubia**, che racconta la storia della terra sommersa dalla Grande Diga: tre piani di reperti della storia egizia e nubiana e un giardino con una casa nubiana ricostruita. È aperto dalle 09:00 alle 17:00, la biglietteria chiude alle 16:00 e un adulto straniero paga EGP 400. Dormite ad Assuan: notte 6. La nostra [guida ad Abu Simbel](egypt/abu-simbel) confronta la strada, il volo e una notte accanto ai templi."
    ]
@@ -515,6 +515,10 @@
   {
    "label": "Egymonuments (sito ufficiale dei biglietti): piramidi di Giza",
    "supports": "Adulto di altra nazionalità EGP 700, studente EGP 350; orario estivo e invernale dalle 07:00, ultimo ingresso alle 16:00 (durante il Ramadan dalle 08:00, ultimo ingresso alle 15:30)."
+  },
+  {
+   "label": "EgyMonuments (piattaforma ufficiale dei biglietti): Abu Simbel",
+   "supports": "Prezzi online EGP 822 per un adulto straniero ed EGP 445,50 per uno studente straniero; EGP 1.272 ed EGP 670,50 il 22 febbraio e il 22 ottobre (anche sulla pagina di prenotazione egymonuments.com/book-date/9); apertura alle 06:00, ultimo ingresso alle 16:00 in estate, in inverno e durante il Ramadan."
   }
  ],
  "airport": {
@@ -546,7 +550,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

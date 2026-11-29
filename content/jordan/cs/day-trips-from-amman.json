@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "day-trips-from-amman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Jednodenní výlety z Ammánu",
  "province": "Ammán, Džeraš, Adžlún, Madaba a Balká",
  "title": "Výlety z Ammánu: Džeraš a Adžlún, Madaba a Mrtvé moře, Salt",
@@ -70,7 +70,7 @@
   {
    "title": "Doprava: půjčené auto, jízda přes aplikaci, řidič nebo výlet",
    "paragraphs": [
-    "JETT, autobusová společnost, která jezdí do Petry a Akaby, nemá žádnou linku do Džeraše ani do Madaby a do dubna 2027 neprodává žádné odjezdy k Mrtvému moři. Zbývají tedy čtyři způsoby, jak tyto výlety podniknout: řídit sami, objednat si jízdu přes aplikaci, najmout si řidiče nebo si rezervovat celodenní výlet.",
+    "JETT, autobusová společnost, která jezdí do Petry a Akaby, nemá žádnou linku do Džeraše ani do Madaby a na prosinec 2026 neměla v prodeji žádné odjezdy k Mrtvému moři. Zbývají tedy čtyři způsoby, jak tyto výlety podniknout: řídit sami, objednat si jízdu přes aplikaci, najmout si řidiče nebo si rezervovat celodenní výlet.",
     "**Půjčené auto.** Na letišti královny Alii působí mezinárodní půjčovny a typická cena na KAYAKu je tam asi USD 19 na den za malé auto. Benzin oktan 90 stál při regulované maximální ceně na listopad 2026 JOD 1,080 za litr. Auto, které si vyzvednete na týden cestování, pokryje i tyto dny.",
     "**Jízda přes aplikaci nebo řidič.** Careem má licenci v Ammánu, Madabě a Saltu a turistický úřad uvádí také Uber. Velká Británie doporučuje používat Uber nebo Careem místo žlutých taxíků a na delší cesty požádat hotel o doporučení spolehlivého řidiče. Pro jízdu přes aplikaci ani pro řidiče na celý den nejsou zveřejněné ceny, proto si cenu řidiče, včetně čekací doby, dohodněte při objednání.",
     "**Celodenní výlet.** Rezervovaný výlet je nejjednodušší způsob, jak za jeden den bez řízení vidět Džeraš s Adžlúnem, nebo Madabu, Nebo a Mrtvé moře: výlety nabízené na této stránce začínají a končí v Ammánu.",
@@ -276,6 +276,10 @@
   {
    "label": "Vláda Kanady (travel.gc.ca): cestovní doporučení pro Jordánsko",
    "supports": "Naposledy aktualizováno 28. října 2026: vyhnout se všem cestám do 5 km od hranic s Irákem a Sýrií a východně od Ruwaished; vyhnout se cestám, které nejsou nezbytné, do guvernorátu Zarká a do guvernorátu Mafrak západně od Ruwaished včetně; demonstrace se konají pravidelně, často v pátek odpoledne; mezi další města, kde se mohou konat velké demonstrace, patří Irbid, Karak, Ma'án, Madaba, Mafrak, Salt a Zarká."
+  },
+  {
+   "label": "JETT: veřejný seznam linek (data aktuálního jízdního řádu)",
+   "supports": "Žádná linka do Džeraše ani do Madaby; Amman Daily Tours–Dead Sea uvedena za JOD 10; uvedené linky nepotvrzují odjezdy."
   }
  ],
  "airport": {
@@ -302,8 +306,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

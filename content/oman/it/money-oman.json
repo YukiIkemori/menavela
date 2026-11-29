@@ -1,7 +1,7 @@
 {
  "lang": "it",
  "source": "money-oman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Denaro e pagamenti in Oman",
  "province": "Oman",
  "title": "Contanti o carta in Oman? Rial, baisa, bancomat e IVA",
@@ -64,7 +64,7 @@
    "title": "Prima del volo di ritorno: multe, conti e dogana",
    "paragraphs": [
     "Saldate tutto prima di partire. I visitatori stranieri devono pagare tutti i debiti e le multe stradali prima della partenza. Potete controllare le multe di un'auto a noleggio tramite l'app della Royal Oman Police o il suo servizio online di pagamento delle infrazioni stradali. I conti di hotel o di noleggio auto non pagati possono comportare una multa, la reclusione o il divieto di lasciare il paese. Le spese mediche funzionano allo stesso modo: le cliniche private di solito chiedono un deposito consistente o una garanzia prima del trattamento, e a un visitatore che non può pagare può essere impedito di partire finché il conto non è saldato. Portate con voi il numero di emergenza della vostra assicurazione e una carta con credito sufficiente.",
-    "Contanti, metalli preziosi o pietre preziose di valore superiore a OMR 6.000 vanno dichiarati alla dogana, sia all'arrivo sia alla partenza. Spendete o cambiate in aeroporto le monete di baisa e le banconote di piccolo taglio avanzate prima di partire."
+    "Contanti, metalli preziosi o pietre preziose di valore pari o superiore a OMR 6.000, o lo stesso valore in altre valute, vanno dichiarati alla dogana, sia all'arrivo sia alla partenza. Spendete o cambiate in aeroporto le monete di baisa e le banconote di piccolo taglio avanzate prima di partire."
    ]
   }
  ],
@@ -172,7 +172,7 @@
   },
   {
    "label": "Royal Oman Police, Direzione generale delle dogane: servizi per i viaggiatori",
-   "supports": "Dichiarazione di valute, metalli preziosi o pietre preziose oltre i 6.000 rial all'arrivo e alla partenza"
+   "supports": "I viaggiatori dichiarano valute, titoli al portatore, metalli preziosi o pietre preziose oltre i 6.000 rial, e il modulo di dichiarazione deve essere compilato da chiunque porti con sé 6.000 rial omaniti o più, o l'equivalente; il canale verde o rosso vale come dichiarazione; regali fino a 300 rial; 2 litri di vino e 48 lattine di birra per i non musulmani"
   },
   {
    "label": "Oman Observer: Fuel prices in Oman set to continue at October 2021 rates (1 gennaio 2024)",
@@ -197,6 +197,10 @@
   {
    "label": "Ooredoo Oman: Tourist Pack",
    "supports": "Tourist 5: 8 GB di dati, 50 minuti locali, validità 10 giorni, 5 + 5% di IVA; Tourist 10: 18 GB, 15 giorni, 10 + 5% di IVA."
+  },
+  {
+   "label": "Gov.om (Royal Oman Police): presentare una richiesta di dichiarazione doganale",
+   "supports": "Gli importi di valore pari o superiore a 6.000 OMR, o l'equivalente in altre valute, gioielli o pietre preziose, vanno dichiarati all'esportazione, all'importazione o in transito"
   }
  ],
  "airport": {
@@ -223,9 +227,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

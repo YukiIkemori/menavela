@@ -73,7 +73,7 @@
    "title": "Vama: numerar, aparate foto, drone și medicamente",
    "paragraphs": [
     "Puteți intra în țară sau ieși din ea cu cel mult EGP 5.000 în lire egiptene. Pentru valuta străină nu există limită, dar trebuie să declarați la sosire sumele de peste USD 10.000 sau echivalentul lor; sumele peste acest prag pot fi scoase din nou din țară doar dacă au fost declarate. [Ghidul despre bani](egypt/money-egypt) tratează cardurile, bancomatele și cât numerar să aveți la dumneavoastră.",
-    "Declarați la sosire aparatele electronice de valoare mare și echipamentele de înregistrare. Dronele nu pot fi aduse în țară fără o permisiune prealabilă de la autoritatea aviației civile a Egiptului: vama le confiscă, iar proprietarii pot fi arestați și urmăriți penal. Fără aprobarea ministerului telecomunicațiilor, telefoanele prin satelit, echipamentele radio și stațiile walkie-talkie vor fi probabil confiscate. Același lucru este valabil pentru dronele de scufundare, telescoape și unele dispozitive GPS.",
+    "Declarați la sosire aparatele electronice de valoare mare și echipamentele de înregistrare. Dronele nu pot fi aduse în țară fără aprobarea prealabilă a Ministerului Apărării al Egiptului. De la o circulară vamală din ianuarie 2026, vama nu eliberează nimănui o dronă fără această aprobare, inclusiv călătorilor privați. Dronele fără aprobare sunt confiscate, iar proprietarii pot fi arestați și urmăriți penal. Pentru a zbura cu ea este nevoie de un permis separat de la ministerul aviației civile, pe care îl puteți solicita numai după ce Ministerul Apărării a aprobat drona. Fără aprobarea ministerului telecomunicațiilor, telefoanele prin satelit, echipamentele radio și stațiile walkie-talkie vor fi probabil confiscate. Același lucru este valabil pentru dronele de scufundare, telescoape și unele dispozitive GPS.",
     "Transportați medicamentele eliberate pe bază de rețetă în ambalajul original, împreună cu rețeta originală, și nu mai mult decât necesarul pentru trei luni. Autoritățile egiptene confiscă medicamentele narcotice și psihotrope chiar și cu rețetă, așa că întrebați-vă medicul despre alternative înainte de călătorie.",
     "La plecarea din Egipt nu aveți voie să exportați antichități, corali, scoici sau lemn pietrificat, chiar dacă un magazin vi le-a vândut la vedere."
    ]
@@ -82,7 +82,7 @@
    "title": "Reguli sanitare la graniță",
    "paragraphs": [
     "Egiptul cere un certificat de vaccinare împotriva febrei galbene de la călătorii cu vârsta de nouă luni sau peste care sosesc dintr-o țară cu risc de febră galbenă ori din Eritreea, Rwanda, Somalia, Tanzania sau Zambia, sau care au petrecut acolo mai mult de 12 ore în tranzit; fără el puteți fi ținut în carantină până la șase zile. Dacă sosiți direct din Europa, nu aveți nevoie de niciun certificat.",
-    "Călătorii care sosesc din Republica Democrată Congo, Kenya, Niger sau Siria trebuie să prezinte o vaccinare antipoliomielitică făcută cu cel mult 12 luni și cel puțin patru săptămâni înainte de intrare, înregistrată în certificatul internațional de vaccinare.",
+    "Recomandările de călătorie ale Germaniei spun că acei călători care sosesc din Republica Democrată Congo, Kenya, Niger sau Siria trebuie să prezinte o vaccinare antipoliomielitică făcută cu cel mult 12 luni și cel puțin patru săptămâni înainte de intrare, înregistrată în certificatul internațional de vaccinare. Lista se schimbă în funcție de focarele de poliomielită, iar sursele diferă: o notificare EgyptAir din 2024 numea și Afganistanul, Pakistanul, Malawi, Mozambicul și Madagascarul, pentru rezidenți și pentru vizitatorii care au stat mai mult de patru săptămâni. Dacă ați petrecut timp într-o țară cu cazuri de poliomielită, verificați regula actuală cu compania aeriană sau cu o ambasadă a Egiptului înainte de zbor.",
     "Pentru vaccinările recomandate, căldură, apă și asigurarea de călătorie, consultați [ghidul de sănătate și siguranță](egypt/health-and-safety-egypt)."
    ]
   },
@@ -180,6 +180,18 @@
   {
    "label": "Adventure Travel Trade Association (relatare din presa de specialitate): schimbarea taxelor de viză ale Egiptului din ianuarie 2027",
    "supports": "Relatare de presă (24 septembrie 2026, care citează un site de știri despre vize și o circulară a agențiilor de turism egiptene) despre o schimbare a taxelor de viză de intrare în Egipt de la 1 ianuarie 2027; prețurile oficiale ale vizei electronice nu fuseseră actualizate. Citată doar pentru existența relatării, nu pentru vreo sumă."
+  },
+  {
+   "label": "Autoritatea Vamală a Egiptului: circulara nr. 2 din 2026 privind controlul importurilor (în arabă)",
+   "supports": "Datată 10 ianuarie 2026: vama nu poate elibera drone niciunui minister, autorități, companii sau persoane private ori fizice decât după aprobarea Ministerului Apărării; inspecție mai strictă împotriva importului ilegal."
+  },
+  {
+   "label": "Ministerul Aviației Civile: întrebări frecvente (în arabă)",
+   "supports": "Pentru a aduce din străinătate o dronă de uz personal, depuneți o cerere la Ministerul Apărării (mod.gov.eg); după aprobarea acestuia, solicitați la centrul de relații cu clienții al ministerului aviației civile un permis de zbor pentru dronă."
+  },
+  {
+   "label": "EgyptAir: cerințe sanitare pentru pasageri (notificare din 2024)",
+   "supports": "Notificare datată 3 octombrie 2024: țări cu risc de poliovirus Afganistan, Malawi, Mozambic, Pakistan, Madagascar, RD Congo; rezidenții și vizitatorii care au stat peste 4 săptămâni au nevoie de o doză bOPV sau IPV administrată cu 4 săptămâni până la 12 luni înainte de călătoria în Egipt, înregistrată pe un certificat internațional."
   }
  ],
  "airport": {
@@ -211,7 +223,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

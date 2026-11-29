@@ -69,7 +69,7 @@
     "**Día 5 — vuelo al sur:** El horario de EgyptAir muestra vuelos diarios entre El Cairo y Asuán, y el vuelo dura de 1 h 20 a 1 h 25. La página de la ruta en KAYAK indica tarifas habituales de solo ida de USD 82–158. Toma una salida de mañana para llegar a Asuán como muy tarde a la hora de comer.",
     "Asuán es la parada más apacible de la ruta: rocas de granito en el río, el verde de la isla Elefantina y las colinas del desierto en la orilla occidental. Pasa el final de la tarde en una faluca, uno de los barcos de vela blanca que esperan a lo largo de la Corniche. Una faluca se alquila entera en el embarcadero, o se reserva con antelación: el paseo en faluca de dos horas de Luxor and Aswan Travel, con recogida en el hotel y alrededor de una hora en el agua, cuesta USD 60 por adulto si reservan dos personas juntas. Acuéstate temprano. Duerme en Asuán: noche 5. Nuestra [guía de Asuán](egypt/aswan) cubre las islas y los pueblos nubios.",
     "**Día 6 — Abu Simbel:** Ve y vuelve en avión. El horario de EgyptAir muestra tres vuelos al día desde Asuán, de lunes a sábado, a las 06:55, las 09:40 y las 12:15, y el vuelo dura 45 minutos. El día en avión de Luxor and Aswan Travel dura unas seis horas y cuesta USD 625 por adulto si reservan dos personas juntas, con los vuelos, una furgoneta privada entre el aeropuerto y los templos y la entrada al templo.",
-    "El **Gran Templo** se excavó en la roca viva para Ramsés II hacia el 1264 a. C. Cuatro colosos sedentes del rey ocupan su fachada y, en el interior, estatuas de Ramsés de pie flanquean la sala que conduce al santuario. A un corto paseo hacia el norte, el **Pequeño Templo** honra a Hathor y a la reina Nefertari, cuyas estatuas son tan altas como las del rey. Ambos se trasladaron a un terreno más alto en 1968, cuando la Presa Alta amenazaba con anegarlos. El recinto abre de 06:00 a 17:00, y solo la entrada cuesta a un adulto extranjero EGP 750, o EGP 1.200 el 22 de febrero y el 22 de octubre, los dos días de la fiesta del sol.",
+    "El **Gran Templo** se excavó en la roca viva para Ramsés II hacia el 1264 a. C. Cuatro colosos sedentes del rey ocupan su fachada y, en el interior, estatuas de Ramsés de pie flanquean la sala que conduce al santuario. A un corto paseo hacia el norte, el **Pequeño Templo** honra a Hathor y a la reina Nefertari, cuyas estatuas son tan altas como las del rey. Ambos se trasladaron a un terreno más alto en 1968, cuando la Presa Alta amenazaba con anegarlos. El recinto abre de 06:00 a 17:00, y solo la entrada cuesta a un adulto extranjero EGP 750 (EGP 822 en la web oficial de reservas), o EGP 1.200 (EGP 1.272) el 22 de febrero y el 22 de octubre, los dos días de la fiesta del sol.",
     "La carretera es la opción más barata. Recorre unos 280 km hacia el sur desde Asuán a través del desierto, tres horas de trayecto en cada sentido. La excursión privada por carretera de Luxor and Aswan Travel cuesta USD 200 por adulto si reservan dos personas juntas, con la entrada al templo, pero sale de Asuán a las 04:30 y hace el primer tramo a oscuras. Los gobiernos del Reino Unido, Francia y Alemania desaconsejan los desplazamientos nocturnos por carretera fuera de las ciudades, y Francia lo dice incluso para un autobús reservado a través de una agencia de confianza. Si vas por carretera, contrata un coche privado con conductor a través de tu hotel de Asuán, sal con las primeras luces y emprende la vuelta como muy tarde a primera hora de la tarde, para que los dos trayectos sean con luz de día. Los templos siguen abiertos hasta las 17:00. Si el crucero zarpa un lunes, el día 6 es un domingo, cuando EgyptAir no opera la ruta, y este trayecto diurno por carretera es la forma de ir.",
     "Descansa después de comer y visita luego el **Museo de Nubia**, que cuenta la historia de la tierra que inundó la Presa Alta: tres plantas de objetos de la historia egipcia y nubia y un jardín con una casa nubia reconstruida. Abre de 09:00 a 17:00, la taquilla cierra a las 16:00 y un adulto extranjero paga EGP 400. Duerme en Asuán: noche 6. Nuestra [guía de Abu Simbel](egypt/abu-simbel) compara la carretera, el vuelo y una noche junto a los templos."
    ]
@@ -515,6 +515,10 @@
   {
    "label": "Egymonuments (web oficial de venta de entradas): pirámides de Guiza",
    "supports": "Adulto de otras nacionalidades EGP 700, estudiante EGP 350; horario de verano e invierno desde las 07:00, última entrada a las 16:00 (en Ramadán desde las 08:00, última entrada a las 15:30)."
+  },
+  {
+   "label": "EgyMonuments (plataforma oficial de venta de entradas): Abu Simbel",
+   "supports": "Precios en línea: EGP 822 adulto extranjero y EGP 445,50 estudiante extranjero; EGP 1.272 y EGP 670,50 el 22 de febrero y el 22 de octubre (también en la página de reservas egymonuments.com/book-date/9); abre a las 06:00, última entrada a las 16:00 en verano, en invierno y en Ramadán."
   }
  ],
  "airport": {
@@ -546,7 +550,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

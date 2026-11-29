@@ -1,7 +1,7 @@
 {
  "lang": "ro",
  "source": "solo-female-travel-uae",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Călătoria femeilor singure în EAU",
  "province": "Emiratele Arabe Unite",
  "title": "Femei singure în EAU: taxiuri, metrou, ținută, ieșiri seara și ajutor",
@@ -69,7 +69,7 @@
    "title": "Dacă se întâmplă ceva: legea și numerele de salvat",
    "paragraphs": [
     "Dacă sunteți agresată, acestea sunt aspectele juridice pe care trebuie să le cunoașteți înainte de a face o sesizare. Un bărbat condamnat pentru viol riscă închisoarea pe viață, dar legea din EAU pune pe victimă o sarcină mare a probei pentru a arăta că actul sexual nu a fost consimțit, mai ales dacă ea consumase alcool sau îl cunoștea pe agresor. Dacă actul sexual este considerat consimțit, oricare dintre cele două persoane poate fi totuși urmărită penal pentru relații sexuale în afara căsătoriei. Canada avertizează că autoritățile locale s-ar putea să nu reacționeze adecvat la sesizările privind violența sexuală și hărțuirea și că autoritățile emirateze au reținut femei care au raportat agresiuni sexuale. Contactați ambasada sau consulatul, pe lângă poliție; FCDO are o listă de avocați, traducători și interpreți vorbitori de engleză din EAU.",
-    "Spitalele pot refuza tratamentul fără asigurare de călătorie sau fără mijloace de plată, așa că verificați-vă acoperirea înainte de zbor; ghidul nostru de sănătate și siguranță prezintă asigurarea. Salvați aceste numere înainte să aterizați."
+    "În caz de urgență, secțiile de urgență ale spitalelor trebuie să vă trateze indiferent de asigurare. Alte îngrijiri vă pot fi refuzate fără asigurare sau fără mijloace de plată, așa că verificați-vă acoperirea înainte de zbor; ghidul nostru de sănătate și siguranță prezintă asigurarea. Salvați aceste numere înainte să aterizați."
    ],
    "bullets": [
     "**999:** poliția, în tot EAU.",
@@ -180,6 +180,14 @@
   {
    "label": "RTA: Dubai Bus",
    "supports": "Autobuzele au un compartiment separat pentru femei, o secțiune dedicată femeilor, copiilor și familiilor; urcarea se face pe ușa din față și coborârea pe cea din spate, iar femeile și copiii pot coborî pe ușa din față."
+  },
+  {
+   "label": "Autoritatea de Sănătate din Dubai: standarde pentru serviciile de îngrijire urgentă și de urgență (2022)",
+   "supports": "Secțiunea 5.13: pacienților trebuie să li se acorde imediat îngrijire de urgență, indiferent de rețeaua de unități a asigurătorilor de sănătate; 5.14.1(b): pacienții de nivel 1 și nivel 2 trebuie stabilizați imediat, înainte de clarificarea situației plății."
+  },
+  {
+   "label": "Departamentul de Sănătate Abu Dhabi: toți pacienții primesc îngrijire de urgență, indiferent de situația asigurării (11 decembrie 2019)",
+   "supports": "Unitățile trebuie să trateze cazurile de urgență indiferent de situația sau valabilitatea asigurării pacienților și le este strict interzis să refuze îngrijirea de urgență pe motivul valabilității sau al lipsei asigurării de sănătate."
   }
  ],
  "airport": {
@@ -206,9 +214,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

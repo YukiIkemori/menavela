@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "source": "solo-female-travel-uae",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Egyedül utazó nők az EAE-ben",
  "province": "Egyesült Arab Emírségek",
  "title": "Nőként egyedül az EAE-ben: taxik, metró, öltözködés, esti programok és segítség",
@@ -69,7 +69,7 @@
    "title": "Ha valami történik: a törvények és az elmentendő telefonszámok",
    "paragraphs": [
     "Ha bántalmazás éri, ezeket a jogi tényeket érdemes tudnia, mielőtt feljelentést tesz. A nemi erőszakért elítélt férfira életfogytiglani szabadságvesztés vár, de az EAE joga nagy bizonyítási terhet ró az áldozatra annak igazolására, hogy a szexuális kapcsolat nem beleegyezésen alapult, különösen, ha ivott, vagy ismerte a támadót. Ha a kapcsolatot beleegyezésen alapulónak ítélik, bármelyik felet házasságon kívüli szexuális kapcsolat miatt is büntetőeljárás alá vonhatják. Kanada arra figyelmeztet, hogy a helyi hatóságok nem feltétlenül reagálnak megfelelően a szexuális erőszakról és zaklatásról szóló bejelentésekre, és hogy az emírségekbeli hatóságok már őrizetbe vettek szexuális bántalmazást bejelentő nőket. A rendőrség mellett vegye fel a kapcsolatot a nagykövetségével vagy konzulátusával is; az FCDO felsorolja az EAE-ben angolul beszélő ügyvédeket, fordítókat és tolmácsokat.",
-    "A kórházak megtagadhatják az ellátást utasbiztosítás vagy fizetőképesség nélkül, ezért repülés előtt ellenőrizze a biztosítási fedezetét; egészségügyi és biztonsági útmutatónk a biztosítást is bemutatja. Ezeket a számokat leszállás előtt mentse el."
+    "Vészhelyzetben a kórházak sürgősségi osztályainak a biztosításától függetlenül el kell látniuk. Más ellátást biztosítás vagy fizetőképesség nélkül megtagadhatnak, ezért repülés előtt ellenőrizze a biztosítási fedezetét; egészségügyi és biztonsági útmutatónk a biztosítást is bemutatja. Ezeket a számokat leszállás előtt mentse el."
    ],
    "bullets": [
     "**999:** rendőrség, az EAE egész területén.",
@@ -180,6 +180,14 @@
   {
    "label": "RTA: dubaji buszok",
    "supports": "A buszokban külön női rész van, egy nőknek, gyerekeknek és családoknak kijelölt szakasz; felszállás az első ajtón, leszállás a hátsón, a nők és a gyerekek az első ajtón is leszállhatnak."
+  },
+  {
+   "label": "Dubaji Egészségügyi Hatóság: a sürgősségi ellátás és a sürgősségi osztályok szolgáltatásainak szabványai (2022)",
+   "supports": "5.13. pont: a betegeknek azonnali sürgősségi ellátást kell biztosítani, függetlenül az egészségbiztosítók intézményhálózatától; 5.14.1. b) pont: az 1. és 2. szintű betegeket azonnal stabilizálni kell, mielőtt a fizetés kérdését rendeznék."
+  },
+  {
+   "label": "Abu-dzabi Egészségügyi Hivatal (Department of Health): minden beteg sürgősségi ellátást kap, biztosítási helyzetétől függetlenül (2019. december 11.)",
+   "supports": "Az intézményeknek a sürgős eseteket a betegek biztosítási helyzetétől vagy annak érvényességétől függetlenül el kell látniuk, és szigorúan tilos az egészségbiztosítás érvényessége vagy hiánya miatt megtagadniuk a sürgősségi ellátást."
   }
  ],
  "airport": {
@@ -206,9 +214,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

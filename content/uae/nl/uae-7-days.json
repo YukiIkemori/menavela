@@ -1,7 +1,7 @@
 {
  "lang": "nl",
  "source": "uae-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "De VAE in zeven dagen",
  "province": "Dubai, Sharjah en Abu Dhabi",
  "title": "De VAE in 7 dagen: Dubai, Sharjah en Abu Dhabi",
@@ -58,8 +58,8 @@
   {
    "title": "Dag 6: het Louvre en Qasr Al Watan",
    "paragraphs": [
-    "Neem een taxi naar Saadiyat Island voor het **Louvre Abu Dhabi** wanneer het om 10:00 opengaat. Jean Nouvel plaatste de zalen onder een zilveren koepel van 180 meter breed, opgebouwd uit 7.850 sterren in acht lagen, waardoor bewegende patronen van zonlicht op de zalen eronder vallen. De eigen collectie van het museum hangt naast bruiklenen van het Musée du Louvre, het Musée d'Orsay en het Centre Pompidou. **Jongeren onder de 18 hebben gratis toegang**, en tickets voor volwassenen worden verkocht op de eigen site van het museum. Het museum sluit om 20:00 op zaterdag, zondag, dinsdag en woensdag en om 22:00 op donderdag en vrijdag, en het is op maandag gesloten, dus laat dag 6 niet op een maandag vallen.",
-    "Neem na de lunch op Saadiyat een taxi naar **Qasr Al Watan**, het presidentiële paleis dat nog in gebruik is en open is voor bezoekers: de Great Hall, de presidentiële geschenken en de bibliotheek. Tickets kosten **AED 65** voor volwassenen en AED 30 voor kinderen, en ze omvatten de lichtshow Palace in Motion, die elke avond vanaf 20:00 ongeveer 15 minuten duurt. Knieën en schouders moeten bedekt zijn. Je slaapt in Abu Dhabi, nacht 6."
+    "Neem een taxi naar Saadiyat Island voor het **Louvre Abu Dhabi** wanneer het om 10:00 opengaat. Jean Nouvel plaatste de zalen onder een zilveren koepel van 180 meter breed, opgebouwd uit 7.850 sterren in acht lagen, waardoor bewegende patronen van zonlicht op de zalen eronder vallen. De eigen collectie van het museum hangt naast bruiklenen van het Musée du Louvre, het Musée d'Orsay en het Centre Pompidou. **Jongeren onder de 18 hebben gratis toegang**, en tickets voor volwassenen worden verkocht op de eigen site van het museum. Volgens het museum sluiten de zalen van dinsdag tot en met donderdag om 18:30 en van vrijdag tot en met zondag om 20:30, en het is op maandag gesloten, dus laat dag 6 niet op een maandag vallen en controleer de tijd voor jouw datum op de site van het museum.",
+    "Neem na de lunch op Saadiyat een taxi naar **Qasr Al Watan**, het presidentiële paleis dat nog in gebruik is en open is voor bezoekers: de Grote Zaal, de presidentiële geschenken en de bibliotheek. Tickets kosten **AED 65** voor volwassenen en AED 30 voor kinderen, en ze omvatten de lichtshow Palace in Motion, die meestal vanaf 20:00 ongeveer 15 minuten duurt. Tijdens de ramadan en op islamitische feestdagen is er geen show, dus controleer de datum. Knieën en schouders moeten bedekt zijn. Je slaapt in Abu Dhabi, nacht 6."
    ]
   },
   {
@@ -86,7 +86,7 @@
     "**Dag 3 — Downtown en de woestijn:** de Burj Khalifa en daarna een avondsafari. Nacht: Dubai.",
     "**Dag 4 — dagtocht naar Sharjah:** het Museum of Islamic Civilization en het Heart of Sharjah. Nacht: Dubai.",
     "**Dag 5 — met de E101 naar Abu Dhabi:** Qasr Al Hosn en daarna de Sheikh Zayed Grand Mosque tot na zonsondergang. Nacht: Abu Dhabi.",
-    "**Dag 6 — Abu Dhabi:** het Louvre Abu Dhabi, daarna Qasr Al Watan en de show Palace in Motion om 20:00. Nacht: Abu Dhabi.",
+    "**Dag 6 — Abu Dhabi:** het Louvre Abu Dhabi, daarna Qasr Al Watan en de show Palace in Motion om 20:00, als die op die dag plaatsvindt. Nacht: Abu Dhabi.",
     "**Dag 7 — vertrek** vanaf AUH, of met de bus naar Dubai voor DXB."
    ]
   }
@@ -326,6 +326,14 @@
   {
    "label": "Experience Abu Dhabi (DCT Abu Dhabi): Bait Al Gahwa in Qasr Al Hosn",
    "supports": "Algemene toegang AED 31,5 voor volwassenen (18+), gratis voor jongeren onder de 18; één ticket geldt voor Qasr Al Hosn, het House of Artisans en Bait Al Gahwa."
+  },
+  {
+   "label": "Louvre Abu Dhabi: bezoekersinformatie",
+   "supports": "Open van 10:00 tot middernacht; zalen en tentoonstellingen sluiten op weekdagen om 18:30 en van vrijdag tot en met zondag om 20:30; de koepel blijft open tot middernacht, laatste toegang 23:00; op maandag gesloten; gratis voor wie jonger is dan 18. (Ons ophaalprogramma kreeg een 403; gelezen via een samenvattend ophaalprogramma en de lezing van de heraudit. Het overzicht van DCT op abudhabiculture.ae vermeldt nog 20:00 en 22:00.)"
+  },
+  {
+   "label": "Qasr Al Watan: ticketvoorwaarden",
+   "supports": "Het ticket omvat de show Palace in Motion alleen als die op de datum van het bezoek plaatsvindt; geen show tijdens de ramadan en op islamitische feestdagen (data afhankelijk van de waarneming van de maan); de show kan af en toe om andere redenen worden afgelast; toegang zolang er plaats is."
   }
  ],
  "airport": {
@@ -356,9 +364,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

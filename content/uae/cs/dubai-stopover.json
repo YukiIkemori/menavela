@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "dubai-stopover",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Průvodce mezipřistáním v Dubaji",
  "province": "Dubaj",
  "title": "Mezipřistání v Dubaji: co se stihne za pár hodin, jednu noc nebo dvě",
@@ -28,7 +28,7 @@
    "paragraphs": [
     "Pokud jen přestupujete a zůstanete v tranzitním prostoru, neprocházíte imigrační kontrolou a vízum nepotřebujete. Spojené království uvádí, že váš pas pak musí platit ještě nejméně tři měsíce po datu tranzitu.",
     "Abyste se dostali do města, musíte vstoupit do SAE. Dubai Airports uvádí pasy, které dostanou bezplatné vízum při příletu: mimo jiné pasy Spojeného království, Irska, Spojených států, Kanady, Austrálie, Nového Zélandu, Japonska, Jižní Koreje, Singapuru, Malajsie, Číny, Hongkongu, Ruska, Švýcarska, Norska, Islandu a zemí EU. Před odletem nic nevyplňujete. Držitelé těchto pasů, kteří mají biometrický pas, mohou na pasové kontrole použít brány Smart Gates a pas musí platit nejméně šest měsíců ode dne příletu. Pobyt je podle státní příslušnosti 30 nebo 90 dní, mnohem víc, než mezipřistání vyžaduje; náš [průvodce vstupem](uae/entry-uae) uvádí pravidlo pro každý pas a celní limity.",
-    "Cestující s jinými pasy potřebují vízum dřív, než přistanou. Pro mezipřistání mají SAE dvě tranzitní víza, jedno na 48 hodin, které je zdarma, a jedno na 96 hodin, které stojí AED 50. Zařídit je mohou jen letecké společnosti se sídlem v SAE a musejí to udělat před vaší cestou, proto se při rezervaci zeptejte Emirates, flydubai nebo Etihadu. Potřebujete pas platný tři měsíce pro 48hodinové vízum nebo šest měsíců pro 96hodinové a navazující letenku do třetí země. Ani jedno vízum nelze prodloužit.",
+    "Cestující s jinými pasy potřebují vízum dřív, než přistanou. Pro mezipřistání mají SAE dvě tranzitní víza, jedno na 48 hodin a jedno na 96 hodin. U 48hodinového víza se žádný vládní poplatek neplatí, u 96hodinového činí AED 50, ale letecká společnost si přidává vlastní poplatek. Emirates například účtuje US$10 a US$49, a to jen cestujícím, kteří letí dál s Emirates. Zařídit tato víza mohou jen letecké společnosti se sídlem v SAE a musejí to udělat před vaší cestou, proto se při rezervaci zeptejte Emirates, flydubai nebo Etihadu. Emirates žádá, abyste žádost podali nejméně čtyři pracovní dny před přistáním. Počítejte s pasem platným šest měsíců. Emirates požaduje šest měsíců u obou víz a dubajský imigrační úřad u 96hodinového, i když vládní portál u 48hodinového víza uvádí tři měsíce. Potřebujete také navazující letenku do třetí země. Ani jedno vízum nelze prodloužit.",
     "Od regionálního konfliktu, který začal na začátku roku 2026, Německo nedoporučuje cesty do SAE, které nejsou nezbytné. Spojené království od nich neodrazuje, ale varuje před rušením letů a uzavírkami vzdušného prostoru na poslední chvíli, což je nejdůležitější pro cestujícího, který musí stihnout navazující let. Než si naplánujete čas ve městě, přečtěte si našeho [průvodce zdravím a bezpečností](uae/health-and-safety-uae) a mějte v telefonu aplikaci své letecké společnosti kvůli změnám navazujícího letu."
    ]
   },
@@ -263,6 +263,14 @@
   {
    "label": "Diyanet (Turecko): náboženské svátky 2027",
    "supports": "Vypočtený kalendář: ramadán 1448 začíná 8. února 2027; íd al-fitr 9. března 2027; íd al-adhá 16. května 2027."
+  },
+  {
+   "label": "Emirates: informace o vízech do SAE (tranzitní víza)",
+   "supports": "Tranzitní vízum US$10 na 48 hodin a US$49 na 96 hodin včetně DPH, platné pro cestu s letenkami Emirates s odletem z Dubaje, nelze prodloužit; pas platný alespoň šest měsíců; online žádosti nejméně čtyři mezinárodní pracovní dny před příletem; poplatky se nevracejí."
+  },
+  {
+   "label": "GDRFA Dubai: vydání tranzitního víza na 96 hodin",
+   "supports": "AED 50 plus servisní poplatek letecké společnosti (zprostředkovatele); pas nebo cestovní doklad platný alespoň šest měsíců; žádné omezení vstupu do země."
   }
  ],
  "airport": {
@@ -289,8 +297,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

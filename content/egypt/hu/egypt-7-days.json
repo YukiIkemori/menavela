@@ -64,7 +64,7 @@
    "paragraphs": [
     "Kezdje **Philae**-nál, ahová csak az útra bérelt csónakkal lehet eljutni: beszállás előtt egyezzen meg a csónakossal egyetlen árban az oda-vissza útra és a várakozási időre, vagy foglalja le a Luxor and Aswan Travel hatórás privát napját Philae-val, a Nagy-gáttal és a Befejezetlen obeliszkkel felnőttenként USD 125-ért, ha ketten foglalnak együtt, idegenvezetővel, szállítással és belépőkkel. Ízisz temploma, amelyet II. Ptolemaiosz kezdett el építeni, az egyik utolsó ókori templom volt, amelyet még használtak. Az utolsó datált hieroglifás feliratot Kr. u. 394-ben vésték itt. Az egész templomegyüttest az 1960-as években, az UNESCO núbiai mentőakciója során áthelyezték Agilkia szigetére. Philae 07:00-tól 16:00-ig tart nyitva, a külföldi felnőttek EGP 550-et fizetnek.",
     "Délután menjen át csónakkal az **Elephantiné-szigetre**, Egyiptom ókori déli kapujára. A feltárt városban áll Hnum, az évenkénti nílusi áradás istenének temploma, a Nílus-mérő, amely az áradást mérte, és egy kis múzeum a német ásatás leleteivel. A lelőhely 08:00-tól 16:00-ig tart nyitva, a külföldi felnőttek EGP 200-at fizetnek. Ezután menjen tovább csónakkal a nyugati parton fekvő **Gharb Soheil** núbiai faluba, amelynek házai élénk színekre vannak festve, és igyon hibiszkuszteát, amelyet Núbiában ősidők óta felszolgálnak. A Luxor and Aswan Travel négyórás csónakútja egy núbiai faluba, teával egy núbiai házban és szállodai transzferrel, felnőttenként USD 85, ha ketten foglalnak együtt. Szállás Asszuánban, 6. éjszaka.",
-    "Ha inkább **Abu Szimbelt** nézné meg, erre a napra tegye, Philae-t pedig helyezze át az 5. nap délutánjára. II. Ramszesz Nagy temploma négy ülő kolosszusával és Nefertari királyné Kis temploma Egyiptom déli határa közelében áll. Mindkettőt 1968-ban helyezték át, a Nagy-gát megépítése után. A templomok 06:00-tól 17:00-ig tartanak nyitva. A külföldi felnőttek EGP 750-et fizetnek, február 22-én és október 22-én pedig, amikor a nap eléri a belső szentélyt, EGP 1200-at. A közúti egynapos kirándulások hajnal előtt indulnak Asszuánból, a brit és a francia kormány azt tanácsolja, hogy éjszaka ne utazzon közúton a városokon kívül, ezért válassza a repülőutat, ha el szeretné kerülni a sötétben való indulást. Az [Abu Szimbel-útmutató](egypt/abu-simbel) az odavezető utat és az Asszuánból induló járatokat is bemutatja."
+    "Ha inkább **Abu Szimbelt** nézné meg, erre a napra tegye, Philae-t pedig helyezze át az 5. nap délutánjára. II. Ramszesz Nagy temploma négy ülő kolosszusával és Nefertari királyné Kis temploma Egyiptom déli határa közelében áll. Mindkettőt 1968-ban helyezték át, a Nagy-gát megépítése után. A templomok 06:00-tól 17:00-ig tartanak nyitva. A külföldi felnőttek a minisztérium listája szerint EGP 750-et fizetnek (a hivatalos foglalási oldalon EGP 822-t), február 22-én és október 22-én pedig, amikor a nap eléri a belső szentélyt, EGP 1200-at (EGP 1272-t). A közúti egynapos kirándulások hajnal előtt indulnak Asszuánból, a brit és a francia kormány azt tanácsolja, hogy éjszaka ne utazzon közúton a városokon kívül, ezért válassza a repülőutat, ha el szeretné kerülni a sötétben való indulást. Az [Abu Szimbel-útmutató](egypt/abu-simbel) az odavezető utat és az Asszuánból induló járatokat is bemutatja."
    ]
   },
   {
@@ -116,7 +116,7 @@
   },
   {
    "q": "Hozzávehetem Abu Szimbelt?",
-   "a": "Igen, a 6., asszuáni nap helyett, Philae-t pedig az 5. nap délutánjára téve át. A jegy külföldi felnőttnek EGP 750; az [Abu Szimbel-útmutató](egypt/abu-simbel) az odavezető utat és a repülőjáratokat is bemutatja."
+   "a": "Igen, a 6., asszuáni nap helyett, Philae-t pedig az 5. nap délutánjára téve át. A jegy külföldi felnőttnek EGP 750, a hivatalos foglalási oldalon EGP 822; az [Abu Szimbel-útmutató](egypt/abu-simbel) az odavezető utat és a repülőjáratokat is bemutatja."
   },
   {
    "q": "Érdemes a vonat helyett nílusi hajóutat választanom?",
@@ -391,6 +391,10 @@
   {
    "label": "Egymonuments (hivatalos jegyértékesítő oldal): a gízai piramisok",
    "supports": "Egyéb állampolgárságú felnőtt EGP 700, diák EGP 350; nyári és téli nyitvatartás 07:00-tól, utolsó belépés 16:00 (ramadánban 08:00-tól, utolsó belépés 15:30)."
+  },
+  {
+   "label": "EgyMonuments (hivatalos jegyplatform): Abu Szimbel",
+   "supports": "Online árak: külföldi felnőtt EGP 822, külföldi diák EGP 445,50; február 22-én és október 22-én EGP 1272 és EGP 670,50 (az egymonuments.com/book-date/9 foglalási oldalon is); nyitás 06:00-kor, utolsó belépés 16:00-kor nyáron, télen és ramadánkor."
   }
  ],
  "airport": {
@@ -418,7 +422,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

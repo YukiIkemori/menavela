@@ -1,7 +1,7 @@
 {
  "lang": "no",
  "source": "uae-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "De forente arabiske emirater på sju dager",
  "province": "Dubai, Sharjah og Abu Dhabi",
  "title": "Emiratene på 7 dager: Dubai, Sharjah og Abu Dhabi",
@@ -58,8 +58,8 @@
   {
    "title": "Dag 6: Louvre og Qasr Al Watan",
    "paragraphs": [
-    "Ta drosje til Saadiyat Island for **Louvre Abu Dhabi** når det åpner klokken 10:00. Jean Nouvel plasserte salene under en sølvfarget kuppel, 180 meter bred og laget av 7 850 stjerner i åtte lag, som lar bevegelige mønstre av sollys falle på rommene under. Museets egen samling henger ved siden av lån fra Musée du Louvre, Musée d'Orsay og Centre Pompidou. **De under 18 år kommer gratis inn**, og billetter for voksne selges på museets eget nettsted. Museet stenger 20:00 lørdag, søndag, tirsdag og onsdag og 22:00 torsdag og fredag, og det er stengt på mandager, så sørg for at dag 6 ikke faller på en mandag.",
-    "Etter lunsj på Saadiyat tar du drosje til **Qasr Al Watan**, presidentpalasset som er i bruk og samtidig åpent for besøkende: den store salen, gavene til presidenten og biblioteket. Billettene koster **AED 65** for voksne og AED 30 for barn, og de inkluderer lysshowet Palace in Motion, som går hver kveld fra 20:00 i omtrent 15 minutter. Knær og skuldre må være dekket. Overnatting i Abu Dhabi, natt 6."
+    "Ta drosje til Saadiyat Island for **Louvre Abu Dhabi** når det åpner klokken 10:00. Jean Nouvel plasserte salene under en sølvfarget kuppel, 180 meter bred og laget av 7 850 stjerner i åtte lag, som lar bevegelige mønstre av sollys falle på rommene under. Museets egen samling henger ved siden av lån fra Musée du Louvre, Musée d'Orsay og Centre Pompidou. **De under 18 år kommer gratis inn**, og billetter for voksne selges på museets eget nettsted. Museet oppgir at galleriene stenger 18:30 fra tirsdag til torsdag og 20:30 fra fredag til søndag, og det er stengt på mandager, så sørg for at dag 6 ikke faller på en mandag, og sjekk tiden for din dato på nettstedet.",
+    "Etter lunsj på Saadiyat tar du drosje til **Qasr Al Watan**, presidentpalasset som er i bruk og samtidig åpent for besøkende: den store salen, gavene til presidenten og biblioteket. Billettene koster **AED 65** for voksne og AED 30 for barn, og de inkluderer lysshowet Palace in Motion, som vanligvis går fra 20:00 i omtrent 15 minutter. Det er ikke noe show under ramadan eller på islamske helligdager, så sjekk datoen. Knær og skuldre må være dekket. Overnatting i Abu Dhabi, natt 6."
    ]
   },
   {
@@ -86,7 +86,7 @@
     "**Dag 3 — Downtown og ørkenen:** Burj Khalifa, deretter en kveldssafari. Natt: Dubai.",
     "**Dag 4 — Dagstur til Sharjah:** Museum of Islamic Civilization og Heart of Sharjah. Natt: Dubai.",
     "**Dag 5 — E101 til Abu Dhabi:** Qasr Al Hosn, deretter Sheikh Zayed-moskeen til etter solnedgang. Natt: Abu Dhabi.",
-    "**Dag 6 — Abu Dhabi:** Louvre Abu Dhabi, deretter Qasr Al Watan og showet Palace in Motion klokken 20:00. Natt: Abu Dhabi.",
+    "**Dag 6 — Abu Dhabi:** Louvre Abu Dhabi, deretter Qasr Al Watan og showet Palace in Motion klokken 20:00 hvis det går den dagen. Natt: Abu Dhabi.",
     "**Dag 7 — Avreise** fra AUH, eller med buss til Dubai for DXB."
    ]
   }
@@ -326,6 +326,14 @@
   {
    "label": "Experience Abu Dhabi (DCT Abu Dhabi): Bait Al Gahwa i Qasr Al Hosn",
    "supports": "Ordinær inngang AED 31,5 for voksne (18 år og eldre), gratis for dem under 18 år; én billett dekker Qasr Al Hosn, House of Artisans og Bait Al Gahwa."
+  },
+  {
+   "label": "Louvre Abu Dhabi: besøk oss",
+   "supports": "Åpent 10:00 til midnatt; galleriene og utstillingene stenger 18:30 på hverdager og 20:30 fredag til søndag; kuppelen holder åpent til midnatt, siste innslipp 23:00; stengt mandag; gratis for personer under 18 år. (Vårt hentingsverktøy fikk 403; lest via et oppsummerende hentingsverktøy og den nye gjennomgangens lesning. DCTs oversikt på abudhabiculture.ae oppgir fortsatt 20:00 og 22:00.)"
+  },
+  {
+   "label": "Qasr Al Watan: billettvilkår",
+   "supports": "Billetten inkluderer showet Palace in Motion bare hvis det finner sted på besøksdatoen; ikke noe show under ramadan og islamske helligdager (datoene avhenger av når månen observeres); showet kan av og til bli avlyst av andre grunner; adgang så langt kapasiteten tillater."
   }
  ],
  "airport": {
@@ -356,9 +364,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

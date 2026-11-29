@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "dubai-stopover",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Opas välilaskuun Dubaissa",
  "province": "Dubai",
  "title": "Välilasku Dubaissa: mitä ehdit muutamassa tunnissa, yhdessä tai kahdessa yössä",
@@ -28,7 +28,7 @@
    "paragraphs": [
     "Jos vain vaihdat konetta ja pysyt kauttakulkualueella, et kulje maahantulotarkastuksen läpi etkä tarvitse viisumia. Ison-Britannian mukaan passisi on tällöin oltava voimassa vähintään kolme kuukautta kauttakulkupäivän jälkeen.",
     "Päästäksesi kaupunkiin sinun on tultava Arabiemiirikuntiin. Dubai Airports luettelee passit, joilla saa ilmaisen viisumin saapuessa: muun muassa Ison-Britannian, Irlannin, Yhdysvaltojen, Kanadan, Australian, Uuden-Seelannin, Japanin, Etelä-Korean, Singaporen, Malesian, Kiinan, Hongkongin, Venäjän, Sveitsin, Norjan, Islannin ja EU-maiden passit. Et täytä mitään ennen lentoa. Näiden passien haltijat, joilla on biometrinen passi, voivat käyttää passintarkastuksessa Smart Gates -portteja, ja passin on oltava voimassa vähintään kuusi kuukautta saapumispäivästä. Oleskeluaika on kansalaisuuden mukaan 30 tai 90 päivää, paljon enemmän kuin välilasku vaatii; [maahantulo-oppaamme](uae/entry-uae) kertoo kunkin passin säännön ja tullirajat.",
-    "Muiden passien haltijat tarvitsevat viisumin ennen laskeutumista. Välilaskua varten Arabiemiirikunnilla on kaksi kauttakulkuviisumia, toinen 48 tunniksi, ja se on ilmainen, toinen 96 tunniksi, ja se maksaa AED 50. Vain Arabiemiirikunnissa kotipaikkaansa pitävät lentoyhtiöt voivat järjestää ne, ja niiden on tehtävä se ennen matkaasi, joten kysy varatessasi Emiratesilta, flydubailta tai Etihadilta. Tarvitset passin, joka on voimassa kolme kuukautta 48 tunnin viisumia varten tai kuusi kuukautta 96 tunnin viisumia varten, sekä jatkolipun kolmanteen maahan. Kumpaakaan viisumia ei voi pidentää.",
+    "Muiden passien haltijat tarvitsevat viisumin ennen laskeutumista. Välilaskua varten Arabiemiirikunnilla on kaksi kauttakulkuviisumia, toinen 48 tunniksi ja toinen 96 tunniksi. 48 tunnin viisumista ei peritä viranomaismaksua, ja 96 tunnin viisumin viranomaismaksu on AED 50, mutta lentoyhtiö lisää siihen oman maksunsa. Esimerkiksi Emirates veloittaa US$10 ja US$49, ja vain matkustajilta, jotka jatkavat matkaa Emiratesilla. Vain Arabiemiirikunnissa kotipaikkaansa pitävät lentoyhtiöt voivat järjestää nämä viisumit, ja niiden on tehtävä se ennen matkaasi, joten kysy varatessasi Emiratesilta, flydubailta tai Etihadilta. Emirates pyytää hakemaan viisumia vähintään neljä arkipäivää ennen laskeutumista. Varaudu siihen, että passin on oltava voimassa kuusi kuukautta. Emirates vaatii kuusi kuukautta molempiin viisumeihin ja Dubain maahanmuuttovirasto 96 tunnin viisumiin, vaikka hallituksen portaali ilmoittaa 48 tunnin viisumille kolme kuukautta. Tarvitset myös jatkolipun kolmanteen maahan. Kumpaakaan viisumia ei voi pidentää.",
     "Vuoden 2026 alussa alkaneen alueellisen konfliktin jälkeen Saksa neuvoo välttämään muuta kuin välttämätöntä matkustamista Arabiemiirikuntiin. Iso-Britannia ei näin neuvo, mutta se varoittaa lentojen peruutuksista ja ilmatilan sulkemisista lyhyellä varoitusajalla, ja se merkitsee eniten matkustajalle, jonka pitää ehtiä jatkolennolle. Lue [terveys- ja turvallisuusoppaamme](uae/health-and-safety-uae) ennen kuin suunnittelet aikaa kaupungissa, ja pidä lentoyhtiösi sovellus puhelimessasi jatkolennon muutosten varalta."
    ]
   },
@@ -263,6 +263,14 @@
   {
    "label": "Diyanet (Turkki): vuoden 2027 uskonnolliset päivät",
    "supports": "Laskettu kalenteri: ramadan 1448 alkaa 8. helmikuuta 2027; eid al-fitr 9. maaliskuuta 2027; eid al-adha 16. toukokuuta 2027."
+  },
+  {
+   "label": "Emirates: Arabiemiirikuntien viisumitiedot (kauttakulkuviisumit)",
+   "supports": "Kauttakulkuviisumi US$10 48 tunniksi ja US$49 96 tunniksi arvonlisäveroineen, voimassa Dubaista lähtevillä Emiratesin lipuilla, ei pidennettävissä; passin oltava voimassa vähintään kuusi kuukautta; verkkohakemukset vähintään neljä kansainvälistä arkipäivää ennen saapumista; maksuja ei palauteta."
+  },
+  {
+   "label": "GDRFA Dubai: 96 tunnin kauttakulkuviisumin myöntäminen",
+   "supports": "AED 50 sekä lentoyhtiön (välittäjän) palvelumaksu; passin tai matkustusasiakirjan oltava voimassa vähintään kuusi kuukautta; ei maahantulorajoitusta."
   }
  ],
  "airport": {
@@ -289,8 +297,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

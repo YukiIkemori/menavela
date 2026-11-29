@@ -1,7 +1,7 @@
 {
  "lang": "pt",
  "source": "health-and-safety-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Saúde e segurança na Turquia",
  "province": "Turquia",
  "title": "A Turquia é segura? Avisos para as fronteiras, sismos, burlas, hospitais e leis",
@@ -81,7 +81,7 @@
   {
    "title": "Vacinas, raiva, cães vadios e carraças",
    "paragraphs": [
-    "Não é exigido nenhum certificado de vacinação para entrar na Turquia. A hepatite A é recomendada para a maioria dos viajantes, as vacinas de rotina devem estar em dia (sobretudo o sarampo, cujo risco é mais alto do que no Reino Unido), e a hepatite B, a raiva e a febre tifoide destinam-se a alguns viajantes, conforme a viagem. Pelo menos oito semanas antes de partir, confirme os conselhos sobre vacinas com um profissional de saúde do viajante. O risco de malária é muito baixo e não se recomendam comprimidos.",
+    "O TravelHealthPro não indica nenhum certificado de vacinação exigido para a Turquia, mas o Departamento de Estado dos EUA diz que os viajantes que chegam de um país com febre-amarela têm de apresentar comprovativo de vacinação, por isso leve o seu certificado se vier de um desses países. A hepatite A é recomendada para a maioria dos viajantes, as vacinas de rotina devem estar em dia (sobretudo o sarampo, cujo risco é mais alto do que no Reino Unido), e a hepatite B, a raiva e a febre tifoide destinam-se a alguns viajantes, conforme a viagem. Pelo menos oito semanas antes de partir, confirme os conselhos sobre vacinas com um profissional de saúde do viajante. O risco de malária é muito baixo e não se recomendam comprimidos.",
     "A maioria das localidades tem cães vadios, e as matilhas em parques e terrenos baldios podem ser agressivas. Existe raiva na Turquia, por isso não toque nem alimente animais de rua, incluindo gatos. Depois de qualquer mordedura ou arranhão, limpe bem a ferida e procure ajuda médica de imediato, mesmo que pareça insignificante.",
     "Insetos e carraças transmitem doenças como a febre hemorrágica da Crimeia-Congo, a leishmaniose e o vírus do Nilo Ocidental em partes da Ásia Ocidental. Em caminhadas no campo, use calças compridas, aplique repelente e verifique se tem carraças no fim do dia."
    ]
@@ -240,6 +240,10 @@
   {
    "label": "Hospital Estatal de Fethiye (Ministério da Saúde)",
    "supports": "Hospital estatal em Fethiye com serviço de urgência (Acil Servis)."
+  },
+  {
+   "label": "Departamento de Estado dos EUA: aviso de viagem para a Turquia",
+   "supports": "Nível 2, emitido a 9 de junho de 2026; nível 4 a menos de 10 km das fronteiras com a Síria e o Iraque; vacinação não exigida em geral, mas os viajantes que chegam de um país endémico de febre-amarela têm de apresentar comprovativo de imunização (lido através de uma ferramenta de renderização de páginas; o curl é recusado)."
   }
  ],
  "airport": {
@@ -266,9 +270,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

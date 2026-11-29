@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "dead-sea",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Mrtvé moře",
  "province": "Balká a Madaba",
  "title": "Mrtvé moře: plutí na hladině, Wadi Mujib a horké prameny Ma'in",
@@ -57,7 +57,7 @@
   {
    "title": "Jak se dostat k Mrtvému moři a dál do Petry",
    "paragraphs": [
-    "K Mrtvému moři nejezdí žádný denní autobus: trasa JETT z Abdali a 7. okruhu za JOD 10 za dospělého neměla od prosince 2026 do dubna 2027 v prodeji žádné odjezdy. Přijeďte půjčeným autem, taxíkem nebo přes aplikaci, s jednodenním výletem z Ammánu, nebo transferem, který zajistí hotel. Hotely jsou po silnici asi 65 km od letiště královny Alii, což je vzdálenost, kterou pro vlastní cestu uvádí Kempinski Hotel Ishtar. Oficiální doba jízdy z Ammánu ani z letiště se nezveřejňuje: před vyjetím si trasu ověřte v mapové aplikaci a vyjeďte tak, abyste dorazili nejpozději brzy odpoledne, za denního světla. Náš [průvodce dopravou](jordan/transport-jordan) popisuje půjčení auta a pravidla řízení.",
+    "K Mrtvému moři nejezdí žádný denní autobus: trasa JETT z Abdali a 7. okruhu za JOD 10 za dospělého neměla na prosinec 2026 v prodeji žádné odjezdy. JETT prodává místa jen asi měsíc dopředu, takže si své termíny ověřte na jett.com.jo. Přijeďte půjčeným autem, taxíkem nebo přes aplikaci, s jednodenním výletem z Ammánu, nebo transferem, který zajistí hotel. Hotely jsou po silnici asi 65 km od letiště královny Alii, což je vzdálenost, kterou pro vlastní cestu uvádí Kempinski Hotel Ishtar. Oficiální doba jízdy z Ammánu ani z letiště se nezveřejňuje: před vyjetím si trasu ověřte v mapové aplikaci a vyjeďte tak, abyste dorazili nejpozději brzy odpoledne, za denního světla. Náš [průvodce dopravou](jordan/transport-jordan) popisuje půjčení auta a pravidla řízení.",
     "Od Mrtvého moře do [Petry](jordan/petra) je to asi 188 km a asi tři hodiny: na jih po silnici podél Mrtvého moře kolem Wadi Mujib a pak nahoru na Pouštní dálnici. Vyjeďte po snídani, aby celá jízda proběhla za světla. Francie nedoporučuje jízdu v noci s výjimkou naléhavého důvodu, zejména na silnici podél Mrtvého moře. [Madaba a hora Nebo](jordan/madaba-and-mount-nebo) leží při stoupání zpět na náhorní plošinu a přirozeně se hodí na půlden cestou tam nebo zpět."
    ]
   },
@@ -235,6 +235,10 @@
   {
    "label": "Petra News Agency: ceny paliv na listopad 2026",
    "supports": "Benzín oktan 90 s maximální cenou JOD 1,080 za litr na listopad 2026."
+  },
+  {
+   "label": "JETT: veřejný seznam linek (data aktuálního jízdního řádu)",
+   "supports": "Amman Daily Tours–Dead Sea a Dead Sea–Abdali uvedeny za JOD 10; uvedené linky nepotvrzují odjezdy."
   }
  ],
  "airport": {
@@ -263,15 +267,15 @@
    "caption": "Slunečníky na pláži u Mrtvého moře na jordánském břehu"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "V únoru 2018 jsem jel k Mrtvému moři taxíkem z Ammánu ráno v den příletu, protože na další den byl hlášen déšť. Využil jsem veřejnou pláž Amman Tourist Beach, která měla bazén, skříňky a sprchy. Voda byla chladná, ale dalo se do ní vlézt, a moje tělo se prostě vznášelo, i když jsem měl ruce a nohy ve vzduchu. Zaplatil jsem si za to, aby mě natřeli bahnem, a jeho smývání v moři trvalo dlouho. Jediná kapka té vody na jazyku byla mnohem slanější, než jsem čekal. Také mi do moře spadl klíček od skříňky a našel jsem ho na dně až po dlouhém hledání, takže používejte kapsu, která se dá zapnout.",
   "alt": "Yuki Ikemori vznášející se na hladině Mrtvého moře, s rukama a chodidly zdviženými nad vodu"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

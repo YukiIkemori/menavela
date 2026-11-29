@@ -64,7 +64,7 @@
    "paragraphs": [
     "Zacznij od **File**, dokąd dopłyniesz wyłącznie łodziami wynajmowanymi na ten kurs: przed wejściem na pokład uzgodnij z przewoźnikiem jedną cenę za kurs w obie strony i czas oczekiwania albo zarezerwuj od Luxor and Aswan Travel prywatny sześciogodzinny dzień z File, Wielką Tamą i Niedokończonym Obeliskiem za USD 125 za osobę dorosłą, gdy rezerwują dwie osoby razem, z przewodnikiem, transportem i biletami wstępu. Świątynia Izydy, której budowę rozpoczął Ptolemeusz II, była jedną z ostatnich starożytnych świątyń, w których nadal odprawiano kult. Ostatnią datowaną inskrypcję hieroglificzną wyryto tu w 394 roku n.e. Cały kompleks przeniesiono na wyspę Agilkia podczas nubijskiej kampanii UNESCO w latach 60. XX wieku. File jest otwarte od 07:00 do 16:00, a dorośli cudzoziemcy płacą EGP 550.",
     "Po południu przepłyń łodzią na **Elefantynę**, starożytną południową bramę Egiptu. W jej odkopanym mieście znajdują się świątynia Chnuma, boga corocznego wylewu Nilu, nilometr, którym mierzono wylew, oraz małe muzeum ze znaleziskami misji niemieckiej. Stanowisko jest otwarte od 08:00 do 16:00, a dorośli cudzoziemcy płacą EGP 200. Potem płyń dalej łodzią do nubijskiej wioski **Gharb Soheil** na zachodnim brzegu, z jej jaskrawo pomalowanymi domami, i napij się herbaty z hibiskusa, podawanej w Nubii od starożytności. Czterogodzinna wycieczka łodzią do nubijskiej wioski od Luxor and Aswan Travel, z herbatą w nubijskim domu i transferami z hotelu, kosztuje USD 85 za osobę dorosłą, gdy rezerwują dwie osoby razem. Nocleg w Asuanie, noc 6.",
-    "Jeśli wolisz zobaczyć **Abu Simbel**, przeznacz na nie ten dzień, a File przenieś na popołudnie dnia 5. Wielka Świątynia Ramzesa II z czterema siedzącymi kolosami i Mała Świątynia królowej Nefertari stoją w pobliżu południowej granicy Egiptu. Obie przeniesiono w 1968 roku, po zbudowaniu Wielkiej Tamy. Świątynie są otwarte od 06:00 do 17:00. Dorośli cudzoziemcy płacą EGP 750 albo EGP 1200 22 lutego i 22 października, gdy słońce dociera do wewnętrznego sanktuarium. Jednodniowe wycieczki drogowe wyruszają z Asuanu przed świtem, a rządy Wielkiej Brytanii i Francji odradzają nocne podróże drogowe poza miastami, więc jeśli chcesz uniknąć wyjazdu po ciemku, wybierz samolot. [Przewodnik po Abu Simbel](egypt/abu-simbel) opisuje drogę i loty z Asuanu."
+    "Jeśli wolisz zobaczyć **Abu Simbel**, przeznacz na nie ten dzień, a File przenieś na popołudnie dnia 5. Wielka Świątynia Ramzesa II z czterema siedzącymi kolosami i Mała Świątynia królowej Nefertari stoją w pobliżu południowej granicy Egiptu. Obie przeniesiono w 1968 roku, po zbudowaniu Wielkiej Tamy. Świątynie są otwarte od 06:00 do 17:00. Dorośli cudzoziemcy płacą EGP 750 według listy ministerstwa (EGP 822 na oficjalnej stronie rezerwacji) albo EGP 1200 (EGP 1272) 22 lutego i 22 października, gdy słońce dociera do wewnętrznego sanktuarium. Jednodniowe wycieczki drogowe wyruszają z Asuanu przed świtem, a rządy Wielkiej Brytanii i Francji odradzają nocne podróże drogowe poza miastami, więc jeśli chcesz uniknąć wyjazdu po ciemku, wybierz samolot. [Przewodnik po Abu Simbel](egypt/abu-simbel) opisuje drogę i loty z Asuanu."
    ]
   },
   {
@@ -116,7 +116,7 @@
   },
   {
    "q": "Czy mogę dodać Abu Simbel?",
-   "a": "Tak, zamiast dnia 6 w Asuanie, a File przenieś na popołudnie dnia 5. Bilet kosztuje EGP 750 dla dorosłego cudzoziemca; [przewodnik po Abu Simbel](egypt/abu-simbel) opisuje drogę i loty."
+   "a": "Tak, zamiast dnia 6 w Asuanie, a File przenieś na popołudnie dnia 5. Bilet kosztuje EGP 750 dla dorosłego cudzoziemca albo EGP 822 na oficjalnej stronie rezerwacji; [przewodnik po Abu Simbel](egypt/abu-simbel) opisuje drogę i loty."
   },
   {
    "q": "Czy zamiast pociągu wybrać rejs po Nilu?",
@@ -391,6 +391,10 @@
   {
    "label": "Egymonuments (oficjalna strona biletowa): piramidy w Gizie",
    "supports": "Dorosły obywatel innego państwa EGP 700, student EGP 350; w sezonie letnim i zimowym otwarte od 07:00, ostatnie wejście o 16:00 (w ramadanie od 08:00, ostatnie wejście o 15:30)."
+  },
+  {
+   "label": "EgyMonuments (oficjalna platforma biletowa): Abu Simbel",
+   "supports": "Ceny online: EGP 822 dla dorosłego obcokrajowca i EGP 445,50 dla zagranicznego studenta; EGP 1 272 i EGP 670,50 w dniach 22 lutego i 22 października (także na stronie rezerwacji egymonuments.com/book-date/9); otwarcie o 06:00, ostatnie wejście o 16:00 latem, zimą i w ramadanie."
   }
  ],
  "airport": {
@@ -418,7 +422,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

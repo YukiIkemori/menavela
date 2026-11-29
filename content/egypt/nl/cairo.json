@@ -1,7 +1,7 @@
 {
  "lang": "nl",
  "source": "cairo",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Caïro",
  "province": "Caïro",
  "title": "Caïro: islamitisch Caïro, koptisch Caïro en de musea in drie nachten",
@@ -49,7 +49,7 @@
    "paragraphs": [
     "Oud-Caïro groeide uit **Fustat**, de eerste islamitische hoofdstad van Egypte, gesticht door ‘Amr ibn al-‘As na de verovering van 640–641. Je komt er met de metro: station Mar Girgis aan lijn 1 ligt bij de Hangende Kerk en de kerk van Sint-Joris. De **Hangende Kerk** dankt haar naam aan haar ligging, want ze is gebouwd boven de ruïnes van het Romeinse fort van Oud-Caïro. Binnen omlijsten drie rijen marmeren zuilen, een houten dak in de vorm van de ark van Noach en een elfde-eeuwse marmeren kansel op tien zuilen wanden vol iconen, de oudste uit de vijftiende eeuw. Ze is dagelijks open van 09:00 tot 16:00 uur.",
     "Bij de kerk ligt het **Koptisch Museum**, geopend in 1910, met de grootste collectie koptische kunst ter wereld: houtsnijwerk, iconen, verluchte handschriften en fresco's uit kloosters en kerken. Tickets kosten EGP 280 voor een buitenlandse volwassene en EGP 140 voor een student. Het museum is dagelijks open van 09:00 tot 17:00 uur. Ook in Oud-Caïro staat de **Ben Ezrasynagoge**, de oudste van Egypte, met een hekhal ingelegd met parelmoer. In haar bergruimte, de Geniza van Caïro, lagen documenten uit 850 jaar die nu in bibliotheken over de hele wereld liggen. De synagoge is dagelijks open van 09:00 tot 16:00 uur. De **moskee van ‘Amr ibn al-‘As**, het eerste gebouw van Fustat, bestaat nog als twintigste-eeuwse reconstructie.",
-    "Het **National Museum of Egyptian Civilization (NMEC)**, ook in Fustat, vertelt het verhaal van Egypte van de prehistorie tot vandaag. De **Royal Mummies Gallery** toont de 22 koninklijke mummies die er in 2021 vanuit het Egyptisch Museum naartoe zijn gebracht in een optocht die op televisie werd uitgezonden. Tickets kosten EGP 550 voor een buitenlandse volwassene en EGP 300 voor een student. Het museum is dagelijks open van 09:00 tot 17:00 uur, en 's avonds opnieuw van 18:00 tot 21:00 uur, met de laatste tickets om 20:00 uur."
+    "Het **National Museum of Egyptian Civilization (NMEC)**, ook in Fustat, vertelt het verhaal van Egypte van de prehistorie tot vandaag. De **Royal Mummies Gallery** toont de 22 koninklijke mummies die er in 2021 vanuit het Egyptisch Museum naartoe zijn gebracht in een optocht die op televisie werd uitgezonden. Tickets kosten EGP 550 voor een buitenlandse volwassene en EGP 300 voor een student. Het museum is dagelijks open van 09:00 tot 17:00 uur, met de laatste tickets om 16:00 uur. Alleen op vrijdag gaat het 's avonds opnieuw open, van 18:00 tot 21:00 uur, met de laatste tickets om 20:00 uur."
    ]
   },
   {
@@ -346,6 +346,10 @@
   {
    "label": "Experience Egypt (Egyptische Toeristenautoriteit): nuttige informatie",
    "supports": "Taxi's moeten volgens de wet een werkende meter hebben; zorg dat de meter aanstaat zodra de rit begint."
+  },
+  {
+   "label": "NMEC: plan je bezoek (openingstijden)",
+   "supports": "Zaterdag tot en met donderdag 09:00-17:00, laatste ticket 16:00; vrijdag 09:00-17:00 (laatste ticket 16:00) en 18:00-21:00 (laatste ticket 20:00)."
   }
  ],
  "airport": {
@@ -386,15 +390,15 @@
    "caption": "De Muhammad Alimoskee op de Citadel"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "In februari 2010 liet ik mijn groepsreis een dag voor wat die was en liep ik rond in Oud-Caïro. Aan de oostkant van het station liggen de kerken. Ik vroeg een politieagent naar de straten aan de westkant, en hij zei dat ze vies waren maar veilig. Ze waren arm en zaten vol vliegen, vis werd er in de hitte uit teilen verkocht, en overal waren de mensen vriendelijk tegen me. Later zette een taxi met meter op een rit dwars door de stad zijn meter stil, de chauffeur bleef om fooien vragen, en de rit duurde anderhalf uur. De taxi die een hotel voor de terugweg belde, deed er 40 minuten over en kostte ongeveer een derde daarvan.",
   "alt": "Een straat in Oud-Caïro met gesloten, blauw geschilderde winkels en mannen die voor een café zitten"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

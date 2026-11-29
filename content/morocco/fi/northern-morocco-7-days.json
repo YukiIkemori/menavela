@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "northern-morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Pohjois-Marokko 7 päivässä",
  "province": "Tanger-Tétouan-Al Hoceïma, Fès-Meknès ja Rabat-Salé-Kénitra",
  "title": "Pohjois-Marokko 7 päivässä: Tanger, Chefchaouen, Fès, Volubilis ja Rabat",
@@ -33,7 +33,7 @@
   {
    "title": "Päivä 1: Tanger, Grand Socco ja Kasba",
    "paragraphs": [
-    "**Päivä 1 – saapuminen Tangeriin.** Ota Ibn Battoutan lentoasemalta taksi kaupunkiin ja sovi hinnasta ennen lähtöä. Kaupungin ulkopuolella olevasta Tanger Medin lauttasatamasta kulkee takseja, busseja ja junia Tangeriin. Jätä matkatavarat majapaikkaan, kävele **Grand Soccolle**, suurelle aukiolle Kasban muurien juurella, ja nouse medinan kalkittuja kujia pitkin **Kasbaan**, linnoitukseen, joka kohoaa medinan yläpuolelle.",
+    "**Päivä 1 – saapuminen Tangeriin.** Ota Ibn Battoutan lentoasemalta taksi kaupunkiin ja sovi hinnasta ennen lähtöä. Kaupungin ulkopuolella olevan Tanger Medin lauttasataman meriasemalta kulkee Tangeriin takseja ja ALSA:n busseja. Satamassa on myös rautatieasema, mutta tarkista ONCF:ltä, kulkeeko matkapäivänäsi juna, ennen kuin luotat siihen. Jätä matkatavarat majapaikkaan, kävele **Grand Soccolle**, suurelle aukiolle Kasban muurien juurella, ja nouse medinan kalkittuja kujia pitkin **Kasbaan**, linnoitukseen, joka kohoaa medinan yläpuolelle.",
     "**Kasban Välimeren kulttuurien museo** toimii vanhassa Dar el-Makhzenissa, sulttaanin palatsissa Kasban itäpuolella. Se rakennettiin vuosina 1737–1738 sisäpihan ympärille, jolla on suuri puutarha. Museon arkeologiset ja kansatieteelliset kokoelmat kertovat Tangerin ja Välimeren tarinan. Museo on avoinna päivittäin klo 10.00–18.00 tiistaita lukuun ottamatta, ja yli 18-vuotiaat aikuiset maksavat MAD 30. Päätä päivä minttuteehen **Café Hafassa**, jossa Sean Connery ja Rolling Stones aikoinaan joivat omansa. Yövy Tangerissa, yö 1.",
     "Jos laskeudut aikaisin, ota taksi **Spartelin niemelle** ja **Herkuleen luolille**, jotka ovat kovertuneet niemen graniittiin kohdassa, jossa se kohtaa Atlantin."
    ]
@@ -199,7 +199,7 @@
   },
   {
    "label": "Tanger Medin satamaviranomainen: matkustajat",
-   "supports": "Taksi-, bussi- ja junayhteydet Tangeriin ja Tangerista; rautatieasema ja linja-autoasema lauttaterminaalissa."
+   "supports": "Jalankulkijamatkustajille luetellut taksi-, bussi- ja junayhteydet Tangeriin ja Tangerista; rautatieasema ja linja-autoasema lauttaterminaalissa (nykyistä junalähtöä ei ole varmistettu)."
   },
   {
    "label": "CTM: Tanger–Chefchaouen linja-autolla",
@@ -352,6 +352,10 @@
   {
    "label": "Dar El Kebira, Rabat: ravintola",
    "supports": "Ravintola osoitteessa Rue des Consuls, 1 Impasse Belghazi, Rabatin medina; täysi ateria (alkuruoka, pääruoka, jälkiruoka) 300 dh; vasikka- tai kanatajine kuivattujen luumujen ja mantelien kanssa."
+  },
+  {
+   "label": "Tanger Med Passagers: saapuminen Tanger Mediin",
+   "supports": "Jalankulkijat kulkevat sukkulabussilla meriasemalle tulliin; sieltä eteenpäin taksilla tai ALSA:n kaupunkibussilla meriasemalta."
   }
  ],
  "airport": {
@@ -382,8 +386,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

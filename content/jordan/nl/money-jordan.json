@@ -33,7 +33,7 @@
    "title": "Geld wisselen",
    "paragraphs": [
     "Amerikaanse dollars en euro's zijn het makkelijkst te wisselen. Grote banken, wisselkantoren en de meeste hotels wisselen geld, en er zijn wisselbalies op de luchthavens en bij de landgrenzen. Vermijd wisselaars op straat. Geef bij aankomst contant geld en waardevolle spullen ter waarde van meer dan JOD 10.000 aan op het grensaangifteformulier van de Jordaanse douane.",
-    "Het visum voor één binnenkomst kost JOD 40, te betalen in Jordaanse dinars, en geeft recht op een verblijf van één maand. De luchthavens hebben wisselbalies en geldautomaten, en volgens Duitsland wordt meestal ook een kaart geaccepteerd. Als je geen Jordan Pass gebruikt, neem dan de JOD 40 op of wissel die voordat je in de rij gaat staan. De [gids over inreizen](jordan/entry-jordan) legt uit wanneer de Jordan Pass de visumkosten vervangt."
+    "Het visum voor één binnenkomst kost JOD 40, te betalen in Jordaanse dinars. Bezoekers krijgen nu een verblijf van drie maanden, aan de grens gestempeld. De luchthavens hebben wisselbalies en geldautomaten, en volgens Duitsland wordt meestal ook een kaart geaccepteerd. Als je geen Jordan Pass gebruikt, neem dan de JOD 40 op of wissel die voordat je in de rij gaat staan. De [gids over inreizen](jordan/entry-jordan) legt uit wanneer de Jordan Pass de visumkosten vervangt."
    ]
   },
   {
@@ -54,7 +54,7 @@
    "title": "Wat je contant betaalt",
    "paragraphs": [
     "**Vertrekbelasting:** JOD 10 contant bij elke landgrens als je vertrekt; op de luchthavens is die er niet.",
-    "**Taxi's:** gele taxi's hebben een meter, die na 23:00 niet altijd wordt gebruikt; witte servicetaxi's zijn gedeeld en rijden meestal vaste routes. Op luchthaven Queen Alia worden de taxitarieven vastgesteld door de Land Transport Regulatory Commission en hangen ze bij de standplaatsen; de Jordan Tourism Board noemt voor de rit naar het centrum van Amman ongeveer JOD 15 en 30 tot 45 minuten. De Jordan Tourism Board noemt JOD 3 voor de bus Sariyah Airport Express, dus houd kleine dinarbiljetten bij je voor de eerste rit. De [gids over vervoer](jordan/transport-jordan) behandelt de bussen en taxi's tussen plaatsen.",
+    "**Taxi's:** gele taxi's hebben een meter, die na 23:00 niet altijd wordt gebruikt; witte servicetaxi's zijn gedeeld en rijden meestal vaste routes. Op luchthaven Queen Alia worden de taxitarieven vastgesteld door de Land Transport Regulatory Commission en hangen ze bij de standplaatsen; de gepubliceerde tabel van de toezichthouder noemt JOD 21,50 naar de benedenstad van Amman, Jabal Amman en Jabal al-Hussein, maar het tarief bij de standplaats is het tarief dat geldt. De bus Sariyah Airport Express kost JOD 3,40 en accepteert Visa-kaarten; houd ook kleine dinarbiljetten bij je. De [gids over vervoer](jordan/transport-jordan) behandelt de bussen en taxi's tussen plaatsen.",
     "**Soeks, straatvoedsel en kleine winkels:** contant in dinars, het liefst kleine biljetten.",
     "**Boetes:** volgens het Verenigd Koninkrijk deelt de politie voor verkeersovertredingen ter plekke boetes uit van JOD 15 tot 150."
    ]
@@ -134,7 +134,7 @@
   },
   {
    "label": "Brits ministerie van Buitenlandse Zaken (GOV.UK): Jordanië, inreisvoorwaarden",
-   "supports": "Vertrekbelasting van JOD 10 contant bij alle landgrenzen; meestal geldautomaten bij de grens."
+   "supports": "Vertrekbelasting van JOD 10 contant bij alle landgrenzen; meestal geldautomaten bij de grens. Bezoekersvisum voor één binnenkomst JOD 40, geldig voor 3 maanden; online te verlengen tot 6 maanden; hiv-test bij een verblijf van meer dan 30 dagen."
   },
   {
    "label": "Regering van Canada: reisadvies Jordanië",
@@ -167,6 +167,18 @@
   {
    "label": "Jordan Tourism Board: luchthavens",
    "supports": "Internationale luchthaven Queen Alia 35 km ten zuiden van Amman; taxi naar het centrum van Amman ongeveer 30-45 minuten en ongeveer JOD 15; shuttlebussen elk half uur. Kaartje voor de Sariyah-bus JOD 3."
+  },
+  {
+   "label": "Jordaans ministerie van Binnenlandse Zaken: verblijf van drie maanden toegekend aan de grens (nieuwsbericht, Arabisch)",
+   "supports": "Buitenlanders die via grensposten binnenkomen, krijgen een tijdelijk verblijf van drie maanden in plaats van een maand, aan de grens in het paspoort vastgelegd, behalve wie met een werkvisum binnenkomt; eerder een maand plus een verlenging van twee maanden bij een politiebureau."
+  },
+  {
+   "label": "Sariyah Express: Airport Express",
+   "supports": "Kaartje JOD 3,4 per passagier, betalen met Visa mogelijk; dienstregeling op de pagina; op vrijdag elk uur."
+  },
+  {
+   "label": "Land Transport Regulatory Commission: tarieven van luchthaventaxi's (Arabische pdf)",
+   "supports": "Vast tarief voor de luchthaventaxi JOD 21,5 naar Groot-Amman (benedenstad, Jabal Amman, Jabal al-Hussein en andere wijken), JOD 19 naar Sahab, Khirbet, Naour, Yadouda en Marj al-Hamam; pdf van februari 2018."
   }
  ],
  "airport": {
@@ -198,7 +210,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

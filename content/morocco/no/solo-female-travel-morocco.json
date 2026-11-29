@@ -1,7 +1,7 @@
 {
  "lang": "no",
  "source": "solo-female-travel-morocco",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Alene som kvinne i Marokko",
  "province": "Marokko",
  "title": "Alene som kvinne i Marokko: oppmerksomhet, klær, taxi, riader og hjelp",
@@ -73,7 +73,7 @@
     "Tyske reisende kan registrere seg på det tyske utenriksdepartementets kriseliste Elefand, og franske reisende på Fil d'Ariane, for å få varsler. Lagre disse numrene før du kommer fram:",
     "| Hvem | Nummer |\n| --- | --- |\n| Politi | 190 |\n| Ambulanse og brannvesen | 150 |\n| Gendarmeriet (Gendarmerie Royale) | 177 |\n| Den britiske ambassaden i Rabat, for britiske statsborgere (døgnet rundt, 24 timer) | +212 537 633333 |\n| Den franske ambassaden i Rabat | +212 5 37 68 97 00 |\n| Den tyske ambassaden i Rabat, juridisk og konsulær avdeling | +212 537 63 54 00 |",
     "Hvis du blir overfalt, kan du anmelde det til politiet på 190 eller på nærmeste politistasjon. Du kan be politiet om å varsle den britiske ambassaden, som kan sende en konsulær tjenestemann når tidspunkt og sted tillater det. Hvis du foretrekker det, kan en kvinnelig konsulær tjenestemann snakke med deg. Anmeld det så snart du kan, slik at rettsmedisinske bevis kan sikres: å vaske deg selv eller klærne dine kan gjøre det vanskeligere, og hvis du skifter klær, ta med de klærne du hadde på deg til politiet. Si fra til politiet hvis du tror du ble bedøvet. Du kan be om å få snakke med en kvinnelig polititjenestemann, selv om det ikke alltid er en tilgjengelig. Politianmeldelser er vanligvis på arabisk. Du er ikke nødt til å gi fra deg passet ditt, selv om politiet kan kopiere det.",
-    "Oppsøk lege selv om du ikke anmelder overgrepet. Ofre blir vanligvis undersøkt av gynekologer, og du kan be om at en kvinnelig ansatt er til stede. Hiv-medisin etter eksponering (PEP) og nødprevensjon må startes innen 72 timer for å virke. Angrepiller selges uten resept på nesten alle apotek. Sykehus kan kreve full betaling før de skriver deg ut, og offentlige sykehus og noen private tar kanskje ikke kort, så ha med kontanter. Ring også forsikringsselskapets nødtelefon; [guiden vår om helse og sikkerhet](morocco/health-and-safety-morocco) forklarer hva forsikringen bør dekke."
+    "Oppsøk lege selv om du ikke anmelder overgrepet. Ofre blir vanligvis undersøkt av gynekologer, og du kan be om at en kvinnelig ansatt er til stede. Dra så snart du kan. Hiv-medisin etter eksponering (PEP) må startes innen 72 timer for å virke. Nødprevensjon virker best jo tidligere den tas, men ifølge WHO kan den fortsatt brukes inntil fem dager etterpå, så spør en lege selv om det har gått mer enn tre dager. Britiske myndigheter opplyser at angrepiller selges uten resept på nesten alle apotek. Sykehus kan kreve full betaling før de skriver deg ut, og offentlige sykehus og noen private tar kanskje ikke kort, så ha med kontanter. Ring også forsikringsselskapets nødtelefon; [guiden vår om helse og sikkerhet](morocco/health-and-safety-morocco) forklarer hva forsikringen bør dekke."
    ]
   }
  ],
@@ -113,7 +113,7 @@
   },
   {
    "label": "Det britiske utenriksdepartementet (GOV.UK): Marokko, informasjon til ofre for voldtekt og seksuelle overgrep",
-   "supports": "Politiets nødnummer 190; den britiske ambassaden +212 537 633333; konsulær tjenestemann når tidspunkt og sted tillater det; anmeld så snart som mulig, unngå å vaske deg; fortell politiet om bedøvelse; kvinnelig tjenestemann kan etterspørres, ikke alltid mulig; politianmeldelser vanligvis på arabisk; passet trenger ikke overleveres, kan kopieres; ofre undersøkes vanligvis av gynekologer, kvinnelig personale kan være til stede; PEP og nødprevensjon innen 72 timer; angrepiller uten resept på nesten alle apotek; offentlige og noen private sykehus tar kanskje ikke kort"
+   "supports": "Politiets nødnummer 190; den britiske ambassaden +212 537 633333; konsulær tjenestemann når tidspunkt og sted tillater det; anmeld så snart som mulig, unngå å vaske deg; fortell politiet om bedøvelse; kvinnelig tjenestemann kan etterspørres, ikke alltid mulig; politianmeldelser vanligvis på arabisk; passet trenger ikke overleveres, kan kopieres; ofre undersøkes vanligvis av gynekologer, kvinnelig personale kan være til stede; hiv-PEP innen 72 timer (siden oppgir de samme 72 timene for nødprevensjon, som WHO utvider til 120 timer); angrepiller uten resept på nesten alle apotek; offentlige og noen private sykehus tar kanskje ikke kort"
   },
   {
    "label": "Det britiske utenriksdepartementet (GOV.UK): å få hjelp i Marokko",
@@ -182,6 +182,10 @@
   {
    "label": "Canadas regjering (travel.gc.ca): reiseråd for Marokko",
    "supports": "Canada fraråder alle reiser innenfor 20 km fra grensen mot Algerie."
+  },
+  {
+   "label": "Verdens helseorganisasjon: faktaark om nødprevensjon",
+   "supports": "Nødprevensjon anbefales innen 5 dager (120 timer) etter samleie, mer effektiv jo tidligere den brukes; ulipristal-piller er mer effektive enn andre piller mellom 72 og 120 timer; kobberspiral innen 5 dager er den mest effektive metoden."
   }
  ],
  "airport": {
@@ -208,8 +212,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

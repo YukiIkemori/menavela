@@ -60,7 +60,7 @@
   {
    "title": "Entradas y horarios",
    "paragraphs": [
-    "Todos los lugares de abajo los gestiona el Ministerio de Cultura y Turismo, abren todos los días y venden las entradas en euros a los visitantes extranjeros; el Museum Pass Türkiye y el pase regional del Egeo cubren estos lugares salvo las Casas Adosadas, donde los titulares de un pase pagan una tarifa reducida de 200 TRY, y nuestra [guía para un primer viaje](turkey/first-trip-turkey) explica si un pase sale a cuenta en tu ruta.",
+    "Todos los lugares de abajo los gestiona el Ministerio de Cultura y Turismo, abren todos los días y fijan en euros el precio de las entradas para los visitantes extranjeros, que se cobran en liras al tipo de venta efectivo del Banco Central del día hábil anterior; el Museum Pass Türkiye y el pase regional del Egeo cubren estos lugares salvo las Casas Adosadas, donde los titulares de un pase pagan una tarifa reducida de 200 TRY, y nuestra [guía para un primer viaje](turkey/first-trip-turkey) explica si un pase sale a cuenta en tu ruta.",
     "| Lugar | Visitantes extranjeros | Horario | Cierre de taquilla |\n| --- | ---: | --- | --- |\n| Éfeso (con el Ephesus Experience Museum) | 40 € (45 € a partir del 1 de abril de 2027) | 08:30–17:00 en invierno, 08:00–18:00 el resto del año; compruébalo en muze.gov.tr | 16:30 en invierno, 17:30 el resto del año |\n| Casas Adosadas (dentro de Éfeso) | 15 € (16 € a partir del 1 de abril de 2027) | 09:00–17:00 | 16:30 |\n| Museo de Éfeso, Selçuk | 10 € (11 € a partir del 1 de abril de 2027) | 08:30–17:30 | 17:00 |\n| Basílica de San Juan y Castillo de Ayasuluk | 6 € (7 € a partir del 1 de abril de 2027) | 08:00–18:00 | 17:30 |",
     "Las páginas del ministerio dan horarios distintos: cuenta con un horario de 08:30 a 17:00 en invierno (últimas entradas a las 16:30) y de 08:00 a 18:00 el resto del año, y comprueba el horario del día en muze.gov.tr antes de ir. Las Casas Adosadas tienen un horario más corto, así que organiza el paseo para llegar a ellas antes de que cierre su taquilla, a las 16:30. Las cuatro entradas suman 71 € por persona, o 79 € a partir del 1 de abril de 2027."
    ]
@@ -265,8 +265,8 @@
    "supports": "1 € = 55,5058 TRY, tipo de compra de divisas."
   },
   {
-   "label": "Ministerio de Cultura y Turismo: directiva sobre las entradas a museos y yacimientos (en inglés, PDF)",
-   "supports": "Casas Adosadas de Éfeso 15 €, con una entrada de 200 TL para titulares del Museum Pass."
+   "label": "Ministerio de Cultura y Turismo: directiva sobre la entrada a museos y yacimientos arqueológicos (en inglés, PDF)",
+   "supports": "Art. 6(4): los precios fijados en moneda extranjera se convierten a liras turcas y solo se pagan en esa moneda, al tipo de venta efectivo del Banco Central del día hábil anterior. Anexo 4, n.º 10: los niños extranjeros de 8 años o menos entran gratis con pasaporte o documento de identidad; el texto turco añade que en las partes con precio aparte (las Casas Adosadas de Éfeso, la Iglesia Oscura de Göreme y otras) solo entran gratis los menores de 8 años."
   },
   {
    "label": "GoTürkiye: vinos de frutas de Şirince",
@@ -314,7 +314,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

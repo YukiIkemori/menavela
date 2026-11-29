@@ -1,7 +1,7 @@
 {
  "lang": "fr",
  "source": "solo-female-travel-morocco",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Voyager seule au Maroc en tant que femme",
  "province": "Maroc",
  "title": "Voyager seule au Maroc : sollicitations, tenue, taxis, riads et aide",
@@ -73,7 +73,7 @@
     "Les voyageuses allemandes peuvent s'inscrire sur la liste de crise Elefand du ministère fédéral des Affaires étrangères, et les Françaises sur Fil d'Ariane pour recevoir des alertes. Enregistrez ces numéros avant d'arriver :",
     "| Qui | Numéro |\n| --- | --- |\n| Police | 190 |\n| Ambulance et pompiers | 150 |\n| Gendarmerie (Gendarmerie royale) | 177 |\n| Ambassade britannique à Rabat, pour les ressortissants britanniques (24 heures sur 24) | +212 537 633333 |\n| Ambassade de France à Rabat | +212 5 37 68 97 00 |\n| Ambassade d'Allemagne à Rabat, section juridique et consulaire | +212 537 63 54 00 |",
     "Si vous êtes agressée, vous pouvez porter plainte auprès de la police au 190 ou au commissariat le plus proche. Vous pouvez demander à la police d'informer l'ambassade britannique, qui peut envoyer un agent consulaire si le moment et le lieu le permettent. Si vous le préférez, une agente consulaire peut vous parler. Signalez les faits le plus tôt possible, afin que les preuves médico-légales puissent être conservées : vous laver ou laver vos vêtements peut compliquer les choses, et si vous vous changez, apportez à la police les vêtements que vous portiez. Dites à la police si vous pensez avoir été droguée. Vous pouvez demander à parler à une policière, même s'il n'y en a pas toujours une de disponible. Les procès-verbaux de police sont en général rédigés en arabe. Vous n'êtes pas obligée de remettre votre passeport, mais la police peut en faire une copie.",
-    "Consultez un médecin même si vous ne portez pas plainte. Les victimes sont en général examinées par des gynécologues, et vous pouvez demander qu'une femme du personnel soit présente. Le traitement post-exposition contre le VIH et la contraception d'urgence doivent être commencés dans les 72 heures pour être efficaces. La pilule contraceptive d'urgence est vendue sans ordonnance dans presque toutes les pharmacies. Les hôpitaux peuvent exiger le paiement intégral avant de vous laisser sortir, et les hôpitaux publics et certains hôpitaux privés n'acceptent pas toujours les cartes : prévoyez donc du liquide. Appelez aussi la ligne d'urgence de votre assureur ; [notre guide santé et sécurité](morocco/health-and-safety-morocco) explique ce que le contrat doit couvrir."
+    "Consultez un médecin même si vous ne portez pas plainte. Les victimes sont en général examinées par des gynécologues, et vous pouvez demander qu'une femme du personnel soit présente. Allez-y dès que possible. Le traitement post-exposition contre le VIH doit être commencé dans les 72 heures pour être efficace. La contraception d'urgence est d'autant plus efficace qu'elle est prise tôt, mais l'OMS indique qu'elle peut encore être utilisée jusqu'à cinq jours après : consultez donc un médecin même si plus de trois jours se sont écoulés. Le gouvernement britannique indique que la pilule contraceptive d'urgence est vendue sans ordonnance dans presque toutes les pharmacies. Les hôpitaux peuvent exiger le paiement intégral avant de vous laisser sortir, et les hôpitaux publics et certains hôpitaux privés n'acceptent pas toujours les cartes : prévoyez donc du liquide. Appelez aussi la ligne d'urgence de votre assureur ; [notre guide santé et sécurité](morocco/health-and-safety-morocco) explique ce que le contrat doit couvrir."
    ]
   }
  ],
@@ -113,7 +113,7 @@
   },
   {
    "label": "Foreign Office britannique (GOV.UK) : Maroc, informations pour les victimes de viol et d'agression sexuelle",
-   "supports": "Numéro d'urgence de la police 190 ; ambassade britannique +212 537 633333 ; agent consulaire si le moment et le lieu le permettent ; signaler les faits au plus vite, éviter de se laver ; signaler à la police une éventuelle drogue ; possibilité de demander une policière, pas toujours possible ; procès-verbaux de police en général en arabe ; pas d'obligation de remettre le passeport, qui peut être copié ; victimes en général examinées par des gynécologues, présence possible d'une femme du personnel ; traitement post-exposition et contraception d'urgence dans les 72 heures ; pilule contraceptive d'urgence sans ordonnance dans presque toutes les pharmacies ; les hôpitaux publics et certains hôpitaux privés peuvent ne pas accepter les cartes"
+   "supports": "Numéro d'urgence de la police 190 ; ambassade britannique +212 537 633333 ; agent consulaire si le moment et le lieu le permettent ; signaler les faits au plus vite, éviter de se laver ; signaler à la police une éventuelle drogue ; possibilité de demander une policière, pas toujours possible ; procès-verbaux de police en général en arabe ; pas d'obligation de remettre le passeport, qui peut être copié ; victimes en général examinées par des gynécologues, présence possible d'une femme du personnel ; traitement post-exposition contre le VIH dans les 72 heures (la page indique le même délai de 72 heures pour la contraception d'urgence, que l'OMS porte à 120 heures) ; pilule contraceptive d'urgence sans ordonnance dans presque toutes les pharmacies ; les hôpitaux publics et certains hôpitaux privés peuvent ne pas accepter les cartes"
   },
   {
    "label": "Foreign Office britannique (GOV.UK) : Maroc, obtenir de l'aide",
@@ -182,6 +182,10 @@
   {
    "label": "Gouvernement du Canada (voyage.gc.ca) : conseils aux voyageurs pour le Maroc",
    "supports": "Le Canada déconseille tout voyage à moins de 20 km de la frontière algérienne."
+  },
+  {
+   "label": "Organisation mondiale de la santé : fiche d'information sur la contraception d'urgence",
+   "supports": "Contraception d'urgence recommandée dans les 5 jours (120 heures) suivant le rapport, d'autant plus efficace qu'elle est utilisée tôt ; les pilules à l'ulipristal sont plus efficaces que les autres pilules entre 72 et 120 heures ; le stérilet au cuivre posé dans les 5 jours est la méthode la plus efficace."
   }
  ],
  "airport": {
@@ -208,8 +212,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

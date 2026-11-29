@@ -90,7 +90,7 @@
   {
    "title": "Hoeveel contant geld je mag in- en uitvoeren",
    "paragraphs": [
-    "Er is geen limiet aan het contante geld dat je mee Turkije in neemt. Bij vertrek moet je het aangeven bij de douanebeambte als je meer dan TRY 25.000 in lira of meer dan €10.000 of de tegenwaarde daarvan in buitenlands contant geld bij je hebt; onder die bedragen is geen aangifte nodig. De twee limieten tellen niet bij elkaar op: de douane telt je lira en je buitenlandse contante geld samen tegen de limiet en geeft geen apart bedrag voor een combinatie, dus als je zowel lira als buitenlands contant geld bij je hebt, is het veilig om bij vertrek alles aan te geven. Onze [gids over inreizen in Turkije](turkey/entry-turkey) geeft de rest van de regels bij aankomst."
+    "Er is geen limiet aan het contante geld dat je voor je reis mee Turkije in neemt, maar contant geld dat bedoeld is om een persoonlijke schuld af te lossen, of dat je meeneemt als geschenk, donatie, bruidsschat of erfenis, mag alleen via een bank het land in. Bij vertrek moet je het aangeven bij de douanebeambte als je meer dan TRY 185.000 in lira of meer dan €10.000 of de tegenwaarde daarvan in buitenlands contant geld bij je hebt. De limiet voor lira werd in maart 2025 verhoogd van TRY 25.000, maar sommige douanepagina's vermelden nog het oude bedrag; een aangifte kost niets. De twee limieten tellen niet bij elkaar op: de douane telt je lira en je buitenlandse contante geld samen tegen de limiet en geeft geen apart bedrag voor een combinatie, dus als je zowel lira als buitenlands contant geld bij je hebt, is het veilig om bij vertrek alles aan te geven. Onze [gids over inreizen in Turkije](turkey/entry-turkey) geeft de rest van de regels bij aankomst."
    ]
   }
  ],
@@ -121,7 +121,7 @@
   },
   {
    "q": "Hoeveel contant geld mag ik meenemen uit Turkije?",
-   "a": "Tot TRY 25.000 in lira of €10.000 of de tegenwaarde daarvan in buitenlands contant geld zonder aangifte. Boven een van beide bedragen moet je het bij vertrek aangeven bij de douane. De twee limieten tellen niet bij elkaar op: de douane telt lira en buitenlands contant geld samen, dus als je beide bij je hebt, is aangeven de veilige keuze."
+   "a": "Tot TRY 185.000 in lira of €10.000 of de tegenwaarde daarvan in buitenlands contant geld zonder aangifte. Sommige douanepagina's vermelden nog de oude limiet voor lira van TRY 25.000. Boven een van beide bedragen moet je het bij vertrek aangeven bij de douane. De twee limieten tellen niet bij elkaar op: de douane telt lira en buitenlands contant geld samen, dus als je beide bij je hebt, is aangeven de veilige keuze."
   }
  ],
  "food": [],
@@ -182,7 +182,7 @@
   },
   {
    "label": "Ministerie van Handel, douanehandhaving: veelgestelde vragen (in het Turks)",
-   "supports": "Reizigers die meer dan TRY 25.000 in Turks geld of meer dan EUR 10.000 of de tegenwaarde daarvan in buitenlands contant geld meenemen, moeten dat aangeven bij de douanebeambte, kleinere bedragen hoeven niet te worden aangegeven, en de twee bedragen mogen niet samen worden meegenomen."
+   "supports": "Vermeldt nog TRY 25.000 (vervangen door besluit 9595) en EUR 10.000 of de tegenwaarde in buitenlands contant geld als grens voor aangifte bij vertrek; de twee bedragen mogen niet samen worden meegenomen; geen kosten op aangegeven contant geld; contant geld voor persoonlijke schulden, geschenken, donaties, bruidsschat, erfenis en vergelijkbare doelen mag alleen via banken worden ingevoerd."
   },
   {
    "label": "Brits ministerie van Buitenlandse Zaken (GOV.UK): inreisvoorwaarden Turkije",
@@ -247,6 +247,10 @@
   {
    "label": "Ministerie van Cultuur en Toerisme: tarieflijst 2027 (Lijst I, via TÜRSAB)",
    "supports": "Prijzen voor buitenlandse bezoekers in de tarieflijst 2027 (besluiten 208 van 27 augustus 2026 en 210 van 4 september 2026, brief van het ministerie E-21871808-166.06.99-8860139): #183 Efes Örenyeri (Dijital Müze ile birlikte) EUR 45 vanaf 1-4-2027; #291 Göreme Örenyeri EUR 22 vanaf 1-4-2027; #156 Ayasofya Tarih ve Deneyim Müzesi EUR 30 vanaf 1-1-2027."
+  },
+  {
+   "label": "Ministerie van Financiën: besluit nr. 32 over de bescherming van de waarde van de Turkse munt, geconsolideerde tekst (Turks, pdf)",
+   "supports": "Art. 3(d): voor Turks geld boven TRY 185.000 dat naar het buitenland wordt meegenomen, gelden de regels van het ministerie; voetnoot: presidentieel besluit 9595 van 14 maart 2025 (Staatscourant van 15 maart 2025) verving „TRY 25.000” door „TRY 185.000”."
   }
  ],
  "airport": {
@@ -274,7 +278,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

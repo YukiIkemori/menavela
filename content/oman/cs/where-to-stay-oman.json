@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "where-to-stay-oman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Kde se ubytovat v Ománu",
  "province": "Muscat, Ad Dakhiliyah a Ash Sharqiyah",
  "title": "Kde se ubytovat v Ománu: Muscat, Nizwa, hory, poušť a Sur",
@@ -69,7 +69,7 @@
   {
    "title": "Sur a Ras al Jinz: město dhau, nebo želví pláž",
    "paragraphs": [
-    "Sur je staré loďařské město na východním pobřeží: loděnice dhau s galerií tohoto řemesla a uličky a maják v Al Ayjah. Noc zde je kvůli karetám obrovským (zeleným želvám), které hnízdí v Ras al Jinz za Ras al Hadd; Ras al Hadd uvádí Experience Oman asi 35 km od centra Suru, takže si vyberte mezi pokojem ve městě a pokojem přímo v rezervaci.",
+    "Sur je staré loďařské město na východním pobřeží: loděnice dhau s galerií tohoto řemesla a uličky a maják v Al Ayjah. Noc zde je kvůli karetám obrovským (zeleným želvám), které hnízdí v Ras al Jinz za Ras al Hadd; Ras al Jinz uvádí Experience Oman asi 35 km od centra Suru, takže si vyberte mezi pokojem ve městě a pokojem přímo v rezervaci. Pokoj v rezervaci vám navíc ušetří jízdu zpět do Suru za tmy po procházce ve 21:00; Německo nedoporučuje jezdit mimo Muscat za tmy.",
     "Ve městě je **Sur Hotel** levná volba a **Best Western Sur** (dříve Sur Plaza Hotel) střední třída. **Ras Al Jinz Turtle Reserve** má vlastní pokoje přímo v rezervaci, takže po večerní prohlídce dojdete pěšky do postele, místo abyste se po tmě vraceli autem do Suru. Jeho cena zahrnuje snídani formou bufetu, večerní a ranní procházku za želvami a návštěvnické centrum, takže pokoj v rezervaci od USD 84 za noc pro dva vychází dobře ve srovnání s pokojem v Suru plus procházkou za OMR 12 za dospělého turistu. [Průvodce po Suru a Ras al Jinz](oman/sur-and-ras-al-jinz) uvádí pozorování želv, vstupenky a časy.",
     "7. den vás pobřežní silnice vezme ze Suru zpět do Muscatu kolem Wadi Shab a závrtu Bimmah, takže mezi nimi žádnou noc nepotřebujete."
    ]
@@ -372,6 +372,10 @@
   {
    "label": "KAYAK: Al Bustan Palace, A Ritz-Carlton Hotel",
    "supports": "Nabídky od USD 237 za noc, cena za noc včetně poplatků, 2 hosté, 1 pokoj; 5 hvězdiček; na pozadí pohoří Al Hajar s výhledem na Ománské moře, na více než půl míle pláže; 250 pokojů a apartmá; mezi místy v okolí jsou Národní muzeum a Bait Al Zubair."
+  },
+  {
+   "label": "Auswärtiges Amt: Oman, Reise- und Sicherheitshinweise (německy)",
+   "supports": "Vyšší riziko nehod mimo širší oblast Muscatu, zejména za tmy, mimo jiné kvůli volně se pohybujícím velbloudům; doporučení vyhnout se jízdě mimo Muscat za tmy (Stand 29.11.2026)"
   }
  ],
  "airport": {
@@ -398,9 +402,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

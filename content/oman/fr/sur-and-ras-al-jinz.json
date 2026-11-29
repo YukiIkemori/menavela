@@ -8,12 +8,12 @@
  "description": "Une nuit pour les tortues de Ras al Jinz : billets et horaires, la réserve ou un hôtel à Sur, le chantier de boutres, Fath Al Khair et le Wadi Shab en chemin.",
  "searchIntent": "Préparer une nuit à Sur et à Ras al Jinz : billets et horaires des sorties de la réserve des tortues, dormir à la réserve ou à Sur, le chantier de boutres, Fath Al Khair, le Wadi Shab, Bibi Maryam et le gouffre de Bimmah",
  "intro": "Sur est l'ancienne ville de construction navale au bout est de la route côtière d'Oman, où un chantier de boutres fonctionne encore et où un vieux phare domine les ruelles d'Al Ayjah. Environ 35 km plus loin, Ras al Hadd est le premier endroit de la péninsule Arabique à voir le lever du soleil, et sur la plage de Ras al Jinz, juste après, des tortues vertes viennent à terre après la tombée de la nuit pour creuser leur nid. Une nuit suffit pour les deux : un après-midi à Sur, la sortie des tortues après 21:00, la sortie de l'aube si vous dormez à la réserve, et la route côtière du retour vers Muscat avec une baignade au Wadi Shab en chemin.",
- "answer": "Réservez une nuit. Dormez soit dans les chambres de la réserve même à Ras al Jinz, où le petit-déjeuner, les sorties d'observation des tortues du soir et de l'aube et le centre d'accueil des visiteurs sont compris, soit dans la ville de Sur. Depuis Sur, roulez au-delà de Ras al Hadd, à environ 35 km du centre de Sur, pour la sortie du soir. Sans chambre à la réserve, la sortie des tortues coûte OMR 12 pour les adultes touristes (12 ans et plus) et OMR 6 par enfant (de 6 à 12 ans selon la grille tarifaire de la réserve) ; soyez à la réserve au plus tard à 20:30 pour la sortie de 21:00. Fath Al Khair, le musée maritime de Sur, coûte OMR 3 pour les visiteurs non omanais de 12 ans et plus. Réservez d'abord la chambre ou la sortie, auprès du service des réservations de la réserve, car la soirée est la raison de cette nuit.",
+ "answer": "Réservez une nuit. Dormez si possible dans les chambres de la réserve même à Ras al Jinz : le petit-déjeuner, les sorties d'observation des tortues du soir et de l'aube et le centre d'accueil des visiteurs sont compris, et vous ne conduisez pas de nuit. La ville de Sur est la solution de repli ; de là, la sortie du soir oblige à rouler environ 35 km dans chaque sens au-delà de Ras al Hadd, avec le retour dans le noir. Sans chambre à la réserve, la sortie des tortues coûte OMR 12 pour les adultes touristes (12 ans et plus) et OMR 6 par enfant (de 6 à 12 ans selon la grille tarifaire de la réserve) ; soyez à la réserve au plus tard à 20:30 pour la sortie de 21:00. Fath Al Khair, le musée maritime de Sur, coûte OMR 3 pour les visiteurs non omanais de 12 ans et plus. Réservez d'abord la chambre ou la sortie, auprès du service des réservations de la réserve, car la soirée est la raison de cette nuit.",
  "duration": "1 nuit : un après-midi à Sur, les tortues après la tombée de la nuit et à l'aube",
  "base": "Les chambres de la Ras al Jinz Turtle Reserve elle-même, ou la ville de Sur et un trajet en voiture au-delà de Ras al Hadd",
  "season": "La réserve organise des sorties guidées d'observation des tortues tous les soirs. Son responsable des guides situe la saison de ponte de juin à octobre, avec moins de tortues qui viennent à terre pendant l'hiver. La réserve désigne la période de mai à septembre comme la meilleure pour voir les nouveau-nés, et juge le climat de Ras al Hadd agréable toute l'année, avec des moyennes de 25 °C à 36 °C en été.",
  "cta": "Réservez une chambre à la Ras al Jinz Turtle Reserve, ou la sortie du soir avec une chambre à Sur, puis organisez autour l'après-midi à Sur et la route côtière du retour.",
- "stayText": "Comparez les chambres sur {places}. Dormez à Ras al Jinz pour les deux sorties d'observation des tortues, ou à Sur pour la ville et la sortie du soir.",
+ "stayText": "Comparez les chambres sur {places}. Dormez à Ras al Jinz pour les deux sorties d'observation des tortues et pour ne pas conduire de nuit, ou à Sur pour la ville.",
  "keywords": [
   "réserve des tortues Ras al Jinz",
   "Ras al Jinz billets",
@@ -36,7 +36,7 @@
    "title": "Dormir à la réserve ou à Sur",
    "paragraphs": [
     "**Dormez à la réserve** si les tortues sont la raison du voyage. La Ras al Jinz Turtle Reserve dispose de 17 chambres climatisées à deux lits ou à lit double et de deux chambres à lits superposés, ainsi que de 15 éco-tentes climatisées sur une petite colline toute proche, toutes avec salle de bains privative. Leurs tarifs comprennent le petit-déjeuner buffet, les deux sorties d'observation des tortues et le centre d'accueil des visiteurs, et ils varient selon la saison et le jour de la semaine. La sortie de l'aube est alors à quelques pas de votre chambre.",
-    "**Dormez à Sur** si vous voulez la ville et ses restaurants, ou si la réserve est complète. Depuis Sur, vous roulez au-delà de Ras al Hadd, à environ 35 km du centre-ville, pour la sortie de 21:00, puis vous rentrez après, dans le noir, alors roulez lentement ; peu de lecteurs voudront refaire le trajet pour la sortie de 05:00 aussi.",
+    "**Dormez à Sur** uniquement si la réserve est complète ou si vous voulez la ville et ses restaurants. Depuis Sur, vous roulez au-delà de Ras al Hadd jusqu'à la réserve, à environ 35 km du centre-ville, pour la sortie de 21:00, puis vous rentrez après, dans le noir. L'Allemagne déconseille de conduire de nuit en dehors de Muscat, et des dromadaires et des chèvres errent sur ces routes : roulez donc très lentement, ou renoncez à la sortie ; peu de lecteurs voudront refaire le trajet pour la sortie de 05:00 aussi.",
     "Notre [guide où dormir](oman/where-to-stay-oman) cite des hôtels à Sur avec leurs tarifs, et l'[itinéraire de sept jours](oman/oman-7-days) place cette nuit entre les Wahiba Sands et la route côtière du retour vers Muscat."
    ]
   },
@@ -96,7 +96,7 @@
   },
   {
    "q": "Vaut-il mieux loger à la réserve ou à Sur ?",
-   "a": "À la réserve, si les tortues sont la raison de votre venue : le petit-déjeuner et les deux sorties sont compris, et la sortie de l'aube est à votre porte. Logez à Sur pour ses restaurants et la ville, et roulez au-delà de Ras al Hadd pour la sortie du soir."
+   "a": "À la réserve, si les tortues sont la raison de votre venue : le petit-déjeuner et les deux sorties sont compris, et la sortie de l'aube est à votre porte. Logez à Sur pour ses restaurants et la ville, mais la sortie du soir se termine alors par un trajet de retour dans le noir, ce que l'Allemagne déconseille en dehors de Muscat."
   },
   {
    "q": "Peut-on photographier les tortues ?",
@@ -144,7 +144,7 @@
   },
   {
    "name": "La ville de Sur",
-   "note": "La ville des boutres, pour les restaurants, avec un trajet en voiture au-delà de Ras al Hadd pour la sortie du soir."
+   "note": "La ville des boutres, pour les restaurants ; la sortie du soir se termine alors par 35 km de route de retour dans le noir."
   }
  ],
  "offers": [
@@ -262,6 +262,10 @@
   {
    "label": "Experience Oman (ministère du Patrimoine et du Tourisme) : forfait excursion Sur et Wadi Shab",
    "supports": "Les visiteurs traversent le bras d'eau en bateau de pêcheur, puis marchent environ 45 minutes depuis la route principale jusqu'au bassin du Wadi Shab."
+  },
+  {
+   "label": "Office fédéral allemand des Affaires étrangères : conseils aux voyageurs et de sécurité pour Oman (en allemand)",
+   "supports": "Risque d'accident plus élevé en dehors du Grand Muscat, surtout de nuit, notamment à cause des dromadaires en liberté ; conseil d'éviter de conduire de nuit en dehors de Muscat (état au 29.11.2026)"
   }
  ],
  "airport": {
@@ -296,9 +300,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

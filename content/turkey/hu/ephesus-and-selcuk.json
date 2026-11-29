@@ -60,7 +60,7 @@
   {
    "title": "Jegyek és nyitvatartás",
    "paragraphs": [
-    "Az alábbi helyszíneket mind a Kulturális és Turisztikai Minisztérium üzemelteti, minden nap nyitva vannak, és a külföldi látogatóknak euróban árulják a jegyeket; a Museum Pass Türkiye és a regionális égei-tengeri bérlet ezeket a helyszíneket fedezi, kivéve a teraszházakat, ahol a bérlettulajdonosok kedvezményes, 200 TRY-os díjat fizetnek; [első utazásos útmutatónk](turkey/first-trip-turkey) elmagyarázza, megéri-e a bérlet az Ön útvonalán.",
+    "Az alábbi helyszíneket mind a Kulturális és Turisztikai Minisztérium üzemelteti, minden nap nyitva vannak, és a külföldi látogatók jegyárait euróban határozzák meg, lírában felszámolva a Központi Bank előző munkanapi tényleges eladási árfolyamán; a Museum Pass Türkiye és a regionális égei-tengeri bérlet ezeket a helyszíneket fedezi, kivéve a teraszházakat, ahol a bérlettulajdonosok kedvezményes, 200 TRY-os díjat fizetnek; [első utazásról szóló útmutatónk](turkey/first-trip-turkey) elmagyarázza, megéri-e a bérlet az Ön útvonalán.",
     "| Helyszín | Külföldi látogatók | Nyitvatartás | Pénztárzárás |\n| --- | ---: | --- | --- |\n| Epheszosz (az Ephesus Experience Museummal) | 40 € (2027. április 1-jétől 45 €) | télen 08:30–17:00, egyébként 08:00–18:00; ellenőrizze a muze.gov.tr oldalon | télen 16:30, egyébként 17:30 |\n| Teraszházak (Epheszoszon belül) | 15 € (2027. április 1-jétől 16 €) | 09:00–17:00 | 16:30 |\n| Epheszoszi Múzeum, Selçuk | 10 € (2027. április 1-jétől 11 €) | 08:30–17:30 | 17:00 |\n| Szent János-bazilika és Ayasuluk vár | 6 € (2027. április 1-jétől 7 €) | 08:00–18:00 | 17:30 |",
     "A minisztérium oldalai eltérő nyitvatartást adnak meg: télen 08:30-tól 17:00-ig (utolsó jegyek 16:30-kor), az év többi részében 08:00-tól 18:00-ig számoljon, és indulás előtt ellenőrizze a napi nyitvatartást a muze.gov.tr oldalon. A teraszházak rövidebb ideig tartanak nyitva, ezért úgy tervezze a sétát, hogy még a pénztáruk 16:30-as zárása előtt odaérjen. A négy jegy együtt személyenként 71 €, 2027. április 1-jétől pedig 79 €."
    ]
@@ -265,8 +265,8 @@
    "supports": "1 € = 55,5058 TRY deviza vételi árfolyam."
   },
   {
-   "label": "Kulturális és Turisztikai Minisztérium: irányelv a múzeumi és régészeti helyszínek jegyeiről (angolul, PDF)",
-   "supports": "Epheszoszi teraszházak 15 €, a Museum Pass tulajdonosainak 200 TL-es jeggyel."
+   "label": "Kulturális és Turisztikai Minisztérium: irányelv a múzeumokba és régészeti helyszínekre való belépésről (angolul, PDF)",
+   "supports": "6. cikk (4) bekezdés: a devizában megállapított árakat török lírára váltják át, és csak lírában lehet fizetni, a Központi Bank előző munkanapi tényleges eladási árfolyamán. 4. melléklet 10. pont: a 8 éves és fiatalabb külföldi gyerekek útlevéllel vagy személyi igazolvánnyal ingyen léphetnek be; a török szöveg hozzáteszi, hogy a külön jeggyel látogatható részeken (Epheszoszi teraszházak, a Sötét templom Göremében és mások) csak a 8 évesnél fiatalabb gyerekek léphetnek be ingyen."
   },
   {
    "label": "GoTürkiye: şirincei gyümölcsborok",
@@ -314,7 +314,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

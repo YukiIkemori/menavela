@@ -60,7 +60,7 @@
   {
    "title": "Vstupenky a otevírací doba",
    "paragraphs": [
-    "Všechny níže uvedené lokality spravuje ministerstvo kultury a cestovního ruchu, jsou otevřené každý den a zahraničním návštěvníkům prodávají vstupenky v eurech; Museum Pass Türkiye a regionální egejská karta tyto lokality pokrývají s výjimkou svahových domů, kde držitelé karty platí snížené vstupné TRY 200, a náš [průvodce první cestou](turkey/first-trip-turkey) vysvětluje, zda se karta na vaší trase vyplatí.",
+    "Všechny níže uvedené lokality spravuje ministerstvo kultury a cestovního ruchu, jsou otevřené každý den a ceny vstupenek pro zahraniční návštěvníky stanovují v eurech a účtují je v lirách podle efektivního prodejního kurzu centrální banky z předchozího pracovního dne; Museum Pass Türkiye a regionální egejská karta tyto lokality pokrývají s výjimkou svahových domů, kde držitelé karty platí snížené vstupné TRY 200, a náš [průvodce první cestou](turkey/first-trip-turkey) vysvětluje, zda se karta na vaší trase vyplatí.",
     "| Lokalita | Zahraniční návštěvníci | Otevírací doba | Pokladna zavírá |\n| --- | ---: | --- | --- |\n| Efez (s Ephesus Experience Museum) | 40 € (45 € od 1. dubna 2027) | v zimě 08:30–17:00, jinak 08:00–18:00; ověřte na muze.gov.tr | v zimě 16:30, jinak 17:30 |\n| Svahové domy (uvnitř Efezu) | 15 € (16 € od 1. dubna 2027) | 09:00–17:00 | 16:30 |\n| Efezské muzeum, Selçuk | 10 € (11 € od 1. dubna 2027) | 08:30–17:30 | 17:00 |\n| Bazilika sv. Jana a hrad Ayasuluk | 6 € (7 € od 1. dubna 2027) | 08:00–18:00 | 17:30 |",
     "Stránky ministerstva uvádějí různou otevírací dobu: počítejte v zimě s provozem od 08:30 do 17:00 (poslední vstupenky v 16:30) a zbytek roku od 08:00 do 18:00 a před cestou si otevírací dobu na daný den ověřte na muze.gov.tr. Svahové domy mají kratší otevírací dobu, proto si procházku naplánujte tak, abyste k nim dorazili dřív, než jejich pokladna v 16:30 zavře. Čtyři vstupenky vyjdou na 71 € na osobu, od 1. dubna 2027 na 79 €."
    ]
@@ -265,8 +265,8 @@
    "supports": "1 € = TRY 55,5058 (devizy, nákup)."
   },
   {
-   "label": "Ministerstvo kultury a cestovního ruchu: směrnice o vstupenkách do muzeí a lokalit (anglicky, PDF)",
-   "supports": "Svahové domy v Efezu 15 €, pro držitele karty Museum Pass vstupenka za 200 TL."
+   "label": "Ministerstvo kultury a cestovního ruchu: směrnice o vstupu do muzeí a archeologických lokalit (anglicky, PDF)",
+   "supports": "Čl. 6 odst. 4: ceny stanovené v cizí měně se přepočítávají na turecké liry a platí se pouze v nich, podle efektivního prodejního kurzu centrální banky z předchozího pracovního dne. Příloha 4 č. 10: zahraniční děti do 8 let včetně mají vstup zdarma s pasem nebo průkazem totožnosti; turecké znění dodává, že v samostatně zpoplatněných částech (svahové domy v Efezu, Temný kostel v Göreme a další) mají vstup zdarma jen děti mladší 8 let."
   },
   {
    "label": "GoTürkiye: ovocná vína ze Şirince",
@@ -314,7 +314,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

@@ -8,9 +8,9 @@
  "description": "Ománský kalendář na rok 2027: Muscat Nights v lednu, ramadán a oba svátky íd, sezóna khareef v Dhofaru, státní svátek v listopadu a jak každá z akcí ovlivní cestu.",
  "searchIntent": "Naplánujte si cestu do Ománu v roce 2027 podle festivalů a svátků: Muscat Nights, data ramadánu a svátků íd, sezóna khareef v Salalah, státní svátek a dny pracovního volna.",
  "intro": "Ománský rok neurčují ani tak velké festivaly se vstupenkami, jako spíš islámský kalendář a počasí. Chladné měsíce přinášejí Muscat Nights, měsíc představení fontán, dronových show, cirkusu a vystoupení v parcích hlavního města. Ramadán mění rytmus každého dne a oba svátky íd naplní domovy chalvou a šuvou. V létě, kdy je na severu na prohlídky příliš horko, zazelená monzun Dhofar a listopad uzavírá rok státním svátkem. Tento kalendář říká, co jednotlivé příležitosti znamenají, kdy připadají na rok 2027 a co mění pro návštěvníka.",
- "answer": "Na první cestu zamiřte na **leden**: v roce 2026 zaplnily Muscat Nights parky hlavního města večerními akcemi každý den v měsíci a chladná sezóna se hodí na cestu autem do vnitrozemí. Data na rok 2027 zatím nejsou oznámena; rezervujte si dvě noci v Muscatu, potom půjčené auto. **Ramadán** má podle očekávání začít 8. února 2027 nebo kolem tohoto data a **íd al-fitr** zhruba 9. března; **íd al-adhá** připadá zhruba na 16. května a ománský výbor pro pozorování měsíce oznamuje každé datum až poté, co je spatřen nový měsíc. **Státní svátek** je 20. listopadu a dny volna se oznamují předem. Ve Velké mešitě stojí dopolední návštěva pro nemuslimy **OMR 8**; Národní muzeum vybírá od turistů **OMR 5** a první a druhý den každého svátku íd je zavřeno.",
+ "answer": "Na první cestu zamiřte na **leden**: v roce 2026 zaplnily Muscat Nights parky hlavního města večerními akcemi každý den v měsíci a chladná sezóna se hodí na cestu autem do vnitrozemí. Data na rok 2027 zatím nejsou oznámena; rezervujte si dvě noci v Muscatu, potom půjčené auto. **Ramadán** má podle očekávání začít 8. února 2027 nebo kolem tohoto data a **íd al-fitr** zhruba 9. března; **íd al-adhá** připadá zhruba na 16. května a ománský výbor pro pozorování měsíce oznamuje každé datum až poté, co je spatřen nový měsíc. **Státní svátek** je 20. listopadu a dny volna se oznamují předem. Ve Velké mešitě stojí dopolední návštěva pro nemuslimy **OMR 8**; Národní muzeum vybírá od turistů **OMR 5** a první a druhý den každého svátku íd je zavřeno. Pokud jde o khareef v Salalah, mějte na paměti, že Francie nedoporučuje cesty do regionu Salalah, pokud k nim není naléhavý důvod, a Kanada cesty, které nejsou nezbytné, do celého Ománu.",
  "duration": "Muscat Nights trvaly v roce 2026 měsíc; ramadán trvá 29 nebo 30 dní; svátky íd a státní svátek trvají každý několik dní.",
- "base": "Muscat kvůli Muscat Nights, státnímu svátku a svátkům íd; Nizwa a pevnosti ve vnitrozemí kvůli akcím ke státnímu svátku; Salalah kvůli sezóně khareef.",
+ "base": "Muscat kvůli Muscat Nights, státnímu svátku a svátkům íd; Nizwa a pevnosti ve vnitrozemí kvůli akcím ke státnímu svátku; Salalah kvůli sezóně khareef, region, do kterého Francie nedoporučuje cestovat, pokud k tomu není naléhavý důvod.",
  "season": "Chladná sezóna trvá od listopadu do začátku března; ramadán připadá na únor a březen 2027; městský úřad Dhofaru pořádal svou sezónu akcí khareef 2026 od 21. června do 21. září.",
  "cta": "Vyberte si leden kvůli Muscat Nights a nejlepšímu počasí, naplánujte cestu s ohledem na ramadán a svátky íd a potom si rezervujte noci v Muscatu a půjčené auto.",
  "keywords": [
@@ -50,7 +50,7 @@
    "title": "Červen až září: sezóna khareef v Dhofaru",
    "paragraphs": [
     "V létě monzunové období, **khareef**, zazelená a ochladí Dhofar na dalekém jihu, zatímco sever se dusí vedrem. Městský úřad Dhofaru pořádal svou sezónu akcí khareef 2026 od 21. června do 21. září, se 125 kulturními, uměleckými, sportovními a zábavními akcemi. Podle Národního centra pro statistiku a informace přijelo do Dhofaru v sezóně 2025 1 070 738 návštěvníků.",
-    "Francie nedoporučuje cesty do regionu Salalah, pokud k nim není naléhavý důvod, takže si před plánováním cesty v období khareef přečtěte našeho [průvodce po Salalah](oman/salalah) a doporučení vlastní vlády. Na severu Ománu je v létě na cestu autem příliš horko: od května do září omezte prohlídky na časné ráno a večer."
+    "Francie nedoporučuje cesty do regionu Salalah, pokud k nim není naléhavý důvod, a Kanada nedoporučuje cesty, které nejsou nezbytné, do celého Ománu, takže si před plánováním cesty v období khareef přečtěte našeho [průvodce po Salalah](oman/salalah) a doporučení vlastní vlády. Na severu Ománu je v létě na cestu autem příliš horko: od května do září omezte prohlídky na časné ráno a večer."
    ]
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "q": "Kdy je v Salalah sezóna khareef?",
-   "a": "Sezóna akcí khareef 2026 městského úřadu Dhofaru trvala od 21. června do 21. září."
+   "a": "Sezóna akcí khareef 2026 městského úřadu Dhofaru trvala od 21. června do 21. září. Francie nedoporučuje cesty do regionu Salalah, pokud k nim není naléhavý důvod; nejdřív si přečtěte doporučení své vlastní vlády."
   }
  ],
  "food": [],
@@ -165,7 +165,7 @@
   },
   {
    "label": "Vláda Kanady: cestovní doporučení pro Omán",
-   "supports": "Vyhněte se cestám do Ománu, které nejsou nezbytné (naposledy aktualizováno 6. srpna 2026); v roce 2027 má ramadán podle očekávání začít 7. února nebo kolem tohoto data."
+   "supports": "Vyhněte se cestám do Ománu, které nejsou nezbytné, kvůli nestálé bezpečnostní situaci v regionu (naposledy aktualizováno 6. srpna 2026)"
   },
   {
    "label": "Turecký Diyanet: náboženské dny roku 2027 (vypočtené)",
@@ -222,6 +222,10 @@
   {
    "label": "Experience Oman (Ministerstvo kulturního dědictví a cestovního ruchu): oslavy ománského státního svátku",
    "supports": "Třídenní večerní akce v Muscatu v parku Al Sahwa, od 26. listopadu 2026 17:00 do 28. listopadu 2026 23:00: tradiční kulturní dědictví, rukodělné výrobky, místní chutě a stánky prodejců."
+  },
+  {
+   "label": "France Diplomatie: Oman, dernières minutes (francouzsky)",
+   "supports": "Cesty do regionů Salalah, Duqm a Musandam a k jemenské hranici se nadále nedoporučují, pokud k nim není naléhavý důvod (aktualizováno 29. října 2026)"
   }
  ],
  "airport": {
@@ -252,9 +256,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

@@ -1,7 +1,7 @@
 {
  "lang": "es",
  "source": "solo-female-travel-uae",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Viajar sola a los EAU siendo mujer",
  "province": "Emiratos Árabes Unidos",
  "title": "Viajar sola a los EAU: taxis, metro, ropa, salir de noche y ayuda",
@@ -69,7 +69,7 @@
    "title": "Si pasa algo: la ley y los números que debes guardar",
    "paragraphs": [
     "Si sufres una agresión, estos son los hechos legales que debes conocer antes de denunciarla. Un hombre condenado por violación se enfrenta a cadena perpetua, pero la ley de los EAU impone a la víctima una carga de la prueba elevada para demostrar que la relación sexual no fue consentida, sobre todo si había bebido o conocía al agresor. Si se considera que la relación fue consentida, cualquiera de las dos personas puede ser procesada de todos modos por sexo fuera del matrimonio. Canadá advierte de que las autoridades locales pueden no responder adecuadamente a las denuncias de violencia sexual y acoso, y de que las autoridades emiratíes han detenido a mujeres que denunciaron una agresión sexual. Ponte en contacto con tu embajada o consulado además de con la policía; el FCDO tiene una lista de abogados, traductores e intérpretes de habla inglesa en los EAU.",
-    "Los hospitales pueden negarte la atención sin un seguro de viaje o medios para pagar, así que revisa tu cobertura antes de volar; nuestra guía de salud y seguridad explica los seguros. Guarda estos números antes de aterrizar."
+    "En caso de urgencia, los servicios de urgencias de los hospitales deben atenderte sea cual sea tu seguro. El resto de la atención pueden negártela si no tienes seguro ni medios para pagar, así que revisa tu cobertura antes de volar; nuestra guía de salud y seguridad explica los seguros. Guarda estos números antes de aterrizar."
    ],
    "bullets": [
     "**999:** policía, en todos los EAU.",
@@ -180,6 +180,14 @@
   {
    "label": "RTA: Dubai Bus",
    "supports": "Los autobuses tienen un compartimento separado para mujeres, una zona reservada para mujeres, niños y familias; se sube por la puerta delantera y se baja por la trasera, y las mujeres y los niños pueden bajar por la puerta delantera."
+  },
+  {
+   "label": "Autoridad Sanitaria de Dubái: Standards for Urgent Care and Emergency Department Services (2022)",
+   "supports": "Sección 5.13: los pacientes deben recibir atención de urgencia inmediata, con independencia de la red de centros de las aseguradoras; 5.14.1(b): los pacientes de nivel 1 y nivel 2 deben ser estabilizados de inmediato antes de resolver la cuestión del pago."
+  },
+  {
+   "label": "Departamento de Salud de Abu Dabi: todos los pacientes recibirán atención de urgencia con independencia de su situación de seguro (11 de diciembre de 2019)",
+   "supports": "Los centros deben atender los casos de urgencia con independencia de la situación o la validez del seguro de los pacientes, y tienen terminantemente prohibido denegar la atención de urgencia por la validez o la falta de cobertura del seguro médico."
   }
  ],
  "airport": {
@@ -206,9 +214,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

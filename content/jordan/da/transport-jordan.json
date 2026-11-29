@@ -1,14 +1,14 @@
 {
  "lang": "da",
  "source": "transport-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Transport i Jordan",
  "province": "Amman, Ma'an, Aqaba og Balqa",
  "title": "Transport i Jordan: JETT-busser, billeje, landeveje og lufthavnen",
  "description": "Kom rundt i Jordan: JETT-bussen til Petra, Desert, King's og Dead Sea Highway i lejebil, lufthavnsbusser og taxaer, apps og de steder, ingen bus når frem til.",
  "searchIntent": "sådan kommer du rundt i Jordan: JETT-bus fra Amman til Petra, tider og priser, billeje og færdselsregler, Desert Highway eller King's Highway, fra Queen Alia-lufthavnen til Amman, taxaer og Careem eller Uber",
  "intro": "Jordan er omkring en dags kørsel fra ende til anden, og én vej, Desert Highway, bærer det meste af trafikken fra Amman sydpå til Petra. Der kører ingen passagertog, så valget står mellem en lejebil og JETT's busser, med taxaer og transfers til at fylde hullerne. Denne guide giver JETT's køreplaner og priser, de tre landeveje sydpå med deres afstande, færdselsreglerne og hvordan du når de steder, JETT ikke betjener: Wadi Rum, Det Døde Hav, Jerash og Madaba.",
- "answer": "Til en uge med Petra, Wadi Rum og Det Døde Hav skal du leje en bil i Queen Alia International Airport og kun køre i dagslys. Petras besøgscenter ligger omkring 209 km fra lufthavnen, omkring to en halv time ad Desert Highway, og benzin med oktan 90 koster JOD 1,080 pr. liter efter maksimalprisen for november 2026. KAYAK viste mellemstore biler der til USD 12 til 22 om dagen. Uden bil skal du tage JETT's bus kl. 06:30 fra Ammans Abdali-terminal: den når Petra kl. 10:30 og koster JOD 10 pr. sæde, JOD 11 pr. voksen i alt ved booking online på jett.com.jo, og returbussen kører fra Petra kl. 17:00. JETT har ingen forbindelse til Wadi Rum; en privat shuttlebus (Rum Bus) og taxaer forbinder Wadi Musa og Wadi Rum. JETT kører ingen daglig bus til Det Døde Hav, så tag bil eller en dagstur derhen.",
+ "answer": "Til en uge med Petra, Wadi Rum og Det Døde Hav skal du leje en bil i Queen Alia International Airport og kun køre i dagslys. Petras besøgscenter ligger omkring 209 km fra lufthavnen, omkring to en halv time ad Desert Highway, og benzin med oktan 90 koster JOD 1,080 pr. liter efter maksimalprisen for november 2026. KAYAK viste mellemstore biler der til USD 12 til 22 om dagen. Uden bil skal du tage JETT's bus kl. 06:30 fra Ammans Abdali-terminal: den når Petra kl. 10:30 og koster JOD 10 pr. sæde, JOD 11 pr. voksen i alt ved booking online på jett.com.jo, og returbussen kører fra Petra kl. 17:00. JETT har ingen bus mellem Petra og Wadi Rum; en privat shuttlebus (Rum Bus) og taxaer forbinder Wadi Musa og Wadi Rum. JETT kører ingen daglig bus til Det Døde Hav, så tag bil eller en dagstur derhen.",
  "duration": "Busser, lejebiler, taxaer og transfers til en rejse på 7 til 10 dage fra Amman",
  "base": "Amman for ankomsten og JETT-terminalerne; Wadi Musa (Petra), Wadi Rum og hotellerne ved Det Døde Hav langs ruten",
  "season": "Lynoversvømmelser er en risiko i wadierne fra november til marts, og sne kan lukke bjergvejene omkring Petra om vinteren.",
@@ -50,8 +50,8 @@
   {
    "title": "Fra Queen Alia-lufthavnen ind til Amman",
    "paragraphs": [
-    "Queen Alia International Airport ligger omkring 35 km syd for Amman. Bussen Sariyah Airport Express kører fra kantstenen foran ankomsthallen efter en fast køreplan via Seventh, Sixth, Fifth og Fourth Circle og Housing Bank Complex til North Amman Bus Station. Ifølge Jordan Tourism Board kører shuttlebusser fra lufthavnen til busstationen i centrum hver halve time. For pris og fuld køreplan henviser lufthavnen til Sariyahs egen hjemmeside. For passagerer med Royal Jordanian kører flyselskabet sin egen City Terminal Shuttle hvert 30. minut til sin terminal nær 7th Circle for JOD 4 pr. passager.",
-    "Lufthavnstaxaer holder ved kantstenen uden for ankomsthallen (Gate 2) med en skranke ved toldudgangen. Deres takster er fastsat af Land Transport Regulatory Commission og slået op ved taxaholdepladserne. Jordan Tourism Board anslår turen til centrum af Amman til omkring JOD 15 og 30 til 45 minutter; læs tavlen, før du sætter dig ind. Kørselsapps kan bookes på telefonen eller i en skranke ved ankomstens Gate 3.",
+    "Queen Alia International Airport ligger omkring 35 km syd for Amman. Bussen Sariyah Airport Express kører fra kantstenen foran ankomsthallen efter en fast køreplan via Seventh, Sixth, Fifth og Fourth Circle og Housing Bank Complex til North Amman Bus Station. Sariyahs egen hjemmeside angiver prisen, JOD 3,40, som kan betales med Visa-kort, og køreplanen: busserne kører omkring hver halve time i løbet af dagen og hver time om fredagen. For passagerer med Royal Jordanian kører flyselskabet sin egen City Terminal Shuttle hvert 30. minut til sin terminal nær 7th Circle for JOD 4 pr. passager.",
+    "Lufthavnstaxaer holder ved kantstenen uden for ankomsthallen (Gate 2) med en skranke ved toldudgangen. Deres takster er fastsat af Land Transport Regulatory Commission og slået op ved taxaholdepladserne. Myndighedens offentliggjorte tabel angiver JOD 21,50 til centrum af Amman, Jabal Amman og Jabal al-Hussein; tabellen er af ældre dato, så læs tavlen ved holdepladsen, før du sætter dig ind. Kørselsapps kan bookes på telefonen eller i en skranke ved ankomstens Gate 3.",
     "Lufthavnen ligger ved hovedvejen mellem Amman og Aqaba, så en lejebil hentet her sætter dig direkte ud på Desert Highway mod syd uden først at skulle køre ind i byen."
    ]
   },
@@ -76,8 +76,8 @@
   {
    "title": "Wadi Rum, Det Døde Hav, Jerash og Madaba uden bil",
    "paragraphs": [
-    "**[Wadi Rum](jordan/wadi-rum).** JETT har ingen forbindelse til Wadi Rum; en privat shuttlebus (Rum Bus) og taxaer forbinder Wadi Musa og Wadi Rum. Rum Bus henter ved hotellerne i Wadi Musa mellem 06:00 og 06:30 og når Rum-landsbyen omkring 09:00 for JOD 10 pr. person; en taxa koster JOD 40 pr. bil og tager omkring 2 timer. Lejrene arrangerer også private transfers på de 107 km til en pris, der aftales, når du reserverer natten. Gør holdt ved Wadi Rum Visitor Centre på vejen ind for at betale entréen på JOD 5, eller vis dit Jordan Pass. Almindelige biler stopper i Rum-landsbyen, og de fleste lejre inde i det beskyttede område henter dig der i 4x4.",
-    "**[Det Døde Hav](jordan/dead-sea).** JETT har en tur til Det Døde Hav blandt sine daglige ture fra Amman til JOD 10 hver vej, men sælger ingen afgange på den til og med april 2027. Uden bil skal du tage en taxa eller en tur via app, booke en dagstur fra Amman eller lade dit hotel ved Det Døde Hav arrangere transferen. Dåbsstedet ligger omkring 50 minutters kørsel fra Amman og 20 minutter fra hotellerne ved Det Døde Hav.",
+    "**[Wadi Rum](jordan/wadi-rum).** JETT har ingen bus mellem Petra og Wadi Rum. Selskabet opfører en rute Aqaba–Wadi Rum til JOD 5, men havde ingen pladser til salg på den for december 2026, så tjek jett.com.jo for dine datoer. En privat shuttlebus (Rum Bus) og taxaer forbinder Wadi Musa og Wadi Rum. Rum Bus henter ved hotellerne i Wadi Musa mellem 06:00 og 06:30 og når Rum-landsbyen omkring 09:00 for JOD 10 pr. person; en taxa koster JOD 40 pr. bil og tager omkring 2 timer. Lejrene arrangerer også private transfers på de 107 km til en pris, der aftales, når du reserverer natten. Gør holdt ved Wadi Rum Visitor Centre på vejen ind for at betale entréen på JOD 5, eller vis dit Jordan Pass. Almindelige biler stopper i Rum-landsbyen, og de fleste lejre inde i det beskyttede område henter dig der i 4x4.",
+    "**[Det Døde Hav](jordan/dead-sea).** JETT har en tur til Det Døde Hav blandt sine daglige ture fra Amman til JOD 10 hver vej, men havde ingen afgange til salg på den for december 2026. Tjek jett.com.jo for dine datoer. Uden bil skal du tage en taxa eller en tur via app, booke en dagstur fra Amman eller lade dit hotel ved Det Døde Hav arrangere transferen. Dåbsstedet ligger omkring 50 minutters kørsel fra Amman og 20 minutter fra hotellerne ved Det Døde Hav.",
     "**Jerash og Madaba.** [Jerash](jordan/jerash) ligger omkring 45 km nord for Amman og Madaba omkring 35 km syd for byen, men ingen af dem har en JETT-rute. En tur med Careem eller Uber eller en chauffør booket via hotellet er den enkle måde at nå begge på.",
     "**Wadier i regntiden.** Fra november til marts kan lynoversvømmelser fylde wadierne og lukke veje, især langs Jordandalen og Det Døde Hav. Tjek vejrudsigten og myndighedernes oversvømmelsesvarsler, før du kører ind i en kløft eller vandrer i en."
    ]
@@ -103,7 +103,7 @@
   },
   {
    "q": "Skal jeg leje en bil i Jordan?",
-   "a": "Ja, hvis din rute omfatter Wadi Rum, Det Døde Hav eller King's Highway, som JETT ikke betjener. KAYAK viste mellemstore biler i Queen Alia til USD 12 til 22 om dagen."
+   "a": "Ja, hvis din rute omfatter Wadi Rum, Det Døde Hav eller King's Highway, hvor JETT ikke har nogen bus, du kan regne med. KAYAK viste mellemstore biler i Queen Alia til USD 12 til 22 om dagen."
   },
   {
    "q": "Hvor lang er køreturen fra Amman til Petra?",
@@ -111,11 +111,11 @@
   },
   {
    "q": "Hvordan kommer jeg fra Queen Alia-lufthavnen til Amman?",
-   "a": "Tag Sariyah Airport Express til North Amman Bus Station, Royal Jordanians City Terminal Shuttle til 7th Circle for JOD 4, hvis du fløj med Royal Jordanian, en lufthavnstaxa til den takst, der er slået op ved holdepladsen (omkring JOD 15 til centrum af Amman ifølge Jordan Tourism Board), eller en bil via app booket på telefonen eller i skranken ved Gate 3."
+   "a": "Tag Sariyah Airport Express til North Amman Bus Station, Royal Jordanians City Terminal Shuttle til 7th Circle for JOD 4, hvis du fløj med Royal Jordanian, en lufthavnstaxa til den takst, der er slået op ved holdepladsen (JOD 21,50 til centrum af Amman ifølge myndighedens tabel), eller en bil via app booket på telefonen eller i skranken ved Gate 3."
   },
   {
    "q": "Kører der en bus fra Petra til Wadi Rum?",
-   "a": "JETT har ingen forbindelse til Wadi Rum; en privat shuttlebus (Rum Bus) og taxaer forbinder Wadi Musa og Wadi Rum. Rum Bus henter ved hotellerne i Wadi Musa mellem 06:00 og 06:30 og når Rum-landsbyen omkring 09:00 for JOD 10 pr. person; en taxa koster JOD 40 pr. bil og tager omkring 2 timer. Lejrene arrangerer også private transfers."
+   "a": "JETT har ingen bus mellem Petra og Wadi Rum; en privat shuttlebus (Rum Bus) og taxaer forbinder Wadi Musa og Wadi Rum. Rum Bus henter ved hotellerne i Wadi Musa mellem 06:00 og 06:30 og når Rum-landsbyen omkring 09:00 for JOD 10 pr. person; en taxa koster JOD 40 pr. bil og tager omkring 2 timer. Lejrene arrangerer også private transfers."
   },
   {
    "q": "Kan jeg bruge Uber eller Careem i Jordan?",
@@ -240,6 +240,18 @@
   {
    "label": "Wadi Rum Nomads: sådan kommer du til Wadi Rum",
    "supports": "Rum Bus (Petra-Wadi Rum) henter ved overnatningssteder i Wadi Musa 06:00-06:30 og når kontoret i Wadi Rum Village omkring 09:00, JOD 10 pr. person; taxa Wadi Musa-Wadi Rum 2 timer, JOD 40 pr. bil."
+  },
+  {
+   "label": "Sariyah Express: Airport Express",
+   "supports": "Billet JOD 3,4 for passagerer, betaling med Visa mulig; køreplan på siden; hver time om fredagen."
+  },
+  {
+   "label": "Land Transport Regulatory Commission: taksten for lufthavnstaxaer (PDF på arabisk)",
+   "supports": "Fast takst for lufthavnstaxa JOD 21,5 til centrum, Jabal Amman og Jabal al-Hussein; PDF dateret februar 2018."
+  },
+  {
+   "label": "JETT: offentlig ruteliste (data fra den aktuelle køreplan)",
+   "supports": "Ruterne Aqaba–Wadi Rum og Wadi Rum–Aqaba (JOD 5), Amman Daily Tours–Det Døde Hav og Det Døde Hav–Abdali (JOD 10); ingen rute Petra–Wadi Rum. Opførte ruter bekræfter ikke afgange."
   }
  ],
  "airport": {
@@ -268,14 +280,14 @@
    "caption": "En gul taxa i Amman"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "I februar 2018 tog jeg JETT-bussen kl. 06:30 fra Amman til Petra. Det var en almindelig, komfortabel turistbus, den gjorde ét toiletstop, og den ankom efter omkring tre timer, tidligt nok til en hel dag i området. To dage senere tog jeg bussen kl. 16:00 tilbage og var i Amman kl. 19:30. Min første morgen stod jeg af lufthavnsbussen og besluttede at gå de femten minutter til mit hotel. Jeg kunne ikke komme over de store veje og for vild, og til sidst kørte en taxa mig derhen for 2 dinarer. Jeg ville tage taxaen fra busstoppestedet."
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

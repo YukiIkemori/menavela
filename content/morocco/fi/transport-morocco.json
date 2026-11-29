@@ -1,14 +1,14 @@
 {
  "lang": "fi",
  "source": "transport-morocco",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Liikkuminen Marokossa",
  "province": "Marokko",
  "title": "Liikkuminen Marokossa: Al Boraq, ONCF:n junat, CTM:n bussit ja tiet",
  "description": "Näin liikut Marokossa: Al Boraq ja ONCF:n junat, CTM:n linja-autot Chefchaoueniin ja etelään, yhteistaksit, kuljettajat, autonvuokraus, lennot ja raitiovaunut.",
  "searchIntent": "liikkuminen Marokossa: Al Boraq -suurnopeusjuna Tanger Rabat Casablanca, ONCF:n junat Marrakechiin ja Fèsiin, CTM:n bussi Chefchaoueniin, grand taxi, kuljettaja Merzougaan, autonvuokrauksen säännöt, kotimaan lennot",
  "intro": "Marokon junat hoitavat suorat linjat hyvin: Al Boraq kulkee suurnopeudella Tangerista Casablancaan, ja ONCF:n tavalliset junat ulottuvat Marrakechiin, Fèsiin ja Meknèsiin. Paikat, jotka tekevät ensimmäisestä matkasta ikimuistoisen, ovat kuitenkin raiteiden ulottumattomissa: Chefchaouen Rifin vuoristossa, Essaouira Atlantin rannalla sekä etelän kasbahit ja dyynit. Tämä opas selvittää, mitkä osuudet kannattaa kulkea junalla, mitkä linja-autolla ja milloin auto kuljettajineen tai lento on vaivan arvoinen.",
- "answer": "Kulje suurten kaupunkien välit junalla: Al Boraq kulkee välin Tanger–Casablanca 2 h 10 minuutissa ja Tanger–Rabat 1 h 20 minuutissa, ja ONCF:n Al Atlas -junat jatkavat Marrakechiin ja Fèsiin; tarkista matkapäiväsi aikataulut ja hinnat osoitteesta oncf-voyages.ma. Käytä CTM:n linja-autoja Chefchaoueniin (Rabat–Chefchaouen alkaen MAD 135, 11 lähtöä päivässä, noin 6 tuntia) ja Essaouiraan (Marrakech–Essaouira, noin viisi lähtöä päivässä, alkaen MAD 205 yhteen suuntaan). Saharaan mene autolla kuljettajan kanssa tai kierroksella: Fèsin ja Marrakechin välisiä kolmen päivän ryhmäkierroksia on TourRadarissa hintaan USD 274 hengeltä. Ouarzazate on Marrakechista 194,1 km:n ja noin 3 h 45 min:n ajomatkan päässä, ja Royal Air Maroc lentää välillä Casablanca–Ouarzazate turistiluokan meno-paluuhintaan alkaen MAD 840.",
+ "answer": "Kulje suurten kaupunkien välit junalla: Al Boraq kulkee välin Tanger–Casablanca 2 h 10 minuutissa ja Tanger–Rabat 1 h 20 minuutissa, ja ONCF:n Al Atlas -junat jatkavat Marrakechiin ja Fèsiin; tarkista matkapäiväsi aikataulut ja hinnat osoitteesta oncf-voyages.ma. Käytä CTM:n linja-autoja Chefchaoueniin (Rabat–Chefchaouen alkaen MAD 135, 11 lähtöä päivässä, noin 6 tuntia) ja Essaouiraan (Marrakech–Essaouira, noin viisi lähtöä päivässä, alkaen MAD 205 yhteen suuntaan). Merzouga, Erg Chebbin dyynien kylä, sijaitsee Algerian rajan suuntaisella 20 km:n vyöhykkeellä, jolle Kanada kehottaa välttämään kaikkea matkustamista, joten tarkista ensin oman hallituksesi matkustustiedote ja vakuutuksesi. Saharaan mene autolla kuljettajan kanssa tai kierroksella: Fèsin ja Marrakechin välisiä kolmen päivän ryhmäkierroksia on TourRadarissa hintaan USD 274 hengeltä. Ouarzazate on Marrakechista 194,1 km:n ja noin 3 h 45 min:n ajomatkan päässä, ja Royal Air Maroc lentää välillä Casablanca–Ouarzazate turistiluokan meno-paluuhintaan alkaen MAD 840.",
  "duration": "Junat, linja-autot, taksit ja kuljettajat 7–10 päivän reitille Tangerista tai Casablancasta Fèsiin, Marrakechiin ja Saharaan",
  "base": "Casablanca tai Tanger saapumispaikkana; Fès ja Marrakech pohjoisen ja etelän rautateiden päätepisteinä",
  "season": "Junat ja linja-autot kulkevat ympäri vuoden; ONCF muuttaa aikataulujaan ramadanin aikana ja niin kauan kuin Kenitran ja Marrakechin välistä suurnopeusrataa rakennetaan.",
@@ -58,7 +58,7 @@
    "paragraphs": [
     "Kansallinen matkailutoimisto Visit Morocco ilmoittaa nämä etäisyydet ja ajoajat klassisen reitin paikkojen välillä; kaksi Merzougan riviä ovat Merzouga Luxury Desert Campsin omia lukuja ajomatkasta sen leiriin. Varaa lisäaikaa pysähdyksiin, vuoristoteihin ja kaupunkien liikenteeseen.",
     "| Tie | Matka | Ajoaika |\n| --- | --- | --- |\n| Casablanca–Rabat | 86,9 km | 1 h 00 min |\n| Rabat–Fès | 207,1 km | 2 h 16 min |\n| Fès–Chefchaouen | 194 km | 3 h 24 min |\n| Tanger–Chefchaouen | 112,4 km | 2 h 11 min |\n| Marrakech–Ouarzazate | 194,1 km | 3 h 45 min |\n| Fèsistä leiriin Merzougassa | Noin 470 km | Noin 8 h |\n| Marrakechista leiriin Merzougassa | Noin 565 km | Noin 9 h |",
-    "Etelässä auto kuljettajineen tai kierros säästää eniten aikaa. [Ouarzazate](morocco/ouarzazate-and-ait-ben-haddou) on puolen päivän matkan päässä Marrakechista Korkean Atlaksen yli. Merzouga sijaitsee Errachidian takana Erg Chebbin dyynien laidalla, kokonaisen päivän ajomatkan päässä Fèsistä tai Marrakechista. Fèsin ja Marrakechin väliset aavikkokierrokset kestävät kolme päivää, ja matkalla vietetään kaksi yötä, yksi leirissä dyyneillä ja toinen järjestäjän valitsemassa pysähdyspaikassa. Kolmen päivän ryhmäkierroksia on TourRadarissa hintaan USD 274 hengeltä ja yksityisiä hintaan USD 531 hengeltä. Yksityisautosta Kasbah du Toubkal ilmoittaa hinnaksi EUR 90 autolta, enintään neljälle hengelle, yhteen suuntaan Marrakechin ja 65 km:n päässä olevan Imlilin välillä; aavikkoa varten kysy kuljettajilta hintaa päivältä tai koko reitiltä ennen kuin varaat. [Merzougan ja Saharan oppaamme](morocco/merzouga-and-the-sahara) vertailee näitä kahta vaihtoehtoa.",
+    "Etelässä auto kuljettajineen tai kierros säästää eniten aikaa. [Ouarzazate](morocco/ouarzazate-and-ait-ben-haddou) on puolen päivän matkan päässä Marrakechista Korkean Atlaksen yli. Merzouga sijaitsee Errachidian takana Erg Chebbin dyynien laidalla, kokonaisen päivän ajomatkan päässä Fèsistä tai Marrakechista. Merzouga ja sen aavikkoleirit sijaitsevat Algerian rajan suuntaisella 20 km:n vyöhykkeellä, jolle Kanada kehottaa välttämään kaikkea matkustamista; muiden maiden hallitusten neuvot poikkeavat tästä, joten tarkista oman hallituksesi matkustustiedote, matkavakuutuksesi ja leirin tarkka sijainti ennen varaamista. Saksan mukaan aavikkokierroksia Erg Chebbiin voi tehdä paikallisen järjestäjän kanssa, mieluiten ryhmässä. Fèsin ja Marrakechin väliset aavikkokierrokset kestävät kolme päivää, ja matkalla vietetään kaksi yötä, yksi leirissä dyyneillä ja toinen järjestäjän valitsemassa pysähdyspaikassa. Kolmen päivän ryhmäkierroksia on TourRadarissa hintaan USD 274 hengeltä ja yksityisiä hintaan USD 531 hengeltä. Yksityisautosta Kasbah du Toubkal ilmoittaa hinnaksi EUR 90 autolta, enintään neljälle hengelle, yhteen suuntaan Marrakechin ja 65 km:n päässä olevan Imlilin välillä; aavikkoa varten kysy kuljettajilta hintaa päivältä tai koko reitiltä ennen kuin varaat. [Merzougan ja Saharan oppaamme](morocco/merzouga-and-the-sahara) vertailee näitä kahta vaihtoehtoa.",
     "Grands taxis ovat jaettuja kaukoliikenteen autoja, jotka odottavat kaupungin taksiasemalla ja lähtevät, kun ne ovat täynnä. Ne täyttävät aukot kaupunkien välillä, joihin linja-autot kulkevat harvoin; sovi asemalla istumapaikkakohtainen hinta ennen kuin nouset kyytiin. Britannian hallitus huomauttaa, että taksinkuljettajat ajavat joskus ylinopeutta ja jättävät liikennesäännöt huomiotta, etenkin suurissa kaupungeissa."
    ]
   },
@@ -84,7 +84,7 @@
     "**Saapuminen Casablancaan (CMN):** lentoasemajuna Casablancaan, sitten Al Boraq pohjoiseen tai Al Atlas -juna Marrakechiin tai Fèsiin.",
     "**Rabat tai Tanger → Chefchaouen:** CTM:n linja-auto, varaus sivustolta ctm.ma.",
     "**Chefchaouen → Fès:** 194 km ja noin 3 h 24 min maanteitse, linja-autolla tai yksityisautolla.",
-    "**Fès → Merzouga → Marrakech:** yksityinen kuljettaja tai kolmen päivän aavikkokierros, johon kuuluu yö leirissä dyyneillä.",
+    "**Fès → Merzouga → Marrakech:** yksityinen kuljettaja tai kolmen päivän aavikkokierros, johon kuuluu yö leirissä dyyneillä; tarkista ensin yllä oleva Algerian rajaa koskeva matkustustiedote.",
     "**Marrakech → Casablanca tai Tanger:** Al Atlas -juna, ja pohjoiseen vaihto Al Boraqiin."
    ]
   }
@@ -100,7 +100,7 @@
   },
   {
    "q": "Miten pääsen Fèsistä tai Marrakechista Merzougaan?",
-   "a": "Matkusta yksityisen kuljettajan kanssa tai aavikkokierroksella. Merzouga Luxury Desert Campsin mukaan sen dyyneillä oleva leiri on maanteitse noin 470 km:n ja 8 tunnin päässä Fèsistä ja noin 565 km:n ja 9 tunnin päässä Marrakechista. Marrakechista reitti ylittää Korkean Atlaksen Ouarzazateen (194,1 km, noin 3 h 45 min), ja kierrokset kestävät kolme päivää, ja matkalla vietetään kaksi yötä."
+   "a": "Matkusta yksityisen kuljettajan kanssa tai aavikkokierroksella, kun olet ensin tarkistanut rajaa koskevan matkustustiedotteen: Merzouga ja sen leirit sijaitsevat Algerian rajan suuntaisella 20 km:n vyöhykkeellä, jolle Kanada kehottaa välttämään kaikkea matkustamista, ja muiden maiden hallitusten neuvot poikkeavat tästä. Merzouga Luxury Desert Campsin mukaan sen dyyneillä oleva leiri on maanteitse noin 470 km:n ja 8 tunnin päässä Fèsistä ja noin 565 km:n ja 9 tunnin päässä Marrakechista. Marrakechista reitti ylittää Korkean Atlaksen Ouarzazateen (194,1 km, noin 3 h 45 min), ja kierrokset kestävät kolme päivää, ja matkalla vietetään kaksi yötä."
   },
   {
    "q": "Voiko CTM:n bussilipun palauttaa?",
@@ -222,6 +222,14 @@
   {
    "label": "ONCF: Al Atlas -matkustajaopas",
    "supports": "ONCF:n verkkovaraussivusto junien aikatauluille, hinnoille ja lipuille on www.oncf-voyages.ma (s. 9)"
+  },
+  {
+   "label": "Kanadan hallitus (travel.gc.ca): Marokon matkustustiedote",
+   "supports": "Vältä kaikkea matkustamista 20 km:n etäisyydellä Algerian rajasta (sotilaallista läsnäoloa, epävakaa turvallisuustilanne, tarkkaa rajalinjaa on vaikea paikantaa); raja on suljettu."
+  },
+  {
+   "label": "Saksan ulkoministeriö (Auswärtiges Amt): Marokko, Reise- und Sicherheitshinweise",
+   "supports": "Vältä Algerian raja-aluetta matkailureittejä lukuun ottamatta; aavikkokierroksia Erg Chebbiin Merzougan eteläpuolelle voi tehdä paikallisen matkanjärjestäjän kanssa, mieluiten ryhmässä; tarkista ajankohtainen turvallisuustilanne järjestäjältä ennen jokaista retkeä."
   }
  ],
  "airport": {
@@ -250,15 +258,15 @@
    "caption": "Yhteistaksit (grands taxis) odottavat jaettujen taksien asemalla Tiznitissä Etelä-Marokossa"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "Maaliskuussa 2010 matkustin junalla Casablancasta Marrakechiin ensimmäisessä luokassa. Junia lähti tunnin tai kahden välein, osastossa oli kuusi istumapaikkaa ja me kaksi saimme pitää sen itsellämme, ja matka kesti noin kolme ja puoli tuntia. Lähdin Marokosta yhden pitkän päivän aikana: lento klo 05:45 Ouarzazatesta Casablancaan, linja-auto, joka lähti klo 09:00 ja oli Tangerissa klo 15:00, ja pikalautta klo 16:00, joka kulki kahdessa tunnissa Espanjan Algecirasiin. Silloin oli jo liian myöhäistä jatkojunalle Granadaan, joten yövyin Algecirasissa.",
   "alt": "Yuki Ikemori syömässä voileipää ensimmäisen luokan osastossa junassa Casablancasta Marrakechiin"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

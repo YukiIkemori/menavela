@@ -1,7 +1,7 @@
 {
  "lang": "da",
  "source": "solo-female-travel-morocco",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Alene som kvinde i Marokko",
  "province": "Marokko",
  "title": "Alene som kvinde i Marokko: opmærksomhed, påklædning, taxaer, riader og hjælp",
@@ -73,7 +73,7 @@
     "Tyske rejsende kan registrere sig på det tyske udenrigsministeriums kriseliste Elefand og franske rejsende på Fil d'Ariane for at modtage varsler. Gem disse numre, før du ankommer:",
     "| Hvem | Nummer |\n| --- | --- |\n| Politi | 190 |\n| Ambulance og brandvæsen | 150 |\n| Gendarmeriet (Det Kongelige Gendarmeri) | 177 |\n| Storbritanniens ambassade i Rabat, for britiske statsborgere (24 timer i døgnet) | +212 537 633333 |\n| Frankrigs ambassade i Rabat | +212 5 37 68 97 00 |\n| Tysklands ambassade i Rabat, juridisk og konsulær afdeling | +212 537 63 54 00 |",
     "Hvis du bliver udsat for et overgreb, kan du anmelde det til politiet på 190 eller på den nærmeste politistation. Du kan bede politiet om at underrette Storbritanniens ambassade, som kan sende en konsulær medarbejder, hvis tidspunkt og sted tillader det. Hvis du foretrækker det, kan en kvindelig konsulær medarbejder tale med dig. Anmeld det så hurtigt som muligt, så retsmedicinske spor kan sikres: at vaske dig selv eller dit tøj kan gøre det sværere, og hvis du skifter tøj, så tag det tøj, du havde på, med til politiet. Fortæl politiet, hvis du tror, at du er blevet bedøvet. Du kan bede om at tale med en kvindelig politibetjent, selv om der ikke altid er en til rådighed. Politirapporter er som regel på arabisk. Du behøver ikke at aflevere dit pas, men politiet kan tage en kopi af det.",
-    "Gå til læge, også selv om du ikke anmelder overgrebet. Ofre bliver som regel undersøgt af gynækologer, og du kan bede om, at en kvindelig medarbejder er til stede. Forebyggende hiv-medicin efter smitterisiko (PEP) og nødprævention skal påbegyndes inden for 72 timer for at virke. Nødpræventionspiller sælges i håndkøb, uden recept, på næsten alle apoteker. Hospitaler kan kræve fuld betaling, før de udskriver dig, og offentlige hospitaler og nogle private tager måske ikke kort, så hav kontanter med. Ring også til dit forsikringsselskabs alarmcentral; [vores guide til sundhed og sikkerhed](morocco/health-and-safety-morocco) forklarer, hvad forsikringen bør dække."
+    "Gå til læge, også selv om du ikke anmelder overgrebet. Ofre bliver som regel undersøgt af gynækologer, og du kan bede om, at en kvindelig medarbejder er til stede. Tag af sted så hurtigt, du kan. Forebyggende hiv-medicin efter smitterisiko (PEP) skal påbegyndes inden for 72 timer for at virke. Nødprævention virker bedst, jo før den tages, men ifølge WHO kan den stadig bruges op til fem dage efter, så spørg en læge, også selv om der er gået mere end tre dage. Ifølge den britiske regering sælges nødpræventionspiller i håndkøb, uden recept, på næsten alle apoteker. Hospitaler kan kræve fuld betaling, før de udskriver dig, og offentlige hospitaler og nogle private tager måske ikke kort, så hav kontanter med. Ring også til dit forsikringsselskabs alarmcentral; [vores guide til sundhed og sikkerhed](morocco/health-and-safety-morocco) forklarer, hvad forsikringen bør dække."
    ]
   }
  ],
@@ -113,7 +113,7 @@
   },
   {
    "label": "Det britiske udenrigsministerium (GOV.UK): Marokko, information til ofre for voldtægt og seksuelle overgreb",
-   "supports": "Politiets alarmnummer 190; Storbritanniens ambassade +212 537 633333; konsulær medarbejder, hvis tidspunkt og sted tillader det; anmeld så hurtigt som muligt, undgå at vaske dig; fortæl politiet om bedøvelse; der kan bedes om en kvindelig betjent, ikke altid muligt; politirapporter som regel på arabisk; passet skal ikke afleveres, men kan kopieres; ofre bliver som regel undersøgt af gynækologer, kvindeligt personale kan være til stede; PEP og nødprævention inden for 72 timer; nødpræventionspiller i håndkøb på næsten alle apoteker uden recept; offentlige og nogle private hospitaler tager måske ikke kort"
+   "supports": "Politiets alarmnummer 190; Storbritanniens ambassade +212 537 633333; konsulær medarbejder, hvis tidspunkt og sted tillader det; anmeld så hurtigt som muligt, undgå at vaske dig; fortæl politiet om bedøvelse; der kan bedes om en kvindelig betjent, ikke altid muligt; politirapporter som regel på arabisk; passet skal ikke afleveres, men kan kopieres; ofre bliver som regel undersøgt af gynækologer, kvindeligt personale kan være til stede; PEP mod hiv inden for 72 timer (siden angiver de samme 72 timer for nødprævention, som WHO udvider til 120 timer); nødpræventionspiller i håndkøb på næsten alle apoteker uden recept; offentlige og nogle private hospitaler tager måske ikke kort"
   },
   {
    "label": "Det britiske udenrigsministerium (GOV.UK): få hjælp i Marokko",
@@ -182,6 +182,10 @@
   {
    "label": "Canadas regering (travel.gc.ca): rejsevejledning for Marokko",
    "supports": "Canada fraråder alle rejser inden for 20 km fra den algeriske grænse."
+  },
+  {
+   "label": "Verdenssundhedsorganisationen (WHO): faktaark om nødprævention",
+   "supports": "Nødprævention anbefales inden for 5 dage (120 timer) efter samleje, mere effektiv, jo før den bruges; ulipristal-piller mere effektive end andre piller mellem 72 og 120 timer; kobberspiral inden for 5 dage er den mest effektive metode."
   }
  ],
  "airport": {
@@ -208,8 +212,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

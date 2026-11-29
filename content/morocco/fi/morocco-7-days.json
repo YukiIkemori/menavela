@@ -1,14 +1,14 @@
 {
  "lang": "fi",
  "source": "morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Marokko 7 päivässä",
  "province": "Marrakech-Safi, Drâa-Tafilalet ja Fès-Meknès",
  "title": "Marokko 7 päivässä: Marrakech, Sahara Merzougassa ja Fès",
  "description": "Seitsemän päivää ja kuusi yötä Marrakechista Korkean Atlaksen yli aavikkoleiriin Merzougaan ja edelleen Fèsiin: yöt, aavikkoretki ja riadit.",
  "searchIntent": "Suunnittele seitsemän päivää Marokossa Marrakechista Fèsiin ja yö Saharassa Merzougassa: yöt, aavikkoretki, hotellit ja päivittäin nähtävät kohteet",
  "intro": "Seitsemän päivää riittää Marokon kahteen suureen medinaan ja yöhön Saharassa, jos kuljet yhteen suuntaan. Saavut Marrakechiin, ylität Korkean Atlaksen Tizi n'Tichkan solan kautta etelän kasboille, nukut yhden yön matkan varrella järjestäjän määräämässä pysähdyspaikassa ja sitten leirissä Erg Chebbin dyynien keskellä [Merzougassa](morocco/merzouga-and-the-sahara) ja päätät matkan [Fèsiin](morocco/fes), josta lennät kotiin. Kolme päivää tien päällä ovat matkan ydin, ja ne on helpointa varata yhtenä retkenä.",
- "answer": "Varaa kuusi yötä: kaksi Marrakechissa, kaksi kolmen päivän aavikkoretkellä Marrakechista Fèsiin ja kaksi Fèsissä, ja lennä kotiin Fèsistä päivänä 7. Retki kattaa yöt 3 ja 4: yön matkan varrella järjestäjän määräämässä pysähdyspaikassa ja yön aavikkoleirissä Merzougassa. Varaa ensin lento, jolla saavut Marrakechiin (RAK) ja lähdet kotiin Fèsistä (FEZ) (ns. open jaw -lippu), ja sitten retki; yhteisen kolmen päivän retken Marrakechista Fèsiin hinta alkaa TourRadarissa noin USD 312:sta per henkilö. Marrakechissa Jardin Majorellen perushintainen sisäänpääsy maksaa MAD 170, ja liput myydään vain verkossa. Kahdelle samaa huonetta jakavalle seitsemän päivää maksavat paikan päällä noin MAD 20 900 eli noin MAD 10 500 per henkilö: retki, neljä yötä riadissa, lentoasemataksi Marrakechissa, Marrakechin pääsyliput, ateriat joka päivältä, SIM-kortti kummallekin ja 10 %:n varaus. Lennot ja kuljetus Fèsin lentoasemalle tulevat lisäksi.",
+ "answer": "Varaa kuusi yötä: kaksi Marrakechissa, kaksi kolmen päivän aavikkoretkellä Marrakechista Fèsiin ja kaksi Fèsissä, ja lennä kotiin Fèsistä päivänä 7. Retki kattaa yöt 3 ja 4: yön matkan varrella järjestäjän määräämässä pysähdyspaikassa ja yön aavikkoleirissä Merzougassa. Merzouga ja sen aavikkoleirit sijaitsevat Algerian rajan suuntaisella 20 km:n vyöhykkeellä, jolle Kanada kehottaa välttämään kaikkea matkustamista; muiden maiden hallitusten neuvot poikkeavat tästä, joten tarkista oman hallituksesi matkustustiedote, matkavakuutuksesi ja leirin tarkka sijainti ennen varaamista. Varaa ensin lento, jolla saavut Marrakechiin (RAK) ja lähdet kotiin Fèsistä (FEZ) (ns. open jaw -lippu), ja sitten retki; yhteisen kolmen päivän retken Marrakechista Fèsiin hinta alkaa TourRadarissa noin USD 312:sta per henkilö. Marrakechissa Jardin Majorellen perushintainen sisäänpääsy maksaa MAD 170, ja liput myydään vain verkossa. Kahdelle samaa huonetta jakavalle seitsemän päivää maksavat paikan päällä noin MAD 20 900 eli noin MAD 10 500 per henkilö: retki, neljä yötä riadissa, lentoasemataksi Marrakechissa, Marrakechin pääsyliput, ateriat joka päivältä, SIM-kortti kummallekin ja 10 %:n varaus. Lennot ja kuljetus Fèsin lentoasemalle tulevat lisäksi.",
  "duration": "7 päivää / 6 yötä: Marrakech 2, aavikkoretki 2 (yö matkan varrella ja sitten aavikkoleiri Merzougassa), Fès 2",
  "base": "Yöt 1–2 Marrakechin medinassa; yö 3 matkan varrella järjestäjän määräämässä pysähdyspaikassa ja yö 4 leirissä Erg Chebbin dyyneillä, molemmat retkellä; yöt 5–6 Fèsin medinassa",
  "season": "Paras aika on maaliskuusta toukokuuhun ja syyskuusta marraskuuhun. Kesäpäivät ovat aavikolla hyvin kuumia, ja talviyöt leirissä ovat kylmiä, ja Tizi n'Tichkalla voi sataa lunta.",
@@ -303,7 +303,7 @@
   },
   {
    "label": "Kanadan hallitus (travel.gc.ca): Marokon matkustustiedote",
-   "supports": "Kanada kehottaa välttämään kaikkea matkustamista 20 km:n säteelle Algerian rajasta."
+   "supports": "Vältä kaikkea matkustamista 20 km:n etäisyydellä Algerian rajasta (sotilaallista läsnäoloa, epävakaa turvallisuustilanne, tarkkaa rajalinjaa on vaikea paikantaa); raja on suljettu."
   }
  ],
  "airport": {
@@ -334,8 +334,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

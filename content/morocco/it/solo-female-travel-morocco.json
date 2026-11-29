@@ -1,7 +1,7 @@
 {
  "lang": "it",
  "source": "solo-female-travel-morocco",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Viaggiare da sola in Marocco come donna",
  "province": "Marocco",
  "title": "Donne in viaggio da sole in Marocco: attenzioni, abiti, taxi, riad e aiuto",
@@ -73,7 +73,7 @@
     "I viaggiatori tedeschi possono iscriversi alla lista di crisi Elefand del Ministero federale degli Esteri, e quelli francesi a Fil d'Ariane per ricevere gli avvisi. Salvate questi numeri prima di arrivare:",
     "| Chi | Numero |\n| --- | --- |\n| Polizia | 190 |\n| Ambulanza e vigili del fuoco | 150 |\n| Gendarmeria (Gendarmeria Reale) | 177 |\n| Ambasciata britannica a Rabat, per i cittadini britannici (24 ore) | +212 537 633333 |\n| Ambasciata di Francia a Rabat | +212 5 37 68 97 00 |\n| Ambasciata di Germania a Rabat, sezione giuridica e consolare | +212 537 63 54 00 |",
     "Se subite un'aggressione, potete denunciarla alla polizia al 190 o al posto di polizia più vicino. Potete chiedere alla polizia di informare l'ambasciata britannica, che può inviare un funzionario consolare se i tempi e il luogo lo consentono. Se preferite, può parlarvi una funzionaria consolare donna. Denunciate il fatto il prima possibile, in modo da conservare le prove forensi: lavarvi o lavare i vostri vestiti può renderlo più difficile, e se vi cambiate, portate alla polizia gli abiti che indossavate. Dite alla polizia se pensate di essere state drogate. Potete chiedere di parlare con un'agente donna, anche se potrebbe non essere sempre disponibile. I verbali della polizia di solito sono in arabo. Non siete obbligate a consegnare il passaporto, anche se la polizia potrebbe farne una copia.",
-    "Fatevi visitare da un medico anche se non denunciate l'aggressione. Le vittime di solito vengono visitate da ginecologi, e potete chiedere che sia presente una donna del personale. I farmaci di profilassi post-esposizione all'HIV e la contraccezione d'emergenza devono essere iniziati entro 72 ore per essere efficaci. Le pillole contraccettive d'emergenza si vendono senza ricetta in quasi tutte le farmacie. Gli ospedali potrebbero chiedere il pagamento completo prima di dimettervi, e gli ospedali pubblici e alcuni privati potrebbero non accettare carte, quindi portate contanti. Chiamate anche il numero di emergenza della vostra assicurazione; [la nostra guida su salute e sicurezza](morocco/health-and-safety-morocco) spiega che cosa dovrebbe coprire la polizza."
+    "Fatevi visitare da un medico anche se non denunciate l'aggressione. Le vittime di solito vengono visitate da ginecologi, e potete chiedere che sia presente una donna del personale. Andateci il prima possibile. I farmaci di profilassi post-esposizione all'HIV devono essere iniziati entro 72 ore per essere efficaci. La contraccezione d'emergenza funziona meglio quanto prima viene assunta, ma l'OMS afferma che può essere usata fino a cinque giorni dopo, quindi rivolgetevi a un medico anche se sono passati più di tre giorni. Il governo britannico afferma che le pillole contraccettive d'emergenza si vendono senza ricetta in quasi tutte le farmacie. Gli ospedali potrebbero chiedere il pagamento completo prima di dimettervi, e gli ospedali pubblici e alcuni privati potrebbero non accettare carte, quindi portate contanti. Chiamate anche il numero di emergenza della vostra assicurazione; [la nostra guida su salute e sicurezza](morocco/health-and-safety-morocco) spiega che cosa dovrebbe coprire la polizza."
    ]
   }
  ],
@@ -113,7 +113,7 @@
   },
   {
    "label": "Foreign Office britannico (GOV.UK): Marocco, informazioni per le vittime di stupro e violenza sessuale",
-   "supports": "Numero di emergenza della polizia 190; ambasciata britannica +212 537 633333; funzionario consolare se i tempi e il luogo lo consentono; denunciare il prima possibile, evitare di lavarsi; informare la polizia di un eventuale uso di droghe; si può chiedere un'agente donna, non sempre possibile; verbali della polizia di solito in arabo; il passaporto non deve essere consegnato, può essere copiato; vittime di solito visitate da ginecologi, può essere presente personale femminile; PEP e contraccezione d'emergenza entro 72 ore; pillole contraccettive d'emergenza senza ricetta in quasi tutte le farmacie; gli ospedali pubblici e alcuni privati potrebbero non accettare carte"
+   "supports": "Numero di emergenza della polizia 190; ambasciata britannica +212 537 633333; funzionario consolare se i tempi e il luogo lo consentono; denunciare il prima possibile, evitare di lavarsi; informare la polizia di un eventuale uso di droghe; si può chiedere un'agente donna, non sempre possibile; verbali della polizia di solito in arabo; il passaporto non deve essere consegnato, può essere copiato; vittime di solito visitate da ginecologi, può essere presente personale femminile; PEP per l'HIV entro 72 ore (la pagina indica le stesse 72 ore per la contraccezione d'emergenza, che l'OMS estende a 120 ore); pillole contraccettive d'emergenza senza ricetta in quasi tutte le farmacie; gli ospedali pubblici e alcuni privati potrebbero non accettare carte"
   },
   {
    "label": "Foreign Office britannico (GOV.UK): Marocco, come ottenere aiuto",
@@ -182,6 +182,10 @@
   {
    "label": "Governo del Canada (travel.gc.ca): consigli di viaggio per il Marocco",
    "supports": "Il Canada sconsiglia tutti i viaggi entro 20 km dal confine algerino."
+  },
+  {
+   "label": "Organizzazione Mondiale della Sanità: scheda informativa sulla contraccezione d'emergenza",
+   "supports": "Contraccezione d'emergenza raccomandata entro 5 giorni (120 ore) dal rapporto, più efficace quanto prima viene usata; le pillole a base di ulipristal sono più efficaci delle altre tra 72 e 120 ore; la spirale al rame entro 5 giorni è il metodo più efficace."
   }
  ],
  "airport": {
@@ -208,8 +212,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

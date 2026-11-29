@@ -1,7 +1,7 @@
 {
  "lang": "ro",
  "source": "cairo",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Cairo",
  "province": "Cairo",
  "title": "Cairo: Cairoul islamic, Cairoul copt și muzeele în trei nopți",
@@ -49,7 +49,7 @@
    "paragraphs": [
     "Cairoul Vechi s-a dezvoltat din **Fustat**, prima capitală islamică a Egiptului, întemeiată de ‘Amr ibn al-‘As după cucerirea din 640–641. Metroul vă duce până acolo: stația Mar Girgis de pe linia 1 se află lângă Biserica Suspendată și biserica Sfântului Gheorghe. **Biserica Suspendată** își datorează numele poziției sale, fiind construită deasupra ruinelor fortului roman din Cairoul Vechi. În interior, trei rânduri de coloane de marmură, un acoperiș de lemn în formă de Arca lui Noe și un amvon de marmură din secolul al XI-lea, sprijinit pe zece coloane, încadrează pereți acoperiți cu icoane, cele mai vechi din secolul al XV-lea. Este deschisă zilnic de la 09:00 la 16:00.",
     "Lângă biserică, **Muzeul Copt**, deschis în 1910, deține cea mai mare colecție de artă coptă din lume: lemn sculptat, icoane, manuscrise iluminate și fresce aduse din mănăstiri și biserici. Biletele costă EGP 280 pentru un adult străin și EGP 140 pentru un student. Muzeul este deschis zilnic de la 09:00 la 17:00. Tot în Cairoul Vechi, **Sinagoga Ben Ezra**, cea mai veche din Egipt, are un hekhal încrustat cu sidef. Încăperea ei de depozitare, Geniza din Cairo, a păstrat documente din 850 de ani, care se află acum în biblioteci din întreaga lume. Sinagoga este deschisă zilnic de la 09:00 la 16:00. **Moscheea lui ‘Amr ibn al-‘As**, prima clădire din Fustat, a supraviețuit sub forma unei reconstrucții din secolul XX.",
-    "**Muzeul Național al Civilizației Egiptene (NMEC)**, tot în Fustat, spune povestea Egiptului din preistorie până astăzi. **Galeria Mumiilor Regale** expune cele 22 de mumii regale mutate aici de la Muzeul Egiptean într-o procesiune televizată în 2021. Biletele costă EGP 550 pentru un adult străin și EGP 300 pentru un student. Muzeul este deschis zilnic de la 09:00 la 17:00 și din nou seara, de la 18:00 la 21:00, cu ultimele bilete la 20:00."
+    "**Muzeul Național al Civilizației Egiptene (NMEC)**, tot în Fustat, spune povestea Egiptului din preistorie până astăzi. **Galeria Mumiilor Regale** expune cele 22 de mumii regale mutate aici de la Muzeul Egiptean într-o procesiune televizată în 2021. Biletele costă EGP 550 pentru un adult străin și EGP 300 pentru un student. Muzeul este deschis zilnic de la 09:00 la 17:00, cu ultimele bilete la 16:00. Numai vinerea se redeschide seara, de la 18:00 la 21:00, cu ultimele bilete la 20:00."
    ]
   },
   {
@@ -346,6 +346,10 @@
   {
    "label": "Experience Egypt (Autoritatea Egipteană pentru Turism): informații utile",
    "supports": "Taxiurile sunt obligate prin lege să aibă un aparat de taxat funcțional; asigurați-vă că aparatul este pornit odată ce începe cursa."
+  },
+  {
+   "label": "NMEC: planificați-vă vizita (program de deschidere)",
+   "supports": "De sâmbătă până joi 09:00-17:00, ultimul bilet la 16:00; vineri 09:00-17:00 (ultimul bilet la 16:00) și 18:00-21:00 (ultimul bilet la 20:00)."
   }
  ],
  "airport": {
@@ -386,15 +390,15 @@
    "caption": "Moscheea lui Muhammad Ali de pe Citadelă"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "În februarie 2010 mi-am lăsat grupul pentru o zi și m-am plimbat pe jos prin Cairoul Vechi. Bisericile sunt în partea de est a stației. Am întrebat un polițist despre străzile din partea de vest, iar el mi-a spus că sunt murdare, dar sigure. Erau sărace și pline de muște, cu pește vândut din lighene, în căldură, iar oamenii au fost prietenoși cu mine peste tot. Mai târziu, într-un taxi cu aparat de taxat cu care am traversat orașul, aparatul a fost oprit, șoferul a tot cerut bacșiș, iar drumul a durat o oră și jumătate. Taxiul chemat de un hotel pentru întoarcere a făcut 40 de minute și a costat cam de trei ori mai puțin.",
   "alt": "O stradă din Cairoul Vechi cu prăvălii închise, vopsite în albastru, și bărbați așezați în fața unei cafenele"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

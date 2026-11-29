@@ -1,7 +1,7 @@
 {
  "lang": "nl",
  "source": "health-and-safety-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Gezondheid en veiligheid in Turkije",
  "province": "Turkije",
  "title": "Is Turkije veilig? Grensadvies, aardbevingen, oplichting, ziekenhuizen en wetten",
@@ -81,7 +81,7 @@
   {
    "title": "Vaccinaties, hondsdolheid, zwerfhonden en teken",
    "paragraphs": [
-    "Om Turkije in te reizen is geen vaccinatiebewijs nodig. Hepatitis A wordt voor de meeste reizigers aanbevolen, de standaardvaccinaties moeten up-to-date zijn (vooral mazelen, omdat het risico daarop hoger is dan in het Verenigd Koninkrijk), en hepatitis B, hondsdolheid en buiktyfus zijn afhankelijk van de reis voor sommige reizigers bedoeld. Laat minstens acht weken voor vertrek het vaccinatieadvies controleren door een deskundige op het gebied van reisgezondheid. Het risico op malaria is zeer laag en er worden geen tabletten aanbevolen.",
+    "TravelHealthPro vermeldt voor Turkije geen verplicht vaccinatiebewijs, maar volgens het Amerikaanse ministerie van Buitenlandse Zaken moeten reizigers die uit een land met gele koorts aankomen een bewijs van vaccinatie tonen, dus neem je bewijs mee als je uit zo'n land komt. Hepatitis A wordt voor de meeste reizigers aanbevolen, de standaardvaccinaties moeten up-to-date zijn (vooral mazelen, omdat het risico daarop hoger is dan in het Verenigd Koninkrijk), en hepatitis B, hondsdolheid en buiktyfus zijn, afhankelijk van de reis, voor sommige reizigers bedoeld. Laat minstens acht weken voor vertrek het vaccinatieadvies controleren door een deskundige op het gebied van reisgezondheid. Het risico op malaria is zeer laag en er worden geen tabletten aanbevolen.",
     "In de meeste steden lopen zwerfhonden rond, en roedels in parken en op braakliggende terreinen kunnen agressief zijn. Hondsdolheid komt in Turkije voor, dus raak straatdieren niet aan en voer ze niet, ook katten niet. Maak na elke beet of krab de wond grondig schoon en zoek meteen medische hulp, ook als het onbeduidend lijkt.",
     "Insecten en teken verspreiden in delen van West-Azië ziekten zoals Krim-Congo-hemorragische koorts, leishmaniasis en het westnijlvirus. Draag bij wandelingen op het platteland een lange broek, gebruik insectenwerend middel en controleer jezelf aan het eind van de dag op teken."
    ]
@@ -240,6 +240,10 @@
   {
    "label": "Staatsziekenhuis van Fethiye (ministerie van Volksgezondheid)",
    "supports": "Staatsziekenhuis in Fethiye met een spoedeisende hulp (Acil Servis)."
+  },
+  {
+   "label": "Amerikaans ministerie van Buitenlandse Zaken: reisadvies Türkiye",
+   "supports": "Niveau 2, uitgegeven op 9 juni 2026; niveau 4 binnen 10 km van de grenzen met Syrië en Irak; vaccinatie in het algemeen niet verplicht, maar reizigers die aankomen uit een land waar gele koorts endemisch is, moeten een bewijs van immunisatie tonen (gelezen via een programma dat pagina's weergeeft; curl wordt geweigerd)."
   }
  ],
  "airport": {
@@ -266,9 +270,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

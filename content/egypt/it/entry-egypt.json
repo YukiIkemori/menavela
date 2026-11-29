@@ -73,7 +73,7 @@
    "title": "Dogana: contanti, fotocamere, droni e medicinali",
    "paragraphs": [
     "Potete portare fino a EGP 5.000 in sterline egiziane in entrata o in uscita dal paese. Non c'è alcun limite per la valuta estera, ma dovete dichiarare all'arrivo importi superiori a USD 10.000, o il loro equivalente; gli importi oltre questa soglia possono essere portati di nuovo fuori solo se sono stati dichiarati. La [guida al denaro](egypt/money-egypt) tratta carte, bancomat e quanti contanti portare.",
-    "Dichiarate all'arrivo l'elettronica di valore elevato e le apparecchiature di registrazione. I droni non possono essere introdotti senza un'autorizzazione preventiva dell'autorità egiziana dell'aviazione civile: la dogana li confisca, e i proprietari possono essere arrestati e perseguiti. Senza un nulla osta del ministero delle telecomunicazioni, telefoni satellitari, apparecchiature radio e walkie-talkie verranno probabilmente sequestrati. Lo stesso vale per i droni subacquei, i telescopi e alcuni dispositivi GPS.",
+    "Dichiarate all'arrivo l'elettronica di valore elevato e le apparecchiature di registrazione. I droni non possono essere introdotti senza un'approvazione preventiva del ministero della Difesa egiziano. Da una circolare doganale del gennaio 2026, la dogana non consegna un drone a nessuno senza tale approvazione, viaggiatori privati compresi. I droni senza approvazione vengono confiscati, e i proprietari possono essere arrestati e perseguiti. Per farne volare uno serve un permesso separato del ministero dell'Aviazione civile, che si può richiedere solo dopo che il ministero della Difesa l'ha approvato. Senza un nulla osta del ministero delle telecomunicazioni, telefoni satellitari, apparecchiature radio e walkie-talkie verranno probabilmente sequestrati. Lo stesso vale per i droni subacquei, i telescopi e alcuni dispositivi GPS.",
     "Portate i medicinali su prescrizione nella confezione originale con la ricetta originale, e non più di una scorta per tre mesi. Le autorità egiziane sequestrano i medicinali stupefacenti e psicotropi anche con la ricetta, quindi chiedete al vostro medico delle alternative prima di partire.",
     "Quando lasciate l'Egitto, non potete esportare antichità, coralli, conchiglie o legno pietrificato, anche se un negozio ve li ha venduti apertamente."
    ]
@@ -82,7 +82,7 @@
    "title": "Norme sanitarie alla frontiera",
    "paragraphs": [
     "L'Egitto richiede un certificato di vaccinazione contro la febbre gialla ai viaggiatori dai nove mesi di età in su che arrivano da un paese a rischio di febbre gialla o da Eritrea, Ruanda, Somalia, Tanzania o Zambia, oppure che vi hanno trascorso più di 12 ore in transito; senza il certificato potete essere trattenuti in quarantena fino a sei giorni. Se arrivate direttamente dall'Europa, non vi serve alcun certificato.",
-    "I viaggiatori che arrivano dalla Repubblica Democratica del Congo, dal Kenya, dal Niger o dalla Siria devono dimostrare una vaccinazione antipolio somministrata tra 12 mesi e quattro settimane prima dell'ingresso, registrata nel certificato internazionale di vaccinazione.",
+    "Gli avvisi di viaggio della Germania indicano che i viaggiatori che arrivano dalla Repubblica Democratica del Congo, dal Kenya, dal Niger o dalla Siria devono dimostrare una vaccinazione antipolio somministrata tra 12 mesi e quattro settimane prima dell'ingresso, registrata nel certificato internazionale di vaccinazione. L'elenco cambia con i focolai di poliomielite, e le fonti non concordano: un avviso di EgyptAir del 2024 citava anche Afghanistan, Pakistan, Malawi, Mozambico e Madagascar, per i residenti e per i visitatori che vi avevano soggiornato più di quattro settimane. Se avete trascorso del tempo in un paese con casi di poliomielite, prima di partire verificate la regola in vigore con la vostra compagnia aerea o con un'ambasciata egiziana.",
     "Per le vaccinazioni raccomandate, il caldo, l'acqua e l'assicurazione di viaggio, consultate la [guida a salute e sicurezza](egypt/health-and-safety-egypt)."
    ]
   },
@@ -180,6 +180,18 @@
   {
    "label": "Adventure Travel Trade Association (articolo della stampa di settore): modifica delle tariffe dei visti per l'Egitto da gennaio 2027",
    "supports": "Articolo di stampa (24 settembre 2026, che cita un sito di notizie sui visti e una circolare delle agenzie di viaggio egiziane) su una modifica delle tariffe del visto d'ingresso in Egitto a partire dal 1° gennaio 2027; i prezzi ufficiali del visto elettronico non erano stati aggiornati. Citato solo per l'esistenza dell'articolo, non per alcuna cifra."
+  },
+  {
+   "label": "Autorità doganale egiziana: circolare sul controllo delle importazioni n. 2 del 2026 (in arabo)",
+   "supports": "Datata 10 gennaio 2026: la dogana non può consegnare droni a nessun ministero, autorità, società o persona privata o fisica se non dopo l'approvazione del ministero della Difesa; controlli più severi contro l'importazione illecita."
+  },
+  {
+   "label": "Ministero dell'Aviazione civile: domande frequenti (in arabo)",
+   "supports": "Per portare dall'estero un drone per uso personale, presentate domanda al ministero della Difesa (mod.gov.eg); dopo la sua approvazione, richiedete il permesso di volo per il drone al centro di assistenza clienti del ministero dell'Aviazione civile."
+  },
+  {
+   "label": "EgyptAir: requisiti sanitari per i passeggeri (avviso del 2024)",
+   "supports": "Avviso datato 3 ottobre 2024: paesi a rischio di poliovirus Afghanistan, Malawi, Mozambico, Pakistan, Madagascar, RD del Congo; i residenti e i visitatori per più di 4 settimane hanno bisogno di una dose di bOPV o IPV tra 4 settimane e 12 mesi prima del viaggio in Egitto, registrata su un certificato internazionale."
   }
  ],
  "airport": {
@@ -211,7 +223,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

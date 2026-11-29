@@ -1,7 +1,7 @@
 {
  "lang": "es",
  "source": "health-and-safety-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Salud y seguridad en Egipto",
  "province": "Egipto",
  "title": "¿Es seguro Egipto? Avisos, calor, agua, estafas y seguro de viaje",
@@ -53,7 +53,7 @@
    "title": "Vacunas, malaria y los medicamentos que llevas",
    "paragraphs": [
     "Revisa tus vacunas al menos 8 semanas antes del viaje y pide cita en una consulta de salud del viajero, idealmente de cuatro a seis semanas antes de salir. Las vacunas habituales, incluida la triple vírica (sarampión, paperas y rubéola), deben estar al día. La hepatitis A se recomienda a la mayoría de los viajeros, y una dosis de recuerdo del tétanos si la última fue hace más de diez años. La hepatitis B, la rabia y la fiebre tifoidea son para algunos viajeros, según la duración de la estancia y lo que vayas a hacer, y la vacuna contra el dengue puede valorarse con un profesional de salud del viajero.",
-    "No hay malaria: la OMS declaró a Egipto libre de malaria en 2024. El dengue sí aparece, sobre todo en la costa del mar Rojo alrededor de Hurghada y ocasionalmente en El Gouna y El Quseir, transmitido por mosquitos que pican durante el día, así que usa repelente en la playa además de por la noche. En Egipto tampoco hay fiebre amarilla, pero Egipto exige un certificado de vacunación contra la fiebre amarilla a los viajeros de nueve meses o más que lleguen de un país con riesgo de fiebre amarilla o de Eritrea, Ruanda, Somalia, Tanzania o Zambia, o que hayan pasado más de 12 horas en tránsito allí. Los viajeros que lleguen de la República Democrática del Congo, Kenia, Níger o Siria deben acreditar una vacunación contra la polio administrada entre 12 meses y cuatro semanas antes de la entrada. La [guía de entrada](egypt/entry-egypt) cubre las demás normas en la frontera.",
+    "No hay malaria: la OMS declaró a Egipto libre de malaria en 2024. El dengue sí aparece, sobre todo en la costa del mar Rojo alrededor de Hurghada y ocasionalmente en El Gouna y El Quseir, transmitido por mosquitos que pican durante el día, así que usa repelente en la playa además de por la noche. En Egipto tampoco hay fiebre amarilla, pero Egipto exige un certificado de vacunación contra la fiebre amarilla a los viajeros de nueve meses o más que lleguen de un país con riesgo de fiebre amarilla o de Eritrea, Ruanda, Somalia, Tanzania o Zambia, o que hayan pasado más de 12 horas en tránsito allí. Las recomendaciones de viaje de Alemania piden a los viajeros que lleguen de la República Democrática del Congo, Kenia, Níger o Siria una vacunación contra la polio administrada entre 12 meses y cuatro semanas antes de la entrada. La lista cambia, así que si has pasado tiempo en un país con casos de polio, consulta la norma vigente con tu aerolínea. La [guía de entrada](egypt/entry-egypt) cubre las demás normas en la frontera.",
     "Hay rabia, transmitida sobre todo por perros, así que mantente alejado de los perros y gatos callejeros por muy amistosos que parezcan. Tras una mordedura, un arañazo o un lametón sobre piel dañada, lava la herida con agua y jabón durante unos 15 minutos y busca atención médica lo antes posible, aunque estés vacunado. En Egipto solo los hospitales y centros públicos, 317 en total, administran la pauta posexposición de cinco inyecciones a lo largo de cuatro semanas.",
     "Los medicamentos son lo que más a menudo causa problemas a los visitantes. Algunos medicamentos con receta y de venta libre están controlados en Egipto y pueden necesitar un permiso del Ministerio de Sanidad antes de llegar; los medicamentos estupefacientes y psicotrópicos pueden ser confiscados incluso con la receta original. El tramadol se considera un sustituto de la heroína y está prohibido sin excepciones, y los productos de CBD también están prohibidos. Lleva cualquier otro medicamento en su envase original con una carta de tu médico. La carta indica la enfermedad y la cantidad que llevas, y declara que el medicamento es para tu uso personal. Los medicamentos que contienen corticoides necesitan una receta en inglés o con traducción al árabe. Si tienes dudas sobre un medicamento concreto, consulta a la embajada o al consulado de Egipto en tu país antes de meterlo en la maleta."
    ]
@@ -119,7 +119,7 @@
   },
   {
    "q": "¿Qué vacunas necesito para Egipto?",
-   "a": "No se exige ninguna vacuna si llegas desde Europa o Norteamérica. La hepatitis A y el tétanos al día se recomiendan a la mayoría de los viajeros, y la hepatitis B, la rabia y la fiebre tifoidea a algunos. No hay malaria. El certificado de fiebre amarilla solo se exige si llegas tras pasar por un país con riesgo de fiebre amarilla o por Eritrea, Ruanda, Somalia, Tanzania o Zambia, y la prueba de vacunación contra la polio solo a quienes llegan de la República Democrática del Congo, Kenia, Níger o Siria."
+   "a": "No se exige ninguna vacuna si llegas desde Europa o Norteamérica. La hepatitis A y el tétanos al día se recomiendan a la mayoría de los viajeros, y la hepatitis B, la rabia y la fiebre tifoidea a algunos. No hay malaria. El certificado de fiebre amarilla solo se exige si llegas tras pasar por un país con riesgo de fiebre amarilla o por Eritrea, Ruanda, Somalia, Tanzania o Zambia, y la prueba de vacunación contra la polio a quienes llegan de países con casos de polio, que las recomendaciones de Alemania enumeran actualmente como la República Democrática del Congo, Kenia, Níger y Siria; consulta la lista con tu aerolínea."
   },
   {
    "q": "¿Puedo llevar mis medicamentos a Egipto?",
@@ -213,6 +213,10 @@
   {
    "label": "EgyMonuments (Ministerio de Turismo y Antigüedades): preguntas frecuentes",
    "supports": "Canales oficiales de reserva de entradas a monumentos (la plataforma, la aplicación Experience Egypt, las taquillas in situ); se aceptan Visa y Mastercard."
+  },
+  {
+   "label": "EgyptAir: requisitos sanitarios para los pasajeros (aviso de 2024)",
+   "supports": "El aviso del 3 de octubre de 2024 menciona otra lista de polio (Afganistán, Malaui, Mozambique, Pakistán, Madagascar, RD del Congo) para los residentes y los visitantes de más de 4 semanas: las listas cambian y difieren según la fuente."
   }
  ],
  "airport": {
@@ -243,9 +247,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

@@ -33,7 +33,7 @@
    "title": "Rahanvaihto",
    "paragraphs": [
     "Yhdysvaltain dollarit ja eurot ovat helpoimmin vaihdettavat valuutat. Suuret pankit, rahanvaihtopisteet ja useimmat hotellit vaihtavat rahaa, ja lentoasemilla ja maarajoilla on rahanvaihtotiskejä. Vältä katuvaihtajia. Ilmoita yli JOD 10 000:n arvoinen käteinen ja arvoesineet Jordanian tullin rajat ylittävällä ilmoituslomakkeella saapuessasi.",
-    "Kertaviisumi maksaa JOD 40, joka maksetaan Jordanian dinaareina, ja se sallii kuukauden oleskelun. Lentoasemilla on rahanvaihtotiskejä ja pankkiautomaatteja, ja Saksan mukaan myös kortti kelpaa yleensä. Jos et käytä Jordan Passia, nosta tai vaihda JOD 40 ennen kuin menet jonoon. [Maahantulo-opas](jordan/entry-jordan) kertoo, milloin Jordan Pass korvaa viisumimaksun."
+    "Kertaviisumi maksaa JOD 40, joka maksetaan Jordanian dinaareina. Matkailijat saavat nykyään kolmen kuukauden oleskeluajan, joka leimataan rajalla. Lentoasemilla on rahanvaihtotiskejä ja pankkiautomaatteja, ja Saksan mukaan myös kortti kelpaa yleensä. Jos et käytä Jordan Passia, nosta tai vaihda JOD 40 ennen kuin menet jonoon. [Maahantulo-opas](jordan/entry-jordan) kertoo, milloin Jordan Pass korvaa viisumimaksun."
    ]
   },
   {
@@ -54,7 +54,7 @@
    "title": "Mitä maksetaan käteisellä",
    "paragraphs": [
     "**Maastapoistumisvero:** JOD 10 käteisellä jokaisella maarajalla lähtiessä; lentoasemilla sitä ei ole.",
-    "**Taksit:** keltaisissa takseissa on mittarit, joita ei aina käytetä klo 23:00 jälkeen; valkoiset service-taksit ovat yhteistakseja ja kulkevat yleensä kiinteitä reittejä. Queen Alian lentoasemalla taksihinnat vahvistaa Land Transport Regulatory Commission, ja ne on ilmoitettu taksitolpilla; Jordanian matkailuneuvoston mukaan kyyti Ammanin keskustaan maksaa noin JOD 15 ja kestää 30–45 minuuttia. Jordanian matkailuneuvosto ilmoittaa Sariyah Airport Express -bussin hinnaksi JOD 3, joten pidä pieniä dinaariseteleitä ensimmäistä kyytiä varten. [Liikenneopas](jordan/transport-jordan) kertoo kaupunkien välisistä busseista ja takseista.",
+    "**Taksit:** keltaisissa takseissa on mittarit, joita ei aina käytetä klo 23:00 jälkeen; valkoiset service-taksit ovat yhteistakseja ja kulkevat yleensä kiinteitä reittejä. Queen Alian lentoasemalla taksihinnat vahvistaa Land Transport Regulatory Commission, ja ne on ilmoitettu taksitolpilla; viranomaisen julkaiseman taulukon mukaan kyyti Ammanin keskustaan, Jabal Ammaniin ja Jabal al-Husseiniin maksaa JOD 21,50, mutta ratkaiseva on taksitolpalla ilmoitettu hinta. Sariyah Airport Express -bussi maksaa JOD 3,40 ja hyväksyy Visa-kortit; pidä silti mukana myös pieniä dinaariseteleitä. [Liikenneopas](jordan/transport-jordan) kertoo kaupunkien välisistä busseista ja takseista.",
     "**Basaarit, katuruoka ja pienet kaupat:** käteistä dinaareina, mieluiten pieninä seteleinä.",
     "**Sakot:** Iso-Britannian mukaan poliisi määrää liikennerikkomuksista paikan päällä sakkoja JOD 15–150."
    ]
@@ -134,7 +134,7 @@
   },
   {
    "label": "Ison-Britannian ulkoministeriö (FCDO): Jordanian maahantulovaatimukset",
-   "supports": "Maastapoistumisvero JOD 10 käteisellä kaikilla maarajoilla; rajalla yleensä pankkiautomaatteja."
+   "supports": "Maastapoistumisvero JOD 10 käteisellä kaikilla maarajoilla; rajalla yleensä pankkiautomaatteja. Kertaviisumi JOD 40, voimassa 3 kuukautta; jatkettavissa verkossa enintään 6 kuukauteen; HIV-testi yli 30 päivän oleskelulle."
   },
   {
    "label": "Kanadan hallitus: Jordanian matkustustiedote",
@@ -167,6 +167,18 @@
   {
    "label": "Jordan Tourism Board: lentoasemat",
    "supports": "Queen Alian kansainvälinen lentoasema 35 km Ammanista etelään; taksi Ammanin keskustaan noin 30-45 minuuttia ja noin JOD 15; bussit puolen tunnin välein. Sariyah-bussin lippu JOD 3."
+  },
+  {
+   "label": "Jordanian sisäministeriö: rajalla myönnetään kolmen kuukauden oleskelu (uutinen, arabiaksi)",
+   "supports": "Ulkomaalaisille, jotka saapuvat rajanylityspaikoilla, myönnetään kuukauden sijaan kolmen kuukauden tilapäinen oleskelu, joka merkitään passiin rajalla, paitsi työviisumilla saapuville; aiemmin kuukausi sekä kahden kuukauden jatko poliisiasemalla."
+  },
+  {
+   "label": "Sariyah Express: Airport Express",
+   "supports": "Lippu JOD 3,4 matkustajalta, Visa-maksu mahdollinen; aikataulu sivulla; perjantaisin tunnin välein."
+  },
+  {
+   "label": "Land Transport Regulatory Commission: lentoasemataksien hinnat (arabiankielinen PDF)",
+   "supports": "Kiinteä lentoasemataksin hinta JOD 21,5 Suur-Ammaniin (keskusta, Jabal Amman, Jabal al-Hussein ja muut kaupunginosat), JOD 19 Sahabiin, Khirbetiin, Naouriin, Yadoudaan ja Marj al-Hamamiin; PDF päivätty helmikuussa 2018."
   }
  ],
  "airport": {
@@ -198,7 +210,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

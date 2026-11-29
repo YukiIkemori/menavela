@@ -1,7 +1,7 @@
 {
  "lang": "sv",
  "source": "fujairah-and-east-coast",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Fujairah och östkusten",
  "province": "Fujairah",
  "title": "Fujairah och östkusten: två nätter vid stranden, Snoopy Island och Al Bidya",
@@ -47,7 +47,7 @@
   {
    "title": "Khor Fakkan: Corniche, souken och dammen",
    "paragraphs": [
-    "Khor Fakkan, en stad i Sharjah där Hajarbergen möter havet, är stoppet längs kustvägen söder om Al Aqah. Dess Corniche löper tre kilometer längs stranden. Mitt på Corniche faller ett vattenfall mer än 40 meter genom kanaler som huggits ut i berget, med en friluftsamfiteater bredvid. Efter solnedgången lyses vattenfallet upp i skiftande färger. Stranden är öppen dygnet runt, men bad är bara tillåtet fram till solnedgången, och vattnet blir djupt snabbt på sina ställen. Olja som läckt från ett tankfartyg stängde några stränder i Khor Fakkan, och flera är fortfarande stängda medan saneringen pågår; följ skyltarna på stranden och de lokala myndigheternas besked om när stränderna öppnar igen, som vår [guide till hälsa och säkerhet](uae/health-and-safety-uae) förklarar.",
+    "Khor Fakkan, en stad i Sharjah där Hajarbergen möter havet, är stoppet längs kustvägen söder om Al Aqah. Dess Corniche löper tre kilometer längs stranden. Mitt på Corniche faller ett vattenfall mer än 40 meter genom kanaler som huggits ut i berget, med en friluftsamfiteater bredvid. Efter solnedgången lyses vattenfallet upp i skiftande färger. Stranden är öppen dygnet runt, men bad är bara tillåtet fram till solnedgången, och vattnet blir djupt snabbt på sina ställen. Olja som läckt från ett tankfartyg stängde några stränder i Khor Fakkan. Sharjah öppnade alla sina stränder igen den 12 november 2026 efter saneringen; följ skyltarna på stranden den dagen, som vår [guide till hälsa och säkerhet](uae/health-and-safety-uae) förklarar.",
     "Souk Sharq, några steg från Corniche, är en marknad i traditionell stil som restaurerades 2018. Den har mer än 80 butiker och hantverksverkstäder som säljer hantverk, parfym och souvenirer, och kaféer som serverar arabiskt kaffe och emiratiska rätter. Ett hantverksmuseum i närheten visar båtbygge, snickeri och skrädderi. Souken är öppen dagligen från 09:00 till 13:00 och från 16:00 till 23:00, och den är som bäst på kvällen, när lyktorna är tända.",
     "Inåt landet ligger Al Rafisah Dam, en reservoar mellan branta berg, byggd på 1980-talet och omgjord 2020. Den har en promenadväg längs sjön, kajaker och elbåtar att hyra och vandringsleder upp i de omgivande bergen. Dammen är öppen dygnet runt och anläggningarna från 08:00 till 22:00. Ovanför bukten ligger rastplatsen Al Suhub Rest Area på en topp som är mer än 600 meter hög. Byggnaden är formad som ett flygande tefat, med ett kafé och terrasser som blickar ner över staden och hamnen."
    ]
@@ -236,6 +236,10 @@
   {
    "label": "KAYAK: Sandy Beach Hotel and Resort",
    "supports": "Lägsta pris per natt som visas: från AED 308 per natt inklusive avgifter."
+  },
+  {
+   "label": "Sharjah24 (Sharjahs regerings mediebyrå): Sharjah öppnar stränderna igen efter saneringen av oljeutsläppet, 12 november 2026",
+   "supports": "Sharjahs regerings mediebyrå meddelade att emiratets stränder öppnas igen efter att oljeutsläppet har begränsats och sanerats; stränderna och havsmiljön är säkra för allmänheten och för fritidsaktiviteter till havs; övervakningen fortsätter dygnet runt."
   }
  ],
  "airport": {
@@ -266,9 +270,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

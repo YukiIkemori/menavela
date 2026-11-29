@@ -5,14 +5,14 @@
  "name": "Oman på ti dage",
  "province": "Muscat, Ad Dakhiliyah, Ash Sharqiyah North og Ash Sharqiyah South",
  "title": "Oman på 10 dage: Muscat, bjergene, ørkenen og kysten",
- "description": "Ti dage i lejebil: Muscat, en nat på Jebel Akhdar, Nizwa med Bahla og Jebel Shams, en ørkenlejr, skildpadderne ved Sur og to sidste nætter i Muscat.",
+ "description": "Ti dage i lejebil: Muscat, en nat på Jebel Akhdar, Nizwa med Bahla og Jebel Shams, en ørkenlejr, en nat i skildpaddereservatet Ras al Jinz og Muscat igen.",
  "searchIntent": "Oman ti dage rejseplan, Oman 10 dages roadtrip, Muscat Jebel Akhdar Nizwa Bahla Jabrin Jebel Shams Wahiba Sands Sur Ras al Jinz Wadi Shab Daymaniyat-øerne, ni nætter, 4x4-lejebil, samlet budget for to",
  "intro": "Med ti dage får det nordlige Oman lov at ånde. Ruten er den klassiske rundtur fra [syvdagesplanen](oman/oman-7-days) med tre ting lagt til: en nat højt oppe på plateauet på [Jebel Akhdar](oman/jebel-akhdar) før Nizwa, en dag fra Nizwa til fortene i Bahla og Jabrin og til kløften ved Jebel Shams, og to sidste nætter i Muscat med en bådtur til Daymaniyat-øerne. Du kører i den samme lejebil fra lufthavnen hele vejen, og den skal have firehjulstræk eller være en elbil, så du kan køre op ad vejen til plateauet.",
- "answer": "Book ni nætter: to i Muscat, én på Jebel Akhdar, to i Nizwa, én i en lejr i Wahiba Sands, én i Sur og to mere i Muscat, med en lejebil med firehjulstræk eller en elbil fra lufthavnen i Muscat til hele turen. Book bilen, ørkenlejren og skildpaddebesøget ved Ras al Jinz først. Sultan Qaboos Grand Mosque opkræver et entrégebyr på OMR 8, og voksne turister (12 år og derover) betaler OMR 12 for aftenens skildpaddetur ved Ras al Jinz. På stedet betaler to voksne, der deler værelser i mellemklassen, fra omkring **OMR 428 pr. person, OMR 855 for to**, inklusive bådturen til Daymaniyat-øerne. Brændstof til ruten koster omkring OMR 24 pr. bil oveni, og en tur-retur-flyrejse fra London omkring OMR 280 pr. person, så turen kommer op på omkring OMR 720 pr. person med brændstof og fly. Jabrin-borgen opkræver sit eget gebyr i skranken.",
- "duration": "10 dage / 9 nætter: Muscat 2, Jebel Akhdar 1, Nizwa 2, Wahiba Sands 1, Sur 1, Muscat 2",
- "base": "Nat 1–2 i Muscat; nat 3 på Jebel Akhdar; nat 4–5 i Nizwa; nat 6 i en lejr i Wahiba Sands; nat 7 i Sur; nat 8–9 i Muscat (Shatti al Qurum)",
+ "answer": "Book ni nætter: to i Muscat, én på Jebel Akhdar, to i Nizwa, én i en lejr i Wahiba Sands, én i Ras al Jinz Turtle Reserve forbi Sur og to mere i Muscat, med en lejebil med firehjulstræk eller en elbil fra lufthavnen i Muscat til hele turen. Book bilen, ørkenlejren og værelset i Ras al Jinz Turtle Reserve først. Sultan Qaboos Grand Mosque opkræver et entrégebyr på OMR 8, og reservatets værelse inkluderer skildpaddeturene om aftenen og ved daggry, som for andre besøgende koster OMR 12 pr. voksen turist (12 år og derover). På stedet betaler to voksne, der deler værelser i mellemklassen, fra omkring **OMR 420 pr. person, OMR 839 for to**, inklusive bådturen til Daymaniyat-øerne. Brændstof til ruten koster omkring OMR 24 pr. bil oveni, og en tur-retur-flyrejse fra London omkring OMR 280 pr. person, så turen kommer op på omkring OMR 712 pr. person med brændstof og fly. Jabrin-borgen opkræver sit eget gebyr i skranken.",
+ "duration": "10 dage / 9 nætter: Muscat 2, Jebel Akhdar 1, Nizwa 2, Wahiba Sands 1, Ras al Jinz 1, Muscat 2",
+ "base": "Nat 1–2 i Muscat; nat 3 på Jebel Akhdar; nat 4–5 i Nizwa; nat 6 i en lejr i Wahiba Sands; nat 7 i Ras al Jinz Turtle Reserve forbi Sur; nat 8–9 i Muscat (Shatti al Qurum)",
  "season": "Læg turen mellem november og april: ørkenen og wadierne er hårde i sommervarmen, og fra maj til oktober sejler bådene stadig ud til revene ved Daymaniyat-øerne, men det er forbudt at gå i land på øerne. Wadierne kan blive oversvømmet efter kraftig regn mellem oktober og marts, så hold øje med vejrudsigten før dagene i Wadi Bani Khalid og Wadi Shab. Jebel Akhdar er meget køligere end kysten, så pak et varmt lag tøj til natten på plateauet.",
- "cta": "Reservér først 4x4'eren eller elbilen, ørkenlejren og skildpaddeturen ved Ras al Jinz, og derefter de seks hoteller i rækkefølge.",
+ "cta": "Reservér først 4x4'eren eller elbilen, ørkenlejren og værelset i Ras al Jinz Turtle Reserve, og derefter de andre hoteller i rækkefølge.",
  "stayText": "Book {places} i rutens rækkefølge, og giv lejren og hotellet på plateauet besked om, hvornår du ankommer. Værelsespriserne i budgettet er de laveste priser pr. nat inklusive gebyrer, som KAYAK viste for hvert hotel.",
  "keywords": [
   "Oman 10 dage",
@@ -26,9 +26,9 @@
   {
    "title": "Book de ni nætter i rækkefølge",
    "paragraphs": [
-    "Brug ét hotel pr. stop: **Muscat til nat 1–2**, **Jebel Akhdar til nat 3**, **Nizwa til nat 4–5**, **en ørkenlejr til nat 6**, **Sur til nat 7** og **Muscat igen til nat 8–9**. Dag 3, 4, 6, 7 og 8 er køredage; dag 10 er afrejse fra Muscat International Airport (MCT), ikke endnu en nat.",
+    "Brug ét hotel pr. stop: **Muscat til nat 1–2**, **Jebel Akhdar til nat 3**, **Nizwa til nat 4–5**, **en ørkenlejr til nat 6**, **Ras al Jinz Turtle Reserve til nat 7** efter en dag i Sur og **Muscat igen til nat 8–9**. Dag 3, 4, 6, 7 og 8 er køredage; dag 10 er afrejse fra Muscat International Airport (MCT), ikke endnu en nat.",
     "Lej bilen i lufthavnen til alle ni dage, og vælg en bil med firehjulstræk eller en elbil; SUV'en i budgettet nedenfor har ikke nødvendigvis firehjulstræk, så book en bil, der står opført som 4x4. Kontrolposten ved Birkat Al Mouz lukker kun biler med firehjulstræk og elbiler igennem til Jebel Akhdar. Book lejrens transfer fra hovedvejen, når du booker natten, for det sidste stykke går på sand; Storbritannien anbefaler firehjulstræk til kørsel i ørkenen. [Guiden til transport i Oman](oman/transport-oman) dækker billeje og kørekort. Uden for Muscat skal du holde øje med kameler og geder på vejen. Enhver mængde alkohol i blodet regnes som spirituskørsel.",
-    "Ét hotel til hvert stop: Crowne Plaza Muscat, Jabal Akhdar Hotel nær Saiq, Golden Tulip Nizwa, Arabian Oryx Camp i sandet, Best Western Sur og InterContinental Muscat ved Shatti al Qurum til de to sidste nætter. Budgettet nedenfor bruger den laveste pris pr. nat inklusive gebyrer, som KAYAK viste for hvert af dem.",
+    "Ét hotel til hvert stop: Crowne Plaza Muscat, Jabal Akhdar Hotel nær Saiq, Golden Tulip Nizwa, Arabian Oryx Camp i sandet, Ras al Jinz Turtle Reserves egne værelser og InterContinental Muscat ved Shatti al Qurum til de to sidste nætter. Budgettet nedenfor bruger den laveste pris pr. nat inklusive gebyrer, som KAYAK viste for hvert af dem.",
     "Canada fraråder alle ikke-nødvendige rejser til hele Oman, og Storbritannien advarer om, at regionale spændinger kan lukke luftrummet med kort varsel; de områder, som Frankrig og Tyskland fraråder (Salalah-regionen, Duqm, Musandam og grænsen til Yemen), ligger ikke på denne rute. Læs [sundhed og sikkerhed](oman/health-and-safety-oman) og din egen regerings rejsevejledning, før du booker."
    ]
   },
@@ -44,7 +44,7 @@
     "**Dag 4 — Ned til Nizwa:** fortet og souken. Overnatning: Nizwa.",
     "**Dag 5 — Jebel Shams, Bahla og Jabrin:** kløftens kant og Balcony Walk i morgenens kølighed, de to forter på vejen tilbage. Overnatning: Nizwa.",
     "**Dag 6 — Wadi Bani Khalid og Wahiba Sands.** Overnatning: ørkenlejr.",
-    "**Dag 7 — Sur og skildpadderne ved Ras al Jinz om aftenen.** Overnatning: Sur.",
+    "**Dag 7 — Sur og skildpadderne ved Ras al Jinz om aftenen.** Overnatning: Ras al Jinz Turtle Reserve.",
     "**Dag 8 — Kystvejen til Muscat:** Wadi Shab og Bimmah Sinkhole. Overnatning: Muscat.",
     "**Dag 9 — Bådtur til Daymaniyat-øerne** (november til april) eller Qurum og Royal Opera House. Overnatning: Muscat.",
     "**Dag 10 — Flyv hjem fra MCT.**"
@@ -76,13 +76,13 @@
    "title": "Dag 6–7: Wadi Bani Khalid, sandet og Sur",
    "paragraphs": [
     "**Dag 6.** **Wadi Bani Khalid** i de østlige Hajar-bjerge er en af de mest frugtbare dale i Oman: vandfald danner naturlige bassiner, og en sti fører videre til Muqal og dens grotte. Experience Oman angiver køreturen mellem Nizwa og Wahiba Sands til omkring 231 km og 4 timer og 44 minutter uden stoppet i wadien, så kør tidligt, så du har tid til en svømmetur i de største bassiner, anstændigt klædt. Kør derefter videre til Al Wasil i udkanten af **Wahiba Sands** og til Arabian Oryx Camp i nærheden. Klitterne breder sig over omkring 10.000 kvadratkilometer og skifter fra bleggul til rød og orange i løbet af dagen. [Guiden til Wahiba Sands](oman/wahiba-sands) sammenligner lejrene. Nat 6 er i lejren.",
-    "**Dag 7.** Efter solopgangen kører du til **Sur** på vejen mod Ras al Jinz, som Experience Oman placerer omkring 194 km og 4 timer og 41 minutter fra Wahiba Sands. Sur har længe været en af Arabiens store skibsbyggerhavne. Søfartsmuseet Fath Al Khair har det sidste traditionelle ghanjah-skib i Oman, og vagttårnet i Al Ayjah skuer ud over lystbådehavnen og dhow-værftet. Om aftenen kører du videre til **Ras al Jinz Turtle Reserve** lige efter Ras al Hadd, som Experience Oman placerer omkring 35 km fra Surs centrum. Det er det eneste lovlige sted at se skildpadder i Oman, og reservatets guider leder en tur hver nat: de fleste skildpadder lægger æg fra juni til oktober, færre kommer i land om vinteren, og maj til september er reservatets bedste måneder for nyklækkede unger. Natturen begynder kl. 21:00, og besøgende, der ikke bor i reservatet, skal være der senest kl. 20:30. Voksne turister (12 år og derover) betaler OMR 12, børn af turister betaler OMR 6, og børn under 6 år kommer gratis ind. Reservatet skriver, at tiderne kan ændre sig med sæsonen. Book turen gennem reservatets reservationskontor pr. telefon eller e-mail, så snart dine datoer ligger fast; morgenturen kl. 05:00 er lettest for gæster, der bor i reservatets egne værelser. Reservatets restaurant serverer en fast middagsmenu, og besøgscentret har åbent indtil 20:30. [Guiden til Sur og Ras al Jinz](oman/sur-and-ras-al-jinz) dækker reservatets egne værelser. Kør langsomt tilbage til Sur bagefter: det er turens eneste køretur efter mørkets frembrud. Overnatning i Sur, nat 7."
+    "**Dag 7.** Efter solopgangen kører du til **Sur** på vejen mod Ras al Jinz, som Experience Oman placerer omkring 194 km og 4 timer og 41 minutter fra Wahiba Sands. Sur har længe været en af Arabiens store skibsbyggerhavne. Søfartsmuseet Fath Al Khair har det sidste traditionelle ghanjah-skib i Oman, og vagttårnet i Al Ayjah skuer ud over lystbådehavnen og dhow-værftet. Sidst på eftermiddagen kører du videre, i dagslys, til **Ras al Jinz Turtle Reserve** lige efter Ras al Hadd, hvor du sover; Experience Oman placerer det omkring 35 km fra Surs centrum. Det er det eneste lovlige sted at se skildpadder i Oman, og reservatets guider leder en tur hver nat: de fleste skildpadder lægger æg fra juni til oktober, færre kommer i land om vinteren, og maj til september er reservatets bedste måneder for nyklækkede unger. Dit værelse inkluderer begge ture: natturen begynder kl. 21:00 og turen ved daggry kl. 05:00. Besøgende, der ikke bor i reservatet, betaler OMR 12 pr. voksen turist (12 år og derover) og OMR 6 pr. barn (børn under 6 år gratis), og disse besøgende skal være der senest kl. 20:30 eller kl. 04:45. Reservatet skriver, at tiderne kan ændre sig med sæsonen. Book værelset gennem reservatets reservationskontor pr. telefon eller e-mail, så snart dine datoer ligger fast, fordi resten af rejsen er planlagt omkring det. Reservatets restaurant serverer en fast middagsmenu, og besøgscentret har åbent indtil 20:30. At sove i reservatet betyder, at du ikke skal køre efter mørkets frembrud: Tyskland fraråder kørsel uden for Muscat i mørke, når kameler går ud på uoplyste veje. Hvis reservatet er fuldt, så tag et værelse i Sur, og se [guiden til Sur og Ras al Jinz](oman/sur-and-ras-al-jinz): turen slutter så med 35 km kørsel tilbage i mørke, så kør enten meget langsomt, eller spring turen over. Overnatning i reservatet, nat 7."
    ]
   },
   {
    "title": "Dag 8–10: Wadi Shab, Daymaniyat-øerne og hjem",
    "paragraphs": [
-    "**Dag 8 — kystvejen.** Kør nordpå til **Wadi Shab**. En lille båd sejler over floden ved mundingen (en lille billetpris, der også dækker turen tilbage; hav kontanter med til den), og en sti fører mellem bjergene forbi naturlige bassiner til en grotte med et vandfald indeni. Du når vandfaldet ved at svømme gennem en smal åbning, så du skal kunne svømme lidt og have sko, du både kan gå og svømme i. Wadi Shab ligger omkring 170 km fra Muscat International Airport, og Experience Oman angiver Ras al Jinz, 35 km efter Sur, til omkring 248 km og 3 timer og 11 minutter fra Muscat. Stop for en svømmetur i **Bimmah Sinkhole**, og fortsæt derefter til Muscat; med de to stop er det en hel dag. Tjek ind på InterContinental Muscat. Overnatning i Muscat, nat 8.",
+    "**Dag 8 — kystvejen.** Kør tilbage gennem Sur og nordpå til **Wadi Shab**. En lille båd sejler over floden ved mundingen (en lille billetpris, der også dækker turen tilbage; hav kontanter med til den), og en sti fører mellem bjergene forbi naturlige bassiner til en grotte med et vandfald indeni. Du når vandfaldet ved at svømme gennem en smal åbning, så du skal kunne svømme lidt og have sko, du både kan gå og svømme i. Wadi Shab ligger omkring 170 km fra Muscat International Airport, og Experience Oman angiver Ras al Jinz, 35 km efter Sur, til omkring 248 km og 3 timer og 11 minutter fra Muscat. Stop for en svømmetur i **Bimmah Sinkhole**, og fortsæt derefter til Muscat; med de to stop er det en hel dag. Tjek ind på InterContinental Muscat. Overnatning i Muscat, nat 8.",
     "**Dag 9 — Daymaniyat-øerne.** **Naturreservatet Daymaniyat-øerne** er en gruppe på ni øer 16–18 km ud for kysten mellem Seeb og Barka, som har været fredet siden 1996. Havfugle yngler på øerne, havskildpadder lægger æg på strandene, og koralrev omkranser dem. SeaOmans fælles snorkeltur sejler fra Al Mouj Marina kl. 08:30 og er tilbage kl. 13:00: omkring 45 minutter med båd hver vej og to stop ved revet på omkring en time. Den koster OMR 27 pr. voksen og OMR 19 pr. barn plus miljømyndighedens (Environment Authority) tilladelse for hver gæst (OMR 3 for en udenlandsk voksen, OMR 1 for et barn under 16 år), som lægges til, når du booker, mindst 15 timer i forvejen. Det er forbudt at gå i land på øerne fra begyndelsen af maj til slutningen af oktober; bådene sejler stadig snorklere ud til revene i den periode. Hvis havet er for uroligt, eller du hellere vil blive på land, så tilbring dagen på Qurum Beach og ved Royal Opera House i stedet; spørg SeaOman, når du booker, hvad der sker med en tur, der aflyses på grund af vejret. Overnatning i Muscat, nat 9.",
     "**Dag 10 — flyv hjem.** Shatti al Qurum ligger på lufthavnssiden af byen, så et fly om morgenen eller ved middagstid er nemt at nå; aflevér bilen i MCT."
    ]
@@ -90,17 +90,17 @@
   {
    "title": "Hvad ti dage i Oman koster i alt",
    "paragraphs": [
-    "**Fra omkring OMR 428 pr. person, OMR 855 for to**, for ti dage og ni nætter i mellemklassen. Det dækker de ni nætter, tre måltider om dagen, lejebilen, de entréer, der er nævnt i planen, bådturen til Daymaniyat-øerne og en buffer på 10 % til snacks, drikkepenge, båden i Wadi Shab (en lille billetpris, der også dækker turen tilbage; hav kontanter med til den) og et SIM-kort; Jabrin-borgen opkræver sit eget gebyr oveni. Brændstof koster omkring OMR 24 pr. bil: Experience Omans afstande for køredagene giver tilsammen omkring 1.060 km plus stigningen op til Jebel Akhdar, hvilket ved 10 liter pr. 100 km, vores skøn for en SUV, kræver omkring 106 liter M91-benzin til OMR 0,229 pr. liter. Med brændstof koster turen omkring OMR 440 pr. person, OMR 880 for to. En tur-retur-flyrejse fra London kostede i gennemsnit omkring GBP 550 pr. person på KAYAK i de seneste 12 måneder, omkring OMR 280, så det samlede beløb med flyrejsen er omkring OMR 720 pr. person.",
+    "**Fra omkring OMR 420 pr. person, OMR 839 for to**, for ti dage og ni nætter i mellemklassen. Det dækker de ni nætter, tre måltider om dagen, lejebilen, de entréer, der er nævnt i planen, bådturen til Daymaniyat-øerne og en buffer på 10 % til snacks, drikkepenge, båden i Wadi Shab (en lille billetpris, der også dækker turen tilbage; hav kontanter med til den) og et SIM-kort; Jabrin-borgen opkræver sit eget gebyr oveni. Brændstof koster omkring OMR 24 pr. bil: Experience Omans afstande for køredagene giver tilsammen omkring 1.060 km plus stigningen op til Jebel Akhdar, hvilket ved 10 liter pr. 100 km, vores skøn for en SUV, kræver omkring 106 liter M91-benzin til OMR 0,229 pr. liter. Med brændstof koster turen omkring OMR 432 pr. person, OMR 863 for to. En tur-retur-flyrejse fra London kostede i gennemsnit omkring GBP 550 pr. person på KAYAK i de seneste 12 måneder, omkring OMR 280, så det samlede beløb med flyrejsen er omkring OMR 712 pr. person.",
     "Modellen er to voksne, der deler et dobbeltværelse eller et værelse med to enkeltsenge. Værelsespriserne er den laveste pris pr. nat inklusive gebyrer, som KAYAK viste for hvert hotel den 28. november 2026, så dine datoer vil give andre priser. Bilen er prissat ud fra Discover Cars' tilbud i lufthavnen i Muscat samme dag. Dollarpriser er omregnet med omkring USD 2,60 pr. rial, den kurs Experience Oman angiver.",
-    "**For to:** værelser OMR 260; mad OMR 240; billeje OMR 145; seværdigheder og bådturen OMR 132; buffer på 10 % OMR 78.",
-    "Værelser: Crowne Plaza Muscat fra USD 58 pr. nat, Jabal Akhdar Hotel fra USD 55, Golden Tulip Nizwa fra USD 61, Arabian Oryx Camp fra USD 144 (KAYAK angiver morgenbuffet i prisen), Best Western Sur fra USD 61 og InterContinental Muscat fra USD 90, omkring USD 678 for de ni nætter. Mad koster omkring OMR 12 om dagen pr. person, vores skøn for en morgenmad på café, en lokal frokost og en middag på restaurant; på natten i lejren går morgenmadspengene til middagen i lejren. Bilen er en mellemstor SUV som en Peugeot 3008 til omkring USD 42 om dagen, som Discover Cars viste den i lufthavnen, i ni dage (omkring USD 378). Samme side angiver den gennemsnitlige dagspris for alle biler dér til USD 42 i januar og USD 50 i december, den dyreste måned. Disse SUV'er har ikke nødvendigvis firehjulstræk. Denne rute kræver en bil med firehjulstræk eller en elbil, som kan koste mere, så book en sådan, og læs bilposten og totalerne som minimumsbeløb. Seværdigheder pr. person er storemoskeen (OMR 8), Nationalmuseet (OMR 5), Bait Al Zubair (OMR 3), Nizwa-fortet (OMR 5 for udenlandske voksne), Bahla-fortet (OMR 3) og skildpaddeturen ved Ras al Jinz (OMR 12 for voksne turister), i alt OMR 36 pr. person; Jabrin-borgen drives af et privat selskab og opkræver sit eget gebyr i skranken, som kommer oveni. Dagen ved Daymaniyat-øerne er SeaOmans fælles snorkeltur til OMR 27 pr. voksen plus tilladelsen til OMR 3, OMR 60 for to. [Guiden til, hvad en rejse til Oman koster](oman/oman-trip-cost) prissætter syvdagesrundturen på tre niveauer."
+    "**For to:** værelser OMR 270; mad OMR 240; billeje OMR 145; seværdigheder og bådturen OMR 108; buffer på 10 % OMR 76.",
+    "Værelser: Crowne Plaza Muscat fra USD 58 pr. nat, Jabal Akhdar Hotel fra USD 55, Golden Tulip Nizwa fra USD 61, Arabian Oryx Camp fra USD 144 (KAYAK angiver morgenbuffet i prisen), Ras al Jinz Turtle Reserve fra USD 84 (med morgenmad og begge skildpaddeture) og InterContinental Muscat fra USD 90, omkring USD 701 for de ni nætter. Mad koster omkring OMR 12 om dagen pr. person, vores skøn for en morgenmad på café, en lokal frokost og en middag på restaurant; på natten i lejren går morgenmadspengene til middagen i lejren. Bilen er en mellemstor SUV som en Peugeot 3008 til omkring USD 42 om dagen, som Discover Cars viste den i lufthavnen, i ni dage (omkring USD 378). Samme side angiver den gennemsnitlige dagspris for alle biler dér til USD 42 i januar og USD 50 i december, den dyreste måned. Disse SUV'er har ikke nødvendigvis firehjulstræk. Denne rute kræver en bil med firehjulstræk eller en elbil, som kan koste mere, så book en sådan, og læs bilposten og totalerne som minimumsbeløb. Seværdigheder pr. person er storemoskeen (OMR 8), Nationalmuseet (OMR 5), Bait Al Zubair (OMR 3), Nizwa-fortet (OMR 5 for udenlandske voksne) og Bahla-fortet (OMR 3), OMR 24 pr. person, med skildpaddeturene inkluderet i reservatets værelsespris; Jabrin-borgen drives af et privat selskab og opkræver sit eget gebyr i skranken, som kommer oveni. Dagen ved Daymaniyat-øerne er SeaOmans fælles snorkeltur til OMR 27 pr. voksen plus tilladelsen til OMR 3, OMR 60 for to. [Guiden til, hvad en rejse til Oman koster](oman/oman-trip-cost) prissætter syvdagesrundturen på tre niveauer."
    ]
   }
  ],
  "faqs": [
   {
    "q": "Betyder ti dage i Oman ni nætter?",
-   "a": "Ja: to i Muscat, én på Jebel Akhdar, to i Nizwa, én i en ørkenlejr, én i Sur og to mere i Muscat. Du flyver hjem på dag 10."
+   "a": "Ja: to i Muscat, én på Jebel Akhdar, to i Nizwa, én i en ørkenlejr, én i Ras al Jinz Turtle Reserve og to mere i Muscat. Du flyver hjem på dag 10."
   },
   {
    "q": "Har jeg virkelig brug for firehjulstræk?",
@@ -120,7 +120,7 @@
   },
   {
    "q": "Skal jeg have visum til Oman?",
-   "a": "Statsborgere fra de mere end 100 lande og regioner, som Oman har på sin liste, kan opholde sig op til 14 dage uden visum. Til et længere ophold, eller hvis dit land ikke står på listen, skal du før afrejsen søge om det usponsorerede turist-e-visum på evisa.rop.gov.om: OMR 20 for et ophold på op til 30 dage. Læs [guiden til indrejse i Oman](oman/entry-oman), før du booker flyrejsen."
+   "a": "Statsborgere fra de mere end 100 lande og regioner, som Oman har på sin liste, kan opholde sig op til 14 dage uden visum. Til et længere ophold skal du før afrejsen søge om det usponsorerede turist-e-visum på evisa.rop.gov.om: OMR 20 for et ophold på op til 30 dage. Hvis dit land ikke står på listen, så besvar først spørgsmålene om berettigelse på den side, fordi nogle nationaliteter skal have et sponsoreret visum. Læs [guiden til indrejse i Oman](oman/entry-oman), før du booker flyrejsen."
   }
  ],
  "food": [
@@ -179,8 +179,8 @@
    "note": "Nat 6; en lejr nær Al Wasil i udkanten af sandet. KAYAK viste den fra USD 144 pr. nat inklusive gebyrer."
   },
   {
-   "name": "Best Western Sur",
-   "note": "Nat 7; inde i byen, basen for aftenturen til skildpaddestranden ved Ras al Jinz. KAYAK viste det fra USD 61 pr. nat inklusive gebyrer."
+   "name": "Ras Al Jinz Turtle Reserve",
+   "note": "Nat 7; værelser ved skildpaddestranden med morgenmad og skildpaddeturene om aftenen og ved daggry i prisen, så turen slutter uden kørsel i mørke. KAYAK viste det fra USD 84 pr. nat inklusive gebyrer den 28. november 2026."
   },
   {
    "name": "InterContinental Muscat",
@@ -238,7 +238,7 @@
   },
   {
    "label": "Ras Al Jinz Turtle Reserve: Turtle Viewing",
-   "supports": "Priser for turistgæster OMR 12 pr. voksen (12 år og derover), OMR 6 pr. barn på 6–12 år, under 6 år gratis; nattur fra kl. 21:00 med ankomst senest kl. 20:30 for besøgende, der ikke bor i reservatet; tiderne kan ændre sig afhængigt af sæsonen; det eneste lovlige sted at se skildpadder i Oman. Morgentur fra kl. 05:00; bedste tid for nyklækkede unger fra maj til september; individuelle bookinger gennem reservationsafdelingen pr. telefon eller e-mail."
+   "supports": "Priser for turistgæster OMR 12 pr. voksen (12 år og derover), OMR 6 pr. barn på 6–12 år, under 6 år gratis; nattur fra kl. 21:00 med ankomst senest kl. 20:30 for besøgende, der ikke bor i reservatet; tiderne kan ændre sig afhængigt af sæsonen; det eneste lovlige sted at se skildpadder i Oman. Morgentur fra kl. 05:00; bedste tid for nyklækkede unger fra maj til september; individuelle bookinger gennem reservationsafdelingen pr. telefon eller e-mail; værelsespriserne for gæster, der bor i reservatet, inkluderer skildpaddeturene ved daggry og om aftenen; ankomst til morgenturen senest kl. 04:45 for besøgende, der ikke bor i reservatet."
   },
   {
    "label": "Ras Al Jinz Turtle Reserve: Facilities",
@@ -427,6 +427,14 @@
   {
    "label": "Oman Observer: Wadi Shab tourist area, what visitors can expect now (25. oktober 2023)",
    "supports": "Afhængigt af vandstanden sejler de besøgende med båd fra parkeringspladsen over til den anden side for en symbolsk pris, der også dækker turen tilbage."
+  },
+  {
+   "label": "Tysklands udenrigsministerium: rejse- og sikkerhedsråd for Oman (på tysk)",
+   "supports": "Højere ulykkesrisiko uden for Stor-Muscat, især i mørke, delvis på grund af frit omstrejfende kameler; råd om at undgå kørsel uden for Muscat i mørke (status 29. november 2026)"
+  },
+  {
+   "label": "KAYAK: Ras Al Jinz Turtle Reserve",
+   "supports": "Tilbud fra USD 84 pr. nat, pris pr. nat inklusive gebyrer, 2 gæster, 1 værelse for Ras Al Jinz Turtle Reserve (oversigten læst den 28. november 2026)"
   }
  ],
  "airport": {
@@ -461,9 +469,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

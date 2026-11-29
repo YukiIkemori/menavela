@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "day-trips-from-dubai",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Päiväretket Dubaista",
  "province": "Dubai, Abu Dhabi, Sharjah, Fujairah ja Ras Al Khaimah",
  "title": "Päiväretket Dubaista: Abu Dhabi, Sharjah, Hatta, Al Ain ja rannikot",
@@ -77,7 +77,7 @@
    "paragraphs": [
     "Hajarvuorten takana Arabiemiirikunnat avautuu toiselle merelle, Omaninlahdelle, ja vuoret ovat aivan rantojen takana. Päivän palkinto on vesi Al Aqahissa, jossa **Snoopy Island** on lyhyen uintimatkan päässä hiekalta riutan ympäröimänä. Sandy Beach Hotel & Resort myy muille kuin hotellivieraille rannan päivälippua hintaan AED 150 arkipäivinä ja AED 175 lauantaina ja sunnuntaina, kello 09:00–18:00. Lähellä rantatien varrella seisoo pieni, kupolikattoinen **Al Bidyan moskeija**, maan vanhin.",
     "**Junalla.** Etihad Rail kulkee Dubai Stationilta Fujairahiin 69 minuutissa; hinnat koko verkossa alkavat AED 39:stä, ja lippuja myydään enintään neljä viikkoa etukäteen. **Bussilla.** RTA:n E700 lähtee e&:n bussiasemalta, joka on e&:n metroaseman vieressä vihreän linjan päässä, noin 1 tunnin 40 minuutin välein kello 07:30–22:30. Matka Fujairahin bussiasemalle kestää noin kaksi tuntia ja maksaa AED 30. Paluubussit lähtevät Fujairahista kello 05:00–20:00. Kummallakin tavalla saavut Fujairahin kaupunkiin, ja Al Aqah on Al Bidyan takana, joka on 35 km rannikkoa ylöspäin, joten viimeinen osuus kuljetaan taksilla: sovi hinta ennen kuin nouset kyytiin.",
-    "Tuon viimeisen osuuden vuoksi päivä julkisilla kulkuneuvoilla on tiukka, ja siksi vuokra-auto tai opastettu retki sopii tälle matkalle paremmin kuin muille. Säiliöaluksesta vuotanut öljy sulki joitakin rantoja Khor Fakkanissa, ja useat ovat yhä kiinni puhdistuksen jatkuessa, joten noudata rannan kylttejä sinä päivänä. Kahden yön kanssa rannikosta tulee rantaloma; [itärannikon oppaamme](uae/fujairah-and-east-coast) suunnittelee sen."
+    "Tuon viimeisen osuuden vuoksi päivä julkisilla kulkuneuvoilla on tiukka, ja siksi vuokra-auto tai opastettu retki sopii tälle matkalle paremmin kuin muille. Säiliöaluksesta vuotanut öljy sulki joitakin rantoja Khor Fakkanissa. Kaupunkia hallinnoiva Sharjah avasi kaikki rantansa uudelleen 12. marraskuuta 2026 puhdistuksen jälkeen; noudata rannoilla käyntipäivänäsi olevia kylttejä. Kahden yön kanssa rannikosta tulee rantaloma; [itärannikon oppaamme](uae/fujairah-and-east-coast) suunnittelee sen."
    ]
   },
   {
@@ -347,6 +347,10 @@
   {
    "label": "Britannian ulkoministeriö: Arabiemiirikuntien matkustusohjeet, varoitukset ja vakuutus",
    "supports": "Päivitetty 18. marraskuuta 2026: alueella suuri äkillisen kärjistymisen riski siitä lähtien, kun konflikti alkoi vuoden 2026 alussa; lentojen peruutukset, ilmatilan sulkemiset ja matkustushäiriöt mahdollisia lyhyellä varoitusajalla."
+  },
+  {
+   "label": "Sharjah24 (Sharjahin hallituksen mediatoimisto): Sharjah avaa rannat uudelleen öljyvuodon puhdistuksen jälkeen, 12. marraskuuta 2026",
+   "supports": "Sharjahin hallituksen mediatoimisto ilmoitti emiraatin rantojen avaamisesta uudelleen öljyvuodon rajaamisen ja puhdistamisen jälkeen; rannat ja meriympäristö ovat turvallisia yleisölle ja vesiharrastuksille; ympärivuorokautinen seuranta jatkuu."
   }
  ],
  "airport": {
@@ -373,8 +377,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

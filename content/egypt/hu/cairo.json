@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "source": "cairo",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Kairó",
  "province": "Kairó",
  "title": "Kairó: iszlám Kairó, kopt Kairó és a múzeumok három éjszaka alatt",
@@ -49,7 +49,7 @@
    "paragraphs": [
     "Ó-Kairó **Fusztátból** nőtt ki, Egyiptom első iszlám fővárosából, amelyet Amr ibn al-Ász alapított a 640–641-es hódítás után. A metró elviszi oda: az 1-es vonal Mar Girgis állomása a Függő templom és a Szent György-templom mellett van. **A Függő templom** a nevét a fekvésének köszönheti, mivel Ó-Kairó római erődjének romjaira épült. Belül három sor márványoszlop, Noé bárkájára emlékeztető fatető és egy tíz oszlopon álló, tizenegyedik századi márvány szószék keretezi az ikonokkal borított falakat; a legrégebbi ikonok a tizenötödik századból valók. Naponta 09:00-tól 16:00-ig tart nyitva.",
     "A templom közelében az 1910-ben megnyílt **Kopt Múzeum** őrzi a világ legnagyobb kopt művészeti gyűjteményét: kolostorokból és templomokból származó fafaragásokat, ikonokat, díszített kéziratokat és freskókat. A jegy egy külföldi felnőttnek EGP 280, egy diáknak EGP 140. A múzeum naponta 09:00-tól 17:00-ig tart nyitva. Szintén Ó-Kairóban áll a **Ben Ezra zsinagóga**, Egyiptom legrégebbi zsinagógája, amelynek hékhálját gyöngyház berakás díszíti. Raktárhelyisége, a kairói geniza 850 év dokumentumait őrizte, amelyek ma a világ különböző könyvtáraiban vannak. A zsinagóga naponta 09:00-tól 16:00-ig tart nyitva. **Az Amr ibn al-Ász-mecset**, Fusztát első épülete, huszadik századi rekonstrukcióként maradt fenn.",
-    "**Az Egyiptomi Civilizáció Nemzeti Múzeuma (NMEC)**, szintén Fusztátban, Egyiptom történetét meséli el az őskortól napjainkig. A **Királyi Múmiák Galériája** azt a 22 királyi múmiát mutatja be, amelyeket 2021-ben egy televízióban közvetített felvonulással szállítottak át ide az Egyiptomi Múzeumból. A jegy egy külföldi felnőttnek EGP 550, egy diáknak EGP 300. A múzeum naponta 09:00-tól 17:00-ig, este pedig ismét 18:00-tól 21:00-ig tart nyitva; az utolsó jegyeket 20:00-kor adják el."
+    "**Az Egyiptomi Civilizáció Nemzeti Múzeuma (NMEC)**, szintén Fusztátban, Egyiptom történetét meséli el az őskortól napjainkig. A **Királyi Múmiák Galériája** azt a 22 királyi múmiát mutatja be, amelyeket 2021-ben egy televízióban közvetített felvonulással szállítottak át ide az Egyiptomi Múzeumból. A jegy egy külföldi felnőttnek EGP 550, egy diáknak EGP 300. A múzeum naponta 09:00-tól 17:00-ig tart nyitva, az utolsó jegyeket 16:00-kor adják el. Csak pénteken nyit ki este ismét, 18:00-tól 21:00-ig; ekkor az utolsó jegyeket 20:00-kor adják el."
    ]
   },
   {
@@ -346,6 +346,10 @@
   {
    "label": "Experience Egypt (Egyiptomi Turisztikai Hatóság): hasznos információk",
    "supports": "A taxikban a törvény szerint működő taxiórának kell lennie; az út kezdetekor győződjön meg róla, hogy a taxióra be van kapcsolva."
+  },
+  {
+   "label": "NMEC: tervezze meg látogatását (nyitvatartás)",
+   "supports": "Szombattól csütörtökig 09:00–17:00, utolsó jegy 16:00-kor; pénteken 09:00–17:00 (utolsó jegy 16:00-kor) és 18:00–21:00 (utolsó jegy 20:00-kor)."
   }
  ],
  "airport": {
@@ -386,15 +390,15 @@
    "caption": "A Mohamed Ali-mecset a citadellán"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "2010 februárjában egy napra otthagytam a csoportos utamat, és bejártam Ó-Kairót. Az állomás keleti oldalán vannak a templomok. Megkérdeztem egy rendőrt a nyugati oldal utcáiról, és azt mondta, piszkosak, de biztonságosak. Szegényesek voltak és tele legyekkel, a halat dézsákból árulták a hőségben, és az emberek mindenütt barátságosak voltak velem. Később egy taxiórás taxiban, amellyel átszeltem a várost, leállították az órát, a sofőr folyton borravalót kért, és az út másfél óráig tartott. A visszaútra egy szállodából hívott taxi 40 perc alatt ért oda, és körülbelül harmadannyiba került.",
   "alt": "Utca Ó-Kairóban kékre festett, zárva tartó üzletekkel és egy kávézó előtt ülő férfiakkal"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

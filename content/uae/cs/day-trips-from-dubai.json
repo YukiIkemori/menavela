@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "day-trips-from-dubai",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Jednodenní výlety z Dubaje",
  "province": "Dubaj, Abú Dhabí, Šardžá, Fudžajra a Ras al-Chajma",
  "title": "Jednodenní výlety z Dubaje: Abú Dhabí, Šardžá, Hatta, Al Ajn a pobřeží",
@@ -77,7 +77,7 @@
    "paragraphs": [
     "Za pohořím Hadžar se SAE obracejí k jinému moři, Ománskému zálivu, a hory stojí těsně za plážemi. Odměnou dne je voda v Al Aqah, kde **Snoopy Island** leží kousek plavání od písku a kolem něj je útes. Sandy Beach Hotel & Resort prodává neubytovaným hostům denní vstupenku na pláž za AED 150 ve všední dny a AED 175 v sobotu a v neděli, od 09:00 do 18:00. U pobřežní silnice nedaleko stojí malá **mešita Al Bidya** s kupolemi, nejstarší v zemi.",
     "**Vlakem.** Etihad Rail jezdí ze stanice Dubai Station do Fudžajry za 69 minut, jízdné v celé síti začíná na AED 39 a jízdenky se prodávají až čtyři týdny předem. **Autobusem.** Linka E700 od RTA odjíždí z autobusového nádraží e&, vedle stanice metra e& na konci Zelené linky, zhruba každou 1 hodinu 40 minut od 07:30 do 22:30. Cesta na autobusové nádraží ve Fudžajře trvá asi dvě hodiny a stojí AED 30. Autobusy zpět odjíždějí z Fudžajry od 05:00 do 20:00. V obou případech přijedete do města Fudžajra a Al Aqah leží až za Al Bidya, která je 35 km dál po pobřeží, takže poslední úsek je taxi: cenu si dohodněte, než nastoupíte.",
-    "Kvůli tomuto poslednímu úseku je den veřejnou dopravou našponovaný a kvůli němu se na tento výlet hodí půjčené auto nebo organizovaný zájezd víc než na ostatní. Ropa uniklá z tankeru uzavřela některé pláže v Chor Fakkánu a několik jich je stále zavřených, zatímco pokračuje čištění, proto se v den návštěvy řiďte cedulemi na pláži. Se dvěma nocemi se z pobřeží stane pobyt u moře; plánuje ho náš [průvodce východním pobřežím](uae/fujairah-and-east-coast)."
+    "Kvůli tomuto poslednímu úseku je den veřejnou dopravou našponovaný a kvůli němu se na tento výlet hodí půjčené auto nebo organizovaný zájezd víc než na ostatní. Ropa uniklá z tankeru uzavřela některé pláže v Chor Fakkánu. Šardžá, pod kterou město spadá, po vyčištění 12. listopadu 2026 znovu otevřela všechny své pláže; v den návštěvy se řiďte cedulemi na pláži. Se dvěma nocemi se z pobřeží stane pobyt u moře; plánuje ho náš [průvodce východním pobřežím](uae/fujairah-and-east-coast)."
    ]
   },
   {
@@ -347,6 +347,10 @@
   {
    "label": "Britské ministerstvo zahraničí: cestovní doporučení pro SAE, varování a pojištění",
    "supports": "Aktualizováno 18. listopadu 2026: vysoké riziko náhlé eskalace v regionu od začátku konfliktu na začátku roku 2026; rušení letů, uzavírání vzdušného prostoru a narušení cestování jsou možné v krátkém předstihu."
+  },
+  {
+   "label": "Sharjah24 (Mediální úřad vlády Šardžá): Šardžá po vyčištění ropné skvrny znovu otevírá pláže, 12. listopadu 2026",
+   "supports": "Mediální úřad vlády Šardžá oznámil znovuotevření pláží emirátu po zadržení a odstranění ropné skvrny; pláže a mořské prostředí jsou bezpečné pro veřejnost i rekreační aktivity na moři; nepřetržité monitorování pokračuje."
   }
  ],
  "airport": {
@@ -373,8 +377,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "dead-sea",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Kuollutmeri",
  "province": "Balqa ja Madaba",
  "title": "Kuollutmeri: kelluminen, Wadi Mujib ja Ma'inin kuumat lähteet",
@@ -57,7 +57,7 @@
   {
    "title": "Kuolleellemerelle ja eteenpäin Petraan",
    "paragraphs": [
-    "Kuolleellemerelle ei kulje päivittäistä linja-autoa: JETTin reitillä Abdalista ja 7th Circlestä, hintaan JOD 10 aikuiselta, ei ollut myynnissä lähtöjä joulukuusta 2026 huhtikuuhun 2027. Tule vuokra-autolla, taksilla tai sovelluskyydillä, päiväretkellä Ammanista tai hotellisi järjestämällä kuljetuksella. Hotellit ovat noin 65 km:n päässä Queen Alian lentoasemalta tietä pitkin, minkä etäisyyden Kempinski Hotel Ishtar ilmoittaa omalle ajomatkalleen. Virallista ajoaikaa Ammanista tai lentoasemalta ei ole julkaistu: tarkista reitti karttasovelluksesta ennen lähtöä ja lähde niin, että saavut varhaiseen iltapäivään mennessä päivänvalossa. [Liikenneoppaamme](jordan/transport-jordan) kertoo autonvuokrauksesta ja liikennesäännöistä.",
+    "Kuolleellemerelle ei kulje päivittäistä linja-autoa: JETTin reitillä Abdalista ja 7th Circlestä, hintaan JOD 10 aikuiselta, ei ollut myynnissä lähtöjä joulukuulle 2026. JETT myy paikkoja vain noin kuukautta etukäteen, joten tarkista omat päiväsi osoitteesta jett.com.jo. Tule vuokra-autolla, taksilla tai sovelluskyydillä, päiväretkellä Ammanista tai hotellisi järjestämällä kuljetuksella. Hotellit ovat noin 65 km:n päässä Queen Alian lentoasemalta tietä pitkin, minkä etäisyyden Kempinski Hotel Ishtar ilmoittaa omalle ajomatkalleen. Virallista ajoaikaa Ammanista tai lentoasemalta ei ole julkaistu: tarkista reitti karttasovelluksesta ennen lähtöä ja lähde niin, että saavut varhaiseen iltapäivään mennessä päivänvalossa. [Liikenneoppaamme](jordan/transport-jordan) kertoo autonvuokrauksesta ja liikennesäännöistä.",
     "Kuolleeltamereltä [Petraan](jordan/petra) on noin 188 km ja noin kolme tuntia: etelään Dead Sea Highway -tietä Wadi Mujibin ohi ja sitten ylös Desert Highway -tielle. Lähde aamiaisen jälkeen, jotta koko ajomatka on päivänvalossa. Ranska neuvoo välttämään yöajoa muuten kuin pakottavasta syystä, erityisesti Kuolleenmeren tiellä. [Madaba ja Nebovuori](jordan/madaba-and-mount-nebo) sijaitsevat ylängölle palaavan nousun varrella, ja niistä saa luontevan puolen päivän käynnin tullessa tai lähtiessä."
    ]
   },
@@ -235,6 +235,10 @@
   {
    "label": "Petra News Agency: marraskuun 2026 polttoainehinnat",
    "supports": "Oktaani 90 -bensiinin hintakatto JOD 1,080 litralta marraskuussa 2026."
+  },
+  {
+   "label": "JETT: julkinen reittiluettelo (reaaliaikaiset aikataulutiedot)",
+   "supports": "Amman Daily Tours–Dead Sea ja Dead Sea–Abdali listattu hintaan JOD 10; listatut reitit eivät vahvista lähtöjä."
   }
  ],
  "airport": {
@@ -263,15 +267,15 @@
    "caption": "Aurinkosuojia Kuolleenmeren rannalla Jordanian puolella"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "Helmikuussa 2018 lähdin Kuolleellemerelle taksilla Ammanista sinä aamuna, jona laskeuduin, koska seuraavalle päivälle oli ennustettu sadetta. Käytin yleistä Amman Tourist Beach -rantaa, jossa oli uima-allas, säilytyslokerot ja suihkut. Vesi oli viileää, mutta pystyin menemään siihen, ja kehoni yksinkertaisesti kellui, vaikka kädet ja jalat olivat ilmassa. Maksoin siitä, että minut peitettiin mudalla, ja sen peseminen pois meressä kesti kauan. Yksi vesipisara kielellä oli paljon suolaisempi kuin odotin. Pudotin myös lokeroni avaimen mereen ja löysin sen pohjasta vasta pitkän etsimisen jälkeen, joten käytä taskua, jonka saa kiinni.",
   "alt": "Yuki Ikemori kelluu Kuolleessameressä kädet ja jalkaterät vedestä nostettuina"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

@@ -129,7 +129,7 @@
   "review": {
     "status": "published",
     "notes": [
-      "Writer stage 2026-11-28. Read with tools/readpage.py: GOV.UK entry requirements, warnings and insurance, and safety and security; travel.gc.ca UAE; Auswärtiges Amt UAE page (Stand 28.11.2026, unchanged since 13.11.2026); ICP news of 7 February 2023 on cash disclosure; Dubai Customs Passenger Customs Guide (version 6, 2025, PDF).",
+      "Writer stage 2026-11-28. Read with tools/readpage.py: GOV.UK entry requirements, warnings and insurance, and safety and security; travel.gc.ca UAE; Auswärtiges Amt UAE page (as of 28 November 2026, unchanged since 13 November 2026); ICP news of 7 February 2023 on cash disclosure; Dubai Customs Passenger Customs Guide (version 6, 2025, PDF).",
       "Read only through the WebFetch tool (a summarising fetcher, not readpage; quotes rest on its summary and should be re-read by the precheck): the UAE government portal visa-on-arrival page (beta.government.ae, the u.ae portal; curl connections to u.ae/government.ae drop at the proxy) and Smartraveller (renders by script). The portal's 30-day and 90-day country lists did not render in either tool, so the guide states no country's group from the UAE side; nationality rules come from the UK, Canadian, German and Australian advice only.",
       "Could not be opened: travel.state.gov (Cloudflare block) and ae.usembassy.gov (human-verification wall), so the guide says nothing specific about US passports; mofa.gov.ae mission visa pages (404/script shell); gdrfad.gov.ae (connection drop with curl; its FAQ was seen through WebFetch only and is not cited: it gives overstay fines of AED 100 a day plus AED 200, which are left out); mohap.gov.ae medicine-permit pages (script shell), so the MOHAP 5-working-day processing time, the three-month and one-month supply limits and the transit exemption rest on GOV.UK.",
       "Not used: fujairah.ae 'UAE visa on arrival' page, which still lists the UK, Canada, Ireland and the US in a 30-day group and gives Emirates prearranged-visa prices; it contradicts the current UK and Canadian advice (90 in 180) and looks like an old copy of Emirates text. Tobacco allowance: Germany says 400 cigarettes; the Dubai Customs guide (2025) says 200 cigarettes, which the guide uses, naming Dubai's airports. Abu Dhabi customs limits not read.",
@@ -258,7 +258,7 @@
     {
       "label": "Emirates: UAE visa information",
       "url": "https://www.emirates.com/english/before-you-fly/visa-passport-information/uae-visa-information/",
-      "supports": "Mexican passport: multiple-entry 180-day visit visa; 90-day group includes Australia, Brazil, Argentina, Chile and Colombia; Republic of Ireland in the 30-day group; 48-hour transit visa US$10 and 96-hour US$49 including VAT, for Emirates passengers, passport valid six months, apply at least four international working days before arrival.",
+      "supports": "Mexican passport: multiple-entry 180-day visit visa; 90-day group includes Australia, Brazil, Argentina, Chile and Colombia; Republic of Ireland in the 30-day group; transit visa US$10 for 48 hours and US$49 for 96 hours, including VAT, for Emirates passengers, passport valid six months, apply at least four international working days before arrival.",
       "checkedOn": "2026-11-29"
     },
     {

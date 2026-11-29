@@ -1,14 +1,14 @@
 {
  "lang": "es",
  "source": "morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Marruecos en 7 días",
  "province": "Marrakech-Safi, Draa-Tafilalet y Fez-Mequinez",
  "title": "Marruecos en 7 días: Marrakech, el Sáhara en Merzouga y Fez",
  "description": "Siete días y seis noches de Marrakech, por el Alto Atlas, a un campamento del desierto en Merzouga y hasta Fez: las noches, el circuito y los riads.",
  "searchIntent": "Planificar siete días en Marruecos de Marrakech a Fez con una noche en el Sáhara en Merzouga: noches, circuito por el desierto, hoteles y qué ver cada día",
  "intro": "Siete días bastan para las dos grandes medinas de Marruecos y una noche en el Sáhara, si viajas en un solo sentido. Aterrizas en Marrakech, cruzas el Alto Atlas por el puerto de Tizi n'Tichka hacia las kasbahs del sur, duermes una noche en ruta, en la parada que fije el operador, y después en un campamento entre las dunas del Erg Chebbi, en [Merzouga](morocco/merzouga-and-the-sahara), y terminas en [Fez](morocco/fes), desde donde vuelas a casa. Los tres días en carretera son el corazón del viaje, y lo más fácil es reservarlos como un solo circuito.",
- "answer": "Reserva seis noches: dos en Marrakech, dos en un circuito de tres días por el desierto de Marrakech a Fez y dos en Fez; después vuela a casa desde Fez el día 7. El circuito cubre las noches 3 y 4: una noche en ruta, en la parada que fije el operador, y una noche en un campamento del desierto en Merzouga. Reserva primero un vuelo de ida a Marrakech (RAK) y vuelta desde Fez (FEZ), y después el circuito; un circuito compartido de tres días de Marrakech a Fez figura en TourRadar desde unos USD 312 por persona. En Marrakech, el Jardin Majorelle cuesta MAD 170 la entrada general y vende sus entradas solo por internet. Para dos personas que comparten habitación, los siete días cuestan unos MAD 20.900 sobre el terreno, unos MAD 10.500 por persona: el circuito, cuatro noches en riad, el taxi del aeropuerto en Marrakech, las entradas de Marrakech, las comidas de todos los días, una tarjeta SIM para cada uno y un margen del 10 %. Los vuelos y el traslado al aeropuerto de Fez van aparte.",
+ "answer": "Reserva seis noches: dos en Marrakech, dos en un circuito de tres días por el desierto de Marrakech a Fez y dos en Fez; después vuela a casa desde Fez el día 7. El circuito cubre las noches 3 y 4: una noche en ruta, en la parada que fije el operador, y una noche en un campamento del desierto en Merzouga. Merzouga y sus campamentos del desierto quedan dentro de la franja de 20 km a lo largo de la frontera con Argelia en la que Canadá desaconseja todo viaje; otros gobiernos opinan distinto, así que consulta las recomendaciones de tu propio gobierno, tu seguro de viaje y la ubicación exacta del campamento antes de reservar. Reserva primero un vuelo de ida a Marrakech (RAK) y vuelta desde Fez (FEZ), y después el circuito; un circuito compartido de tres días de Marrakech a Fez figura en TourRadar desde unos USD 312 por persona. En Marrakech, el Jardin Majorelle cuesta MAD 170 la entrada general y vende sus entradas solo por internet. Para dos personas que comparten habitación, los siete días cuestan unos MAD 20.900 sobre el terreno, unos MAD 10.500 por persona: el circuito, cuatro noches en riad, el taxi del aeropuerto en Marrakech, las entradas de Marrakech, las comidas de todos los días, una tarjeta SIM para cada uno y un margen del 10 %. Los vuelos y el traslado al aeropuerto de Fez van aparte.",
  "duration": "7 días / 6 noches: Marrakech 2, circuito por el desierto 2 (una noche en ruta y después un campamento del desierto en Merzouga), Fez 2",
  "base": "Noches 1–2 en la medina de Marrakech; noche 3 en ruta, en la parada que fije el operador, y noche 4 en un campamento en las dunas del Erg Chebbi, ambas dentro del circuito; noches 5–6 en la medina de Fez",
  "season": "Lo mejor es de marzo a mayo y de septiembre a noviembre. En verano los días son muy calurosos en el desierto, y en invierno las noches en el campamento son frías, y puede nevar en el Tizi n'Tichka.",
@@ -303,7 +303,7 @@
   },
   {
    "label": "Gobierno de Canadá (travel.gc.ca): recomendaciones de viaje para Marruecos",
-   "supports": "Canadá desaconseja todo viaje a menos de 20 km de la frontera con Argelia."
+   "supports": "Evitar todo viaje a menos de 20 km de la frontera con Argelia (presencia militar, seguridad inestable, la frontera exacta es difícil de localizar); la frontera está cerrada."
   }
  ],
  "airport": {
@@ -334,8 +334,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

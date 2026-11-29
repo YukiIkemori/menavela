@@ -1,7 +1,7 @@
 {
  "lang": "sv",
  "source": "transport-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Transport i Turkiet",
  "province": "Istanbul, Nevşehir, Kayseri, Izmir, Denizli och Muğla",
  "title": "Transport i Turkiet: inrikesflyg, bussar, tåg och flygplatstransfer",
@@ -36,7 +36,7 @@
    "title": "Ankomst till IST eller SAW: resan in till stan",
    "paragraphs": [
     "| Från | Till gamla stan (Sultanahmet) | Pris |\n| --- | --- | --- |\n| Istanbuls flygplats (IST) | Havaists buss, Sultanahmetlinjen, till Çatladıkapı (Sultanahmet) | €8 |\n| Istanbuls flygplats (IST) | Tunnelbanan M11 österut till Gayrettepe, sedan stadens tunnelbana och spårvagn | M11: efter antal stationer, från TRY 37,40 till TRY 73,19. Stadens tunnelbana och spårvagn: TRY 46,20 per resa |\n| Sabiha Gökçen (SAW) | Tunnelbanan M4 till Kadıköy, sedan färjan till Eminönü | TRY 46,20 för tunnelbanan, TRY 65,21 för färjan |",
-    "**Istanbuls flygplats (IST)** ligger norr om staden. **Havaists** bussar avgår från plan −2 på 11 linjer. Sultanahmetlinjen kostar €8 och går via Şişhane och Eminönüs färjeläge till Çatladıkapı i Sultanahmet; bussarna tar kreditkort. Tunnelbanan **M11** går österut från flygplatsen till Gayrettepe, där den möter stadens tunnelbanenät; sedan 20 juni 2026 går den också västerut till Halkalı. Priset beror på antalet stationer, från TRY 37,40 till TRY 73,19: spärren drar det högsta priset och betalar tillbaka mellanskillnaden när du går ut.",
+    "**Istanbuls flygplats (IST)** ligger norr om staden. **Havaists** bussar avgår från plan −2 på 11 linjer. Sultanahmetlinjen kostar €8 och går via Şişhane och Eminönüs färjeläge till Çatladıkapı i Sultanahmet; bussarna tar kreditkort. Tunnelbanan **M11** går österut från flygplatsen till Gayrettepe, där den möter stadens tunnelbanenät; sedan 20 juni 2026 går den också västerut till Halkalı. Priset beror på antalet stationer, från TRY 37,40 till TRY 73,19: spärren drar det högsta priset när du går in. Staden betalar tillbaka mellanskillnaden bara på ett personligt Istanbulkart, så räkna med det högsta priset på ett kort som du köper på flygplatsen.",
     "**Sabiha Gökçen (SAW)** ligger i Pendik på den asiatiska sidan, 40 km från Kadıköy och 50 km från Taksim. Tunnelbanan **M4** går från flygplatsens egen station till Kadıköy, där stadens färjor går över till Eminönü; Havabus-bussar går till Kadıköy för TRY 300 och till Taksim för TRY 485.",
     "Båda tunnelbanorna, spårvagnarna, stadsbussarna och färjorna tar **Istanbulkart**. Kortet kostar TRY 165, och en fullprisresa kostar TRY 46,20 enligt stadens taxa som gäller sedan 20 juli 2026. Om du bara stannar några dagar ger biljetten ONgeç tio resor för TRY 530. Färjan Kadıköy–Eminönü kostar TRY 65,21 enligt samma taxa. Färjan är det trevligaste sättet att ta sig över Bosporen.",
     "Vill du ha en taxi beställer appen **BiTaksi** en taxi till dörren och tar kontanter, kort eller Istanbulkart. Sent på kvällen eller med tungt bagage är en taxi enklare än tunnelbanan. Vilken stadsdel du ska sova i står i vår [guide till var du ska bo](turkey/where-to-stay-turkey)."
@@ -341,9 +341,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

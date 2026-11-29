@@ -1,7 +1,7 @@
 {
  "lang": "no",
  "source": "health-and-safety-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Helse og sikkerhet i Egypt",
  "province": "Egypt",
  "title": "Er Egypt trygt? Reiseråd, varme, vann, svindel og forsikring",
@@ -53,7 +53,7 @@
    "title": "Vaksiner, malaria og medisinene du pakker",
    "paragraphs": [
     "Sjekk vaksinene dine minst 8 uker før turen, og bestill en time for reisehelseråd, helst fire til seks uker før du reiser. Basisvaksinene, blant annet mot meslinger, kusma og røde hunder, bør være oppdatert. Hepatitt A anbefales for de fleste reisende, og en oppfriskningsdose mot stivkrampe hvis den siste dosen ble tatt for mer enn ti år siden. Hepatitt B, rabies og tyfoidfeber er for noen reisende, avhengig av hvor lenge du blir og hva du skal gjøre, og en denguevaksine kan du diskutere med en lege eller sykepleier innen reisemedisin.",
-    "Det finnes ikke malaria: WHO erklærte Egypt malariafritt i 2024. Denguefeber forekommer, hovedsakelig langs kysten av Rødehavet rundt Hurghada og av og til i El Gouna og El Quseir, og spres av mygg som stikker om dagen, så bruk myggmiddel på stranden og ikke bare om kvelden. Det finnes heller ikke gulfeber i Egypt, men Egypt krever et vaksinasjonssertifikat mot gulfeber av reisende fra ni måneders alder som kommer fra et land med gulfeberrisiko eller fra Eritrea, Rwanda, Somalia, Tanzania eller Zambia, eller som har vært mer enn 12 timer i transitt der. Reisende som kommer fra Den demokratiske republikken Kongo, Kenya, Niger eller Syria, må vise en poliovaksinasjon gitt mellom 12 måneder og fire uker før innreise. [Innreiseguiden](egypt/entry-egypt) dekker de andre reglene ved grensen.",
+    "Det finnes ikke malaria: WHO erklærte Egypt malariafritt i 2024. Denguefeber forekommer, hovedsakelig langs kysten av Rødehavet rundt Hurghada og av og til i El Gouna og El Quseir, og spres av mygg som stikker om dagen, så bruk myggmiddel på stranden og ikke bare om kvelden. Det finnes heller ikke gulfeber i Egypt, men Egypt krever et vaksinasjonssertifikat mot gulfeber av reisende fra ni måneders alder som kommer fra et land med gulfeberrisiko eller fra Eritrea, Rwanda, Somalia, Tanzania eller Zambia, eller som har vært mer enn 12 timer i transitt der. Tysklands reiseråd ber reisende som kommer fra Den demokratiske republikken Kongo, Kenya, Niger eller Syria, om en poliovaksinasjon gitt mellom 12 måneder og fire uker før innreise. Listen endres, så har du vært i et land med poliotilfeller, bør du sjekke gjeldende regel med flyselskapet ditt. [Innreiseguiden](egypt/entry-egypt) dekker de andre reglene ved grensen.",
     "Rabies forekommer, hovedsakelig overført av hunder, så hold deg unna løshunder og løskatter, uansett hvor vennlige de ser ut. Etter et bitt, en kloring eller slikking på skadet hud bør du vaske såret med såpe og vann i omtrent 15 minutter og søke medisinsk hjelp så snart som mulig, selv om du er vaksinert. I Egypt er det bare offentlige sykehus og sentre, 317 i alt, som gir behandlingen etter eksponering, fem injeksjoner over fire uker.",
     "Det er med medisiner besøkende oftest får problemer. Noen reseptbelagte og reseptfrie medisiner er kontrollerte i Egypt og kan kreve tillatelse fra helsedepartementet før du kommer; narkotiske og psykotrope medisiner kan bli beslaglagt selv med den originale resepten. Tramadol regnes som en heroinerstatning og er helt forbudt, og CBD-produkter er også forbudt. Ha alle andre medisiner i originalemballasjen sammen med et brev fra legen din. Brevet nevner tilstanden og mengden du har med deg, og slår fast at medisinen er til personlig bruk. Medisiner som inneholder kortikosteroider, krever en resept på engelsk eller med arabisk oversettelse. Er du i tvil om en bestemt medisin, så spør Egypts ambassade eller konsulat i ditt land før du pakker den."
    ]
@@ -119,7 +119,7 @@
   },
   {
    "q": "Hvilke vaksiner trenger jeg til Egypt?",
-   "a": "Ingen vaksine er påkrevd hvis du kommer fra Europa eller Nord-Amerika. Hepatitt A og oppdatert stivkrampevaksine anbefales for de fleste reisende, og hepatitt B, rabies og tyfoidfeber for noen. Det finnes ikke malaria. Et gulfebersertifikat trengs bare etter opphold i et land med gulfeberrisiko eller i Eritrea, Rwanda, Somalia, Tanzania eller Zambia, og bevis på poliovaksine bare for reisende som kommer fra Den demokratiske republikken Kongo, Kenya, Niger eller Syria."
+   "a": "Ingen vaksine er påkrevd hvis du kommer fra Europa eller Nord-Amerika. Hepatitt A og oppdatert stivkrampevaksine anbefales for de fleste reisende, og hepatitt B, rabies og tyfoidfeber for noen. Det finnes ikke malaria. Et gulfebersertifikat trengs bare etter opphold i et land med gulfeberrisiko eller i Eritrea, Rwanda, Somalia, Tanzania eller Zambia, og bevis på poliovaksine for reisende som kommer fra land med poliotilfeller, som Tysklands reiseråd for tiden oppgir som Den demokratiske republikken Kongo, Kenya, Niger og Syria; sjekk listen med flyselskapet ditt."
   },
   {
    "q": "Kan jeg ta med medisinene mine til Egypt?",
@@ -213,6 +213,10 @@
   {
    "label": "EgyMonuments (departementet for turisme og antikviteter): ofte stilte spørsmål",
    "supports": "Offisielle bestillingskanaler for billetter til monumenter (plattformen, appen Experience Egypt, billettluker på stedet); Visa og Mastercard godtas."
+  },
+  {
+   "label": "EgyptAir: helsekrav for passasjerer (melding fra 2024)",
+   "supports": "Melding datert 3. oktober 2024 oppgir en annen polioliste (Afghanistan, Malawi, Mosambik, Pakistan, Madagaskar, DR Kongo) for innbyggere og besøkende som har oppholdt seg der i mer enn 4 uker: listene endres og varierer fra kilde til kilde."
   }
  ],
  "airport": {
@@ -243,9 +247,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

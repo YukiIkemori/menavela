@@ -1,7 +1,7 @@
 {
  "lang": "sv",
  "source": "dead-sea",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Döda havet",
  "province": "Balqa och Madaba",
  "title": "Döda havet: att flyta, Wadi Mujib och de varma källorna i Ma'in",
@@ -57,7 +57,7 @@
   {
    "title": "Att ta sig till Döda havet och vidare till Petra",
    "paragraphs": [
-    "Ingen daglig buss går till Döda havet: JETT:s linje från Abdali och 7th Circle, för JOD 10 per vuxen, hade inga avgångar till salu från december 2026 till april 2027. Kom med hyrbil, taxi eller appbil, på en dagstur från Amman eller med en transfer som ditt hotell ordnar. Hotellen ligger ungefär 65 km på väg från Queen Alia-flygplatsen, det avstånd som Kempinski Hotel Ishtar anger för sin egen bilresa. Ingen officiell körtid från Amman eller flygplatsen publiceras: kontrollera rutten i en kartapp innan du ger dig av, och åk så att du är framme senast tidigt på eftermiddagen i dagsljus. Vår [transportguide](jordan/transport-jordan) går igenom hyrbil och trafikreglerna.",
+    "Ingen daglig buss går till Döda havet: JETT:s linje från Abdali och 7th Circle, för JOD 10 per vuxen, hade inga avgångar till salu för december 2026. JETT säljer platser bara ungefär en månad i förväg, så kontrollera jett.com.jo för dina datum. Kom med hyrbil, taxi eller appbil, på en dagstur från Amman eller med en transfer som ditt hotell ordnar. Hotellen ligger ungefär 65 km på väg från Queen Alia-flygplatsen, det avstånd som Kempinski Hotel Ishtar anger för sin egen bilresa. Ingen officiell körtid från Amman eller flygplatsen publiceras: kontrollera rutten i en kartapp innan du ger dig av, och åk så att du är framme senast tidigt på eftermiddagen i dagsljus. Vår [transportguide](jordan/transport-jordan) går igenom hyrbil och trafikreglerna.",
     "Från Döda havet till [Petra](jordan/petra) är det ungefär 188 km och ungefär tre timmar: söderut längs Dead Sea Highway förbi Wadi Mujib och sedan upp till Desert Highway. Åk efter frukost så att hela bilresan sker i dagsljus. Frankrike avråder från bilkörning på natten utom av tvingande skäl, särskilt på vägen vid Döda havet. [Madaba och berget Nebo](jordan/madaba-and-mount-nebo) ligger på stigningen tillbaka upp till platån och blir en naturlig halvdag på vägen dit eller därifrån."
    ]
   },
@@ -235,6 +235,10 @@
   {
    "label": "Petra News Agency: bränslepriser för november 2026",
    "supports": "Takpris för 90-oktanig bensin i november 2026: JOD 1,080 per liter."
+  },
+  {
+   "label": "JETT: offentlig linjelista (data från livetidtabellen)",
+   "supports": "Amman Daily Tours–Döda havet och Döda havet–Abdali listade för JOD 10; listade linjer bekräftar inte avgångar."
   }
  ],
  "airport": {
@@ -263,15 +267,15 @@
    "caption": "Parasoller på en strand vid Döda havet på den jordanska sidan"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "I februari 2018 åkte jag taxi från Amman till Döda havet samma morgon som jag landade, eftersom det väntades regn nästa dag. Jag gick till den allmänna stranden Amman Tourist Beach, som hade en pool, förvaringsskåp och duschar. Vattnet var svalt, men jag kunde gå i, och kroppen bara flöt, till och med när jag höll armar och ben i luften. Jag betalade för att bli insmord med lera, och det tog lång tid att tvätta av den i havet. En enda droppe av vattnet på tungan var mycket saltare än jag hade väntat mig. Jag tappade också nyckeln till mitt skåp i havet och hittade den på botten först efter långt letande, så använd en ficka som går att stänga.",
   "alt": "Yuki Ikemori flyter i Döda havet med armar och fötter lyfta ur vattnet"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

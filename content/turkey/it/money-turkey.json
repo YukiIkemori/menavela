@@ -90,7 +90,7 @@
   {
    "title": "Quanti contanti si possono portare in entrata e in uscita",
    "paragraphs": [
-    "Non c'è alcun limite ai contanti che portate in Turchia. All'uscita, dichiarateli al funzionario doganale se portate più di TRY 25.000 in lire o più di €10.000 o l'equivalente in valuta estera; al di sotto di questi importi non serve alcuna dichiarazione. I due limiti non si sommano: la dogana conteggia insieme lire e valuta estera rispetto al limite e non indica una cifra separata per un insieme delle due, quindi se portate sia lire sia valuta estera, la scelta sicura è dichiarare tutto all'uscita. La nostra [guida all'ingresso in Turchia](turkey/entry-turkey) riporta le altre regole per l'arrivo."
+    "Non c'è alcun limite ai contanti che portate in Turchia per il vostro viaggio, ma i contanti destinati a saldare un debito personale, o portati come regalo, donazione, dote o eredità, possono entrare solo tramite una banca. All'uscita, dichiarateli al funzionario doganale se portate più di TRY 185.000 in lire o più di €10.000 o l'equivalente in valuta estera. Il limite in lire è stato innalzato da TRY 25.000 a marzo 2025, ma alcune pagine della dogana riportano ancora la vecchia cifra; la dichiarazione non costa nulla. I due limiti non si sommano: la dogana conteggia insieme lire e valuta estera rispetto al limite e non indica una cifra separata per un insieme delle due, quindi se portate sia lire sia valuta estera, la scelta sicura è dichiarare tutto all'uscita. La nostra [guida all'ingresso in Turchia](turkey/entry-turkey) riporta le altre regole per l'arrivo."
    ]
   }
  ],
@@ -121,7 +121,7 @@
   },
   {
    "q": "Quanti contanti si possono portare fuori dalla Turchia?",
-   "a": "Fino a TRY 25.000 in lire o €10.000 o l'equivalente in valuta estera senza dichiarazione. Oltre uno dei due importi, dichiarateli alla dogana quando partite. I due limiti non si sommano: la dogana conteggia insieme lire e valuta estera, quindi se portate entrambe, la scelta sicura è dichiarare."
+   "a": "Fino a TRY 185.000 in lire o €10.000 o l'equivalente in valuta estera senza dichiarazione. Alcune pagine della dogana riportano ancora il vecchio limite in lire di TRY 25.000. Oltre uno dei due importi, dichiarateli alla dogana quando partite. I due limiti non si sommano: la dogana conteggia insieme lire e valuta estera, quindi se portate entrambe, la scelta sicura è dichiarare."
   }
  ],
  "food": [],
@@ -182,7 +182,7 @@
   },
   {
    "label": "Ministero del Commercio, controlli doganali: domande frequenti (in turco)",
-   "supports": "I viaggiatori che portano fuori più di TRY 25.000 in moneta turca o più di EUR 10.000 o l'equivalente in valuta estera devono dichiararlo al funzionario doganale, importi inferiori non richiedono dichiarazione, e i due importi non possono essere portati fuori insieme."
+   "supports": "Riporta ancora TRY 25.000 (superato dalla decisione 9595) ed EUR 10.000 o l'equivalente in valuta estera come soglie di dichiarazione all'uscita; i due importi non possono essere portati fuori insieme; nessuna tassa sui contanti dichiarati; i contanti per debiti personali, regali, donazioni, dote, eredità e scopi simili possono entrare solo tramite banche."
   },
   {
    "label": "Foreign Office britannico (GOV.UK): requisiti d'ingresso in Turchia",
@@ -247,6 +247,10 @@
   {
    "label": "Ministero della Cultura e del Turismo: tariffe dei biglietti 2027 (elenco I, tramite TÜRSAB)",
    "supports": "Prezzi per i visitatori stranieri nella tariffa 2027 (decisioni 208 del 27 agosto 2026 e 210 del 4 settembre 2026, lettera del ministero E-21871808-166.06.99-8860139): #183 Efes Örenyeri (Dijital Müze ile birlikte) €45 dal 1.04.2027; #291 Göreme Örenyeri €22 dal 1.04.2027; #156 Ayasofya Tarih ve Deneyim Müzesi €30 dal 1.01.2027."
+  },
+  {
+   "label": "Ministero del Tesoro e delle Finanze: decisione n. 32 sulla protezione del valore della moneta turca, testo consolidato (in turco, PDF)",
+   "supports": "Art. 3(d): la moneta turca oltre TRY 185.000 portata all'estero è soggetta alle regole del ministero; nota: la decisione presidenziale 9595 del 14 marzo 2025 (Gazzetta ufficiale del 15 marzo 2025) ha sostituito «TRY 25.000» con «TRY 185.000»."
   }
  ],
  "airport": {
@@ -274,7 +278,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

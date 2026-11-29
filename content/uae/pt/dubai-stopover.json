@@ -1,7 +1,7 @@
 {
  "lang": "pt",
  "source": "dubai-stopover",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Guia de escala no Dubai",
  "province": "Dubai",
  "title": "Escala no Dubai: o que cabe em poucas horas, numa noite ou em duas",
@@ -28,7 +28,7 @@
    "paragraphs": [
     "Se apenas muda de avião e fica na zona de trânsito, não passa pelo controlo de imigração e não precisa de visto. O Reino Unido assinala que, nesse caso, o seu passaporte tem de ser válido por pelo menos três meses depois da data do trânsito.",
     "Para ir à cidade tem de entrar nos EAU. A Dubai Airports enumera os passaportes que recebem um visto gratuito à chegada: os do Reino Unido, da Irlanda, dos Estados Unidos, do Canadá, da Austrália, da Nova Zelândia, do Japão, da Coreia do Sul, de Singapura, da Malásia, da China, de Hong Kong, da Rússia, da Suíça, da Noruega, da Islândia e dos países da UE, entre outros. Não preenche nada antes de voar. Os titulares destes passaportes que tenham um passaporte biométrico podem usar os Smart Gates no controlo de passaportes, e o passaporte tem de ser válido por pelo menos seis meses a contar do dia da chegada. A estadia é de 30 ou 90 dias consoante a nacionalidade, muito mais do que uma escala exige; o nosso [guia de entrada](uae/entry-uae) dá a regra para cada passaporte e os limites alfandegários.",
-    "Os viajantes com outros passaportes precisam de um visto antes de aterrar. Para uma escala, os EAU têm dois vistos de trânsito, um de 48 horas, que é gratuito, e um de 96 horas, que custa AED 50. Só as companhias aéreas com sede nos EAU os podem tratar, e têm de o fazer antes da sua viagem, por isso pergunte à Emirates, à flydubai ou à Etihad quando reservar. Precisa de um passaporte válido por três meses para o visto de 48 horas ou por seis meses para o de 96 horas, e de um bilhete de continuação para um país terceiro. Nenhum dos dois vistos pode ser prolongado.",
+    "Os viajantes com outros passaportes precisam de um visto antes de aterrar. Para uma escala, os EAU têm dois vistos de trânsito, um de 48 horas e um de 96 horas. O visto de 48 horas não tem taxa governamental e o de 96 horas tem uma taxa de AED 50, mas a companhia aérea acrescenta a sua própria taxa. A Emirates, por exemplo, cobra US$10 e US$49, e só a passageiros que continuam viagem com a Emirates. Só as companhias aéreas com sede nos EAU podem tratar estes vistos, e têm de o fazer antes da sua viagem, por isso pergunte à Emirates, à flydubai ou à Etihad quando reservar. A Emirates pede que faça o pedido pelo menos quatro dias úteis antes de aterrar. Conte com um passaporte válido por seis meses. A Emirates exige seis meses para os dois vistos, e o serviço de imigração do Dubai para o de 96 horas, embora o portal do governo indique três meses para o visto de 48 horas. Precisa também de um bilhete de continuação para um país terceiro. Nenhum dos dois vistos pode ser prolongado.",
     "Desde o conflito regional que começou no início de 2026, a Alemanha desaconselha as viagens não essenciais aos EAU. O Reino Unido não o faz, mas alerta para cancelamentos de voos e encerramentos do espaço aéreo com pouca antecedência, o que pesa sobretudo para um passageiro que tem uma ligação a apanhar. Leia o nosso [guia de saúde e segurança](uae/health-and-safety-uae) antes de planear tempo na cidade, e mantenha a aplicação da sua companhia aérea no telemóvel para saber de alterações ao voo seguinte."
    ]
   },
@@ -263,6 +263,14 @@
   {
    "label": "Diyanet (Turquia): dias religiosos de 2027",
    "supports": "Calendário calculado: o Ramadão de 1448 começa a 8 de fevereiro de 2027; Eid al-Fitr a 9 de março de 2027; Eid al-Adha a 16 de maio de 2027."
+  },
+  {
+   "label": "Emirates: informações sobre vistos para os EAU (vistos de trânsito)",
+   "supports": "Visto de trânsito de 48 horas US$10 e de 96 horas US$49, IVA incluído, válido para viagens com bilhetes da Emirates com saída do Dubai, não prorrogável; passaporte com pelo menos seis meses de validade; pedidos online pelo menos quatro dias úteis internacionais antes da chegada; taxas não reembolsáveis."
+  },
+  {
+   "label": "GDRFA Dubai: emissão de um visto de trânsito de 96 horas",
+   "supports": "AED 50 mais a taxa de serviço da companhia aérea (intermediária); passaporte ou documento de viagem válido por pelo menos seis meses; sem restrição de entrada no país."
   }
  ],
  "airport": {
@@ -289,8 +297,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

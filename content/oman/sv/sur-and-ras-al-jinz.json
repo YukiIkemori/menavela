@@ -8,12 +8,12 @@
  "description": "Planera en natt för sköldpaddorna vid Ras al Jinz: biljetter och tider, reservatet eller ett hotell i Sur, dhowvarvet, Fath Al Khair och Wadi Shab på vägen.",
  "searchIntent": "Planera en natt i Sur och vid Ras al Jinz: biljetter och tider för sköldpaddsreservatet, sova i reservatet eller i Sur, dhowvarvet, Fath Al Khair, Wadi Shab, Bibi Maryam och Bimmah Sinkhole",
  "intro": "Sur är den gamla skeppsbyggarstaden i östra änden av Omans kustväg, där ett dhowvarv fortfarande är i drift och en gammal fyr står över gränderna i Al Ayjah. Ungefär 35 km bortom staden ligger Ras al Hadd, den första platsen på Arabiska halvön som ser soluppgången, och på stranden vid Ras al Jinz strax bortom kommer gröna havssköldpaddor i land när det blivit mörkt för att gräva sina bon. En natt räcker för båda: en eftermiddag i Sur, sköldpaddsvandringen efter klockan 21:00, gryningsvandringen om du sover i reservatet och kustvägen tillbaka till Muscat med ett dopp i Wadi Shab på vägen.",
- "answer": "Boka en natt. Sov antingen i reservatets egna rum vid Ras al Jinz, där frukost, sköldpaddsvandringarna på kvällen och i gryningen och besökscentret ingår, eller i staden Sur. Från Sur kör du ut förbi Ras al Hadd, ungefär 35 km från Surs centrum, till kvällsvandringen. Utan rum i reservatet kostar sköldpaddsvandringen OMR 12 för vuxna turister (12 år och äldre) och OMR 6 per barn (6 till 12 år enligt reservatets prislista); var vid reservatet senast klockan 20:30 för vandringen klockan 21:00. Fath Al Khair, Surs sjöfartsmuseum, kostar OMR 3 för besökare som inte är omanier och är 12 år eller äldre. Boka rummet eller vandringen först, via reservatets bokningskontor, eftersom kvällen är skälet till natten.",
+ "answer": "Boka en natt. Sov i reservatets egna rum vid Ras al Jinz om du kan: frukost, sköldpaddsvandringarna på kvällen och i gryningen och besökscentret ingår, och du kör inte efter mörkrets inbrott. Staden Sur är reservalternativet; därifrån innebär kvällsvandringen att du kör ungefär 35 km i varje riktning förbi Ras al Hadd, tillbaka i mörker. Utan rum i reservatet kostar sköldpaddsvandringen OMR 12 för vuxna turister (12 år och äldre) och OMR 6 per barn (6 till 12 år enligt reservatets prislista); var vid reservatet senast klockan 20:30 för vandringen klockan 21:00. Fath Al Khair, Surs sjöfartsmuseum, kostar OMR 3 för besökare som inte är omanier och är 12 år eller äldre. Boka rummet eller vandringen först, via reservatets bokningskontor, eftersom kvällen är skälet till natten.",
  "duration": "1 natt: en eftermiddag i Sur, sköldpaddorna efter mörkrets inbrott och i gryningen",
  "base": "Ras al Jinz Turtle Reserves egna rum, eller staden Sur och en bilresa ut förbi Ras al Hadd",
  "season": "Reservatet har guidade sköldpaddsvandringar varje natt. Dess guidechef anger juni till oktober som äggläggningssäsong, och färre sköldpaddor kommer i land under vintern. Reservatet anger maj till september som bästa tiden att se kläckta ungar, och kallar vädret vid Ras al Hadd behagligt året runt, med ett genomsnitt på 25 °C till 36 °C på sommaren.",
  "cta": "Boka ett rum på Ras al Jinz Turtle Reserve, eller kvällsvandringen med ett rum i Sur, och planera sedan eftermiddagen i Sur och kustvägen tillbaka runt det.",
- "stayText": "Jämför rum i {places}. Sov vid Ras al Jinz för båda sköldpaddsvandringarna, eller i Sur för staden och kvällsvandringen.",
+ "stayText": "Jämför rum i {places}. Sov vid Ras al Jinz för båda sköldpaddsvandringarna och ingen bilfärd i mörker, eller i Sur för staden.",
  "keywords": [
   "sköldpaddsreservatet Ras al Jinz",
   "Ras al Jinz biljetter",
@@ -36,7 +36,7 @@
    "title": "Sova i reservatet eller i Sur",
    "paragraphs": [
     "**Sov i reservatet** om sköldpaddorna är skälet till resan. Ras al Jinz Turtle Reserve har 17 egna luftkonditionerade rum med två enkelsängar eller dubbelsäng och två rum med våningssängar, och 15 luftkonditionerade ekotält på en liten kulle i närheten, alla med eget badrum. Priserna inkluderar frukostbuffén, båda sköldpaddsvandringarna och besökscentret, och de varierar efter säsong och veckodag. Gryningsvandringen är då en kort promenad från ditt rum.",
-    "**Sov i Sur** om du vill ha staden och dess restauranger, eller om reservatet är fullbokat. Från Sur kör du ut förbi Ras al Hadd, ungefär 35 km från stadens centrum, till vandringen klockan 21:00 och tillbaka efteråt, i mörker, så kör långsamt; få läsare vill köra samma sträcka en gång till för vandringen klockan 05:00.",
+    "**Sov i Sur** bara om reservatet är fullbokat eller om du vill ha staden och dess restauranger. Från Sur kör du ut förbi Ras al Hadd till reservatet, ungefär 35 km från stadens centrum, för vandringen klockan 21:00 och tillbaka efteråt, i mörker. Tyskland avråder från bilkörning utanför Muscat i mörker, och kameler och getter vandrar ut på de här vägarna, så kör mycket långsamt eller hoppa över vandringen; få läsare vill köra samma sträcka en gång till för vandringen klockan 05:00.",
     "Vår [boendeguide](oman/where-to-stay-oman) nämner hotell i Sur med deras priser, och [rutten på sju dagar](oman/oman-7-days) lägger den här natten mellan Wahiba Sands och kustvägen tillbaka till Muscat."
    ]
   },
@@ -96,7 +96,7 @@
   },
   {
    "q": "Ska jag bo i reservatet eller i Sur?",
-   "a": "I reservatet om sköldpaddorna är anledningen till att du kommer: frukost och båda vandringarna ingår, och gryningsvandringen börjar utanför dörren. Bo i Sur för restaurangerna och staden, och kör ut förbi Ras al Hadd till kvällsvandringen."
+   "a": "I reservatet om sköldpaddorna är anledningen till att du kommer: frukost och båda vandringarna ingår, och gryningsvandringen börjar utanför dörren. Bo i Sur för restaurangerna och staden, men kvällsvandringen slutar då med en bilfärd tillbaka i mörker, vilket Tyskland avråder från utanför Muscat."
   },
   {
    "q": "Får jag fotografera sköldpaddorna?",
@@ -144,7 +144,7 @@
   },
   {
    "name": "Staden Sur",
-   "note": "Dhowstaden, för restaurangerna, med en bilresa ut förbi Ras al Hadd till kvällsvandringen."
+   "note": "Dhowstaden, för restaurangerna; kvällsvandringen slutar då med 35 km bilfärd tillbaka i mörkret."
   }
  ],
  "offers": [
@@ -262,6 +262,10 @@
   {
    "label": "Experience Oman (ministeriet för kulturarv och turism): Sur and Wadi Shab tour package",
    "supports": "Besökarna korsar lagunvattnet med fiskebåt och vandrar sedan ungefär 45 minuter från huvudvägen till bassängen i Wadi Shab."
+  },
+  {
+   "label": "Tysklands utrikesdepartement: reseråd och säkerhetsråd för Oman (på tyska)",
+   "supports": "Högre olycksrisk utanför Stor-Muscat, särskilt i mörker, delvis på grund av kameler som går fritt; rådet att undvika att köra utanför Muscat i mörker (läget den 29 november 2026)"
   }
  ],
  "airport": {
@@ -296,9 +300,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

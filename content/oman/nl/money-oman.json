@@ -1,7 +1,7 @@
 {
  "lang": "nl",
  "source": "money-oman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Geld en betalen in Oman",
  "province": "Oman",
  "title": "Contant of met kaart in Oman? Rial, baisa, geldautomaten en btw",
@@ -64,7 +64,7 @@
    "title": "Voordat je naar huis vliegt: boetes, rekeningen en douane",
    "paragraphs": [
     "Handel alles af voordat je vertrekt. Buitenlandse bezoekers moeten alle schulden en verkeersboetes vóór vertrek betalen. De boetes op een huurauto kun je controleren via de app van de Royal Oman Police of via de online dienst voor het betalen van verkeersboetes. Onbetaalde hotel- of autohuurrekeningen kunnen leiden tot een boete, gevangenisstraf of een verbod om het land te verlaten. Medische rekeningen werken op dezelfde manier: privéklinieken vragen meestal een flinke aanbetaling of een garantie vóór de behandeling, en een bezoeker die niet kan betalen, kan worden tegengehouden bij vertrek tot de rekening is voldaan. Neem het alarmnummer van je verzekeraar mee en een kaart met voldoende bestedingsruimte.",
-    "Contant geld, edelmetalen of edelstenen met een waarde van meer dan OMR 6.000 moet je bij de douane aangeven, zowel bij aankomst als bij vertrek. Geef overgebleven baisa-munten en kleine biljetten op de luchthaven uit of wissel ze voordat je vertrekt."
+    "Contant geld, edelmetalen of edelstenen met een waarde van OMR 6.000 of meer, of dezelfde waarde in andere valuta, moet je bij de douane aangeven, zowel bij aankomst als bij vertrek. Geef overgebleven baisa-munten en kleine biljetten op de luchthaven uit of wissel ze voordat je vertrekt."
    ]
   }
  ],
@@ -172,7 +172,7 @@
   },
   {
    "label": "Royal Oman Police, directoraat-generaal Douane: diensten voor reizigers",
-   "supports": "Aangifte van valuta, edelmetalen of edelstenen boven 6.000 rial bij aankomst en vertrek"
+   "supports": "Reizigers geven valuta, waardepapieren aan toonder, edelmetalen of edelstenen boven 6.000 rial aan, en het aangifteformulier moet worden ingevuld door wie 6.000 Omaanse rial of meer of de tegenwaarde bij zich heeft; het groene of rode kanaal geldt als aangifte; geschenken tot 300 rial; 2 liter wijn en 48 blikjes bier voor niet-moslims"
   },
   {
    "label": "Oman Observer: Fuel prices in Oman set to continue at October 2021 rates (1 januari 2024)",
@@ -197,6 +197,10 @@
   {
    "label": "Ooredoo Oman: Tourist Pack",
    "supports": "Tourist 5: 8 GB data, 50 lokale belminuten, 10 dagen geldig, 5 + 5% btw; Tourist 10: 18 GB, 15 dagen, 10 + 5% btw."
+  },
+  {
+   "label": "Gov.om (Royal Oman Police): een douaneaangifte indienen",
+   "supports": "Bedragen met een waarde van OMR 6.000 of meer, of de tegenwaarde in andere valuta, sieraden of edelstenen, worden bij uitvoer, invoer of doorvoer aangegeven"
   }
  ],
  "airport": {
@@ -223,9 +227,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

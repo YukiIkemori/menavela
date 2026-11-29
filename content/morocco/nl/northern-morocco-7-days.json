@@ -1,7 +1,7 @@
 {
  "lang": "nl",
  "source": "northern-morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Noord-Marokko in 7 dagen",
  "province": "Tanger-Tétouan-Al Hoceïma, Fès-Meknès en Rabat-Salé-Kénitra",
  "title": "Noord-Marokko in 7 dagen: Tanger, Chefchaouen, Fez, Volubilis en Rabat",
@@ -33,7 +33,7 @@
   {
    "title": "Dag 1: Tanger, de Grand Socco en de Kasba",
    "paragraphs": [
-    "**Dag 1 — aankomst in Tanger.** Neem vanaf de luchthaven Ibn Battouta een taxi naar de stad en spreek de ritprijs af voordat je vertrekt. Vanuit de veerhaven Tanger Med, buiten de stad, rijden taxi's, bussen en treinen naar Tanger. Zet je bagage neer, loop naar de **Grand Socco**, het grote plein aan de voet van de muren van de Kasba, en klim door de witgekalkte steegjes van de medina naar de **Kasba**, de vesting die erboven uittorent.",
+    "**Dag 1 — aankomst in Tanger.** Neem vanaf de luchthaven Ibn Battouta een taxi naar de stad en spreek de ritprijs af voordat je vertrekt. Vanuit de veerhaven Tanger Med, buiten de stad, rijden taxi's en ALSA-bussen vanaf het zeestation naar Tanger. De haven heeft ook een treinstation, maar kijk bij ONCF of er op jouw datum een trein rijdt voordat je daarop rekent. Zet je bagage neer, loop naar de **Grand Socco**, het grote plein aan de voet van de muren van de Kasba, en klim door de witgekalkte steegjes van de medina naar de **Kasba**, de vesting die erboven uittorent.",
     "Het **Kasbamuseum van Mediterrane Culturen** is gevestigd in de oude Dar el-Makhzen, het paleis van de sultan aan de oostkant van de Kasba, gebouwd in 1737–1738 rond een binnenplaats met een grote tuin. De archeologische en etnografische collecties vertellen het verhaal van Tanger en de Middellandse Zee. Het museum is elke dag behalve dinsdag geopend van 10:00 tot 18:00, en volwassenen boven de 18 betalen MAD 30. Sluit de dag af met een muntthee in **Café Hafa**, waar Sean Connery en de Rolling Stones ooit hun thee dronken. Overnachting in Tanger, nacht 1.",
     "Als je vroeg landt, neem dan een taxi naar **Kaap Spartel** en de **Grotten van Hercules**, die zijn uitgesleten in het graniet van de kaap waar die de Atlantische Oceaan raakt."
    ]
@@ -199,7 +199,7 @@
   },
   {
    "label": "Havenautoriteit van Tanger Med: passagiers",
-   "supports": "Taxi-, bus- en treinverbindingen van en naar Tanger; treinstation en busstation bij de veerterminal."
+   "supports": "Taxi-, bus- en treinverbindingen vermeld voor voetpassagiers van en naar Tanger; treinstation en busstation bij de veerterminal (geen actueel treinvertrek geverifieerd)."
   },
   {
    "label": "CTM: Tanger–Chefchaouen met de bus",
@@ -352,6 +352,10 @@
   {
    "label": "Dar El Kebira, Rabat: restaurant",
    "supports": "Restaurant aan de Rue des Consuls, 1 Impasse Belghazi, medina van Rabat; volledige maaltijd (voorgerecht, hoofdgerecht, dessert) 300 dh; tajine van kalfsvlees of kip met gedroogde pruimen en amandelen."
+  },
+  {
+   "label": "Tanger Med Passagers: aankomst in Tanger Med",
+   "supports": "Voetpassagiers nemen de pendelbus naar het zeestation voor de douane; verder met de taxi of met de stadsbus van ALSA vanaf het zeestation."
   }
  ],
  "airport": {
@@ -382,8 +386,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

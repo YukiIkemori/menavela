@@ -8,9 +8,9 @@
  "description": "Le calendrier 2027 d'Oman : Muscat Nights en janvier, le ramadan et les Aïd, le khareef au Dhofar, la fête nationale en novembre et leur effet sur un voyage.",
  "searchIntent": "Préparer un voyage à Oman en 2027 en fonction des fêtes et jours fériés : Muscat Nights, dates du ramadan et de l'Aïd, la saison du khareef à Salalah, la fête nationale et les jours fériés.",
  "intro": "L'année omanaise est rythmée moins par de grands festivals payants que par le calendrier islamique et la météo. Les mois frais apportent Muscat Nights, un mois de spectacles de fontaines, de spectacles de drones, de cirque et de représentations dans les parcs de la capitale. Le ramadan change le rythme de chaque journée, et les deux Aïd remplissent les maisons de halwa et de shuwa. En été, quand le nord est trop chaud pour visiter, la mousson fait verdir le Dhofar, et novembre clôt l'année avec la fête nationale. Ce calendrier explique ce qu'est chaque occasion, quand elle tombe en 2027 et ce qu'elle change pour un visiteur.",
- "answer": "Pour un premier voyage, visez **janvier** : en 2026, Muscat Nights a rempli les parcs de la capitale d'événements en soirée chaque jour du mois, et la saison fraîche se prête au road trip vers l'intérieur. Les dates de 2027 ne sont pas encore annoncées ; réservez deux nuits à Muscat, puis la voiture de location. Le **ramadan** devrait commencer le 8 février 2027 ou aux alentours, et l'**Aïd al-Fitr** vers le 9 mars ; l'**Aïd al-Adha** tombe vers le 16 mai, et le comité omanais d'observation de la lune annonce chaque date après l'observation de la nouvelle lune. La **fête nationale** est le 20 novembre, avec des jours fériés annoncés à l'avance. À la Grande Mosquée, la visite du matin pour les non-musulmans coûte **OMR 8** ; le Musée national fait payer **OMR 5** aux touristes et ferme le premier et le deuxième jour de chaque Aïd.",
+ "answer": "Pour un premier voyage, visez **janvier** : en 2026, Muscat Nights a rempli les parcs de la capitale d'événements en soirée chaque jour du mois, et la saison fraîche se prête au road trip vers l'intérieur. Les dates de 2027 ne sont pas encore annoncées ; réservez deux nuits à Muscat, puis la voiture de location. Le **ramadan** devrait commencer le 8 février 2027 ou aux alentours, et l'**Aïd al-Fitr** vers le 9 mars ; l'**Aïd al-Adha** tombe vers le 16 mai, et le comité omanais d'observation de la lune annonce chaque date après l'observation de la nouvelle lune. La **fête nationale** est le 20 novembre, avec des jours fériés annoncés à l'avance. À la Grande Mosquée, la visite du matin pour les non-musulmans coûte **OMR 8** ; le Musée national fait payer **OMR 5** aux touristes et ferme le premier et le deuxième jour de chaque Aïd. Pour le khareef à Salalah, notez que la France déconseille les voyages dans la région de Salalah sauf raison impérative, et le Canada les voyages non essentiels dans tout Oman.",
  "duration": "Muscat Nights a duré un mois en 2026 ; le ramadan dure 29 ou 30 jours ; les congés de l'Aïd et la fête nationale durent quelques jours chacun.",
- "base": "Muscat pour Muscat Nights, la fête nationale et les Aïd ; Nizwa et les forts de l'intérieur pour les événements de la fête nationale ; Salalah pour la saison du khareef.",
+ "base": "Muscat pour Muscat Nights, la fête nationale et les Aïd ; Nizwa et les forts de l'intérieur pour les événements de la fête nationale ; Salalah pour la saison du khareef, une région que la France déconseille sauf raison impérative.",
  "season": "La saison fraîche va de novembre à début mars ; le ramadan tombe en février et mars en 2027 ; la municipalité du Dhofar a organisé sa saison d'événements du khareef 2026 du 21 juin au 21 septembre.",
  "cta": "Choisissez janvier pour Muscat Nights et le meilleur temps, organisez-vous en fonction du ramadan et des Aïd, puis réservez les nuits à Muscat et la voiture de location.",
  "keywords": [
@@ -50,7 +50,7 @@
    "title": "De juin à septembre : la saison du khareef au Dhofar",
    "paragraphs": [
     "En été, la saison de la mousson, le **khareef**, rend le Dhofar, à l'extrême sud, vert et frais pendant que le nord étouffe. La municipalité du Dhofar a organisé sa saison d'événements du khareef 2026 du 21 juin au 21 septembre, avec 125 événements culturels, artistiques, sportifs et de divertissement. Le Dhofar a accueilli 1 070 738 visiteurs pendant la saison 2025, selon le Centre national des statistiques et de l'information.",
-    "La France déconseille les voyages dans la région de Salalah sauf raison impérative : lisez donc notre [guide de Salalah](oman/salalah) et les conseils de votre propre gouvernement avant de prévoir un voyage pendant le khareef. Dans le nord d'Oman, l'été est trop chaud pour un road trip : de mai à septembre, limitez les visites au petit matin et au soir."
+    "La France déconseille les voyages dans la région de Salalah sauf raison impérative, et le Canada déconseille les voyages non essentiels dans tout Oman : lisez donc notre [guide de Salalah](oman/salalah) et les conseils de votre propre gouvernement avant de prévoir un voyage pendant le khareef. Dans le nord d'Oman, l'été est trop chaud pour un road trip : de mai à septembre, limitez les visites au petit matin et au soir."
    ]
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "q": "Quand a lieu la saison du khareef à Salalah ?",
-   "a": "La saison d'événements du khareef 2026 de la municipalité du Dhofar s'est déroulée du 21 juin au 21 septembre."
+   "a": "La saison d'événements du khareef 2026 de la municipalité du Dhofar s'est déroulée du 21 juin au 21 septembre. La France déconseille les voyages dans la région de Salalah sauf raison impérative ; lisez d'abord les conseils de votre propre gouvernement."
   }
  ],
  "food": [],
@@ -165,7 +165,7 @@
   },
   {
    "label": "Gouvernement du Canada : Conseils aux voyageurs pour Oman",
-   "supports": "Éviter tout voyage non essentiel à Oman (dernière mise à jour le 6 août 2026) ; en 2027, le ramadan devrait commencer le 7 février ou aux alentours."
+   "supports": "Éviter tout voyage non essentiel à Oman en raison de la situation sécuritaire instable dans la région (dernière mise à jour le 6 août 2026)"
   },
   {
    "label": "Diyanet (Turquie) : jours religieux de 2027 (calculés)",
@@ -222,6 +222,10 @@
   {
    "label": "Experience Oman (ministère du Patrimoine et du Tourisme) : Omani National Day Celebrations",
    "supports": "Événement de trois soirées à Muscat, au parc Al Sahwa, du 26 novembre 2026 à 17:00 au 28 novembre 2026 à 23:00 : patrimoine traditionnel, artisanat, saveurs locales et stands de vendeurs."
+  },
+  {
+   "label": "France Diplomatie : Oman, dernière minute et alertes (en français)",
+   "supports": "Les déplacements dans les régions de Salalah, de Duqm et du Musandam et à la frontière yéménite restent déconseillés sauf raison impérative (mise à jour du 29 octobre 2026)"
   }
  ],
  "airport": {
@@ -252,9 +256,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

@@ -90,7 +90,7 @@
   {
    "title": "Wie viel Bargeld Sie ein- und ausführen dürfen",
    "paragraphs": [
-    "Für die Einfuhr von Bargeld in die Türkei gibt es keine Grenze. Bei der Ausreise melden Sie es dem Zollbeamten, wenn Sie mehr als TRY 25.000 in Lira oder mehr als 10.000 € oder den Gegenwert in ausländischem Bargeld bei sich haben; unter diesen Beträgen ist keine Anmeldung nötig. Die beiden Grenzen addieren sich nicht: Der Zoll rechnet Ihre Lira und Ihr ausländisches Bargeld zusammen auf die Grenze an und nennt für eine Mischung keinen eigenen Betrag; wenn Sie also sowohl Lira als auch ausländisches Bargeld dabeihaben, ist es am sichersten, bei der Ausreise alles anzumelden. Unser [Ratgeber zur Einreise in die Türkei](turkey/entry-turkey) enthält die übrigen Regeln für die Ankunft."
+    "Für Bargeld, das Sie für Ihre Reise in die Türkei mitbringen, gibt es keine Grenze, Bargeld zur Tilgung einer privaten Schuld oder als Geschenk, Spende, Mitgift oder Erbe darf aber nur über eine Bank eingeführt werden. Bei der Ausreise melden Sie es dem Zollbeamten, wenn Sie mehr als TRY 185.000 in Lira oder mehr als 10.000 € oder den Gegenwert in ausländischem Bargeld bei sich haben. Die Lira-Grenze wurde im März 2025 von TRY 25.000 angehoben, manche Seiten des Zolls nennen aber noch den alten Betrag; eine Anmeldung kostet nichts. Die beiden Grenzen addieren sich nicht: Der Zoll rechnet Ihre Lira und Ihr ausländisches Bargeld zusammen auf die Grenze an und nennt für eine Mischung keinen eigenen Betrag; wenn Sie also sowohl Lira als auch ausländisches Bargeld dabeihaben, ist es am sichersten, bei der Ausreise alles anzumelden. Unser [Ratgeber zur Einreise in die Türkei](turkey/entry-turkey) enthält die übrigen Regeln für die Ankunft."
    ]
   }
  ],
@@ -121,7 +121,7 @@
   },
   {
    "q": "Wie viel Bargeld darf ich aus der Türkei ausführen?",
-   "a": "Bis zu TRY 25.000 in Lira oder 10.000 € oder den Gegenwert in ausländischem Bargeld ohne Anmeldung. Über einem dieser Beträge melden Sie es bei der Ausreise dem Zoll. Die beiden Grenzen addieren sich nicht: Der Zoll rechnet Lira und ausländisches Bargeld zusammen; wenn Sie also beides dabeihaben, ist eine Anmeldung der sichere Weg."
+   "a": "Bis zu TRY 185.000 in Lira oder 10.000 € oder den Gegenwert in ausländischem Bargeld ohne Anmeldung. Manche Seiten des Zolls nennen noch die alte Lira-Grenze von TRY 25.000. Über einem dieser Beträge melden Sie es bei der Ausreise dem Zoll. Die beiden Grenzen addieren sich nicht: Der Zoll rechnet Lira und ausländisches Bargeld zusammen; wenn Sie also beides dabeihaben, ist eine Anmeldung der sichere Weg."
   }
  ],
  "food": [],
@@ -182,7 +182,7 @@
   },
   {
    "label": "Handelsministerium, Zollvollzug: häufig gestellte Fragen (auf Türkisch)",
-   "supports": "Reisende, die mehr als TRY 25.000 in türkischem Geld oder mehr als EUR 10.000 oder den Gegenwert in ausländischem Bargeld ausführen, müssen dies dem Zollbeamten melden, kleinere Beträge müssen nicht angemeldet werden, und die beiden Beträge dürfen nicht zusammen ausgeführt werden."
+   "supports": "Nennt weiterhin TRY 25.000 (durch den Beschluss 9595 überholt) und EUR 10.000 oder den Gegenwert in ausländischem Bargeld als Anmeldeschwellen bei der Ausreise; die beiden Beträge dürfen nicht zusammen ausgeführt werden; keine Gebühr auf angemeldetes Bargeld; Bargeld für private Schulden, Geschenke, Spenden, Mitgift, Erbschaften und ähnliche Zwecke darf nur über Banken eingeführt werden."
   },
   {
    "label": "Britisches Außenministerium (GOV.UK): Einreisebestimmungen Türkei",
@@ -247,6 +247,10 @@
   {
    "label": "Ministerium für Kultur und Tourismus: Eintrittstarif 2027 (Liste I, über TÜRSAB)",
    "supports": "Preise für ausländische Besucher im Tarif 2027 (Beschlüsse 208 vom 27. August 2026 und 210 vom 4. September 2026, Schreiben des Ministeriums E-21871808-166.06.99-8860139): #183 Efes Örenyeri (Dijital Müze ile birlikte) EUR 45 ab 1.4.2027; #291 Göreme Örenyeri EUR 22 ab 1.4.2027; #156 Ayasofya Tarih ve Deneyim Müzesi EUR 30 ab 1.1.2027."
+  },
+  {
+   "label": "Ministerium für Finanzen und Schatz: Beschluss Nr. 32 zum Schutz des Werts der türkischen Währung, konsolidierte Fassung (auf Türkisch, PDF)",
+   "supports": "Art. 3(d): Türkisches Geld über TRY 185.000, das ins Ausland ausgeführt wird, unterliegt den Regeln des Ministeriums; Fußnote: Der Präsidialbeschluss 9595 vom 14. März 2025 (Amtsblatt vom 15. März 2025) ersetzte „TRY 25.000“ durch „TRY 185.000“."
   }
  ],
  "airport": {
@@ -274,7 +278,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

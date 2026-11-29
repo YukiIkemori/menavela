@@ -1,7 +1,7 @@
 {
  "lang": "da",
  "source": "cairo",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Kairo",
  "province": "Kairo",
  "title": "Kairo: Det Islamiske Kairo, Det Koptiske Kairo og museerne på tre nætter",
@@ -49,7 +49,7 @@
    "paragraphs": [
     "Det Gamle Kairo voksede ud af **Fustat**, Egyptens første islamiske hovedstad, grundlagt af ‘Amr ibn al-‘As efter erobringen i 640–641. Metroen fører dig derhen: Mar Girgis-stationen på linje 1 ligger ved Den Hængende Kirke og Sankt Georgs kirke. **Den Hængende Kirke** har fået sit navn efter sin placering, bygget oven på ruinerne af Det Gamle Kairos romerske fæstning. Indenfor indrammer tre rækker marmorsøjler, et trætag formet som Noahs ark og en marmorprædikestol fra 1000-tallet på ti søjler vægge med ikoner, de ældste fra 1400-tallet. Den har åbent hver dag fra kl. 09:00 til 16:00.",
     "Nær kirken rummer **Det Koptiske Museum**, åbnet i 1910, verdens største samling af koptisk kunst: træskærerarbejder, ikoner, illuminerede håndskrifter og fresker hentet fra klostre og kirker. Billetterne koster EGP 280 for en udenlandsk voksen og EGP 140 for en studerende. Museet har åbent hver dag fra kl. 09:00 til 17:00. Også i Det Gamle Kairo har **Ben Ezra-synagogen**, den ældste i Egypten, en hekhal med indlagt perlemor. Dens lagerrum, Kairo-genizaen, rummede dokumenter fra 850 år, som nu ligger på biblioteker over hele verden. Synagogen har åbent hver dag fra kl. 09:00 til 16:00. **‘Amr ibn al-‘As-moskéen**, Fustats første bygning, findes i dag som en rekonstruktion fra 1900-tallet.",
-    "**National Museum of Egyptian Civilization (NMEC)**, også i Fustat, fortæller Egyptens historie fra forhistorien til i dag. Dets **Royal Mummies Gallery** viser de 22 kongemumier, der i 2021 blev flyttet dertil fra Det Egyptiske Museum i en tv-transmitteret procession. Billetterne koster EGP 550 for en udenlandsk voksen og EGP 300 for en studerende. Museet har åbent hver dag fra kl. 09:00 til 17:00 og igen om aftenen fra kl. 18:00 til 21:00, med sidste billetsalg kl. 20:00."
+    "**National Museum of Egyptian Civilization (NMEC)**, også i Fustat, fortæller Egyptens historie fra forhistorien til i dag. Dets **Royal Mummies Gallery** viser de 22 kongemumier, der i 2021 blev flyttet dertil fra Det Egyptiske Museum i en tv-transmitteret procession. Billetterne koster EGP 550 for en udenlandsk voksen og EGP 300 for en studerende. Museet har åbent hver dag fra kl. 09:00 til 17:00, med sidste billetsalg kl. 16:00. Kun om fredagen åbner det igen om aftenen fra kl. 18:00 til 21:00, med sidste billetsalg kl. 20:00."
    ]
   },
   {
@@ -346,6 +346,10 @@
   {
    "label": "Experience Egypt (Egyptens turistmyndighed): nyttige oplysninger",
    "supports": "Taxaer skal ifølge loven have et taxameter, der virker; sørg for, at taxameteret bliver tændt, når turen begynder."
+  },
+  {
+   "label": "NMEC: planlæg dit besøg (åbningstider)",
+   "supports": "Lørdag til torsdag 09:00-17:00, sidste billet 16:00; fredag 09:00-17:00 (sidste billet 16:00) og 18:00-21:00 (sidste billet 20:00)."
   }
  ],
  "airport": {
@@ -386,15 +390,15 @@
    "caption": "Muhammad Ali-moskéen på Citadellet"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "I februar 2010 forlod jeg min rundrejse for en dag og gik rundt i Det Gamle Kairo. Kirkerne ligger på østsiden af stationen. Jeg spurgte en politibetjent om gaderne på vestsiden, og han sagde, at de var beskidte, men sikre. De var fattige og fulde af fluer, og der blev solgt fisk fra baljer i varmen, og folk var venlige mod mig overalt. Senere, på en tur tværs gennem byen i en taxa med taxameter, blev taxameteret slået fra, chaufføren blev ved med at bede om drikkepenge, og turen tog halvanden time. Den taxa, som et hotel ringede efter til turen tilbage, brugte 40 minutter og kostede omkring en tredjedel af prisen.",
   "alt": "En gade i Det Gamle Kairo med lukkede, blåmalede butikker og mænd, der sidder uden for en café"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

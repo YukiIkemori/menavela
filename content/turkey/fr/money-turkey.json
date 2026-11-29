@@ -90,7 +90,7 @@
   {
    "title": "Combien d'espèces vous pouvez faire entrer et sortir",
    "paragraphs": [
-    "Il n'y a pas de limite aux espèces que vous faites entrer en Turquie. À la sortie, déclarez-les au douanier si vous transportez plus de TRY 25 000 en livres ou plus de €10 000 ou leur équivalent en devises étrangères ; en dessous de ces montants, aucune déclaration n'est nécessaire. Les deux limites ne s'additionnent pas : la douane compte ensemble vos livres et vos devises étrangères par rapport à la limite et ne donne pas de chiffre distinct pour un mélange ; si vous transportez à la fois des livres et des devises étrangères, le plus sûr est donc de tout déclarer à la sortie. Notre [guide de l'entrée en Turquie](turkey/entry-turkey) donne le reste des règles d'arrivée."
+    "Il n'y a pas de limite aux espèces que vous faites entrer en Turquie pour votre voyage, mais les espèces destinées à rembourser une dette personnelle, ou apportées comme cadeau, don, dot ou héritage, ne peuvent entrer que par une banque. À la sortie, déclarez-les au douanier si vous transportez plus de TRY 185 000 en livres ou plus de €10 000 ou leur équivalent en devises étrangères. La limite en livres a été relevée de TRY 25 000 en mars 2025, mais certaines pages de la douane affichent encore l'ancien chiffre ; une déclaration ne coûte rien. Les deux limites ne s'additionnent pas : la douane compte ensemble vos livres et vos devises étrangères par rapport à la limite et ne donne pas de chiffre distinct pour un mélange ; si vous transportez à la fois des livres et des devises étrangères, le plus sûr est donc de tout déclarer à la sortie. Notre [guide de l'entrée en Turquie](turkey/entry-turkey) donne le reste des règles d'arrivée."
    ]
   }
  ],
@@ -121,7 +121,7 @@
   },
   {
    "q": "Combien d'espèces peut-on sortir de Turquie ?",
-   "a": "Jusqu'à TRY 25 000 en livres ou €10 000 ou leur équivalent en devises étrangères sans déclaration. Au-delà de l'un ou l'autre montant, déclarez-les à la douane en partant. Les deux limites ne s'additionnent pas : la douane compte ensemble les livres et les devises étrangères ; si vous transportez les deux, le plus sûr est donc de les déclarer."
+   "a": "Jusqu'à TRY 185 000 en livres ou €10 000 ou leur équivalent en devises étrangères sans déclaration. Certaines pages de la douane affichent encore l'ancienne limite en livres de TRY 25 000. Au-delà de l'un ou l'autre montant, déclarez-les à la douane en partant. Les deux limites ne s'additionnent pas : la douane compte ensemble les livres et les devises étrangères ; si vous transportez les deux, le plus sûr est donc de les déclarer."
   }
  ],
  "food": [],
@@ -182,7 +182,7 @@
   },
   {
    "label": "Ministère du Commerce, contrôle douanier : questions fréquentes (en turc)",
-   "supports": "Les voyageurs qui sortent plus de TRY 25 000 en monnaie turque ou plus de EUR 10 000 ou leur équivalent en devises étrangères doivent le déclarer au douanier, les montants inférieurs ne nécessitent pas de déclaration, et les deux montants ne peuvent pas être sortis ensemble."
+   "supports": "Indique encore TRY 25 000 (remplacé par la décision 9595) et EUR 10 000 ou leur équivalent en devises étrangères comme seuils de déclaration à la sortie ; les deux montants ne peuvent pas être sortis ensemble ; aucun frais sur les espèces déclarées ; les espèces destinées à des dettes personnelles, cadeaux, dons, dots, héritages et usages similaires ne peuvent entrer que par les banques."
   },
   {
    "label": "Ministère britannique des Affaires étrangères (GOV.UK) : Turquie, conditions d'entrée",
@@ -247,6 +247,10 @@
   {
    "label": "Ministère de la Culture et du Tourisme : tarifs des billets 2027 (liste I, via TÜRSAB)",
    "supports": "Prix pour les visiteurs étrangers dans le tarif 2027 (décisions 208 du 27 août 2026 et 210 du 4 septembre 2026, lettre du ministère E-21871808-166.06.99-8860139) : #183 Efes Örenyeri (Dijital Müze ile birlikte) €45 à partir du 1.04.2027 ; #291 Göreme Örenyeri €22 à partir du 1.04.2027 ; #156 Ayasofya Tarih ve Deneyim Müzesi €30 à partir du 1.01.2027."
+  },
+  {
+   "label": "Ministère du Trésor et des Finances : décision n° 32 sur la protection de la valeur de la monnaie turque, texte consolidé (en turc, PDF)",
+   "supports": "Art. 3(d) : la monnaie turque de plus de TRY 185 000 emportée à l'étranger est soumise aux règles du ministère ; note : la décision présidentielle 9595 du 14 mars 2025 (Journal officiel du 15 mars 2025) a remplacé « TRY 25 000 » par « TRY 185 000 »."
   }
  ],
  "airport": {
@@ -274,7 +278,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

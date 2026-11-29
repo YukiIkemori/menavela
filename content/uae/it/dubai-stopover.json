@@ -1,7 +1,7 @@
 {
  "lang": "it",
  "source": "dubai-stopover",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Guida allo scalo a Dubai",
  "province": "Dubai",
  "title": "Scalo a Dubai: che cosa si riesce a fare in poche ore, una notte o due",
@@ -28,7 +28,7 @@
    "paragraphs": [
     "Se cambiate soltanto aereo e restate nell'area di transito, non passate l'immigrazione e non vi serve alcun visto. Il Regno Unito precisa che in questo caso il passaporto deve essere valido per almeno tre mesi dopo la data del transito.",
     "Per andare in città dovete entrare negli Emirati Arabi Uniti. Dubai Airports elenca i passaporti che ottengono un visto gratuito all'arrivo: quelli di Regno Unito, Irlanda, Stati Uniti, Canada, Australia, Nuova Zelanda, Giappone, Corea del Sud, Singapore, Malesia, Cina, Hong Kong, Russia, Svizzera, Norvegia, Islanda e dei paesi dell'UE, tra gli altri. Non dovete compilare nulla prima del volo. I titolari di questi passaporti che hanno un passaporto biometrico possono usare gli Smart Gates al controllo passaporti, e il passaporto deve essere valido per almeno sei mesi dal giorno dell'arrivo. Il soggiorno è di 30 o 90 giorni a seconda della nazionalità, molto più di quanto serva per uno scalo; la nostra [guida all'ingresso](uae/entry-uae) riporta la regola per ciascun passaporto e i limiti doganali.",
-    "I viaggiatori con altri passaporti hanno bisogno di un visto prima di atterrare. Per uno scalo gli Emirati hanno due visti di transito, uno di 48 ore, che è gratuito, e uno di 96 ore, che costa AED 50. Possono procurarli solo le compagnie aeree con sede negli Emirati, e devono farlo prima del vostro viaggio, quindi chiedete a Emirates, flydubai o Etihad al momento della prenotazione. Vi serve un passaporto valido tre mesi per il visto di 48 ore o sei mesi per quello di 96 ore, e un biglietto di proseguimento verso un paese terzo. Nessuno dei due visti può essere prorogato.",
+    "I viaggiatori con altri passaporti hanno bisogno di un visto prima di atterrare. Per uno scalo gli Emirati hanno due visti di transito, uno di 48 ore e uno di 96 ore. Per il visto di 48 ore non si paga alcuna tassa governativa, per quello di 96 ore la tassa è di AED 50, ma la compagnia aerea aggiunge un proprio costo. Emirates, per esempio, applica US$10 e US$49, e solo ai passeggeri che proseguono con Emirates. Possono procurare questi visti solo le compagnie aeree con sede negli Emirati, e devono farlo prima del vostro viaggio, quindi chiedete a Emirates, flydubai o Etihad al momento della prenotazione. Emirates chiede di fare domanda almeno quattro giorni lavorativi prima dell'atterraggio. Contate su un passaporto valido sei mesi. Emirates chiede sei mesi per entrambi i visti, e l'ufficio immigrazione di Dubai per quello di 96 ore, anche se il portale del governo indica tre mesi per il visto di 48 ore. Vi serve anche un biglietto di proseguimento verso un paese terzo. Nessuno dei due visti può essere prorogato.",
     "Dal conflitto regionale iniziato all'inizio del 2026, la Germania sconsiglia i viaggi non essenziali negli Emirati Arabi Uniti. Il Regno Unito non lo fa, ma avverte che sono possibili cancellazioni di voli e chiusure dello spazio aereo con breve preavviso, cosa che conta soprattutto per un passeggero che ha una coincidenza da prendere. Leggete la nostra [guida su salute e sicurezza](uae/health-and-safety-uae) prima di programmare del tempo in città, e tenete sul telefono l'app della vostra compagnia aerea per le modifiche al volo successivo."
    ]
   },
@@ -263,6 +263,14 @@
   {
    "label": "Diyanet (Turchia): giorni religiosi del 2027",
    "supports": "Calendario calcolato: il Ramadan 1448 inizia l'8 febbraio 2027; Eid al-Fitr il 9 marzo 2027; Eid al-Adha il 16 maggio 2027."
+  },
+  {
+   "label": "Emirates: informazioni sui visti per gli Emirati (visti di transito)",
+   "supports": "Visto di transito di 48 ore US$10 e di 96 ore US$49 IVA inclusa, valido per i viaggi con biglietti Emirates in partenza da Dubai, non prorogabile; passaporto con validità di almeno sei mesi; domande online almeno quattro giorni lavorativi internazionali prima dell'arrivo; tasse non rimborsabili."
+  },
+  {
+   "label": "GDRFA Dubai: rilascio di un visto di transito di 96 ore",
+   "supports": "AED 50 più il costo di servizio della compagnia aerea (intermediario); passaporto o documento di viaggio valido almeno sei mesi; nessuna restrizione all'ingresso nel paese."
   }
  ],
  "airport": {
@@ -289,8 +297,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

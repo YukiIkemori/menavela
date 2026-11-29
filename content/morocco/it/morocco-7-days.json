@@ -1,14 +1,14 @@
 {
  "lang": "it",
  "source": "morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Il Marocco in 7 giorni",
  "province": "Marrakech-Safi, Drâa-Tafilalet e Fès-Meknès",
  "title": "Marocco in 7 giorni: Marrakech, il Sahara a Merzouga e Fès",
  "description": "Sette giorni e sei notti da Marrakech oltre l'Alto Atlante fino a un campo nel deserto a Merzouga e poi a Fès: le notti, il tour nel deserto e i riad.",
  "searchIntent": "Pianificare sette giorni in Marocco da Marrakech a Fès con una notte nel Sahara a Merzouga: notti, tour nel deserto, hotel e cosa vedere ogni giorno",
  "intro": "Sette giorni bastano per le due grandi medine del Marocco e una notte nel Sahara, se viaggiate in una sola direzione. Atterrate a Marrakech, attraversate l'Alto Atlante passando per il passo del Tizi n'Tichka fino alle kasbah del sud, dormite una notte lungo la strada, nella tappa decisa dall'operatore, e poi in un campo tra le dune dell'Erg Chebbi a [Merzouga](morocco/merzouga-and-the-sahara), e concludete a [Fès](morocco/fes), da dove ripartite in aereo. I tre giorni in strada sono il cuore del viaggio, ed è più semplice prenotarli come un unico tour.",
- "answer": "Prenotate sei notti: due a Marrakech, due durante un tour di tre giorni nel deserto da Marrakech a Fès e due a Fès, poi ripartite in aereo da Fès il giorno 7. Il tour copre le notti 3 e 4: una notte lungo la strada, nella tappa decisa dall'operatore, e una notte in un campo nel deserto a Merzouga. Prenotate prima un volo con arrivo a Marrakech (RAK) e partenza da Fès (FEZ), poi il tour; su TourRadar un tour condiviso di tre giorni da Marrakech a Fès è proposto a partire da circa USD 312 a persona. A Marrakech, il Jardin Majorelle costa MAD 170 per l'ingresso standard e vende i biglietti solo online. Per due persone che condividono la camera, i sette giorni costano circa MAD 20.900 sul posto, cioè circa MAD 10.500 a persona: il tour, quattro notti in riad, il taxi dell'aeroporto a Marrakech, i biglietti d'ingresso di Marrakech, i pasti di tutti i giorni, una SIM a testa e un margine del 10%. I voli e il trasferimento all'aeroporto di Fès sono esclusi.",
+ "answer": "Prenotate sei notti: due a Marrakech, due durante un tour di tre giorni nel deserto da Marrakech a Fès e due a Fès, poi ripartite in aereo da Fès il giorno 7. Il tour copre le notti 3 e 4: una notte lungo la strada, nella tappa decisa dall'operatore, e una notte in un campo nel deserto a Merzouga. Merzouga e i suoi campi nel deserto si trovano all'interno della fascia di 20 km lungo il confine algerino in cui il Canada sconsiglia qualsiasi viaggio; altri governi la pensano diversamente, quindi prima di prenotare verificate le indicazioni del vostro governo, la vostra assicurazione di viaggio e la posizione esatta del campo. Prenotate prima un volo con arrivo a Marrakech (RAK) e partenza da Fès (FEZ), poi il tour; su TourRadar un tour condiviso di tre giorni da Marrakech a Fès è proposto a partire da circa USD 312 a persona. A Marrakech, il Jardin Majorelle costa MAD 170 per l'ingresso standard e vende i biglietti solo online. Per due persone che condividono la camera, i sette giorni costano circa MAD 20.900 sul posto, cioè circa MAD 10.500 a persona: il tour, quattro notti in riad, il taxi dell'aeroporto a Marrakech, i biglietti d'ingresso di Marrakech, i pasti di tutti i giorni, una SIM a testa e un margine del 10%. I voli e il trasferimento all'aeroporto di Fès sono esclusi.",
  "duration": "7 giorni / 6 notti: Marrakech 2, tour nel deserto 2 (una notte lungo la strada, poi un campo nel deserto a Merzouga), Fès 2",
  "base": "Notti 1–2 nella medina di Marrakech; notte 3 lungo la strada nella tappa decisa dall'operatore e notte 4 in un campo tra le dune dell'Erg Chebbi, entrambe comprese nel tour; notti 5–6 nella medina di Fès",
  "season": "Il periodo migliore va da marzo a maggio e da settembre a novembre. D'estate le giornate nel deserto sono molto calde, e d'inverno le notti al campo sono fredde, con possibili nevicate sul Tizi n'Tichka.",
@@ -303,7 +303,7 @@
   },
   {
    "label": "Governo del Canada (travel.gc.ca): consigli di viaggio per il Marocco",
-   "supports": "Il Canada sconsiglia tutti i viaggi entro 20 km dal confine algerino."
+   "supports": "Evitare qualsiasi viaggio entro 20 km dal confine con l'Algeria (presenza militare, sicurezza instabile, il confine esatto è difficile da individuare); il confine è chiuso."
   }
  ],
  "airport": {
@@ -334,8 +334,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "fujairah-and-east-coast",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Fujairah ja itärannikko",
  "province": "Fujairah",
  "title": "Fujairah ja itärannikko: kaksi rantayötä, Snoopy Island ja Al Bidya",
@@ -47,7 +47,7 @@
   {
    "title": "Khor Fakkan: Corniche, suq ja pato",
    "paragraphs": [
-    "Khor Fakkan, Sharjahiin kuuluva kaupunki, jossa Hajar-vuoret kohtaavat meren, on rantatien pysähdyspaikka Al Aqahista etelään. Sen Corniche kulkee kolme kilometriä rannan vartta. Cornichen keskellä vesiputous putoaa yli 40 metriä kallioon hakattuja kanavia pitkin, ja sen vieressä on ulkoilma-amfiteatteri. Auringonlaskun jälkeen vesiputous valaistaan vaihtuvin värein. Ranta on avoinna ympäri vuorokauden, mutta uiminen on sallittu vain auringonlaskuun asti, ja vesi syvenee paikoin nopeasti. Säiliöaluksesta vuotanut öljy sulki joitakin Khor Fakkanin rantoja, ja useat ovat yhä suljettuina puhdistuksen jatkuessa; noudata rantojen kylttejä ja paikallisten viranomaisten ilmoituksia uudelleenavaamisesta, kuten [terveys- ja turvallisuusoppaamme](uae/health-and-safety-uae) kertoo.",
+    "Khor Fakkan, Sharjahiin kuuluva kaupunki, jossa Hajar-vuoret kohtaavat meren, on rantatien pysähdyspaikka Al Aqahista etelään. Sen Corniche kulkee kolme kilometriä rannan vartta. Cornichen keskellä vesiputous putoaa yli 40 metriä kallioon hakattuja kanavia pitkin, ja sen vieressä on ulkoilma-amfiteatteri. Auringonlaskun jälkeen vesiputous valaistaan vaihtuvin värein. Ranta on avoinna ympäri vuorokauden, mutta uiminen on sallittu vain auringonlaskuun asti, ja vesi syvenee paikoin nopeasti. Säiliöaluksesta vuotanut öljy sulki joitakin Khor Fakkanin rantoja. Sharjah avasi kaikki rantansa uudelleen 12. marraskuuta 2026 puhdistuksen jälkeen; noudata rannoilla käyntipäivänäsi olevia kylttejä, kuten [terveys- ja turvallisuusoppaamme](uae/health-and-safety-uae) kertoo.",
     "Souk Sharq, muutaman askeleen päässä Cornichelta, on perinnetyylinen tori, joka entisöitiin vuonna 2018. Siinä on yli 80 myymälää ja käsityöläisten tilaa, joissa myydään käsitöitä, hajuvesiä ja matkamuistoja, sekä kahviloita, joissa tarjoillaan arabialaista kahvia ja emiraattilaisia ruokia. Läheinen käsityömuseo esittelee veneenrakennusta, puusepäntyötä ja räätälöintiä. Tori on avoinna päivittäin klo 09:00–13:00 ja 16:00–23:00, ja se on parhaimmillaan illalla, kun lyhdyt sytytetään.",
     "Sisämaassa Al Rafisahin pato on jyrkkien vuorten välissä sijaitseva tekojärvi, joka rakennettiin 1980-luvulla ja uudistettiin vuonna 2020. Siellä on järvenrantareitti, vuokrattavia kajakkeja ja sähköveneitä sekä vaellusreittejä ympäröiville vuorille. Pato on avoinna ympäri vuorokauden, ja sen palvelut klo 08:00–22:00. Lahden yllä Al Suhub Rest Area sijaitsee yli 600 metriä korkealla huipulla. Sen rakennus on lentävän lautasen muotoinen, ja siellä on kahvila ja terasseja, joilta näkee alas kaupunkiin ja satamaan."
    ]
@@ -236,6 +236,10 @@
   {
    "label": "KAYAK: Sandy Beach Hotel and Resort",
    "supports": "Halvin näytetty hinta yöltä: alkaen AED 308 yöltä maksuineen."
+  },
+  {
+   "label": "Sharjah24 (Sharjahin hallituksen mediatoimisto): Sharjah avaa rannat uudelleen öljyvuodon puhdistuksen jälkeen, 12. marraskuuta 2026",
+   "supports": "Sharjahin hallituksen mediatoimisto ilmoitti emiraatin rantojen avaamisesta uudelleen öljyvuodon rajaamisen ja puhdistamisen jälkeen; rannat ja meriympäristö ovat turvallisia yleisölle ja vesiharrastuksille; ympärivuorokautinen seuranta jatkuu."
   }
  ],
  "airport": {
@@ -266,9 +270,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

@@ -1,7 +1,7 @@
 {
  "lang": "nl",
  "source": "dubai-stopover",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Gids voor een stopover in Dubai",
  "province": "Dubai",
  "title": "Stopover in Dubai: wat er past in een paar uur, één nacht of twee",
@@ -28,7 +28,7 @@
    "paragraphs": [
     "Als je alleen overstapt en in de transitzone blijft, ga je niet door de paspoortcontrole en heb je geen visum nodig. Het Verenigd Koninkrijk merkt op dat je paspoort dan nog minstens drie maanden geldig moet zijn na de datum van de transit.",
     "Om de stad in te gaan, moet je de VAE inreizen. Dubai Airports somt de paspoorten op die een gratis visum bij aankomst krijgen: onder meer die van het Verenigd Koninkrijk, Ierland, de Verenigde Staten, Canada, Australië, Nieuw-Zeeland, Japan, Zuid-Korea, Singapore, Maleisië, China, Hongkong, Rusland, Zwitserland, Noorwegen, IJsland en de EU-landen. Je vult niets in voordat je vliegt. Houders van deze paspoorten die een biometrisch paspoort hebben, kunnen de Smart Gates bij de paspoortcontrole gebruiken, en het paspoort moet nog minstens zes maanden geldig zijn vanaf de dag dat je aankomt. Het verblijf is 30 of 90 dagen, afhankelijk van je nationaliteit, veel meer dan een stopover nodig heeft; onze [gids over inreizen](uae/entry-uae) geeft de regel voor elk paspoort en de douanelimieten.",
-    "Reizigers met andere paspoorten hebben een visum nodig voordat ze landen. Voor een stopover hebben de VAE twee transitvisa, een voor 48 uur, dat gratis is, en een voor 96 uur, dat AED 50 kost. Alleen luchtvaartmaatschappijen die in de VAE gevestigd zijn, kunnen ze regelen, en dat moeten ze vóór je reis doen, dus vraag het aan Emirates, flydubai of Etihad wanneer je boekt. Je hebt een paspoort nodig dat drie maanden geldig is voor het visum van 48 uur of zes maanden voor dat van 96 uur, en een ticket voor de doorreis naar een derde land. Geen van beide visa kan worden verlengd.",
+    "Reizigers met andere paspoorten hebben een visum nodig voordat ze landen. Voor een stopover hebben de VAE twee transitvisa, een voor 48 uur en een voor 96 uur. Voor het visum van 48 uur betaal je geen overheidsleges en AED 50 voor dat van 96 uur, maar de luchtvaartmaatschappij rekent haar eigen kosten erbij. Emirates rekent bijvoorbeeld US$10 en US$49, en alleen voor passagiers die met Emirates doorvliegen. Alleen luchtvaartmaatschappijen die in de VAE gevestigd zijn, kunnen deze visa regelen, en dat moeten ze vóór je reis doen, dus vraag het aan Emirates, flydubai of Etihad wanneer je boekt. Emirates vraagt je minstens vier werkdagen voor je landing aan te vragen. Reken op een paspoort dat zes maanden geldig is. Emirates vraagt zes maanden voor beide visa, en de immigratiedienst van Dubai voor het visum van 96 uur, hoewel het overheidsportaal voor het visum van 48 uur drie maanden noemt. Je hebt ook een ticket voor de doorreis naar een derde land nodig. Geen van beide visa kan worden verlengd.",
     "Sinds het regionale conflict dat begin 2026 begon, raadt Duitsland niet-noodzakelijke reizen naar de VAE af. Het Verenigd Koninkrijk doet dat niet, maar waarschuwt voor vluchtannuleringen en sluitingen van het luchtruim op korte termijn, wat het zwaarst weegt voor een passagier die een aansluiting moet halen. Lees onze [gids over gezondheid en veiligheid](uae/health-and-safety-uae) voordat je tijd in de stad plant, en houd de app van je luchtvaartmaatschappij op je telefoon voor wijzigingen in de vervolgvlucht."
    ]
   },
@@ -263,6 +263,14 @@
   {
    "label": "Diyanet (Turkije): religieuze dagen 2027",
    "supports": "Berekende kalender: ramadan 1448 begint op 8 februari 2027; Eid al-Fitr 9 maart 2027; Eid al-Adha 16 mei 2027."
+  },
+  {
+   "label": "Emirates: visuminformatie VAE (transitvisa)",
+   "supports": "Transitvisum van 48 uur US$10 en van 96 uur US$49 inclusief btw, geldig voor reizen met tickets van Emirates met vertrek uit Dubai, niet verlengbaar; paspoort minstens zes maanden geldig; online aanvragen minstens vier internationale werkdagen voor aankomst; kosten worden niet terugbetaald."
+  },
+  {
+   "label": "GDRFA Dubai: afgifte van een transitvisum voor 96 uur",
+   "supports": "AED 50 plus de servicekosten van de luchtvaartmaatschappij (tussenpersoon); paspoort of reisdocument minstens zes maanden geldig; geen beperking op de inreis in het land."
   }
  ],
  "airport": {
@@ -289,8 +297,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

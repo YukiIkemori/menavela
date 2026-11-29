@@ -1,7 +1,7 @@
 {
  "lang": "nl",
  "source": "day-trips-from-amman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Dagtrips vanuit Amman",
  "province": "Amman, Jerash, Ajloun, Madaba en Balqa",
  "title": "Dagtrips vanuit Amman: Jerash en Ajloun, Madaba en de Dode Zee, Salt",
@@ -70,7 +70,7 @@
   {
    "title": "Erheen: huurauto, app-rit, chauffeur of tour",
    "paragraphs": [
-    "JETT, de busmaatschappij die Petra en Aqaba bedient, heeft geen route naar Jerash of Madaba en verkoopt tot en met april 2027 geen vertrekken naar de Dode Zee. Dan blijven er vier manieren over om deze trips te maken: zelf rijden, een app-rit nemen, een chauffeur inhuren of een dagtour boeken.",
+    "JETT, de busmaatschappij die Petra en Aqaba bedient, heeft geen route naar Jerash of Madaba en had voor december 2026 geen vertrekken naar de Dode Zee in de verkoop. Dan blijven er vier manieren over om deze trips te maken: zelf rijden, een app-rit nemen, een chauffeur inhuren of een dagtour boeken.",
     "**Huurauto.** Internationale verhuurbedrijven zijn actief op de luchthaven Queen Alia, en de gangbare prijs bij KAYAK is daar ongeveer USD 19 per dag voor een kleine auto. Benzine met octaan 90 kostte JOD 1,080 per liter tegen de maximumprijs voor november 2026. Een auto die je ophaalt voor een week rondreizen, dekt ook deze dagen.",
     "**App-rit of chauffeur.** Careem heeft een vergunning in Amman, Madaba en Salt, en de toeristenorganisatie noemt ook Uber. Het Verenigd Koninkrijk raadt aan Uber of Careem te gebruiken in plaats van gele taxi's, en je hotel te vragen een betrouwbare chauffeur aan te bevelen voor langere ritten. Voor een app-rit of een chauffeur voor de hele dag worden geen tarieven gepubliceerd, dus spreek bij het boeken de prijs van de chauffeur af, wachttijd inbegrepen.",
     "**Dagtour.** Een geboekte tour is de eenvoudigste manier om Jerash met Ajloun, of Madaba, Nebo en de Dode Zee, op één dag te zien zonder zelf te rijden: de tours op deze pagina beginnen en eindigen in Amman.",
@@ -276,6 +276,10 @@
   {
    "label": "Regering van Canada (travel.gc.ca): reisadvies Jordanië",
    "supports": "Laatst bijgewerkt op 28 oktober 2026: vermijd alle reizen binnen 5 km van de grenzen met Irak en Syrië en ten oosten van Ruwaished; vermijd niet-noodzakelijke reizen naar het gouvernement Zarqa en het gouvernement Mafraq ten westen van en inclusief Ruwaished; er zijn regelmatig demonstraties, vaak op vrijdagmiddag; andere steden waar grote demonstraties kunnen plaatsvinden zijn onder meer Irbid, Karak, Ma'an, Madaba, Mafraq, Salt en Zarqa."
+  },
+  {
+   "label": "JETT: openbare routelijst (gegevens van de actuele dienstregeling)",
+   "supports": "Geen route naar Jerash of Madaba; Amman Daily Tours–Dode Zee vermeld voor JOD 10; vermelde routes bevestigen geen vertrekken."
   }
  ],
  "airport": {
@@ -302,8 +306,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

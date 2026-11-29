@@ -43,7 +43,7 @@
    "title": "Břeh Bosporu: Ortaköy, Rumeli Hisarı a Beylerbeyi",
    "paragraphs": [
     "Bospor je místy široký jen 500 metrů a na jeho dvou březích se dochovalo asi 360 osmanských vil u vody, kterým se říká yalı. Den tady je řada krátkých zastávek směrem na sever z Beşiktaşe na evropské straně: nábřeží v **Ortaköy**, kde na břehu stojí mešita Büyük Mecidiye z roku 1853 s Bosporským mostem za zády, a potom pevnost.",
-    "**Rumeli Hisarı** postavil Mehmed II. v roce 1452, rok předtím, než dobyl Konstantinopol, aby ovládl lodě proplouvající průlivem. Práce začaly v březnu a skončily v srpnu téhož roku. Pevnost má tři velké věže, z nichž nejvyšší měří 28 metrů, zahradu s borovicemi a zmarlikami a tři vyhlídkové terasy nad průlivem. Muzeum je otevřené od 09:00 do 19:30 od 1. dubna do 2. října (pokladna do 18:30) a od 09:00 do 17:00 od 1. listopadu do 1. března (pokladna do 16:00) a v pondělí je zavřené. Pro týdny mezi těmito dvěma obdobími, v říjnu a v březnu, oficiální stránka otevírací dobu neuvádí, takže si ji před návštěvou v těchto termínech ověřte. Zahraniční návštěvníci od 8 let platí 6 € (7 € od 1. dubna 2027). Lézt na hradby a věže není dovoleno, kvůli bezpečnosti a kvůli restaurátorským pracím.",
+    "**Rumeli Hisarı** postavil Mehmed II. v roce 1452, rok předtím, než dobyl Konstantinopol, aby ovládl lodě proplouvající průlivem. Práce začaly v březnu a skončily v srpnu téhož roku. Pevnost má tři velké věže, z nichž nejvyšší měří 28 metrů, zahradu s borovicemi a zmarlikami a tři vyhlídkové terasy nad průlivem. Muzeum je otevřené od 09:00 do 19:30 od 1. dubna do 2. října (pokladna do 18:30) a od 09:00 do 17:00 od 1. listopadu do 1. března (pokladna do 16:00) a v pondělí je zavřené. Pro týdny mezi těmito dvěma obdobími, v říjnu a v březnu, oficiální stránka otevírací dobu neuvádí, takže si ji před návštěvou v těchto termínech ověřte. Zahraniční návštěvníci od 9 let platí 6 € (7 € od 1. dubna 2027). Lézt na hradby a věže není dovoleno, kvůli bezpečnosti a kvůli restaurátorským pracím.",
     "Na asijském břehu stojí **palác Beylerbeyi**, letní palác sultánů, postavený pro sultána Abdülazize v letech 1863 až 1865 a využívaný k ubytování zahraničních státních hostů; v roce 1869 tu pobývala francouzská císařovna Evženie. Má 24 pokojů a 6 sálů, s koberci z Hereke a lustry Baccarat; dva malé mořské pavilony na nábřeží si prohlédnete zvenčí. Zahraniční návštěvníci platí TRY 800; pokladna je otevřená od 09:00 do 17:00 a palác je v pondělí zavřený.",
     "Po obou březích jezdí městské autobusy za plné jízdné s kartou Istanbulkart, TRY 46,20 za jízdu. Şehir Hatları provozuje také krátké trajektové linky podél průlivu a přes něj, například Aşiyan–Üsküdar (TRY 68,53) a Çengelköy–Kabataş (TRY 61,85); než s některou začnete počítat, přečtěte si jízdní řád v přístavišti. Nejjednodušší způsob, jak vidět oba břehy z vody, je vyhlídková plavba, jako je ta níže, a pevnost si nechte na jiné dopoledne."
    ]
@@ -104,7 +104,7 @@
   },
   {
    "q": "Které památky na Bosporu jsou v pondělí zavřené?",
-   "a": "Rumeli Hisarı i palác Beylerbeyi. Rumeli Hisarı stojí 6 € (7 € od 1. dubna 2027) pro zahraniční návštěvníky od 8 let a Beylerbeyi TRY 800."
+   "a": "Rumeli Hisarı i palác Beylerbeyi. Rumeli Hisarı stojí 6 € (7 € od 1. dubna 2027) pro zahraniční návštěvníky od 9 let a Beylerbeyi TRY 800."
   }
  ],
  "food": [],
@@ -204,6 +204,10 @@
   {
    "label": "Ministerstvo kultury a cestovního ruchu: ceník vstupného na rok 2027 (seznam I, prostřednictvím TÜRSAB)",
    "supports": "Ceny pro zahraniční návštěvníky v ceníku na rok 2027 (rozhodnutí č. 208 z 27. srpna 2026 a č. 210 ze 4. září 2026, dopis ministerstva E-21871808-166.06.99-8860139): #162 Rumeli Hisarı 7 € od 1. 4. 2027."
+  },
+  {
+   "label": "Ministerstvo kultury a cestovního ruchu: směrnice o vstupu do muzeí a archeologických lokalit (anglicky, PDF)",
+   "supports": "Čl. 6 odst. 4: ceny stanovené v cizí měně se přepočítávají na turecké liry a platí se pouze v nich, podle efektivního prodejního kurzu centrální banky z předchozího pracovního dne. Příloha 4 č. 10: zahraniční děti do 8 let včetně mají vstup zdarma s pasem nebo průkazem totožnosti; turecké znění dodává, že v samostatně zpoplatněných částech (svahové domy v Efezu, Temný kostel v Göreme a další) mají vstup zdarma jen děti mladší 8 let."
   }
  ],
  "airport": {
@@ -235,7 +239,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

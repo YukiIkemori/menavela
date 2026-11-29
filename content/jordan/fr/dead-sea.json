@@ -1,7 +1,7 @@
 {
  "lang": "fr",
  "source": "dead-sea",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "La mer Morte",
  "province": "Balqa et Madaba",
  "title": "La mer Morte : flotter, le Wadi Mujib et les sources chaudes de Ma'in",
@@ -57,7 +57,7 @@
   {
    "title": "Se rendre à la mer Morte, puis continuer vers Pétra",
    "paragraphs": [
-    "Aucun autocar quotidien ne dessert la mer Morte : la ligne de JETT au départ d'Abdali et du 7th Circle, à JOD 10 par adulte, n'avait aucun départ en vente de décembre 2026 à avril 2027. Venez en voiture de location, en taxi ou en VTC, en excursion à la journée depuis Amman, ou par un transfert organisé par votre hôtel. Les hôtels sont à environ 65 km par la route de l'aéroport Queen Alia, la distance que le Kempinski Hotel Ishtar indique pour son propre trajet. Aucun temps de trajet officiel depuis Amman ou l'aéroport n'est publié : vérifiez l'itinéraire sur une application de cartographie avant de partir, et partez de façon à arriver au plus tard en début d'après-midi, de jour. Notre [guide des transports](jordan/transport-jordan) traite de la location de voiture et du code de la route.",
+    "Aucun autocar quotidien ne dessert la mer Morte : la ligne de JETT au départ d'Abdali et du 7th Circle, à JOD 10 par adulte, n'avait aucun départ en vente pour décembre 2026. JETT ne vend ses places qu'environ un mois à l'avance : vérifiez donc sur jett.com.jo pour vos dates. Venez en voiture de location, en taxi ou en VTC, en excursion à la journée depuis Amman, ou par un transfert organisé par votre hôtel. Les hôtels sont à environ 65 km par la route de l'aéroport Queen Alia, la distance que le Kempinski Hotel Ishtar indique pour son propre trajet. Aucun temps de trajet officiel depuis Amman ou l'aéroport n'est publié : vérifiez l'itinéraire sur une application de cartographie avant de partir, et partez de façon à arriver au plus tard en début d'après-midi, de jour. Notre [guide des transports](jordan/transport-jordan) traite de la location de voiture et du code de la route.",
     "De la mer Morte à [Pétra](jordan/petra), il y a environ 188 km et environ trois heures de route : vers le sud par la route de la mer Morte en passant par le Wadi Mujib, puis montée vers l'autoroute du Désert. Partez après le petit-déjeuner pour faire tout le trajet de jour. La France déconseille de rouler de nuit sauf raison impérative, en particulier sur la route de la mer Morte. [Madaba et le mont Nébo](jordan/madaba-and-mount-nebo) se trouvent sur la remontée vers le plateau et forment naturellement une demi-journée à l'aller ou au retour."
    ]
   },
@@ -235,6 +235,10 @@
   {
    "label": "Agence de presse Petra : prix des carburants de novembre 2026",
    "supports": "Sans-plomb 90 plafonné à JOD 1,080 le litre pour novembre 2026."
+  },
+  {
+   "label": "JETT : liste publique des lignes (données des horaires en direct)",
+   "supports": "Amman Daily Tours–Dead Sea et Dead Sea–Abdali indiquées à JOD 10 ; les lignes répertoriées ne confirment pas de départs."
   }
  ],
  "airport": {
@@ -263,15 +267,15 @@
    "caption": "Parasols sur une plage de la mer Morte, côté jordanien"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "En février 2018, je suis allé à la mer Morte en taxi depuis Amman le matin même de mon atterrissage, parce que de la pluie était annoncée pour le lendemain. J'ai utilisé la plage publique Amman Tourist Beach, qui disposait d'une piscine, de casiers et de douches. L'eau était fraîche, mais j'ai pu y entrer, et mon corps flottait tout simplement, même avec les bras et les jambes en l'air. J'ai payé pour me faire couvrir de boue, et il m'a fallu beaucoup de temps pour la rincer dans la mer. Une seule goutte de cette eau sur ma langue était bien plus salée que je ne m'y attendais. J'ai aussi fait tomber la clé de mon casier dans la mer et je ne l'ai retrouvée au fond qu'après une longue recherche : utilisez donc une poche qui ferme.",
   "alt": "Yuki Ikemori flottant dans la mer Morte, les bras et les pieds levés hors de l'eau"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

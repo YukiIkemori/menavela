@@ -60,7 +60,7 @@
   {
    "title": "Billetter og åpningstider",
    "paragraphs": [
-    "Alle stedene nedenfor drives av Kultur- og turismedepartementet, er åpne hver dag og selger billetter i euro til utenlandske besøkende; Museum Pass Türkiye og det regionale Egeerhavs-passet dekker disse stedene unntatt Terrassehusene, der de som har museumspass, betaler en redusert pris på TRY 200, og [guiden vår for første tur](turkey/first-trip-turkey) forklarer om et museumspass lønner seg på ruten din.",
+    "Alle stedene nedenfor drives av Kultur- og turismedepartementet, er åpne hver dag og priser billetter for utenlandske besøkende i euro, som belastes i lira til sentralbankens effektive salgskurs fra forrige virkedag; Museum Pass Türkiye og det regionale Egeerhavs-passet dekker disse stedene unntatt Terrassehusene, der de som har museumspass, betaler en redusert pris på TRY 200, og [guiden vår for første tur](turkey/first-trip-turkey) forklarer om et museumspass lønner seg på ruten din.",
     "| Sted | Utenlandske besøkende | Åpningstider | Billettluken stenger |\n| --- | ---: | --- | --- |\n| Efesos (med Ephesus Experience Museum) | EUR 40 (EUR 45 fra 1. april 2027) | 08:30–17:00 om vinteren, ellers 08:00–18:00; sjekk muze.gov.tr | 16:30 om vinteren, ellers 17:30 |\n| Terrassehusene (inne i Efesos) | EUR 15 (EUR 16 fra 1. april 2027) | 09:00–17:00 | 16:30 |\n| Efesos-museet, Selçuk | EUR 10 (EUR 11 fra 1. april 2027) | 08:30–17:30 | 17:00 |\n| Johannesbasilikaen og Ayasuluk-borgen | EUR 6 (EUR 7 fra 1. april 2027) | 08:00–18:00 | 17:30 |",
     "Departementets sider oppgir ulike åpningstider: regn med fra 08:30 til 17:00 om vinteren (siste billetter 16:30) og fra 08:00 til 18:00 resten av året, og sjekk dagens åpningstider på muze.gov.tr før du drar. Terrassehusene har kortere åpningstid, så planlegg turen slik at du når dem før billettluken deres stenger 16:30. De fire billettene blir til sammen EUR 71 per person, eller EUR 79 fra 1. april 2027."
    ]
@@ -265,8 +265,8 @@
    "supports": "EUR 1 = TRY 55,5058 (valuta, kjøpskurs)."
   },
   {
-   "label": "Kultur- og turismedepartementet: direktiv om billetter til museer og steder (på engelsk, PDF)",
-   "supports": "Terrassehusene i Efesos €15, med en billett til 200 TL for innehavere av Museum Pass."
+   "label": "Kultur- og turismedepartementet: direktiv om inngang til museer og arkeologiske steder (engelsk, PDF)",
+   "supports": "Art. 6(4): priser fastsatt i utenlandsk valuta omregnes til og betales bare i tyrkiske lira, til sentralbankens effektive salgskurs fra forrige virkedag. Vedlegg 4 nr. 10: utenlandske barn på 8 år og yngre går inn gratis mot å vise pass eller ID-kort; den tyrkiske teksten legger til at ved deler med egen pris (Terrassehusene i Efesos, Den mørke kirken i Göreme og andre) er det bare barn under 8 år som går inn gratis."
   },
   {
    "label": "GoTürkiye: fruktviner fra Şirince",
@@ -314,7 +314,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

@@ -406,3 +406,16 @@ Claude checked each Oman finding of Codex's re-audit (pinned 5bdb8c9e) against t
 - Open point, National Museum Friday hours: the museum's FAQ gives 14:00-18:00 on Fridays, so `muscat` now warns against a Friday morning visit.
 - Left open: the Mwasalat route 202 timetable and fare (mwasalat.om unreachable); the overlap in the Ras al Jinz age bands at 12 (the operator's own wording, kept).
 - Open: `first-trip-oman` section 6 still quotes `oman-trip-cost`'s mid-range of OMR 275 a head, which prices a Sur hotel. The seven-day route is now about OMR 268.
+
+### Re-audit translation (2026-11-29)
+
+- Changed strings translated into all 14 languages from the re-audit English (`translation_batch.py --since`), then a
+  full independent review per language (every changed record read against the English) and cross-language sweeps for
+  31 patterns (`.work/translations/BRIEF-rv.md`): Oman "they must arrive" = visitors, the 35 km belongs to Ras al Jinz,
+  "asks" ≠ "requires", "lists no" ≠ "does not require", the third night covers all three Turkish coast items, the beach
+  signs "on the day" = the day of your visit, sentence order of inserted warnings.
+- Late English edits (Istanbul age 9, JETT, Palace in Motion, first-trip-oman OMR 420/839, Wadi Rum Nomads 09:30)
+  in a second round, read by a second agent.
+- Source notes: German "Stand dd.mm.yyyy" in English notes is now "as of <date>"; the internal "Re-audit 2026-11-29:"
+  label was removed from notes in all 15 languages.
+- translation_check passes with no errors; overlays marked reviewed, then published.

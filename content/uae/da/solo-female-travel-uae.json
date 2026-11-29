@@ -1,7 +1,7 @@
 {
  "lang": "da",
  "source": "solo-female-travel-uae",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Alene som kvinde på rejse i UAE",
  "province": "De Forenede Arabiske Emirater",
  "title": "Alene som kvinde i UAE: taxaer, metroen, påklædning, byture og hjælp",
@@ -69,7 +69,7 @@
    "title": "Hvis noget sker: loven og numrene, du skal gemme",
    "paragraphs": [
     "Hvis du bliver overfaldet, er dette de juridiske forhold, du bør kende, før du anmelder det. En mand, der dømmes for voldtægt, risikerer livsvarigt fængsel, men UAE's lovgivning lægger en tung bevisbyrde på offeret for at vise, at samlejet ikke var frivilligt, især hvis hun havde drukket eller kendte gerningsmanden. Hvis samlejet vurderes som frivilligt, kan begge personer stadig retsforfølges for sex uden for ægteskab. Canada advarer om, at de lokale myndigheder muligvis ikke reagerer tilstrækkeligt på anmeldelser af seksuel vold og chikane, og at myndighederne i Emiraterne har tilbageholdt kvinder, der har anmeldt seksuelle overgreb. Kontakt din ambassade eller dit konsulat samt politiet; FCDO har en liste over engelsktalende advokater, oversættere og tolke i UAE.",
-    "Hospitaler kan nægte behandling uden rejseforsikring eller midler til at betale, så tjek din dækning, før du flyver; vores guide til sundhed og sikkerhed beskriver forsikring. Gem disse numre, før du lander."
+    "I en nødsituation skal hospitalernes skadestuer behandle dig, uanset hvordan du er forsikret. Anden behandling kan blive nægtet uden forsikring eller midler til at betale, så tjek din dækning, før du flyver; vores guide til sundhed og sikkerhed beskriver forsikring. Gem disse numre, før du lander."
    ],
    "bullets": [
     "**999:** politi i hele UAE.",
@@ -180,6 +180,14 @@
   {
    "label": "RTA: Dubai Bus",
    "supports": "Busserne har en separat kvindeafdeling, en særlig afdeling til kvinder, børn og familier; man stiger på ved fordøren og af ved bagdøren, men kvinder og børn må stige af ved fordøren."
+  },
+  {
+   "label": "Dubai Health Authority: standarder for akutbehandling og skadestuer (2022)",
+   "supports": "Afsnit 5.13: patienter skal have øjeblikkelig akutbehandling uanset sygeforsikringsselskabernes netværk af behandlingssteder; 5.14.1(b): patienter på niveau 1 og niveau 2 skal straks stabiliseres, før betalingsforholdene ordnes."
+  },
+  {
+   "label": "Department of Health Abu Dhabi: alle patienter skal have akutbehandling uanset forsikringsstatus (11. december 2019)",
+   "supports": "Behandlingsstederne skal behandle akutte tilfælde uanset patienternes forsikringsstatus eller forsikringens gyldighed, og det er strengt forbudt at nægte akutbehandling på grund af manglende eller ugyldig sygeforsikring."
   }
  ],
  "airport": {
@@ -206,9 +214,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

@@ -1,7 +1,7 @@
 {
  "lang": "it",
  "source": "solo-female-travel-uae",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Donne che viaggiano da sole negli Emirati",
  "province": "Emirati Arabi Uniti",
  "title": "Viaggiare da sola negli Emirati: taxi, metro, abbigliamento, serate e aiuto",
@@ -69,7 +69,7 @@
    "title": "Se succede qualcosa: la legge e i numeri da salvare",
    "paragraphs": [
     "Se subite un'aggressione, questi sono i fatti legali da conoscere prima di denunciarla. Un uomo condannato per stupro rischia l'ergastolo, ma la legge degli Emirati pone sulla vittima un pesante onere della prova per dimostrare che il rapporto non era consensuale, soprattutto se aveva bevuto o conosceva l'aggressore. Se il rapporto viene ritenuto consensuale, entrambe le persone possono comunque essere perseguite per rapporti sessuali fuori dal matrimonio. Il Canada avverte che le autorità locali potrebbero non rispondere in modo adeguato alle denunce di violenza sessuale e di molestie, e che le autorità emiratine hanno trattenuto donne che avevano denunciato un'aggressione sessuale. Contattate la vostra ambasciata o il vostro consolato oltre alla polizia; il FCDO elenca avvocati, traduttori e interpreti di lingua inglese negli Emirati.",
-    "Gli ospedali possono rifiutare le cure senza un'assicurazione di viaggio o i mezzi per pagare, quindi controllate la vostra copertura prima del volo; la nostra guida su salute e sicurezza spiega l'assicurazione. Salvate questi numeri prima di atterrare."
+    "In caso di emergenza, i pronto soccorso degli ospedali devono curarvi qualunque sia la vostra assicurazione. Le altre cure possono esservi rifiutate senza un'assicurazione o i mezzi per pagare, quindi controllate la vostra copertura prima del volo; la nostra guida su salute e sicurezza spiega l'assicurazione. Salvate questi numeri prima di atterrare."
    ],
    "bullets": [
     "**999:** polizia, in tutti gli Emirati.",
@@ -180,6 +180,14 @@
   {
    "label": "RTA: Dubai Bus",
    "supports": "Gli autobus hanno un compartimento separato per le donne, una sezione dedicata a donne, bambini e famiglie; si sale dalla porta anteriore e si scende da quella posteriore, donne e bambini possono scendere dalla porta anteriore."
+  },
+  {
+   "label": "Dubai Health Authority: Standards for Urgent Care and Emergency Department Services (2022)",
+   "supports": "Sezione 5.13: ai pazienti devono essere garantite cure d'emergenza immediate indipendentemente dalla rete di strutture degli assicuratori sanitari; 5.14.1(b): i pazienti di livello 1 e 2 devono essere stabilizzati immediatamente, prima di chiarire la questione del pagamento."
+  },
+  {
+   "label": "Department of Health Abu Dhabi: tutti i pazienti devono ricevere cure d'emergenza indipendentemente dalla copertura assicurativa (11 dicembre 2019)",
+   "supports": "Le strutture devono curare i casi d'emergenza indipendentemente dalla copertura assicurativa dei pazienti o dalla sua validità, ed è loro severamente vietato negare le cure d'emergenza in base alla validità o alla mancanza di una copertura assicurativa sanitaria."
   }
  ],
  "airport": {
@@ -206,9 +214,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

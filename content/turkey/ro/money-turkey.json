@@ -90,7 +90,7 @@
   {
    "title": "Câți bani cash puteți aduce în țară și scoate din țară",
    "paragraphs": [
-    "Nu există nicio limită pentru numerarul pe care îl aduceți în Turcia. La plecare, declarați-l ofițerului vamal dacă aveți mai mult de TRY 25.000 în lire sau mai mult de €10.000 ori echivalentul în valută; sub aceste sume nu este nevoie de declarație. Cele două limite nu se cumulează: vama socotește lirele și valuta împreună față de limită și nu dă o cifră separată pentru o combinație, așa că, dacă aveți atât lire, cât și valută, varianta sigură este să declarați totul la plecare. [Ghidul nostru de intrare în Turcia](turkey/entry-turkey) are restul regulilor de sosire."
+    "Nu există nicio limită pentru numerarul pe care îl aduceți în Turcia pentru călătorie, dar numerarul destinat rambursării unei datorii personale sau adus drept cadou, donație, zestre ori moștenire poate intra numai prin intermediul unei bănci. La plecare, declarați-l ofițerului vamal dacă aveți mai mult de TRY 185.000 în lire sau mai mult de €10.000 ori echivalentul în valută. Limita pentru lire a fost ridicată de la TRY 25.000 în martie 2025, dar unele pagini ale vămii încă arată cifra veche; declarația nu costă nimic. Cele două limite nu se cumulează: vama socotește lirele și valuta împreună față de limită și nu dă o cifră separată pentru o combinație, așa că, dacă aveți atât lire, cât și valută, varianta sigură este să declarați totul la plecare. [Ghidul nostru de intrare în Turcia](turkey/entry-turkey) are restul regulilor de sosire."
    ]
   }
  ],
@@ -121,7 +121,7 @@
   },
   {
    "q": "Câți bani cash pot scoate din Turcia?",
-   "a": "Până la TRY 25.000 în lire sau €10.000 ori echivalentul în valută, fără declarație. Peste oricare dintre aceste sume, declarați-le la vamă la plecare. Cele două limite nu se cumulează: vama socotește lirele și valuta împreună, așa că, dacă le aveți pe amândouă, varianta sigură este să declarați."
+   "a": "Până la TRY 185.000 în lire sau €10.000 ori echivalentul în valută, fără declarație. Unele pagini ale vămii încă arată vechea limită pentru lire, de TRY 25.000. Peste oricare dintre aceste sume, declarați-le la vamă la plecare. Cele două limite nu se cumulează: vama socotește lirele și valuta împreună, așa că, dacă le aveți pe amândouă, varianta sigură este să declarați."
   }
  ],
  "food": [],
@@ -182,7 +182,7 @@
   },
   {
    "label": "Ministerul Comerțului, controlul vamal: întrebări frecvente (în turcă)",
-   "supports": "Călătorii care scot din țară mai mult de TRY 25.000 în monedă turcească sau mai mult de EUR 10.000 ori echivalentul în valută trebuie să declare suma ofițerului vamal, sumele mai mici nu necesită declarație, iar cele două sume nu pot fi scoase împreună."
+   "supports": "Indică încă TRY 25.000 (înlocuit prin Decizia 9595) și EUR 10.000 sau echivalentul în valută drept praguri de declarare la ieșire; cele două sume nu pot fi scoase împreună; nicio taxă pe numerarul declarat; numerarul pentru datorii personale, cadouri, donații, zestre, moșteniri și scopuri similare poate fi adus numai prin bănci."
   },
   {
    "label": "Ministerul britanic de Externe (GOV.UK): condițiile de intrare în Turcia",
@@ -247,6 +247,10 @@
   {
    "label": "Ministerul Culturii și Turismului: tariful biletelor pentru 2027 (Lista I, prin TÜRSAB)",
    "supports": "Prețuri pentru vizitatorii străini în tariful 2027 (deciziile 208 din 27 august 2026 și 210 din 4 septembrie 2026, scrisoarea ministerului E-21871808-166.06.99-8860139): #183 Efes Örenyeri (Dijital Müze ile birlikte) €45 de la 1.04.2027; #291 Göreme Örenyeri €22 de la 1.04.2027; #156 Ayasofya Tarih ve Deneyim Müzesi €30 de la 1.01.2027."
+  },
+  {
+   "label": "Ministerul Trezoreriei și Finanțelor: Decizia nr. 32 privind protecția valorii monedei turcești, text consolidat (în turcă, PDF)",
+   "supports": "Art. 3(d): moneda turcească de peste TRY 185.000 scoasă în străinătate este supusă regulilor ministerului; nota de subsol: Decizia prezidențială 9595 din 14 martie 2025 (Monitorul Oficial din 15 martie 2025) a înlocuit „TRY 25.000” cu „TRY 185.000”."
   }
  ],
  "airport": {
@@ -274,7 +278,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

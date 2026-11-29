@@ -1,14 +1,14 @@
 {
  "lang": "no",
  "source": "morocco-14-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Marokko på 14 dager",
  "province": "Ruten gjennom Rabat, Rif, Fès-Meknès, Draa-Tafilalet, Marrakech og Essaouira",
  "title": "Marokko på 14 dager: keiserbyene, Sahara og Essaouira",
  "description": "Fjorten dager og tretten netter: Rabat, Chefchaouen, Fès med Meknès og Volubilis, sanddynene ved Merzouga, Marrakech og to netter ved havet i Essaouira.",
  "searchIntent": "Planlegg fjorten dager og tretten netter i Marokko fra Rabat via Chefchaouen, Fès og Sahara til Marrakech og Essaouira",
  "intro": "To uker er nok til å krysse Marokko én gang uten å haste gjennom de beste delene. Denne ruten følger linjen fra tidagersturen vår, fra hovedstaden ved Atlanterhavet via den blå byen Chefchaouen og Fès til Sahara og Marrakech, og bruker de fire ekstra dagene der de forandrer reisen mest: en tredje natt i Fès for den romerske byen Volubilis og keiserbyen Meknès, to netter ved Atlanterhavet i Essaouira og en siste natt i Marrakech før flyet. Fly inn til Casablanca og ut fra Marrakech. Dag 7 til 9 er den lange kjøreturen over Atlas, med ørkentur fra Fès, med sjåfør eller i leiebil.",
- "answer": "Bestill tretten netter: én i Rabat, to i Chefchaouen, tre i Fès, to på en tredagers ørkentur fra Fès til Marrakech, to i Marrakech, to i Essaouira og én til i Marrakech før flyet. Turen dekker natt 7 og 8: en leir i sanddynene i Erg Chebbi ved Merzouga, deretter en natt langs veien vestover på det stoppet operatøren bestemmer. Fly inn til Casablanca (CMN) og hjem fra Marrakech (RAK) på dag 14. Bestill turen først; en delt tur er oppført fra omtrent USD 274 per person på TourRadar. CTM-bussen fra Marrakech til Essaouira koster fra MAD 205 én vei. For to personer som deler rom, koster reisen omtrent MAD 30 000 før flybilletter, omtrent MAD 15 000 per person, med rom i mellomklassen, den delte turen, bussene, billetter, måltider, et SIM-kort hver og en buffer på 10 %. Bilen eller turen for Volubilis-dagen, måltidene i Essaouira, flytoget til Rabat og etappen Chefchaouen–Fès kommer i tillegg.",
+ "answer": "Bestill tretten netter: én i Rabat, to i Chefchaouen, tre i Fès, to på en tredagers ørkentur fra Fès til Marrakech, to i Marrakech, to i Essaouira og én til i Marrakech før flyet. Turen dekker natt 7 og 8: en leir i sanddynene i Erg Chebbi ved Merzouga, deretter en natt langs veien vestover på det stoppet operatøren bestemmer. Merzouga og ørkenleirene der ligger innenfor beltet på 20 km langs grensen mot Algerie, der Canada fraråder alle reiser; andre lands myndigheter vurderer det ulikt, så sjekk rådene fra ditt eget lands myndigheter, reiseforsikringen din og leirens nøyaktige beliggenhet før du bestiller. Fly inn til Casablanca (CMN) og hjem fra Marrakech (RAK) på dag 14. Bestill turen først; en delt tur er oppført fra omtrent USD 274 per person på TourRadar. CTM-bussen fra Marrakech til Essaouira koster fra MAD 205 én vei. For to personer som deler rom, koster reisen omtrent MAD 30 000 før flybilletter, omtrent MAD 15 000 per person, med rom i mellomklassen, den delte turen, bussene, billetter, måltider, et SIM-kort hver og en buffer på 10 %. Bilen eller turen for Volubilis-dagen, måltidene i Essaouira, flytoget til Rabat og etappen Chefchaouen–Fès kommer i tillegg.",
  "duration": "14 dager / 13 netter: Rabat 1, Chefchaouen 2, Fès 3, ørkentur 2 (leir ved Merzouga, deretter en natt langs veien), Marrakech 2, Essaouira 2, Marrakech 1",
  "base": "Rabat natt 1; Chefchaouen natt 2–3; Fès natt 4–6; ørkentur natt 7–8 (en leir ved Merzouga, deretter en natt langs veien på det stoppet operatøren bestemmer); Marrakech natt 9–10; Essaouira natt 11–12; Marrakech natt 13.",
  "season": "Vår og høst passer for hele ruten: Visit Morocco, det nasjonale turistkontoret, oppgir april til juni og september til oktober for Rabat og Chefchaouen, og mars til mai og september til november for Marrakech. Somrene i Marrakech og ørkenen er svært varme, og vinteren kan være regnfull i nord. Essaouira kan besøkes hele året, med et mildt og solrikt klima.",
@@ -188,7 +188,7 @@
   },
   {
    "name": "Riad of The Light",
-   "note": "Natt 9–10, og igjen for natt 13: en riad med terrasse i medinaen, nær Marrakech-museet og Ben Youssef-moskeen, omtrent USD 70 natten for to på bestillingssider."
+   "note": "Natt 9–10: en riad med terrasse i medinaen, nær Marrakech-museet og Ben Youssef-moskeen, omtrent USD 70 natten for to på bestillingssider. Denne knappen søker bare etter disse to nettene. Natt 13 er en egen bestilling for én natt: søk etter denne riaden på nytt, eller en annen, for den natten."
   },
   {
    "name": "Riad Baladin",
@@ -437,7 +437,7 @@
   },
   {
    "label": "Canadas regjering (travel.gc.ca): reiseråd for Marokko",
-   "supports": "Unngå alle reiser innenfor 20 km fra grensen mot Algerie; unngå reiser til Vest-Sahara som ikke er strengt nødvendige."
+   "supports": "Unngå alle reiser innenfor 20 km fra grensen mot Algerie (militær tilstedeværelse, ustabil sikkerhet, den nøyaktige grensen er vanskelig å fastslå); grensen er stengt; unngå reiser til Vest-Sahara som ikke er strengt nødvendige, og alle reiser til grenseområdene der."
   },
   {
    "label": "Riad Baladin, Essaouira: forside",
@@ -488,8 +488,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

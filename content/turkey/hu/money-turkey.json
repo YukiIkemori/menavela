@@ -90,7 +90,7 @@
   {
    "title": "Mennyi készpénzt vihet be és ki",
    "paragraphs": [
-    "A Törökországba bevitt készpénz összegének nincs korlátja. Kiutazáskor jelentse be a vámtisztnek, ha több mint 25 000 TRY-t visz lírában, vagy több mint 10 000 €-t vagy annak megfelelő összeget külföldi készpénzben; ezen összegek alatt nincs szükség bejelentésre. A két határ nem adódik össze: a vám a lírát és a külföldi készpénzt együtt veti össze a határral, és vegyes összegre nem ad külön számot, ezért ha lírát és külföldi készpénzt is visz, a biztonságos megoldás az, ha kiutazáskor mindet bejelenti. [Törökországi beutazási útmutatónk](turkey/entry-turkey) tartalmazza az érkezés többi szabályát."
+    "Az utazásához Törökországba bevitt készpénz összegének nincs korlátja, a személyes tartozás visszafizetésére szánt, illetve ajándékként, adományként, hozományként vagy örökségként hozott készpénz azonban csak bankon keresztül érkezhet be. Kiutazáskor jelentse be a vámtisztnek, ha több mint 185 000 TRY-t visz lírában, vagy több mint 10 000 €-t vagy annak megfelelő összeget külföldi készpénzben. A líraösszeghatárt 2025 márciusában emelték meg 25 000 TRY-ról, de egyes vámoldalak még a régi számot mutatják; a bejelentés ingyenes. A két határ nem adódik össze: a vám a lírát és a külföldi készpénzt együtt veti össze a határral, és vegyes összegre nem ad külön számot, ezért ha lírát és külföldi készpénzt is visz, a biztonságos megoldás az, ha kiutazáskor mindet bejelenti. [Törökországi beutazási útmutatónk](turkey/entry-turkey) tartalmazza az érkezés többi szabályát."
    ]
   }
  ],
@@ -121,7 +121,7 @@
   },
   {
    "q": "Mennyi készpénzt vihetek ki Törökországból?",
-   "a": "Bejelentés nélkül legfeljebb 25 000 TRY-t lírában vagy 10 000 €-t vagy annak megfelelő összeget külföldi készpénzben. Bármelyik összeg felett jelentse be a vámnál, amikor elutazik. A két határ nem adódik össze: a vám a lírát és a külföldi készpénzt együtt számolja, ezért ha mindkettőt viszi, a biztonságos megoldás a bejelentés."
+   "a": "Bejelentés nélkül legfeljebb 185 000 TRY-t lírában vagy 10 000 €-t vagy annak megfelelő összeget külföldi készpénzben. Egyes vámoldalak még a régi, 25 000 TRY-s líraösszeghatárt mutatják. Bármelyik összeg felett jelentse be a vámnál, amikor elutazik. A két határt nem lehet összevonni: a vám a lírát és a külföldi készpénzt együtt számolja, ezért ha mindkettőt viszi, a biztonságos megoldás a bejelentés."
   }
  ],
  "food": [],
@@ -182,7 +182,7 @@
   },
   {
    "label": "Kereskedelmi Minisztérium, vámfelügyelet: gyakran ismételt kérdések (törökül)",
-   "supports": "Azoknak az utazóknak, akik több mint 25 000 TRY-t visznek ki török pénzben, vagy több mint 10 000 EUR-t vagy annak megfelelő összeget külföldi készpénzben, be kell jelenteniük a vámtisztnek; kisebb összegekhez nem kell bejelentés, és a két összeg együtt nem vihető ki."
+   "supports": "Még mindig a 25 000 TRY-t (ezt a 9595-ös határozat felváltotta) és a 10 000 EUR-t vagy annak megfelelő külföldi készpénzt adja meg kiutazáskori bejelentési küszöbként; a két összeg együtt nem vihető ki; a bejelentett készpénz után nincs díj; a személyes tartozásokra, ajándékokra, adományokra, hozományra, örökségre és hasonló célokra szánt készpénz csak bankon keresztül hozható be."
   },
   {
    "label": "Brit külügyminisztérium (GOV.UK): Törökország, beutazási feltételek",
@@ -247,6 +247,10 @@
   {
    "label": "Kulturális és Turisztikai Minisztérium: 2027-es jegydíjszabás (I. lista, a TÜRSAB-on keresztül)",
    "supports": "Külföldi látogatói árak a 2027-es díjszabásban (a 2026. augusztus 27-i 208. és a 2026. szeptember 4-i 210. határozat, E-21871808-166.06.99-8860139 számú minisztériumi levél): #183 Efes Örenyeri (Dijital Müze ile birlikte) 45 €, 2027.04.01-től; #291 Göreme Örenyeri 22 €, 2027.04.01-től; #156 Ayasofya Tarih ve Deneyim Müzesi 30 €, 2027.01.01-től."
+  },
+  {
+   "label": "Kincstári és Pénzügyminisztérium: a 32. számú határozat a török fizetőeszköz értékének védelméről, egységes szerkezetbe foglalt szöveg (törökül, PDF)",
+   "supports": "3. cikk d) pont: a külföldre vitt, 185 000 TRY-t meghaladó török pénzre a minisztérium szabályai vonatkoznak; lábjegyzet: a 2025. március 14-i 9595-ös elnöki határozat (Hivatalos Közlöny, 2025. március 15.) a „25 000 TRY” összeget „185 000 TRY”-ra cserélte."
   }
  ],
  "airport": {
@@ -274,7 +278,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
