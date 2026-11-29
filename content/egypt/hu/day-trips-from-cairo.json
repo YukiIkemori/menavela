@@ -5,7 +5,7 @@
  "name": "Egynapos kirándulások Kairóból",
  "province": "Kairó, Gíza és Alexandria",
  "title": "Egynapos utak Kairóból: Gíza, Szakkara és Dahsúr, Alexandria, mit hagyjon ki",
- "description": "Három egynapos kirándulás egy kairói szállodából, rangsorolva: odajutás, időigény, jegyárak, a legjobb hétköznap, és azok az utak, amelyekhez ott kell aludni.",
+ "description": "Három egynapos kirándulás egy kairói szállodából, rangsorolva: odajutás, időigény, jegyárak, a hét legjobb napja, és azok az utak, amelyekhez ott kell aludni.",
  "searchIntent": "egynapos kirándulások kiválasztása Kairóból, hogyan lehet eljutni Gízába, Szakkarába, Dahsúrba és Alexandriába, mennyi ideig tart mindegyik, jegyárak és mely kirándulásokat érdemes kihagyni",
  "intro": "Kairó legjobb egynapos kirándulásai közelebb vannak, mint amit Egyiptom térképe sejtet. A gízai piramisok és a Nagy Egyiptomi Múzeum a város nyugati szélén állnak, Szakkara és Dahsúr régebbi piramisai a sivatagban fekszenek mintegy 40 km-re délnyugatra, Alexandria pedig expresszvonattal két és fél órányira van. Mindegyik kitölt egy napot, és estére ugyanabba a szállodába viszi vissza. Ez az oldal rangsorolja a hármat, mindegyiknél megadja az odajutást, a nyitvatartást és a külföldi látogatókra vonatkozó árakat, és elmondja, mely ismertebb neveket, köztük Fajjúmot és Luxort, nem kezeljük egynapos kirándulásként.",
  "answer": "Egy Kairó belvárosában lévő szállodából három egynapos kirándulást tegyen ebben a sorrendben: a gízai fennsík a Nagy Egyiptomi Múzeummal, utána Szakkara és Dahsúr autóval és sofőrrel, majd Alexandria vonattal. Egy külföldi felnőtt EGP 700-at fizet a gízai fennsíkért és EGP 1830-at a múzeumért, amelyhez előre, a tickets.gem.eg oldalon megvásárolt időpontos jegy kell. Szakkara EGP 600-ba, Dahsúr EGP 200-ba kerül. Alexandriába a Talgo 08:00-kor indul a Ramszesz pályaudvarról és 10:30-kor érkezik meg, a Seat61 pedig külföldieknek egy irányra első osztályon USD 50, másodosztályon USD 40 viteldíjat közöl; vasárnaptól csütörtökig menjen, amikor a Bibliotheca Alexandrina teljes nyitvatartással üzemel. Először a múzeumi jegyet foglalja le, aztán a vonathelyeket az állomáson, legfeljebb hét nappal előre.",
@@ -340,8 +340,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

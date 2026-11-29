@@ -424,3 +424,7 @@ Re-check `afterSection` against the reviewed guide, then run
   session. hu stays `translated` until a fresh worker reads that sample and it passes (≤5 / ≤1).
   Checks: `translation_check.py egypt hu` 0 ERROR, `translation_numbers.py` 0 changes, generate + validate pass
   (2251 pages, 0 indexable).
+  Residual sample seed 91129399 read by a fresh worker (Claude, 2026-11-29): 4/150 real errors, 0 booking-critical,
+  **PASS** (cumin "kömény" -> "római kömény", "Giftun Szugajjir" -> "Giftun Sughayer" as in the English, "best weekday"
+  read as "hétköznap", red-sea description "díjak" -> "parkdíjak"; the cumin and Sughayer fixes repeated in 6 hu files,
+  13 strings); the three hu overlays are now marked `reviewed`.
