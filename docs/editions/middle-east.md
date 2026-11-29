@@ -330,3 +330,7 @@ Seven reviewers (menavela-review-translation), none of whom translated or preche
 - The nationwide travel advisories rule out the proposed Dubai–Doha–Bahrain itinerary. Yuki's 10:44 JST instruction also sets aside the Saudi–Bahrain and Saudi–Jordan routes. No route-map or transfer recommendation is included.
 - 89 new ledger entries, 57 sourced. Seed `29112658`: 39 of 40 quotes in the direct text reader and one confirmed on the full official page. Eight visually reviewed photos.
 - The [writer handoff](../runbooks/gulf-multi-country-handoff-english.md) records the independent scores, verification, unsettled visa questions, per-article check exceptions and acceptance priorities. The [plan](../gulf-multi-country-plan.md) and [advisory record](../gulf-multi-country-writing-brief.md) record the scope.
+
+## Gulf themes pending (Yuki, 2026-11-29)
+
+- `gulf-stopovers-compared` and `visas-for-a-gulf-trip` stay `drafted` (not built) with Qatar and Bahrain on hold; Saudi Arabia was dropped (Germany: Reisewarnung). Accept and translate only when the Gulf advisories ease.
