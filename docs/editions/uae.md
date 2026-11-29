@@ -430,3 +430,5 @@ Claude fixed translation errors that the batch-2 reviewers found in already-revi
 ## Ramadan date in dubai-stopover (2026-11-29)
 
 The post-review sweep found that `dubai-stopover` sections[1].bullets[2] gave the expected start of Ramadan 2027 as "around 7 February", while the guide's own source note, `site/calendar.json` and the other guides say on or around 8 February 2027. Claude changed English to "on or around 8 February 2027" and changed only the day number (7 to 8) in the 14 overlays. Overlay statuses stay `reviewed` because the edit is a single digit. `translation_check.py uae` reports 0 ERROR.
+
+The batch-3 Norwegian precheck found "livvakt" (bodyguard) used for lifeguard. Claude replaced it with "livredder" (16 places) in the reviewed no overlays abu-dhabi, day-trips-from-dubai, health-and-safety-uae, solo-female-travel-uae and where-to-stay-uae; statuses unchanged.
