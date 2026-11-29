@@ -7,7 +7,7 @@
  "title": "Tagesausflüge ab Muscat: Nizwa, Wadi Shab und Bimmah, Daymaniyat, Nakhal",
  "description": "Vier Tagesausflüge ab einem Hotel in Muscat: Festung und Freitagsmarkt in Nizwa, Wadi Shab und Bimmah Sinkhole, Schnorchelboot zu den Daymaniyat und Festung Nakhal.",
  "searchIntent": "Tagesausflüge ab Muscat auswählen: wie man nach Nizwa, ins Wadi Shab und zum Bimmah Sinkhole, zu den Daymaniyat-Inseln und zur Festung Nakhal kommt, wie lange jeder Ausflug dauert, Eintritts- und Bootspreise und ob die Wahiba Sands, Ras al Jinz, der Jebel Akhdar, Musandam und Salalah als Tagesausflug funktionieren",
- "intro": "Muscat liegt zwischen dem Hajar-Gebirge und dem Golf von Oman, und vier sehr unterschiedliche Tagesausflüge beginnen am selben Hotel. Im Landesinneren liegen die runde Festung von Nizwa und ihr Viehmarkt am Freitag etwa anderthalb Stunden entfernt. Die Küstenstraße hinunter Richtung Sur ergeben die türkisfarbenen Becken des Wadi Shab und das Bimmah Sinkhole einen Badetag. Vor der Küste bringt ein Boot am Vormittag Schnorchler zu den Riffen der Daymaniyat-Inseln. Und westlich der Hauptstadt steht die Festung Nakhal auf ihrem Felsen über den Palmenhainen. Diese Seite ordnet die vier nach Rang und nennt für jeden die Fahrt, die Öffnungszeiten und die Eintrittskarten. Sie erklärt auch, warum die Wüste, der Schildkrötenstrand und die hohen Berge besser mit einer eigenen Übernachtung funktionieren.",
+ "intro": "Muscat liegt zwischen dem Hajar-Gebirge und dem Golf von Oman, und vier sehr unterschiedliche Tagesausflüge beginnen am selben Hotel. Im Landesinneren liegen die runde Festung von Nizwa und ihr Viehmarkt am Freitag etwa anderthalb Stunden entfernt. An der Küstenstraße Richtung Sur ergeben die türkisfarbenen Becken des Wadi Shab und das Bimmah Sinkhole einen Badetag. Vor der Küste bringt ein Boot am Vormittag Schnorchler zu den Riffen der Daymaniyat-Inseln. Und westlich der Hauptstadt steht die Festung Nakhal auf ihrem Felsen über den Palmenhainen. Diese Seite ordnet die vier nach Rang und nennt für jeden die Fahrt, die Öffnungszeiten und die Eintrittskarten. Sie erklärt auch, warum die Wüste, der Schildkrötenstrand und die hohen Berge besser mit einer eigenen Übernachtung funktionieren.",
  "answer": "Behalten Sie für alle vier Ausflüge ein Hotel in Muscat; keiner braucht eine Übernachtung. Haben Sie einen freien Tag, fahren Sie nach **Nizwa**, etwa anderthalb Stunden ins Landesinnere: Die Festung öffnet um 08:00 und verkauft die Eintrittskarten an ihrer Rezeption. Fahren Sie an einem Freitag und seien Sie spätestens gegen 07:00 auf dem Viehmarkt. Mit einem zweiten Tag nehmen Sie die Küstenstraße zum **Bimmah Sinkhole**, das keinen Eintritt kostet, und ins **Wadi Shab**, wo ein kleines Boot zum Wanderweg übersetzt und ein Fußweg von 45 Minuten zu den Becken führt. Für einen Vormittag auf See legt das Daymaniyat-Schnorchelboot von SeaOman um 08:30 in der Al Mouj Marina ab, für **OMR 27** pro Erwachsenem zuzüglich einer Genehmigung für das Schutzgebiet von OMR 3. Buchen Sie zuerst einen Mietwagen oder eine Tagestour, halten Sie sich vom Wadi fern, wenn starker Regen vorhergesagt ist, und fahren Sie vor Einbruch der Dunkelheit zurück. Die Wahiba Sands, die Schildkröten von Ras al Jinz und der Jebel Akhdar brauchen eine Übernachtung; Musandam und Salalah lassen wir wegen der Reisehinweise aus.",
  "duration": "Nizwa: 1 Tag; Bimmah Sinkhole und Wadi Shab: 1 Tag; Daymaniyat-Inseln: ein Vormittag; Festung Nakhal und Ain Al Thowarah: ein halber Tag",
  "base": "Ein Hotel in Muscat für jeden Ausflug, sodass Sie nichts neu packen müssen",
@@ -211,7 +211,7 @@
    "supports": "Treffpunkt 08:00 am Büro von SeaOman, Abfahrt 08:30, rund 45 Minuten bis zu den Inseln, zwei Riffstellen mit jeweils rund einer Stunde, Rückkehr 13:00; Abfahrten ab Al Mouj Muscat oder Barcelo Mussanah; Erwachsene OMR 27, Kinder OMR 19, inklusive Mehrwertsteuer; Schnorchelausrüstung, Guide, Wasser und kleine Erfrischungen inbegriffen; für jeden Gast ist eine Genehmigung nötig, die gesondert hinzugefügt wird; 15 Stunden vorher buchen; von Mai bis Oktober sind die Strände gesperrt und man kann die Inseln nicht betreten."
   },
   {
-   "label": "Ministerium für Kulturerbe und Tourismus (Experience Oman): Nakhl Fort",
+   "label": "Ministerium für Kulturerbe und Tourismus (Experience Oman): Festung Nakhl",
    "supports": "In der Wilaya Nakhal, Süd-Batinah; auf einem großen Felsvorsprung über den Palmenhainen und dem Durchgang nach Ain Al-Thawarah; Ursprünge vermutlich vorislamisch, im 17. Jahrhundert unter den Banu Kharous und den Imamen der Ya'aruba neu erbaut; zwei Geschosse mit Brunnen, Räumen, einer kleinen Moschee und Dattelspeichern unten und der Residenz des Wali und einem Wachturm oben; sechs Türme und ein Haupteingang; täglich von 08:00 bis 22:00 geöffnet; Eintrittskarten an der Rezeption; Führungen auf Anfrage; beste Zeit Oktober bis April."
   },
   {
@@ -318,8 +318,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }
