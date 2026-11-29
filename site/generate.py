@@ -796,6 +796,9 @@ def shell(lang, path, title, desc, body, country=None, indexable=False, lastmod=
                  f'<li><button type="button" class="footer-cookie" data-consent-open>{e(u["consentSettings"])}</button></li></ul></div></nav>'
                  f'<p class="footer-note">{e(u["footerConditions"])}' + (f' {e(u["offerDisclosure"] if viator else re.split(r"(?<=[.!?])\s+", u["offerDisclosure"])[0])}' if viator or 'stay22.com/' in body or 'viator.com/' in body else '')
                  + (f' {e(re.split(r"(?<=[.!?])\s+", u["stay22Disclosure"])[0])}' if 'stay22.com/' in body else '') + '</p>')
+        # Sister site by the same operator (Yuki 11/29): one quiet line to the other site's front page in the same language.
+        site_link = '<a href="https://asiavela.com/' + lang + '/" hreflang="' + LANGTAG.get(lang, lang) + '">AsiaVela</a>'
+        extra += '<p class="footer-sister">' + e(u['sisterSite']).replace('{site}', site_link) + '</p>'
         # The affiliate sentences appear only on pages that carry such links (a Viator box or a Stay22 link).
         # Hidden by default; assets/site.js shows it while no choice is stored. Both buttons look the same.
         # The root language gate does not open it by itself (it covered the language links there, 2026-10-25 audit):
