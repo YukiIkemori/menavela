@@ -5,7 +5,7 @@
  "name": "Escala em Istambul",
  "province": "Istambul",
  "title": "Escala em Istambul: o que cabe em 6 horas, numa noite ou em duas",
- "description": "Sair ou não do aeroporto numa escala em Istambul: entrada, visita e hotel grátis da Turkish Airlines, depósito de bagagens e planos para 6 horas, uma ou duas noites.",
+ "description": "Escala em Istambul: sair ou não do aeroporto, regras de entrada, visita e hotel grátis da Turkish Airlines, depósito de bagagens, planos para 6 horas, uma ou duas noites.",
  "searchIntent": "escala em Istambul, posso sair do aeroporto de Istambul, visita gratuita Touristanbul, hotel de escala da Turkish Airlines, depósito de bagagens no IST e no SAW, como chegar a Sultanahmet, o que fazer em 6, 12, 24 ou 48 horas",
  "intro": "Istambul é um dos grandes aeroportos de ligação do mundo, e a cidade velha fica suficientemente perto para tentar qualquer pessoa com uma longa espera. Ir ou não depende de três coisas: se o seu passaporte lhe permite entrar na Turquia, quantas horas há entre os seus voos e em qual dos dois aeroportos aterra. Este guia organiza uma paragem de algumas horas, de uma noite e de duas noites, e diz claramente quando ficar no terminal é a melhor forma de usar o tempo.",
  "answer": "Com menos de 6 horas entre voos, fique no terminal. Com 6 a 24 horas numa única reserva da Turkish Airlines via aeroporto de Istambul (IST), faça a visita gratuita Touristanbul da companhia: a mais curta decorre das 08:00 às 11:30. Por conta própria, conte com pelo menos 8 horas, que é a nossa própria estimativa, e apanhe o autocarro de Sultanahmet da Havaist (8 € em cada sentido) até Santa Sofia e à Mesquita Azul. Com uma paragem de 20 horas ou mais, o programa Stopover da Turkish Airlines oferece aos passageiros elegíveis de classe económica uma noite de hotel gratuita, se fizer o pedido pelo menos 72 horas antes de voar. Sair do aeroporto significa entrar na Turquia, por isso verifique primeiro a regra de visto para o seu passaporte. O depósito de bagagens no IST custa 550 TRY por uma mala grande durante 24 horas.",
@@ -272,8 +272,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

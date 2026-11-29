@@ -5,7 +5,7 @@
  "name": "Escale à Istanbul",
  "province": "Istanbul",
  "title": "Escale à Istanbul : que faire en 6 heures, une nuit ou deux",
- "description": "Faut-il quitter l'aéroport lors d'une escale à Istanbul : entrée, circuit et hôtel gratuits de Turkish Airlines, consigne, et programmes pour 6 heures, une nuit ou deux.",
+ "description": "Quitter l'aéroport lors d'une escale à Istanbul ? Règles d'entrée, circuit et hôtel gratuits de Turkish Airlines, consigne, programmes pour 6 heures, une nuit ou deux.",
  "searchIntent": "escale à Istanbul ou longue correspondance, peut-on sortir de l'aéroport d'Istanbul, circuit gratuit Touristanbul, hôtel d'escale Turkish Airlines, consigne à bagages à IST et SAW, comment aller à Sultanahmet, que faire en 6, 12, 24 ou 48 heures",
  "intro": "Istanbul est l'un des grands aéroports de correspondance du monde, et la vieille ville est assez proche pour tenter quiconque a une longue attente. Y aller ou non dépend de trois choses : votre passeport vous permet-il d'entrer en Turquie, combien d'heures séparent vos vols, et dans lequel des deux aéroports vous atterrissez. Ce guide distingue une escale de quelques heures, d'une nuit et de deux nuits, et dit clairement quand rester dans le terminal est le meilleur usage du temps.",
  "answer": "Avec moins de 6 heures entre deux vols, restez dans le terminal. Avec 6 à 24 heures sur une seule réservation Turkish Airlines passant par l'aéroport d'Istanbul (IST), prenez le circuit gratuit Touristanbul de la compagnie : le plus court a lieu de 08:00 à 11:30. Par vous-même, prévoyez au moins 8 heures, ce qui est notre propre estimation, et prenez le bus Havaist pour Sultanahmet (€8 par trajet) jusqu'à Sainte-Sophie et la Mosquée bleue. Avec une escale de 20 heures ou plus, le programme Stopover de Turkish Airlines offre aux passagers éligibles de la classe économique une nuit d'hôtel gratuite si vous en faites la demande au moins 72 heures avant votre vol. Quitter l'aéroport, c'est entrer en Turquie : vérifiez donc d'abord la règle de visa pour votre passeport. La consigne à bagages d'IST coûte TRY 550 pour une grande valise pendant 24 heures.",
@@ -272,8 +272,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

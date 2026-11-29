@@ -8,7 +8,7 @@
  "description": "Dvoutýdenní trasa Tureckem: Istanbul, Göreme, Selçuk a Pamukkale, pak čtyři dny podél pobřeží přes Fethiye a Kaş do Antalye, třináct nocí s celkovými náklady.",
  "searchIntent": "Itinerář na dva týdny v Turecku, 14 dní 13 nocí, Istanbul Kappadokie Efez Pamukkale Fethiye Kaş Antalya, autobus Fethiye Kaş, autobus Kaş Antalya, odlet domů z Antalye, náklady pro dva",
  "intro": "Dva týdny jsou to, co desetidenní trase chybělo. Prvních devět dní je stejných: Istanbul, [Kappadokie](turkey/cappadocia), Efez a bílé terasy Pamukkale, pak autobus přes hory k moři. Čtyři dny navíc zůstávají na Tyrkysovém pobřeží: den na lodi mezi ostrovy Fethiyského zálivu, přístavní městečko [Kaş](turkey/kas) a potopené ruiny u Kekovy a poslední večer za hradbami staré Antalye před letem domů.",
- "answer": "Rezervujte si třináct nocí: tři v Istanbulu, dvě v Göreme, dvě v Selçuku, jednu v Pamukkale, dvě ve Fethiye, dvě v Kaşi a jednu v Antalyi a 14. den odleťte domů z Antalye (AYT). Nejdřív si rezervujte lety: 4. den Sabiha Gökçen – Kayseri, 6. den Kayseri – Izmir a let domů z Antalye. Od 8. dne se vše jezdí vlakem a autobusem. Jeďte mezi květnem a říjnem, kdy plují lodě z Fethiye a na Kekovu. Efez stojí pro zahraniční návštěvníky 40 eur a den na lodi na Kekovu 55 €. Celkem utratí dva dospělí ve sdíleném pokoji střední třídy zhruba TRY 256 000 (asi 4 610 €), tedy TRY 128 000 na osobu, při cenách pokojů v mimosezoně. To zahrnuje vnitrostátní lety; navíc je jen mezinárodní let.",
+ "answer": "Rezervujte si třináct nocí: tři v Istanbulu, dvě v Göreme, dvě v Selçuku, jednu v Pamukkale, dvě ve Fethiye, dvě v Kaşi a jednu v Antalyi a 14. den odleťte domů z Antalye (AYT). Nejdřív si rezervujte lety: 4. den Sabiha Gökçen – Kayseri, 6. den Kayseri – Izmir a let domů z Antalye. Od 8. dne cestujete všude vlakem a autobusem. Jeďte mezi květnem a říjnem, kdy plují lodě z Fethiye a na Kekovu. Efez stojí pro zahraniční návštěvníky 40 eur a den na lodi na Kekovu 55 €. Celkem utratí dva dospělí ve sdíleném pokoji střední třídy zhruba TRY 256 000 (asi 4 610 €), tedy TRY 128 000 na osobu, při cenách pokojů v mimosezoně. To zahrnuje vnitrostátní lety; navíc je jen mezinárodní let.",
  "duration": "14 dní / 13 nocí: Istanbul 3, Göreme 2, Selçuk 2, Pamukkale 1, Fethiye 2, Kaş 2, Antalya 1",
  "base": "1.–3. noc v Sultanahmetu v Istanbulu; 4.–5. noc v Göreme; 6.–7. noc v Selçuku; 8. noc ve vesnici Pamukkale; 9.–10. noc ve Fethiye; 11.–12. noc v Kaşi; 13. noc v Kaleiçi v Antalyi",
  "season": "Květen, červen, září a říjen se hodí pro každou zastávku: lodě na pobřeží plují a v Efezu a Pamukkale ještě není, nebo už není, největší horko. V červenci a srpnu si ruiny prohlédněte brzy ráno nebo pozdě odpoledne. Od listopadu do března jsou dny na lodi z Fethiye a na Kekovu mimo sezonu, takže lepší volbou je desetidenní trasa; v dubnu pluje jen loď na Kekovu, takže 10. den strávíte v Ölüdenizu.",
@@ -590,8 +590,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus, direct translation, no MT engine)"
+  "translator": "Claude (Opus, direct translation, no MT engine)",
+  "reviewedAt": "2026-11-29"
  }
 }

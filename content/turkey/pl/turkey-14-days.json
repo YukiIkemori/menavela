@@ -150,7 +150,7 @@
   },
   {
    "q": "Kiedy jest najlepsza pora na tę trasę?",
-   "a": "Od maja do października, gdy odbywają się rejs po 12 wyspach z Fethiye i rejs na Kekovę z Kaşu. Od listopada do marca wybierz zamiast niej trasę dziesięciodniową; w kwietniu pływa tylko łódź na Kekovę, więc 10. dzień spędź w Ölüdeniz."
+   "a": "Od maja do października, gdy odbywają się rejs po 12 wyspach z Fethiye i rejs na Kekovę z Kaşu. Od listopada do marca wybierz zamiast tego trasę dziesięciodniową; w kwietniu pływa tylko łódź na Kekovę, więc 10. dzień spędź w Ölüdeniz."
   },
   {
    "q": "Jak długie są przejazdy autobusem na wybrzeżu?",
@@ -590,8 +590,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus, direct translation, no MT engine)"
+  "translator": "Claude (Opus, direct translation, no MT engine)",
+  "reviewedAt": "2026-11-29"
  }
 }

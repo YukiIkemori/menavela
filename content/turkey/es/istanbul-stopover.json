@@ -5,7 +5,7 @@
  "name": "Escala en Estambul",
  "province": "Estambul",
  "title": "Escala en Estambul: qué cabe en 6 horas, en una noche o en dos",
- "description": "Si conviene salir del aeropuerto en una escala en Estambul: entrada, tour y hotel gratis de Turkish Airlines, consigna y planes para 6 horas, una noche o dos.",
+ "description": "Si conviene salir del aeropuerto en una escala en Estambul: reglas de entrada, tour y hotel gratis de Turkish Airlines, consigna y planes para 6 horas, una noche o dos.",
  "searchIntent": "escala en Estambul, se puede salir del aeropuerto de Estambul, tour gratis Touristanbul, hotel de escala de Turkish Airlines, consigna de equipaje en IST y SAW, cómo llegar a Sultanahmet, qué hacer en 6, 12, 24 o 48 horas",
  "intro": "Estambul es uno de los grandes aeropuertos de conexión del mundo, y la ciudad antigua está lo bastante cerca como para tentar a cualquiera con una espera larga. Ir o no depende de tres cosas: si tu pasaporte te permite entrar en Turquía, cuántas horas hay entre tus vuelos y en cuál de los dos aeropuertos aterrizas. Esta guía distingue una escala de unas horas, de una noche y de dos noches, y dice claramente cuándo quedarse en la terminal es la mejor manera de usar el tiempo.",
  "answer": "Con menos de 6 horas entre vuelos, quédate en la terminal. Con 6 a 24 horas en una sola reserva de Turkish Airlines por el aeropuerto de Estambul (IST), haz el tour gratuito Touristanbul de la aerolínea: el más corto va de 08:00 a 11:30. Por tu cuenta, calcula al menos 8 horas, que es nuestra propia estimación, y toma el autobús de Havaist a Sultanahmet (8 € por trayecto) hasta Santa Sofía y la Mezquita Azul. Con una escala de 20 horas o más, el programa Stopover de Turkish Airlines da a los pasajeros de clase turista que cumplen los requisitos una noche de hotel gratis si lo solicitas al menos 72 horas antes de volar. Salir del aeropuerto significa entrar en Turquía, así que comprueba primero la norma de visados para tu pasaporte. La consigna de IST cuesta 550 TRY por una maleta grande durante 24 horas.",
@@ -272,8 +272,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }
