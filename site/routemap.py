@@ -33,7 +33,8 @@ import html, json, math
 from pathlib import Path
 
 GEO = json.loads((Path(__file__).resolve().parent / 'geo' / 'land.json').read_text())
-ISO = {'uae': 'ARE', 'oman': 'OMN', 'jordan': 'JOR', 'egypt': 'EGY', 'morocco': 'MAR', 'turkey': 'TUR'}
+ISO = {'uae': 'ARE', 'oman': 'OMN', 'jordan': 'JOR', 'egypt': 'EGY', 'morocco': 'MAR', 'turkey': 'TUR',
+       'saudi-arabia': 'SAU', 'qatar': 'QAT', 'bahrain': 'BHR'}
 MODES = ['train', 'hsr', 'road', 'ferry', 'flight', 'walk']
 STROKE = {
     'train': 'stroke="#1f6f8b" stroke-width="3.5"',
