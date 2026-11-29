@@ -155,6 +155,30 @@
 - [jordan-trip-cost sections[0].p0（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/en/jordan-trip-cost.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/fr/jordan-trip-cost.json)
 - [entry-jordan faqs[0].a（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/en/entry-jordan.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/fr/entry-jordan.json)
 
+### 13言語の追加意味照合
+
+2026-11-29 JST。既選定の安全段落を優先して13言語で全文比較。de・fi は FAQ、de は料金表も追加比較。ドイツの不要不急回避、アカバ終着の否定、仏の対象範囲の不明と約66 km北、英の保険無効の可能性を照合。 hu の「France Diplomatie oldalán」はサイトで確認するよう明示し、原文の “with France Diplomatie” が含み得る問い合わせの幅が狭い（低）。
+
+FAQは到着空港、JOD 40、出発前のパス購入と1か月。料金表は JOD／GBP、1人／2人、2人分の宿泊費内訳を照合。
+
+| 言語 | 全文比較対数 | 安全 | FAQ | 料金表 |
+| --- | ---: | --- | --- | --- |
+| de | 3 | [health-and-safety-jordan sections[0].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/de/health-and-safety-jordan.json) | [entry-jordan faqs[0].a](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/de/entry-jordan.json) | [jordan-trip-cost sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/de/jordan-trip-cost.json) |
+| it | 1 | [health-and-safety-jordan sections[0].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/it/health-and-safety-jordan.json) | 未照合 | 未照合 |
+| es | 1 | [health-and-safety-jordan sections[0].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/es/health-and-safety-jordan.json) | 未照合 | 未照合 |
+| sv | 1 | [health-and-safety-jordan sections[0].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/sv/health-and-safety-jordan.json) | 未照合 | 未照合 |
+| nl | 1 | [health-and-safety-jordan sections[0].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/nl/health-and-safety-jordan.json) | 未照合 | 未照合 |
+| da | 1 | [health-and-safety-jordan sections[0].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/da/health-and-safety-jordan.json) | 未照合 | 未照合 |
+| no | 1 | [health-and-safety-jordan sections[0].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/no/health-and-safety-jordan.json) | 未照合 | 未照合 |
+| fi | 2 | [health-and-safety-jordan sections[0].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/fi/health-and-safety-jordan.json) | [entry-jordan faqs[0].a](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/fi/entry-jordan.json) | 未照合 |
+| pl | 1 | [health-and-safety-jordan sections[0].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/pl/health-and-safety-jordan.json) | 未照合 | 未照合 |
+| pt | 1 | [health-and-safety-jordan sections[0].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/pt/health-and-safety-jordan.json) | 未照合 | 未照合 |
+| cs | 1 | [health-and-safety-jordan sections[0].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/cs/health-and-safety-jordan.json) | 未照合 | 未照合 |
+| hu | 1 | [health-and-safety-jordan sections[0].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/hu/health-and-safety-jordan.json) | 未照合 | 未照合 |
+| ro | 1 | [health-and-safety-jordan sections[0].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/ro/health-and-safety-jordan.json) | 未照合 | 未照合 |
+
+今回16対、既存のフランス語3対を含め19／42対。残り23対。
+
 ## 写真・帰属
 
 言語版への再表示は重複扱いしない。表示リンク、必要欄、Commons の原画像ID・ハッシュを照合。撮影地・著作者の真正性・第三者権利の全件確認は未了。

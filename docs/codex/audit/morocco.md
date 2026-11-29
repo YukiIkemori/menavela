@@ -154,6 +154,30 @@
 - [morocco-trip-cost sections[0].p0（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/en/morocco-trip-cost.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/fr/morocco-trip-cost.json)
 - [entry-morocco faqs[0].a（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/en/entry-morocco.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/fr/entry-morocco.json)
 
+### 13言語の追加意味照合
+
+2026-11-29 JST。既選定の安全段落を優先して13言語で全文比較。de・fi は FAQ、de は料金表も追加比較。4か国の全国回避勧告に関する否定、カナダの高い警戒、西サハラとアルジェリア・モーリタニア国境を照合。
+
+FAQは90日以下の否定、出国起算の6か月、入国印。料金表は MAD／EUR、1人／2人、ロンドン発の便を含む1人分の範囲を照合。
+
+| 言語 | 全文比較対数 | 安全 | FAQ | 料金表 |
+| --- | ---: | --- | --- | --- |
+| de | 3 | [health-and-safety-morocco sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/de/health-and-safety-morocco.json) | [entry-morocco faqs[0].a](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/de/entry-morocco.json) | [morocco-trip-cost sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/de/morocco-trip-cost.json) |
+| it | 1 | [health-and-safety-morocco sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/it/health-and-safety-morocco.json) | 未照合 | 未照合 |
+| es | 1 | [health-and-safety-morocco sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/es/health-and-safety-morocco.json) | 未照合 | 未照合 |
+| sv | 1 | [health-and-safety-morocco sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/sv/health-and-safety-morocco.json) | 未照合 | 未照合 |
+| nl | 1 | [health-and-safety-morocco sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/nl/health-and-safety-morocco.json) | 未照合 | 未照合 |
+| da | 1 | [health-and-safety-morocco sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/da/health-and-safety-morocco.json) | 未照合 | 未照合 |
+| no | 1 | [health-and-safety-morocco sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/no/health-and-safety-morocco.json) | 未照合 | 未照合 |
+| fi | 2 | [health-and-safety-morocco sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/fi/health-and-safety-morocco.json) | [entry-morocco faqs[0].a](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/fi/entry-morocco.json) | 未照合 |
+| pl | 1 | [health-and-safety-morocco sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/pl/health-and-safety-morocco.json) | 未照合 | 未照合 |
+| pt | 1 | [health-and-safety-morocco sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/pt/health-and-safety-morocco.json) | 未照合 | 未照合 |
+| cs | 1 | [health-and-safety-morocco sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/cs/health-and-safety-morocco.json) | 未照合 | 未照合 |
+| hu | 1 | [health-and-safety-morocco sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/hu/health-and-safety-morocco.json) | 未照合 | 未照合 |
+| ro | 1 | [health-and-safety-morocco sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/ro/health-and-safety-morocco.json) | 未照合 | 未照合 |
+
+今回16対、既存のフランス語3対を含め19／42対。残り23対。
+
 ## 写真・帰属
 
 言語版への再表示は重複扱いしない。表示リンク、必要欄、Commons の原画像ID・ハッシュを照合。撮影地・著作者の真正性・第三者権利の全件確認は未了。

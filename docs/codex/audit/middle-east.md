@@ -125,6 +125,30 @@
 - [where-to-go-in-the-middle-east-april sections[0].p1（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/en/where-to-go-in-the-middle-east-april.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/fr/where-to-go-in-the-middle-east-april.json)
 - [desert-camps-middle-east faqs[2].a（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/en/desert-camps-middle-east.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/fr/desert-camps-middle-east.json)
 
+### 13言語の追加意味照合
+
+2026-11-29 JST。既選定の安全段落を優先して13言語で全文比較。de・fi は FAQ、de は料金表も追加比較。仏の例外の強さ、2026-07-17と約66 km、Wadi Rumの適用未確定、夜間運転回避と独の不要不急回避を照合。 pl の「z ważnego powodu」は「重要な理由」で、原文の “imperative reason” より例外を広く読める（中）。
+
+FAQは10月～4月と夜の冷え込み。fi の「pakkasen puolella」は氷点下を表し、原文の “down to freezing” より強い（低）。料金表は EUR／MAD、日付、4月1日の「通常」、モロッコ行の10日総額を照合。日額の見出しと10日額の混在は原文にもある。
+
+| 言語 | 全文比較対数 | 安全 | FAQ | 料金表 |
+| --- | ---: | --- | --- | --- |
+| de | 3 | [desert-camps-middle-east sections[1].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/de/desert-camps-middle-east.json) | [desert-camps-middle-east faqs[2].a](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/de/desert-camps-middle-east.json) | [where-to-go-in-the-middle-east-april sections[0].p1](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/de/where-to-go-in-the-middle-east-april.json) |
+| it | 1 | [desert-camps-middle-east sections[1].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/it/desert-camps-middle-east.json) | 未照合 | 未照合 |
+| es | 1 | [desert-camps-middle-east sections[1].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/es/desert-camps-middle-east.json) | 未照合 | 未照合 |
+| sv | 1 | [desert-camps-middle-east sections[1].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/sv/desert-camps-middle-east.json) | 未照合 | 未照合 |
+| nl | 1 | [desert-camps-middle-east sections[1].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/nl/desert-camps-middle-east.json) | 未照合 | 未照合 |
+| da | 1 | [desert-camps-middle-east sections[1].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/da/desert-camps-middle-east.json) | 未照合 | 未照合 |
+| no | 1 | [desert-camps-middle-east sections[1].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/no/desert-camps-middle-east.json) | 未照合 | 未照合 |
+| fi | 2 | [desert-camps-middle-east sections[1].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/fi/desert-camps-middle-east.json) | [desert-camps-middle-east faqs[2].a](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/fi/desert-camps-middle-east.json) | 未照合 |
+| pl | 1 | [desert-camps-middle-east sections[1].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/pl/desert-camps-middle-east.json) | 未照合 | 未照合 |
+| pt | 1 | [desert-camps-middle-east sections[1].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/pt/desert-camps-middle-east.json) | 未照合 | 未照合 |
+| cs | 1 | [desert-camps-middle-east sections[1].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/cs/desert-camps-middle-east.json) | 未照合 | 未照合 |
+| hu | 1 | [desert-camps-middle-east sections[1].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/hu/desert-camps-middle-east.json) | 未照合 | 未照合 |
+| ro | 1 | [desert-camps-middle-east sections[1].p2](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/ro/desert-camps-middle-east.json) | 未照合 | 未照合 |
+
+今回16対、既存のフランス語3対を含め19／42対。残り23対。
+
 ## 写真・帰属
 
 言語版への再表示は重複扱いしない。表示リンク、必要欄、Commons の原画像ID・ハッシュを照合。撮影地・著作者の真正性・第三者権利の全件確認は未了。

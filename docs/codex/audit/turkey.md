@@ -213,6 +213,30 @@
 - [turkey-trip-cost sections[0].p0（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/en/turkey-trip-cost.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/fr/turkey-trip-cost.json)
 - [entry-turkey faqs[0].a（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/en/entry-turkey.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/fr/entry-turkey.json)
 
+### 13言語の追加意味照合
+
+2026-11-29 JST。既選定の安全段落を優先して13言語で全文比較。de・fi は FAQ、de は料金表も追加比較。全国と南東部の区別、英国とカナダの全渡航回避の10 km帯の違い、ドイツ・カナダの不要不急回避の対象を照合。
+
+FAQは90日／180日とキプロス例外。料金表は TRY／EUR、1人／2人を照合。
+
+| 言語 | 全文比較対数 | 安全 | FAQ | 料金表 |
+| --- | ---: | --- | --- | --- |
+| de | 3 | [health-and-safety-turkey sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/de/health-and-safety-turkey.json) | [entry-turkey faqs[0].a](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/de/entry-turkey.json) | [turkey-trip-cost sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/de/turkey-trip-cost.json) |
+| it | 1 | [health-and-safety-turkey sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/it/health-and-safety-turkey.json) | 未照合 | 未照合 |
+| es | 1 | [health-and-safety-turkey sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/es/health-and-safety-turkey.json) | 未照合 | 未照合 |
+| sv | 1 | [health-and-safety-turkey sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/sv/health-and-safety-turkey.json) | 未照合 | 未照合 |
+| nl | 1 | [health-and-safety-turkey sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/nl/health-and-safety-turkey.json) | 未照合 | 未照合 |
+| da | 1 | [health-and-safety-turkey sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/da/health-and-safety-turkey.json) | 未照合 | 未照合 |
+| no | 1 | [health-and-safety-turkey sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/no/health-and-safety-turkey.json) | 未照合 | 未照合 |
+| fi | 2 | [health-and-safety-turkey sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/fi/health-and-safety-turkey.json) | [entry-turkey faqs[0].a](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/fi/entry-turkey.json) | 未照合 |
+| pl | 1 | [health-and-safety-turkey sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/pl/health-and-safety-turkey.json) | 未照合 | 未照合 |
+| pt | 1 | [health-and-safety-turkey sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/pt/health-and-safety-turkey.json) | 未照合 | 未照合 |
+| cs | 1 | [health-and-safety-turkey sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/cs/health-and-safety-turkey.json) | 未照合 | 未照合 |
+| hu | 1 | [health-and-safety-turkey sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/hu/health-and-safety-turkey.json) | 未照合 | 未照合 |
+| ro | 1 | [health-and-safety-turkey sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/ro/health-and-safety-turkey.json) | 未照合 | 未照合 |
+
+今回16対、既存のフランス語3対を含め19／42対。残り23対。
+
 ## 写真・帰属
 
 言語版への再表示は重複扱いしない。表示リンク、必要欄、Commons の原画像ID・ハッシュを照合。撮影地・著作者の真正性・第三者権利の全件確認は未了。

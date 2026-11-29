@@ -178,6 +178,30 @@
 - [egypt-trip-cost sections[0].p0（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/en/egypt-trip-cost.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/fr/egypt-trip-cost.json)
 - [entry-egypt faqs[0].a（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/en/entry-egypt.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/fr/entry-egypt.json)
 
+### 13言語の追加意味照合
+
+2026-11-29 JST。既選定の安全段落を優先して13言語で全文比較。de・fi は FAQ、de は料金表も追加比較。4か国の全国回避勧告に関する否定、カナダの全国警戒、ドイツの情勢評価、ガイドが対象地域に入らない旨を照合。
+
+FAQは事前eビザ、USD 30現金／カイロUSD 36、15日未満の到着地限定例外。料金表は EGP／GBP と1人／2人を照合。
+
+| 言語 | 全文比較対数 | 安全 | FAQ | 料金表 |
+| --- | ---: | --- | --- | --- |
+| de | 3 | [health-and-safety-egypt sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/de/health-and-safety-egypt.json) | [entry-egypt faqs[0].a](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/de/entry-egypt.json) | [egypt-trip-cost sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/de/egypt-trip-cost.json) |
+| it | 1 | [health-and-safety-egypt sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/it/health-and-safety-egypt.json) | 未照合 | 未照合 |
+| es | 1 | [health-and-safety-egypt sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/es/health-and-safety-egypt.json) | 未照合 | 未照合 |
+| sv | 1 | [health-and-safety-egypt sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/sv/health-and-safety-egypt.json) | 未照合 | 未照合 |
+| nl | 1 | [health-and-safety-egypt sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/nl/health-and-safety-egypt.json) | 未照合 | 未照合 |
+| da | 1 | [health-and-safety-egypt sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/da/health-and-safety-egypt.json) | 未照合 | 未照合 |
+| no | 1 | [health-and-safety-egypt sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/no/health-and-safety-egypt.json) | 未照合 | 未照合 |
+| fi | 2 | [health-and-safety-egypt sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/fi/health-and-safety-egypt.json) | [entry-egypt faqs[0].a](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/fi/entry-egypt.json) | 未照合 |
+| pl | 1 | [health-and-safety-egypt sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/pl/health-and-safety-egypt.json) | 未照合 | 未照合 |
+| pt | 1 | [health-and-safety-egypt sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/pt/health-and-safety-egypt.json) | 未照合 | 未照合 |
+| cs | 1 | [health-and-safety-egypt sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/cs/health-and-safety-egypt.json) | 未照合 | 未照合 |
+| hu | 1 | [health-and-safety-egypt sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/hu/health-and-safety-egypt.json) | 未照合 | 未照合 |
+| ro | 1 | [health-and-safety-egypt sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/ro/health-and-safety-egypt.json) | 未照合 | 未照合 |
+
+今回16対、既存のフランス語3対を含め19／42対。残り23対。
+
 ## 写真・帰属
 
 言語版への再表示は重複扱いしない。表示リンク、必要欄、Commons の原画像ID・ハッシュを照合。撮影地・著作者の真正性・第三者権利の全件確認は未了。

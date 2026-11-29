@@ -145,6 +145,30 @@
 - [oman-trip-cost sections[0].p0（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/en/oman-trip-cost.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/fr/oman-trip-cost.json)
 - [entry-oman faqs[0].a（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/en/entry-oman.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/fr/entry-oman.json)
 
+### 13言語の追加意味照合
+
+2026-11-29 JST。既選定の安全段落を優先して13言語で全文比較。de・fi は FAQ、de は料金表も追加比較。カナダ勧告の全土適用、不要不急、攻撃の発生と航空影響の可能性、イエメン国境への接近回避を照合。
+
+FAQは14日上限、国籍、帰路の航空券とホテル・保険・資金の条件。料金表は OMR の金額・1人／2人を照合。
+
+| 言語 | 全文比較対数 | 安全 | FAQ | 料金表 |
+| --- | ---: | --- | --- | --- |
+| de | 3 | [health-and-safety-oman sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/de/health-and-safety-oman.json) | [entry-oman faqs[0].a](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/de/entry-oman.json) | [oman-trip-cost sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/de/oman-trip-cost.json) |
+| it | 1 | [health-and-safety-oman sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/it/health-and-safety-oman.json) | 未照合 | 未照合 |
+| es | 1 | [health-and-safety-oman sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/es/health-and-safety-oman.json) | 未照合 | 未照合 |
+| sv | 1 | [health-and-safety-oman sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/sv/health-and-safety-oman.json) | 未照合 | 未照合 |
+| nl | 1 | [health-and-safety-oman sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/nl/health-and-safety-oman.json) | 未照合 | 未照合 |
+| da | 1 | [health-and-safety-oman sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/da/health-and-safety-oman.json) | 未照合 | 未照合 |
+| no | 1 | [health-and-safety-oman sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/no/health-and-safety-oman.json) | 未照合 | 未照合 |
+| fi | 2 | [health-and-safety-oman sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/fi/health-and-safety-oman.json) | [entry-oman faqs[0].a](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/fi/entry-oman.json) | 未照合 |
+| pl | 1 | [health-and-safety-oman sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/pl/health-and-safety-oman.json) | 未照合 | 未照合 |
+| pt | 1 | [health-and-safety-oman sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/pt/health-and-safety-oman.json) | 未照合 | 未照合 |
+| cs | 1 | [health-and-safety-oman sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/cs/health-and-safety-oman.json) | 未照合 | 未照合 |
+| hu | 1 | [health-and-safety-oman sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/hu/health-and-safety-oman.json) | 未照合 | 未照合 |
+| ro | 1 | [health-and-safety-oman sections[0].p0](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/ro/health-and-safety-oman.json) | 未照合 | 未照合 |
+
+今回16対、既存のフランス語3対を含め19／42対。残り23対。
+
 ## 写真・帰属
 
 言語版への再表示は重複扱いしない。表示リンク、必要欄、Commons の原画像ID・ハッシュを照合。撮影地・著作者の真正性・第三者権利の全件確認は未了。
