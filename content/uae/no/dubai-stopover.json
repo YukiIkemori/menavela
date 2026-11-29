@@ -59,7 +59,7 @@
    "paragraphs": [
     "**Med metro.** Den røde linjen har stasjoner ved terminal 1 og 3. Togene går fra 05:00 til midnatt fra mandag til torsdag og på lørdag, fra 05:00 til 01:00 på fredag og fra 08:00 til midnatt på søndag. Linjen går fra flyplassen langs Sheikh Zayed Road til Downtown, der Burj Khalifa og Dubai Mall ligger, og videre til Dubai Marina. Til creeken bytter du til den grønne linjen på Union eller BurJuman. Du kan ha med høyst to kolli om bord, håndbagasjen medregnet, og det er enda en grunn til å sette koffertene til oppbevaring først.",
     "Kjøp billett i billettkontoret eller i automatene på stasjonen. En rød papirbillett koster AED 2, og hver tur på den AED 4, AED 6 eller AED 8,50 etter antall soner. Et Silver nol-kort koster AED 25 med AED 19 i saldo og senker turene til AED 3, AED 5 og AED 7,50; du må ha minst AED 7,50 på kortet for å komme gjennom sperren. For et enkelt dagstopp koster to turer på rød billett mindre enn et kort; med en natt eller to kjøper du kortet. [Transportguiden vår](uae/transport-uae) forklarer sonene og vognene for kvinner og barn.",
-    "**Med drosje.** Bilene til Dubai Taxi venter på holdeplassen utenfor hver terminal til alle døgnets tider. Taksameteret starter på AED 20 på flyplassen, eller AED 25 i en minibuss, og legger til distansen. Uber, Careem og Bolt henter på skiltede hentepunkter. Drosje er det praktiske valget fra terminal 2, som ikke har metrostasjon, og før første tog eller etter det siste. Bybusser går også fra holdeplasser utenfor ankomsthallen ved alle tre terminalene, og du betaler med nol-kort, ikke kontant.",
+    "**Med drosje.** Bilene til Dubai Taxi venter på holdeplassen utenfor hver terminal til alle døgnets tider. Taksameteret starter på AED 20 på flyplassen, eller AED 25 i en minibuss, og så kommer kilometerprisen i tillegg. Uber, Careem og Bolt henter på skiltede hentepunkter. Drosje er det praktiske valget fra terminal 2, som ikke har metrostasjon, og før første tog eller etter det siste. Bybusser går også fra holdeplasser utenfor ankomsthallen ved alle tre terminalene, og du betaler med nol-kort, ikke kontant.",
     "RTAs app S'hail planlegger reiser med metro og buss fra flyplasstasjonene og gir deg tiden for toget ditt. Slå opp turen til stoppet du har valgt før du forlater terminalen, og planlegg returen en time tidligere enn du tror du trenger."
    ]
   },
@@ -97,9 +97,9 @@
   {
    "title": "Hva en mellomlanding koster for to",
    "paragraphs": [
-    "Dette er kostnadene for et dagstopp for to personer ut fra prisene ovenfor, uten hotell. Hver plan setter to kolli til oppbevaring i terminal 1 eller 2, som har den dyreste satsen, og kjøper to røde billetter med to turer hver til høyeste takst, så metrolinjen i tabellen er et tak.",
+    "Dette er kostnadene for et dagstopp for to personer ut fra prisene ovenfor, uten hotell. Hver plan setter to kolli til oppbevaring i terminal 1 eller 2, som har den dyreste satsen, og kjøper to røde billetter med to turer hver til høyeste takst, så metroraden i tabellen er et tak.",
     "| For to personer | Stopp i Downtown | Stopp ved creeken |\n| --- | --- | --- |\n| Bagasjeoppbevaring, to standard kolli | AED 80 | AED 80 |\n| Metro: to røde billetter, fire turer | AED 38 | AED 38 |\n| Burj Khalifa, etasje 124 og 125, fra | AED 398 | – |\n| Abra tur-retur | – | AED 4 |\n| Al Shindagha Museum, to hus | – | AED 30 |\n| Lunsj: to kylling-machboos | – | AED 124 |\n| Delsum | AED 516 | AED 276 |\n| Buffer, 10 % | AED 52 | AED 28 |\n| **Totalt, omtrent** | **AED 570** | **AED 300** |",
-    "Downtown-kolonnen har ikke noe måltid, så legg til lunsj til Dubai Malls priser; bufferen dekker den ikke. Tar du drosje, bytter du ut metrolinjen med to turer med taksameter som hver starter på AED 20 fra holdeplassen på flyplassen. En natt legger til et rom: [kostnadsguiden vår](uae/uae-trip-cost) gir hotellpriser på tre nivåer, og ørkenkvelden legger til fra AED 1 590 for to."
+    "Downtown-kolonnen har ikke noe måltid, så legg til lunsj til Dubai Malls priser; bufferen dekker den ikke. Tar du drosje, bytter du ut metroraden i tabellen med to turer med taksameter som hver starter på AED 20 fra holdeplassen på flyplassen. En natt legger til et rom: [kostnadsguiden vår](uae/uae-trip-cost) gir hotellpriser på tre nivåer, og ørkenkvelden legger til fra AED 1 590 for to."
    ]
   }
  ],
@@ -118,7 +118,7 @@
   },
   {
    "q": "Hvordan kommer jeg fra flyplassen i Dubai til Burj Khalifa?",
-   "a": "Ta metroens røde linje fra terminal 1 eller 3 mot Downtown, eller en drosje fra holdeplassen, som starter på AED 20 pluss distansen. Inngangen til utsiktsplattformene ligger på nivået Lower Ground i Dubai Mall."
+   "a": "Ta metroens røde linje fra terminal 1 eller 3 mot Downtown, eller en drosje fra holdeplassen, som starter på AED 20 pluss kilometerpris. Inngangen til utsiktsplattformene ligger på nivået Lower Ground i Dubai Mall."
   },
   {
    "q": "Går Dubai Metro hele natten fra flyplassen?",
@@ -288,8 +288,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

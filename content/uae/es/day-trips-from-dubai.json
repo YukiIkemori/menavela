@@ -5,7 +5,7 @@
  "name": "Excursiones de un día desde Dubái",
  "province": "Dubái, Abu Dabi, Sharjah, Fujairah y Ras Al Khaimah",
  "title": "Excursiones desde Dubái: Abu Dabi, Sharjah, Hatta, Al Ain y las costas",
- "description": "Siete excursiones de un día desde Dubái en autobús, tren o coche: Abu Dabi, Sharjah, Hatta, Al Ain, la costa este, Jebel Jais y el desierto, con tarifas.",
+ "description": "Siete excursiones desde Dubái en autobús, tren o coche: Abu Dabi, Sharjah, Hatta, Al Ain, la costa este, Jebel Jais y el desierto, con tarifas y qué cabe en un día.",
  "searchIntent": "mejores excursiones de un día desde Dubái sin coche: excursión de Dubái a Abu Dabi en autobús o en tren, Sharjah desde Dubái, autobús a Hatta, Al Ain, Fujairah y Khor Fakkan, Jebel Jais, safari por el desierto, cuánto dura cada una y cuánto cuesta",
  "intro": "Dubái está en el centro de un país pequeño, y la mayor parte de los EAU queda a menos de dos horas. Un autobús que cuesta AED 12 llega a los museos de Sharjah. Con AED 25 pagas el viaje hasta la mezquita de mármol blanco de Abu Dabi o hasta un kayak en un lago de montaña en Hatta. Un tren nuevo cruza los montes Hajar hasta el golfo de Omán en 69 minutos. Esta guía ordena por preferencia las excursiones de un día que puedes hacer desde un hotel de [Dubái](uae/dubai), explica cómo llegar a cada una sin coche y dice con franqueza qué lugares merecen, en cambio, una noche.",
  "answer": "Para una sola excursión de un día, elige Abu Dabi: el autobús E101 desde Ibn Battuta cuesta AED 25 por trayecto y tarda alrededor de 1 hora y 45 minutos, y el día da para la Gran Mezquita Sheikh Zayed (AED 10, con reserva en línea) y una visita más. Para medio día, toma el autobús de AED 12 al barrio antiguo y los museos de Sharjah, cualquier día menos el viernes por la mañana. Para la montaña, sube al Hatta Express de AED 25 desde el Dubai Mall y rema en kayak por el lago de la presa; ve entre octubre y principios de mayo. Al Ain, la costa este y Jebel Jais son días largos, de dos horas o más por trayecto, y salen mejor con una noche. Liwa y Omán no son excursiones de un día.",
@@ -372,8 +372,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

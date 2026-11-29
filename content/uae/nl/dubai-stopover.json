@@ -97,9 +97,9 @@
   {
    "title": "Wat een stopover voor twee kost",
    "paragraphs": [
-    "Dit zijn de kosten van een stop overdag voor twee personen op basis van de prijzen hierboven, zonder hotel. Elk plan geeft twee tassen in bewaring op Terminal 1 of 2, het duurdere tarief, en koopt twee rode tickets met elk twee ritten tegen de hoogste ritprijs, dus de regel voor de metro is een bovengrens.",
+    "Dit zijn de kosten van een stop overdag voor twee personen op basis van de prijzen hierboven, zonder hotel. Elk plan geeft twee tassen in bewaring op Terminal 1 of 2, het duurdere tarief, en koopt twee rode tickets met elk twee ritten tegen de hoogste ritprijs, dus de rij voor de metro in de tabel is een bovengrens.",
     "| Voor twee personen | Stop in Downtown | Stop aan de Creek |\n| --- | --- | --- |\n| Bagagedepot, twee standaardtassen | AED 80 | AED 80 |\n| Metro: twee rode tickets, vier ritten | AED 38 | AED 38 |\n| Burj Khalifa, verdieping 124 en 125, vanaf | AED 398 | – |\n| Abra heen en terug | – | AED 4 |\n| Al Shindagha Museum, twee huizen | – | AED 30 |\n| Lunch: twee keer machboos met kip | – | AED 124 |\n| Subtotaal | AED 516 | AED 276 |\n| Buffer, 10% | AED 52 | AED 28 |\n| **Totaal, ongeveer** | **AED 570** | **AED 300** |",
-    "In de kolom voor Downtown zit geen maaltijd, dus tel er een lunch tegen de prijzen van de Dubai Mall bij op; de buffer dekt die niet. Vervang met de taxi de regel voor de metro door twee ritten op de meter die elk bij AED 20 beginnen vanaf de standplaats op de luchthaven. Een nacht voegt een kamer toe: onze [kostengids](uae/uae-trip-cost) geeft hoteltarieven op drie niveaus, en de woestijnavond voegt vanaf AED 1.590 voor twee toe."
+    "In de kolom voor Downtown zit geen maaltijd, dus tel er een lunch tegen de prijzen van de Dubai Mall bij op; de buffer dekt die niet. Vervang met de taxi de rij voor de metro door twee ritten op de meter die elk bij AED 20 beginnen vanaf de standplaats op de luchthaven. Een nacht voegt een kamer toe: onze [kostengids](uae/uae-trip-cost) geeft hoteltarieven op drie niveaus, en de woestijnavond voegt vanaf AED 1.590 voor twee toe."
    ]
   }
  ],
@@ -288,8 +288,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }
