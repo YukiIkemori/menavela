@@ -214,3 +214,27 @@ Independent checkers who translated none of the strings; statuses stay `translat
   carry no source; check the tone.
 - No train child fares (TCDD shell page, ONCF 503 for Codex), no stroller, nappy or family-room advice (no source).
 - No blind editor score; no claims ledger entries; hub copy in `country.json` still says "by month".
+
+### Verification of travel-with-kids-middle-east (2026-11-29)
+
+- Stage for this guide: **english-reviewed** (`review.status: "reviewed"`, `factCheckedOn` and `photosApprovedOn`
+  2026-11-29; registry row stays `planned`, as `desert-camps-middle-east`). Branch `x-batch3-verify` from 0fb2191c.
+  Verifier: Claude, a session that did not write the guide.
+- All sources re-read on 2026-11-29 (cdc.gov not tried: Access Denied, not got around). Ledger: 60 live claims (ok 50,
+  general 10, unverifiable 0), 13 resolved (fixed 10, softened 2, removed 1); every `ok` quote found again on its page.
+  `claims.py check middle-east travel-with-kids-middle-east`: 0 problems (the month guides' "not in ledger" error is
+  older and untouched).
+- Open points settled: Grand Egyptian Museum prices dropped (press only; the timed-ticket rule now cites tickets.gem.eg);
+  Perge written "under 8" as in the reviewed Turkey edition (page: "Children ages 0-8 - Non-Turkish Citizens"); the
+  first table's editorial cells kept, the unsourced "welcome in restaurants late in the evening" removed; Wadi Rum now
+  carries France's Aqaba line (wording of `desert-camps-middle-east`); Merzouga aligned with
+  `morocco/health-and-safety-morocco` (Canada's 20 km band, check the camp's location); Erg Chigaga, the White Desert and
+  Siwa stay out (Canada: all travel west of the Giza-Luxor-Aswan-Abu Simbel road).
+- Advisory table checked cell by cell against UK, Canada, Germany (Stand 29.11.2026) and France pages and completed
+  (Canada Jordan Zarqa/Mafraq, Canada and UK Western Sahara, Germany Egypt Israeli border, France Egypt triangle).
+  Other fixes: Canada's Jordan travel-hold and mother-and-child exit lines; Oman-only figures no longer stated for the
+  whole Gulf; Egypt fresh-water line as Canada words it; Dubai reserve sourced (ddcr.org).
+- Photos: 5 viewed, Commons licences/SHA-1 match, no warning templates, unique site-wide. No offers or boxes.
+- Editor read (verifier; no separate worker could be started): 7.5/10 before, 8/10 after, closed by checklist.
+- For the next review of the Egypt guides (`day-trips-from-cairo` and others): they quote GEM EGP 1,830 / 920 from
+  Egyptian Streets; this guide dropped those numbers under Yuki's rule.

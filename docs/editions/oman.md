@@ -275,3 +275,25 @@ Independent checkers who translated none of the strings; statuses stay `translat
 - No blind editor score (no tool to start a fresh worker). No claims ledger entries. `related` links from muscat and
   nizwa not added (reviewed guides untouched; add at publishing).
 - `edition_lint` warns that `sources[16].supports` has "SeaOman" (a company name; keep).
+
+### Verification of day-trips-from-muscat (2026-11-29)
+
+- Stage for this guide: **english-reviewed** (`review.status: "published"`, `factCheckedOn`, `photosApprovedOn`,
+  `offersCheckedOn` 2026-11-29, registry row `published`, as `jordan/day-trips-from-amman`). Oman stays **hidden**.
+  Branch `x-batch3-verify` from the writer's head 0fb2191c. Verifier: Claude, a session that did not write the guide
+  (skills `menavela-precheck-english` and `menavela-review-english`). Not translated; `related` links from `muscat` and
+  `nizwa` still to add at publishing.
+- All 37 sources re-read on 2026-11-29 (`checkedOn` moved). Ledger: 77 live claims (ok 65, general 12, unverifiable 0),
+  17 resolved (fixed 7, softened 10); every `ok` quote found again on its page. `claims.py check oman`: 0 problems.
+- Open points settled: Nizwa Fort OMR 5 dropped (2017 press only; Yuki's rule: no weak press figures), tickets "at the
+  desk, no published price"; Nakhal "about 120 km" and its petrol dropped (no official distance); swimwear sentence
+  softened to "dress modestly"; Daymaniyat wording kept as in `muscat`; "neither advises against a boat day" removed
+  (Canada's country-wide line); buses still not covered (mwasalat.om not reached, nothing guessed).
+- Other fixes: Nizwa market "already busy by about 06:30"; Bimmah "fenced off" removed; Wahiba 180 km attributed to Sand
+  Delight Camp; Jebel Akhdar "best at the ends of the day" removed, drive time from Experience Oman weather; Ain Al
+  Thowarah "Friday afternoons" removed. Viator: d4389-446550P1 (no search result ties it to its title) replaced by
+  d4389-129578P12 (AAA TripCanvas listing with Viator destination 4389); 13787P6 and 116646P1 kept (search evidence).
+- Photos: 5 viewed, Commons licences/SHA-1 match, no FoP or other warning template, unique site-wide.
+- Editor read (verifier; no separate worker could be started): 7.5/10 before, 8.5/10 after, closed by checklist.
+- For the next review of `nizwa` and `oman-trip-cost`: they still quote Nizwa Fort OMR 5 from the 2017 article; this
+  guide no longer does.
