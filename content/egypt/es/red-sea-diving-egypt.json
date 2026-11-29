@@ -26,7 +26,7 @@
    "title": "Qué tramo de costa: Hurghada, Safaga o Marsa Alam",
    "paragraphs": [
     "La costa continental se divide en tres zonas de buceo, y la elección decide cuánto de cada día pasas en un barco. **Hurghada y El Gouna** son el norte animado. Hurghada pasó de ser un pueblo de pescadores a uno de los principales destinos de playa de Egipto, con un puerto deportivo y arrecifes de coral frente a la costa. El Gouna, 25 km al norte, es una ciudad lagunar de canales y playas de arena, y sus barcos llegan a los **pecios de Abu Nahas**, en el estrecho de Gubal, en una excursión de un día. Aquí encontrarás más centros de buceo, más cursos y más días en barco donde elegir.",
-    "**Safaga** está 53 km al sur de Hurghada: una tranquila localidad costera con un paseo marítimo intacto y excelentes puntos de buceo. Al lado, **Soma Bay** es una península de complejos turísticos con grandes hoteles, campos de golf y aguas tranquilas, con arrecifes para hacer esnórquel, un día en barco a la isla de Utopia y excursiones a Dolphin House. Las dos van mejor para una semana más pausada con algunos días en barco que para bucear todos los días.",
+    "**Safaga** está 53 km al sur de Hurghada: una tranquila localidad costera con un litoral intacto y excelentes puntos de buceo. Al lado, **Soma Bay** es una península de complejos turísticos con grandes hoteles, campos de golf y aguas tranquilas, con arrecifes para hacer esnórquel, un día en barco a la isla de Utopia y excursiones a Dolphin House. Las dos van mejor para una semana más pausada con algunos días en barco que para bucear todos los días.",
     "**Marsa Alam** es el sur más salvaje. Los manglares crecen en pozas turquesas poco profundas, el buceo, el esnórquel y el kitesurf son las principales actividades, y las excursiones en barco van a islas donde puedes encontrarte con delfines. El arrecife de Samadi es un lugar de descanso para los delfines, donde se han visto grupos de hasta 200, y los buceadores de Marsa Mubarak salen en busca de dugongos, las vacas marinas de las que solo quedan unos pocos en el mar Rojo. Los safaris en camello cruzan el área protegida de Wadi El Gemal. Marsa Alam tiene su propio aeropuerto internacional, así que puedes volar directamente allí en lugar de hacer el traslado desde Hurghada.",
     "Elige Hurghada o El Gouna para una primera inmersión, un curso o una semana que combine playa y buceo; Marsa Alam si el buceo y el esnórquel son el motivo del viaje; Safaga o Soma Bay para algo intermedio. Nuestra [guía de Hurghada](egypt/hurghada) compara la ciudad, El Gouna y las bahías de complejos turísticos como lugares para alojarse."
    ]
@@ -176,7 +176,7 @@
   },
   {
    "label": "Experience Egypt (Autoridad Egipcia de Turismo): Safaga",
-   "supports": "Safaga, 53 km al sur de Hurghada, una tranquila localidad costera conocida por su paseo marítimo intacto y sus excelentes puntos de buceo."
+   "supports": "Safaga, 53 km al sur de Hurghada, una tranquila localidad costera conocida por su litoral intacto y sus excelentes puntos de buceo."
   },
   {
    "label": "Experience Egypt (Autoridad Egipcia de Turismo): Soma Bay",
@@ -306,8 +306,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)"
+  "translator": "Claude (Opus)",
+  "reviewedAt": "2026-11-29"
  }
 }
