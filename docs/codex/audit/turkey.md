@@ -24,7 +24,7 @@
 
 ### 2027年料金の再照合
 
-2026-11-29 JST。初回の2027年料金未確認の判定1行を差し替え、下表に反映。旧集計8行のうち7行は従来の照合結果。追加集計は記事の箇所をまとめた7判定（料金・予算差分6、券種または運用の未確認1）で、937件の候補全体の再集計は未実施。
+2026-11-29 JST。初回の2027年料金未確認の判定1行を差し替え、下表に反映。初回の残り7行は従来の照合結果。追加集計は記事の箇所をまとめた7判定（料金・予算差分6、券種または運用の未確認1）で、937件の候補全体の再集計は未実施。
 
 文化観光省公文書 E-21871808-166.06.99-8860139 は決定208（2026-08-27）と210（2026-09-04）を通知。添付の6ページは「I SAYILI LİSTE」で、下表は外国人料金欄の金額。日付は同じ行の適用開始欄。 [省公文書](https://www.tursab.org.tr/apps/Files/Content/03c75953-506e-48ba-8a96-be1899d2a607.pdf) [別表 I](https://www.tursab.org.tr/apps/Files/Content/e4f4bdd9-e4f6-4533-87e0-f6df44ff1f86.pdf)
 
@@ -37,6 +37,12 @@
 | 差分・中 | `antalya` sections[5].p0（Aspendos €15／Perge €11）、`kas` sections[4].p1／sections[9].p1（Patara €15／Simena €4） | 2027-04-01から #34 Aspendos €16、#35 Perge €12（2券 €28）、#47 Patara €16、#46 Simena €5。 |
 | 差分・中 | `canakkale-and-troy` sections[1].p2（€27、site and the museum） | 2027-04-01から #95 トロイ遺跡・博物館共通券 €30。#96 Assos は同日から €12。 |
 | 一部未確認・高 | `istanbul` sections[2].p2（Topkapı TRY 2,750）、`pamukkale` sections[7].p1（€40 combined）、`cappadocia` sections[6].p1（€65 pass）、`antalya` の博物館営業 | Topkapı は国立宮殿管轄で、この文書の適用外。Table II の組み合わせ券、Table III の外国人向け MuseumPass の金額・割引とパス損益は今回入手した別表 I からは未確認。#30 Antalya Museum に €16 の記載があるが、開館・再開日を示す資料は未確認。各施設の開始日前の額、年齢条件、上階券も今回の判定対象外。 [国立宮殿](https://www.millisaraylar.gov.tr/Lokasyon/2/topkapi-sarayi) |
+
+### 安全・入国の追加照合
+
+2026-11-29 JST、前回判定から未照合の1項目。
+
+一致・高。 `health-and-safety-turkey` sections[0].p0 のカナダ行 “within 10 km of the borders with Syria and Iraq” を照合。カナダは両国境10 km内への全渡航中止、ハッキャリ・シュルナク両県への不要不急の渡航回避を勧告。前回照合した英国のシリア国境帯とは適用先が異なる。引用 “within 10 km of the borders with Iraq and Syria”。 [カナダ政府](https://travel.gc.ca/destinations/turkey)
 
 ### 可変候補フィールド台帳
 
@@ -113,7 +119,7 @@
 | kas | [元](https://meisferrylines.com/en/faq) | [最終](https://www.meisferrylines.com/en/faq) | 200 |
 | kas | [元](https://meisferrylines.com/en/kas-kastellorizo-meis-schedule) | [最終](https://www.meisferrylines.com/en/kas-kastellorizo-meis-schedule) | 200 |
 | kas | [元](https://muttas.com.tr/sayfa/havalimani-seferleri) | [最終](https://muttas.com.tr/havalimani-yolcu-tasimaciligi/) | 200 |
-| day-trips-from-istanbul, entry-turkey, festivals-and-events-turkey, fethiye, first-trip-turkey, health-and-safety-turkey, solo-female-travel-turkey, turkey-10-days, turkey-14-days, turkish-coast-10-days | [元](https://travel.gc.ca/destinations/turkey) | [最終](https://travel.gc.ca/destinations/turkiye) | 200 |
+| day-trips-from-istanbul, entry-turkey, festivals-and-events-turkey, fethiye, first-trip-turkey, health-and-safety-turkey, solo-female-travel-turkey, turkey-10-days, turkey-14-days, turkish-coast-10-days | [元](https://travel.gc.ca/destinations/turkey) | [最終](https://travel.gc.ca/destinations/turkey) | 200 |
 | fethiye | [元](https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/turkey-travel-advisory.html) | [最終](https://travel.state.gov/en/international-travel/travel-advisories/turkey.html) | 200 |
 | health-and-safety-turkey | [元](https://travelhealthpro.org.uk/country/227/turkiye) | [最終](https://travelhealthpro.org.uk/countries/turkey) | 200 |
 | best-time-turkey, fethiye, turkey-14-days, turkish-coast-10-days | [元](https://vigotours.com/en/fethiye-turkey/daily-boat-trip-from-fethiye-to-12-islands/) | [最終](https://vigotours.com/fethiye-turkey/daily-boat-trip-from-fethiye-to-12-islands) | 200 |
@@ -183,6 +189,12 @@
 
 </details>
 
+### 露出の多い商品の追加照合
+
+2026-11-29 JST。既存の全7区分の生成HTML台帳で、Viator商品ID別に表示アンカーの出現数を集計し、最多の1件を選択。出現数は閲覧やクリック数と別。
+
+- 一部照合・中。 `ephesus-and-selcuk`、`turkey-7-days`、`turkey-10-days`、`turkey-14-days`、`turkish-coast-10-days` の各 offers[0]（150出現）。ID 18658P5、HTTP 200。Selçuk の販売一覧の同じIDのカードに “Ephesus Small Group Day Tour from Selcuk” と “8 hours” の記載。記事の訪問先、出発地、少人数日帰りの説明と一致。`turkey-7-days` の “it suits an evening flight home” は、確定の終了・集合時刻や空港までの余裕を確認できず未確認。施設ごとの入場料の包含、当日の販売条件も未確認。 [販売先](https://www.viator.com/Selcuk/d25618-ttd/p-18658P5)
+
 ## 翻訳サンプル
 
 各区分で安全・料金表・FAQの各1フィールドを同じ原文で14言語比較。既存の厳格モードで金額・通貨・日付・否定等を検査。1人分／総額、片道／往復、時刻、強度の全対人手判定は未了。
@@ -192,6 +204,14 @@
 | safety | health-and-safety-turkey sections[0].p0 | 14/14 | 0 |
 | table | turkey-trip-cost sections[0].p0 | 14/14 | 0 |
 | faq | entry-turkey faqs[0].a | 14/14 | 0 |
+
+### 意味の追加照合
+
+2026-11-29 JST、選定済み42対のうちフランス語3対を原文と全文比較した。3か国の勧告の強さ、10 kmの対象国境、TRY／EURと人数、90日／180日とキプロス例外を保持。
+
+- [health-and-safety-turkey sections[0].p0（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/en/health-and-safety-turkey.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/fr/health-and-safety-turkey.json)
+- [turkey-trip-cost sections[0].p0（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/en/turkey-trip-cost.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/fr/turkey-trip-cost.json)
+- [entry-turkey faqs[0].a（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/en/entry-turkey.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/fr/entry-turkey.json)
 
 ## 写真・帰属
 

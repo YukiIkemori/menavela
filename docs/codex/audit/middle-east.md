@@ -117,6 +117,14 @@
 | table | where-to-go-in-the-middle-east-april sections[0].p1 | 14/14 | 0 |
 | faq | desert-camps-middle-east faqs[2].a | 14/14 | 0 |
 
+### 意味の追加照合
+
+2026-11-29 JST、選定済み42対のうちフランス語3対を原文と全文比較した。アカバ周辺の勧告の例外、17 July 2026・約66 km・夜間運転の回避、料金表の1人1日とモロッコ10日予算、FAQの10月～4月を保持。モロッコ行と表の見出しの単位差は英語にも存在。
+
+- [desert-camps-middle-east sections[1].p2（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/en/desert-camps-middle-east.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/fr/desert-camps-middle-east.json)
+- [where-to-go-in-the-middle-east-april sections[0].p1（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/en/where-to-go-in-the-middle-east-april.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/fr/where-to-go-in-the-middle-east-april.json)
+- [desert-camps-middle-east faqs[2].a（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/en/desert-camps-middle-east.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/fr/desert-camps-middle-east.json)
+
 ## 写真・帰属
 
 言語版への再表示は重複扱いしない。表示リンク、必要欄、Commons の原画像ID・ハッシュを照合。撮影地・著作者の真正性・第三者権利の全件確認は未了。

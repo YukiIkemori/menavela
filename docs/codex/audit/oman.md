@@ -35,6 +35,12 @@
 | 一致・高 | [solo-female-travel-oman](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/en/solo-female-travel-oman.json) answer | Canada advises against non-essential travel to Oman as a whole | カナダ人向けのオマーン全土勧告。この一節のみ照合。 [出典](https://travel.gc.ca/destinations/oman) | OMAN - AVOID NON-ESSENTIAL TRAVEL |
 | 一致・高 | [where-to-stay-oman](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/en/where-to-stay-oman.json) sections[6].paragraphs[0] | Canada advises against non-essential travel to Oman as a whole | カナダ人向けのオマーン全土勧告。この一節のみ照合。 [出典](https://travel.gc.ca/destinations/oman) | OMAN - AVOID NON-ESSENTIAL TRAVEL |
 
+### 安全・入国の追加照合
+
+2026-11-29 JST、前回判定から未照合の1項目。
+
+一致・高。 `health-and-safety-oman` sections[0].p1 の “except for an imperative reason” を照合。仏外務省はサラーラ、ドゥクム、ムサンダムとイエメン国境の移動をやむを得ない理由がある場合を除き見合わせるよう案内。国境帯の幅、ルート個別の適用、同段落のドファールでの連絡手順は未照合。引用 “déconseillés sauf raison impérative”。 [仏外務省](https://www.diplomatie.gouv.fr/fr/information-par-pays/oman/conseils-aux-voyageurs-securite)
+
 ### 可変候補フィールド台帳
 
 安＝安全、入＝入国、料＝料金、時＝時刻・時刻表、日＝日付、則＝その他の規則。抽出候補であり冗長・漏れの可能性あり。上の判定表にない事実は未照合。
@@ -130,6 +136,14 @@
 | safety | health-and-safety-oman sections[0].p0 | 14/14 | 0 |
 | table | oman-trip-cost sections[0].p0 | 14/14 | 0 |
 | faq | entry-oman faqs[0].a | 14/14 | 0 |
+
+### 意味の追加照合
+
+2026-11-29 JST、選定済み42対のうちフランス語3対を原文と全文比較した。全土の不要不急回避とイエメン国境への接近回避、OMRの人数区分、14日上限と帰路の航空券等の条件を保持。
+
+- [health-and-safety-oman sections[0].p0（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/en/health-and-safety-oman.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/fr/health-and-safety-oman.json)
+- [oman-trip-cost sections[0].p0（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/en/oman-trip-cost.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/fr/oman-trip-cost.json)
+- [entry-oman faqs[0].a（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/en/entry-oman.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/oman/fr/entry-oman.json)
 
 ## 写真・帰属
 

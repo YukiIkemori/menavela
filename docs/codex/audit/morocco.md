@@ -146,6 +146,14 @@
 
 - 情報。health-and-safety-morocco sections[0].p0 (cs)。チェコ語の該当文を目視確認し、否定を保持していると判定。 [訳文](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/cs/health-and-safety-morocco.json)
 
+### 意味の追加照合
+
+2026-11-29 JST、選定済み42対のうちフランス語3対を原文と全文比較した。全土勧告に関する否定、MAD／EURと人数・ロンドン便の条件、90日上限と出国起算6か月を保持。安全段落の “Their lines” が “Leurs restrictions” になり、勧告の対象を法的な制限と読める余地がある（低）。
+
+- [health-and-safety-morocco sections[0].p0（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/en/health-and-safety-morocco.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/fr/health-and-safety-morocco.json)
+- [morocco-trip-cost sections[0].p0（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/en/morocco-trip-cost.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/fr/morocco-trip-cost.json)
+- [entry-morocco faqs[0].a（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/en/entry-morocco.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/fr/entry-morocco.json)
+
 ## 写真・帰属
 
 言語版への再表示は重複扱いしない。表示リンク、必要欄、Commons の原画像ID・ハッシュを照合。撮影地・著作者の真正性・第三者権利の全件確認は未了。

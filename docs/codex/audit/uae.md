@@ -147,6 +147,14 @@
 
 - 情報。health-and-safety-uae sections[0].p1 (cs)。チェコ語の該当文を目視確認し、否定を保持していると判定。 [訳文](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/uae/cs/health-and-safety-uae.json)
 
+### 意味の追加照合
+
+2026-11-29 JST、選定済み42対のうちフランス語3対を原文と全文比較した。勧告の強さと英国の否定、道路番号、料金表の1人／2人、ビザの要否と90日／180日を保持。
+
+- [health-and-safety-uae sections[0].p1（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/uae/en/health-and-safety-uae.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/uae/fr/health-and-safety-uae.json)
+- [uae-trip-cost sections[0].p0（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/uae/en/uae-trip-cost.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/uae/fr/uae-trip-cost.json)
+- [entry-uae faqs[0].a（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/uae/en/entry-uae.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/uae/fr/entry-uae.json)
+
 ## 写真・帰属
 
 言語版への再表示は重複扱いしない。表示リンク、必要欄、Commons の原画像ID・ハッシュを照合。撮影地・著作者の真正性・第三者権利の全件確認は未了。

@@ -25,6 +25,12 @@
 
 追加照合先。 [ギザ台地の省公式案内](https://egymonuments.gov.eg/en/archaeological-sites/giza-plateau) [CAIデジタル到着ビザ](https://visaonarrival.gov.eg/)
 
+### 安全・入国の追加照合
+
+2026-11-29 JST、前回判定から未照合の1項目。
+
+適用範囲・高。 `entry-egypt` sections[1].p0／faqs[4].a の “six months beyond the day you leave Egypt” はカナダ通常旅券向け勧告に一致。英政府の英国通常旅券向け案内は到着から6か月以上、かつ空白ページ1ページ。原文は出国日起算を一般条件として記載しているため、読者の旅券と案内元を分ける必要がある。カナダの引用 “for at least 6 months beyond the date you expect to leave Egypt”。 [カナダ政府](https://travel.gc.ca/destinations/egypt) [英国政府](https://www.gov.uk/foreign-travel-advice/egypt/entry-requirements)
+
 ### 可変候補フィールド台帳
 
 安＝安全、入＝入国、料＝料金、時＝時刻・時刻表、日＝日付、則＝その他の規則。抽出候補であり冗長・漏れの可能性あり。上の判定表にない事実は未照合。
@@ -148,6 +154,12 @@
 
 </details>
 
+### 旅程に組み込まれた商品の再確認
+
+2026-11-29 JST、既出の商品ID 1件を公開表示で再確認。
+
+再確認・中。 `egypt-10-days` offers[1].fit と `egypt-trip-cost` offers[1].fit（5–8日目）、`egypt-14-days` offers[3].fit（7–10日目）、`nile-cruise` offers[1].title の3泊案内に対し、同一ID 38481P5 は HTTP 200 の Luxor 一覧表示に遷移し、同一IDのカードには “4 Nights 5 Days 5 * Deluxe Nile River Cruise include flights”、所要時間欄には “5 days” とある。4泊なら元の旅程に1泊追加が必要。Luxor は遷移先の分類で、乗船地・方向・航空券区間・予約枠は未確認。 [販売先](https://www.viator.com/Luxor/d826-ttd/p-38481P5)
+
 ## 翻訳サンプル
 
 各区分で安全・料金表・FAQの各1フィールドを同じ原文で14言語比較。既存の厳格モードで金額・通貨・日付・否定等を検査。1人分／総額、片道／往復、時刻、強度の全対人手判定は未了。
@@ -157,6 +169,14 @@
 | safety | health-and-safety-egypt sections[0].p0 | 14/14 | 0 |
 | table | egypt-trip-cost sections[0].p0 | 14/14 | 0 |
 | faq | entry-egypt faqs[0].a | 14/14 | 0 |
+
+### 意味の追加照合
+
+2026-11-29 JST、選定済み42対のうちフランス語3対を原文と全文比較した。全土勧告に関する否定、EGP／GBPの人数区分、USD 30とUSD 36の別、15日未満の例外を保持。
+
+- [health-and-safety-egypt sections[0].p0（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/en/health-and-safety-egypt.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/fr/health-and-safety-egypt.json)
+- [egypt-trip-cost sections[0].p0（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/en/egypt-trip-cost.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/fr/egypt-trip-cost.json)
+- [entry-egypt faqs[0].a（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/en/entry-egypt.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/egypt/fr/entry-egypt.json)
 
 ## 写真・帰属
 

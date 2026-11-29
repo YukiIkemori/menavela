@@ -28,6 +28,12 @@
 | 一致・高 | [jordan-trip-cost](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/en/jordan-trip-cost.json) sections[1].paragraphs[3] | Germany advises against non-essential travel to all of Jordan | 独政府の残余地域の水準。指定国境地域はより強い水準。この一節のみ照合。 [出典](https://www.auswaertiges-amt.de/de/service/laender/jordanien-node/jordaniensicherheit/218008) | Von nicht notwendigen Reisen in andere Landesteile Jordaniens wird abgeraten. |
 | 一致・高 | [madaba-and-mount-nebo](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/en/madaba-and-mount-nebo.json) sections[3].paragraphs[2] | Germany advises against non-essential travel to the whole of Jordan | 独政府の残余地域の水準。指定国境地域はより強い水準。この一節のみ照合。 [出典](https://www.auswaertiges-amt.de/de/service/laender/jordanien-node/jordaniensicherheit/218008) | Von nicht notwendigen Reisen in andere Landesteile Jordaniens wird abgeraten. |
 
+### 安全・入国の追加照合
+
+2026-11-29 JST、前回判定から未照合の1項目。
+
+一致・高。 `health-and-safety-jordan` sections[0].p1 の “within 3 km of the Syrian border” および “within 5 km of the Iraqi and Syrian borders” を照合。英国はシリア国境3 km内への全渡航中止。カナダは両国境5 km内とルワイシド以東（同市を越えたイラク方面国道10号を含む）への全渡航中止、ザルカ県とルワイシドを含むマフラク県西側への不要不急の渡航回避。表内の更新日はこの照合の範囲外。引用 “within 3km of the border with Syria”／“within 5 km of the borders with Iraq and Syria”。 [英政府](https://www.gov.uk/foreign-travel-advice/jordan) [カナダ政府](https://travel.gc.ca/destinations/jordan)
+
 ### 可変候補フィールド台帳
 
 安＝安全、入＝入国、料＝料金、時＝時刻・時刻表、日＝日付、則＝その他の規則。抽出候補であり冗長・漏れの可能性あり。上の判定表にない事実は未照合。
@@ -125,6 +131,12 @@
 
 </details>
 
+### 旅程に組み込まれた商品の再確認
+
+2026-11-29 JST、既出の商品ID 1件を公開表示で再確認。
+
+再確認・中。 `wadi-rum` offers[0].fit の “A three-hour jeep tour inside Wadi Rum” に対し、掲載リンクの同一ID 239613P3 は HTTP 200 の Aqaba 一覧表示に遷移し、同一IDのカードには “4 Hour Jeep Tour (morning or sunset)”、所要時間欄には “4 hours 30 minutes” とある。3時間で組んだ旅程にそのまま当てはめられない。個別予約枠、送迎条件、最終所要時間は未確認。 [販売先](https://www.viator.com/Aqaba/d4392-ttd/p-239613P3)
+
 ## 翻訳サンプル
 
 各区分で安全・料金表・FAQの各1フィールドを同じ原文で14言語比較。既存の厳格モードで金額・通貨・日付・否定等を検査。1人分／総額、片道／往復、時刻、強度の全対人手判定は未了。
@@ -134,6 +146,14 @@
 | safety | health-and-safety-jordan sections[0].p2 | 14/14 | 0 |
 | table | jordan-trip-cost sections[0].p0 | 14/14 | 0 |
 | faq | entry-jordan faqs[0].a | 14/14 | 0 |
+
+### 意味の追加照合
+
+2026-11-29 JST、選定済み42対のうちフランス語3対を原文と全文比較した。勧告の強さ、移動経路と約66 km、JOD／GBPの人数・宿泊費の内訳、到着ビザの料金と1か月を保持。
+
+- [health-and-safety-jordan sections[0].p2（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/en/health-and-safety-jordan.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/fr/health-and-safety-jordan.json)
+- [jordan-trip-cost sections[0].p0（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/en/jordan-trip-cost.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/fr/jordan-trip-cost.json)
+- [entry-jordan faqs[0].a（英語）](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/en/entry-jordan.json) [フランス語](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/jordan/fr/entry-jordan.json)
 
 ## 写真・帰属
 
