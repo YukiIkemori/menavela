@@ -287,3 +287,61 @@ Re-check `afterSection` against the reviewed guide, then run
 ## Post-review sweep (2026-11-29)
 
 Claude fixed translation errors that the batch-2 reviewers found in already-reviewed overlays (branch `x-sweep-reviewed`, applied with `tools/patch_strings.py list`, each checked against the English; no English and no review status changed). 69 strings (hu 1, it 37, no 11, pl 20): hu sur-and-ras-al-jinz s2p2 "három kereket"; pl: Canada "advises against non-essential travel" was "odradza wszelkie podróże ..., które nie są niezbędne" -> "wszelkie" removed (20 strings); no: the same in "fraråder alle reiser som ikke er nødvendige" -> "alle" removed (9 strings); sentences where the English says "all travel" keep it; it: KAYAK "with fees" no longer says taxes; no "turkist" -> "turkis". translation_check 0 ERROR; generate + validate pass, 0 indexable.
+
+
+## Batch 3: day-trips-from-muscat (English drafted, 2026-11-28)
+
+- Stage for this guide only: **english-drafted** (`review.status: "drafted"`, no `factCheckedOn`, registry row `planned`,
+  not translated, not built). Branch `x-batch3-write` (from `origin/main` 427710e5). Writer: Claude; the verifier must be
+  another agent.
+- `day-trips-from-muscat` (kind planning, region ""), modelled on `jordan/day-trips-from-amman` and
+  `egypt/day-trips-from-cairo`: four trips from a Muscat hotel (Nizwa with the Friday market; the Bimmah Sinkhole and
+  Wadi Shab; SeaOman's Daymaniyat snorkelling boat; Nakhal Fort and Ain Al Thowarah), a comparison table, a cost table
+  for two, and the trips that need a night (Wahiba Sands, Ras al Jinz, Jebel Akhdar, Jebel Shams) or are left out under
+  the advice (Musandam, Salalah). No hotel or food box; three Viator offers in `tripNeeds`. Five new photos.
+- Research leads from Codex (`origin/codex/research-batch2:docs/research/day-trips-from-muscat.md`) were used as leads
+  only; every page cited was opened by the writer or is reused from a reviewed Oman guide with its check date (list in
+  the guide's `review.notes`).
+
+### Open points for the verifier
+
+- **Buses not covered**: mwasalat.om (and www.) returned an empty response today, as for Codex (503); the guide says
+  it does not cover Mwasalat's intercity buses.
+- **Nakhal distance**: "about 120 km" rests on Oman Observer (2024); its 2018 and 2017 articles say 100 km and 150 km.
+  Drop the number if no official page gives one. Nakhal Fort and Ain Al Thowarah publish no fee.
+- **Nizwa Fort OMR 5** is the 2017 Oman Observer fee (edition decision); Friday hours as printed by Experience Oman.
+- **Daymaniyat wording**: EA's service page says "Entering or camping is prohibited from May to October"; the EA news,
+  SeaOman and the reviewed muscat guide say landing is prohibited and boats still snorkel. The guide follows muscat.
+- **Sea advisory**: UK (maritime attack risk in the Gulf of Oman; life jackets) and Canada (caution at sea in the Gulf
+  of Oman, including recreational trips) are stated at the boat section; no government advises against the trip.
+- **Swimwear sentence** (Wadi Shab) rests on an operator package on Experience Oman's booking site that cites a
+  ministry guideline; soften if needed.
+- Cost table: car USD 41.65/2.6, fuel 10 l/100 km, lunch OMR 8 for two (edition estimates); Wadi Shab boat, Nakhal ticket
+  and the Al Mouj taxi are named as extra.
+- Viator: d4389-446550P1 (Wadi Shab and Bimmah) found by web search as a Viator partner URL; the other two are the
+  reviewed nizwa/muscat products. viator.com not opened.
+- No blind editor score (no tool to start a fresh worker). No claims ledger entries. `related` links from muscat and
+  nizwa not added (reviewed guides untouched; add at publishing).
+- `edition_lint` warns that `sources[16].supports` has "SeaOman" (a company name; keep).
+
+### Verification of day-trips-from-muscat (2026-11-29)
+
+- Stage for this guide: **english-reviewed** (`review.status: "published"`, `factCheckedOn`, `photosApprovedOn`,
+  `offersCheckedOn` 2026-11-29, registry row `published`, as `jordan/day-trips-from-amman`). Oman stays **hidden**.
+  Branch `x-batch3-verify` from the writer's head 0fb2191c. Verifier: Claude, a session that did not write the guide
+  (skills `menavela-precheck-english` and `menavela-review-english`). Not translated; `related` links from `muscat` and
+  `nizwa` still to add at publishing.
+- All 37 sources re-read on 2026-11-29 (`checkedOn` moved). Ledger: 77 live claims (ok 65, general 12, unverifiable 0),
+  17 resolved (fixed 7, softened 10); every `ok` quote found again on its page. `claims.py check oman`: 0 problems.
+- Open points settled: Nizwa Fort OMR 5 dropped (2017 press only; Yuki's rule: no weak press figures), tickets "at the
+  desk, no published price"; Nakhal "about 120 km" and its petrol dropped (no official distance); swimwear sentence
+  softened to "dress modestly"; Daymaniyat wording kept as in `muscat`; "neither advises against a boat day" removed
+  (Canada's country-wide line); buses still not covered (mwasalat.om not reached, nothing guessed).
+- Other fixes: Nizwa market "already busy by about 06:30"; Bimmah "fenced off" removed; Wahiba 180 km attributed to Sand
+  Delight Camp; Jebel Akhdar "best at the ends of the day" removed, drive time from Experience Oman weather; Ain Al
+  Thowarah "Friday afternoons" removed. Viator: d4389-446550P1 (no search result ties it to its title) replaced by
+  d4389-129578P12 (AAA TripCanvas listing with Viator destination 4389); 13787P6 and 116646P1 kept (search evidence).
+- Photos: 5 viewed, Commons licences/SHA-1 match, no FoP or other warning template, unique site-wide.
+- Editor read (verifier; no separate worker could be started): 7.5/10 before, 8.5/10 after, closed by checklist.
+- For the next review of `nizwa` and `oman-trip-cost`: they still quote Nizwa Fort OMR 5 from the 2017 article; this
+  guide no longer does.

@@ -228,3 +228,54 @@ Translation review, de fr it es sv nl da (x-rv-me-a 64d2935c): independent revie
 ## Post-review sweep (2026-11-29)
 
 Claude fixed translation errors that the batch-2 reviewers found in already-reviewed overlays (branch `x-sweep-reviewed`, applied with `tools/patch_strings.py list`, each checked against the English; no English and no review status changed). 11 strings (da 2, es 2, fr 2, it 2, no 1, pl 2): fr it es where-to-go-in-the-middle-east-june and -august: "the [Hurghada guide] covers the bases" had become "the basics" ("l'essentiel", "le basi", "las bases") -> the places to stay, worded as in the other month guides; da june and july "sætter pris på" (appreciates) -> "prissætter" for "prices"; pl desert-camps-middle-east France "imperative reason" -> "ważnego, nieodzownego powodu"; no "turkist" -> "turkis". translation_check 0 ERROR; generate + validate pass, 0 indexable.
+
+
+## Batch 3: travel-with-kids-middle-east (English drafted, 2026-11-28)
+
+- Branch `x-batch3-write` (from `origin/main` 427710e5). New guide `review.status: drafted`, registry row `planned`,
+  `kind` planning, `region` "", no offers, no food or hotel boxes, no coordinates. Writer: Claude; the verifier must be
+  another agent.
+- `travel-with-kids-middle-east`: which country suits which family (table), passports, consent letters and custody
+  rules for all six countries, children's prices at the main sights (table), season and heat, cars, taxis and car seats,
+  beaches, wadis and boats, vaccines, animals and camels (MERS), desert nights (Wadi Rum, Wahiba, the Dubai reserve;
+  Merzouga with Canada's 20 km warning; Erg Chigaga, the White Desert and Siwa left out), and the UK/Canada/Germany/France
+  lines for the six countries (table). Five new photos (Giza, Wadi Rum, Perge, the Siq, the Giza plateau).
+- Codex's notes (`origin/codex/research-batch2:docs/research/travel-with-kids-middle-east.md`) were leads only; the
+  writer opened the pages listed in the guide's `review.notes`.
+
+### Open points for the verifier
+
+- **cdc.gov blocked** (Access Denied): no CDC advice is used; heat and sun rest on GOV.UK Oman health and the
+  Auswärtiges Amt Oman page.
+- **Advisory table** condenses the six health-and-safety guides; France's Turkey line (immediate Syrian and Iraqi border
+  areas formally; seven provinces except for an imperative reason) is new from the security page of 15 September 2026.
+  Wadi Rum: France's "Aqaba and its surroundings" is not repeated here (desert-camps has it).
+- **Perge age wording**: page "Children ages 0-8" (non-Turkish) vs the Turkey guides' "under 8"; settle one wording.
+- Editorial cells in the first table ("why children like it", "what to plan around") and the intro's general statements
+  carry no source; check the tone.
+- No train child fares (TCDD shell page, ONCF 503 for Codex), no stroller, nappy or family-room advice (no source).
+- No blind editor score; no claims ledger entries; hub copy in `country.json` still says "by month".
+
+### Verification of travel-with-kids-middle-east (2026-11-29)
+
+- Stage for this guide: **english-reviewed** (`review.status: "reviewed"`, `factCheckedOn` and `photosApprovedOn`
+  2026-11-29; registry row stays `planned`, as `desert-camps-middle-east`). Branch `x-batch3-verify` from 0fb2191c.
+  Verifier: Claude, a session that did not write the guide.
+- All sources re-read on 2026-11-29 (cdc.gov not tried: Access Denied, not got around). Ledger: 60 live claims (ok 50,
+  general 10, unverifiable 0), 13 resolved (fixed 10, softened 2, removed 1); every `ok` quote found again on its page.
+  `claims.py check middle-east travel-with-kids-middle-east`: 0 problems (the month guides' "not in ledger" error is
+  older and untouched).
+- Open points settled: Grand Egyptian Museum prices dropped (press only; the timed-ticket rule now cites tickets.gem.eg);
+  Perge written "under 8" as in the reviewed Turkey edition (page: "Children ages 0-8 - Non-Turkish Citizens"); the
+  first table's editorial cells kept, the unsourced "welcome in restaurants late in the evening" removed; Wadi Rum now
+  carries France's Aqaba line (wording of `desert-camps-middle-east`); Merzouga aligned with
+  `morocco/health-and-safety-morocco` (Canada's 20 km band, check the camp's location); Erg Chigaga, the White Desert and
+  Siwa stay out (Canada: all travel west of the Giza-Luxor-Aswan-Abu Simbel road).
+- Advisory table checked cell by cell against UK, Canada, Germany (Stand 29.11.2026) and France pages and completed
+  (Canada Jordan Zarqa/Mafraq, Canada and UK Western Sahara, Germany Egypt Israeli border, France Egypt triangle).
+  Other fixes: Canada's Jordan travel-hold and mother-and-child exit lines; Oman-only figures no longer stated for the
+  whole Gulf; Egypt fresh-water line as Canada words it; Dubai reserve sourced (ddcr.org).
+- Photos: 5 viewed, Commons licences/SHA-1 match, no warning templates, unique site-wide. No offers or boxes.
+- Editor read (verifier; no separate worker could be started): 7.5/10 before, 8/10 after, closed by checklist.
+- For the next review of the Egypt guides (`day-trips-from-cairo` and others): they quote GEM EGP 1,830 / 920 from
+  Egyptian Streets; this guide dropped those numbers under Yuki's rule.
