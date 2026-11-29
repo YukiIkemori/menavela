@@ -497,3 +497,9 @@ Translation review (no fi pl pt cs hu ro), Claude, 2026-11-29, branch x-rv-moroc
 ## Post-review sweep (2026-11-29)
 
 Claude fixed translation errors that the batch-2 reviewers found in already-reviewed overlays (branch `x-sweep-reviewed`, applied with `tools/patch_strings.py list`, each checked against the English; no English and no review status changed). 3 strings (ro 3): ro entry-morocco s7p0 ("în teritoriul de la sud și de la est de aceasta", without the added "tot") and transport-morocco s4p3 + sources[13] ("depășesc limita de viteză"). translation_check 0 ERROR; generate + validate pass, 0 indexable.
+
+## Published (2026-11-29)
+
+Stage `public`: every English guide and every reviewed overlay marked `published` in all 15 languages at once
+(Yuki, 2026-11-29: no weekly batches). Travel advice re-read the same day (UK, Germany, France, Canada; the US
+site blocks scripts): no change since 2026-11-28. Live checks: see the publish PR.

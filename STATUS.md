@@ -40,7 +40,7 @@ project's dots thread.
 - [ ] [dots/Yuki] Connect menavela.com and www. DNS done (dots, 2026-11-28: Firebase DNS, apex A 199.36.158.100,
       www CNAME menavela-5d675.web.app); HTTPS certificate still pending. Original step: (www → bare domain). The `menavela-domain` workflow registers the
       domain on Hosting and prints the DNS records Firebase wants; the DNS thread sets them.
-- [ ] Keep the site-wide noindex until launch (in `site/firebase.json`; the deploy enforces it while no country is public).
+- [x] Site-wide noindex removed at launch (2026-11-29); each page's robots meta decides (hidden countries, fallbacks and unpublished overlays stay noindex).
 - [x] GA4 property 566099608, measurement ID in `site/partners.json` (dots, 2026-11-28).
 - [x] Microsoft Clarity project `zkz1h6m82a` for menavela.com (dots, 2026-11-29; Yuki approved adding Clarity),
       in `site/partners.json`. It loads only after its own opt-in, as on AsiaVela.
@@ -110,6 +110,11 @@ Open:
       (429 on the day); English wording notes in `docs/region-data.md`.
 
 ## D. Launch day / E. After launch
+
+- [x] 2026-11-29 (Yuki: publish everything at once): all six countries (159 guides), the 15 region guides (12 months,
+      Ramadan, desert camps, travel with kids) and the theme/calendar/entry pages public in all 15 languages.
+      Saudi Arabia, Qatar and Bahrain stay hidden (on hold, Yuki 2026-11-29). Travel advice for the six re-read
+      on 2026-11-29 (UK, DE, FR, CA; US blocks scripts): unchanged since 2026-11-28.
 
 Search Console: domain + 15 language prefixes verified (dots, 2026-11-28). Otherwise as in the build guide:
 per-path noindex, Search Console (domain + 15 language prefixes), sitemaps, Bing and
