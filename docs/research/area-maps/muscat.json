@@ -114,12 +114,29 @@
         58.56386,
         23.61929
       ],
-      "label": "w",
+      "label": "e",
       "labelAt": [
-        58.54739,
-        23.60294
+        58.56386,
+        23.64696
       ],
-      "fixed": true
+      "fixed": true,
+      "names": {
+        "en": "Mutrah Souq",
+        "de": "Mutrah Souq",
+        "fr": "Souk de Mutrah",
+        "it": "Souq di Mutrah",
+        "es": "Zoco de Mutrah",
+        "sv": "Mutrah Souq",
+        "nl": "Soek van Mutrah",
+        "da": "Mutrah Souq",
+        "no": "Mutrah Souq",
+        "fi": "Mutrahin souq",
+        "pl": "Suk Mutrah",
+        "pt": "Souq de Mutrah",
+        "cs": "Súk Mutrah",
+        "hu": "Mutrah szúk",
+        "ro": "Mutrah Souq"
+      }
     },
     {
       "id": "mutrah-fort",
@@ -131,7 +148,29 @@
         58.56712,
         23.6205
       ],
-      "label": "w"
+      "label": "w",
+      "names": {
+        "en": "Mutrah Fort",
+        "de": "Festung Mutrah",
+        "fr": "Fort de Mutrah",
+        "it": "Forte di Mutrah",
+        "es": "Fuerte de Mutrah",
+        "sv": "Mutrahfortet",
+        "nl": "Fort van Mutrah",
+        "da": "Mutrah Fort",
+        "no": "Mutrah-fortet",
+        "fi": "Mutrahin linnoitus",
+        "pl": "Fort Mutrah",
+        "pt": "Forte de Mutrah",
+        "cs": "Pevnost Mutrah",
+        "hu": "Mutrahi erőd",
+        "ro": "Fortul Mutrah"
+      },
+      "labelAt": [
+        58.55888,
+        23.64817
+      ],
+      "fixed": true
     },
     {
       "id": "al-alam-palace",
@@ -143,12 +182,29 @@
         58.59485,
         23.6163
       ],
-      "label": "e",
+      "label": "w",
       "labelAt": [
-        58.58661,
-        23.6251
+        58.59485,
+        23.66032
       ],
-      "fixed": true
+      "fixed": true,
+      "names": {
+        "en": "Al Alam Palace",
+        "de": "Al-Alam-Palast",
+        "fr": "Palais Al Alam",
+        "it": "Palazzo Al Alam",
+        "es": "Palacio de Al Alam",
+        "sv": "Al Alam-palatset",
+        "nl": "Al Alam-paleis",
+        "da": "Al Alam-paladset",
+        "no": "Al Alam-palasset",
+        "fi": "Al Alamin palatsi",
+        "pl": "Pałac Al Alam",
+        "pt": "Palácio Al Alam",
+        "cs": "Palác Al Alam",
+        "hu": "Al Alam-palota",
+        "ro": "Palatul Al Alam"
+      }
     },
     {
       "id": "al-mirani-fort",
@@ -165,7 +221,24 @@
         58.59329,
         23.5896
       ],
-      "fixed": true
+      "fixed": true,
+      "names": {
+        "en": "Al Mirani Fort",
+        "de": "Festung Al Mirani",
+        "fr": "Fort Al Mirani",
+        "it": "Forte Al Mirani",
+        "es": "Fuerte de Al Mirani",
+        "sv": "Fortet Al Mirani",
+        "nl": "Al Mirani Fort",
+        "da": "Al Mirani Fort",
+        "no": "Al Mirani-fortet",
+        "fi": "Al Miranin linnoitus",
+        "pl": "Fort Al Mirani",
+        "pt": "Forte Al Mirani",
+        "cs": "Pevnost Al Mirani",
+        "hu": "Al Mirani-erőd",
+        "ro": "Fortul Al Mirani"
+      }
     },
     {
       "id": "royal-opera-house-muscat",
@@ -177,7 +250,24 @@
         58.46856,
         23.61425
       ],
-      "label": "nw"
+      "label": "w",
+      "names": {
+        "en": "Royal Opera House Muscat",
+        "de": "Royal Opera House Muscat",
+        "fr": "Opéra royal de Mascate",
+        "it": "Royal Opera House Muscat",
+        "es": "Royal Opera House Muscat",
+        "sv": "Royal Opera House Muscat",
+        "nl": "Royal Opera House Muscat",
+        "da": "Royal Opera House Muscat",
+        "no": "Royal Opera House Muscat",
+        "fi": "Muscatin kuninkaallinen oopperatalo",
+        "pl": "Królewska Opera w Muscacie",
+        "pt": "Royal Opera House Muscat",
+        "cs": "Královská opera v Muscatu",
+        "hu": "Muscati Királyi Operaház",
+        "ro": "Royal Opera House Muscat"
+      }
     },
     {
       "id": "qurum-beach",
@@ -189,7 +279,24 @@
         58.47982,
         23.62557
       ],
-      "label": "n"
+      "label": "e",
+      "names": {
+        "en": "Qurum Beach",
+        "de": "Qurum Beach",
+        "fr": "Plage de Qurum",
+        "it": "Spiaggia di Qurum",
+        "es": "Playa de Qurum",
+        "sv": "Qurum Beach",
+        "nl": "Qurum Beach",
+        "da": "Qurum Beach",
+        "no": "Qurum-stranden",
+        "fi": "Qurumin ranta",
+        "pl": "Plaża Qurum",
+        "pt": "Praia de Qurum",
+        "cs": "Pláž Qurum",
+        "hu": "Qurum strandja",
+        "ro": "Qurum Beach"
+      }
     },
     {
       "id": "sultan-qaboos-grand-mosque",
@@ -230,7 +337,29 @@
         58.2738,
         23.59947
       ],
-      "label": "n"
+      "label": "n",
+      "names": {
+        "en": "Muscat International Airport",
+        "de": "Internationaler Flughafen Muscat",
+        "fr": "Aéroport international de Mascate",
+        "it": "Aeroporto internazionale di Mascate",
+        "es": "Aeropuerto Internacional de Mascate",
+        "sv": "Muskat internationella flygplats",
+        "nl": "Internationale luchthaven Muscat",
+        "da": "Muscats internationale lufthavn",
+        "no": "Muscats internasjonale lufthavn",
+        "fi": "Muscatin kansainvälinen lentoasema",
+        "pl": "Międzynarodowy port lotniczy w Maskacie",
+        "pt": "Aeroporto Internacional de Mascate",
+        "cs": "Mezinárodní letiště Maskat",
+        "hu": "Maszkati nemzetközi repülőtér",
+        "ro": "Aeroportul Internațional Muscat"
+      },
+      "labelAt": [
+        58.29027,
+        23.58312
+      ],
+      "fixed": true
     }
   ],
   "width": 680
