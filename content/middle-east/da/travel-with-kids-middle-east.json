@@ -51,7 +51,7 @@
    "paragraphs": [
     "Børnepriser er forskellige fra land til land og fra sted til sted, og aldersgrænserne er ikke de samme. Tabellen giver reglerne for udenlandske besøgende ved de seværdigheder, familier oftest besøger.",
     "| Land | Seværdighed eller tjeneste | Regel for børn | Pris for voksne |\n| --- | --- | --- | --- |\n| UAE | Dubais metro og sporvogn | Gratis under 5 år eller under 90 cm | Fra AED 3 pr. tur |\n| UAE | Louvre Abu Dhabi | Gratis under 18 år | På museets hjemmeside |\n| Oman | Skildpaddeturen ved Ras al Jinz | OMR 6 for 6 til 12 år; gratis under 6 år | OMR 12 |\n| Jordan | Steder i Jordan Pass, inklusive Petra | Gratis under 12 år sammen med forældrene | Jordan Pass fra JOD 70 |\n| Jordan | Petra by Night | Gratis under 10 år | JOD 30 |\n| Egypten | Giza-plateauet | Gratis under 6 år | EGP 700 |\n| Marokko | Bahia-paladset, Marrakech | MAD 50 for 7 til 13 år | MAD 100 |\n| Tyrkiet | Perge og andre steder under ministeriet | Gratis for udenlandske børn under 8 år | EUR 11 i Perge |",
-    "Et par regler mere ændrer en familieplan. På Grand Egyptian Museum gælder hver billet kun på sin dato og sit tidspunkt, så book børnenes billetter sammen med dine på museets officielle billetside. I Marrakech lukker Jardin Majorelle børn under 10 år gratis ind sammen med en voksen. I Oman tager Mutrah-fortet OMR 2 for børn, der ikke bor i landet, og tilladelsen til Daymaniyat-øerne koster OMR 1 for et udenlandsk barn under 16 år. I Jordan er de våde ruter i Wadi Mujib, inklusive Siq Trail, for deltagere på 18 år og derover, så familier med yngre børn bør planlægge deres dage ved Det Døde Hav uden dem."
+    "Et par regler mere ændrer en familieplan. På Grand Egyptian Museum gælder hver billet kun på sin dato og sit tidspunkt, så book børnenes billetter sammen med dine på museets officielle billetside. I Marrakech lukker Jardin Majorelle børn under 10 år gratis ind sammen med en voksen. I Oman tager Mutrah-fortet OMR 2 for børn, der ikke bor i landet, og tilladelsen til Daymaniyat-øerne koster OMR 1 for et udenlandsk barn under 16 år. I Jordan er de våde ruter i Wadi Mujib, inklusive Siq Trail, for deltagere på 18 år og derover, så familier med yngre børn bør planlægge deres dage ved Det Døde Hav uden disse ruter."
    ]
   },
   {
@@ -187,7 +187,7 @@
   },
   {
    "label": "Ras Al Jinz Turtle Reserve: Turtle Viewing",
-   "supports": "Voksen turist OMR 12; barn af turist OMR 6 pr. barn (6 til 12 år); børn fra 0 til 6 år gratis."
+   "supports": "Voksen turist OMR 12; turistbarn OMR 6 pr. barn (6 til 12 år); børn fra 0 til 6 år gratis."
   },
   {
    "label": "Ministeriet for kulturarv og turisme (Experience Oman): Muttrah-fortet",
@@ -377,8 +377,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

@@ -254,7 +254,7 @@
    "supports": "Co roku ludzie toną w morzu i w basenach; zawsze pilnować dzieci, nawet jeśli umieją pływać lub jest ratownik; silne prądy denne; czerwona flaga oznacza, że nie wolno wchodzić do wody."
   },
   {
-   "label": "Brytyjskie Foreign Office (GOV.UK): Maroko, bezpieczeństwo",
+   "label": "Brytyjskie MSZ (GOV.UK): Maroko, bezpieczeństwo",
    "supports": "Wiele plaż ma ograniczoną opiekę ratowników albo nie ma jej wcale; pływanie w otwartych wodach, w tym w zbiornikach zaporowych i rzekach, może być niebezpieczne."
   },
   {
@@ -318,7 +318,7 @@
    "supports": "Odradza wszelkie podróże w pasie 20 km od granicy z Libią i na Północny Synaj; odradza wszystkie podróże poza niezbędnymi na Pustynię Zachodnią na zachód od Doliny i Delty Nilu, z wymienionymi wyjątkami."
   },
   {
-   "label": "Brytyjskie Foreign Office (GOV.UK): ostrzeżenia dla podróżujących na Saharę Zachodnią",
+   "label": "Brytyjskie MSZ (GOV.UK): ostrzeżenia dla podróżujących na Saharę Zachodnią",
    "supports": "Odradza wszelkie podróże w pasie 40 km na północ i zachód od Bermu, w tym do Es-Semary, oraz na terytorium na południe i wschód od Bermu."
   },
   {
@@ -377,8 +377,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }
