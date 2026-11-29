@@ -1,14 +1,14 @@
 {
  "lang": "fi",
  "source": "amman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Amman",
  "province": "Amman",
  "title": "Amman: sitadelli, roomalainen teatteri ja kaksi yötä pääkaupungissa",
  "description": "Suunnittele kaksi yötä Ammanissa: sitadelli ja Herkuleen temppeli, roomalainen teatteri, Jordanian museo, keskustan ruoka, Rainbow Street, lentoasema ja bussi Petraan.",
  "searchIntent": "Suunnittele kaksi yötä Ammanissa: sitadelli, roomalainen teatteri, Jordanian museo, keskustan ruoka, huoneet, lentoasemakuljetus ja bussi Petraan",
  "intro": "Amman on rakennettu jyrkkien kukkuloiden ryhmän päälle, ja niistä vanhimmalla, Jabal al-Qal'alla, seisovat yhä roomalaisen temppelin ja umaijadipalatsin pylväät keskustan laakson yllä. Sen alapuolella roomalainen teatteri on hakattu vastapäiseen rinteeseen, soukit ja hummustiskit täyttävät Suuren Husseinin moskeijan ympäristön kadut, ja Rainbow Streetin ja Jabal al-Weibdehin kahviloista avautuu öisin näkymä laakson yli. Useimmat matkat alkavat ja päättyvät täällä Queen Alian lentoasemalla, joten todellinen kysymys on, montako yötä pääkaupungille antaa ennen etelään vievää tietä, ja tämä opas käyttää niistä kaksi vanhoille kukkuloille ja museoille.",
- "answer": "Varaa kaksi yötä Ammanissa, Jabal Ammanilla tai Jabal al-Husseinissa keskustan lähellä: saapumisiltapäivä Jordanian museolle ja Rainbow Streetille ja sitten kokonainen päivä sitadellille, roomalaiselle teatterille ja soukeille tai päiväretkelle [Jerashiin](jordan/jerash). Sitadelli maksaa ulkomaisille kävijöille JOD 3 ja roomalainen teatteri JOD 2. Jos Petra on reitilläsi, osta Jordan Pass (alkaen JOD 70) verkosta ennen lentoa: se kattaa molemmat kohteet, ja sillä vältät JOD 40:n viisumimaksun, jos oleskelet vähintään kaksi kokonaista yötä (kolme päivää), kuten [maahantulo-oppaamme](jordan/entry-jordan) selittää. Ilman autoa varaa seuraavaksi JETTin klo 06:30 lähtevä bussi Abdalista Petraan.",
+ "answer": "Varaa kaksi yötä Ammanissa, Jabal Ammanilla tai Jabal al-Husseinissa keskustan lähellä: saapumisiltapäivä Jordanian museolle ja Rainbow Streetille ja sitten kokonainen päivä sitadellille, roomalaiselle teatterille ja soukeille tai päiväretkelle [Jerashiin](jordan/jerash). Sitadelli maksaa ulkomaisille kävijöille JOD 3 ja roomalainen teatteri JOD 2. Jos Petra on reitilläsi, osta Jordan Pass (alkaen JOD 70) verkosta ennen lentoa: se kattaa molemmat kohteet, ja sillä vältät JOD 40:n viisumimaksun, jos oleskelet vähintään kolme yötä Jordaniassa, kuten Britannian hallitus neuvoo (Jordan Passin sivuston oma vähimmäisaika on kaksi yötä, kolme päivää); [maahantulo-oppaamme](jordan/entry-jordan) selittää tämän. Ilman autoa varaa seuraavaksi JETTin klo 06:30 lähtevä bussi Abdalista Petraan.",
  "duration": "2 yötä Ammanissa",
  "base": "Jabal Amman tai Jabal al-Hussein, lyhyen kyydin päässä keskustasta, sitadellista ja roomalaisesta teatterista",
  "season": "Amman sijaitsee korkealla, joten se on viileämpi kuin Kuollutmeri ja Akaba, ja kevät ja syksy sopivat pitkiin kävelyihin sen kukkuloiden välisillä portailla. Talvi tuo sadetta ja satunnaisia kylmiä jaksoja, ja Ison-Britannian hallitus varoittaa äkkitulvista marraskuusta maaliskuuhun. Paras aika -oppaassamme on tilanne kuukausittain.",
@@ -215,6 +215,10 @@
   {
    "label": "Beit Sitti: kokkaa ja syö",
    "supports": "Aamiaismenu, jossa galayet bandora ja manaqeesh, ryhmäkurssi JOD 15; 16 Mohammad Ali As-Saadi Street, Jabal Al Lweibdeh."
+  },
+  {
+   "label": "Britannian FCDO: Jordanian maahantulovaatimukset",
+   "supports": "Matkailijat, jotka oleskelevat Jordaniassa vähintään 3 yötä, voivat hakea Jordan Passia verkossa ennen saapumista; se maksaa JOD 70-80 ja sisältää viisumimaksun."
   }
  ],
  "airport": {
@@ -243,14 +247,14 @@
    "caption": "Ammanin keskusta, jonka talot kiipeävät kukkuloille laakson molemmin puolin"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "Helmikuussa 2018 minulla oli puolitoista päivää Ammanissa. Ainoana kokonaisena päivänäni satoi, joten sain pitää roomalaisen teatterin itselläni ja lauloin lavalta tyhjille katsomon penkeille. Sen jälkeen panin kartan pois ja seurasin kujia ja portaikkoja, kunnes pääsin näköalapaikalle, josta näkyi kukkuloiden yli. Edellisenä päivänä olin kysynyt usealta ihmiseltä tietä Jordanian museoon, ja minut oli neuvottu väärään suuntaan useammin kuin kerran. Pääsin perille tuntia ennen sulkemisaikaa ja seisoin kaksikymmentä minuuttia yksin Kuolleenmeren kääröjen edessä.",
   "alt": "Ammanin tyhjä roomalainen teatteri sateisena aamuna, taustalla rinteen taloja"
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

@@ -401,6 +401,15 @@ def _inventory(text, lang, english=False, allowed_words=None):
                       r'\1: ', text)
     tokens = []
     for token in CURRENCY.finditer(text):
+        if token.group() in {'SR', 'QR', 'BD'}:
+            # Gulf abbreviations are prices only beside an amount. QR also
+            # appears in QR codes and as the Qatar Airways flight prefix.
+            before, after = text[:token.start()], text[token.end():]
+            if token.group() == 'QR' and (re.match(r'[-\s]+codes?\b', after, re.I)
+                                          or re.search(r'\bflights?\s*\Z', before, re.I)):
+                continue
+            if not (re.match(r'[\s*]*\d', after) or re.search(r'\d[\s*]*\Z', before)):
+                continue
         if token.group() == 'SAR':
             # Hong Kong/Macao SAR means Special Administrative Region. The
             # Saudi riyal occurs in the site's exchange-rate currency list.

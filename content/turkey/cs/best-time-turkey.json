@@ -1,14 +1,14 @@
 {
  "lang": "cs",
  "source": "best-time-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Nejlepší doba k návštěvě Turecka",
  "province": "Turecko",
  "title": "Kdy jet do Turecka: počasí, moře a svátky po měsících",
  "description": "Kdy jet do Turecka: jaro a podzim pro Istanbul, Kappadokii a Efez, od června do října k moři, sníh a ranní balony v zimě a svátky roku 2027.",
  "searchIntent": "Nejlepší měsíce pro cestu do Turecka: jaro a podzim pro Istanbul, Kappadokii a Efez, sezona koupání na Tyrkysovém pobřeží, letní vedra, sníh v Kappadokii a rušení letů balonem, data ramadánu a bayramů v roce 2027.",
  "intro": "Klasická trasa po Turecku projde za týden třemi podnebími: vlhké, mírné zimy a teplá léta Istanbulu, vysoká a suchá plošina Kappadokie se zasněženými zimami a chladnými letními nocemi a horké egejské a středomořské pobřeží. Tento průvodce hodnotí každý měsíc pro sedmi- nebo desetidenní cestu přes Istanbul, Kappadokii, Efez a Pamukkale s několika dny na Tyrkysovém pobřeží a přidává svátky, které zaplňují autobusy, lety a hotely.",
- "answer": "Na celou trasu jeďte **v dubnu a květnu nebo od konce září do října** a podle sedmidenního plánu si rezervujte šest nocí (tři v Istanbulu, dvě v Göreme, jednu v Selçuku). Tyrkysové pobřeží přidejte od června do října, kdy má Středozemní moře v průměru 23,9 °C až 28,1 °C. Nejdřív si rezervujte vnitrostátní lety a balon, pak ubytování. Pokud vaše data zasahují do **Ramazan Bayramı (9. až 11. března 2027)** nebo **Kurban Bayramı (16. až 19. května 2027)**, rezervujte včas. Vstupenky do lokalit ministerstva kultury a cestovního ruchu mají ceny v eurech po celý rok: Muzeum pod širým nebem Göreme stojí 20 € a Efez 40 €. Nejklidnější jsou měsíce od listopadu do března mimo svátky, v roce 2025 s 2,2 až 2,8 milionu zahraničních návštěvníků měsíčně oproti 7,1 milionu v červenci. Červenec a srpen jsou zároveň nejteplejšími měsíci v Efezu a Pamukkale.",
+ "answer": "Na celou trasu jeďte **v dubnu a květnu nebo od konce září do října** a podle sedmidenního plánu si rezervujte šest nocí (tři v Istanbulu, dvě v Göreme, jednu v Selçuku). Tyrkysové pobřeží přidejte od června do října, kdy má Středozemní moře v průměru 23,9 °C až 28,1 °C. Nejdřív si rezervujte vnitrostátní lety a balon, pak ubytování. Pokud vaše data zasahují do **Ramazan Bayramı (9. až 11. března 2027)** nebo **Kurban Bayramı (16. až 19. května 2027)**, rezervujte včas. Vstupenky do lokalit ministerstva kultury a cestovního ruchu mají ceny v eurech po celý rok: Muzeum pod širým nebem Göreme stojí 20 € a Efez 40 €, přičemž 1. dubna 2027 ceny stoupnou na 22 € a 45 €. Nejklidnější jsou měsíce od listopadu do března mimo svátky, v roce 2025 s 2,2 až 2,8 milionu zahraničních návštěvníků měsíčně oproti 7,1 milionu v červenci. Červenec a srpen jsou zároveň nejteplejšími měsíci v Efezu a Pamukkale.",
  "duration": "7 až 10 dní na trase Istanbul, Kappadokie a Egejské moře",
  "base": "Istanbul, Göreme v Kappadokii a Selçuk, na desetidenní trase navíc Pamukkale a Fethiye",
  "season": "Duben a květen a konec září a říjen se hodí pro celou trasu; od června do října je sezona koupání na Tyrkysovém pobřeží a od června do září u Egejského moře; červenec a srpen jsou nejteplejší měsíce; od prosince do února přináší do Kappadokie sníh a nejvíc zrušených letů balonem.",
@@ -253,6 +253,10 @@
   {
    "label": "Vigo Tours: výlet lodí na Kekovu z Kaşe",
    "supports": "Sezona (doba platnosti) 1. dubna – 31. října 2027."
+  },
+  {
+   "label": "Ministerstvo kultury a cestovního ruchu: ceník vstupného na rok 2027 (seznam I, prostřednictvím TÜRSAB)",
+   "supports": "Ceny pro zahraniční návštěvníky v ceníku na rok 2027 (rozhodnutí č. 208 z 27. srpna 2026 a č. 210 ze 4. září 2026, dopis ministerstva E-21871808-166.06.99-8860139): #291 Göreme Örenyeri 22 € od 1. 4. 2027; #183 Efes Örenyeri (Dijital Müze ile birlikte) 45 € od 1. 4. 2027."
   }
  ],
  "airport": {
@@ -279,8 +283,8 @@
  },
  "review": {
   "status": "reviewed",
-  "translatedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
   "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "reviewedAt": "2026-11-29"
  }
 }

@@ -1,14 +1,14 @@
 {
  "lang": "nl",
  "source": "amman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Amman",
  "province": "Amman",
  "title": "Amman: de Citadel, het Romeinse theater en twee nachten in de hoofdstad",
  "description": "Twee nachten in Amman: de Citadel en de Tempel van Hercules, het Romeinse theater, het Jordan Museum, eten in Downtown, Rainbow Street, luchthaven en bus naar Petra.",
  "searchIntent": "Plan twee nachten in Amman met de Citadel, het Romeinse theater, het Jordan Museum, eten in Downtown, kamers, de luchthaventransfer en de bus naar Petra",
  "intro": "Amman is gebouwd over een groep steile heuvels, en de oudste daarvan, Jabal al-Qal'a, draagt boven het dal van de benedenstad nog altijd de zuilen van een Romeinse tempel en een Omajjadenpaleis. Daaronder is aan de overkant het Romeinse theater in de heuvel uitgehouwen, vullen de soeks en hummustoonbanken de straten rond de Grote Husseini-moskee, en kijken de cafés van Rainbow Street en Jabal al-Weibdeh 's avonds over het dal uit. De meeste reizen beginnen en eindigen hier op luchthaven Queen Alia, dus de echte vraag is hoeveel nachten je de hoofdstad geeft voordat je naar het zuiden gaat, en deze gids besteedt er twee aan de oude heuvels en de musea.",
- "answer": "Boek twee nachten in Amman, in Jabal Amman of Jabal al-Hussein dicht bij de benedenstad: een middag van aankomst voor het Jordan Museum en Rainbow Street, en daarna een volle dag voor de Citadel, het Romeinse theater en de soeks, of voor een dagtocht naar [Jerash](jordan/jerash). De Citadel kost JOD 3 en het Romeinse theater JOD 2 voor buitenlandse bezoekers. Staat Petra op je route, koop dan de Jordan Pass (vanaf JOD 70) online voordat je vertrekt: die dekt beide plekken en laat de visumkosten van JOD 40 vervallen als je minstens twee volle nachten (drie dagen) blijft, zoals onze [gids over inreizen](jordan/entry-jordan) uitlegt. Boek zonder auto daarna de JETT-bus van 06:30 vanaf Abdali naar Petra.",
+ "answer": "Boek twee nachten in Amman, in Jabal Amman of Jabal al-Hussein dicht bij de benedenstad: een middag van aankomst voor het Jordan Museum en Rainbow Street, en daarna een volle dag voor de Citadel, het Romeinse theater en de soeks, of voor een dagtocht naar [Jerash](jordan/jerash). De Citadel kost JOD 3 en het Romeinse theater JOD 2 voor buitenlandse bezoekers. Staat Petra op je route, koop dan de Jordan Pass (vanaf JOD 70) online voordat je vertrekt: die dekt beide plekken en laat de visumkosten van JOD 40 vervallen als je minstens drie nachten in Jordanië blijft, zoals de Britse overheid adviseert (het eigen minimum van de website van de pas is twee nachten, drie dagen), zoals onze [gids over inreizen](jordan/entry-jordan) uitlegt. Boek zonder auto daarna de JETT-bus van 06:30 vanaf Abdali naar Petra.",
  "duration": "2 nachten in Amman",
  "base": "Jabal Amman of Jabal al-Hussein, een kort ritje van de benedenstad, de Citadel en het Romeinse theater",
  "season": "Amman ligt hoog, dus het is er koeler dan aan de Dode Zee en in Aqaba, en lente en herfst lenen zich voor lange wandelingen over de trappen tussen de heuvels. De winter brengt regen en af en toe een koude periode, en de Britse regering waarschuwt van november tot maart voor plotselinge overstromingen. Onze gids over de beste reistijd geeft het beeld per maand.",
@@ -215,6 +215,10 @@
   {
    "label": "Beit Sitti: koken en eten",
    "supports": "Ontbijtmenu met galayet bandora en manaqeesh, groepssessie JOD 15; 16 Mohammad Ali As-Saadi Street, Jabal Al Lweibdeh."
+  },
+  {
+   "label": "UK FCDO: inreisvoorwaarden voor Jordanië",
+   "supports": "Toeristen die minstens 3 nachten in Jordanië blijven, kunnen vóór aankomst online een Jordan Pass aanvragen; die kost JOD 70-80 en omvat de visumkosten."
   }
  ],
  "airport": {
@@ -243,14 +247,14 @@
    "caption": "De benedenstad van Amman, met huizen die aan beide kanten van het dal de heuvels op klimmen"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "In februari 2018 had ik anderhalve dag in Amman. Op mijn enige volle dag regende het, dus ik had het Romeinse theater voor mezelf en zong vanaf het podium voor de lege rijen. Daarna borg ik de kaart op en volgde ik steegjes en trappen tot ik bij een uitkijkpunt over de heuvels kwam. De dag ervoor had ik meerdere mensen de weg naar het Jordan Museum gevraagd en was ik meer dan eens de verkeerde kant op gestuurd. Ik kwam er een uur voor sluitingstijd aan en stond twintig minuten lang alleen voor de Dode Zeerollen.",
   "alt": "Het lege Romeinse theater in Amman op een natte ochtend, met huizen op de helling erachter"
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

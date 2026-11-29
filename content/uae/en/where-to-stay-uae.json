@@ -583,10 +583,10 @@
       "checkedOn": "2026-11-28"
     },
     {
-      "label": "UAE Government portal: taxes in tourist facilities",
-      "url": "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/where-to-stay-in-the-uae/taxes-in-tourist-facilities",
+      "label": "UAE government portal: where to stay (taxes at tourist facilities)",
+      "url": "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Arrival-and-accommodation/where-to-stay-in-the-uae#taxes-in-tourist-facilities",
       "supports": "In Dubai, hotels charge the Tourism Dirham Fee per room per night of occupancy, for a maximum of 30 consecutive nights, from AED 7 to 20 depending on the hotel's category.",
-      "checkedOn": "2026-11-28"
+      "checkedOn": "2026-11-29"
     },
     {
       "label": "RTA Wojhati journey planner: Ibn Battuta to Abu Dhabi",
@@ -606,7 +606,7 @@
       "Consistency sweep (Claude, 2026-11-28): E102 dropped from the Abu Dhabi Main Bus Station sentence (E102 runs Al Jafiliya–Musaffah–Abu Dhabi airport, edition decision); hotel names and rates checked equal in uae-trip-cost, uae-7-days and uae-10-days.",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/uae.md. Blocked or unreadable, never got around: louvreabudhabi.ae and zayednationalmuseum.ae (403), visitdubai.com (403), salik.ae (Cloudflare), zayedinternationalairport.ae (Cloudflare), qasralwatan.ae and etihadrail.ae (JavaScript only), u.ae (connection reset; saved copies used)."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   }

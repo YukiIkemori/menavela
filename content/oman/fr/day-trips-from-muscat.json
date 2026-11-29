@@ -5,7 +5,7 @@
  "name": "Excursions d'une journée depuis Muscat",
  "province": "Muscat, Ad Dakhiliyah, Al Sharqiyah Sud et Al Batinah Sud",
  "title": "Excursions depuis Muscat : Nizwa, Wadi Shab et Bimmah, Daymaniyat, Nakhal",
- "description": "Quatre excursions depuis un hôtel de Muscat : fort et marché du vendredi de Nizwa, Wadi Shab et gouffre de Bimmah, snorkeling aux Daymaniyat et fort de Nakhal.",
+ "description": "Quatre excursions depuis un hôtel de Muscat : fort et marché du vendredi de Nizwa, Wadi Shab et gouffre de Bimmah, bateau de snorkeling aux Daymaniyat et fort de Nakhal.",
  "searchIntent": "choisir des excursions d'une journée depuis Muscat : comment aller à Nizwa, au Wadi Shab et au gouffre de Bimmah, aux îles Daymaniyat et au fort de Nakhal, combien de temps prend chacune, prix des billets et des bateaux, et si les Wahiba Sands, Ras al Jinz, le Jebel Akhdar, Musandam et Salalah se font dans la journée",
  "intro": "Muscat s'étend entre les monts Hajar et le golfe d'Oman, et quatre journées très différentes partent du même hôtel. À l'intérieur des terres, le fort rond de Nizwa et son marché aux bestiaux du vendredi sont à environ une heure et demie. En descendant la route côtière vers Sur, les bassins turquoise du Wadi Shab et le gouffre de Bimmah font une journée de baignade. Au large, un bateau du matin emmène les amateurs de snorkeling sur les récifs des îles Daymaniyat. Et à l'ouest de la capitale, le fort de Nakhal se dresse sur son rocher au-dessus des palmeraies. Cette page classe les quatre et donne pour chacune le trajet, les horaires et les billets. Elle explique aussi pourquoi le désert, la plage des tortues et les hautes montagnes valent mieux avec une nuit sur place.",
  "answer": "Gardez un seul hôtel à Muscat pour les quatre excursions ; aucune ne demande de nuit ailleurs. Avec une journée libre, roulez jusqu'à **Nizwa**, à environ une heure et demie à l'intérieur des terres : le fort ouvre à 08:00 et vend ses billets à l'accueil. Allez-y un vendredi et soyez au marché aux bestiaux au plus tard vers 07:00. Avec une deuxième journée, prenez la route côtière jusqu'au **gouffre de Bimmah**, en accès libre, et au **Wadi Shab**, où un petit bateau traverse jusqu'au sentier et une marche de 45 minutes mène aux bassins. Pour une matinée en mer, le bateau de snorkeling de SeaOman pour les Daymaniyat part de la marina d'Al Mouj à 08:30 pour **OMR 27** par adulte, plus un permis de la réserve de OMR 3. Réservez d'abord une voiture de location ou une excursion, restez hors du wadi quand de fortes pluies sont annoncées et rentrez avant la nuit. Les Wahiba Sands, les tortues de Ras al Jinz et le Jebel Akhdar demandent une nuit ; Musandam et Salalah sont écartés en raison des conseils aux voyageurs.",
@@ -211,7 +211,7 @@
    "supports": "Rendez-vous à 08:00 au bureau de SeaOman, départ à 08:30, environ 45 minutes jusqu'aux îles, deux sites de récif d'environ une heure chacun, retour à 13:00 ; départs d'Al Mouj Muscat ou du Barcelo Mussanah ; adulte OMR 27, enfant OMR 19, TVA comprise ; équipement de snorkeling, guide, eau et légère collation inclus ; un permis est exigé pour chaque participant et ajouté à part ; réserver 15 heures à l'avance ; de mai à octobre les plages sont fermées et il n'est pas possible de marcher sur les îles."
   },
   {
-   "label": "Ministère du Patrimoine et du Tourisme (Experience Oman) : Nakhl Fort",
+   "label": "Ministère du Patrimoine et du Tourisme (Experience Oman) : fort de Nakhl",
    "supports": "Dans la wilayat de Nakhal, Al Batinah Sud ; sur un grand éperon rocheux au-dessus des palmeraies et du passage vers Ain Al-Thawarah ; origines supposées préislamiques, reconstruit au XVIIe siècle sous les Banu Kharous et les imams Ya'aruba ; deux niveaux avec un puits, des pièces, une petite mosquée et des réserves de dattes en bas, et la résidence du wali et une tour de guet en haut ; six tours et une entrée principale ; ouvert tous les jours de 08:00 à 22:00 ; billets à l'accueil ; visites guidées sur demande ; meilleure période d'octobre à avril."
   },
   {
@@ -318,8 +318,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

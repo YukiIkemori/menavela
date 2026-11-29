@@ -1,14 +1,14 @@
 {
  "lang": "hu",
  "source": "best-time-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "A legjobb időszak Törökországba",
  "province": "Törökország",
  "title": "Mikor utazzon Törökországba: időjárás, tenger és ünnepek hónapról hónapra",
  "description": "Mikor menjen Törökországba: tavasszal és ősszel Isztambulba, Kappadókiába, Epheszoszba, júniustól októberig a tengerhez, télen hó és ballonok, 2027-es ünnepek.",
  "searchIntent": "A legjobb hónapok Törökországba: tavasz és ősz Isztambulhoz, Kappadókiához és Epheszoszhoz, a fürdőszezon a Türkiz-parton, nyári hőség, kappadókiai hó és ballontörlések, a ramadán és a bayramok 2027-es dátumai.",
  "intro": "Törökország klasszikus útvonala egy hét alatt három éghajlatot szel át: Isztambul nyirkos, enyhe telét és meleg nyarát, Kappadókia magas, száraz fennsíkját havas telekkel és hűvös nyári éjszakákkal, valamint az Égei- és a Földközi-tenger forró partjait. Ez az útmutató minden hónapot értékel egy hét- vagy tíznapos útra Isztambulon, Kappadókián, Epheszoszon és Pamukkalén át, néhány nappal a Türkiz-parton, és hozzáveszi azokat az ünnepeket, amelyek megtöltik a buszokat, a járatokat és a szállodákat.",
- "answer": "A teljes útvonalhoz **április–májusban vagy szeptember végén–októberben** menjen, és a hétnapos terv szerint foglaljon hat éjszakát (hármat Isztambulban, kettőt Göremében, egyet Selçukban). A Türkiz-partot júniustól októberig vegye hozzá, amikor a Földközi-tenger átlaghőmérséklete 23,9°C és 28,1°C között van. Először a belföldi járatokat és a ballont foglalja le, aztán a szobákat. Foglaljon korán, ha az utazása akár részben is egybeesik a **Ramazan Bayramıval (2027. március 9–11.)** vagy a **Kurban Bayramıval (2027. május 16–19.)**. A Kulturális és Turisztikai Minisztérium helyszíneinek jegyárai egész évben euróban vannak megadva: a Göremei Szabadtéri Múzeum 20 €, Epheszosz 40 €. A legcsendesebb hónapok az ünnepeken kívül novembertől márciusig tartanak, 2025-ben havonta 2,2–2,8 millió külföldi látogatóval, szemben a júliusi 7,1 millióval. Július és augusztus egyben a legforróbb hónapok Epheszoszban és Pamukkaléban.",
+ "answer": "A teljes útvonalhoz **április–májusban vagy szeptember végén–októberben** menjen, és a hétnapos terv szerint foglaljon hat éjszakát (hármat Isztambulban, kettőt Göremében, egyet Selçukban). A Türkiz-partot júniustól októberig vegye hozzá, amikor a Földközi-tenger átlaghőmérséklete 23,9°C és 28,1°C között van. Először a belföldi járatokat és a ballont foglalja le, aztán a szobákat. Foglaljon korán, ha az utazása akár részben is egybeesik a **Ramazan Bayramıval (2027. március 9–11.)** vagy a **Kurban Bayramıval (2027. május 16–19.)**. A Kulturális és Turisztikai Minisztérium helyszíneinek jegyárai egész évben euróban vannak megadva: a Göremei Szabadtéri Múzeum 20 €, Epheszosz 40 €; 2027. április 1-jén ezek 22 €-ra, illetve 45 €-ra emelkednek. A legcsendesebb hónapok az ünnepeken kívül novembertől márciusig tartanak, 2025-ben havonta 2,2–2,8 millió külföldi látogatóval, szemben a júliusi 7,1 millióval. Július és augusztus egyben a legforróbb hónapok Epheszoszban és Pamukkaléban.",
  "duration": "7–10 nap az Isztambul–Kappadókia–Égei-tenger útvonalon",
  "base": "Isztambul, a kappadókiai Göreme és Selçuk, a tíznapos útvonalon Pamukkaléval és Fethiyével",
  "season": "Az április–május és a szeptember vége–október az egész útvonalhoz illik; júniustól októberig tart a fürdőszezon a Türkiz-parton, júniustól szeptemberig az Égei-tengeren; július és augusztus a legforróbb hónapok; decembertől februárig hó esik, és ekkor törlik a legtöbb ballonrepülést Kappadókiában.",
@@ -253,6 +253,10 @@
   {
    "label": "Vigo Tours: kekovai hajókirándulás Kaşból",
    "supports": "Szezon (érvényességi időszak) 2027. április 1. – október 31."
+  },
+  {
+   "label": "Kulturális és Turisztikai Minisztérium: 2027-es jegydíjszabás (I. lista, a TÜRSAB-on keresztül)",
+   "supports": "Külföldi látogatói árak a 2027-es díjszabásban (a 2026. augusztus 27-i 208. és a 2026. szeptember 4-i 210. határozat, E-21871808-166.06.99-8860139 számú minisztériumi levél): #291 Göreme Örenyeri 22 €, 2027.04.01-től; #183 Efes Örenyeri (Dijital Müze ile birlikte) 45 €, 2027.04.01-től."
   }
  ],
  "airport": {
@@ -279,8 +283,8 @@
  },
  "review": {
   "status": "reviewed",
-  "translatedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
   "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "reviewedAt": "2026-11-29"
  }
 }

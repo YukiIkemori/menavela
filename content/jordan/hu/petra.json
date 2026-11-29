@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "source": "petra",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Petra",
  "province": "Ma'an",
  "title": "Petra: a Siq, a Kincstár és a Kolostor két nap alatt",
@@ -50,7 +50,7 @@
    "title": "Jegyek, nyitvatartás és Petra by Night",
    "paragraphs": [
     "Azok a látogatók, akik legalább egy éjszakát Jordániában töltenek, **egy napért JOD 50-et, két napért JOD 55-öt, háromért JOD 60-at** fizetnek; a két- és háromnapos jegyeket egymást követő napokon kell felhasználni. Az a látogató, aki nem éjszakázik Jordániában, egy napért JOD 90-et fizet. A 12 év alatti gyermekek nappal ingyen léphetnek be, a jegypénztárban pedig elkérik az útlevelét. Fizessen jordániai dinárban, készpénzzel vagy Visa kártyával a Látogatóközpontban, vagy vásárolja meg online a Petra Passon, a hatóság jegyértékesítő oldalán. A JOD 50-es jegy tulajdonosai a Látogatóközpontban JOD 5-ért meghosszabbíthatják a látogatásukat.",
-    "A **Jordan Pass** tartalmazza Petrát: a JOD 70-es Wanderer egy napot, a JOD 75-ös Explorer két egymást követő napot, a JOD 80-as Expert hármat ad, és több mint 40 látnivalóhoz biztosít ingyenes belépést. A bérlet elengedi a JOD 40-es turistavízumdíjat is, ha érkezés előtt megveszi, és legalább két teljes éjszakát (három napot) Jordániában tölt. Ha hamarabb távozik, a határrendészet távozáskor a díj megfizetését kéri. A Jordan Pass megvásárlása végleges. Két petrai naphoz egy Wadi Rum-i éjszakával a JOD 75-ös Explorer kiváltja a kétnapos jegyet (JOD 55), a vízumdíjat (JOD 40) és a Wadi Rum-i belépőt (JOD 5), amelyek együtt JOD 100-at tesznek ki. A vízummal kapcsolatos tudnivalókat a [beutazási útmutató](jordan/entry-jordan) magyarázza el.",
+    "A **Jordan Pass** tartalmazza Petrát: a JOD 70-es Wanderer egy napot, a JOD 75-ös Explorer két egymást követő napot, a JOD 80-as Expert hármat ad, és több mint 40 látnivalóhoz biztosít ingyenes belépést. A bérlet elengedi a JOD 40-es turistavízumdíjat is, ha érkezés előtt megveszi, és legalább három éjszakát Jordániában tölt, ahogy azt az Egyesült Királyság kormánya tanácsolja (a bérlet saját oldala szerint a minimum két éjszaka, három nap). Ha hamarabb távozik, a határrendészet távozáskor a díj megfizetését kéri. A Jordan Pass megvásárlása végleges. Két petrai naphoz egy Wadi Rum-i éjszakával a JOD 75-ös Explorer kiváltja a kétnapos jegyet (JOD 55), a vízumdíjat (JOD 40) és a Wadi Rum-i belépőt (JOD 5), amelyek együtt JOD 100-at tesznek ki. A vízummal kapcsolatos tudnivalókat a [beutazási útmutató](jordan/entry-jordan) magyarázza el.",
     "2027. március 1-jéig a helyszín és a Látogatóközpont 06:30-tól 17:00-ig tart nyitva; a március 2-ától érvényes nyári nyitvatartást nézze meg a visitpetra.jo oldalon (2026 nyarán 06:00-tól 18:00-ig volt nyitva). Zárás előtt hagyja el a parkot: a brit külügyminisztérium figyelmeztet, hogy a nyitvatartási időn kívül a parkban talált látogatókat letartóztathatják. A főkaputól háromperces sétára lévő Petrai Múzeum minden nap 08:30-tól 19:30-ig tart nyitva; öt termében 280 tárgy mutatja be a nabateusok életét.",
     "A **Petra by Night** minden vasárnap, hétfőn, kedden, szerdán és csütörtökön 20:30-tól nagyjából 22:30-ig tart: séta egy gyertyákkal kirakott ösvényen a Siqen át a Kincstárig, amelyet aztán vetítésekkel és narrációval világítanak meg. Az előadás fejenként JOD 30, a 10 év alatti gyermekeknek ingyenes. A jegyvásárláshoz nappali petrai jegy vagy Jordan Pass szükséges. A Látogatóközpontban lévő Petra by Night iroda csak aznapra árul jegyet, és minden jegy csak a kiállítás napján érvényes. Érkezzen tíz perccel korábban.",
     "Engedéllyel rendelkező idegenvezetőt a Látogatóközpontban foglalhat: a főösvényre JOD 50, a főösvényre az Áldozati Magaslattal vagy a Kolostorral JOD 100. A golfkocsik foglalás nélkül várnak a Látogatóközpontnál, és naponta 07:00-tól 18:00-ig közlekednek: a Látogatóközpont és a Kincstár között egy irányba JOD 15, oda-vissza JOD 25, a színház és a Qasr al-Bint között egy irányba JOD 10, oda-vissza JOD 15. A Kincstárral szemközti sziklákon lévő kilátópontokról felülről látni a homlokzatát: ezekért a kilátópontokért JOD 10, a PDTRA összes kilátópontjáért JOD 15, naponta 06:30-tól 17:00-ig. A parkban csak engedéllyel rendelkező szállítást használjon, és engedély nélkül ne röptessen drónt."
@@ -295,6 +295,10 @@
   {
    "label": "Visit Petra (PDTRA): Loran's Kitchen",
    "supports": "A Disco Bakeryként ismert Loran's Kitchen: taboun kenyérsütés, utána kulturális reggeli."
+  },
+  {
+   "label": "Az Egyesült Királyság külügyminisztériuma (FCDO): Jordánia beutazási feltételei",
+   "supports": "Azok a turisták, akik legalább 3 éjszakát töltenek Jordániában, érkezés előtt online igényelhetnek Jordan Passt; ára JOD 70–80, és tartalmazza a vízumdíjat."
   }
  ],
  "airport": {
@@ -327,14 +331,14 @@
    "caption": "A sziklába vájt színház"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "2018 februárjában két éjszakát töltöttem Wadi Musában, és három napon mentem be Petrába. Az első napon elgyalogoltam egészen a Kolostorig. Azt hittem, már majdnem ott vagyok, amikor az emelkedőn egy kávézóban közölték, hogy az még csak a félút, de odafent a homlokzat elfeledtette velem a lábamat. Másnap reggel nyitáskor én léptem be elsőként a kapun, és a Siq meg a Kincstár csak az enyém volt, amíg meg nem érkezett egy férfi a kávézóból, és le nem fényképezett. Az az üres óra volt az egész út legjobb része.",
   "alt": "A Kincstár Petrában reggel, előtte egy felnyergelt teve áll"
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

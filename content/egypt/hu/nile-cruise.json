@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "source": "nile-cruise",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Nílusi hajóút Luxorból Asszuánba",
  "province": "Luxor és Asszuán kormányzóság",
  "title": "Nílusi hajóút Luxorból Asszuánba: szállodahajó, dahabija vagy vonat",
@@ -157,9 +157,9 @@
    "fit": "A felfelé tartó, 4 éjszakás út Luxorból Asszuánba, útközben Edfuval és Kom Ombóval; a hajót az értékesítő választja ki."
   },
   {
-   "title": "3 éjszakás, 4 napos, 5 csillagos nílusi hajóút Asszuánból Luxorba",
+   "title": "4 napos, 3 éjszakás nílusi hajóút Asszuánból Luxorba – privát túra",
    "location": "Asszuán",
-   "fit": "A rövidebb, lefelé tartó út Asszuánban beszállással és Luxorban érkezéssel; a viteldíját és az indulási napjait az értékesítő határozza meg."
+   "fit": "A rövidebb, lefelé tartó út, három éjszaka Asszuánból Luxorba, privát túraként értékesítve; a hajót az értékesítő választja ki, és a viteldíjat meg az indulási napokat is ő maga szabja meg."
   },
   {
    "title": "5 éjszakás nílusi dahabijaút túrákkal Luxorból Asszuánba",
@@ -304,14 +304,14 @@
    "caption": "Kikötött szállodahajók a Níluson Asszuánnál, az útvonal déli végén"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "2010 februárjában egy olcsó csoportos út részeként három éjszakát töltöttem egy Asszuánból Luxorba tartó szállodahajón. A kabin sokkal nagyobb és tisztább volt, mint vártam. Egyik reggel arra ébredtem, hogy a Kom Ombó-i templom előtt vagyunk kikötve, és a bejárat körülbelül húsz másodpercre volt a hajó pallójától. A templomok között négy órát töltöttem a tetőfedélzeten a medence mellett, és csúnyán leégett az arcom, ezért télen is vigyen naptejet. Vacsoraidőben néztük, ahogy a hajó áthalad az esnai zsilipen, egyik este pedig az utasok bulit tartottak útközben vásárolt galabeyákban.",
   "alt": "Yuki Ikemori egy napozóágyon egy nílusi szállodahajó tetőfedélzetén, mögötte a folyópart"
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

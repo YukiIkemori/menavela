@@ -1,14 +1,14 @@
 {
  "lang": "cs",
  "source": "money-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Peníze v Egyptě",
  "province": "Egypt",
  "title": "Hotovost, nebo karta v Egyptě? Libry, dolary, bankomaty, vstupenky a bakšiš",
  "description": "Placení v Egyptě: libra a její kurz, jakou hotovost vzít, platba kartou na velkých památkách, bankomaty, vlaky placené v dolarech, bakšiš a limity hotovosti na hranici.",
  "searchIntent": "lze v Egyptě platit kartou, kurz egyptské libry, hotovost nebo karta Egypt, vstupenky na pyramidy jen kartou, berou egyptské památky hotovost, bankomaty v Egyptě se zahraniční kartou, jakou měnu vzít do Egypta, americké dolary v Egyptě, kolik egyptských liber si mohu přivézt, limit pro hlášení hotovosti Egypt, vízum při příletu hotovost 30 USD, placení vlaků v Egyptě v dolarech, spropitné v Egyptě, bakšiš, dynamický převod měny Egypt, podvody s kartami v egyptských obchodech",
  "intro": "V Egyptě se platí dvěma způsoby zároveň. Velké chrámy a muzea prodávají vstupenky na bankovní kartu, zatímco taxíky, kavárny, stánky na trzích a spousta drobných spropitných během dne stále fungují na egyptské libry v hotovosti a vízum koupené při příletu nebo jízdenka na vlak pro cizince se platí v amerických dolarech nebo eurech. Tento průvodce vysvětluje libru a její kurz, jakou hotovost si zabalit, kde vaše karta funguje a které památky berou jen karty, jak používat bankomaty, jak se platí ve vlacích a na trzích, jak funguje bakšiš a kolik hotovosti smíte převézt přes hranici.",
- "answer": "Velké památky plaťte kartou a všechno drobné v hotovosti. Pokladny, samoobslužné automaty a oficiální rezervační web ministerstva památek přijímají Visa a Mastercard. Egyptské libry (EGP) vybírejte z bankomatu banky kreditní kartou a mějte drobné bankovky na taxíky, kavárny, trhy a bakšiš. Na vízum a vlaky si vezměte americké dolary: papírové vízum při příletu stojí v kioscích 30 USD v hotovosti a na káhirském letišti stojí digitální vízum 36 USD, placené kartou v automatech nebo v hotovosti u bankovních přepážek. Do Egypta i z Egypta smíte převézt jen 5 000 EGP.",
+ "answer": "Velké památky plaťte kartou a všechno drobné v hotovosti. Pokladny, samoobslužné automaty a oficiální rezervační web ministerstva památek přijímají Visa a Mastercard. Egyptské libry (EGP) vybírejte z bankomatu banky kreditní kartou a mějte drobné bankovky na taxíky, kavárny, trhy a bakšiš. Na vízum a vlaky si vezměte americké dolary: papírové vízum při příletu stojí v kioscích 30 USD v hotovosti a na káhirském letišti stojí digitální vízum 36 USD, placené kartou v automatech. Do Egypta i z Egypta smíte převézt jen 5 000 EGP.",
  "duration": "Připravte si před odletem: kreditní kartu Visa nebo Mastercard na bankomaty a vstupenky, druhou kartu jako zálohu a nějaké americké dolary v hotovosti",
  "base": "Platí v celém Egyptě",
  "season": "Celý rok",
@@ -34,7 +34,7 @@
    "title": "Jakou hotovost si vzít",
    "paragraphs": [
     "Jako zahraniční hotovost si vezměte americké dolary. Cizí měnu snadno vyměníte v hotelech a bankách a dolary jsou preferovanou měnou, zejména kolem turistických míst. Eura poslouží také na vízum při příletu a na jízdenky na vlak, ale dolary jsou bezpečnější jedinou volbou.",
-    "Dolary si nechte na platby, které je vyžadují: papírové vízum při příletu stojí v kioscích 30 USD v hotovosti a na káhirském letišti stojí digitální vízum 36 USD, placené kartou v automatech nebo v hotovosti u bankovních přepážek, přičemž cena zahrnuje servisní poplatek 6 USD. Některé cestovní kanceláře a pořadatelé výletů chtějí platbu v amerických dolarech v hotovosti a jízdenky na vlak pro cizince mají ceny v dolarech nebo eurech. Náš [průvodce vstupem do Egypta](egypt/entry-egypt) vysvětluje, které vízum zvolit.",
+    "Dolary si nechte na platby, které je vyžadují: papírové vízum při příletu stojí v kioscích 30 USD v hotovosti a na káhirském letišti stojí digitální vízum 36 USD, placené kartou v automatech, přičemž cena zahrnuje servisní poplatek 6 USD. Tiskové zprávy popisují změnu egyptských vízových poplatků od ledna 2027, kterou žádná oficiální egyptská stránka nepotvrdila, proto si před zaplacením poplatek ověřte na visa2egypt.gov.eg. Některé cestovní kanceláře a pořadatelé výletů chtějí platbu v amerických dolarech v hotovosti a jízdenky na vlak pro cizince mají ceny v dolarech nebo eurech. Náš [průvodce vstupem do Egypta](egypt/entry-egypt) vysvětluje, které vízum zvolit.",
     "Vezměte si i několik menších dolarových bankovek. Pokud platíte jízdenku na vlak v hotovosti, dostanete nazpět egyptské libry, a díky drobným bankovkám vám jich zbude co nejméně. Cestovní šeky se v hotelech a bankách stále vyměňují, ale karta a rezerva dolarů jsou jednodušší."
    ]
   },
@@ -89,7 +89,7 @@
   },
   {
    "q": "Jakou měnu si mám vzít do Egypta?",
-   "a": "Americké dolary. Jsou preferovanou cizí měnou, papírové vízum při příletu stojí 30 USD v hotovosti (36 USD za káhirské digitální vízum, kartou nebo v hotovosti u bankovních přepážek) a jízdenky na vlak pro cizince se platí v dolarech nebo eurech. Na běžné výdaje si vybírejte egyptské libry z bankomatů."
+   "a": "Americké dolary. Jsou preferovanou cizí měnou, papírové vízum při příletu stojí 30 USD v hotovosti (36 USD za káhirské digitální vízum, kartou v automatech) a jízdenky na vlak pro cizince se platí v dolarech nebo eurech. Na běžné výdaje si vybírejte egyptské libry z bankomatů."
   },
   {
    "q": "Přijímají bankomaty v Egyptě zahraniční karty?",
@@ -191,11 +191,19 @@
   {
    "label": "Egypt Telegraph: ceny v restauracích s košari (10. prosince 2025, arabsky)",
    "supports": "Ceny v restauracích s košari podle velikosti krabičky: malá 20 EGP, střední 25, speciální 35, velká 40."
+  },
+  {
+   "label": "Egyptský portál e-víz (ministerstvo vnitra): časté dotazy",
+   "supports": "Poplatky za turistické e-vízum: jeden vstup 30 USD, více vstupů 65 USD; stránka neohlašuje žádnou změnu poplatků pro rok 2027."
+  },
+  {
+   "label": "Adventure Travel Trade Association (zpráva oborového tisku): změna poplatku za egyptské vízum od ledna 2027",
+   "supports": "Tisková zpráva (24. září 2026, s odkazem na zpravodajský web o vízech a oběžník egyptských cestovních kanceláří) o změně poplatků za vstupní vízum do Egypta od 1. ledna 2027; oficiální ceny e-víz nebyly aktualizovány. Citováno pouze jako doklad, že taková zpráva existuje, ne kvůli jakékoli částce."
   }
  ],
  "airport": {
   "name": "Mezinárodní letiště Káhira",
-  "onward": "Pokud potřebujete vízum při příletu, kupte si ho před imigrační kontrolou: papírové vízum při příletu stojí v kioscích 30 USD v hotovosti a na káhirském letišti stojí digitální vízum 36 USD, placené kartou v automatech nebo v hotovosti u bankovních přepážek. Na první taxi a spropitné si vyberte egyptské libry kreditní kartou."
+  "onward": "Pokud potřebujete vízum při příletu, kupte si ho před imigrační kontrolou: papírové vízum při příletu stojí v kioscích 30 USD v hotovosti a na káhirském letišti stojí digitální vízum 36 USD, placené kartou v automatech. Na první taxi a spropitné si vyberte egyptské libry kreditní kartou."
  },
  "photos": {
   "money-egypt-1": {
@@ -219,14 +227,14 @@
    "caption": "Suvenýrový stánek v Luxoru, jeden z mnoha, kde se malý nákup platí v hotovosti"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "V únoru 2010 nás dva před chrámem v Edfu zatáhl prodavač suvenýrů za paži do svého krámku a začal na ceně asi patnáctkrát vyšší, než jakou jsme nakonec zaplatili. Mému společníkovi docházely dolary a poslední část chtěl zaplatit 10 egyptskými librami. Prodavač mu vzal bankovky z ruky a sám jich odpočítal deset. Každá z nich byla 10librová, takže si vzal 100. Peníze jsme dostali zpět, až když přišel náš průvodce a rozkřikl se na něj. Než půjdete nakupovat, seznamte se s bankovkami a odpočítávejte je sami.",
   "alt": "Yuki Ikemori vedle žulové sochy sokola Hora v chrámu v Edfu"
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

@@ -6,7 +6,7 @@ project's dots thread.
 
 ## Decided
 
-- Countries: UAE, Oman, Jordan, Egypt, Morocco, Turkey (`uae`, `oman`, `jordan`, `egypt`, `morocco`, `turkey`).
+- Countries: UAE, Oman, Jordan, Egypt, Morocco, Turkey, Saudi Arabia, Qatar, Bahrain. Saudi Arabia, Qatar and Bahrain are registered as hidden.
 - Languages: the same 15 as AsiaVela (en de fr it es sv nl da no fi pl pt cs hu ro).
 - Domain: menavela.com (registered by Yuki). Separate repository: YukiIkemori/menavela.
 - Region pages: `/<lang>/middle-east/`. Brand: MenaVela.
