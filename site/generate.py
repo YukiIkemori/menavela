@@ -2016,7 +2016,7 @@ def article_page(lang, data, a):
         who = person_jsonld(note_author(a['experience']), lang)
         jsonld[1]['contributor'] = {k: v for k, v in who.items() if k != '@context'}
     cp = card_photo(data, a)
-    og = ({'src': photo_src(country, cp['id']), 'width': cp['width'], 'height': cp['height'], 'alt': cp['alt']} if cp else front_og(country, lang))
+    og = ({'src': photo_src(country, cp['id']), 'width': cp['width'], 'height': cp['height'], 'alt': cp['alt']} if cp else front_og(country, lang) or front_og(HOME_HERO, lang))   # a region guide whose photos are all CC 3.0 (no country share image) shares the home one
     meta = f'<meta property="article:published_time" content="{a["publishedAt"]}"><meta property="article:modified_time" content="{modified}">'
     fallback = a.get('enFallback', False)
     if fallback:   # English text at a translated URL: kept out of this language's search index

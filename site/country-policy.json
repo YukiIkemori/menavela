@@ -1,14 +1,14 @@
 {
   "countries": {
-    "uae": "hidden",
-    "oman": "hidden",
-    "jordan": "hidden",
-    "egypt": "hidden",
-    "morocco": "hidden",
-    "turkey": "hidden",
-    "saudi-arabia": "hidden",
-    "qatar": "hidden",
-    "bahrain": "hidden"
+    "uae": "public",
+    "oman": "public",
+    "jordan": "public",
+    "egypt": "public",
+    "morocco": "public",
+    "turkey": "public",
+    "saudi-arabia": "public",
+    "qatar": "public",
+    "bahrain": "public"
   },
   "countriesNote": "hidden until an edition is reviewed and published (skill menavela-publish). Order and slugs follow SLUGS in generate.py; slugs never change after launch.",
   "homeHero": "jordan",
