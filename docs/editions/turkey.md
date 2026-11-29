@@ -458,3 +458,46 @@ Re-check `afterSection` against the reviewed guide, then run
 - `first-trip-turkey`: built and staged in `docs/research/turkey-staged/areamaps/`; spec `docs/research/area-maps/regions-turkey.json`.
 - `best-time-turkey`: built and staged in `docs/research/turkey-staged/areamaps/`; spec `docs/research/area-maps/regions-turkey.json`.
 - `where-to-stay-turkey`: built and staged in `docs/research/turkey-staged/areamaps/`; spec `docs/research/area-maps/regions-turkey.json`.
+
+## Translation review of the batch-2 guides (2026-11-29)
+
+- Stage: **translation-reviewed** for the overlays that were still `translated`: day-trips-from-istanbul,
+  istanbul-stopover, kas, turkey-14-days and turkish-coast-10-days in de fr it es sv nl da no fi pl pt cs hu ro
+  (5 x 14 = 70 overlays). Skill `menavela-review-translation`, step 0b; the reviewer and sample workers neither
+  translated nor prechecked these strings. Reviewed overlays of other guides were not touched. Country stays hidden.
+- Residual sample: 150 of the 228 long strings of those five guides per language, `translation_sample.py turkey LANG
+  150 SEED --skip <other slugs>`, seeds 91129401-91129414 (de..ro in site order; not used by the prechecks).
+  Acceptance: at most 5 real errors and at most 1 booking-critical.
+
+| Lang | Seed | Errors / booking-critical | Result |
+|---|---|---|---|
+| de | 91129401 | 0 / 0 | PASS |
+| fr | 91129402 | 0 / 0 | PASS |
+| it | 91129403 | 0 / 0 | PASS |
+| es | 91129404 | 1 / 0 | PASS |
+| sv | 91129405 | 1 / 0 | PASS |
+| nl | 91129406 | 0 / 0 | PASS |
+| da | 91129407 | 1 / 0 | PASS |
+| no | 91129408 | 1 / 0 | PASS |
+| fi | 91129409 | 3 / 1 | PASS |
+| pl | 91129410 | 2 / 0 | PASS |
+| pt | 91129411 | 1 / 0 | PASS |
+| cs | 91129412 | 2 / 0 | PASS |
+| hu | 91129413 | 1 / 0 | PASS |
+| ro | 91129414 | 2 / 0 | PASS |
+
+- 32 strings changed in 25 overlay files (sample fixes, the same fix outside the packet, and a few calques
+  smoothed). Booking-critical: fi istanbul-stopover s4p0 taxi tariff "voimassa olleen" (a past tariff) ->
+  "voimassa olevan" (in force). Patterns: istanbul-stopover `description` had cut "entry rules" to "entry" in
+  fr es fi pt ro (all five fixed, 150-170 characters); no "turkist" -> "turkis"; hu Myra -> Müra as in kas and
+  turkey-14-days; sv reflexive "med sina lämningar" for Dockyard Island; pl and cs case/construction errors; da/fi
+  "Not a good one" calque. Swept: advisory strength (pl "wszelkie", no "alle" render "all but essential" exactly),
+  es "incluido(s)/incluida(s)" agreement, hu "panorámaterasz": no errors in these guides.
+- Mechanical after the fixes: `translation_check.py turkey` 0 ERROR, every overlay of the country `reviewed`;
+  `translation_numbers.py` 0 strings to change; generate + validate pass (2251 pages, 0 indexable); unit tests OK.
+- Open (outside scope, reviewed overlays left as they are): the same fixes found by the workers in already reviewed
+  guides: no "turkist" in antalya (photo 1 alt), fethiye s1p0, health-and-safety-turkey s5p1 and sources[1],
+  transport-turkey (photo 1 alt); sv fethiye s3p0 "med sina lämningar"; fi Topkapı combined ticket without the
+  palace in money-turkey s5p1, turkey-trip-cost s2b3 and faqs[3].a, first-trip-turkey s3p0. Fix lists in
+  `.work/qa/turkey/sample-{no-91129408,sv-91129405,fi-91129409}.out.json` (not committed).
+- Scratch (not committed): `.work/qa/turkey/sample-*-911294*.json`, `.work/rv-turkey/`.
