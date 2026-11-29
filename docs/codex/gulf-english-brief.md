@@ -275,3 +275,32 @@ Handover:
 Claude runs the precheck and acceptance with independent agents (skills `menavela-precheck-english`,
 `menavela-review-english`), fixes, merges with the countries still hidden, then translates into the 14
 languages with an independent translation precheck. Publication is separate and only when Yuki asks.
+
+## 10. Addendum (Yuki, 2026-11-29): multi-country itineraries and theme guides, same job
+
+After the three country PRs (or in parallel once Saudi Arabia is pushed), write the Gulf multi-country and
+theme guides on branch `codex/gulf-multi-country`, one draft PR. Same rules, same ledger, same finish gate,
+same handover (edition logs of each folder you touch). Models: `content/uae/en/uae-and-oman-10-days.json`,
+`content/jordan/en/jordan-and-egypt-14-days.json` (multi-country itineraries, route maps included) and
+`content/middle-east/en/desert-camps-middle-east.json`, `travel-during-ramadan-middle-east.json` (region theme
+guides; rules §16, read "Asia-wide" as `content/middle-east/`; `docs/editions/middle-east.md`).
+
+| Folder / slug | Kind | What it answers |
+|---|---|---|
+| `qatar/uae-qatar-and-bahrain-10-days` | itinerary | 9 nights by air, e.g. Dubai 3, Abu Dhabi 1, Doha 3, Bahrain 2 (no road link Qatar–Bahrain; flights from the carriers' own schedules) |
+| `saudi-arabia/saudi-arabia-and-bahrain-7-days` | itinerary | 6 nights: Riyadh, Al-Ahsa, across the King Fahd Causeway to Bahrain (who may cross, by bus or car, visas both sides) |
+| `saudi-arabia/saudi-arabia-and-jordan-12-days` | itinerary | **only if a route exists that avoids every warned area**: by air only (e.g. AlUla or Riyadh to Amman), Jordan part following the Jordan rules (start/end AMM, no Aqaba or AQJ, no Ma'an, no desert castles; `docs/jordan-writing-brief.md`). No overland crossing. If no such route stands, drop it and say why in the plan. |
+| `middle-east/gulf-stopovers-compared` | planning (region theme) | Dubai, Abu Dhabi, Doha, Muscat, Bahrain and Riyadh/Jeddah as stopovers: transit vs. entry rules, airport to city, what fits 12/24/48 hours; links to each stopover/city guide. No airline stopover prices unless on the airline's page. |
+| `middle-east/visas-for-a-gulf-trip` | planning (region theme) | entering several GCC countries on one trip: each country's visa route by nationality group, the GCC unified tourist visa **only as its official status on the day** (launched or not, with source), land borders that are open, order of entry |
+
+Rules for this set:
+- A multi-country itinerary lives in the folder of a new country (as above), so it publishes with that
+  country; it is `drafted` like the rest. Route maps in that country's `routemaps/`.
+- Region theme guides get `registry.json` rows in `content/middle-east/` with status `drafted` (they are not
+  loaded until published, so they cannot break the live region pages). Practical-guide rules: no hotel box,
+  no food box (`tripNeeds` allowed).
+- Do **not** edit existing reviewed guides (the 12 month guides, desert-camps, Ramadan, or any country guide)
+  to add the new countries. List in the handoff where each existing guide should mention Saudi Arabia, Qatar
+  or Bahrain; Claude makes those edits with their translations.
+- Travel advisories as in section 4, applied to every leg: strictest government wins, nothing routed through a
+  warned area, one plain shared sentence per country where it changes a booking.
