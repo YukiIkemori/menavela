@@ -7,7 +7,7 @@
  "title": "Riadopphold i Marokko: hva en riad er, og hva du bør sjekke",
  "description": "Hva en riad er, hvordan den skiller seg fra dar og hotell, og hva du bør sjekke før du bestiller: gangen fra porten, trapper, oppvarming, turistskatt og godkjenning.",
  "searchIntent": "Forstå hva en riad er, hvordan riader skiller seg fra darer og hoteller, og hva du bør sjekke før du bestiller en riad i Marrakech, Fès, Chefchaouen eller Essaouira",
- "intro": "En riad er grunnen til at mange velger Marokko: et hus med nakne vegger i et trangt smug og, bak en tung dør, et gårdsrom med fontene, appelsintrær og rom som åpner seg mot gallerier. Det er også en gammel bygning i et bilfritt kvartal, og det som gjør den vakker, avgjør hvordan oppholdet blir: hvor langt du bærer bagasjen, hvor mange trapper du går, om rommet er varmt i januar. Denne guiden forklarer ordene riad og dar, og går deretter gjennom hva du bør spørre om før du bestiller, med eksempler fra riader som oppgir svarene på sine egne nettsider.",
+ "intro": "En riad er grunnen til at mange velger Marokko: et hus med nakne vegger i et trangt smug og, bak en tung dør, et gårdsrom med fontene, appelsintrær og rom som åpner seg mot gallerier. Det er også en gammel bygning i et bilfritt kvarter, og det som gjør den vakker, avgjør hvordan oppholdet blir: hvor langt du bærer bagasjen, hvor mange trapper du går, om rommet er varmt i januar. Denne guiden forklarer ordene riad og dar, og går deretter gjennom hva du bør spørre om før du bestiller, med eksempler fra riader som oppgir svarene på sine egne nettsider.",
  "answer": "Velg en riad inne i medinaen innen noen få minutters gange fra en port eller plass som en taxi kan komme til, og be huset om å møte deg der den første kvelden. Før du betaler, sjekk fire ting: gangavstanden fra taxistoppet med bagasje, trappene til rommet ditt, om rommet har oppvarming om vinteren og klimaanlegg om sommeren, og turistskatten, som betales per gjest per natt i tillegg til romprisen. Riad Laaroussa i Fès tar MAD 30 per dag for hver gjest fra 12 år og oppover; Riad O i Marrakech oppgir MAD 26 fordelt på to skatter. Rom for to starter på omtrent USD 40 til 68 natten på budsjettnivå og USD 79 til 104 i mellomklassen i de viktigste byene. Bestill tre netter i Marrakech, to eller tre i Fès, én eller to i Chefchaouen og to i Essaouira.",
  "duration": "Marrakech 3 netter, Fès 2 eller 3, Chefchaouen 1 eller 2, Essaouira 2, Rabat 1",
  "base": "En riad eller dar innenfor murene i medinaen, nær en port eller plass som en taxi kan komme til",
@@ -78,7 +78,7 @@
   {
    "title": "By for by: hvor riadene ligger, og hva som er annerledes",
    "paragraphs": [
-    "**Marrakech (tre netter).** Riadene fyller hele medinaen. Den sørlige halvdelen, mellom Jemaa el-Fnaa og Kasbah-kvartalet, gir deg plassen og palassene til fots og har taxier ved kanten av kvartalet. Den nordlige halvdelen, rundt Mouassine, Bab Doukala og Ben Youssef, er roligere og nærmere sukene, med lengre gangavstand fra en vei. Varmen er det du må planlegge for: et basseng i patioen og klimaanlegg betyr mye fra juni til august. Hotel Sherazade, i to gamle kjøpmannsriader ved smuget sør for plassen, har et lite basseng i det andre gårdsrommet.",
+    "**Marrakech (tre netter).** Riadene fyller hele medinaen. Den sørlige halvdelen, mellom Jemaa el-Fnaa og Kasbah-kvarteret, gir deg plassen og palassene til fots og har taxier ved kanten av kvarteret. Den nordlige halvdelen, rundt Mouassine, Bab Doukala og Ben Youssef, er roligere og nærmere sukene, med lengre gangavstand fra en vei. Varmen er det du må planlegge for: et basseng i patioen og klimaanlegg betyr mye fra juni til august. Hotel Sherazade, i to gamle kjøpmannsriader ved smuget sør for plassen, har et lite basseng i det andre gårdsrommet.",
     "**Fès (to eller tre netter).** Fès el-Bali er brattere, større og vanskeligere å orientere seg i enn Marrakech, så porten betyr mest her. Velg et hus nær Bab Boujloud eller Batha øverst i medinaen, eller nær Bab Rcif og Place Seffarine lenger ned, og la riaden møte deg. Vintrene er kaldere enn i Marrakech, så oppvarming kommer først fra desember til februar.",
     "**Chefchaouen (én eller to netter).** Den blå medinaen er liten, men klatrer i trinn fra plassen Outa el-Hammam til kilden Ras el Ma: jo høyere huset ligger, desto bedre er utsikten og desto flere trapper er det før du når døren. Vinteren kan være regnfull i Rif, så et oppvarmet rom betyr noe også her.",
     "**Essaouira (to netter).** Medinaen er liten, biler stopper ved portene, og fra nesten enhver riad kan du gå til murene, havnen og stranden. Vinden fra Atlanterhavet holder byen kjølig hele sommeren. Villa Maroc, i 10 Rue Abdellah Ben Yassine, er fire restaurerte riader slått sammen til ett hus med 21 rom og takterrasse, noen minutter fra stranden.",
@@ -130,7 +130,7 @@
  "hotelBases": [
   {
    "name": "Medinaen i Marrakech",
-   "note": "Mellom Jemaa el-Fnaa og Kasbah-kvartalet for plassen og palassene til fots, eller det roligere nord rundt Mouassine og Bab Doukala; tre netter."
+   "note": "Mellom Jemaa el-Fnaa og Kasbah-kvarteret for plassen og palassene til fots, eller den roligere nordlige delen rundt Mouassine og Bab Doukala; tre netter."
   },
   {
    "name": "Fès el-Bali",
@@ -287,8 +287,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }
