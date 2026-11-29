@@ -1,0 +1,148 @@
+{
+  "slug": "money-qatar",
+  "region": "",
+  "name": "Money and payments in Qatar",
+  "kind": "planning",
+  "title": "Money in Qatar: riyals, card payments, cash and tipping",
+  "description": "Read a price in Qatari riyals, compare a card charge against the dollar peg, and decide when to withdraw cash, leave a tip or make a customs declaration.",
+  "intro": "The letters QR on a menu and QAR on a bank statement refer to the same currency. A service charge, a discretionary tip and a fee from your card issuer are three different lines to look for.",
+  "answer": "Pay in Qatari riyals and keep some small notes for a tip or a purchase where the seller does not take your card. The riyal is pegged at QAR 3.64 to USD 1. The peg is a reference rate; the amount that reaches your statement also depends on the terms of your card or cash exchange.",
+  "duration": "Paying for an existing stay",
+  "base": "Qatar",
+  "season": "Check the current travel advice before committing to dates.",
+  "province": "Qatar",
+  "searchIntent": "Money in Qatar: riyals, card payments, cash and tipping",
+  "keywords": [
+    "Money and payments in Qatar",
+    "From a riyal price to a card statement",
+    "Cash machines and smaller purchases",
+    "Service charges, tips and large amounts of cash"
+  ],
+  "sections": [
+    {
+      "title": "Paying for an existing stay",
+      "paragraphs": [
+        "Germany advises against travel to Qatar, the US asks travellers to reconsider, Canada calls for a high degree of caution, France urges the greatest vigilance and the UK warns of sudden flight cancellations and airspace closures.",
+        "For a flight or hotel refund, get the amount and currency from the seller, then ask your bank how it handles a credit in that currency. Keep the original card receipt beside the cancellation confirmation until the credit arrives."
+      ],
+      "asOf": "2026-11-29"
+    },
+    {
+      "title": "From a riyal price to a card statement",
+      "paragraphs": [
+        "A price of QAR 36.40 is USD 10 at the official peg, before fees. To compare an actual card payment or cash exchange, use the full amount you would be charged for the same purchase. If a terminal offers your home currency as well as riyals, read its displayed rate before choosing."
+      ],
+      "asOf": "2026-11-29"
+    },
+    {
+      "title": "Cash machines and smaller purchases",
+      "paragraphs": [
+        "ATMs are available around Doha, including in malls and hotels. Visit Qatar’s banking guidance says international bank cards can be used to withdraw cash and a transaction charge applies. Check the amount displayed before accepting it and your own bank’s fee for foreign withdrawals. Ask a small shop about card payment before ordering."
+      ],
+      "asOf": "2026-11-29"
+    },
+    {
+      "title": "Service charges, tips and large amounts of cash",
+      "paragraphs": [
+        "Many hospitality bills already contain a service charge. Visit Qatar describes a further 10–15% as an appreciated gesture for good service. Read the bill first and leave an extra tip only if you wish. On arrival, cash and covered valuables totalling QAR 50,000 or more need to be declared, including jewellery, precious metals and stones."
+      ],
+      "asOf": "2026-11-29"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does QR mean something different from QAR?",
+      "a": "Both refer to the Qatari riyal."
+    },
+    {
+      "q": "Will the dollar peg be the rate on my statement?",
+      "a": "QAR 3.64 to USD 1 is the reference peg. Check the card issuer’s charges before estimating the final amount."
+    },
+    {
+      "q": "Can I withdraw riyals with an overseas card?",
+      "a": "Visit Qatar says international bank cards work at ATMs and a transaction charge applies."
+    },
+    {
+      "q": "Should I tip again if service is already on the bill?",
+      "a": "Any extra is a gesture of satisfaction. Check the service-charge line before choosing the amount."
+    }
+  ],
+  "airport": {
+    "iata": "DOH",
+    "name": "Hamad International Airport",
+    "address": "Hamad International Airport, Doha, Qatar",
+    "onward": "For an existing connection, follow transfer signs. The airport transfer desks can help with the onward boarding pass."
+  },
+  "offers": [],
+  "related": [
+    "entry-qatar",
+    "qatar-food",
+    "first-trip-qatar"
+  ],
+  "sources": [
+    {
+      "label": "German Federal Foreign Office — Qatar travel advice (29 October 2026)",
+      "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/katarsicherheit-202280",
+      "supports": "Germany advises against travel to Qatar and warns that flight disruption can affect transit passengers.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "US Department of State — Qatar travel advisory (23 October 2026)",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/qatar.html",
+      "supports": "Level 3, reconsider travel because of the risk of armed conflict.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Government of Canada — Qatar travel advice (14 October 2026)",
+      "url": "https://travel.gc.ca/destinations/qatar",
+      "supports": "High degree of caution, regional missile and drone activity, possible flight cancellations.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "France Diplomatie — Qatar security advice (2 November 2026)",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/qatar/conseils-aux-voyageurs-securite",
+      "supports": "France calls on its nationals in Qatar to exercise the greatest vigilance.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "UK Foreign, Commonwealth & Development Office — warnings and insurance (18 November 2026)",
+      "url": "https://www.gov.uk/foreign-travel-advice/qatar",
+      "supports": "Regional tensions, the possibility of cancellations and airspace closures, shelter and insurance.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Visit Qatar — banking in Qatar",
+      "url": "https://visitqatar.com/intl-en/plan-your-trip/education/student-assistance/find-a-bank",
+      "supports": "International payment cards, ATM withdrawals and transaction charges.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Visit Qatar — travel tips",
+      "url": "https://visitqatar.com/intl-en/plan-your-trip/travel-tips",
+      "supports": "Riyal peg, ATM locations, cash declarations, tipping, clothing.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Hamad International Airport — transferring",
+      "url": "https://dohahamadairport.com/airport-guide/at-the-airport/transfers",
+      "supports": "Transfer concourses, assistance with missed flights, security and airside transit visa.",
+      "checkedOn": "2026-11-29"
+    }
+  ],
+  "photos": [
+    "money-qatar-1",
+    "money-qatar-2",
+    "money-qatar-3",
+    "money-qatar-4"
+  ],
+  "publishedAt": "2026-11-29",
+  "modifiedAt": "2026-11-29",
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Germany advises against travel throughout Qatar. No leisure route, hotel recommendation or commercial offer is included.",
+      "Qatar Central Bank’s exchange-rate URL and Qatar Customs’ declaration URL returned 503. The dollar peg, discretionary tip and inclusive threshold are supported by Visit Qatar; the UK uses different wording at the exact threshold.",
+      "Hamad International Airport’s transfers page was read successfully for the transfer desk and airside process. An optional URL-only probe later returned HTTP 503. No claim about whether a particular flight is operating."
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "slug": "transport-bahrain",
+  "region": "",
+  "name": "Transport in Bahrain",
+  "kind": "planning",
+  "title": "Bahrain transport, airport buses and the Saudi border",
+  "description": "Airport buses, GO Card fares and taxis for essential journeys in Bahrain, plus driving documents and visa restrictions at the King Fahd Causeway.",
+  "intro": "A bus, a metered taxi and a prearranged pickup solve different problems at Bahrain International Airport. A journey across the Saudi border brings another set of documents into play.",
+  "answer": "For essential travel, check the airport bus timetable against the actual landing time. A single GO Card bus ride costs 275 fils and a paper ticket costs 300 fils. If you take a taxi, agree the fare or ask the driver to use the meter.",
+  "duration": "For essential travel and changes to an existing booking",
+  "base": "Bahrain",
+  "season": "Regional disruption can affect the airport and the land border together.",
+  "province": "Kingdom of Bahrain",
+  "searchIntent": "Airport buses and fares, taxis and ride-hailing, driving documents, vehicle cover and the Saudi border.",
+  "keywords": [
+    "Transport in Bahrain",
+    "Bahrain travel advice"
+  ],
+  "sections": [
+    {
+      "title": "Airport to Muharraq or Manama",
+      "paragraphs": [
+        "Germany strongly advises against travel to Bahrain, France discourages it except for an imperative reason, Canada advises against non-essential travel, the US says to reconsider travel and the UK warns of disruption at short notice. The A1 connects Bahrain International Airport with Muharraq, Manama and Isa Town. Read the timetable in the direction of your journey and check the operator’s disruption notices, especially after a late arrival."
+      ],
+      "asOf": "2026-11-29"
+    },
+    {
+      "title": "Paying on the bus",
+      "paragraphs": [
+        "An adult single trip with the GO Card costs 275 fils, against 300 fils for a paper ticket. The GO Card caps daily fares at 700 fils. If you already have a card, check its balance before counting on the cap. The fare table is in fils, so 300 fils is a fraction of a dinar."
+      ],
+      "asOf": "2026-11-29"
+    },
+    {
+      "title": "A taxi or a ride through an app",
+      "paragraphs": [
+        "Use a reputable taxi company. Canada advises agreeing the fare in advance or insisting on the meter. Uber lists pickups at Bahrain International Airport. Check the plate and driver in the app before getting in, and use the collection instructions for your particular request."
+      ],
+      "asOf": "2026-11-29"
+    },
+    {
+      "title": "Driving and the border",
+      "paragraphs": [
+        "For UK licence holders, a photocard licence can be used for up to three months. For a longer stay, the UK specifies a 1968 international driving permit or a Bahraini licence. For a hire car, ask the company who may drive, where the insurance applies and whether it authorises taking this particular car into Saudi Arabia. Ask for the authorisation in writing. A vehicle booking cannot tell you whether you qualify for admission to either country. Some Saudi visas allow entry by air only, so they cannot be used to enter Saudi Arabia from Bahrain via the King Fahd Causeway."
+      ],
+      "asOf": "2026-11-29"
+    },
+    {
+      "title": "If the flight is disrupted",
+      "paragraphs": [
+        "In April 2026 Bahrain’s airspace and the King Fahd Causeway closed at the same time. Ask your airline about rearranging an essential trip and check border information before leaving for the crossing."
+      ],
+      "asOf": "2026-11-29"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is the airport on the public bus network?",
+      "a": "Yes. The A1 serves Muharraq and Manama on its way between the airport and Isa Town."
+    },
+    {
+      "q": "How much is a paper ticket?",
+      "a": "The bus operator charges 300 fils."
+    },
+    {
+      "q": "Can I call a car from the terminal?",
+      "a": "Uber lists airport pickups. Use the instructions shown for your request."
+    },
+    {
+      "q": "Can any hire car cross the land border?",
+      "a": "Ask the rental firm for authorisation and cross-border insurance for the exact car and driver. Also confirm your own permission to enter."
+    }
+  ],
+  "offers": [],
+  "photos": [
+    "transport-bahrain-1",
+    "transport-bahrain-2",
+    "transport-bahrain-3",
+    "transport-bahrain-4"
+  ],
+  "related": [
+    "health-and-safety-bahrain",
+    "entry-bahrain"
+  ],
+  "sources": [
+    {
+      "label": "Bahrain Public Transport Company, fares",
+      "url": "https://www.bahrainbus.bh/fares",
+      "supports": "Adult GO Card single fare and daily cap, and the paper-ticket price.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Bahrain Public Transport Company, A1",
+      "url": "https://www.bahrainbus.bh/a1",
+      "supports": "The A1 serves the airport, Muharraq, Manama and Isa Town.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Uber, Bahrain airport pickup",
+      "url": "https://www.uber.com/global/en/r/airports/bah/pickup/",
+      "supports": "Requesting a ride and finding its collection point at Bahrain International Airport.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "UK FCDO, Bahrain safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+      "supports": "Public conduct, alcohol, drugs, driving, dress, sharing accommodation and Ramadan.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "German Foreign Office (Auswärtiges Amt), Bahrain",
+      "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+      "supports": "Germany’s nationwide advice, airspace disruption, summer heat and winter rain.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "France Diplomatie, Bahrain security alert",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bahrein/dernieres-minutes-et-alertes",
+      "supports": "France’s advice against travel to the kingdom except for an imperative reason.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Government of Canada, Bahrain",
+      "url": "https://travel.gc.ca/destinations/bahrain",
+      "supports": "Canada’s nationwide warning, payments, road safety and the restriction on crossing the causeway with a Saudi visa valid only for air entry.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "US Department of State, Bahrain",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/bahrain.html",
+      "supports": "Level 3 nationwide for terrorism and armed conflict.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "UK FCDO, Bahrain warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/bahrain",
+      "supports": "Regional escalation and the risk of simultaneous disruption to air and land departures.",
+      "checkedOn": "2026-11-29"
+    }
+  ],
+  "publishedAt": "2026-11-29",
+  "modifiedAt": "2026-11-29",
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Nationwide advisories rule out leisure routes, accommodation recommendations and tour offers.",
+      "The later URL probe returned HTTP 406 for the Uber airport pickup page after a successful content read. No fare or collection point is asserted."
+    ]
+  },
+  "airport": {
+    "iata": "BAH",
+    "name": "Bahrain International Airport",
+    "address": "Bahrain International Airport, Muharraq, Bahrain",
+    "onward": "For an essential journey, confirm the onward arrangements directly with the carrier."
+  }
+}

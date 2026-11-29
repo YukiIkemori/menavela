@@ -6,9 +6,9 @@
     "egypt": "public",
     "morocco": "public",
     "turkey": "public",
-    "saudi-arabia": "public",
-    "qatar": "public",
-    "bahrain": "public"
+    "saudi-arabia": "hidden",
+    "qatar": "hidden",
+    "bahrain": "hidden"
   },
   "countriesNote": "hidden until an edition is reviewed and published (skill menavela-publish). Order and slugs follow SLUGS in generate.py; slugs never change after launch.",
   "homeHero": "jordan",

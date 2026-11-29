@@ -323,3 +323,14 @@ Seven reviewers (menavela-review-translation), none of whom translated or preche
 
 - English fixed from Codex's report-only audit (branch codex/audit @ 7ee540fb): see PR #43 for the list (Türkiye 2027 ticket tariff, Nile cruise and Wadi Rum offers, Egypt visa/digital visa/passport validity, Menkaure rotation, Giza 07:00 or 08:00, Jordan Pass 2 vs 3 nights, residence report, Western Desert exceptions, moved sources). English independently prechecked.
 - Overlays: only the changed strings refreshed in 14 languages (translation_batch extract --since 3393b67f), applied on top of PR #40, independently prechecked by agents that did not translate (every changed string read; booking-critical fix: "the pass site" read as passport site in de da sv no fi pl cs pt). translation_check 0 errors; overlays that were reviewed on main marked reviewed again.
+
+## Gulf themes — English writer draft (29 November 2026)
+
+- Branch `codex/gulf-multi-country`, stage `english-drafted`, two guides: `gulf-stopovers-compared` and `visas-for-a-gulf-trip`. Content commit `183287954def0bdee1401cdfdca2aeea56be9915`. The PR head includes the handoff.
+- The nationwide travel advisories rule out the proposed Dubai–Doha–Bahrain itinerary. Yuki's 10:44 JST instruction also sets aside the Saudi–Bahrain and Saudi–Jordan routes. No route-map or transfer recommendation is included.
+- 89 new ledger entries, 57 sourced. Seed `29112658`: 39 of 40 quotes in the direct text reader and one confirmed on the full official page. Eight visually reviewed photos.
+- The [writer handoff](../runbooks/gulf-multi-country-handoff-english.md) records the independent scores, verification, unsettled visa questions, per-article check exceptions and acceptance priorities. The [plan](../gulf-multi-country-plan.md) and [advisory record](../gulf-multi-country-writing-brief.md) record the scope.
+
+## Gulf themes pending (Yuki, 2026-11-29)
+
+- `gulf-stopovers-compared` and `visas-for-a-gulf-trip` stay `drafted` (not built) with Qatar and Bahrain on hold; Saudi Arabia was dropped (Germany: Reisewarnung). Accept and translate only when the Gulf advisories ease.
