@@ -40,9 +40,17 @@
         "hu": "Marrákes és a Magas-Atlasz",
         "ro": "Marrakech și Atlasul Înalt"
       },
+      "clip": {
+        "MA-11": [
+          -9.2,
+          28.2,
+          -1.0,
+          36.05
+        ]
+      },
       "labelAt": [
-        -8.79079,
-        31.10275
+        -7.11,
+        31.92
       ],
       "fixed": true
     },
@@ -52,7 +60,8 @@
       "color": "b",
       "provinces": [
         "MA-05",
-        "MA-03"
+        "MA-03",
+        "MA-06"
       ],
       "names": {
         "en": "Fes and Meknes",
@@ -71,9 +80,17 @@
         "hu": "Fez és Meknes",
         "ro": "Fes și Meknes"
       },
+      "clip": {
+        "MA-06": [
+          -10.3,
+          33.2,
+          -1.0,
+          36.05
+        ]
+      },
       "labelAt": [
-        -4.80023,
-        33.13226
+        -4.66565,
+        33.12895
       ],
       "fixed": true
     },
@@ -102,8 +119,8 @@
         "ro": "Nordul"
       },
       "labelAt": [
-        -5.37215,
-        34.76409
+        -5.3771,
+        34.76419
       ],
       "fixed": true
     },
@@ -132,9 +149,17 @@
         "hu": "Szahara",
         "ro": "Sahara"
       },
+      "clip": {
+        "MA-06": [
+          -10.3,
+          28.2,
+          -1.0,
+          33.2
+        ]
+      },
       "labelAt": [
-        -9.46402,
-        29.6791
+        -5.8,
+        30.55
       ],
       "fixed": true
     },
@@ -145,7 +170,8 @@
       "provinces": [
         "MA-07",
         "MA-08",
-        "MA-10"
+        "MA-10",
+        "MA-11"
       ],
       "names": {
         "en": "Atlantic coast",
@@ -164,9 +190,17 @@
         "hu": "Atlanti-óceáni part",
         "ro": "Coasta atlantică"
       },
+      "clip": {
+        "MA-11": [
+          -10.3,
+          28.2,
+          -9.2,
+          36.05
+        ]
+      },
       "labelAt": [
-        -9.30965,
-        32.34804
+        -9.21664,
+        32.1595
       ],
       "fixed": true
     }
