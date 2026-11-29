@@ -102,7 +102,7 @@
   },
   {
    "q": "¿Te puedes bañar en el mar Rojo en diciembre?",
-   "a": "Sí. El mar frente a Egipto tiene una media de 25,0 °C en diciembre, y los días de Hurghada llegan a 23,2 °C. Las noches bajan a 13,0 °C; [nuestra guía de Hurghada](egypt/hurghada) cubre las bases y los días en barco."
+   "a": "Sí. El mar frente a Egipto tiene una media de 25,0 °C en diciembre, y los días de Hurghada llegan a 23,2 °C. Las noches bajan a 13,0 °C; [nuestra guía de Hurghada](egypt/hurghada) cubre las zonas donde alojarse y los días en barco."
   }
  ],
  "food": [],
@@ -293,8 +293,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }
