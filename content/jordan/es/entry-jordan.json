@@ -61,7 +61,7 @@
    "paragraphs": [
     "Jordania tiene cruces con Israel, Cisjordania, Arabia Saudí, Siria e Irak, y ferris desde Áqaba a Egipto. Todas las fronteras terrestres cobran una tasa de salida de JOD 10 en efectivo cuando sales; los aeropuertos no, y en la frontera suele haber cajeros automáticos.",
     "**Puente Rey Hussein (Allenby), desde Cisjordania:** a unos 57 km de Amán, abre de domingo a jueves de 08:00 a 21:00 y viernes y sábado de 08:00 a 12:00 según la tabla del Jordan Tourism Board. Aquí no se emiten visados, así que solicítalo en internet al Ministerio del Interior antes de cruzar. No pueden cruzar coches particulares ni autocares turísticos. JETT, la compañía de autobuses, tiene un autobús desde la estación de Abdali, en Amán, hasta el puente a las 06:45. Para salir de Jordania por aquí, quien viaja con pasaporte británico no necesita reserva, según el Reino Unido. Los titulares de otros pasaportes pueden tener que reservar plaza a través de JETT, y en épocas de mucha afluencia las plazas pueden agotarse con varios días de antelación.",
-    "**Sheikh Hussein (frontera norte):** a unos 90 km de Amán, abre de domingo a jueves de 08:30 a 19:30 y viernes y sábado de 10:00 a 18:00; se emiten visados a la llegada para las nacionalidades no restringidas.",
+    "**Sheikh Hussein (frontera norte):** a unos 90 km de Amán. La Israel Airports Authority, que gestiona el lado israelí (paso de Jordan River), lo abre de domingo a jueves de 08:30 a 18:00 y el viernes de 08:30 a 16:00, y lo cierra el sábado. Las dos terminales admiten a sus últimos pasajeros a las 16:30, o a las 14:30 el viernes. El Jordan Tourism Board sigue indicando un horario más amplio, sábado incluido, así que planifica según los horarios israelíes. Se emiten visados a la llegada para las nacionalidades no restringidas.",
     "**Wadi Araba (Yitzhak Rabin), entre Eilat y Áqaba:** abre de domingo a jueves de 07:30 a 21:00 y viernes y sábado de 09:00 a 21:00, y cierra en el Año Nuevo islámico y en Yom Kipur. Ten un Jordan Pass o un visado antes de cruzar por aquí, porque las fuentes oficiales no coinciden sobre los visados en esta frontera. La web del Jordan Pass dice que los titulares del pase de nacionalidades no restringidas obtienen aquí el visado a la llegada. También dice que entrar y salir por aquí con una estancia de al menos dos noches exime de la tasa del visado, con o sin pase, y que el titular de un pase que sale por aquí antes de dos noches paga JOD 60. El Jordan Tourism Board dice que aquí no se emiten visados desde el 1 de enero de 2016, salvo a grupos turísticos israelíes y a viajeros con documentos de entrada tramitados por adelantado. El visado gratuito de la zona de Áqaba no se aplica en este cruce.",
     "Los tres cruces con Israel y Cisjordania cambian de horario y pueden cerrar sin previo aviso, también los fines de semana. El Reino Unido recoge ataques en estos cruces en 2024 y 2025. No se permite hacer fotos en los cruces. Los agentes jordanos sellan tu pasaporte salvo que les pidas que no lo hagan antes de entregarlo. Canadá señala que algunos países han denegado la entrada a viajeros cuyo pasaporte llevaba un sello jordano de un cruce con Israel.",
     "**Arabia Saudí:** los cruces de Umari (a 155 km de Amán), Mudawara y Durra abren las 24 horas. **Egipto:** AB Maritime opera ferris desde el Aqaba Passenger Terminal Port hasta Nuweiba, una travesía de dos horas y media a tres horas y media, y un ferri rápido desde Marina Tala Bay hasta Taba Heights, que tarda de 45 minutos a una hora. El ferri de Nuweiba zarpa todos los días y el de Taba, con un horario semanal; nuestra [guía de Áqaba](jordan/aqaba) recoge la hora de salida y las tarifas. Llega tres horas antes de una salida a Nuweiba y una hora antes de una salida a Taba, y paga en efectivo la tasa de salida de JOD 10. Las tarifas dependen de la edad y del tipo de billete y figuran en la web de reservas de AB Maritime. Guarda los sellos egipcios de entrada y salida, que según Canadá revisan los agentes jordanos. **Siria e Irak:** el Reino Unido desaconseja todo viaje a Siria e Irak y a menos de 3 km de la frontera siria, así que esta guía no trata esos cruces."
@@ -217,6 +217,10 @@
   {
    "label": "AB Maritime (Arab Bridge Maritime): página de inicio (en árabe)",
    "supports": "Viajes diarios regulares de pasajeros entre el puerto de Áqaba y el puerto de Nuweiba, en Egipto; pasajeros en el puerto tres horas antes de la salida; recargos por reservas del mismo día; la tasa de salida jordana no está incluida en el billete; Áqaba-Nuweiba sale a las 23:30 y llega a las 02:30, a diario; USD 85 ida y USD 150 ida y vuelta para mayores de dos años."
+  },
+  {
+   "label": "Israel Airports Authority: horario del paso de Jordan River",
+   "supports": "Terminal de pasajeros de domingo a jueves 08:30–18:00, último acceso a las terminales israelí y jordana a las 16:30; viernes 08:30–16:00, último acceso a las 14:30; sábado cerrado; cerrado en Yom Kipur y en el Año Nuevo islámico"
   }
  ],
  "airport": {
@@ -248,7 +252,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

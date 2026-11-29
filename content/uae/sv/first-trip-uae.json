@@ -8,7 +8,7 @@
  "description": "Välj sju eller tio dagar för Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah och Al Ain: nätter, bussar och tunnelbana, säsong, inresa, mediciner, klädsel och aktuella reseråd.",
  "searchIntent": "Välj hur många dagar du ska stanna i Förenade Arabemiraten, i vilken ordning du besöker Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah och Al Ain, bussarna mellan dem, säsongen, reglerna för inresa och mediciner samt aktuella reseråd",
  "intro": "En första resa till Förenade Arabemiraten handlar om hur många emirat du vill övernatta i. Dubai och Abu Dhabi, med Sharjah som dagsutflykt, ryms på en vecka; bergen i Ras Al Khaimah och oasstaden Al Ain gör det till tio dagar. Avstånden är korta, bussar förbinder varje stopp på båda rutterna, och de beslut som spelar roll är säsongen, antalet nätter i varje stad och några regler om mediciner, klädsel och alkohol som skiljer sig från dem hemma.",
- "answer": "För en vecka stannar du sex nätter (Dubai 4, med en dagsutflykt till Sharjah, sedan Abu Dhabi 2); för tio dagar stannar du nio (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1), mellan oktober och mars. Boka flyget och hotellet för den första natten först. Boka sedan inträdespasset online till Sheikh Zayed-moskén, en ökensafari på kvällen med en arrangör som är godkänd av Dubai Desert Conservation Reserve och, om du tar ett kontrollerat läkemedel, tillståndet att föra in det, som normalt behandlas inom 5 arbetsdagar. Moskén kostar AED 10 för besökare från länder utanför Förenade Arabemiraten, och buss E101 från Dubai till Abu Dhabi kostar AED 25.",
+ "answer": "För en vecka stannar du sex nätter (Dubai 4, med en dagsutflykt till Sharjah, sedan Abu Dhabi 2); för tio dagar stannar du nio (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1), mellan oktober och mars. Boka flyget och hotellet för den första natten först. Boka sedan inträdespasset online till Sheikh Zayed-moskén, en ökensafari på kvällen med en arrangör som är godkänd av Dubai Desert Conservation Reserve och, om du tar ett kontrollerat läkemedel, det kostnadsfria tillståndet på nätet att föra in det, som tar ungefär en arbetsdag. Moskén kostar AED 10 för besökare från länder utanför Förenade Arabemiraten, och buss E101 från Dubai till Abu Dhabi kostar AED 25.",
  "duration": "7 dagar / 6 nätter (Dubai 4, Abu Dhabi 2) eller 10 dagar / 9 nätter (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1)",
  "base": "Dubai och Abu Dhabi, med Ras Al Khaimah och Al Ain tillagda för tio dagar och Sharjah som dagsutflykt från Dubai",
  "season": "November till mars; oktober och april är varma, och maj till september är sommar",
@@ -77,7 +77,7 @@
    "title": "Inresa, mediciner och vad du inte ska packa",
    "paragraphs": [
     "Brittiska medborgare får ett avgiftsfritt besöksvisum stämplat vid ankomsten, giltigt i upp till 90 dagar inom 180 dagar, och behöver ett pass som är giltigt i minst sex månader från ankomstdagen. Reglerna skiljer sig efter nationalitet: [guiden till inresa](uae/entry-uae) listar dem.",
-    "Läkemedelsreglerna är det du måste ta itu med innan du flyger. Vissa läkemedel som skrivs ut eller säljs receptfritt hemma är kontrollerade i Förenade Arabemiraten, och för dem krävs tillstånd i förväg från Förenade Arabemiratens hälsoministerium; ansökningarna behandlas normalt inom 5 arbetsdagar. Besökare får ta med upp till tre månaders förbrukning av vanliga läkemedel, men bara en månads förbrukning av läkemedel som står på tillståndslistan. Utan tillståndet får läkemedlet inte föras in, och du kan åtalas.",
+    "Läkemedelsreglerna är det du måste ta itu med innan du flyger. Vissa läkemedel som skrivs ut eller säljs receptfritt hemma är kontrollerade i Förenade Arabemiraten. Besökare får ta med dem för upp till tre månaders behandling, med receptet och ett läkarintyg stämplat av den klinik som behandlar dem. Förenade Arabemiratens läkemedelsmyndighet kallar förhandstillståndet frivilligt för besökare, men Storbritannien säger att du ska skaffa det, så ansök på nätet: det är kostnadsfritt och tar ungefär en arbetsdag.",
     "Packa inte fläskprodukter, CBD-olja eller påfyllningar till e-cigaretter som innehåller CBD. Innehav av även restmängder av illegala droger ger minst tre månaders fängelse eller böter på AED 20 000 till 100 000, och droger som hittas i blodet räknas som innehav."
    ]
   },
@@ -107,7 +107,7 @@
   },
   {
    "q": "Kan jag ta med mina receptbelagda läkemedel?",
-   "a": "Upp till tre månaders förbrukning av vanliga läkemedel. Kontrollerade läkemedel kräver tillstånd från Förenade Arabemiratens hälsoministerium innan du reser, normalt inom 5 arbetsdagar, och är begränsade till en månads förbrukning."
+   "a": "Upp till tre månaders förbrukning. För kontrollerade läkemedel ska du ha med receptet och ett läkarintyg stämplat av din klinik. Förhandstillståndet är frivilligt för besökare, kostnadsfritt och tar ungefär en arbetsdag, och Storbritannien råder dig att skaffa det."
   },
   {
    "q": "Får jag dricka alkohol i Förenade Arabemiraten?",
@@ -285,6 +285,10 @@
   {
    "label": "Abu Dhabi Mobility: tidtabell för Capital Express (PDF)",
    "supports": "Linje CX90 mellan Abu Dhabi Main Bus Station och Al Ain Bus Station; tidtabellsenligt 2 h 5 min till 2 h 45 min."
+  },
+  {
+   "label": "Emirates Drug Establishment: tillstånd att föra in läkemedel för personligt bruk",
+   "supports": "Elektroniskt förhandsgodkännande för att ta med narkotiska och kontrollerade läkemedel är frivilligt för besökare, som får ha med sig dem för upp till tre månaders behov; recept utfärdat under de senaste tre månaderna och läkarintyg under det senaste året, båda stämplade av den behandlande vårdinrättningen, med patient, läkemedel, dos, beredningsform och behandlingstid; handlingar att ha med för narkotiska eller psykotropa läkemedel; läkemedel som inte är narkotiska eller psykotropa kräver ingen ansökan i förväg; inloggning med UAE PASS; kostnadsfritt; 1 arbetsdag; inget godkännande krävs vid transit utan att lämna flygplatsen"
   }
  ],
  "airport": {
@@ -315,9 +319,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

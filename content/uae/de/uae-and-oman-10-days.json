@@ -1,7 +1,7 @@
 {
  "lang": "de",
  "source": "uae-and-oman-10-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "VAE und Oman in zehn Tagen",
  "province": "Dubai und Abu Dhabi; Muscat und Ad Dakhiliyah, Oman",
  "title": "VAE und Oman in 10 Tagen: Dubai, Abu Dhabi, Muscat und Nizwa",
@@ -48,7 +48,7 @@
     "Sie gehen zweimal durch die Passkontrolle, und keines der beiden Länder verlangt von den meisten Inhabern westlicher Pässe vorab ein Visum. **Die VAE** stempeln am Flughafen Dubai ein Visum bei Ankunft in den Pass: Britische, kanadische, US-amerikanische, deutsche, französische, spanische und niederländische Staatsangehörige dürfen bis zu 90 Tage innerhalb von 180 Tagen bleiben, irische Staatsangehörige 30 Tage. Die VAE ordnen andere berechtigte Staatsangehörigkeiten einer 30-Tage-Liste und einer 90-Tage-Liste zu; suchen Sie Ihre also vor der Buchung in unserem [Ratgeber zur Einreise in die VAE](uae/entry-uae).",
     "**Oman** lässt Staatsangehörige von mehr als 100 Ländern, darunter Großbritannien, die USA, Kanada, Australien, Neuseeland, Japan und der größte Teil Europas, bis zu 14 Tage ohne Visum bleiben, und der Aufenthalt kann nicht verlängert werden. Diese Route verbringt dort fünf Tage. Am Schalter in Muscat müssen Sie ein Rück- oder Weiterreiseticket, eine bestätigte Hotelbuchung und eine Reisekrankenversicherung vorlegen können; tragen Sie also den Heimflug und die Buchungsbestätigung des Hotels in Muscat im Handgepäck. Wenn Ihr Pass nicht auf der Liste Omans steht, beantragen Sie vor dem Flug das Touristen-E-Visum auf evisa.rop.gov.om, OMR 20 für eine einmalige Einreise von bis zu 30 Tagen.",
     "Eine Passregel gilt für beide: Der Pass muss noch mindestens sechs Monate gültig sein. Die VAE zählen die sechs Monate ab dem Tag Ihrer Ankunft, und ein Pass, der noch sechs Monate nach Ihrer Ausreise aus Oman gültig ist, erfüllt jede Lesart der omanischen Regel.",
-    "Beim Zoll unterscheiden sich die Länder stärker als bei den Visa. Melden Sie Bargeld oder Wertsachen im Wert von mehr als AED 60.000 in den VAE und mehr als OMR 6.000 in Oman an. E-Zigaretten und Vapes dürfen in Oman weder eingeführt noch benutzt werden, nehmen Sie also keine aus Dubai mit hinüber. Beide Länder behandeln einige gängige Medikamente als kontrolliert: Die VAE verlangen für kontrollierte Medikamente vor dem Flug eine Genehmigung des Gesundheitsministeriums, und Oman kann Schlafmittel, Antidepressiva und starke Schmerzmittel ohne Rezept als Betäubungsmittel behandeln. Führen Sie für alles Rezepte mit, und lesen Sie die Abschnitte zu Medikamenten in beiden Einreiseratgebern, wenn Sie eines davon nehmen.",
+    "Beim Zoll unterscheiden sich die Länder stärker als bei den Visa. Melden Sie Bargeld oder Wertsachen im Wert von mehr als AED 60.000 in den VAE und mehr als OMR 6.000 in Oman an. E-Zigaretten und Vapes dürfen in Oman weder eingeführt noch benutzt werden, nehmen Sie also keine aus Dubai mit hinüber. Beide Länder behandeln einige gängige Medikamente als kontrolliert: Die VAE verlangen für kontrollierte Medikamente das Rezept und einen abgestempelten ärztlichen Bericht, und das Vereinigte Königreich rät, vor dem Flug die kostenlose Online-Genehmigung der VAE einzuholen, und Oman kann Schlafmittel, Antidepressiva und starke Schmerzmittel als Betäubungsmittel behandeln, wenn Sie kein Rezept dafür haben. Führen Sie für alles Rezepte mit, und lesen Sie die Abschnitte zu Medikamenten in beiden Einreiseratgebern, wenn Sie eines davon nehmen.",
     "Auch Geld und Autofahren ändern sich an der Grenze. Der VAE-Dirham ist fest an den US-Dollar gebunden, mit AED 3,6725 pro Dollar, und der Omanische Rial ist etwa USD 2,60 wert; ein Rial sind also grob neuneinhalb Dirham, und die Preise in Oman sehen klein aus. Besucher dürfen in Oman bis zu drei Monate mit ihrem Führerschein aus dem Heimatland fahren; Großbritannien teilt britischen Fahrern mit, dass ein Kartenführerschein in den ersten sechs Wochen für einen Mietwagen gilt."
    ]
   },
@@ -546,6 +546,10 @@
   {
    "label": "Oman Observer: Wanderungen am Jabal Shams",
    "supports": "Der Balcony Walk beginnt im Dorf Al Khitaym, eignet sich für mittlere Kondition und dauert etwa 3-4 Stunden; der Canyon ist mehr als einen Kilometer tief; Wanderungen am Mittag vermeiden."
+  },
+  {
+   "label": "Emirates Drug Establishment: Genehmigung zur Einfuhr von Medikamenten für den Eigenbedarf",
+   "supports": "Vorherige elektronische Genehmigung für die Mitnahme von Betäubungsmitteln und kontrollierten Medikamenten für Besucher freiwillig, die sie für einen Bedarf von bis zu drei Monaten mitführen dürfen; Rezept in den letzten drei Monaten und ärztlicher Bericht im letzten Jahr ausgestellt, beide von der behandelnden Einrichtung abgestempelt, mit Angabe von Patient, Medikament, Dosis, Darreichungsform und Dauer; mitzuführende Unterlagen für Betäubungsmittel oder psychotrope Medikamente; Medikamente, die keine Betäubungsmittel oder psychotropen Mittel sind, müssen nicht vorab eingereicht werden; Anmeldung mit UAE PASS; kostenlos; 1 Arbeitstag; im Transit ohne Verlassen des Flughafens keine Genehmigung nötig"
   }
  ],
  "airport": {
@@ -576,8 +580,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

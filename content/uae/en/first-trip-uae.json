@@ -6,7 +6,7 @@
   "title": "First trip to the UAE: a week or ten days across the emirates",
   "description": "Choose seven days or ten for Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah and Al Ain: nights, buses and the metro, season, entry, medicines, dress and the current advisory.",
   "intro": "A first trip to the United Arab Emirates comes down to how many emirates you want to sleep in. Dubai and Abu Dhabi, with Sharjah as a day out, fit into a week; the mountains of Ras Al Khaimah and the oasis town of Al Ain make it ten days. Distances are short, buses link every stop on both routes, and the decisions that matter are the season, the nights in each city and a few rules on medicines, dress and alcohol that differ from home.",
-  "answer": "For a week, spend six nights (Dubai 4, with a day trip to Sharjah, then Abu Dhabi 2); for ten days, spend nine (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1), between October and March. Book your flights and first-night hotel first. Then book the online access pass for the Sheikh Zayed Grand Mosque, an evening desert safari with an operator approved by the Dubai Desert Conservation Reserve, and, if you take a controlled medicine, the approval to bring it in, which is normally processed within 5 working days. The mosque costs AED 10 for visitors from outside the UAE, and the E101 bus from Dubai to Abu Dhabi costs AED 25.",
+  "answer": "For a week, spend six nights (Dubai 4, with a day trip to Sharjah, then Abu Dhabi 2); for ten days, spend nine (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1), between October and March. Book your flights and first-night hotel first. Then book the online access pass for the Sheikh Zayed Grand Mosque, an evening desert safari with an operator approved by the Dubai Desert Conservation Reserve, and, if you take a controlled medicine, the free online approval to bring it in, which takes about one working day. The mosque costs AED 10 for visitors from outside the UAE, and the E101 bus from Dubai to Abu Dhabi costs AED 25.",
   "duration": "7 days / 6 nights (Dubai 4, Abu Dhabi 2) or 10 days / 9 nights (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1)",
   "base": "Dubai and Abu Dhabi, with Ras Al Khaimah and Al Ain added for ten days and Sharjah as a day trip from Dubai",
   "season": "November to March; October and April are warm, and May to September is summer",
@@ -70,9 +70,10 @@
       "title": "Entry, medicines and what not to pack",
       "paragraphs": [
         "British citizens get a free visitor visa stamped on arrival, valid for up to 90 days within 180 days, and need a passport valid for at least six months from the date they arrive. Rules differ by nationality: the [entry guide](uae/entry-uae) lists them.",
-        "Medicines are the rule to deal with before you fly. Some medicines prescribed or sold over the counter at home are controlled in the UAE, and these need approval from the UAE Ministry of Health in advance; applications are normally processed within 5 working days. Visitors may bring up to three months' supply of ordinary medication, but only one month's supply of medication on the approval list. Without the approval the medicine is not allowed in, and you may be prosecuted.",
+        "Medicines are the rule to deal with before you fly. Some medicines prescribed or sold over the counter at home are controlled in the UAE. Visitors may bring them for up to three months' treatment, with the prescription and a medical report stamped by the clinic that treats them. The UAE's drug authority calls advance approval optional for visitors, but the UK says to get it, so apply online: it is free and takes about one working day.",
         "Do not pack pork products, CBD oil or e-cigarette refills that contain CBD. Possessing even residual amounts of illegal drugs carries a minimum three-month prison term or a fine of AED 20,000 to 100,000, and drugs found in the bloodstream count as possession."
-      ]
+      ],
+      "asOf": "2026-11-29"
     },
     {
       "title": "Dress, photos and alcohol",
@@ -102,7 +103,7 @@
     },
     {
       "q": "Can I bring my prescription medicines?",
-      "a": "Up to three months' supply of ordinary medication. Controlled medicines need approval from the UAE Ministry of Health before you travel, normally within 5 working days, and are limited to one month's supply."
+      "a": "Up to three months' supply. For controlled medicines, carry the prescription and a medical report stamped by your clinic. Advance approval is optional for visitors, free and takes about one working day, and the UK advises getting it."
     },
     {
       "q": "Can I drink alcohol in the UAE?",
@@ -400,6 +401,12 @@
       "url": "https://admobility.gov.ae/-/media/feature/itc-revamp/files/capex-timetable-2024.pdf",
       "supports": "Route CX90 between Abu Dhabi Main Bus Station and Al Ain Bus Station; scheduled 2 h 5 min to 2 h 45 min.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Emirates Drug Establishment: permit to import medicines for personal use",
+      "url": "https://www.ede.gov.ae/en/web/ede/w/issue-of-permit-to-import-medicines-for-personal-use",
+      "supports": "Advance electronic approval to bring narcotic and controlled medicines is optional for visitors, who may carry them up to three months' need; prescription issued within the last three months and medical report within the last year, both stamped by the treating facility, naming the patient, medicine, dose, form and duration; documents to carry for narcotic or psychotropic medicines; medicines that are not narcotic or psychotropic need no prior submission; login with UAE PASS; free; 1 working day; no approval needed in transit without leaving the airport",
+      "checkedOn": "2026-11-29"
     }
   ],
   "review": {
@@ -420,7 +427,8 @@
       "Consistency sweep (Claude, 2026-11-28): Grand Mosque hours aligned with abu-dhabi (szgmc FAQ and mosque-opening-hours: Saturday-Thursday 09:00-20:30, last entry 20:00; Friday 09:00-11:30 and 14:30-20:30); szgmc's worshippers/en-to-visiting-hours page still gives 21:00 (conflict left to the reviewer).",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/uae.md. Blocked or unreadable, never got around: louvreabudhabi.ae and zayednationalmuseum.ae (403), visitdubai.com (403), salik.ae (Cloudflare), zayedinternationalairport.ae (Cloudflare), qasralwatan.ae and etihadrail.ae (JavaScript only), u.ae (connection reset; saved copies used).",
       "Review follow-up 2026-11-28: per-day range aligned with uae-trip-cost after Qasr Al Hosn was added to its tickets: AED 260 / 420 / 870 (was 260 / 410 / 860; 1,840 / 2,910 / 6,060 over 7 days) (PR #6 review).",
-      "2026-11-29 corrections: Ramadan 2027 start aligned with the site calendar, 'on or around 8 February' (Diyanet calculation, 1 Ramadan 1448 = 8 February 2027); Canada's page says on or around 7 February. This replaces the edition decision of 2026-11-28 for 7 February."
+      "2026-11-29 corrections: Ramadan 2027 start aligned with the site calendar, 'on or around 8 February' (Diyanet calculation, 1 Ramadan 1448 = 8 February 2027); Canada's page says on or around 7 February. This replaces the edition decision of 2026-11-28 for 7 February.",
+      "Codex audit fix (Claude, 2026-11-29): medicine rules follow the Emirates Drug Establishment's own service page, which makes advance approval optional for visitors carrying up to three months' supply with a stamped prescription and medical report (1 working day, free, UAE PASS); GOV.UK still says approval is required, so the guide tells readers to apply anyway. The one-month limit and the five working days (GOV.UK) are dropped."
     ],
     "factCheckedOn": "2026-11-28",
     "photosApprovedOn": "2026-11-28",

@@ -8,7 +8,7 @@
  "description": "Sept ou dix jours pour Dubaï, Sharjah, Abou Dhabi, Ras Al Khaimah et Al Ain : nuits, bus et métro, saison, entrée, médicaments, tenue et avis aux voyageurs actuel.",
  "searchIntent": "Choisir combien de jours passer aux Émirats, l'ordre de Dubaï, Sharjah, Abou Dhabi, Ras Al Khaimah et Al Ain, les bus entre ces villes, la saison, les règles d'entrée et sur les médicaments, et l'avis aux voyageurs actuel",
  "intro": "Un premier voyage aux Émirats arabes unis se résume à une question : dans combien d'émirats voulez-vous dormir ? Dubaï et Abou Dhabi, avec Sharjah en excursion d'une journée, tiennent en une semaine ; les montagnes de Ras Al Khaimah et l'oasis d'Al Ain en font dix jours. Les distances sont courtes, des bus relient toutes les étapes des deux itinéraires, et les décisions qui comptent sont la saison, le nombre de nuits dans chaque ville et quelques règles sur les médicaments, la tenue et l'alcool qui diffèrent de celles de chez vous.",
- "answer": "Pour une semaine, prévoyez six nuits (Dubaï 4, avec une excursion d'une journée à Sharjah, puis Abou Dhabi 2) ; pour dix jours, prévoyez-en neuf (Dubaï 4, Ras Al Khaimah 2, Abou Dhabi 2, Al Ain 1), entre octobre et mars. Réservez d'abord vos vols et l'hôtel de la première nuit. Réservez ensuite le laissez-passer en ligne de la Grande Mosquée Cheikh Zayed, un safari dans le désert en soirée avec un opérateur agréé par la Dubai Desert Conservation Reserve et, si vous prenez un médicament contrôlé, l'autorisation de l'apporter, qui est normalement traitée en 5 jours ouvrables. La mosquée coûte AED 10 pour les visiteurs venant de l'extérieur des Émirats, et le bus E101 de Dubaï à Abou Dhabi coûte AED 25.",
+ "answer": "Pour une semaine, prévoyez six nuits (Dubaï 4, avec une excursion d'une journée à Sharjah, puis Abou Dhabi 2) ; pour dix jours, prévoyez-en neuf (Dubaï 4, Ras Al Khaimah 2, Abou Dhabi 2, Al Ain 1), entre octobre et mars. Réservez d'abord vos vols et l'hôtel de la première nuit. Réservez ensuite le laissez-passer en ligne de la Grande Mosquée Cheikh Zayed, un safari dans le désert en soirée avec un opérateur agréé par la Dubai Desert Conservation Reserve et, si vous prenez un médicament contrôlé, l'autorisation gratuite en ligne de l'apporter, qui prend environ un jour ouvrable. La mosquée coûte AED 10 pour les visiteurs venant de l'extérieur des Émirats, et le bus E101 de Dubaï à Abou Dhabi coûte AED 25.",
  "duration": "7 jours / 6 nuits (Dubaï 4, Abou Dhabi 2) ou 10 jours / 9 nuits (Dubaï 4, Ras Al Khaimah 2, Abou Dhabi 2, Al Ain 1)",
  "base": "Dubaï et Abou Dhabi, avec Ras Al Khaimah et Al Ain en plus pour dix jours, et Sharjah en excursion d'une journée depuis Dubaï",
  "season": "De novembre à mars ; octobre et avril sont chauds, et de mai à septembre, c'est l'été",
@@ -77,7 +77,7 @@
    "title": "Entrée, médicaments et ce qu'il ne faut pas emporter",
    "paragraphs": [
     "Les citoyens britanniques reçoivent à l'arrivée un visa de visiteur gratuit, apposé dans le passeport et valable jusqu'à 90 jours sur une période de 180 jours, et ont besoin d'un passeport valable au moins six mois à compter de la date d'arrivée. Les règles diffèrent selon la nationalité : le [guide de l'entrée](uae/entry-uae) les détaille.",
-    "Les médicaments sont la question à régler avant de prendre l'avion. Certains médicaments prescrits ou vendus sans ordonnance chez vous sont contrôlés aux Émirats, et ils nécessitent une autorisation préalable du ministère de la Santé des Émirats ; les demandes sont normalement traitées en 5 jours ouvrables. Les visiteurs peuvent apporter jusqu'à trois mois de traitement pour les médicaments ordinaires, mais seulement un mois de traitement pour les médicaments figurant sur la liste soumise à autorisation. Sans l'autorisation, le médicament n'est pas admis, et vous risquez des poursuites.",
+    "Les médicaments sont la question à régler avant de prendre l'avion. Certains médicaments prescrits ou vendus sans ordonnance chez vous sont contrôlés aux Émirats. Les visiteurs peuvent les apporter pour un traitement de trois mois au maximum, avec l'ordonnance et un rapport médical portant le cachet de la clinique qui les soigne. L'autorité des Émirats chargée des médicaments qualifie l'autorisation préalable de facultative pour les visiteurs, mais le Royaume-Uni dit de l'obtenir : faites donc la demande en ligne, elle est gratuite et prend environ un jour ouvrable.",
     "N'emportez ni produits à base de porc, ni huile de CBD, ni recharges de cigarette électronique contenant du CBD. La possession de drogues illégales, même à l'état de traces, est passible d'au moins trois mois de prison ou d'une amende de AED 20 000 à 100 000, et des drogues détectées dans le sang sont considérées comme une possession."
    ]
   },
@@ -107,7 +107,7 @@
   },
   {
    "q": "Puis-je apporter mes médicaments sur ordonnance ?",
-   "a": "Jusqu'à trois mois de traitement pour les médicaments ordinaires. Les médicaments contrôlés nécessitent une autorisation du ministère de la Santé des Émirats avant le voyage, normalement accordée en 5 jours ouvrables, et sont limités à un mois de traitement."
+   "a": "Jusqu'à trois mois de traitement. Pour les médicaments contrôlés, emportez l'ordonnance et un rapport médical portant le cachet de votre clinique. L'autorisation préalable est facultative pour les visiteurs, elle est gratuite et prend environ un jour ouvrable, et le Royaume-Uni conseille de l'obtenir."
   },
   {
    "q": "Puis-je boire de l'alcool aux Émirats ?",
@@ -285,6 +285,10 @@
   {
    "label": "Abu Dhabi Mobility : horaires du Capital Express (PDF)",
    "supports": "Ligne CX90 entre la gare routière principale d'Abou Dhabi et la gare routière d'Al Ain ; durée prévue de 2 h 5 min à 2 h 45 min."
+  },
+  {
+   "label": "Emirates Drug Establishment : permis d'importation de médicaments à usage personnel",
+   "supports": "Autorisation électronique préalable facultative pour les visiteurs qui apportent des médicaments stupéfiants et contrôlés, qu'ils peuvent transporter pour un besoin de trois mois au maximum ; ordonnance établie au cours des trois derniers mois et rapport médical au cours de la dernière année, tous deux portant le cachet de l'établissement de soins et indiquant le patient, le médicament, la posologie, la forme et la durée ; documents à emporter pour les médicaments stupéfiants ou psychotropes ; les médicaments qui ne sont ni stupéfiants ni psychotropes ne nécessitent aucune demande préalable ; connexion avec UAE PASS ; gratuit ; 1 jour ouvré ; aucune autorisation nécessaire en transit sans quitter l'aéroport"
   }
  ],
  "airport": {
@@ -315,9 +319,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

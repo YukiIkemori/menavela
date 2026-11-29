@@ -8,7 +8,7 @@
  "description": "Siete o diez días por Dubái, Sharjah, Abu Dabi, Ras Al Khaimah y Al Ain: noches, autobuses y metro, temporada, entrada, medicamentos, ropa y el aviso de viaje actual.",
  "searchIntent": "Decidir cuántos días pasar en los EAU, en qué orden visitar Dubái, Sharjah, Abu Dabi, Ras Al Khaimah y Al Ain, los autobuses entre ellos, la temporada, las normas de entrada y de medicamentos y el aviso de viaje actual",
  "intro": "Un primer viaje a los Emiratos Árabes Unidos se reduce a en cuántos emiratos quieres dormir. Dubái y Abu Dabi, con Sharjah como excursión de un día, caben en una semana; las montañas de Ras Al Khaimah y la ciudad oasis de Al Ain lo convierten en diez días. Las distancias son cortas, hay autobuses entre todas las paradas de ambas rutas, y las decisiones que importan son la temporada, las noches en cada ciudad y unas cuantas normas sobre medicamentos, ropa y alcohol que no son las de tu país.",
- "answer": "Para una semana, pasa seis noches (Dubái 4, con una excursión de un día a Sharjah, y luego Abu Dabi 2); para diez días, pasa nueve (Dubái 4, Ras Al Khaimah 2, Abu Dabi 2, Al Ain 1), entre octubre y marzo. Reserva primero los vuelos y el hotel de la primera noche. Después reserva el pase de acceso en línea a la Gran Mezquita Sheikh Zayed, un safari por el desierto al atardecer con un operador autorizado por la Dubai Desert Conservation Reserve y, si tomas un medicamento controlado, la autorización para introducirlo en el país, que normalmente se tramita en un plazo de 5 días laborables. La mezquita cuesta AED 10 para los visitantes de fuera de los EAU, y el autobús E101 de Dubái a Abu Dabi cuesta AED 25.",
+ "answer": "Para una semana, pasa seis noches (Dubái 4, con una excursión de un día a Sharjah, y luego Abu Dabi 2); para diez días, pasa nueve (Dubái 4, Ras Al Khaimah 2, Abu Dabi 2, Al Ain 1), entre octubre y marzo. Reserva primero los vuelos y el hotel de la primera noche. Después reserva el pase de acceso en línea a la Gran Mezquita Sheikh Zayed, un safari por el desierto al atardecer con un operador autorizado por la Dubai Desert Conservation Reserve y, si tomas un medicamento controlado, la autorización gratuita en línea para introducirlo en el país, que tarda aproximadamente un día laborable. La mezquita cuesta AED 10 para los visitantes de fuera de los EAU, y el autobús E101 de Dubái a Abu Dabi cuesta AED 25.",
  "duration": "7 días / 6 noches (Dubái 4, Abu Dabi 2) o 10 días / 9 noches (Dubái 4, Ras Al Khaimah 2, Abu Dabi 2, Al Ain 1)",
  "base": "Dubái y Abu Dabi, con Ras Al Khaimah y Al Ain añadidos para diez días y Sharjah como excursión de un día desde Dubái",
  "season": "De noviembre a marzo; octubre y abril son cálidos, y de mayo a septiembre es verano",
@@ -77,7 +77,7 @@
    "title": "Entrada, medicamentos y qué no llevar en la maleta",
    "paragraphs": [
     "Los ciudadanos británicos obtienen a la llegada un visado de visitante gratuito sellado en el pasaporte, válido hasta 90 días en un periodo de 180 días, y necesitan un pasaporte con una validez de al menos seis meses desde la fecha de llegada. Las normas varían según la nacionalidad: la [guía de entrada](uae/entry-uae) las recoge.",
-    "Los medicamentos son la norma que debes resolver antes de volar. Algunos medicamentos que en tu país se recetan o se venden sin receta están controlados en los EAU, y para ellos se necesita una autorización previa del Ministerio de Sanidad de los EAU; las solicitudes se tramitan normalmente en un plazo de 5 días laborables. Los visitantes pueden llevar hasta tres meses de tratamiento de medicamentos corrientes, pero solo un mes de tratamiento de los medicamentos que figuran en la lista sujeta a autorización. Sin la autorización, el medicamento no puede entrar en el país, y puedes ser procesado.",
+    "Los medicamentos son la norma que debes resolver antes de volar. Algunos medicamentos que en tu país se recetan o se venden sin receta están controlados en los EAU. Los visitantes pueden llevarlos para un máximo de tres meses de tratamiento, con la receta y un informe médico sellado por la clínica que los trata. La autoridad de los EAU en materia de medicamentos considera opcional la autorización previa para los visitantes, pero el Reino Unido dice que hay que obtenerla, así que solicítala en línea: es gratuita y tarda aproximadamente un día laborable.",
     "No lleves productos de cerdo, aceite de CBD ni recargas de cigarrillo electrónico que contengan CBD. Poseer drogas ilegales, aunque sea en cantidades residuales, conlleva una pena mínima de tres meses de prisión o una multa de AED 20.000 a 100.000, y las drogas detectadas en sangre cuentan como posesión."
    ]
   },
@@ -107,7 +107,7 @@
   },
   {
    "q": "¿Puedo llevar mis medicamentos con receta?",
-   "a": "Hasta tres meses de tratamiento de medicamentos corrientes. Los medicamentos controlados necesitan una autorización del Ministerio de Sanidad de los EAU antes de viajar, que normalmente llega en un plazo de 5 días laborables, y están limitados a un mes de tratamiento."
+   "a": "Hasta tres meses de tratamiento. Para los medicamentos controlados, lleva la receta y un informe médico sellado por tu clínica. La autorización previa es opcional para los visitantes, es gratuita y tarda aproximadamente un día laborable, y el Reino Unido aconseja obtenerla."
   },
   {
    "q": "¿Puedo beber alcohol en los EAU?",
@@ -285,6 +285,10 @@
   {
    "label": "Abu Dhabi Mobility: horario de Capital Express (PDF)",
    "supports": "Línea CX90 entre la estación principal de autobuses de Abu Dabi y la estación de autobuses de Al Ain; duración prevista de 2 h 5 min a 2 h 45 min."
+  },
+  {
+   "label": "Emirates Drug Establishment: permiso para importar medicamentos de uso personal",
+   "supports": "La aprobación electrónica previa para llevar medicamentos estupefacientes y controlados es opcional para los visitantes, que pueden llevarlos para cubrir hasta tres meses de necesidad; receta expedida en los últimos tres meses e informe médico en el último año, ambos sellados por el centro que trata al paciente, con el nombre del paciente, el medicamento, la dosis, la forma farmacéutica y la duración; documentos que hay que llevar para los medicamentos estupefacientes o psicotrópicos; los medicamentos que no son estupefacientes ni psicotrópicos no requieren presentación previa; acceso con UAE PASS; gratuita; 1 día hábil; no se necesita aprobación en tránsito sin salir del aeropuerto"
   }
  ],
  "airport": {
@@ -315,9 +319,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

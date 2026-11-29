@@ -8,7 +8,7 @@
  "description": "Sette o dieci giorni tra Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah e Al Ain: notti, autobus e metro, stagione, ingresso, farmaci, abbigliamento e avvisi attuali.",
  "searchIntent": "Decidere quanti giorni passare negli Emirati Arabi Uniti, l'ordine tra Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah e Al Ain, gli autobus che li collegano, la stagione, le regole su ingresso e farmaci e gli avvisi di viaggio attuali",
  "intro": "Un primo viaggio negli Emirati Arabi Uniti si riduce a una domanda: in quanti emirati volete dormire. Dubai e Abu Dhabi, con Sharjah come gita in giornata, stanno in una settimana; le montagne di Ras Al Khaimah e la città-oasi di Al Ain portano il viaggio a dieci giorni. Le distanze sono brevi, gli autobus collegano ogni tappa di entrambi gli itinerari, e le decisioni che contano sono la stagione, le notti in ogni città e alcune regole su farmaci, abbigliamento e alcol diverse da quelle di casa.",
- "answer": "Per una settimana contate sei notti (Dubai 4, con una gita in giornata a Sharjah, poi Abu Dhabi 2); per dieci giorni, nove notti (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1), tra ottobre e marzo. Prenotate per primi i voli e l'hotel della prima notte. Poi prenotate il pass di accesso online per la Grande Moschea Sheikh Zayed, un safari serale nel deserto con un operatore approvato dalla Dubai Desert Conservation Reserve e, se prendete un farmaco soggetto a controllo, l'autorizzazione a portarlo con voi, la cui domanda di norma viene evasa entro 5 giorni lavorativi. La moschea costa AED 10 per i visitatori provenienti da fuori degli Emirati, e l'autobus E101 da Dubai ad Abu Dhabi costa AED 25.",
+ "answer": "Per una settimana contate sei notti (Dubai 4, con una gita in giornata a Sharjah, poi Abu Dhabi 2); per dieci giorni, nove notti (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1), tra ottobre e marzo. Prenotate per primi i voli e l'hotel della prima notte. Poi prenotate il pass di accesso online per la Grande Moschea Sheikh Zayed, un safari serale nel deserto con un operatore approvato dalla Dubai Desert Conservation Reserve e, se prendete un farmaco soggetto a controllo, l'autorizzazione online gratuita a portarlo con voi, che richiede circa un giorno lavorativo. La moschea costa AED 10 per i visitatori provenienti da fuori degli Emirati, e l'autobus E101 da Dubai ad Abu Dhabi costa AED 25.",
  "duration": "7 giorni / 6 notti (Dubai 4, Abu Dhabi 2) oppure 10 giorni / 9 notti (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1)",
  "base": "Dubai e Abu Dhabi, con Ras Al Khaimah e Al Ain in più per dieci giorni e Sharjah come gita in giornata da Dubai",
  "season": "Da novembre a marzo; ottobre e aprile sono caldi, e da maggio a settembre è estate",
@@ -77,7 +77,7 @@
    "title": "Ingresso, farmaci e cosa non mettere in valigia",
    "paragraphs": [
     "I cittadini britannici ricevono all'arrivo un visto turistico gratuito timbrato sul passaporto, valido fino a 90 giorni nell'arco di 180 giorni, e hanno bisogno di un passaporto valido almeno sei mesi dalla data di arrivo. Le regole cambiano in base alla nazionalità: la [guida all'ingresso](uae/entry-uae) le elenca.",
-    "I farmaci sono la regola da sistemare prima di partire. Alcuni farmaci che a casa vengono prescritti o venduti senza ricetta negli Emirati sono soggetti a controllo, e per questi serve un'autorizzazione preventiva del Ministero della Salute degli Emirati; le domande vengono di norma evase entro 5 giorni lavorativi. I visitatori possono portare fino a tre mesi di scorta di farmaci ordinari, ma solo un mese di scorta dei farmaci che compaiono nell'elenco soggetto ad autorizzazione. Senza l'autorizzazione il farmaco non può entrare nel paese, e potreste essere perseguiti penalmente.",
+    "I farmaci sono la regola da sistemare prima di partire. Alcuni farmaci che a casa vengono prescritti o venduti senza ricetta negli Emirati sono soggetti a controllo. I visitatori possono portarli per un massimo di tre mesi di terapia, con la ricetta e un referto medico timbrato dalla clinica che li ha in cura. L'autorità degli Emirati per i farmaci definisce facoltativa per i visitatori l'autorizzazione preventiva, ma il Regno Unito dice di ottenerla, quindi fate domanda online: è gratuita e richiede circa un giorno lavorativo.",
     "Non mettete in valigia prodotti a base di maiale, olio di CBD o ricariche per sigarette elettroniche che contengono CBD. Il possesso anche di quantità residue di droghe illegali comporta una pena minima di tre mesi di carcere o una multa da AED 20.000 a 100.000, e le droghe trovate nel sangue contano come possesso."
    ]
   },
@@ -107,7 +107,7 @@
   },
   {
    "q": "Posso portare i miei farmaci con ricetta?",
-   "a": "Fino a tre mesi di scorta di farmaci ordinari. I farmaci soggetti a controllo richiedono un'autorizzazione del Ministero della Salute degli Emirati prima della partenza, di norma entro 5 giorni lavorativi, e sono limitati a un mese di scorta."
+   "a": "Fino a tre mesi di scorta. Per i farmaci soggetti a controllo, portate con voi la ricetta e un referto medico timbrato dalla vostra clinica. L'autorizzazione preventiva è facoltativa per i visitatori, è gratuita e richiede circa un giorno lavorativo, e il Regno Unito consiglia di ottenerla."
   },
   {
    "q": "Si possono bere alcolici negli Emirati?",
@@ -285,6 +285,10 @@
   {
    "label": "Abu Dhabi Mobility: orario del Capital Express (PDF)",
    "supports": "Linea CX90 tra la Abu Dhabi Main Bus Station e la Al Ain Bus Station; tempo previsto da 2 h 5 min a 2 h 45 min."
+  },
+  {
+   "label": "Emirates Drug Establishment: permesso di importazione di medicinali per uso personale",
+   "supports": "L'approvazione elettronica preventiva per portare medicinali stupefacenti e controllati è facoltativa per i visitatori, che possono portarli fino al fabbisogno di tre mesi; prescrizione emessa negli ultimi tre mesi e referto medico nell'ultimo anno, entrambi timbrati dalla struttura curante, con il nome del paziente, il medicinale, la dose, la forma farmaceutica e la durata; documenti da portare per i medicinali stupefacenti o psicotropi; i medicinali che non sono stupefacenti né psicotropi non richiedono alcuna presentazione preventiva; accesso con UAE PASS; gratuita; 1 giorno lavorativo; nessuna approvazione necessaria in transito senza lasciare l'aeroporto"
   }
  ],
  "airport": {
@@ -315,9 +319,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

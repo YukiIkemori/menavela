@@ -8,7 +8,7 @@
  "description": "Alegeți șapte sau zece zile în Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah și Al Ain: nopți, autobuze, metrou, sezon, intrare, medicamente, ținută și avertizări actuale.",
  "searchIntent": "Alegeți câte zile să petreceți în EAU, ordinea pentru Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah și Al Ain, autobuzele dintre ele, sezonul, regulile de intrare și pentru medicamente și avertizările actuale",
  "intro": "O primă călătorie în Emiratele Arabe Unite se reduce la întrebarea în câte emirate vreți să dormiți. Dubai și Abu Dhabi, cu Sharjah ca excursie de o zi, încap într-o săptămână; munții din Ras Al Khaimah și orașul-oază Al Ain o transformă în zece zile. Distanțele sunt mici, autobuzele leagă fiecare oprire de pe ambele trasee, iar deciziile care contează sunt sezonul, numărul de nopți în fiecare oraș și câteva reguli privind medicamentele, ținuta și alcoolul care diferă de cele de acasă.",
- "answer": "Pentru o săptămână, petreceți șase nopți (Dubai 4, cu o excursie de o zi în Sharjah, apoi Abu Dhabi 2); pentru zece zile, petreceți nouă (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1), între octombrie și martie. Rezervați mai întâi zborurile și hotelul pentru prima noapte. Apoi rezervați permisul de acces online pentru Marea Moschee Sheikh Zayed, un safari de seară în deșert cu un operator aprobat de Dubai Desert Conservation Reserve și, dacă luați un medicament controlat, aprobarea pentru a-l introduce în țară, care se procesează în mod normal în 5 zile lucrătoare. Moscheea costă AED 10 pentru vizitatorii din afara EAU, iar autobuzul E101 de la Dubai la Abu Dhabi costă AED 25.",
+ "answer": "Pentru o săptămână, petreceți șase nopți (Dubai 4, cu o excursie de o zi în Sharjah, apoi Abu Dhabi 2); pentru zece zile, petreceți nouă (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1), între octombrie și martie. Rezervați mai întâi zborurile și hotelul pentru prima noapte. Apoi rezervați permisul de acces online pentru Marea Moschee Sheikh Zayed, un safari de seară în deșert cu un operator aprobat de Dubai Desert Conservation Reserve și, dacă luați un medicament controlat, aprobarea online gratuită pentru a-l introduce în țară, care durează aproximativ o zi lucrătoare. Moscheea costă AED 10 pentru vizitatorii din afara EAU, iar autobuzul E101 de la Dubai la Abu Dhabi costă AED 25.",
  "duration": "7 zile / 6 nopți (Dubai 4, Abu Dhabi 2) sau 10 zile / 9 nopți (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1)",
  "base": "Dubai și Abu Dhabi, cu Ras Al Khaimah și Al Ain adăugate pentru zece zile și Sharjah ca excursie de o zi din Dubai",
  "season": "Din noiembrie până în martie; octombrie și aprilie sunt calde, iar din mai până în septembrie este vară",
@@ -77,7 +77,7 @@
    "title": "Intrarea, medicamentele și ce să nu puneți în bagaj",
    "paragraphs": [
     "Cetățenii britanici primesc la sosire o viză de vizitator gratuită, valabilă cel mult 90 de zile într-un interval de 180 de zile, și au nevoie de un pașaport valabil cel puțin șase luni de la data sosirii. Regulile diferă în funcție de cetățenie: [ghidul de intrare](uae/entry-uae) le enumeră.",
-    "Medicamentele sunt regula de rezolvat înainte de zbor. Unele medicamente prescrise sau vândute fără rețetă acasă sunt controlate în EAU și au nevoie în prealabil de aprobarea Ministerului Sănătății din EAU; cererile se procesează în mod normal în 5 zile lucrătoare. Vizitatorii pot aduce o cantitate de medicamente obișnuite pentru cel mult trei luni, dar doar pentru o lună din medicamentele aflate pe lista celor care necesită aprobare. Fără aprobare, medicamentul nu este permis în țară și puteți fi urmăriți penal.",
+    "Medicamentele sunt regula de rezolvat înainte de zbor. Unele medicamente prescrise sau vândute fără rețetă acasă sunt controlate în EAU. Vizitatorii le pot aduce pentru un tratament de cel mult trei luni, cu rețeta și un raport medical ștampilat de clinica ce îi tratează. Autoritatea EAU pentru medicamente consideră aprobarea prealabilă opțională pentru vizitatori, dar Regatul Unit spune să o obțineți, așa că depuneți cererea online: este gratuită și durează aproximativ o zi lucrătoare.",
     "Nu puneți în bagaj produse din carne de porc, ulei CBD sau rezerve pentru țigări electronice care conțin CBD. Posesia chiar și a unor cantități reziduale de droguri ilegale se pedepsește cu minimum trei luni de închisoare sau cu o amendă între AED 20.000 și 100.000, iar drogurile găsite în sânge sunt considerate posesie."
    ]
   },
@@ -107,7 +107,7 @@
   },
   {
    "q": "Îmi pot aduce medicamentele pe bază de rețetă?",
-   "a": "Medicamente obișnuite pentru cel mult trei luni. Medicamentele controlate au nevoie de aprobarea Ministerului Sănătății din EAU înainte de călătorie, de obicei în 5 zile lucrătoare, și sunt limitate la cantitatea pentru o lună."
+   "a": "Cantitatea pentru cel mult trei luni. Pentru medicamentele controlate, aveți la dumneavoastră rețeta și un raport medical ștampilat de clinica dumneavoastră. Aprobarea prealabilă este opțională pentru vizitatori, este gratuită și durează aproximativ o zi lucrătoare, iar Regatul Unit recomandă să o obțineți."
   },
   {
    "q": "Pot consuma alcool în EAU?",
@@ -285,6 +285,10 @@
   {
    "label": "Abu Dhabi Mobility: orarul Capital Express (PDF)",
    "supports": "Ruta CX90 între Abu Dhabi Main Bus Station și Al Ain Bus Station; durată programată între 2 h 5 min și 2 h 45 min."
+  },
+  {
+   "label": "Emirates Drug Establishment: permis pentru importul medicamentelor de uz personal",
+   "supports": "Aprobarea electronică prealabilă pentru aducerea medicamentelor narcotice și controlate este opțională pentru vizitatori, care le pot aduce în cantitatea necesară pentru cel mult trei luni; rețetă emisă în ultimele trei luni și raport medical emis în ultimul an, ambele ștampilate de unitatea medicală care tratează pacientul, cu numele pacientului, medicamentul, doza, forma farmaceutică și durata; documentele de avut asupra dumneavoastră pentru medicamentele narcotice sau psihotrope; medicamentele care nu sunt narcotice sau psihotrope nu necesită depunere prealabilă; autentificare cu UAE PASS; gratuit; 1 zi lucrătoare; nu este nevoie de aprobare în tranzit, fără ieșire din aeroport"
   }
  ],
  "airport": {
@@ -315,9 +319,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

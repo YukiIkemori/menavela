@@ -1,7 +1,7 @@
 {
  "lang": "pl",
  "source": "uae-and-oman-10-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "ZEA i Oman w dziesięć dni",
  "province": "Dubaj i Abu Zabi; Muscat i Ad Dakhiliyah, Oman",
  "title": "ZEA i Oman w 10 dni: Dubaj, Abu Zabi, Muscat i Nizwa",
@@ -48,7 +48,7 @@
     "Kontrolę graniczną przechodzisz dwa razy i żaden z krajów nie wymaga od większości posiadaczy zachodnich paszportów wizy z wyprzedzeniem. **ZEA** wbijają wizę po przylocie na lotnisku w Dubaju: obywatele Wielkiej Brytanii, Kanady, USA, Niemiec, Francji, Hiszpanii i Holandii mogą zostać do 90 dni w ciągu każdych 180, a obywatele Irlandii 30 dni. ZEA dzielą pozostałe uprawnione obywatelstwa na listę 30-dniową i 90-dniową, więc przed rezerwacją znajdź swoje w naszym [poradniku o wjeździe do ZEA](uae/entry-uae).",
     "**Oman** pozwala obywatelom ponad 100 państw, w tym Wielkiej Brytanii, USA, Kanady, Australii, Nowej Zelandii, Japonii i większości Europy, zostać do 14 dni bez wizy, a pobytu nie można przedłużyć. Ta trasa spędza tam pięć dni. Przy stanowisku w Muscacie musisz być w stanie okazać bilet powrotny lub na dalszą podróż, potwierdzoną rezerwację hotelu i podróżne ubezpieczenie zdrowotne, więc miej bilet do domu i potwierdzenie hotelu w Muscacie w bagażu podręcznym. Jeśli twojego paszportu nie ma na liście Omanu, przed lotem złóż wniosek o turystyczną e-wizę na evisa.rop.gov.om, OMR 20 za jednokrotny wjazd na maksymalnie 30 dni.",
     "Jedna zasada paszportowa dotyczy obu krajów: paszport musi być ważny co najmniej sześć miesięcy. ZEA liczą sześć miesięcy od dnia przylotu, a paszport ważny sześć miesięcy po wyjeździe z Omanu spełnia każdą interpretację omańskiej zasady.",
-    "Przepisy celne różnią się bardziej niż wizy. Zgłoś gotówkę lub kosztowności warte ponad AED 60 000 w ZEA i ponad OMR 6000 w Omanie. E-papierosów i urządzeń do wapowania nie wolno wwozić do Omanu ani tam używać, więc nie zabieraj żadnego z Dubaju. Oba kraje traktują niektóre popularne leki jako kontrolowane: ZEA wymagają na leki kontrolowane zgody Ministerstwa Zdrowia uzyskanej przed lotem, a Oman może traktować tabletki nasenne, antydepresanty i silne środki przeciwbólowe bez recepty jak narkotyki. Miej recepty na wszystko i przeczytaj części o lekach w obu poradnikach o wjeździe, jeśli przyjmujesz którykolwiek z nich.",
+    "Przepisy celne różnią się bardziej niż wizy. Zgłoś gotówkę lub kosztowności warte ponad AED 60 000 w ZEA i ponad OMR 6000 w Omanie. E-papierosów i urządzeń do wapowania nie wolno wwozić do Omanu ani tam używać, więc nie zabieraj żadnego z Dubaju. Oba kraje traktują niektóre popularne leki jako kontrolowane: ZEA wymagają przy lekach kontrolowanych recepty i opieczętowanego zaświadczenia lekarskiego, przy czym Wielka Brytania zaleca uzyskanie przed lotem bezpłatnej zgody ZEA online; Oman z kolei może traktować tabletki nasenne, antydepresanty i silne środki przeciwbólowe jak narkotyki, jeśli nie masz na nie recepty. Miej recepty na wszystko i przeczytaj części o lekach w obu poradnikach o wjeździe, jeśli przyjmujesz którykolwiek z nich.",
     "Na granicy zmieniają się też pieniądze i zasady jazdy. Dirham ZEA ma stały kurs AED 3,6725 za dolara amerykańskiego, a rial omański jest wart około USD 2,60, więc jeden rial to mniej więcej dziewięć i pół dirhama, a ceny w Omanie wyglądają na niskie. Odwiedzający mogą jeździć w Omanie na prawie jazdy ze swojego kraju do trzech miesięcy; Wielka Brytania informuje brytyjskich kierowców, że prawo jazdy ze zdjęciem (photocard) wystarcza na wynajęty samochód przez pierwsze sześć tygodni."
    ]
   },
@@ -546,6 +546,10 @@
   {
    "label": "Oman Observer: szlaki piesze na Jabal Shams",
    "supports": "Balcony Walk zaczyna się w wiosce Al Khitaym, jest odpowiedni dla osób o umiarkowanej kondycji i zajmuje około 3-4 godzin; kanion ma ponad kilometr głębokości; unikaj wędrówki w południe."
+  },
+  {
+   "label": "Emirates Drug Establishment: zezwolenie na przywóz leków do użytku osobistego",
+   "supports": "Wcześniejsza elektroniczna zgoda na przywóz leków narkotycznych i kontrolowanych jest dla odwiedzających nieobowiązkowa, a mogą oni przywieźć je w ilości na maksymalnie trzy miesiące; recepta wystawiona w ciągu ostatnich trzech miesięcy i zaświadczenie lekarskie w ciągu ostatniego roku, oba opieczętowane przez placówkę prowadzącą leczenie, z danymi pacjenta, nazwą leku, dawką, postacią i czasem trwania leczenia; dokumenty, które trzeba mieć przy lekach narkotycznych lub psychotropowych; leki, które nie są narkotyczne ani psychotropowe, nie wymagają wcześniejszego zgłoszenia; logowanie przez UAE PASS; bezpłatnie; 1 dzień roboczy; w tranzycie bez opuszczania lotniska zgoda nie jest potrzebna"
   }
  ],
  "airport": {
@@ -576,8 +580,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

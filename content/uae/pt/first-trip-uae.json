@@ -8,7 +8,7 @@
  "description": "Escolha sete ou dez dias para o Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah e Al Ain: noites, autocarros e metro, época, entrada, medicamentos, vestuário e o alerta atual.",
  "searchIntent": "Escolher quantos dias passar nos EAU, a ordem entre o Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah e Al Ain, os autocarros que os ligam, a época, as regras de entrada e de medicamentos e o alerta atual",
  "intro": "Uma primeira viagem aos Emirados Árabes Unidos resume-se a saber em quantos emirados quer dormir. O Dubai e Abu Dhabi, com Sharjah como excursão de um dia, cabem numa semana; as montanhas de Ras Al Khaimah e a cidade-oásis de Al Ain fazem dela dez dias. As distâncias são curtas, há autocarros a ligar todas as paragens dos dois percursos, e as decisões que contam são a época, as noites em cada cidade e algumas regras sobre medicamentos, vestuário e álcool que diferem das do seu país.",
- "answer": "Para uma semana, passe seis noites (Dubai 4, com uma excursão de um dia a Sharjah, depois Abu Dhabi 2); para dez dias, passe nove (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1), entre outubro e março. Reserve primeiro os voos e o hotel da primeira noite. Depois reserve o passe de acesso online para a Grande Mesquita Sheikh Zayed, um safari no deserto ao fim do dia com um operador aprovado pela Dubai Desert Conservation Reserve e, se tomar um medicamento controlado, a autorização para o trazer, que normalmente é tratada no prazo de 5 dias úteis. A mesquita custa AED 10 para visitantes de fora dos EAU, e o autocarro E101 do Dubai para Abu Dhabi custa AED 25.",
+ "answer": "Para uma semana, passe seis noites (Dubai 4, com uma excursão de um dia a Sharjah, depois Abu Dhabi 2); para dez dias, passe nove (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1), entre outubro e março. Reserve primeiro os voos e o hotel da primeira noite. Depois reserve o passe de acesso online para a Grande Mesquita Sheikh Zayed, um safari no deserto ao fim do dia com um operador aprovado pela Dubai Desert Conservation Reserve e, se tomar um medicamento controlado, a autorização online gratuita para o trazer, que demora cerca de um dia útil. A mesquita custa AED 10 para visitantes de fora dos EAU, e o autocarro E101 do Dubai para Abu Dhabi custa AED 25.",
  "duration": "7 dias / 6 noites (Dubai 4, Abu Dhabi 2) ou 10 dias / 9 noites (Dubai 4, Ras Al Khaimah 2, Abu Dhabi 2, Al Ain 1)",
  "base": "O Dubai e Abu Dhabi, com Ras Al Khaimah e Al Ain acrescentados para dez dias e Sharjah como excursão de um dia a partir do Dubai",
  "season": "De novembro a março; outubro e abril são quentes, e de maio a setembro é verão",
@@ -77,7 +77,7 @@
    "title": "Entrada, medicamentos e o que não levar na mala",
    "paragraphs": [
     "Os cidadãos britânicos recebem à chegada um visto de visitante gratuito, carimbado no passaporte, válido por até 90 dias num período de 180 dias, e precisam de um passaporte válido por pelo menos seis meses a contar da data de chegada. As regras variam consoante a nacionalidade: o [guia de entrada](uae/entry-uae) enumera-as.",
-    "Os medicamentos são a regra a tratar antes de viajar. Alguns medicamentos receitados ou vendidos sem receita no seu país são controlados nos EAU, e estes precisam de autorização prévia do Ministério da Saúde dos EAU; os pedidos são normalmente tratados no prazo de 5 dias úteis. Os visitantes podem trazer até três meses de medicação comum, mas apenas um mês de medicação que conste da lista de autorização. Sem a autorização, o medicamento não pode entrar no país, e pode ser processado judicialmente.",
+    "Os medicamentos são a regra a tratar antes de viajar. Alguns medicamentos receitados ou vendidos sem receita no seu país são controlados nos EAU. Os visitantes podem trazê-los para um tratamento de até três meses, com a receita e um relatório médico carimbado pela clínica que os trata. A autoridade dos EAU para os medicamentos considera a autorização prévia opcional para os visitantes, mas o Reino Unido diz que a deve obter, por isso faça o pedido online: é gratuito e demora cerca de um dia útil.",
     "Não leve na mala produtos de porco, óleo de CBD nem recargas de cigarros eletrónicos que contenham CBD. A posse de quantidades mesmo residuais de drogas ilegais implica uma pena mínima de três meses de prisão ou uma multa de AED 20 000 a 100 000, e as drogas encontradas no sangue contam como posse."
    ]
   },
@@ -107,7 +107,7 @@
   },
   {
    "q": "Posso levar os meus medicamentos receitados?",
-   "a": "Até três meses de medicação comum. Os medicamentos controlados precisam de autorização do Ministério da Saúde dos EAU antes da viagem, normalmente no prazo de 5 dias úteis, e estão limitados a um mês de medicação."
+   "a": "Até três meses de medicação. Para medicamentos controlados, leve a receita e um relatório médico carimbado pela sua clínica. A autorização prévia é opcional para os visitantes, é gratuita e demora cerca de um dia útil, e o Reino Unido aconselha a obtê-la."
   },
   {
    "q": "Posso beber álcool nos EAU?",
@@ -285,6 +285,10 @@
   {
    "label": "Abu Dhabi Mobility: horário do Capital Express (PDF)",
    "supports": "Linha CX90 entre a Abu Dhabi Main Bus Station e a Al Ain Bus Station; duração prevista de 2 h 5 min a 2 h 45 min."
+  },
+  {
+   "label": "Emirates Drug Establishment: autorização para importar medicamentos para uso pessoal",
+   "supports": "A autorização eletrónica prévia para trazer medicamentos estupefacientes e controlados é opcional para os visitantes, que os podem trazer para até três meses de necessidade; receita emitida nos últimos três meses e relatório médico emitido no último ano, ambos carimbados pela unidade de saúde que trata o doente, com o nome do doente, o medicamento, a dose, a forma farmacêutica e a duração; documentos a levar para medicamentos estupefacientes ou psicotrópicos; os medicamentos que não são estupefacientes nem psicotrópicos não precisam de submissão prévia; início de sessão com o UAE PASS; gratuito; 1 dia útil; não é necessária autorização em trânsito sem sair do aeroporto"
   }
  ],
  "airport": {
@@ -315,9 +319,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

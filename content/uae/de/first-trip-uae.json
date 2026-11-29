@@ -8,7 +8,7 @@
  "description": "Sieben oder zehn Tage für Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah und Al Ain: Nächte, Busse, Metro, Reisezeit, Einreise, Medikamente, Kleidung, Reisehinweise.",
  "searchIntent": "Entscheiden, wie viele Tage man in den VAE verbringt, die Reihenfolge von Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah und Al Ain, die Busse dazwischen, die Reisezeit, Einreise- und Medikamentenregeln und die aktuellen Reisehinweise",
  "intro": "Bei einer ersten Reise in die Vereinigten Arabischen Emirate geht es vor allem darum, in wie vielen Emiraten Sie übernachten möchten. Dubai und Abu Dhabi, dazu Sharjah als Tagesausflug, passen in eine Woche; mit den Bergen von Ras Al Khaimah und der Oasenstadt Al Ain werden es zehn Tage. Die Entfernungen sind kurz, Busse verbinden jede Station beider Routen, und die Entscheidungen, auf die es ankommt, sind die Reisezeit, die Nächte in jeder Stadt und einige Regeln zu Medikamenten, Kleidung und Alkohol, die anders sind als zu Hause.",
- "answer": "Für eine Woche planen Sie sechs Nächte ein (4 in Dubai mit einem Tagesausflug nach Sharjah, dann 2 in Abu Dhabi); für zehn Tage neun Nächte (4 in Dubai, 2 in Ras Al Khaimah, 2 in Abu Dhabi, 1 in Al Ain), jeweils zwischen Oktober und März. Buchen Sie zuerst Ihre Flüge und das Hotel für die erste Nacht. Buchen Sie dann den Online-Zugangspass für die Sheikh-Zayed-Moschee, eine abendliche Wüstensafari bei einem vom Dubai Desert Conservation Reserve zugelassenen Anbieter und, falls Sie ein kontrolliertes Medikament nehmen, die Genehmigung für die Einfuhr, die normalerweise innerhalb von 5 Arbeitstagen bearbeitet wird. Die Moschee kostet für Besucher von außerhalb der VAE AED 10, und der Bus E101 von Dubai nach Abu Dhabi kostet AED 25.",
+ "answer": "Für eine Woche planen Sie sechs Nächte ein (4 in Dubai mit einem Tagesausflug nach Sharjah, dann 2 in Abu Dhabi); für zehn Tage neun Nächte (4 in Dubai, 2 in Ras Al Khaimah, 2 in Abu Dhabi, 1 in Al Ain), jeweils zwischen Oktober und März. Buchen Sie zuerst Ihre Flüge und das Hotel für die erste Nacht. Buchen Sie dann den Online-Zugangspass für die Sheikh-Zayed-Moschee, eine abendliche Wüstensafari bei einem vom Dubai Desert Conservation Reserve zugelassenen Anbieter und, falls Sie ein kontrolliertes Medikament nehmen, die kostenlose Online-Genehmigung für die Einfuhr, die etwa einen Arbeitstag dauert. Die Moschee kostet für Besucher von außerhalb der VAE AED 10, und der Bus E101 von Dubai nach Abu Dhabi kostet AED 25.",
  "duration": "7 Tage / 6 Nächte (4 in Dubai, 2 in Abu Dhabi) oder 10 Tage / 9 Nächte (4 in Dubai, 2 in Ras Al Khaimah, 2 in Abu Dhabi, 1 in Al Ain)",
  "base": "Dubai und Abu Dhabi, für zehn Tage ergänzt um Ras Al Khaimah und Al Ain, dazu Sharjah als Tagesausflug ab Dubai",
  "season": "November bis März; Oktober und April sind warm, Mai bis September ist Sommer",
@@ -77,7 +77,7 @@
    "title": "Einreise, Medikamente und was nicht in den Koffer gehört",
    "paragraphs": [
     "Britische Staatsbürger bekommen bei der Ankunft ein kostenloses Besuchervisum in den Pass gestempelt, das bis zu 90 Tage innerhalb von 180 Tagen gilt, und brauchen einen Reisepass, der ab dem Ankunftsdatum noch mindestens sechs Monate gültig ist. Die Regeln unterscheiden sich je nach Staatsangehörigkeit: Der [Ratgeber zur Einreise](uae/entry-uae) führt sie auf.",
-    "Medikamente sind die Regel, um die Sie sich vor dem Abflug kümmern müssen. Einige Medikamente, die zu Hause verschrieben oder rezeptfrei verkauft werden, sind in den VAE kontrolliert und brauchen vorab eine Genehmigung des Gesundheitsministeriums der VAE; Anträge werden normalerweise innerhalb von 5 Arbeitstagen bearbeitet. Besucher dürfen einen Vorrat gewöhnlicher Medikamente für bis zu drei Monate mitbringen, aber nur einen Vorrat für einen Monat bei Medikamenten, die auf der Genehmigungsliste stehen. Ohne die Genehmigung darf das Medikament nicht eingeführt werden, und Ihnen droht eine Strafverfolgung.",
+    "Medikamente sind die Regel, um die Sie sich vor dem Abflug kümmern müssen. Einige Medikamente, die zu Hause verschrieben oder rezeptfrei verkauft werden, sind in den VAE kontrolliert. Besucher dürfen sie für eine Behandlung von bis zu drei Monaten mitbringen, zusammen mit dem Rezept und einem ärztlichen Bericht, den die behandelnde Praxis abgestempelt hat. Die Arzneimittelbehörde der VAE bezeichnet die vorherige Genehmigung für Besucher als freiwillig, das Vereinigte Königreich rät aber, sie einzuholen; beantragen Sie sie also online: Das ist kostenlos und dauert etwa einen Arbeitstag.",
     "Packen Sie keine Schweinefleischprodukte, kein CBD-Öl und keine Nachfüllpatronen für E-Zigaretten mit CBD ein. Schon der Besitz von Rückständen illegaler Drogen wird mit mindestens drei Monaten Haft oder einer Geldstrafe von AED 20.000 bis 100.000 bestraft, und Drogen im Blut gelten als Besitz."
    ]
   },
@@ -107,7 +107,7 @@
   },
   {
    "q": "Darf ich meine verschreibungspflichtigen Medikamente mitbringen?",
-   "a": "Gewöhnliche Medikamente für bis zu drei Monate. Kontrollierte Medikamente brauchen vor der Reise eine Genehmigung des Gesundheitsministeriums der VAE, normalerweise innerhalb von 5 Arbeitstagen, und sind auf einen Vorrat für einen Monat begrenzt."
+   "a": "Einen Vorrat für bis zu drei Monate. Für kontrollierte Medikamente führen Sie das Rezept und einen von Ihrer Praxis abgestempelten ärztlichen Bericht mit. Eine vorherige Genehmigung ist für Besucher freiwillig, kostenlos und dauert etwa einen Arbeitstag, und das Vereinigte Königreich rät, sie einzuholen."
   },
   {
    "q": "Darf ich in den VAE Alkohol trinken?",
@@ -285,6 +285,10 @@
   {
    "label": "Abu Dhabi Mobility: Fahrplan Capital Express (PDF)",
    "supports": "Linie CX90 zwischen Abu Dhabi Main Bus Station und Al Ain Bus Station; planmäßig 2 Std. 5 Min. bis 2 Std. 45 Min."
+  },
+  {
+   "label": "Emirates Drug Establishment: Genehmigung zur Einfuhr von Medikamenten für den Eigenbedarf",
+   "supports": "Vorherige elektronische Genehmigung für die Mitnahme von Betäubungsmitteln und kontrollierten Medikamenten für Besucher freiwillig, die sie für einen Bedarf von bis zu drei Monaten mitführen dürfen; Rezept in den letzten drei Monaten und ärztlicher Bericht im letzten Jahr ausgestellt, beide von der behandelnden Einrichtung abgestempelt, mit Angabe von Patient, Medikament, Dosis, Darreichungsform und Dauer; mitzuführende Unterlagen für Betäubungsmittel oder psychotrope Medikamente; Medikamente, die keine Betäubungsmittel oder psychotropen Mittel sind, müssen nicht vorab eingereicht werden; Anmeldung mit UAE PASS; kostenlos; 1 Arbeitstag; im Transit ohne Verlassen des Flughafens keine Genehmigung nötig"
   }
  ],
  "airport": {
@@ -315,9 +319,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

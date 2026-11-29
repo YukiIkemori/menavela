@@ -1,7 +1,7 @@
 {
  "lang": "es",
  "source": "uae-and-oman-10-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "EAU y Omán en diez días",
  "province": "Dubái y Abu Dabi; Muscat y Ad Dakhiliyah, Omán",
  "title": "EAU y Omán en 10 días: Dubái, Abu Dabi, Muscat y Nizwa",
@@ -48,7 +48,7 @@
     "Pasas por inmigración dos veces, y ninguno de los dos países pide un visado por adelantado a la mayoría de los titulares de pasaportes occidentales. **Los EAU** sellan un visado a la llegada en el aeropuerto de Dubái: los ciudadanos británicos, canadienses, estadounidenses, alemanes, franceses, españoles y neerlandeses pueden quedarse hasta 90 días en cualquier periodo de 180, y los irlandeses 30 días. Los EAU reparten las demás nacionalidades admitidas entre una lista de 30 días y otra de 90, así que busca la tuya en nuestra [guía de entrada en los EAU](uae/entry-uae) antes de reservar.",
     "**Omán** permite a los ciudadanos de más de 100 países, entre ellos el Reino Unido, Estados Unidos, Canadá, Australia, Nueva Zelanda, Japón y la mayor parte de Europa, quedarse hasta 14 días sin visado, y la estancia no se puede prorrogar. Esta ruta pasa allí cinco días. En el mostrador de Muscat debes poder mostrar un billete de vuelta o de continuación, una reserva de hotel confirmada y un seguro médico de viaje, así que lleva en el equipaje de mano el vuelo de vuelta a casa y la confirmación del hotel de Muscat. Si tu pasaporte no está en la lista de Omán, solicita antes de volar el visado electrónico de turista en evisa.rop.gov.om, OMR 20 por una sola entrada de hasta 30 días.",
     "Una sola norma sobre el pasaporte vale para los dos: debe ser válido al menos seis meses. Los EAU cuentan los seis meses desde el día en que llegas, y un pasaporte válido durante seis meses después de que salgas de Omán cumple cualquier interpretación de la norma omaní.",
-    "Las aduanas difieren más que los visados. Declara el efectivo o los objetos de valor que superen los AED 60.000 en los EAU y los OMR 6.000 en Omán. En Omán es ilegal importar o usar cigarrillos electrónicos y vapeadores, así que no lleves ninguno desde Dubái. Los dos países tratan algunos medicamentos comunes como controlados: los EAU exigen, para los medicamentos controlados, la aprobación del Ministerio de Sanidad antes de volar, y Omán puede tratar los somníferos, los antidepresivos y los analgésicos fuertes como estupefacientes si no hay receta. Lleva las recetas de todo, y lee los apartados sobre medicamentos de las dos guías de entrada si tomas alguno de ellos.",
+    "Las aduanas difieren más que los visados. Declara el efectivo o los objetos de valor que superen los AED 60.000 en los EAU y los OMR 6.000 en Omán. En Omán es ilegal importar o usar cigarrillos electrónicos y vapeadores, así que no lleves ninguno desde Dubái. Los dos países tratan algunos medicamentos comunes como controlados: los EAU piden, para los medicamentos controlados, la receta y un informe médico sellado, y el Reino Unido aconseja obtener antes de volar la aprobación gratuita en línea de los EAU, y Omán puede tratar los somníferos, los antidepresivos y los analgésicos fuertes como estupefacientes si no hay receta. Lleva las recetas de todo, y lee los apartados sobre medicamentos de las dos guías de entrada si tomas alguno de ellos.",
     "El dinero y la conducción también cambian en la frontera. El dírham de los EAU está fijado en AED 3,6725 por dólar estadounidense, y el rial omaní vale unos USD 2,60, así que un rial equivale más o menos a nueve dírhams y medio y los precios en Omán parecen pequeños. Los visitantes pueden conducir en Omán con el permiso de su país durante un máximo de tres meses; el Reino Unido indica a los conductores británicos que un permiso con fotografía cubre un coche de alquiler durante las seis primeras semanas."
    ]
   },
@@ -546,6 +546,10 @@
   {
    "label": "Oman Observer: rutas a pie por Jabal Shams",
    "supports": "El Balcony Walk empieza en el pueblo de Al Khitaym, es apto para una forma física moderada y lleva unas 3-4 horas; el cañón tiene más de un kilómetro de profundidad; evita caminar a mediodía."
+  },
+  {
+   "label": "Emirates Drug Establishment: permiso para importar medicamentos de uso personal",
+   "supports": "La aprobación electrónica previa para llevar medicamentos estupefacientes y controlados es opcional para los visitantes, que pueden llevarlos para cubrir hasta tres meses de necesidad; receta expedida en los últimos tres meses e informe médico en el último año, ambos sellados por el centro que trata al paciente, con el nombre del paciente, el medicamento, la dosis, la forma farmacéutica y la duración; documentos que hay que llevar para los medicamentos estupefacientes o psicotrópicos; los medicamentos que no son estupefacientes ni psicotrópicos no requieren presentación previa; acceso con UAE PASS; gratuita; 1 día hábil; no se necesita aprobación en tránsito sin salir del aeropuerto"
   }
  ],
  "airport": {
@@ -576,8 +580,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

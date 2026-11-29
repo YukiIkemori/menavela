@@ -11,8 +11,8 @@
   "title": "Is the UAE safe? Regional tensions, medicines, heat and the laws",
   "description": "The travel advice on regional tensions, the numbers to save, insurance and hospitals, the medicine permit, heat, the sea and desert, the roads and the laws.",
   "intro": "Day to day, the UAE is one of the safest places to travel: crime is very low, the roads are excellent and the hospitals in the big cities are good. The risks that change a trip lie elsewhere: the conflict in the region, which has already closed airspace in 2026; medicines that are legal at home but controlled here; summer heat; rip currents and the desert; and laws on alcohol, drugs, dress and behaviour that are stricter than many visitors expect. This guide takes them in that order.",
-  "answer": "Read your own government's advice before you book: since the regional conflict that began in early 2026, Germany advises against non-essential travel to the UAE, Canada asks travellers to exercise a high degree of caution, and the UK warns of strikes and airspace closures at short notice. Buy insurance that covers medical treatment and evacuation, and any activity you plan, because hospitals may refuse care without it. Apply online to the Ministry of Health for any controlled medicine at least five working days before you fly. Save 999 for the police and 998 for an ambulance. The laws on drugs, alcohol and driving are much stricter than most visitors expect, and the section on laws below lists the ones that catch people out.",
-  "duration": "See a travel clinic about vaccines at least 8 weeks before you fly; buy insurance when you book, and apply for any medicine approval at least five working days ahead",
+  "answer": "Read your own government's advice before you book: since the regional conflict that began in early 2026, Germany advises against non-essential travel to the UAE, Canada asks travellers to exercise a high degree of caution, and the UK warns of strikes and airspace closures at short notice. Buy insurance that covers medical treatment and evacuation, and any activity you plan, because hospitals may refuse care without it. For a controlled medicine, carry the prescription and a stamped medical report, and apply for the free online approval a few days before you fly. Save 999 for the police and 998 for an ambulance. The laws on drugs, alcohol and driving are much stricter than most visitors expect, and the section on laws below lists the ones that catch people out.",
+  "duration": "See a travel clinic about vaccines at least 8 weeks before you fly; buy insurance when you book, and apply for any medicine approval a few days ahead",
   "base": "No base is needed; the advice applies in Dubai, Abu Dhabi, Sharjah and the other emirates and on the roads between them",
   "season": "Heat and humidity peak from June to September; heavy rain, flash floods in the wadis and fog are most likely from December to March",
   "searchIntent": "is the UAE safe to visit, Dubai travel advice Iran missiles drones, UAE emergency numbers 999 998 997, travel insurance Dubai hospitals, bringing medicine to the UAE Ministry of Health approval codeine, vaccinations for the UAE, MERS camels, Dubai heat summer, rip currents Dubai beaches, desert safari safety, driving in the UAE rules, UAE laws for tourists alcohol drugs dress code Ramadan, Sharjah alcohol",
@@ -54,11 +54,11 @@
     {
       "title": "Medicines and vaccines",
       "paragraphs": [
-        "Check your medicines before anything else. Some medicines sold over the counter or on prescription at home, such as codeine and some psychiatric drugs, are narcotic, psychotropic, controlled or semi-controlled in the UAE. To bring any of them, you need approval from the UAE Ministry of Health. You apply online, and applications are normally processed within five working days. Without that approval the medicine is not allowed in and you may be prosecuted. Visitors may bring up to three months' supply of ordinary medicine, but only one month's supply of a medicine on the approval list. Some CBD products and e-cigarette refills contain ingredients that are illegal in the UAE. Pack medicines in their original packaging with the prescription. If you only change planes without passing immigration, no approval is needed. Canada also says that HIV antiretroviral medicine for personal use may not be brought in. Our [entry guide](uae/entry-uae) covers the rest of the customs rules.",
+        "Check your medicines before anything else. Some medicines sold over the counter or on prescription at home, such as codeine and some psychiatric drugs, are narcotic, psychotropic or controlled in the UAE. Visitors may bring them for up to three months' treatment, with the prescription and a medical report stamped by the clinic that treats them. The UAE's drug authority, the Emirates Drug Establishment, calls its advance approval optional for visitors. The UK says to get approval before you travel, so apply: it is free and online and takes about one working day. Some CBD products and e-cigarette refills contain ingredients that are illegal in the UAE. Pack medicines in their original packaging with the prescription. If you only change planes without leaving the airport, no approval is needed. Canada also says that HIV antiretroviral medicine for personal use may not be brought in. Our [entry guide](uae/entry-uae) covers the papers to carry and the rest of the customs rules.",
         "See a travel-health professional at least 8 weeks before the trip. No vaccination certificate is needed when you fly from Europe or North America. A yellow fever certificate is required for travellers aged nine months or over who arrive from a country with yellow fever risk. The certificate is also required after more than 12 hours in transit at an airport in such a country. The UK's travel-health service says that travellers should have completed a tetanus vaccination course. It recommends hepatitis A, hepatitis B, rabies and typhoid vaccines only for some travellers, depending on the trip. Germany recommends hepatitis A vaccination. Be up to date with the MMR vaccine against measles. There is a risk of dengue, so avoid mosquito bites by day.",
         "MERS is a coronavirus that can cause fever, cough and severe breathing difficulties. It occurs in the UAE and is carried by camels. Avoid touching camels and do not drink raw camel milk; keep this in mind on a visit to a desert camp. There is no vaccine. Rabies may be present, and bats can carry related viruses. If any animal bites or scratches you, clean the wound thoroughly and get medical help urgently."
       ],
-      "asOf": "2026-11-28"
+      "asOf": "2026-11-29"
     },
     {
       "title": "Heat, storms, the sea and the desert",
@@ -107,7 +107,7 @@
     },
     {
       "q": "Can I bring my prescription medicine to Dubai?",
-      "a": "Ordinary medicines, yes, up to three months' supply. Medicines the UAE classes as narcotic, psychotropic or controlled, such as codeine, need approval from the Ministry of Health before you travel, applied for online and normally processed within five working days, and only one month's supply is allowed."
+      "a": "Ordinary medicines, yes, up to three months' supply. For medicines the UAE classes as narcotic or psychotropic, such as codeine, carry the prescription and a medical report stamped by your clinic. Advance approval from the UAE's drug authority is optional for visitors, but it is free and takes about one working day, and the UK advises getting it."
     },
     {
       "q": "Do I need vaccinations for the UAE?",
@@ -129,7 +129,7 @@
     "onward": "Take an official Dubai Taxi from the rank, a car booked through Careem or Uber, or the Red Line metro; the UK advises using only licensed taxis or recognised public transport."
   },
   "offers": [],
-  "cta": "Read your government's advice, buy insurance with medical evacuation, apply for any medicine approval at least five working days before you fly, save 999 and 998, and plan the rest with our [first-trip guide to the UAE](uae/first-trip-uae).",
+  "cta": "Read your government's advice, buy insurance with medical evacuation, apply for any medicine approval a few days before you fly, save 999 and 998, and plan the rest with our [first-trip guide to the UAE](uae/first-trip-uae).",
   "related": [
     "first-trip-uae",
     "entry-uae",
@@ -139,7 +139,7 @@
     "dubai"
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "sources": [
     {
       "label": "GOV.UK: United Arab Emirates travel advice (whole guide)",
@@ -206,6 +206,12 @@
       "url": "https://worldweather.wmo.int/en/city.html?cityId=1190",
       "supports": "Mean daily maximum and minimum by month for Dubai, from the UAE's National Center of Meteorology: January 24.0/13.7°C, February 24.6/14.5, March 27.9/17.0, April 32.4/20.1, May 36.8/23.5, June 38.8/26.1, July 40.6/28.9, August 40.4/29.3, September 38.7/26.3, October 35.1/22.7, November 30.5/18.3, December 26.2/15.4.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Emirates Drug Establishment: permit to import medicines for personal use",
+      "url": "https://www.ede.gov.ae/en/web/ede/w/issue-of-permit-to-import-medicines-for-personal-use",
+      "supports": "Advance electronic approval to bring narcotic and controlled medicines is optional for visitors, who may carry them up to three months' need; prescription issued within the last three months and medical report within the last year, both stamped by the treating facility, naming the patient, medicine, dose, form and duration; documents to carry for narcotic or psychotropic medicines; medicines that are not narcotic or psychotropic need no prior submission; login with UAE PASS; free; 1 working day; no approval needed in transit without leaving the airport",
+      "checkedOn": "2026-11-29"
     }
   ],
   "review": {
@@ -218,7 +224,8 @@
       "No malaria statement: TravelHealthPro's malaria tab rendered empty. No hospital price figures: none published on an official page read.",
       "Prechecked by Claude (Opus) on 2026-11-28: 59 claims (ok 56, fixed 3, softened 0, removed 0, unverifiable 0; 3 general); voice rewritten (long sentences split for translation, duplicate 'call your insurer' and UK lone-travel caution removed, red-light/impound rule restated to the UK and German wording); open: oil-leak beach closures rest on the undated German page only (MOCCAE unreadable); US and Australian advisory levels not given (pages did not open); MoHAP permit pages unreadable, so the five working days and supply limits rest on GOV.UK.",
       "Consistency sweep (Claude, 2026-11-28): sections[0].paragraphs[1] is the edition's canonical advisory paragraph, reused word for word in entry-uae and first-trip-uae (first-trip adds the UK's 18 November 2026 flight advice); the shorter advisory lines in solo-female-travel-uae, festivals-and-events-uae and dubai agree with it. Note 3 (HIV medication, entry guide) removed: entry-uae now carries Canada's line.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/uae.md. Blocked or unreadable, never got around: louvreabudhabi.ae and zayednationalmuseum.ae (403), visitdubai.com (403), salik.ae (Cloudflare), zayedinternationalairport.ae (Cloudflare), qasralwatan.ae and etihadrail.ae (JavaScript only), u.ae (connection reset; saved copies used)."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/uae.md. Blocked or unreadable, never got around: louvreabudhabi.ae and zayednationalmuseum.ae (403), visitdubai.com (403), salik.ae (Cloudflare), zayedinternationalairport.ae (Cloudflare), qasralwatan.ae and etihadrail.ae (JavaScript only), u.ae (connection reset; saved copies used).",
+      "Codex audit fix (Claude, 2026-11-29): medicine rules follow the Emirates Drug Establishment's own service page, which makes advance approval optional for visitors carrying up to three months' supply with a stamped prescription and medical report (1 working day, free, UAE PASS); GOV.UK still says approval is required, so the guide tells readers to apply anyway. The one-month limit and the five working days (GOV.UK) are dropped."
     ],
     "factCheckedOn": "2026-11-28",
     "photosApprovedOn": "2026-11-28",

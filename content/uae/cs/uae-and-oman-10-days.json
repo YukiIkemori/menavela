@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "uae-and-oman-10-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "SAE a Omán za deset dní",
  "province": "Dubaj a Abú Dhabí; Muscat a Ad Dakhiliyah, Omán",
  "title": "SAE a Omán za 10 dní: Dubaj, Abú Dhabí, Muscat a Nizwa",
@@ -48,7 +48,7 @@
     "Imigrační kontrolou projdete dvakrát a ani jedna země nežádá po většině držitelů západních pasů vízum předem. **SAE** dávají vízum při příletu razítkem na letišti v Dubaji: britští, kanadští, američtí, němečtí, francouzští, španělští a nizozemští občané mohou zůstat až 90 dní během každých 180 a irští občané 30 dní. Ostatní oprávněné státní příslušnosti dělí SAE na 30denní a 90denní seznam, proto si tu svou před rezervací najděte v našem [průvodci vstupem do SAE](uae/entry-uae).",
     "**Omán** dovoluje občanům více než 100 zemí, mezi nimi Spojeného království, USA, Kanady, Austrálie, Nového Zélandu, Japonska a většiny Evropy, zůstat až 14 dní bez víza a pobyt nelze prodloužit. Tato trasa tam stráví pět dní. U přepážky v Muscatu musíte být schopni předložit zpáteční letenku nebo letenku do další země, potvrzenou rezervaci hotelu a cestovní zdravotní pojištění, proto mějte letenku domů a potvrzení hotelu v Muscatu v příručním zavazadle. Pokud váš pas na ománském seznamu není, požádejte před odletem o turistické e-vízum na evisa.rop.gov.om, OMR 20 za jeden vstup až na 30 dní.",
     "Jedno pravidlo o pasu platí pro obě země: pas musí platit nejméně šest měsíců. SAE počítají šest měsíců ode dne příletu a pas platný šest měsíců po odjezdu z Ománu vyhoví každému výkladu ománského pravidla.",
-    "Celní předpisy se liší víc než víza. Hotovost nebo cennosti v hodnotě vyšší než AED 60 000 ohlaste v SAE a vyšší než OMR 6 000 v Ománu. E-cigarety a vapovací zařízení je v Ománu nezákonné dovážet i používat, proto si žádné z Dubaje nevozte. Obě země považují některé běžné léky za kontrolované: SAE vyžadují pro kontrolované léky povolení ministerstva zdravotnictví ještě před odletem a Omán může léky na spaní, antidepresiva a silné léky proti bolesti bez receptu považovat za omamné látky. Na všechno mějte recept, a pokud některý z těchto léků užíváte, přečtěte si části o lécích v obou průvodcích vstupem.",
+    "Celní předpisy se liší víc než víza. Hotovost nebo cennosti v hodnotě vyšší než AED 60 000 ohlaste v SAE a vyšší než OMR 6 000 v Ománu. E-cigarety a vapovací zařízení je v Ománu nezákonné dovážet i používat, proto si žádné z Dubaje nevozte. Obě země považují některé běžné léky za kontrolované: SAE u kontrolovaných léků požadují recept a orazítkovanou lékařskou zprávu a Spojené království doporučuje získat před odletem bezplatné online povolení SAE; Omán může léky na spaní, antidepresiva a silné léky proti bolesti považovat za omamné látky, pokud k nim nemáte recept. Na všechno mějte recept, a pokud některý z těchto léků užíváte, přečtěte si části o lécích v obou průvodcích vstupem.",
     "Na hranici se mění i peníze a řízení. Dirham SAE je pevně navázán v kurzu AED 3,6725 za americký dolar a ománský rial má hodnotu asi USD 2,60, takže jeden rial je zhruba devět a půl dirhamu a ceny v Ománu vypadají nízké. Návštěvníci smějí v Ománu řídit na domácí řidičský průkaz až tři měsíce; Spojené království britským řidičům sděluje, že řidičský průkaz s fotografií (photocard) stačí na půjčené auto prvních šest týdnů."
    ]
   },
@@ -546,6 +546,10 @@
   {
    "label": "Oman Observer: túry na Jabal Shams",
    "supports": "Balcony Walk začíná ve vesnici Al Khitaym, hodí se pro středně zdatné a trvá asi 3-4 hodiny; kaňon je hluboký víc než kilometr; vyhněte se túře v poledne."
+  },
+  {
+   "label": "Emirates Drug Establishment: povolení k dovozu léků pro osobní potřebu",
+   "supports": "Předchozí elektronické povolení k dovozu omamných a kontrolovaných léků je pro návštěvníky nepovinné, ti si je mohou přivézt až na tři měsíce potřeby; recept vystavený v posledních třech měsících a lékařská zpráva vystavená v posledním roce, obojí orazítkované ošetřujícím zařízením, s uvedením pacienta, léku, dávky, lékové formy a délky léčby; doklady, které je třeba mít u omamných nebo psychotropních léků; léky, které nejsou omamné ani psychotropní, předchozí podání nevyžadují; přihlášení přes UAE PASS; zdarma; 1 pracovní den; v tranzitu bez opuštění letiště povolení není potřeba"
   }
  ],
  "airport": {
@@ -576,8 +580,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

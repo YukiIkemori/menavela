@@ -1,7 +1,7 @@
 {
  "lang": "sv",
  "source": "uae-and-oman-10-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Förenade Arabemiraten och Oman på tio dagar",
  "province": "Dubai och Abu Dhabi; Muscat och Ad Dakhiliyah, Oman",
  "title": "Förenade Arabemiraten och Oman på 10 dagar: Dubai, Abu Dhabi, Muscat och Nizwa",
@@ -48,7 +48,7 @@
     "Du passerar passkontrollen två gånger, och inget av länderna kräver visum i förväg av de flesta med västerländska pass. **Förenade Arabemiraten** stämplar ett visum vid ankomst på Dubais flygplats: brittiska, kanadensiska, amerikanska, tyska, franska, spanska och nederländska medborgare får stanna upp till 90 dagar under en period på 180 dagar, och irländska medborgare 30 dagar. Förenade Arabemiraten delar in andra berättigade nationaliteter i en 30-dagarslista och en 90-dagarslista, så leta upp din i vår [guide till inresa i Förenade Arabemiraten](uae/entry-uae) innan du bokar.",
     "**Oman** låter medborgare i mer än 100 länder, bland dem Storbritannien, USA, Kanada, Australien, Nya Zeeland, Japan och större delen av Europa, stanna upp till 14 dagar utan visum, och vistelsen kan inte förlängas. Den här rutten tillbringar fem dagar där. Vid disken i Muscat måste du kunna visa en returbiljett eller biljett för vidareresa, en bekräftad hotellbokning och en reseförsäkring som täcker sjukvård, så ha flyget hem och bekräftelsen från hotellet i Muscat i handbagaget. Om ditt pass inte står på Omans lista ansöker du innan du flyger om turist-e-visumet på evisa.rop.gov.om, OMR 20 för en enda inresa på upp till 30 dagar.",
     "En passregel gäller för båda: passet måste vara giltigt i minst sex månader. Förenade Arabemiraten räknar de sex månaderna från den dag du anländer, och ett pass som är giltigt i sex månader efter att du lämnar Oman uppfyller varje tolkning av Omans regel.",
-    "Tullreglerna skiljer sig mer än visumen. Deklarera kontanter eller värdesaker värda mer än AED 60 000 i Förenade Arabemiraten och mer än OMR 6 000 i Oman. E-cigaretter och vapes är olagliga att föra in eller använda i Oman, så ta inte med någon över från Dubai. Båda länderna behandlar vissa vanliga läkemedel som kontrollerade: Förenade Arabemiraten kräver hälsoministeriets godkännande innan du flyger för kontrollerade läkemedel, och Oman kan behandla sömntabletter, antidepressiva och starka smärtstillande medel som narkotika om du saknar recept. Ha med recept på allt, och läs avsnitten om läkemedel i båda inreseguiderna om du tar något av dessa.",
+    "Tullreglerna skiljer sig mer än visumen. Deklarera kontanter eller värdesaker värda mer än AED 60 000 i Förenade Arabemiraten och mer än OMR 6 000 i Oman. E-cigaretter och vapes är olagliga att föra in eller använda i Oman, så ta inte med någon över från Dubai. Båda länderna behandlar vissa vanliga läkemedel som kontrollerade: Förenade Arabemiraten begär receptet och ett stämplat läkarintyg för kontrollerade läkemedel, och Storbritannien råder dig att skaffa Förenade Arabemiratens kostnadsfria godkännande på nätet innan du flyger, och Oman kan behandla sömntabletter, antidepressiva och starka smärtstillande medel som narkotika om du saknar recept. Ha med recept på allt, och läs avsnitten om läkemedel i båda inreseguiderna om du tar något av dessa.",
     "Pengar och bilkörning ändras också vid gränsen. Förenade Arabemiratens dirham är låst till AED 3,6725 per amerikansk dollar, och den omanska rialen är värd ungefär USD 2,60, så en rial är ungefär nio och en halv dirham och priserna i Oman ser små ut. Besökare får köra i Oman på körkortet från hemlandet i upp till tre månader; Storbritannien meddelar brittiska förare att ett körkort med foto gäller för en hyrbil under de första sex veckorna."
    ]
   },
@@ -546,6 +546,10 @@
   {
    "label": "Oman Observer: vandringar på Jabal Shams",
    "supports": "Balcony Walk börjar i byn Al Khitaym, passar den som har medelgod kondition och tar ungefär 3-4 timmar; kanjonen är mer än en kilometer djup; undvik att vandra mitt på dagen."
+  },
+  {
+   "label": "Emirates Drug Establishment: tillstånd att föra in läkemedel för personligt bruk",
+   "supports": "Elektroniskt förhandsgodkännande för att ta med narkotiska och kontrollerade läkemedel är frivilligt för besökare, som får ha med sig dem för upp till tre månaders behov; recept utfärdat under de senaste tre månaderna och läkarintyg under det senaste året, båda stämplade av den behandlande vårdinrättningen, med patient, läkemedel, dos, beredningsform och behandlingstid; handlingar att ha med för narkotiska eller psykotropa läkemedel; läkemedel som inte är narkotiska eller psykotropa kräver ingen ansökan i förväg; inloggning med UAE PASS; kostnadsfritt; 1 arbetsdag; inget godkännande krävs vid transit utan att lämna flygplatsen"
   }
  ],
  "airport": {
@@ -576,8 +580,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
