@@ -157,8 +157,8 @@ country's section, in the wording of its guide, with a link to the health-and-sa
    the checker never wrote the guide. One reviewer reads all twelve side by side for contradictions (a place
    recommended in one month with a number that another month uses against it).
 4. Translation into 14 languages plus the 14 hub `country.json` overlays.
-5. Publish only when section 1's blockers are solved. 12 guides in 15 languages are 180 URLs plus 15 hubs, so
-   four to six weekly batches under the 30-50 URLs rule; start with the months readers are booking for.
+5. Publish only when section 1's blockers are solved. 12 guides in 15 languages are 180 URLs plus 15 hubs,
+   published at once with the countries (Yuki, 2026-11-29: no weekly batches).
 
 ## 5. Risks and open questions
 

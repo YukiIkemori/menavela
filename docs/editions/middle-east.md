@@ -334,3 +334,9 @@ Seven reviewers (menavela-review-translation), none of whom translated or preche
 ## Gulf themes pending (Yuki, 2026-11-29)
 
 - `gulf-stopovers-compared` and `visas-for-a-gulf-trip` stay `drafted` (not built) with Qatar and Bahrain on hold; Saudi Arabia was dropped (Germany: Reisewarnung). Accept and translate only when the Gulf advisories ease.
+
+## Published (2026-11-29)
+
+Stage `public`: every English guide and every reviewed overlay marked `published` in all 15 languages at once
+(Yuki, 2026-11-29: no weekly batches). Travel advice re-read the same day (UK, Germany, France, Canada; the US
+site blocks scripts): no change since 2026-11-28. Live checks: see the publish PR.

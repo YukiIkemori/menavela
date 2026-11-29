@@ -138,7 +138,7 @@ class HiddenCountryRows(unittest.TestCase):
 
     def test_csv_and_page_list_public_countries_only(self):
         with patch.object(generate, 'CAL', english_only_calendar()), patch.object(generate, 'COUNTRIES', two_countries()), \
-             patch.object(generate, 'PUBLIC_SLUGS', [A]), patch.object(generate, 'UI_LANGS', ['en']), \
+             patch.object(generate, 'PUBLIC_SLUGS', [A]), patch.object(generate, 'DISPLAY_SLUGS', [A]), patch.object(generate, 'UI_LANGS', ['en']), \
              patch.object(generate, 'PAGES', {}), patch.object(generate, 'INDEXABLE', {}):
             rows = list(csv.reader(io.StringIO(generate.calendar_csv())))
             self.assertEqual([r[1] for r in rows[1:]], ['Event of row-a'])
