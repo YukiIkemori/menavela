@@ -82,7 +82,7 @@
    "title": "Mitä kukin päivä maksaa kahdelta",
    "paragraphs": [
     "| Päiväretki | Liput | Auto ja bensiini, noin | Lounas, noin | Yhteensä 10 %:n varalla, noin |\n| --- | ---: | ---: | ---: | ---: |\n| Nizwa | tiskillä | OMR 23 | OMR 8 | OMR 35 |\n| Bimmahin vajoama ja Wadi Shab | ilmainen | OMR 24 | OMR 8 | OMR 35 |\n| Daymaniyat-saaret (SeaOman) | OMR 60 | — | — | OMR 65 |\n| Nakhalin linnoitus ja Ain Al Thowarah | tiskillä | OMR 16 sekä bensiini | OMR 8 | OMR 25 sekä bensiini |",
-    "Liput koskevat kahta ulkomaista aikuista: SeaOmanin vene OMR 27 hengeltä ja OMR 3:n lupa. Auton rivi on keskikokoinen katumaasturi Discover Carsin USD 42:n päivähintaan, noin OMR 16, kun OMR 1 = noin USD 2,60, ja bensiini OMR 0,229 litralta ja 10 litraa 100 km:llä, oma arviomme: noin 32 litraa Nizwaan ja takaisin ajettaville 320 km:lle ja 34 rannikkotielle. Mikään virallinen sivu ei kerro etäisyyttä Nakhaliin, joten sen bensiiniä ei ole hinnoiteltu. Lounas on oma arviomme riisi- ja grilliateriasta kahdelle paikallisessa ravintolassa; veneessä tarjoillaan kevyitä virvokkeita, ja se on takaisin viimeistään kello 13:00.",
+    "Liput koskevat kahta ulkomaista aikuista: SeaOmanin vene OMR 27 ja OMR 3:n lupa hengeltä. Auto-sarakkeessa on keskikokoinen katumaasturi Discover Carsin USD 42:n päivähintaan, noin OMR 16, kun OMR 1 = noin USD 2,60, ja bensiini OMR 0,229 litralta ja 10 litraa 100 km:llä, oma arviomme: noin 32 litraa Nizwaan ja takaisin ajettaville 320 km:lle ja 34 rannikkotielle. Mikään virallinen sivu ei kerro etäisyyttä Nakhaliin, joten sen bensiiniä ei ole hinnoiteltu. Lounas on oma arviomme riisi- ja grilliateriasta kahdelle paikallisessa ravintolassa; veneessä tarjoillaan kevyitä virvokkeita, ja se on takaisin viimeistään kello 13:00.",
     "Neljä asiaa tulee lisäksi, koska niille ei ole julkaistu hintaa: Nizwan ja Nakhalin linnoitusten liput, Wadi Shabin vene ja taksi Al Mouj Marinaan. Lapselta vene maksaa OMR 19, ja lisäksi tulee OMR 1:n lupa jokaiselle lapselle."
    ]
   },
@@ -147,7 +147,7 @@
  ],
  "sources": [
   {
-   "label": "Experience Oman (kulttuuriperintö- ja matkailuministeriö): yön retki Nizwaan",
+   "label": "Experience Oman (kulttuuriperintö- ja matkailuministeriö): yöpymisen sisältävä retki Nizwaan",
    "supports": "Nizwa noin 1,5 tunnin ajomatkan päässä Muscatista, A'Dakhiliyahin alueen suurin kaupunki; Nizwan perjantaitori ja sen karjatori."
   },
   {
@@ -318,8 +318,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }
