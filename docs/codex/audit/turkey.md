@@ -4,7 +4,7 @@
 
 ## 集計
 
-- 英語記事 25 本。可変候補フィールド 937 件。一次資料に突き合わせた判定は 8 行（一致 7、差分・資料不足 1）。候補と直接ひも付けられた調査着手は 3 フィールドで、少なくとも 934 フィールドは未照合。着手済みフィールドにも未確認の別主張を含む。
+- 英語記事 25 本。可変候補フィールド 937 件。一次資料に突き合わせた初回判定は 7 行（一致 7）、2027年料金の再照合は下記7行。候補と直接ひも付けられた調査着手は 3 フィールドで、少なくとも 934 フィールドは未照合。着手済みフィールドにも未確認の別主張を含む。
 - 外部リンク 30,279 出現（HTML 29,267、記事データ 1,012）、異なるURL 3,904、通信クラス 1,848。元URL自体のHTTP観測 939。クラス別は ホスト停止 949、HTTP応答確認 783、202・宛先未確定 90、その他HTTP 13、制限／通信・取得エラー 11、404／410 2。到達と商品・予約の確認は別。
 - 表示アフィリエイトアンカー 3,750 件をID・属性照合。ID不一致 0、sponsored/noopener 欠落 0、その他外部タブ保護欠落 0。商品 29 件のURL区分は HTTP応答確認 29。場所・内容・購入可否の全件照合は未了。同一Viator商品IDの200応答に商品タイトルあり 29 件（正規化タイトル一致 16 件）。タイトル未取得・対象外 0 件。
 - 翻訳サンプル 42 対、機械照合 42 対、未取得 0 対、フラグ 0 対。
@@ -16,12 +16,27 @@
 | --- | --- | --- | --- | --- |
 | 一致・中 | [cappadocia](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/en/cappadocia.json) sections[6].p0 / 観光施設料金 | Göreme Open Air Museum €20, the Dark Church €6 | 文化観光省の現行文書の掲載額。外国料金欄と対象施設限定。年齢やパス適用はこの行の範囲外。 [出典](https://muze.gov.tr/document/bakanlik_yonergesi_en.pdf) | NEVŞEHİR GÖREME … € 20 … NEVŞEHİR DARK CHURCH … €6 |
 | 一致・中 | [istanbul](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/en/istanbul.json) sections[2].p2 / Topkapı | Foreign visitors pay TRY 2,750 for the combined ticket | 国立宮殿の外国人向けセット券。文化観光省の Museum Pass 料金とは管轄を区別。 [出典](https://www.millisaraylar.gov.tr/Lokasyon/2/topkapi-sarayi) | Yabancı Ziyaretçi Bilet Fiyatı: 2750 TL |
-| 未確認・高 | [cappadocia](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/en/cappadocia.json) / [istanbul](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/en/istanbul.json) 掲載額の2027年適用 | Göreme €20 / Topkapı TRY 2,750 | 文化観光省と国立宮殿の額は別々に現行表示を確認。2027年開始日・期間を明示する一次告知を確認できず。全施設・年間一律の料金として扱えない。 [出典](https://muze.gov.tr/document/bakanlik_yonergesi_en.pdf) | the Ticket Price Schedules provided in ANNEX-2 |
 | 一致・高 | [health-and-safety-turkey](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/en/health-and-safety-turkey.json) sections[0].p0 | The UK advises against all travel within 10 km of the Syrian border | 英国の指定帯。カナダのイラク国境や南東部の別水準とは別。 [出典](https://www.gov.uk/foreign-travel-advice/turkey/regional-risks) | advises against all travel within 10km of the Turkey-Syria border. |
 | 一致・高 | [entry-turkey](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/en/entry-turkey.json) sections[2].p0 | 150 days from the day you arrive for a 90-day visa-free stay | 英国通常旅券向け。30日eビザ、国内居住者、旅券国別例外は別。 [出典](https://www.gov.uk/foreign-travel-advice/turkey/entry-requirements) | at least 150 days after the date you arrive and at least 1 blank page |
 | 一致・高 | [health-and-safety-turkey](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/en/health-and-safety-turkey.json) answer | The UK advises against all travel within 10 km of the Syrian border | 英国のシリア国境帯。この一節のみ照合。 [出典](https://www.gov.uk/foreign-travel-advice/turkey/regional-risks) | advises against all travel within 10km of the Turkey-Syria border. |
 | 一致・高 | [health-and-safety-turkey](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/en/health-and-safety-turkey.json) sections[0].paragraphs[0] | The UK advises against all travel within 10 km of the Syrian border | 英国のシリア国境帯。この一節のみ照合。 [出典](https://www.gov.uk/foreign-travel-advice/turkey/regional-risks) | advises against all travel within 10km of the Turkey-Syria border. |
 | 一致・高 | [health-and-safety-turkey](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/turkey/en/health-and-safety-turkey.json) faqs[1].a | The UK advises against all travel within 10 km of the Syrian border | 英国のシリア国境帯。この一節のみ照合。 [出典](https://www.gov.uk/foreign-travel-advice/turkey/regional-risks) | advises against all travel within 10km of the Turkey-Syria border. |
+
+### 2027年料金の再照合
+
+2026-11-29 JST。初回の2027年料金未確認の判定1行を差し替え、下表に反映。旧集計8行のうち7行は従来の照合結果。追加集計は記事の箇所をまとめた7判定（料金・予算差分6、券種または運用の未確認1）で、937件の候補全体の再集計は未実施。
+
+文化観光省公文書 E-21871808-166.06.99-8860139 は決定208（2026-08-27）と210（2026-09-04）を通知。添付の6ページは「I SAYILI LİSTE」で、下表は外国人料金欄の金額。日付は同じ行の適用開始欄。 [省公文書](https://www.tursab.org.tr/apps/Files/Content/03c75953-506e-48ba-8a96-be1899d2a607.pdf) [別表 I](https://www.tursab.org.tr/apps/Files/Content/e4f4bdd9-e4f6-4533-87e0-f6df44ff1f86.pdf)
+
+| 判定・重要度 | 記事と原文箇所 | 別表の適用と予算への影響 |
+| --- | --- | --- |
+| 差分・高 | `ephesus-and-selcuk` sections[4].p1／料金FAQ（€40、€15、€10、€6）、sections[6].p1（€71） | 2027-04-01から #183 遺跡（デジタル博物館込み）€45、#184 集合住宅 €16、#182 博物館 €11、#185 アヤスルク・聖ヨハネ €7。4券で1人 €79。 |
+| 差分・高 | `cappadocia` sections[6].p0（Göreme €20、Dark Church €6、地下都市各 €13、Zelve €12）、sections[8].p1（€51 each） | 2027-04-01から #291 €22、#292 €7、#293 Kaymaklı と #296 Derinkuyu 各 €15、#294 Zelve €13、#18 Ihlara €16。上記予算表の4券は1人 €57、2人 €114。 |
+| 差分・高 | `pamukkale` sections[5].p0（€30）、`first-trip-turkey` sections[3].p1（€105 in all）、`turkish-coast-10-days` sections[7].p4（€30 for Hierapolis-Pamukkale） | 2027-04-01から #105 遺跡 €35。初回旅行記事の4施設を個別に買うと €118（€22＋€45＋€16＋€35）。沿岸記事のエフェソス4券も上記の額になる。 |
+| 差分・中 | `istanbul` sections[3].p1／sections[5].p1（Galata Tower €30）、sections[2].p5（Istanbul Archaeological Museums） | 2027-04-01から #155 ガラタ塔 €35、#152 考古学博物館群 €16。同日から #157 モザイク博物館 €11、#160 乙女の塔 €30、#163 トルコ・イスラム美術博物館 €19。#156 歴史体験博物館は 2027-01-01 から €30。sections[1] のアヤソフィア上階は別券。 |
+| 差分・中 | `antalya` sections[5].p0（Aspendos €15／Perge €11）、`kas` sections[4].p1／sections[9].p1（Patara €15／Simena €4） | 2027-04-01から #34 Aspendos €16、#35 Perge €12（2券 €28）、#47 Patara €16、#46 Simena €5。 |
+| 差分・中 | `canakkale-and-troy` sections[1].p2（€27、site and the museum） | 2027-04-01から #95 トロイ遺跡・博物館共通券 €30。#96 Assos は同日から €12。 |
+| 一部未確認・高 | `istanbul` sections[2].p2（Topkapı TRY 2,750）、`pamukkale` sections[7].p1（€40 combined）、`cappadocia` sections[6].p1（€65 pass）、`antalya` の博物館営業 | Topkapı は国立宮殿管轄で、この文書の適用外。Table II の組み合わせ券、Table III の外国人向け MuseumPass の金額・割引とパス損益は今回入手した別表 I からは未確認。#30 Antalya Museum に €16 の記載があるが、開館・再開日を示す資料は未確認。各施設の開始日前の額、年齢条件、上階券も今回の判定対象外。 [国立宮殿](https://www.millisaraylar.gov.tr/Lokasyon/2/topkapi-sarayi) |
 
 ### 可変候補フィールド台帳
 

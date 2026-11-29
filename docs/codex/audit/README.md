@@ -19,7 +19,7 @@
 ## 優先3件
 
 - エジプトの2027年1月の観光ビザ料金は未確認。内務省FAQの閲覧時の eビザ額は単回 USD 30／複数回 USD 65。空港到着、CAIデジタル、領事館では条件が別。 [出典](https://www.visa2egypt.gov.eg/eVisa/FAQ)
-- トルコの2027年博物館料金は未確認。閲覧時の正式案内で Göreme €20／Dark Church €6、国立宮殿 Topkapı 外国人セット券 TRY 2,750。2027年の適用とは別判定。 [文化観光省](https://muze.gov.tr/document/bakanlik_yonergesi_en.pdf) [国立宮殿](https://www.millisaraylar.gov.tr/Lokasyon/2/topkapi-sarayi)
+- トルコの2027年料金を訂正。文化観光省の別表 I で、外国人向けエフェソス遺跡（デジタル博物館込み）€45、集合住宅 €16、エフェソス博物館 €11 は4月1日から。アヤソフィア歴史体験博物館 €30 は1月1日から。施設別の照合と未確認の券種は [トルコ台帳](turkey.md#2027年料金の再照合)。 [省公文書](https://www.tursab.org.tr/apps/Files/Content/03c75953-506e-48ba-8a96-be1899d2a607.pdf) [別表 I](https://www.tursab.org.tr/apps/Files/Content/e4f4bdd9-e4f6-4533-87e0-f6df44ff1f86.pdf)
 - メンカウラー王のピラミッド内部の閉鎖・開放は未確認。ギザ台地の公式予約ページは台地券の情報。通常期の開場時刻には別の公式資料との食い違いがある。 [公式予約](https://egymonuments.com/details/Pyramids) [公式施設案内](https://egymonuments.gov.eg/monuments/pyramid-complex-of-menkaure/)
 
 ## 数え方・制約
