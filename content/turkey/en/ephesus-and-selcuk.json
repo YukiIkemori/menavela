@@ -51,7 +51,7 @@
       "title": "Tickets and opening hours",
       "asOf": "2026-11-29",
       "paragraphs": [
-        "All the sites below are run by the Ministry of Culture and Tourism, open every day and sell tickets in euros to foreign visitors; Museum Pass Türkiye and the regional Aegean pass cover these sites except the Terrace Houses, where pass holders pay a reduced TRY 200, and our [first-trip guide](turkey/first-trip-turkey) explains whether a pass pays for your route.",
+        "All the sites below are run by the Ministry of Culture and Tourism, open every day and price tickets for foreign visitors in euros, charged in lira at the Central Bank’s effective selling rate of the previous business day; Museum Pass Türkiye and the regional Aegean pass cover these sites except the Terrace Houses, where pass holders pay a reduced TRY 200, and our [first-trip guide](turkey/first-trip-turkey) explains whether a pass pays for your route.",
         "| Site | Foreign visitors | Hours | Box office closes |\n| --- | ---: | --- | --- |\n| Ephesus (with the Ephesus Experience Museum) | EUR 40 (EUR 45 from 1 April 2027) | 08:30–17:00 in winter, 08:00–18:00 otherwise; check muze.gov.tr | 16:30 in winter, 17:30 otherwise |\n| Terrace Houses (inside Ephesus) | EUR 15 (EUR 16 from 1 April 2027) | 09:00–17:00 | 16:30 |\n| Ephesus Museum, Selçuk | EUR 10 (EUR 11 from 1 April 2027) | 08:30–17:30 | 17:00 |\n| Basilica of St John and Ayasuluk Castle | EUR 6 (EUR 7 from 1 April 2027) | 08:00–18:00 | 17:30 |",
         "The ministry's pages give different hours: plan on 08:30 to 17:00 in winter (last tickets 16:30) and 08:00 to 18:00 the rest of the year, and check the day's hours on muze.gov.tr before you go. The Terrace Houses keep shorter hours, so plan the walk to reach them before their box office closes at 16:30. The four tickets come to EUR 71 per person, or EUR 79 from 1 April 2027."
       ]
@@ -229,7 +229,8 @@
       "Prechecked by Claude (Opus) on 2026-11-28: 80 claims (ok 41, fixed 20, softened 3, removed 4, unverifiable 2, general 10; 5 more unverifiable details cut in the voice pass); voice rewritten; open: the two unverifiable sentences rest on Ephesian Tourism (minibus/taxi prices and minibus timetable; no municipal page), the meryemanaevi.com TRY 700 foreign fee and the e-yasamrehberi copy of the TCDD Selçuk-Denizli timetable are marked ok as attributed non-official sources (reviewer to accept or replace), Ephesus summer hours differ between EFS01 (08:00-18:00) and the 2021-22 brochure (08:00-19:30), links to unwritten where-to-stay-turkey and transport-turkey.",
       "Consistency sweep 2026-11-28 (Claude): canonical short advisory. Changed claims re-verified in the ledger; claims.py check passes.",
       "Consistency fix 2026-11-28 (Claude): Ephesus hours in one wording across guides (owner decision, safe side): muze.gov.tr EFS01 shows 08:00-18:00, box office 17:30, while the ministry brochure PDF gives 1 April-31 October 08:00-19:30 and 31 October-1 April 08:30-17:00 (box office 16:30); readers plan on the earliest closing and check the day's hours.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/turkey.md. Unreachable from here, never got around: tcdd.gov.tr / ebilet (script shell), sehirhatlari.istanbul (403), viator.com (403), HavaUlasim and Havas fare pages (connection reset / script)."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/turkey.md. Unreachable from here, never got around: tcdd.gov.tr / ebilet (script shell), sehirhatlari.istanbul (403), viator.com (403), HavaUlasim and Havas fare pages (connection reset / script).",
+      "Re-audit fix (Claude, 2026-11-29): payment rule stated: euro prices are charged in lira at the previous-day Central Bank selling rate (ministry directive art. 6(4))."
     ],
     "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
@@ -383,10 +384,10 @@
       "checkedOn": "2026-11-28"
     },
     {
-      "label": "Ministry of Culture and Tourism: directive on museum and site tickets (English, PDF)",
+      "label": "Ministry of Culture and Tourism: directive on admission to museums and archaeological sites (English, PDF)",
       "url": "https://muze.gov.tr/document/bakanlik_yonergesi_en.pdf",
-      "supports": "Ephesus Terrace Houses €15, with a 200 TL ticket for Museum Pass holders.",
-      "checkedOn": "2026-11-28"
+      "supports": "Art. 6(4): prices set in foreign currency are converted into and paid only in Turkish lira, at the Central Bank effective selling rate of the previous business day. Annex 4 no. 10: foreign children aged 8 and under enter free with a passport or ID card; the Turkish text adds that at separately priced parts (Ephesus Terrace Houses, the Dark Church at Göreme and others) only children under 8 enter free.",
+      "checkedOn": "2026-11-29"
     },
     {
       "label": "GoTürkiye: Şirince fruit wines",

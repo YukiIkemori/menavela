@@ -36,11 +36,11 @@
     {
       "title": "Khor Fakkan: the corniche, the souq and the dam",
       "paragraphs": [
-        "Khor Fakkan, a town of Sharjah where the Hajar Mountains meet the sea, is the stop on the coast road south of Al Aqah. Its corniche runs for three kilometres along the beach. At the heart of the corniche, a waterfall drops more than 40 metres through channels cut in the rock, with an open-air amphitheatre beside it. After sunset, the waterfall is lit in changing colours. The beach is open around the clock, but swimming is allowed only until sunset, and the water gets deep quickly in places. Oil leaking from a tanker closed some beaches in Khor Fakkan, and several are still closed while the clean-up continues; follow the beach signs and the local authorities' announcements on reopening, as our [health and safety guide](uae/health-and-safety-uae) explains.",
+        "Khor Fakkan, a town of Sharjah where the Hajar Mountains meet the sea, is the stop on the coast road south of Al Aqah. Its corniche runs for three kilometres along the beach. At the heart of the corniche, a waterfall drops more than 40 metres through channels cut in the rock, with an open-air amphitheatre beside it. After sunset, the waterfall is lit in changing colours. The beach is open around the clock, but swimming is allowed only until sunset, and the water gets deep quickly in places. Oil leaking from a tanker closed some beaches in Khor Fakkan. Sharjah reopened all its beaches on 12 November 2026 after the clean-up; follow the beach signs on the day, as our [health and safety guide](uae/health-and-safety-uae) explains.",
         "Souk Sharq, a few steps from the corniche, is a heritage-style market restored in 2018. It has more than 80 shops and artisan spaces selling crafts, perfume and souvenirs, and cafés serving Arabic coffee and Emirati dishes. A handicrafts museum nearby covers boat building, carpentry and tailoring. It opens daily from 09:00 to 13:00 and from 16:00 to 23:00, and it is at its best in the evening, when the lanterns are lit.",
         "Inland, Al Rafisah Dam is a reservoir between steep mountains, built in the 1980s and redeveloped in 2020. It has a lakeside walk, kayaks and electric boats for hire, and hiking trails into the surrounding mountains. The dam is open around the clock, and its facilities from 08:00 to 22:00. Above the bay, Al Suhub Rest Area sits on a peak more than 600 metres high. Its building is shaped like a flying saucer, with a café and terraces looking down on the town and harbour."
       ],
-      "asOf": "2026-11-28"
+      "asOf": "2026-11-29"
     },
     {
       "title": "Fujairah city: the fort and the great mosque",
@@ -189,7 +189,7 @@
   "stayProfile": "beach",
   "stayText": "Compare rooms in {places}. Sleep on the beach at Al Aqah for both nights, so Snoopy Island is in front of you each morning.",
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "review": {
     "status": "published",
     "notes": [
@@ -202,9 +202,10 @@
       "For the reviewer: Germany's Foreign Office (28 November 2026) reports some Khor Fakkan beaches closed after a tanker oil leak; not in reader copy, as no UAE or Sharjah page was found. The Sheikh Zayed Mosque capacity is the FTAA page's planned figure ('when complete').",
       "Prechecked by Claude (Opus) on 2026-11-28: 91 claims (ok 45, fixed 18, softened 13, removed 1, unverifiable 4, general 10); voice rewritten; open: all-in budget (rooms, taxis and meals are outside the total: no room rate, taxi tariff or local menu priced yet), no opening hours or fees published for Al Bidya Mosque, Fujairah Fort or the Sheikh Zayed Mosque, Etihad Rail Dubai-Fujairah fare and timetable not read (etihadrail.ae renders by JavaScript), Khor Fakkan beach closures to check.",
       "Consistency sweep (Claude, 2026-11-28): scope rule for destination guides: hotelBases is now one area (Al Aqah beach), no named hotel; the room description of Sandy Beach Hotel & Resort and its 'faces the island' line in FAQ 2 were cut. Sandy Beach stays in the text only as the beach day-pass and dive-centre venue for Snoopy Island (the topic's own cost). Etihad Rail opening date (30 June 2026) added as in transport-uae. Superseded notes on Etihad Rail and inline links removed.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/uae.md. Blocked or unreadable, never got around: louvreabudhabi.ae and zayednationalmuseum.ae (403), visitdubai.com (403), salik.ae (Cloudflare), zayedinternationalairport.ae (Cloudflare), qasralwatan.ae and etihadrail.ae (JavaScript only), u.ae (connection reset; saved copies used)."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/uae.md. Blocked or unreadable, never got around: louvreabudhabi.ae and zayednationalmuseum.ae (403), visitdubai.com (403), salik.ae (Cloudflare), zayedinternationalairport.ae (Cloudflare), qasralwatan.ae and etihadrail.ae (JavaScript only), u.ae (connection reset; saved copies used).",
+      "Re-audit fix (Claude, 2026-11-29): Khor Fakkan beaches reopened with all of Sharjah's on 12 November 2026 (Sharjah Government Media Bureau)."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   },
@@ -335,6 +336,12 @@
       "url": "https://www.kayak.ae/Al-Aqah-Hotels-Sandy-Beach-Hotel-and-Resort.159896.ksp",
       "supports": "Cheapest rate per night shown: from AED 308 nightly with fees.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Sharjah24 (Sharjah Government Media Bureau): Sharjah reopens beaches after oil spill cleanup, 12 November 2026",
+      "url": "https://sharjah24.ae/en/Articles/2026/11/12/KMR10",
+      "supports": "The Sharjah Government Media Bureau announced the reopening of the emirate's beaches after the containment and remediation of the oil spill; beaches and marine environment safe for public access and recreational marine activities; round-the-clock monitoring continues.",
+      "checkedOn": "2026-11-29"
     }
   ]
 }

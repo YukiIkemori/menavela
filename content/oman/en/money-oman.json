@@ -70,10 +70,10 @@
     },
     {
       "title": "Before you fly home: fines, bills and customs",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "paragraphs": [
         "Settle everything before you leave. Foreign visitors must pay all debts and traffic fines before departure. You can check a hire car's fines through the Royal Oman Police app or its online traffic-offence payment service. Unpaid hotel or car-hire bills can lead to a fine, imprisonment or being stopped from leaving the country. Medical bills work the same way: private clinics usually ask for a substantial deposit or a guarantee before treatment, and a visitor who cannot pay can be stopped from leaving until the bill is settled. Carry your insurer's emergency number and a card with enough credit.",
-        "Cash, precious metals or gemstones worth more than OMR 6,000 must be declared at customs, both on arrival and on departure. Spend or change leftover baisa coins and small notes at the airport before you go."
+        "Cash, precious metals or gemstones worth OMR 6,000 or more, or the same value in other currencies, must be declared at customs, both on arrival and on departure. Spend or change leftover baisa coins and small notes at the airport before you go."
       ]
     }
   ],
@@ -124,7 +124,7 @@
     "health-and-safety-oman"
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "review": {
     "status": "published",
     "notes": [
@@ -136,9 +136,10 @@
       "No hotel or food box (practical guide). Daily budget deliberately left to oman-trip-cost (linked), which another writer owns.",
       "Prechecked by Claude (Opus) on 2026-11-28: 53 claims (ok 38, fixed 10, softened 0, removed 0, unverifiable 0; general 5); voice rewritten (20 strings; rial value attributed to Experience Oman, fuel to Khaleej Times 29 October 2026; visa sentence now names British citizens and attributes fees to France Diplomatie, UK FCDO entry and France Diplomatie added to sources); open: fuel prices rest on one news report and may change monthly (no Ministry of Energy/Tejarah page), cbo.gov.om unreadable (TLS), France gives OMR 20 e-visa and OMR 21 on arrival (entry-oman owns it), tourist VAT refund launch to recheck before publishing.",
       "Consistency sweep 2026-11-28 (Claude): cross-reference to transport-oman no longer says it adds up the fuel (the OSRM fuel total was removed there).",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/oman.md. Unreachable from here, never got around: mwasalat.om (connection reset), nfc.om (proxy 502), rohmuscat.org.om (TLS), visitdubai/Cloudflare-walled pages."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/oman.md. Unreachable from here, never got around: mwasalat.om (connection reset), nfc.om (proxy 502), rohmuscat.org.om (TLS), visitdubai/Cloudflare-walled pages.",
+      "Re-audit fix (Claude, 2026-11-29): cash declaration threshold now 'OMR 6,000 or more' (customs declaration form and gov.om service include the threshold)."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   },
@@ -248,8 +249,8 @@
     {
       "label": "Royal Oman Police, Directorate General of Customs: traveller services",
       "url": "https://www.customs.gov.om/en/traveller-services/",
-      "supports": "Declaration of currencies, precious metals or gemstones above 6,000 rials on arrival and departure",
-      "checkedOn": "2026-11-28"
+      "supports": "Travellers declare currencies, bearer securities, precious metals or gemstones above 6,000 rials, and the declaration form must be filled in by whoever carries 6,000 Omani rials or more or the equivalent; the green or red channel counts as a declaration; gifts up to 300 rials; 2 litres of wine and 48 cans of beer for non-Muslims",
+      "checkedOn": "2026-11-29"
     },
     {
       "label": "Oman Observer: Fuel prices in Oman set to continue at October 2021 rates (1 January 2024)",
@@ -286,6 +287,12 @@
       "url": "https://www.ooredoo.om/en/personal/mobile/tourist-pack",
       "supports": "Tourist 5: 8 GB data, 50 local minutes, 10 days validity, 5 + 5% VAT; Tourist 10: 18 GB, 15 days, 10 + 5% VAT.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Gov.om (Royal Oman Police): submit a customs declaration request",
+      "url": "https://gov.om/en/w/submit-customs-declaration-request-",
+      "supports": "Amounts valued at 6,000 OMR or above, or the equivalent in other currencies, jewellery or precious stones, are disclosed on export, import or transit",
+      "checkedOn": "2026-11-29"
     }
   ],
   "photos": [

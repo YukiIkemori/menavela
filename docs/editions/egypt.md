@@ -444,3 +444,17 @@ Claude fixed translation errors that the batch-2 reviewers found in already-revi
 Stage `public`: every English guide and every reviewed overlay marked `published` in all 15 languages at once
 (Yuki, 2026-11-29: no weekly batches). Travel advice re-read the same day (UK, Germany, France, Canada; the US
 site blocks scripts): no change since 2026-11-28. Live checks: see the publish PR.
+
+## 2026-11-29 Codex independent re-audit fixes
+
+English only (content/egypt/en/); the 14 overlays of the changed strings are now stale and need a translation refresh. No array lengths changed.
+
+- EG-01 drone import (fixed): entry-egypt now says Ministry of Defence approval is required (Customs circular 2/2026, 10 Jan 2026, applies to individuals); the civil aviation flight permit follows that approval (civilaviation.gov.eg FAQ).
+- EG-02 Nefertari QV66 (fixed): closed since March 2024 (egymonuments.gov.eg), no reopening found. luxor: ticket, splurge choice and pass value removed; table row shows closed; two-day plan with Sety I is EGP 4,920; keyword updated.
+- EG-03 hotels (fixed): where-to-stay Luxor upper choice Sofitel Winter Palace (closed until July 2027) replaced by Hilton Luxor Resort & Spa (New Karnak, no rate, as before); Aswan entry renamed Old Cataract Hotel with the Nile Wing renovation until July 2027 (Mandarin Oriental release, 11 Feb 2026).
+- EG-04 flying after diving (fixed): red-sea-diving gives DAN's 12 / 18 / 24 hour intervals and says a two-dive day means 18 hours.
+- EG-05 NMEC (fixed): cairo says the 18:00-21:00 session is Friday only; daytime last tickets 16:00 (nmec.gov.eg/opening-hours).
+- EG-06 last entry (fixed): luxor (Karnak 16:00; Valley of the Kings 16:00 in winter), aswan (Philae and Unfinished Obelisk 15:00), Abu Simbel 16:00 in abu-simbel, aswan, festivals and best-time (egymonuments.com details pages).
+- EG-07 Abu Simbel prices (fixed by channel): ministry list 750/375 (1,200/600) and egymonuments.com 822/445.50 (1,272/670.50) both given, budget for the higher, in abu-simbel, aswan, festivals, best-time, first-trip, 7/10/14-day itineraries and trip-cost.
+- EG-08 polio (qualified): entry-egypt and health-and-safety attribute the four-country list to Germany, cite EgyptAir's different 2024 list, and tell readers with time in a polio country to check with their airline.
+- Kept as before: the hedged Egypt visa fee 2027 and Giza 07:00 vs 08:00 sentences.

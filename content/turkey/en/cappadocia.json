@@ -68,7 +68,7 @@
     {
       "title": "Tickets, hours and the Cappadocia pass",
       "paragraphs": [
-        "Ministry of Culture and Tourism prices for foreign visitors aged 8 and over: Göreme Open Air Museum €20, the Dark Church €6, Kaymaklı and Derinkuyu underground cities €13 each, Zelve-Paşabağı €12 and Ihlara Valley €15. From 1 April 2027 these rise to €22, €7, €15 each, €13 and €16. Children under 8 enter free. The Göreme sites, the underground cities and Zelve open every day at 08:00; from 1 April to 1 October they close at 19:00 (ticket office 18:15), and in winter at 17:00 (ticket office 16:15, the Dark Church 16:45). Ihlara Valley opens at 08:30 and closes at 17:00.",
+        "Ministry of Culture and Tourism prices for foreign visitors aged 9 and over: Göreme Open Air Museum €20, the Dark Church €6, Kaymaklı and Derinkuyu underground cities €13 each, Zelve-Paşabağı €12 and Ihlara Valley €15. From 1 April 2027 these rise to €22, €7, €15 each, €13 and €16. Children aged 8 and under enter free, except at the Dark Church, which is priced apart and free only for children under 8. The Göreme sites, the underground cities and Zelve open every day at 08:00; from 1 April to 1 October they close at 19:00 (ticket office 18:15), and in winter at 17:00 (ticket office 16:15, the Dark Church 16:45). Ihlara Valley opens at 08:30 and closes at 17:00.",
         "The Museum Pass Cappadocia costs €65 for three days and covers more than ten ministry museums and sites in Nevşehir and Aksaray provinces, each entered once; the Dark Church is not included, and pass holders pay a reduced fee there. The Open Air Museum, Zelve and both underground cities come to €58 on single tickets, so the pass pays only if you also go to Ihlara Valley (€73 on single tickets). From 1 April 2027 the same tickets come to €65, what the pass costs now, or €81 with Ihlara, so check the pass price before you buy. Our [first-trip guide](turkey/first-trip-turkey) explains the national Museum Pass."
       ],
       "asOf": "2026-11-29"
@@ -145,7 +145,7 @@
     },
     {
       "q": "What does the Göreme Open Air Museum cost?",
-      "a": "€20 for foreign visitors aged 8 and over, and €6 more for the Dark Church; from 1 April 2027, €22 and €7. It opens at 08:00 every day and closes at 19:00 from 1 April to 1 October and at 17:00 in winter."
+      "a": "€20 for foreign visitors aged 9 and over, and €6 more for the Dark Church; from 1 April 2027, €22 and €7. It opens at 08:00 every day and closes at 19:00 from 1 April to 1 October and at 17:00 in winter."
     },
     {
       "q": "Kaymaklı or Derinkuyu?",
@@ -331,10 +331,10 @@
       "checkedOn": "2026-11-28"
     },
     {
-      "label": "Ministry of Culture and Tourism: Directive on entry to museums and archaeological sites (English, February 2026)",
+      "label": "Ministry of Culture and Tourism: directive on admission to museums and archaeological sites (English, PDF)",
       "url": "https://muze.gov.tr/document/bakanlik_yonergesi_en.pdf",
-      "supports": "Price annex: Göreme €20, Dark Church €6 with a discounted fee for Museum Pass holders, Kaymaklı €13, Ihlara €15; Museumpass Kapadokya €65 for 3 days in Nevşehir and Aksaray; standard tickets are single-entry.",
-      "checkedOn": "2026-11-28"
+      "supports": "Art. 6(4): prices set in foreign currency are converted into and paid only in Turkish lira, at the Central Bank effective selling rate of the previous business day. Annex 4 no. 10: foreign children aged 8 and under enter free with a passport or ID card; the Turkish text adds that at separately priced parts (Ephesus Terrace Houses, the Dark Church at Göreme and others) only children under 8 enter free.",
+      "checkedOn": "2026-11-29"
     },
     {
       "label": "Skyway Balloons (Göktürk Balonculuk): flights and prices",
@@ -451,7 +451,8 @@
       "Superseded (sweep 2026-11-28: named hotels removed under the scope rule (note 7)). Hotel rates are KAYAK lowest listed nightly rates (dates not fixed, room only basis unknown). Dibek source is Lonely Planet's POI page (WebFetch saw the testi kebap text but not the name in the extract; precheck should open it). Mantı, gözleme and pekmez places are generic.",
       "Prechecked by Claude (Opus) on 2026-11-28: 107 claims (ok 56, fixed 15, softened 7, removed 11, unverifiable 0; general 18); voice rewritten; scope rule applied (named hotels and addresses removed from sections[0] and hotelBases, now the Göreme, Ürgüp and Uçhisar areas linking where-to-stay-turkey; hotel contact sources and the Lonely Planet Dibek source dropped); OSM village distances cut; Dibek replaced by a general Göreme/Ürgüp line; the 220 flyable days attributed to TRT Haber, 22 March 2026. Open: Auswärtiges Amt page was behind a rate-limit wall today, so the German advisory quote is reused from the istanbul/ephesus verdicts; valley-trail facts rest on Turkey Travel Planner and the Uçhisar Castle view/sunset on Daily Sabah (not official); no official Uçhisar Castle ticket price; notes 5-6 above (OSM distances, KAYAK rates, Dibek) are superseded; links to where-to-stay-turkey, transport-turkey and other unwritten guides.",
       "Consistency sweep 2026-11-28 (Claude): canonical short advisory; shared Kayseri–Izmir wording. Changed claims re-verified in the ledger; claims.py check passes.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/turkey.md. Unreachable from here, never got around: tcdd.gov.tr / ebilet (script shell), sehirhatlari.istanbul (403), viator.com (403), HavaUlasim and Havas fare pages (connection reset / script)."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/turkey.md. Unreachable from here, never got around: tcdd.gov.tr / ebilet (script shell), sehirhatlari.istanbul (403), viator.com (403), HavaUlasim and Havas fare pages (connection reset / script).",
+      "Re-audit fix (Claude, 2026-11-29): ages corrected to the ministry directive (foreign children aged 8 and under free at standard sites; at the separately priced Dark Church only under 8)."
     ],
     "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",

@@ -6,7 +6,7 @@
   "title": "Morocco in 7 days: Marrakech, the Sahara at Merzouga and Fes",
   "description": "Seven days and six nights from Marrakech over the High Atlas to a desert camp at Merzouga and on to Fes: the nights, the desert tour and the riads.",
   "intro": "Seven days is enough for Morocco's two great medinas and a night in the Sahara, if you travel in one direction. You land in Marrakech, cross the High Atlas by the Tizi n'Tichka pass to the kasbahs of the south, sleep a night on the road, at the stop the operator sets, and then in a camp among the dunes of Erg Chebbi at [Merzouga](morocco/merzouga-and-the-sahara), and finish in [Fes](morocco/fes), flying home from there. The three days on the road are the heart of the trip, and they are easiest booked as one tour.",
-  "answer": "Book six nights: two in Marrakech, two on a three-day desert tour from Marrakech to Fes, and two in Fes, then fly home from Fes on day 7. The tour covers nights 3 and 4: a night on the road at the stop the operator sets and a night in a desert camp at Merzouga. First book an open-jaw flight into Marrakech (RAK) and out of Fes (FEZ), then the tour; a shared three-day tour from Marrakech to Fes is listed from about USD 312 per person on TourRadar. In Marrakech, the Jardin Majorelle costs MAD 170 for standard admission and sells its tickets only online. For two people sharing, the seven days cost about MAD 20,900 on the ground, about MAD 10,500 per person: the tour, four riad nights, the airport taxi in Marrakech, the Marrakech tickets, meals on every day, a SIM card each and a 10% buffer. Flights and the transfer to Fes airport are extra.",
+  "answer": "Book six nights: two in Marrakech, two on a three-day desert tour from Marrakech to Fes, and two in Fes, then fly home from Fes on day 7. The tour covers nights 3 and 4: a night on the road at the stop the operator sets and a night in a desert camp at Merzouga. Merzouga and its desert camps lie inside the 20 km band along the Algerian border where Canada advises against all travel; other governments differ, so check your own government's advice, your travel insurance and the camp's exact location before you book. First book an open-jaw flight into Marrakech (RAK) and out of Fes (FEZ), then the tour; a shared three-day tour from Marrakech to Fes is listed from about USD 312 per person on TourRadar. In Marrakech, the Jardin Majorelle costs MAD 170 for standard admission and sells its tickets only online. For two people sharing, the seven days cost about MAD 20,900 on the ground, about MAD 10,500 per person: the tour, four riad nights, the airport taxi in Marrakech, the Marrakech tickets, meals on every day, a SIM card each and a 10% buffer. Flights and the transfer to Fes airport are extra.",
   "duration": "7 days / 6 nights: Marrakech 2, desert tour 2 (a night on the road, then a Merzouga desert camp), Fes 2",
   "base": "Nights 1–2 in the Marrakech medina; night 3 on the road at the stop the operator sets and night 4 in a camp in the Erg Chebbi dunes, both on the tour; nights 5–6 in the Fes medina",
   "season": "Best from March to May and from September to November. Summer days are very hot in the desert, and winter nights in the camp are cold, with snow possible on the Tizi n'Tichka.",
@@ -239,7 +239,7 @@
     "morocco-7-days-5"
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "sources": [
     {
       "label": "Visit Morocco (Moroccan National Tourist Office): Marrakech",
@@ -418,8 +418,8 @@
     {
       "label": "Government of Canada (travel.gc.ca): Morocco travel advice",
       "url": "https://travel.gc.ca/destinations/morocco",
-      "supports": "Canada advises against all travel within 20 km of the Algerian border.",
-      "checkedOn": "2026-11-28"
+      "supports": "Avoid all travel within 20 km of the border with Algeria (military presence, unstable security, the exact border is hard to locate); the border is closed.",
+      "checkedOn": "2026-11-29"
     }
   ],
   "review": {
@@ -431,9 +431,10 @@
       "English precheck claims pass (2026-11-28): answer gets Majorelle MAD 170 and El Badi MAD 100 and the Office des Changes MAD 2,000 dirham-banknote wording; cost section and hotel boxes get dated rates (Riyad El Cadi about USD 180 on KAYAK, Riad Laaroussa MAD 1,300–3,300 on its own page) and the TourRadar shared/private tour prices (USD 274/532, same as morocco-trip-cost; the listed tours run Fes to Marrakech); Marrakech–Ouarzazate 194 km / 3 h 45 added; cut unsourced details (Koutoubia to the west, Ait Ben Haddou riverbed and granary, Ziz valley, 'oldest and densest', Nejjarine caravanserai, tannery terraces, 'dusted with sugar', camp blankets); Quaraouiyin non-Muslim rule reworded as in the fes guide; harira 'traditionally eaten during Ramadan'; day 7 Casablanca train only (ONCF pages empty, Le360 states the Fes–Casablanca axis).",
       "Prechecked by Claude (Opus) on 2026-11-28: 79 claims (ok 28, fixed 9, softened 0, removed 0, unverifiable 0, general 42 - mostly day/night structure lines); voice rewritten (9 strings: answer, riad arrival, Marrakech day trips, day 3, Fes medina, day 7, food paragraph, cost section); cost section now gives a dated partial total for two (shared tour + four riad nights + Majorelle and El Badi = about MAD 12,400, USD at Bank Al-Maghrib 27 Nov 2026), meals, tour lunches, airport taxis and flights extra (no Fes meal prices published), so notes 1-2 are superseded; open: Fes-Casablanca Al Atlas train rests on a Le360 report (oncf.ma returned no text); TourRadar tours are listed Fes->Marrakech, the reverse direction is not shown on those pages; Laaroussa's MAD 1,300 is its lowest room (Brown/Hilal/Gaetan); KAYAK USD 180 is a 'deals from' rate.",
       "Consistency sweep 2026-11-28 (Claude): Quaraouiyin line attributes \"oldest university\" to Visit Morocco, the national tourist office; totals (MAD 12,400 for two, 6,200 each) and TourRadar USD 274 / 532 match morocco-trip-cost.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/morocco.md. Unreachable from here, never got around: oncf.ma and oncf-voyages.ma (connection reset), supratours.ma, onda.ma (403), whc.unesco.org (403), viator.com (403), balearia (403)."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/morocco.md. Unreachable from here, never got around: oncf.ma and oncf-voyages.ma (connection reset), supratours.ma, onda.ma (403), whc.unesco.org (403), viator.com (403), balearia (403).",
+      "Re-audit fix (Claude, 2026-11-29): Canada's 20 km Algerian-border warning (Merzouga and its camps) added to the short answer, so it comes before the first desert booking button; readers told to check the camp's exact location."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   }

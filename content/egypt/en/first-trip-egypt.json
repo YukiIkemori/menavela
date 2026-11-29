@@ -62,9 +62,9 @@
     },
     {
       "title": "Tickets and what the trip costs",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "paragraphs": [
-        "Admission to the Giza Pyramids site is EGP 700 for a foreign adult and EGP 350 for a foreign student. The separate Grand Egyptian Museum ticket is EGP 1,830 for a foreign adult from 1 November 2026, the price Egyptian Streets reported from the museum's board. In Luxor a foreign adult pays EGP 600 at Karnak, EGP 500 at Luxor Temple and EGP 750 for the Valley of the Kings; at Aswan, Philae is EGP 550 and Abu Simbel EGP 750. Tickets for the ministry's sites are sold on the official EgyMonuments platform, in the Experience Egypt app and at the site counters, all of which take Visa and Mastercard. Ministry tickets cannot be refunded or replaced if lost, so buy them for the day you will go.",
+        "Admission to the Giza Pyramids site is EGP 700 for a foreign adult and EGP 350 for a foreign student. The separate Grand Egyptian Museum ticket is EGP 1,830 for a foreign adult from 1 November 2026, the price Egyptian Streets reported from the museum's board. In Luxor a foreign adult pays EGP 600 at Karnak, EGP 500 at Luxor Temple and EGP 750 for the Valley of the Kings; at Aswan, Philae is EGP 550 and Abu Simbel EGP 750 on the ministry's list, or EGP 822 on the official booking site. Tickets for the ministry's sites are sold on the official EgyMonuments platform, in the Experience Egypt app and at the site counters, all of which take Visa and Mastercard. Ministry tickets cannot be refunded or replaced if lost, so buy them for the day you will go.",
         "Our [seven-day itinerary](egypt/egypt-7-days) comes to about EGP 42,600 per person, EGP 85,300 for two sharing, for six hotel nights, the two domestic flights, the Luxor–Aswan train, the ride from Cairo airport, three meals a day, every admission in its day plan and a 10% buffer. Add a seven-day eSIM (USD 32, about EGP 1,760, with the same buffer) and the week comes to about EGP 44,600 per person, EGP 89,200 for two. Taxis in Luxor and Aswan, the Luxor ferry, the Philae boat and a felucca are paid ride by ride, at prices you agree on the spot. The ten-day cruise route in our [trip-cost guide](egypt/egypt-trip-cost) comes to about EGP 90,900 per person on a budget, EGP 99,100 mid-range and EGP 141,800 in comfort, with every room, the cruise with its meals and temple tickets, the Cairo–Aswan flight, the car to Hurghada, the ride from Cairo airport, an eSIM, the Cairo tickets, a boat day and a 10% buffer. Meals off the ship bring the budget and mid-range trips to about EGP 94,700 and EGP 103,900 per person; taxis come on top."
       ]
     },
@@ -420,6 +420,12 @@
       "url": "https://atta.travel/resource/egypt-to-raise-single-entry-visa-fee-to-33-from-january-2027.html",
       "supports": "Press report (24 September 2026, citing a visa news site and an Egyptian travel agents' circular) of a change to Egypt's entry visa fees from 1 January 2027; the official e-visa prices had not been updated. Cited only for the existence of the report, not for any figure.",
       "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "EgyMonuments (official ticket platform): Abu Simbel",
+      "url": "https://egymonuments.com/details/AbuSimbel",
+      "supports": "Online prices EGP 822 foreign adult and EGP 445.50 foreign student; EGP 1,272 and EGP 670.50 on 22 February and 22 October (also on the booking page egymonuments.com/book-date/9); opens 06:00, last entry 16:00 in summer, winter and Ramadan.",
+      "checkedOn": "2026-11-29"
     }
   ],
   "review": {
@@ -438,7 +444,8 @@
       "Visa on arrival: nationalities from the Egyptian Consulate General London visa page; USD 30 at bank counters and the Cairo USD 36 QR code (card at terminals or cash at bank counters) from the German Foreign Office. FCDO dates the Cairo digital visa from 1 August 2026, Germany from 1 September 2026, so the guide gives no start date. Passport: FCDO and the e-visa portal say six months from arrival; the London consulate says six months beyond departure; the guide gives the stricter.",
       "Prechecked by Claude (Opus) on 2026-11-28: 75 claims (ok 57, fixed 15, softened 0, removed 1, unverifiable 0; general 18); voice rewritten; open: GEM price EGP 1,830 / 920 rests on Egyptian Streets (27 Oct 2026) only, credited in the text (visit-gem.com ticket page behind a bot wall); per-day range follows egypt-trip-cost's cruise model and differs in basis from egypt-7-days (sweep to reconcile); no domestic flight fares in this guide; no offers; no region map.",
       "Consistency sweep 2026-11-28: section 5 now says the per-day range is the ten-day cruise route and gives egypt-7-days' own total (EGP 39,900 per person) as a separate basis; FCDO wording \"the Nile Valley and the Nile Delta\".",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes (licences checked on each Commons file page), checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/egypt.md. Blocked, never got around: whc.unesco.org (403), viator.com (403), onda-style bot walls; Sinai, Siwa/Western Desert and Marsa Alam are outside this edition by decision."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes (licences checked on each Commons file page), checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/egypt.md. Blocked, never got around: whc.unesco.org (403), viator.com (403), onda-style bot walls; Sinai, Siwa/Western Desert and Marsa Alam are outside this edition by decision.",
+      "Re-audit fix (Claude, 2026-11-29): EG-07: Abu Simbel's official booking site egymonuments.com charges EGP 822 / 445.50 (1,272 / 670.50 on 22 Feb and 22 Oct) against the ministry list's 750 / 375 (1,200 / 600); both prices now given, cause of the difference unknown."
     ],
     "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",

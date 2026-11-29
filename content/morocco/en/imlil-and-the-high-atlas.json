@@ -23,10 +23,10 @@
       "title": "Where to sleep in Imlil and on the mountain",
       "paragraphs": [
         "Sleep in **Imlil** village or on the slopes just above it, so that the walks and the **Toubkal** climb start from your door.",
-        "On the mountain, two refuges stand below the summit: **Refuge Les Mouflons**, a private refuge at 3,207 m with dormitories, single and family rooms and hot showers, and the Neltner refuge at 3,106 m. Book the refuge night with your guide.",
+        "On the mountain, two refuges stand below the summit: **Refuge Les Mouflons**, a private refuge at 3,207 m with dormitories, single and family rooms and hot showers, and the Neltner refuge, also at 3,207 m. Book the refuge night with your guide.",
         "Kasbah du Toubkal, which runs the transfers and guided ascents priced in this guide, adds a 5% levy for the Imlil village association and Education For All to every invoice. Our [Morocco where-to-stay guide](morocco/where-to-stay-morocco) covers rooms for the Marrakech nights on either side."
       ],
-      "asOf": "2026-11-28"
+      "asOf": "2026-11-29"
     },
     {
       "title": "Climbing Toubkal: the route, the refuge and the guide",
@@ -178,7 +178,7 @@
   "stayProfile": "nature",
   "stayText": "Compare stays in {places}. Sleep in Imlil before the climb and book the refuge night with your guide.",
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "review": {
     "status": "published",
     "notes": [
@@ -189,9 +189,10 @@
       "Blind editor score not run.",
       "Prechecked by Claude (Opus) on 2026-11-28: 65 claims (ok 52, fixed 8, softened 3, removed 0, unverifiable 0; general 2); voice rewritten; scope rule: Kasbah du Toubkal (EUR 210) and Dar Imlil (EUR 135) room rates removed from the body and hotelBases (not a stay guide; the where-to-stay guide does not cover Imlil yet); open: legal guide requirement for Toubkal (no official page), no national park fee or refuge night price published, most prices rest on one business (Kasbah du Toubkal), Viator offer unchecked.",
       "Consistency sweep 2026-11-28 (Claude): scope rule: Kasbah du Toubkal and Dar Imlil room descriptions and the guest meal rates removed from the stay section; hotelBases are Imlil village and the Toubkal refuges (no hotelName); Refuge Les Mouflons kept as the climb's refuge (altitude and facilities only, the 15 km figure dropped because section 2 gives about 10 km to the refuges); the 5% levy kept because it applies to the transfer and ascent prices. Reviewer: decide whether naming the refuge is acceptable in a destination guide.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/morocco.md. Unreachable from here, never got around: oncf.ma and oncf-voyages.ma (connection reset), supratours.ma, onda.ma (403), whc.unesco.org (403), viator.com (403), balearia (403)."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/morocco.md. Unreachable from here, never got around: oncf.ma and oncf-voyages.ma (connection reset), supratours.ma, onda.ma (403), whc.unesco.org (403), viator.com (403), balearia (403).",
+      "Re-audit fix (Claude, 2026-11-29): Neltner refuge altitude corrected from 3,106 m to 3,207 m (operator page)."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   },
@@ -269,6 +270,12 @@
       "url": "https://www.kasbahdutoubkal.com/treks/strolls.html",
       "supports": "Mule trails around the valleys well contoured and kept in excellent condition; walk to Targa Imoula with shady orchards and walnut groves on route, 45 minutes walking time; trek to the Sanctuary of Sidi Chamharouch along the Reraya river past the village of Aremd (Aroumd), 4 hours return walking time; walks past terraces and through walnut groves in the Imane valley.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Refuge du Toubkal Louis Neltner (CAF Casablanca)",
+      "url": "https://www.toubkalrefuge.com/en/refuge",
+      "supports": "The Toubkal (Louis Neltner) refuge stands at 3,207 m, built in 1938 at the foot of the South Ighibi route, managed by the CAF section of Casablanca; Toubkal 4,167 m.",
+      "checkedOn": "2026-11-29"
     }
   ]
 }

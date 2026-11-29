@@ -24,10 +24,11 @@
       "paragraphs": [
         "Use one hotel per stop: **Amman for nights 1-2**, **Wadi Musa for nights 3-4**, **a Wadi Rum camp for night 5** and **the Dead Sea for night 6**. Days 3, 5 and 6 are driving days, and day 7 ends at the airport, not at another hotel. The loop starts and ends at Queen Alia International Airport (AMM), so one hire car covers it.",
         "The hotels are mid-range. Toledo Hotel is a four-star hotel at 37 Al Razi Street in Jabal Al-Hussein, a ten-minute walk from Abdali Boulevard. Petra Moon Hotel is on Tourism Street in Wadi Musa, moments from the entrance to Petra. Holiday Inn Resort Dead Sea has a private beach on the Dead Sea Road. In Wadi Rum the night is part of the tour, as described under day 5. Toledo Hotel lists Deluxe Doubles from JOD 60 a night on its own site; the [where-to-stay guide](jordan/where-to-stay-jordan) gives rates for the other hotels.",
-        "Drive yourself. JETT runs one coach a day each way between Amman's Abdali station and Petra. JETT runs no Wadi Rum service; a private shuttle (the Rum Bus) and taxis link Wadi Musa and Wadi Rum. JETT has no coach between Wadi Rum and the Dead Sea. The UK government asks British drivers for their licence and a 1949 International Driving Permit, and every car must carry a fire extinguisher and a warning triangle. Plan every drive for daylight: France advises against driving at night, especially on the Desert Highway and the Dead Sea road, and the UK warns against unlit roads after dark. The [transport guide](jordan/transport-jordan) covers buses, taxis and the rules of the road.",
+        "Drive yourself. JETT runs one coach a day each way between Amman's Abdali station and Petra. JETT has no coach between Petra and Wadi Rum; a private shuttle (the Rum Bus) and taxis link Wadi Musa and Wadi Rum. JETT has no coach between Wadi Rum and the Dead Sea. The UK government asks British drivers for their licence and a 1949 International Driving Permit, and every car must carry a fire extinguisher and a warning triangle. Plan every drive for daylight: France advises against driving at night, especially on the Desert Highway and the Dead Sea road, and the UK warns against unlit roads after dark. The [transport guide](jordan/transport-jordan) covers buses, taxis and the rules of the road.",
         "Buy the **Jordan Pass** online before you fly. The Wanderer pass (JOD 70) includes one day at Petra, Jerash, the Amman Citadel, Kerak Castle and the Wadi Rum entrance, and waives the JOD 40 visa fee if you buy it before arrival and stay at least three nights in Jordan, as the UK government advises (the pass site's own minimum is two nights, three days); the [entry guide](jordan/entry-jordan) has the visa rules by nationality. Mount Nebo (JOD 3) and St George's Church in Madaba are not in the pass, and you buy their tickets separately.",
         "Germany advises against non-essential travel to the rest of Jordan, and France advises against some places near this route except for an imperative reason: days 5 and 6 say what that means for Wadi Rum and the Dead Sea. [Health and safety](jordan/health-and-safety-jordan) compares each government's advice."
-      ]
+      ],
+      "asOf": "2026-11-29"
     },
     {
       "title": "Days 1-2: Amman, the Citadel and Jerash",
@@ -144,7 +145,7 @@
     },
     {
       "q": "Can I do this route without a car?",
-      "a": "Only in part. JETT runs one coach a day from Amman to Petra, leaving Abdali at 06:30. JETT runs no Wadi Rum service; a private shuttle (the Rum Bus) and taxis link Wadi Musa and Wadi Rum. The Rum Bus picks up at Wadi Musa hotels between 06:00 and 06:30 and reaches Rum village around 09:00 for JOD 10 a person; a taxi costs JOD 40 per car and takes about 2 hours. JETT has no coach from Wadi Rum to the Dead Sea, so without a car you need a private driver for that leg."
+      "a": "Only in part. JETT runs one coach a day from Amman to Petra, leaving Abdali at 06:30. JETT has no coach between Petra and Wadi Rum; a private shuttle (the Rum Bus) and taxis link Wadi Musa and Wadi Rum. The Rum Bus picks up at Wadi Musa hotels between 06:00 and 06:30 and reaches Rum village around 09:00 for JOD 10 a person; a taxi costs JOD 40 per car and takes about 2 hours. JETT has no coach from Wadi Rum to the Dead Sea, so without a car you need a private driver for that leg."
     },
     {
       "q": "Which Jordan Pass do I need?",
@@ -249,7 +250,8 @@
       "Dishes in the food box rest on the jordan-food guide and the Wadi Rum Nomads camp page (zarb); descriptions of falafel, knafeh and mansaf are general and should be aligned with jordan-food.",
       "Prechecked by Claude (Opus) on 2026-11-28: 106 claims (ok 66, fixed 22, softened 2, removed 3, unverifiable 2, general 38; fixed/softened/removed are round-1 and round-2 resolutions now replaced by ok sentences); voice rewritten (answer, advisory in the shared canonical wording, Petra by Night 'it', day 2, 5 and 6 sentences split for translation, duplicate closing-time caution cut, Kerak 14:00 softened to 'early afternoon'); budget now all-in like jordan-trip-cost: rooms (Toledo own-site from-rate JOD 60, KAYAK average weeknight Petra Moon USD 107 and Holiday Inn USD 139), KAYAK medium car USD 51/day, fuel, food, tickets, tour, SIMs, buffer = about JOD 1,390 for two, 700 each, plus London flight GBP 350-650 (supersedes the earlier hotel-rate and car notes); Hisham Hotel replaced by Toledo Hotel (no own site, address only on booking sites), Petra Moon address Tourism Street and Holiday Inn 'Dead Sea Road, Dead Sea' from the hotels' own pages; open: food JOD 25/day and Jerash 3-4 hours are unsourced estimates, jordan-trip-cost mid-range still names Hisham Hotel (JOD 690 each vs 700 here), the 900 km / 76 l fuel figure is our estimate, and the reviewer should confirm whether France's border zone with the Palestinian territories reaches the Dead Sea hotels.",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, Phase B fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/jordan.md. Blocked, never got around: travel.state.gov, wadirum.jo, whc.unesco.org, customs.gov.jo, jerashfestival.jo, custodia.org.",
-      "Superseded: the USD 51/day car note above is older; the reviewed text uses KAYAK's highest listed price, about USD 22 a day."
+      "Superseded: the USD 51/day car note above is older; the reviewed text uses KAYAK's highest listed price, about USD 22 a day.",
+      "Re-audit fix (Claude, 2026-11-29): \"JETT runs no Wadi Rum service\" narrowed to no Petra–Wadi Rum coach (JETT lists an Aqaba–Wadi Rum route)."
     ],
     "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
@@ -379,8 +381,8 @@
     {
       "label": "JETT: live schedule",
       "url": "https://www.jett.com.jo/api/v2/live-schedule",
-      "supports": "Daily coach between Amman (Abdali) and Petra in each direction, Abdali 06:30 to Petra 10:30 and Petra 17:00 to Abdali 21:00; routes Aqaba-Wadi Rum and Dead Sea-Abdali; no Petra-Wadi Rum or Wadi Rum-Dead Sea route.",
-      "checkedOn": "2026-11-28"
+      "supports": "Daily coach between Amman (Abdali) and Petra in each direction, Abdali 06:30 to Petra 10:30 and Petra 17:00 to Abdali 21:00; routes Aqaba-Wadi Rum and Dead Sea-Abdali; no Petra-Wadi Rum or Wadi Rum-Dead Sea route. Re-audit 2026-11-29: No Petra–Wadi Rum or Wadi Rum–Dead Sea route; an Aqaba–Wadi Rum route is listed (JOD 5).",
+      "checkedOn": "2026-11-29"
     },
     {
       "label": "Jordan Pass: FAQs",

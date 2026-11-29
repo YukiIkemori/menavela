@@ -119,9 +119,9 @@
    "paragraphs": [
     "A 2025 decree raises the fees to USD 10 for the Giftun Islands and USD 15 for Dolphin House, but its start has been postponed to mid-December 2026, so ask the boat company which fee applies on your date and whether its price includes it. A liveaboard may collect the park and port fees on board, as Master Liveaboards does.",
     "Buy diving insurance as well as travel insurance with medical cover and repatriation, and do not dive below the depth limit in your policy: going deeper invalidates the cover. Recompression chambers serve the mainland coast at Hurghada (two), El Gouna, Safaga and Marsa Alam. Shark attacks are rare but have happened in the Red Sea, so follow the dive centre's instructions. Treat coral cuts seriously, since they infect easily, and never break or take coral: Egypt protects it and punishes damage. Our [health and safety guide](egypt/health-and-safety-egypt) covers hospitals, insurance and the emergency numbers.",
-    "Plan the flight home around your last dive. The Divers Alert Network recommends at least 12 hours between a single no-decompression dive and a flight, and at least 18 hours after several days of repeated diving, so a dive week ends with a dry day by the pool or a snorkel."
+    "Plan the flight home around your last dive. For divers without symptoms, the Divers Alert Network recommends at least 12 hours between a single no-decompression dive and a flight. After more than one dive in a day, or several days of diving, it recommends at least 18 hours, and after dives that needed decompression stops at least 24 hours. A normal boat day has two dives, so count 18 hours. The simplest plan is a dry last day by the pool or a snorkel."
    ],
-   "asOf": "2026-11-28"
+   "asOf": "2026-11-29"
   },
   {
    "title": "Sharm el-Sheikh and Dahab: what the travel advice says",
@@ -168,7 +168,7 @@
   },
   {
    "q": "How long should I wait to fly after diving?",
-   "a": "The Divers Alert Network recommends at least 12 hours after a single no-decompression dive and at least 18 hours after several days of diving, so keep the last day before your flight free of dives."
+   "a": "If you have no symptoms, the Divers Alert Network recommends at least 12 hours after a single no-decompression dive, at least 18 hours after two or more dives in a day or several days of diving, and at least 24 hours after dives with decompression stops. A two-dive boat day needs 18 hours, so keep the last day before your flight free of dives."
   }
  ],
  "offers": [
@@ -208,7 +208,7 @@
   "red-sea-diving-egypt-5"
  ],
  "publishedAt": "2026-11-28",
- "modifiedAt": "2026-11-28",
+ "modifiedAt": "2026-11-29",
  "sources": [
   {
    "label": "Experience Egypt (Egyptian Tourism Authority): Hurghada",
@@ -273,8 +273,8 @@
   {
    "label": "Divers Alert Network: guidelines for flying after diving",
    "url": "https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/",
-   "supports": "A minimum surface interval of 12 hours recommended after a single no-decompression dive and of 18 hours after multi-day repetitive diving; substantially longer after dives with compulsory decompression.",
-   "checkedOn": "2026-11-28"
+   "supports": "For divers without symptoms: at least 12 hours after a single no-decompression dive; at least 18 hours after multiple dives per day or multiple days of diving; at least 24 hours after dives requiring decompression stops.",
+   "checkedOn": "2026-11-29"
   },
   {
    "label": "Master Liveaboards: Brothers, Daedalus and Elphinstone",
@@ -377,6 +377,12 @@
    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/jordanie/conseils-aux-voyageurs-securite",
    "supports": "Updated 30 October 2026: the city of Aqaba and its surroundings advised against except for an imperative reason.",
    "checkedOn": "2026-11-28"
+  },
+  {
+   "label": "Divers Alert Network: traveler's medical guide, snorkeling and scuba diving",
+   "url": "https://dan.org/health-medicine/travelers-medical-guide/travel-related-injuries/water-related-injuries-snorkeling-and-scuba-diving/",
+   "supports": "Divers without DCI symptoms: preflight surface interval of at least 12 hours after a single no-decompression-stop dive, at least 18 hours after multiple dives per day or multiple days of diving, at least 24 hours after dives requiring decompression stops.",
+   "checkedOn": "2026-11-29"
   }
  ],
  "review": {
@@ -402,9 +408,10 @@
    "Sinai: kept as advice only (no dive sites, fees or liveaboard routes in Sinai waters); each government's wording re-read and matches. Aqaba: linked only with France's advice (Jordan page updated 30 October 2026).",
    "Offers checked 2026-11-28 by search only (viator.com not opened): d800-108808P14 ('Hurghada: Red Sea Diving for Certified Divers') removed - no search result ties the product code to the title; d25556-36809P115 kept, retitled 'Marsa Alam: Snorkeling at Abu Dabbab Beach' after a reseller listing of code 36809p115 under 'Marsa Alam: Snorkeling at Abu Dabab Beach' (the 'guided morning' wording was not confirmed); the Giftun offer is the reviewed hurghada product.",
    "Photos checked 2026-11-28: all five -800.webp files viewed (Middle Reef from a boat's bow, anthias on the Elphinstone wall, a dugong on seagrass, liveaboards at Small Brother, a green turtle at Abu Dabbab); licence, sha1 and templates read through the Commons API (CC BY 2.0, CC BY-SA 4.0, CC BY-SA 3.0 x3; no FoP, personality or deletion template); no reuse in any of the seven photos.json ledgers (sha1, sha256, dhash and source compared). The Elphinstone file sits in an odd Wiki Loves Earth England category; its title and description say Elphinstone Reef, Egypt.",
-   "Blind editor read (briefs/editor.md, by the verifier, no worker): 7.5/10 before fixes (Elphinstone error, unsourced transfer and railway lines, thin reef descriptions, boat safety said in two places, unattributed business claims); after the fixes, checked against that list: 8.5/10. Open polish: no Marsa Alam dive-centre price or airport transfer time; Abu Dabbab appears only in the offer and a caption; Safaga's reefs are not named."
+   "Blind editor read (briefs/editor.md, by the verifier, no worker): 7.5/10 before fixes (Elphinstone error, unsourced transfer and railway lines, thin reef descriptions, boat safety said in two places, unattributed business claims); after the fixes, checked against that list: 8.5/10. Open polish: no Marsa Alam dive-centre price or airport transfer time; Abu Dabbab appears only in the offer and a caption; Safaga's reefs are not named.",
+   "Re-audit fix (Claude, 2026-11-29): EG-04: flying-after-diving now gives all three DAN intervals (12 h single no-stop dive; 18 h multiple dives in a day or multiple days; 24 h decompression dives) and says a two-dive boat day means 18 hours."
   ],
-  "factCheckedOn": "2026-11-28",
+  "factCheckedOn": "2026-11-29",
   "photosApprovedOn": "2026-11-28",
   "offersCheckedOn": "2026-11-28"
  }

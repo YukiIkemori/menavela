@@ -77,10 +77,10 @@
     },
     {
       "title": "Customs: cash, cameras, drones and medicines",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "paragraphs": [
         "You may carry up to EGP 5,000 in Egyptian pounds into or out of the country. There is no limit on foreign currency, but you must declare more than USD 10,000, or the equivalent, on arrival; amounts above that can be taken out again only if they were declared. The [money guide](egypt/money-egypt) covers cards, ATMs and how much cash to carry.",
-        "Declare high-value electronics and recording equipment on arrival. Drones may not be brought in without prior permission from Egypt's civil aviation authority: customs confiscate them, and owners can be arrested and prosecuted. Without clearance from the telecommunications ministry, satellite phones, radio equipment and walkie-talkies are likely to be seized. The same applies to diving drones, telescopes and some GPS devices.",
+        "Declare high-value electronics and recording equipment on arrival. Drones may not be brought in without prior approval from Egypt's Ministry of Defence. Since a customs circular of January 2026, customs release a drone to no one without it, private travellers included. Drones without approval are confiscated, and owners can be arrested and prosecuted. Flying one needs a separate permit from the civil aviation ministry, which you can apply for only after the Ministry of Defence has approved it. Without clearance from the telecommunications ministry, satellite phones, radio equipment and walkie-talkies are likely to be seized. The same applies to diving drones, telescopes and some GPS devices.",
         "Carry prescription medicines in their original packaging with the original prescription, and no more than three months' supply. Egyptian authorities seize narcotic and psychotropic medicines even with a prescription, so ask your doctor about alternatives before you travel.",
         "Leaving Egypt, you may not export antiquities, coral, shells or petrified wood, even if a shop sold them to you openly."
       ]
@@ -89,9 +89,10 @@
       "title": "Health rules at the border",
       "paragraphs": [
         "Egypt asks for a yellow fever vaccination certificate from travellers aged nine months or older who arrive from a country with yellow fever risk or from Eritrea, Rwanda, Somalia, Tanzania or Zambia, or who spent more than 12 hours in transit there; without it you can be held in quarantine for up to six days. Arriving directly from Europe, you need no certificate.",
-        "Travellers arriving from the Democratic Republic of the Congo, Kenya, Niger or Syria must show a polio vaccination given between 12 months and four weeks before entry, recorded in the international vaccination certificate.",
+        "Germany's travel advice says that travellers arriving from the Democratic Republic of the Congo, Kenya, Niger or Syria must show a polio vaccination given between 12 months and four weeks before entry, recorded in the international vaccination certificate. The list changes with polio outbreaks, and sources differ: an EgyptAir notice of 2024 also named Afghanistan, Pakistan, Malawi, Mozambique and Madagascar, for residents and for visitors who stayed more than four weeks. If you have spent time in a country with polio cases, check the current rule with your airline or an Egyptian embassy before you fly.",
         "For recommended vaccinations, heat, water and travel insurance, see the [health and safety guide](egypt/health-and-safety-egypt)."
-      ]
+      ],
+      "asOf": "2026-11-29"
     },
     {
       "title": "Before you fly: a short checklist",
@@ -159,7 +160,8 @@
       "Inline links target transport-egypt, money-egypt and health-and-safety-egypt, written in parallel by other writers; if a target is missing at review, drop the link.",
       "Prechecked by Claude (Opus) on 2026-11-28: 91 claims (ok 74, general 17; fixed 11 over two rounds, softened 0, removed 0, unverifiable 0); voice rewritten; open: the Cairo digital visa's cash option at bank counters rests only on the German Foreign Office (FCDO says card only) and is attributed in the text, as in the other Egypt guides; the earlier notes that no page says whether US citizens can buy a visa on arrival, and that only Cairo and Sharm el-Sheikh sell it, are superseded by the Egyptian consulate in London (visa on arrival at any Egyptian port of entry for the nationalities listed); the 'Cross-guide' note on money-egypt is settled by the shared FCDO/German Foreign Office wording; 'e-visas valid for up to three months' no longer says 'from issue' (FCDO gives no start point); e-visa length of stay still unpublished.",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes (licences checked on each Commons file page), checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/egypt.md. Blocked, never got around: whc.unesco.org (403), viator.com (403), onda-style bot walls; Sinai, Siwa/Western Desert and Marsa Alam are outside this edition by decision.",
-      "2026-11-29 corrections: Aqaba-Nuweiba ferry given as daily, as on AB Maritime's home page and in jordan/aqaba (the operator's FAQ page still says 'regular weekly schedule'); home-page source added; the reader is still told to check the sailing."
+      "2026-11-29 corrections: Aqaba-Nuweiba ferry given as daily, as on AB Maritime's home page and in jordan/aqaba (the operator's FAQ page still says 'regular weekly schedule'); home-page source added; the reader is still told to check the sailing.",
+      "Re-audit fix (Claude, 2026-11-29): EG-01: drone import needs Ministry of Defence approval (Customs circular 2/2026 of 10 Jan 2026, also for individuals); civil aviation gives the flight permit only after that (civilaviation.gov.eg FAQ). EG-08: polio list attributed to Germany, with the EgyptAir 2024 list and a check-with-airline line, because the lists differ and change."
     ],
     "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
@@ -248,6 +250,24 @@
       "label": "Adventure Travel Trade Association (trade press report): Egypt visa fee change from January 2027",
       "url": "https://atta.travel/resource/egypt-to-raise-single-entry-visa-fee-to-33-from-january-2027.html",
       "supports": "Press report (24 September 2026, citing a visa news site and an Egyptian travel agents' circular) of a change to Egypt's entry visa fees from 1 January 2027; the official e-visa prices had not been updated. Cited only for the existence of the report, not for any figure.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Egyptian Customs Authority: import control circular No. 2 of 2026 (Arabic)",
+      "url": "https://customs.gov.eg/Upload/ECAAdminace/ECAAdminace564187397.pdf",
+      "supports": "Dated 10 January 2026: customs may not release drones to any ministry, authority, company or private or natural person except after Ministry of Defence approval; tighter inspection against unlawful import.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Ministry of Civil Aviation: FAQ (Arabic)",
+      "url": "https://www.civilaviation.gov.eg/Moca/FAQ",
+      "supports": "To bring a drone from abroad for personal use, apply to the Ministry of Defence (mod.gov.eg); after its approval, apply at the civil aviation ministry's customer service centre for a drone flight permit.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "EgyptAir: health requirements for passengers (2024 notice)",
+      "url": "https://www.egyptair.com/en/about-egyptair/news-and-press/Pages/Yellow%20Fever%20Requirements%20for%20passengers%20.aspx",
+      "supports": "Notice dated 3 October 2024: countries with risk of poliovirus Afghanistan, Malawi, Mozambique, Pakistan, Madagascar, DR Congo; residents and visitors of more than 4 weeks need a bOPV or IPV dose 4 weeks to 12 months before travel to Egypt, recorded on an international certificate.",
       "checkedOn": "2026-11-29"
     }
   ],

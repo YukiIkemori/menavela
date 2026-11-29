@@ -22,11 +22,11 @@
     {
       "title": "Day 1: Tangier, the Grand Socco and the Kasbah",
       "paragraphs": [
-        "**Day 1 — arrive in Tangier.** From Ibn Battouta airport take a taxi into the city and agree the fare before you set off. From the ferry port of Tanger Med, outside the city, taxis, buses and trains run into Tangier. Leave your bags, walk to the **Grand Socco**, the great square at the foot of the Kasbah walls, and climb through the lime-washed lanes of the medina to the **Kasbah**, the fortress that stands over it.",
+        "**Day 1 — arrive in Tangier.** From Ibn Battouta airport take a taxi into the city and agree the fare before you set off. From the ferry port of Tanger Med, outside the city, taxis and ALSA buses run into Tangier from the maritime station. The port also has a railway station, but check ONCF for a train on your date before you rely on one. Leave your bags, walk to the **Grand Socco**, the great square at the foot of the Kasbah walls, and climb through the lime-washed lanes of the medina to the **Kasbah**, the fortress that stands over it.",
         "The **Kasbah Museum of Mediterranean Cultures** fills the old Dar el-Makhzen, the sultan's palace on the east side of the Kasbah, built in 1737–1738 around a courtyard with a large garden. Its archaeological and ethnographic collections tell the story of Tangier and the Mediterranean. It opens daily from 10:00 to 18:00 except Tuesday, and adults over 18 pay MAD 30. End the day with a mint tea at the **Café Hafa**, where Sean Connery and the Rolling Stones once drank theirs. Sleep in Tangier, night 1.",
         "If you land early, take a taxi out to **Cape Spartel** and the **Caves of Hercules**, cut into the granite of the cape where it meets the Atlantic."
       ],
-      "asOf": "2026-11-28"
+      "asOf": "2026-11-29"
     },
     {
       "title": "Days 2–3: Chefchaouen, the blue town of the Rif",
@@ -237,7 +237,7 @@
     "northern-morocco-7-days-5"
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "sources": [
     {
       "label": "Visit Morocco (ONMT): Tangier",
@@ -266,8 +266,8 @@
     {
       "label": "Tanger Med Port Authority: passengers",
       "url": "https://www.tangermedport.com/en/activities/passengers/",
-      "supports": "Taxi, bus and train services to and from Tangier; railway station and bus station at the ferry terminal.",
-      "checkedOn": "2026-11-28"
+      "supports": "Taxi, bus and train services listed for pedestrian passengers to and from Tangier; railway station and bus station at the ferry terminal (no current train departure verified).",
+      "checkedOn": "2026-11-29"
     },
     {
       "label": "CTM: Tangier–Chefchaouen by coach",
@@ -496,6 +496,12 @@
       "url": "https://www.darelkebira.com/restaurant/",
       "supports": "Restaurant at Rue des Consuls, 1 Impasse Belghazi, Rabat medina; full meal (starter, main course, dessert) 300 dh; veal or chicken tajine with prunes and almonds.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Tanger Med Passagers: arriving at Tanger Med",
+      "url": "https://www.tangermed-passagers.com/en/my-trip/to-tanger-med",
+      "supports": "Pedestrians take the shuttle bus to the maritime station for customs; onward by taxi or by ALSA urban bus from the maritime station.",
+      "checkedOn": "2026-11-29"
     }
   ],
   "review": {
@@ -517,9 +523,10 @@
       "Fixes 2026-11-28: CTM Tangier–Chefchaouen fare MAD 50 -> MAD 55 (route summary box 'A partir de : 55 dh'; the body text says 50 and gives departures 12:15–15:15 against the box's 08:15–20:15 and '+4 départs', so no count or time is quoted); 'four coaches a day' cut; Cape Spartel moved from 'a free morning before the coach' to day 1; coach search now Chefchaouen to Fes; Fes–Rabat 207 km, about 2 h 16 added (Visit Morocco Fez, as in rabat); advisories restated exactly (France: Rif caution, secondary roads at night, no stops by day, east–west Tetouan–Chefchaouen road flows easily; Germany: do not travel the Rif mountains alone); Dar Jamai fee 'adults over 18'; Dar Rif note from KAYAK (rooftop terrace, Medina 81 yd, Kasbah Museum 322 yd; 'small' cut). Budget unchanged at about MAD 6,100 (coach now 2 x 55).",
       "Unsourced descriptions: cut where no official page was found (Bou Inania 'marble, carved stucco and cedar', Attarine finish, tannery vats and leather-shop terraces, al-Qarawiyyin courtyard view, 'no cars' in Fes el-Bali, Fes el-Jdid palace gates, Volubilis basilica and plateau, madrasa tickets 'sold at the door', Rif goat's cheese, the Tangier sea bream tagine). Replaced with Visit Morocco wording where it exists (Chefchaouen medina, Fes craftsmen, Volubilis mosaics, columns and oil presses, Tangier grilled fish). Kept as route advice without a page, as in the reviewed chefchaouen guide: the Ras el Ma walk to the Spanish Mosque at sunset and the torch.",
       "Meals stay out of the total: no Tangier, Chefchaouen or Fes restaurant on the route publishes menu prices (Riad Laaroussa bistro and Café Clock Fes pages show none) and the edition's only daily food figure is built from Marrakech menus, which the local-price rule forbids here. The one local figure, Dar El Kebira's MAD 300 full dinner in Rabat (darelkebira.com/restaurant, read 2026-11-28), is given beside the total and in the food box (it replaces Dinarjat, which publishes no price). Still without an official figure: TNG to the city, Volubilis hours (the e-services footer '9h-17h' is site-wide, not used), the Chellah fee, a day driver, Meknes trains.",
-      "Offers checked by search only (viator.com not opened): 32300P2 'Fez Medina 4-Hour Guided Walking Tour' and d26851-12179P17 'Private Cultural Walking Tour of Rabat with Licensed Tour Guide' (code and title together on AAA TripCanvas and a viator partner URL). No viator.com product found for Tangier–Chefchaouen or Fes–Rabat via Volubilis (only booking.com, AAA, lokalee, daytrip). Photos: all five opened; Commons API 2026-11-28: licences CC BY-SA 2.0/4.0 as recorded, SHA-1 match, no FoP/NoFoP template, categories place each (Bab Mansour in Meknes; Grand Socco; Kasbah Museum of Tangier; Buildings in Chefchaouen; Volubilis); no source, SHA-1, file hash or dHash shared with any of the 7 photos.json ledgers. The Kasbah Museum courtyard shows an antique bronze and a wall map as background."
+      "Offers checked by search only (viator.com not opened): 32300P2 'Fez Medina 4-Hour Guided Walking Tour' and d26851-12179P17 'Private Cultural Walking Tour of Rabat with Licensed Tour Guide' (code and title together on AAA TripCanvas and a viator partner URL). No viator.com product found for Tangier–Chefchaouen or Fes–Rabat via Volubilis (only booking.com, AAA, lokalee, daytrip). Photos: all five opened; Commons API 2026-11-28: licences CC BY-SA 2.0/4.0 as recorded, SHA-1 match, no FoP/NoFoP template, categories place each (Bab Mansour in Meknes; Grand Socco; Kasbah Museum of Tangier; Buildings in Chefchaouen; Volubilis); no source, SHA-1, file hash or dHash shared with any of the 7 photos.json ledgers. The Kasbah Museum courtyard shows an antique bronze and a wall map as background.",
+      "Re-audit fix (Claude, 2026-11-29): Tanger Med onward transport: taxis and ALSA buses confirmed by the port passenger page; train left as a check-ONCF option (no current departure verified)."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   }

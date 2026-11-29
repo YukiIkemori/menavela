@@ -37,9 +37,9 @@
       "title": "Changing money",
       "paragraphs": [
         "US dollars and euros are the easiest currencies to change. Major banks, exchange offices and most hotels change money, and there are exchange counters at the airports and at the land borders. Avoid street money-changers. Declare cash and valuables worth more than JOD 10,000 on Jordan Customs' cross-border declaration form when you arrive.",
-        "The single-entry visa costs JOD 40, paid in Jordanian dinars, and allows a stay of one month. The airports have exchange counters and ATMs, and Germany says a card is usually accepted too. If you are not using a Jordan Pass, withdraw or change the JOD 40 before you queue. The [entry guide](jordan/entry-jordan) explains when the Jordan Pass replaces the visa fee."
+        "The single-entry visa costs JOD 40, paid in Jordanian dinars. Visitors now get a stay of three months, stamped at the border. The airports have exchange counters and ATMs, and Germany says a card is usually accepted too. If you are not using a Jordan Pass, withdraw or change the JOD 40 before you queue. The [entry guide](jordan/entry-jordan) explains when the Jordan Pass replaces the visa fee."
       ],
-      "asOf": "2026-11-28"
+      "asOf": "2026-11-29"
     },
     {
       "title": "Cards: where they work",
@@ -59,10 +59,10 @@
     },
     {
       "title": "What you pay in cash",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "paragraphs": [
         "**Departure tax:** JOD 10 in cash at every land border when you leave; there is none at the airports.",
-        "**Taxis:** yellow taxis have meters, which are not always used after 23:00; white service taxis are shared and usually run on fixed routes. At Queen Alia airport, taxi fares are fixed by the Land Transport Regulatory Commission and posted at the stands; the Jordan Tourism Board puts the ride to downtown Amman at about JOD 15 and 30 to 45 minutes. The Jordan Tourism Board lists the Sariyah Airport Express bus at JOD 3, so keep small dinar notes for the first ride. The [transport guide](jordan/transport-jordan) covers the buses and taxis between towns.",
+        "**Taxis:** yellow taxis have meters, which are not always used after 23:00; white service taxis are shared and usually run on fixed routes. At Queen Alia airport, taxi fares are fixed by the Land Transport Regulatory Commission and posted at the stands; the regulator's published table gives JOD 21.50 to downtown Amman, Jabal Amman and Jabal al-Hussein, but the fare at the stand is the one that counts. The Sariyah Airport Express bus costs JOD 3.40 and takes Visa cards; keep small dinar notes as well. The [transport guide](jordan/transport-jordan) covers the buses and taxis between towns.",
         "**Souks, street food and small shops:** cash in dinars, ideally small notes.",
         "**Fines:** the UK says police issue on-the-spot fines of JOD 15 to 150 for traffic offences."
       ]
@@ -171,7 +171,7 @@
     {
       "label": "UK FCDO: Jordan entry requirements",
       "url": "https://www.gov.uk/foreign-travel-advice/jordan/entry-requirements",
-      "supports": "Departure tax of JOD 10 in cash at all land borders; usually ATMs at the border.",
+      "supports": "Departure tax of JOD 10 in cash at all land borders; usually ATMs at the border. Re-audit 2026-11-29: Single-entry visit visa JOD 40, valid for 3 months; can be extended online for up to 6 months; HIV test for stays over 30 days.",
       "checkedOn": "2026-11-29"
     },
     {
@@ -221,6 +221,24 @@
       "url": "https://international.visitjordan.com/page/23/airports/",
       "supports": "Queen Alia International Airport 35 km south of Amman; taxi to downtown Amman about 30-45 minutes and about JOD 15; shuttle buses every half-hour. Sariyah bus ticket JOD 3.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Jordan Ministry of Interior: three-month stay granted at the border (news, Arabic)",
+      "url": "https://moi.gov.jo/AR//NewsDetails/وزارة_الداخلية_تقرر_منح_الأجانب_القادمين_إلى_المملكة_إقامة_لمدة_ثلاثة_أشهر_بدلا_من_شهر_واحد",
+      "supports": "Foreigners entering at border posts are granted a temporary stay of three months instead of one month, recorded in the passport at the border, except those entering on a work visa; previously one month plus a two-month extension at a police station.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Sariyah Express: Airport Express",
+      "url": "https://sariyahexpress.com/airport-express/",
+      "supports": "Ticket JOD 3.4 for passengers, Visa payment available; timetable on the page; hourly on Fridays.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Land Transport Regulatory Commission: airport taxi fares (Arabic PDF)",
+      "url": "https://epayment.ltrc.gov.jo/sites/default/files/tksy_lmtr_1.pdf",
+      "supports": "Fixed airport taxi fare JOD 21.5 to Greater Amman (downtown, Jabal Amman, Jabal al-Hussein and other districts), JOD 19 to Sahab, Khirbet, Naour, Yadouda and Marj al-Hamam; PDF dated February 2018.",
+      "checkedOn": "2026-11-29"
     }
   ],
   "publishedAt": "2026-11-28",
@@ -240,7 +258,8 @@
       "No CliQ/local wallet section: no official page read on whether visitors can use CliQ. Petra fee JOD 50 is the petra guide's shared fact (cited here from the JTB fee list).",
       "Prechecked by Claude (Opus) on 2026-11-28: 57 claims (ok 39, fixed 7, softened 1, removed 0, unverifiable 0; 10 general); voice rewritten (12 strings: sentences split for translation, JETT fare set to the sweep wording JOD 10 a seat / JOD 11 per adult online, Jordan Pass waiver 'two whole nights (three days)', unsourced 'camps and taxis want cash' and Uber cash/card detail dropped); open: no daily or trip budget here by scope (links jordan-trip-cost), dynamic-currency-conversion and service-charge advice unsourced (general), JETT fare read from JETT's booking API (saved in .work/precheck/jordan/pages), Petra JD 50 is the staying-overnight rate.",
       "Consistency sweep 2026-11-28: cash declaration now leads with the Jordan Customs JOD 10,000 notice and gives Germany's JOD 15,000 second, word for word as entry-jordan; JETT table row 'per adult'.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, Phase B fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/jordan.md. Blocked, never got around: travel.state.gov, wadirum.jo, whc.unesco.org, customs.gov.jo, jerashfestival.jo, custodia.org."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, Phase B fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/jordan.md. Blocked, never got around: travel.state.gov, wadirum.jo, whc.unesco.org, customs.gov.jo, jerashfestival.jo, custodia.org.",
+      "Re-audit fix (Claude, 2026-11-29): visa stay three months at the border (MoI, UK); airport taxi now the LTRC fixed-fare table (JOD 21.50 to downtown) with the stand as the check, Sariyah JOD 3.40 with Visa (operator page) instead of the Jordan Tourism Board estimates."
     ],
     "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",

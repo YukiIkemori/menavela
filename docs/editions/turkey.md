@@ -516,3 +516,15 @@ Claude fixed translation errors that the batch-2 reviewers found in already-revi
 Stage `public`: every English guide and every reviewed overlay marked `published` in all 15 languages at once
 (Yuki, 2026-11-29: no weekly batches). Travel advice re-read the same day (UK, Germany, France, Canada; the US
 site blocks scripts): no change since 2026-11-28. Live checks: see the publish PR.
+
+## 2026-11-29 Codex independent re-audit fixes
+
+Claude checked each Türkiye finding of Codex's re-audit (run on 5bdb8c9e, before launch) against official pages and fixed the English only (overlays not touched: the changed strings need a translation refresh).
+- Entry: 90 days in any 180 is the MFA general rule for every passport (entry-turkey answer, s0, s2, FAQ 0); the e-Visa step sends readers to the nationality list first, with mission-only visas (Nauru, visa.gov.tr) (s1p0, FAQ 1).
+- Cash: lira exit threshold TRY 185,000 under Presidential Decision 9595 (HMB consolidated Decision 32), with the stale TRY 25,000 on the customs FAQ named; cash for debts, gifts, donations, dowry or inheritance only through banks (entry-turkey s3p0, FAQ 5; money-turkey s9p0, FAQ 6).
+- Stopover: Viator 409763P5 (6-7 h, meets in Sultanahmet) moved from the 8-12 hour section to the one-night section with the product's title; Touristanbul described per tour, arrivals-hall registration 30 minutes ahead, transfer desk information only; airport transit-visa caution; Basilica Cistern current operator (card only, price not readable).
+- M11: distance refund only on personalised Istanbulkarts, so the full fare is budgeted (entry-turkey, istanbul, transport-turkey).
+- Ministry sites: foreign children aged 8 and under free, visitors pay from 9 (directive Annex 4 no. 10; Dark Church under 8 only); euro prices charged in lira at the previous-day Central Bank rate (antalya, ephesus-and-selcuk). Files: antalya, canakkale-and-troy, cappadocia, day-trips-from-istanbul, fethiye, kas, pamukkale, turkey-14-days, turkish-coast-10-days.
+- Itineraries: answers and cost FAQs name the minibus and the optional balloon as extra; the TRY 1,800 SIM flagged as a campaign ending 31 December 2026; Antique Pool swim no longer promised.
+- Health and safety: Şanlıurfa and Mardin are Turkish provinces along the Syrian border; yellow-fever certificate conflict (TravelHealthPro vs US State Department) told to the reader; fethiye US advisory source corrected (Level 2, Level 4 within 10 km; no Level 3 provinces).
+- Photos: entry-turkey-1, -2 and istanbul-stopover-3 (modern airport interiors) replaced by exteriors entry-turkey-5, -6 and istanbul-stopover-5; entry-turkey hero now entry-turkey-4. Overlay alt/caption for the new ids still to be translated.

@@ -503,3 +503,17 @@ Claude fixed translation errors that the batch-2 reviewers found in already-revi
 Stage `public`: every English guide and every reviewed overlay marked `published` in all 15 languages at once
 (Yuki, 2026-11-29: no weekly batches). Travel advice re-read the same day (UK, Germany, France, Canada; the US
 site blocks scripts): no change since 2026-11-28. Live checks: see the publish PR.
+
+## 2026-11-29 Codex independent re-audit fixes
+
+Claude, 2026-11-29, against Codex's re-audit of 5bdb8c9e (English only; overlays of the changed strings are now stale and
+need the translation round). Fixed: emergency contraception no longer under the 72-hour HIV PEP cutoff (WHO 120 hours;
+solo-female s6p3); cash declaration from MAD 100,000 compulsory on arrival whatever the plans, optional below (Office des
+Changes IGOC 2026 art. 37; entry answer/s2p1/faq3, money answer/s1p1/s3p0/faq3); Canada's 20 km Algerian-border warning
+added to the short answer of morocco-7/10/14-days and morocco-trip-cost, so it comes before the first desert booking
+button, and to transport-morocco (answer, s4p2, s7b3, faq2) with Canada and Germany as sources; Merzouga stays in the
+routes (Yuki); Neltner refuge 3,207 m (imlil s1p1); Tarifa crossing names Baleària and online booking (entry s6p0;
+balearia.com 403 to scripts, route page found by search); Tanger Med onward transport: taxis and ALSA buses, train as a
+check-ONCF option (northern-7-days s1p0); 14-day hotelBases[3].note says night 13 needs its own booking. Not real: Madu
+Premium Camp page shows "From $99.00 /night". Proposals outside en/ (hub 14-day copy, pastilla caption, a sixth 14-day
+base row, pl/cs arrival wording): `.work/reaudit/morocco-shared.md`. No array lengths changed.

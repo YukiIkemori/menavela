@@ -30,9 +30,9 @@
     },
     {
       "title": "The trip this budget covers",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "paragraphs": [
-        "Two adults share one double or twin room for 7 days and 6 nights, following our [Oman in 7 days](oman/oman-7-days) route. The trip starts with two nights in Muscat. Then it drives inland to Nizwa for two nights, with a day up Jebel Shams. Next it heads east through Wadi Bani Khalid to a camp in the Wahiba Sands for one night, and on to Sur for one night with the evening turtle walk at Ras al Jinz. On day 7 the coast road passes Wadi Shab and Bimmah Sinkhole on the way back to the airport for an evening flight.",
+        "Two adults share one double or twin room for 7 days and 6 nights, following our [Oman in 7 days](oman/oman-7-days) route. The trip starts with two nights in Muscat. Then it drives inland to Nizwa for two nights, with a day up Jebel Shams. Next it heads east through Wadi Bani Khalid to a camp in the Wahiba Sands for one night, and on to Sur for one night with the evening turtle walk at Ras al Jinz. On day 7 the coast road passes Wadi Shab and Bimmah Sinkhole on the way back to the airport for an evening flight. At budget and mid-range you sleep in Sur, so the walk ends with a 35 km drive back in the dark, which Germany advises against outside Muscat. The reserve's own room, priced at comfort level, avoids it, and our seven-day route sleeps there.",
         "Room rates are the lowest nightly rates, with fees, for two guests in one room that KAYAK listed for each hotel on 28 November 2026; rates for your dates will differ. The car is an SUV, at the lowest daily rates Discover Cars listed for Muscat airport the same day. The same page gives the average daily rate for all cars there as USD 42 in January and USD 50 in December, against USD 37 over the year, so in December and January the same cars may cost more. These SUVs need not be four-wheel drive. If you add Jebel Akhdar, book a four-wheel-drive or electric car, because the Birkat Al Mouz checkpoint admits only those. For the desert camp, book the camp's transfer from the highway when you book the night, because the last stretch is on sand; the UK advises a four-wheel drive for desert driving. M91 petrol costs OMR 0.229 (229 baisa) a litre. The [Oman transport guide](oman/transport-oman) covers the car and the drive.",
         "Canada advises against non-essential travel to all of Oman, and other governments draw narrower lines. Read [health and safety](oman/health-and-safety-oman) and your own government's advice before you book."
       ]
@@ -53,9 +53,9 @@
     },
     {
       "title": "Mid-range: about OMR 550 for two",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "paragraphs": [
-        "This level uses the hotels of our seven-day route: chain hotels in Muscat and Nizwa, a mid-range camp near Al Wasil and a town hotel in Sur, with sit-down meals."
+        "This level uses chain hotels in Muscat and Nizwa, a mid-range camp near Al Wasil and a town hotel in Sur, with sit-down meals. Our [seven-day route](oman/oman-7-days) sleeps at the Ras al Jinz Turtle Reserve instead of Sur (from USD 84, with both walks in the rate), which comes to about OMR 15 less for two."
       ],
       "bullets": [
         "**Rooms, about OMR 170.** Crowne Plaza Muscat (from USD 58 a night), Golden Tulip Nizwa (from USD 61), Arabian Oryx Camp near Al Wasil (from USD 144) and Best Western Sur (from USD 61). Six nights come to about USD 443.",
@@ -120,7 +120,7 @@
     {
       "name": "Sur",
       "address": "Sur, Oman",
-      "note": "1 night on this budget's route, for the evening turtle walk: in Sur, or at Ras Al Jinz Turtle Reserve at comfort level."
+      "note": "1 night on this budget's route, for the evening turtle walk: in Sur, or at Ras Al Jinz Turtle Reserve at comfort level, which saves the drive back after dark."
     }
   ],
   "stayText": "Compare rooms in {places} for your own dates. The three levels above name the hotels we priced.",
@@ -311,8 +311,8 @@
     {
       "label": "KAYAK: Ras Al Jinz Turtle Reserve",
       "url": "https://www.kayak.com/Al-Hadd-Hotels-Ras-Al-Jinz-Turtle-Reserve.499020.ksp",
-      "supports": "Deals from USD 84 a night, nightly with fees, 2 guests, 1 room.",
-      "checkedOn": "2026-11-28"
+      "supports": "Deals from USD 84 a night, nightly with fees, 2 guests, 1 room for Ras Al Jinz Turtle Reserve (listing read 28 November 2026)",
+      "checkedOn": "2026-11-29"
     },
     {
       "label": "Auswärtiges Amt: Oman, Reise- und Sicherheitshinweise",
@@ -379,6 +379,12 @@
       "url": "https://www.omanobserver.om/article/1144577/oman/tourism/wadi-shab-tourist-area-what-visitors-can-expect-now",
       "supports": "Depending on the water level, visitors take a boat ride to the other side of the car park for a nominal fare that includes the return trip.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "German Federal Foreign Office: Oman travel and safety advice (German)",
+      "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/omansicherheit-204160",
+      "supports": "Higher accident risk outside greater Muscat, especially in darkness, partly because of free-roaming camels; advice to avoid driving outside Muscat in darkness (Stand 29.11.2026)",
+      "checkedOn": "2026-11-29"
     }
   ],
   "photos": [
@@ -399,9 +405,10 @@
       "Prechecked by Claude (Opus) on 2026-11-28: 88 claims (ok 65, fixed 35 in round 1 plus 5 sentences in round 2, softened 0, removed 0, unverifiable 7, general 16); voice rewritten (19 strings: fuel caution cut from the car bullets and day costs, food labelled as an estimate once, advisory and route split into one-idea sentences). Round 2: the Etihad 'from GBP 442' search-result figure replaced by KAYAK's London-Muscat route page (return GBP 458-667, average GBP 547, January GBP 478; read 28 Nov 2026); car rows named (MG ZS standard SUV $41.89, Equinox/Sportage intermediate $49.92/$50.21, Pajero full-size $55.80); the unsourced 'no bus reaches the camps' FAQ clause and 'more in the school holidays' dropped; Germany clause reuses health-and-safety-oman:1eeb5420cc31. Open: food OMR 8/12/20 a day is a labelled estimate with no dated menu (7 unverifiable lines); fuel price rests on Khaleej Times (29 Oct 2026), no ministry page; Nizwa Fort OMR 5 is the 2017 fee (Oman Observer); Discover Cars SUV rows do not say four-wheel drive, while the text cites the UK 4WD warning; Discover Cars header 'SUVs from $34' is lower than any listed SUV deal; KAYAK hotel figures are 'deals from' rates, not set dates.",
       "Consistency sweep 2026-11-28 (Claude): advisory paragraph replaced by the shared sentence; ‘Crowne Plaza Muscat in Qurum’ -> ‘Crowne Plaza Muscat’.",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/oman.md. Unreachable from here, never got around: mwasalat.om (connection reset), nfc.om (proxy 502), rohmuscat.org.om (TLS), visitdubai/Cloudflare-walled pages.",
-      "2026-11-29 corrections: costSummary added for the budget table and the reader-currency line (numbers from the answer and the guide's own rate sources; no text changed); eurRate 0.4214 is derived: ECB EUR 1 = USD 1.0957 divided by Experience Oman's OMR 1 = about USD 2.60, accepted as 'about' by the coordinator.)"
+      "2026-11-29 corrections: costSummary added for the budget table and the reader-currency line (numbers from the answer and the guide's own rate sources; no text changed); eurRate 0.4214 is derived: ECB EUR 1 = USD 1.0957 divided by Experience Oman's OMR 1 = about USD 2.60, accepted as 'about' by the coordinator.)",
+      "Re-audit fix (Claude, 2026-11-29): night-drive caveat added (budget and mid-range sleep in Sur, so the 21:00 walk ends with a drive back in the dark; Germany advises against it); mid-range no longer called 'the hotels of our seven-day route', which now sleeps at the reserve (about OMR 15 less for two). Totals unchanged."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   },

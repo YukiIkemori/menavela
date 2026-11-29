@@ -391,3 +391,18 @@ Seven reviewers (menavela-review-translation), none of whom translated or preche
 Stage `public`: every English guide and every reviewed overlay marked `published` in all 15 languages at once
 (Yuki, 2026-11-29: no weekly batches). Travel advice re-read the same day (UK, Germany, France, Canada; the US
 site blocks scripts): no change since 2026-11-28. Live checks: see the publish PR.
+
+## 2026-11-29 Codex independent re-audit fixes
+
+Claude checked each Oman finding of Codex's re-audit (pinned 5bdb8c9e) against the primary pages on 2026-11-29 and fixed the English only (`content/oman/en/`). Overlays were not edited; every changed string needs a translation update.
+- E-visa (high, real): `entry-oman` sections[2] now sends unlisted passports to the ROP eligibility wizard first (a sponsored visa may be the only option). It also says the multiple-entry visa allows only a month per stay, and that a stay of more than 30 days needs an extension in Oman (gov.om: 10 days OMR 5, 30 days OMR 20). FAQ 6 of `oman-7-days` and `oman-10-days` was aligned.
+- Canada X-marker (high, real): `entry-oman` sections[1] p2 adds Canada's X-in-sex-field refusal warning and its Israeli-stamp refusals.
+- Cash threshold (high, real): "OMR 6,000 or more" in `entry-oman` (answer, sections[3], FAQ 5) and `money-oman` sections[5]. The customs form and the gov.om service both include the threshold itself.
+- Night drive after the Ras al Jinz walk (high, real): `oman-7-days` night 6 and `oman-10-days` night 7 now sleep at the reserve. The hotelBases entry was replaced in place and the budgets recomputed (7 days OMR 535 for two; 10 days OMR 839 for two). Sur is now the fallback, with Germany's advice against driving outside Muscat in darkness, in `sur-and-ras-al-jinz`, `first-trip-oman`, `oman-trip-cost` (totals unchanged, caveat added) and `where-to-stay-oman`.
+- Salalah stay box (high, partly in English): `festivals-and-events-oman` now has France's Salalah advice and Canada's countrywide advice in its answer and base, ahead of the box, and in sections[3] and FAQ 6. Removing the box needs `site/stay-boxes.json` (proposal in `.work/reaudit/oman-shared.md`).
+- Viator 307325P5 on day 4 (medium, real): the offer starts and ends in Muscat. It moved to section 2 of `oman-7-days` with an honest fit.
+- Jebel Shams by ordinary car (medium, real): `first-trip-oman`, `transport-oman` and `oman-7-days` FAQ 2 now say Jebel Shams Resort recommends a 4x4 or high-clearance car for the steep last pass. No legal 4x4 rule is claimed.
+- Hub copy names only the 7- and 10-day routes (low, real): `content/oman/country.json` is outside `en/`, so this is a proposal in `oman-shared.md`.
+- Open point, National Museum Friday hours: the museum's FAQ gives 14:00-18:00 on Fridays, so `muscat` now warns against a Friday morning visit.
+- Left open: the Mwasalat route 202 timetable and fare (mwasalat.om unreachable); the overlap in the Ras al Jinz age bands at 12 (the operator's own wording, kept).
+- Open: `first-trip-oman` section 6 still quotes `oman-trip-cost`'s mid-range of OMR 275 a head, which prices a Sur hotel. The seven-day route is now about OMR 268.

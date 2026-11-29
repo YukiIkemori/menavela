@@ -82,9 +82,9 @@
         "German travellers can register on the Federal Foreign Office's Elefand crisis list, and French travellers on Fil d'Ariane to receive alerts. Save these numbers before you arrive:",
         "| Who | Number |\n| --- | --- |\n| Police | 190 |\n| Ambulance and fire | 150 |\n| Gendarmerie (Royal Gendarmerie) | 177 |\n| British Embassy in Rabat, for British nationals (24 hours) | +212 537 633333 |\n| French Embassy in Rabat | +212 5 37 68 97 00 |\n| German Embassy in Rabat, legal and consular section | +212 537 63 54 00 |",
         "If you are assaulted, you can report it to the police on 190 or at the nearest police station. You can ask the police to inform the British Embassy, which can send a consular officer where timing and location allow. If you prefer, a female consular officer can speak to you. Report it as soon as you can, so forensic evidence can be kept: washing yourself or your clothes can make that harder, and if you change your clothes, take the ones you were wearing to the police. Tell the police if you think you were drugged. You can ask to speak to a female police officer, although one may not always be available. Police reports are usually in Arabic. You do not have to give up your passport, though the police may copy it.",
-        "See a doctor even if you do not report the attack. Victims are usually seen by gynaecologists, and you can ask for a female member of staff to be present. HIV post-exposure medication and emergency contraception must be started within 72 hours to work. Emergency contraceptive pills are sold over the counter, without a prescription, in almost all pharmacies. Hospitals may ask for full payment before they discharge you, and public hospitals and some private ones may not take cards, so carry cash. Call your insurer's emergency line as well; [our health and safety guide](morocco/health-and-safety-morocco) explains what the policy should cover."
+        "See a doctor even if you do not report the attack. Victims are usually seen by gynaecologists, and you can ask for a female member of staff to be present. Go as soon as you can. HIV post-exposure medication must be started within 72 hours to work. Emergency contraception works best the sooner it is taken, but the WHO says it can still be used up to five days after, so ask a doctor even if more than three days have passed. The UK government says emergency contraceptive pills are sold over the counter, without a prescription, in almost all pharmacies. Hospitals may ask for full payment before they discharge you, and public hospitals and some private ones may not take cards, so carry cash. Call your insurer's emergency line as well; [our health and safety guide](morocco/health-and-safety-morocco) explains what the policy should cover."
       ],
-      "asOf": "2026-11-28"
+      "asOf": "2026-11-29"
     }
   ],
   "faqs": [
@@ -141,8 +141,8 @@
     {
       "label": "UK Foreign Office (GOV.UK): Morocco, information for victims of rape and sexual assault",
       "url": "https://www.gov.uk/government/publications/rape-and-sexual-assault-in-morocco-information-for-victims/rape-and-sexual-assault-in-morocco-information-for-victims",
-      "supports": "Police emergency number 190; British Embassy +212 537 633333; consular officer where timing and location allow; report as soon as possible, avoid washing; tell police about drugging; female officer may be requested, not always possible; police reports usually in Arabic; passport need not be surrendered, may be copied; victims usually seen by gynaecologists, female staff may be present; PEP and emergency contraception within 72 hours; emergency contraceptive pills over the counter in almost all pharmacies without prescription; public and some private hospitals may not accept cards",
-      "checkedOn": "2026-11-28"
+      "supports": "Police emergency number 190; British Embassy +212 537 633333; consular officer where timing and location allow; report as soon as possible, avoid washing; tell police about drugging; female officer may be requested, not always possible; police reports usually in Arabic; passport need not be surrendered, may be copied; victims usually seen by gynaecologists, female staff may be present; HIV PEP within 72 hours (the page gives the same 72 hours for emergency contraception, which WHO extends to 120 hours); emergency contraceptive pills over the counter in almost all pharmacies without prescription; public and some private hospitals may not accept cards",
+      "checkedOn": "2026-11-29"
     },
     {
       "label": "UK Foreign Office (GOV.UK): Morocco getting help",
@@ -245,10 +245,16 @@
       "url": "https://travel.gc.ca/destinations/morocco",
       "supports": "Canada advises against all travel within 20 km of the Algerian border.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "World Health Organization: emergency contraception fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/emergency-contraception",
+      "supports": "Emergency contraception recommended within 5 days (120 hours) of intercourse, more effective the sooner it is used; ulipristal pills more effective than other pills between 72 and 120 hours; copper IUD within 5 days is the most effective method.",
+      "checkedOn": "2026-11-29"
     }
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "photos": [
     "solo-female-travel-morocco-1",
     "solo-female-travel-morocco-2",
@@ -267,10 +273,11 @@
       "English precheck claims 2026-11-28: 13 strings corrected against GOV.UK, France Diplomatie and Auswärtiges Amt wording (Ramadan, ride-hailing, dating apps, hospital cards, Germany's off-road advice); auswaertiges-amt.de showed a rate-limit page, its text was read from the copy saved the same day by the entry-morocco precheck.",
       "Prechecked by Claude (Opus) on 2026-11-28: 55 claims (ok 35, fixed 11, softened 1, removed 0, unverifiable 0; general 8); voice rewritten (21 strings: answer split into plain sentences, Ramadan caution once in season plus the dress/screens line, ride-hailing caution dropped from airport.onward, idioms and long sentences split for translation, drink-spiking and assault-reporting wording aligned with GOV.UK, 'Meknes' dropped from the Al Atlas line to match transport-morocco); Le Matin (ONCF tickets online/app) and Le360 (Al Atlas Fes-Casablanca-Marrakech) added as sources; open: Germany quotes from the saved auswaertiges-amt page (site rate-limited), ONCF facts rest on press reports of ONCF communiqués (oncf.ma unreachable), riad/private-tent/grand-taxi seat advice is editorial.",
       "Consistency sweep 2026-11-28 (Claude): UK dress line now \"loose clothing that covers the arms, legs and chest\".",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/morocco.md. Unreachable from here, never got around: oncf.ma and oncf-voyages.ma (connection reset), supratours.ma, onda.ma (403), whc.unesco.org (403), viator.com (403), balearia (403)."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/morocco.md. Unreachable from here, never got around: oncf.ma and oncf-voyages.ma (connection reset), supratours.ma, onda.ma (403), whc.unesco.org (403), viator.com (403), balearia (403).",
+      "Re-audit fix (Claude, 2026-11-29): sections[6].paragraphs[3] no longer puts emergency contraception under the 72-hour HIV PEP cutoff; WHO 120-hour window added as a source; UK pharmacy line attributed."
     ],
     "photosApprovedOn": "2026-11-28",
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "offersCheckedOn": "2026-11-28"
   }
 }

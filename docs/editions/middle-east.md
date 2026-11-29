@@ -340,3 +340,20 @@ Seven reviewers (menavela-review-translation), none of whom translated or preche
 Stage `public`: every English guide and every reviewed overlay marked `published` in all 15 languages at once
 (Yuki, 2026-11-29: no weekly batches). Travel advice re-read the same day (UK, Germany, France, Canada; the US
 site blocks scripts): no change since 2026-11-28. Live checks: see the publish PR.
+
+## 2026-11-29 Codex independent re-audit fixes
+
+- Common 04 (April, October, desert camps): fixed in the English. The `answer`, `cta` and the booking FAQs now name
+  the relevant government advice before any booking prompt (Germany: Jordan and the UAE as a whole; Canada: Oman as
+  a whole and the 20 km Algerian-border band that takes in Merzouga), and each booking that runs against an advisory
+  is conditional ("If your government's advice allows the trip, book ..."). Advice re-read on 2026-11-29:
+  travel.gc.ca (Morocco 26 May, Oman 6 Aug, Jordan 28 Oct, UAE 14 Oct 2026), auswaertiges-amt.de (Jordan, UAE,
+  Oman, Morocco, Stand 29.11.2026), diplomatie.gouv.fr (Jordan security 30 Oct, Oman 29 Oct 2026). No level changed.
+- Paragraph order changed (overlays are positional): April and October, Jordan and Morocco sections, paragraphs 3
+  and 4 swapped. Desert camps, Wadi Rum, Wahiba Sands, Erg Chebbi and UAE sections: order now [old 3, old 1, old 2].
+  No item added or removed.
+- Translation: all 14 overlays of the three guides need a refresh. April's overlays now fall back to English
+  (`sourceModifiedAt` 2026-11-28 vs `modifiedAt` 2026-11-29). October's and the desert guide's overlays already
+  carried `sourceModifiedAt` 2026-11-29, so the date check does not flag them: they keep the previous wording
+  until retranslated. See `.work/reaudit/middle-east-shared.md`.
+- Common 01, 02, 03, 05: resolved by the launch (live checks 2026-11-29); no content change.

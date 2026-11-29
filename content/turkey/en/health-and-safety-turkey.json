@@ -27,9 +27,9 @@
   "sections": [
     {
       "title": "Where governments draw the lines",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "paragraphs": [
-        "The UK, German and Canadian governments advise against travel only to parts of the far south-east, not to Turkey as a whole. The UK advises against all travel within 10 km of the Syrian border, and Germany against non-essential travel to the border areas with Syria and Iraq. On the Syrian side, Germany names the provinces of Şanlıurfa and Mardin. Canada advises against all travel within 10 km of the borders with Syria and Iraq, and against non-essential travel to the provinces of Hakkari and Şırnak.",
+        "The UK, German and Canadian governments advise against travel only to parts of the far south-east, not to Turkey as a whole. The UK advises against all travel within 10 km of the Syrian border, and Germany against non-essential travel to the border areas with Syria and Iraq. Along the Syrian border, Germany names the Turkish provinces of Şanlıurfa and Mardin. Canada advises against all travel within 10 km of the borders with Syria and Iraq, and against non-essential travel to the provinces of Hakkari and Şırnak.",
         "For the rest of the country, Canada asks for \"a high degree of caution\" because of terrorism and the possibility of large-scale demonstrations. None of the places in our Turkey guides lies in the areas above. Hatay province borders Syria and was hit by the February 2023 earthquakes. The UK warns that roads in Hatay leading towards the border may close at short notice.",
         "Conflict in the region began in early 2026. Since then, the UK reports strikes and retaliatory attacks by Iran and others across the Middle East, and Canada warns that missiles, drones and other projectiles could strike targets in the region. The UK warns that airports and airspace can close at short notice, and Germany that renewed fighting can cancel flights without warning, transit flights included. Book flights you can change, keep your airline's app on your phone and sign up for your government's travel alerts. A UK insurer may not cover you if you travel against FCDO advice, so read your policy before you go anywhere near the border areas."
       ]
@@ -90,9 +90,9 @@
     },
     {
       "title": "Vaccines, rabies, stray dogs and ticks",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "paragraphs": [
-        "No vaccination certificate is required to enter Turkey. Hepatitis A is recommended for most travellers, routine vaccines should be up to date (measles in particular, as its risk is higher than in the UK), and hepatitis B, rabies and typhoid are for some travellers, depending on the trip. At least eight weeks before you go, check the vaccine advice with a travel-health professional. The malaria risk is very low and no tablets are recommended.",
+        "TravelHealthPro lists no vaccination certificate requirement for Turkey, but the US State Department says travellers arriving from a country with yellow fever must show proof of vaccination, so carry your certificate if you come from one. Hepatitis A is recommended for most travellers, routine vaccines should be up to date (measles in particular, as its risk is higher than in the UK), and hepatitis B, rabies and typhoid are for some travellers, depending on the trip. At least eight weeks before you go, check the vaccine advice with a travel-health professional. The malaria risk is very low and no tablets are recommended.",
         "Most towns have stray dogs, and packs in parks and waste ground can be aggressive. Rabies is present in Turkey, so do not touch or feed street animals, cats included. After any bite or scratch, clean the wound thoroughly and get medical help at once, even if it looks trivial.",
         "Insects and ticks spread diseases such as Crimean-Congo haemorrhagic fever, leishmaniasis and West Nile virus in parts of Western Asia. On walks in the countryside wear long trousers, use repellent and check yourself for ticks at the end of the day."
       ]
@@ -127,7 +127,7 @@
     },
     {
       "q": "Which parts of Turkey should I avoid?",
-      "a": "The UK advises against all travel within 10 km of the Syrian border, and Germany against non-essential travel to the border areas with Syria and Iraq. On the Syrian side, Germany names Şanlıurfa and Mardin provinces. Canada advises against all travel within 10 km of the Syrian and Iraqi borders, and against non-essential travel to the provinces of Hakkari and Şırnak."
+      "a": "The UK advises against all travel within 10 km of the Syrian border, and Germany against non-essential travel to the border areas with Syria and Iraq. Along the Syrian border, Germany names the Turkish provinces of Şanlıurfa and Mardin. Canada advises against all travel within 10 km of the Syrian and Iraqi borders, and against non-essential travel to the provinces of Hakkari and Şırnak."
     },
     {
       "q": "What is the emergency number in Turkey?",
@@ -316,10 +316,16 @@
       "url": "https://fethiyedh.saglik.gov.tr/",
       "supports": "State hospital in Fethiye with an emergency department (Acil Servis).",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "US State Department: Türkiye travel advisory",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/turkey.html",
+      "supports": "Level 2, issued 9 June 2026; Level 4 within 10 km of the borders with Syria and Iraq; vaccination not generally required, but travellers arriving from a yellow-fever-endemic country must show proof of immunisation (read through a page-rendering tool; curl is refused).",
+      "checkedOn": "2026-11-29"
     }
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "photos": [
     "health-and-safety-turkey-1",
     "health-and-safety-turkey-2",
@@ -340,9 +346,10 @@
       "Fix round: Istanbul taxi tariff and tap-water statement come from press reports (Habertürk on the İBB council decision of July 2026; Cumhuriyet interview with İSKİ's general manager, November 2023); scams from Daily Sabah (2015). Precheck: replace with İBB/UKOME or İSKİ pages if they become readable (iski.istanbul and uym.ibb.gov.tr did not answer). Hospital pages support only that the hospitals exist; 'treat many foreign patients' is general knowledge. Answer-box price: Istanbul taxi meter (start and per km).",
       "Precheck 2026-11-28 (claims ledger): travel.state.gov and tr.usembassy.gov returned Cloudflare/403 to the precheck and no readable copy of the US advisory exists, so every US advisory claim (Level 2/3/4, 22 provinces, Adana consulate, Adana/Mersin airports) was cut and the US source removed; advisories now rest on the UK, Germany and Canada. Taxi tariff stays attributed to Habertürk (İBB pages uym.ibb.gov.tr and tuhim.ibb.gov.tr reset the connection), tap water to İSKİ's general manager in Cumhuriyet (iski.istanbul reset), scams to Daily Sabah (2015), AFAD advice to its March 2021 statement carried by TRT Haber (afad.gov.tr TLS error).",
       "Prechecked by Claude (Opus) on 2026-11-28: 89 claims (ok 60, fixed 22, softened 0, removed 3, unverifiable 0; general 4); voice rewritten (17 strings: canonical advisory short form in intro and FAQ, detailed UK/Germany form in answer, section 1 and FAQ; taxi tariff attributed to Habertürk 17 July 2026 in answer and section 9; long sentences split for translation); round 2 narrowed the 112/police-station advice to harassment, assault or feeling unsafe (Canada, FCDO) and the photo ban to military sites (AA; official sites FCDO advice only); open: taxi tariff, İSKİ tap water, AFAD advice and scam routines rest on named press reports (Habertürk, Cumhuriyet, TRT Haber, Daily Sabah) because İBB, İSKİ and AFAD pages were unreadable; notes 1 and 3 (US advisory) are superseded by note 9.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/turkey.md. Unreachable from here, never got around: tcdd.gov.tr / ebilet (script shell), sehirhatlari.istanbul (403), viator.com (403), HavaUlasim and Havas fare pages (connection reset / script)."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/turkey.md. Unreachable from here, never got around: tcdd.gov.tr / ebilet (script shell), sehirhatlari.istanbul (403), viator.com (403), HavaUlasim and Havas fare pages (connection reset / script).",
+      "Re-audit fix (Claude, 2026-11-29): Germany’s Şanlıurfa and Mardin now described as Turkish provinces along the Syrian border (answer and FAQ); the vaccination sentence now names the conflict between TravelHealthPro (no certificate) and the US State Department (yellow-fever proof for arrivals from endemic countries) and tells readers from such countries to carry the certificate."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   }

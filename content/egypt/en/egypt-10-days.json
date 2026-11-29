@@ -74,9 +74,10 @@
     {
       "title": "Abu Simbel or Alexandria instead of a beach night",
       "paragraphs": [
-        "**Abu Simbel.** Give Aswan two nights instead of one and take the Hurghada stay down to one night. On day 5 drive or fly to [Abu Simbel](egypt/abu-simbel), about 280 km south of Aswan, where four seated colossi of Ramesses II front the Great Temple; the site opens 06:00–17:00 and costs a foreign adult EGP 750, or EGP 1,200 on 22 February and 22 October. A road day trip fills the whole day, so the cruise then starts on day 6: start on a Wednesday, Friday or Sunday.",
+        "**Abu Simbel.** Give Aswan two nights instead of one and take the Hurghada stay down to one night. On day 5 drive or fly to [Abu Simbel](egypt/abu-simbel), about 280 km south of Aswan, where four seated colossi of Ramesses II front the Great Temple; the site opens 06:00–17:00 and costs a foreign adult EGP 750 (EGP 822 on the official booking site), or EGP 1,200 (EGP 1,272) on 22 February and 22 October. A road day trip fills the whole day, so the cruise then starts on day 6: start on a Wednesday, Friday or Sunday.",
         "**Back to Cairo and Alexandria.** If you would rather end on the Mediterranean, take the overnight sleeper train from Luxor to Giza after a free day 8 in Luxor (night 8 on board the train), then a train on to [Alexandria](egypt/alexandria) for night 9 and back to Cairo for the flight home on day 10. The [transport guide](egypt/transport-egypt) has the sleeper and the day trains."
-      ]
+      ],
+      "asOf": "2026-11-29"
     },
     {
       "title": "What the ten days cost",
@@ -547,6 +548,12 @@
       "url": "https://egymonuments.com/details/Pyramids",
       "supports": "Other nationality adult EGP 700, student EGP 350; summer and winter hours from 07:00, last entry 16:00 (Ramadan from 08:00, last entry 15:30).",
       "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "EgyMonuments (official ticket platform): Abu Simbel",
+      "url": "https://egymonuments.com/details/AbuSimbel",
+      "supports": "Online prices EGP 822 foreign adult and EGP 445.50 foreign student; EGP 1,272 and EGP 670.50 on 22 February and 22 October (also on the booking page egymonuments.com/book-date/9); opens 06:00, last entry 16:00 in summer, winter and Ramadan.",
+      "checkedOn": "2026-11-29"
     }
   ],
   "review": {
@@ -568,7 +575,8 @@
       "edition_lint WARN on sources[9] ('EgyptAir'): the airline's own name, kept. Route map rendered and checked in en and de (.work/egypt-10-days/rm); 'Nile cruise' and 'Giza Pyramids' labels carry 14-language names; the other labels come from the linked guides once published. The Giza day-trip road leg is too short to show at country scale.",
       "Prechecked by Claude (Opus) on 2026-11-28: 145 claims (ok 76, fixed 16, softened 4, removed 0, unverifiable 7, general 42); voice rewritten; budget made all-in except meals off the ship (flight from KAYAK route page, car from Daytrip's starting fare, 10% buffer added; total EGP 96,700 pp); open: GEM price EGP 1,830/920 press-only (Egyptian Streets), GEM 2 km press-only, EgyptAir daily/1 h 20-1 h 25 from FlightMapper only, Cairo-Alexandria day train unsourced, meals off the ship unpriced (no dated Cairo/Aswan/Hurghada menu), Daytrip USD 42 is a 'from' per-person fare, CBE rate here (average market rate 54.87) differs from egypt-trip-cost (54.91) and trip-cost's Giftun USD 62 is the 5+ adult rate (66 for two).",
       "Consistency sweep 2026-11-28: budget converted at the CBE selling rate USD 1 = EGP 54.9097 (as egypt-trip-cost), so it equals trip-cost's mid-range level: per person rooms 13,151, cruise 59,028, flight 6,589, car 2,306, tickets 3,300, Giftun 3,624, subtotal 87,998, buffer 8,800, total 96,798 (EGP 96,800; for two 193,596 = EGP 193,600; USD 1,763). FCDO line now names South Sinai, Ismailiyah, Hala'ib and Bir Tawil and \"the area west of the Nile Valley and the Nile Delta\"; GEM price attributed to Egyptian Streets in the answer, section 2 and FAQ; \"Sety I\" spelling as luxor; 290 km (OSRM) cut and its source removed.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes (licences checked on each Commons file page), checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/egypt.md. Blocked, never got around: whc.unesco.org (403), viator.com (403), onda-style bot walls; Sinai, Siwa/Western Desert and Marsa Alam are outside this edition by decision."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes (licences checked on each Commons file page), checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/egypt.md. Blocked, never got around: whc.unesco.org (403), viator.com (403), onda-style bot walls; Sinai, Siwa/Western Desert and Marsa Alam are outside this edition by decision.",
+      "Re-audit fix (Claude, 2026-11-29): EG-07: Abu Simbel's official booking site egymonuments.com charges EGP 822 / 445.50 (1,272 / 670.50 on 22 Feb and 22 Oct) against the ministry list's 750 / 375 (1,200 / 600); both prices now given, cause of the difference unknown."
     ],
     "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
