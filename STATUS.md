@@ -42,8 +42,10 @@ project's dots thread.
       domain on Hosting and prints the DNS records Firebase wants; the DNS thread sets them.
 - [ ] Keep the site-wide noindex until launch (in `site/firebase.json`; the deploy enforces it while no country is public).
 - [x] GA4 property 566099608, measurement ID in `site/partners.json` (dots, 2026-11-28).
-- [ ] [Yuki] decide consent: one banner for GA4 and Clarity, or no Clarity (AsiaVela's
-      separate Clarity button collected almost nothing).
+- [x] Microsoft Clarity project `zkz1h6m82a` for menavela.com (dots, 2026-11-29; Yuki approved adding Clarity),
+      in `site/partners.json`. It loads only after its own opt-in, as on AsiaVela.
+- [ ] [Yuki] decide consent: keep Clarity's separate opt-in (AsiaVela's separate button collected almost
+      nothing) or merge it into one banner with GA4.
 - [x] Affiliate IDs in `site/partners.json`: AsiaVela's IDs reused for Stay22, Viator, GetYourGuide, Klook and
       12Go (Yuki, 2026-11-29). The per-link campaign (language, country, article) tells MenaVela sales apart.
       menavela.com is declared in Stay22 (with www) and Klook (dots, 2026-11-29); Klook issued MenaVela its own
