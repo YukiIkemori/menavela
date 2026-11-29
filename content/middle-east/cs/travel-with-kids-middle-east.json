@@ -5,7 +5,7 @@
  "name": "Cestování s dětmi po Blízkém východě",
  "province": "Blízký východ a severní Afrika",
  "title": "Blízký východ s dětmi: doklady, dětské ceny, horko a bezpečnost",
- "description": "Rodinná cesta do SAE, Ománu, Jordánska, Egypta, Maroka nebo Turecka: souhlasy rodičů, dětské vstupné, horko, autosedačky, voda a cestovní doporučení.",
+ "description": "Rodinná cesta do SAE, Ománu, Jordánska, Egypta, Maroka nebo Turecka: souhlasy rodičů, dětské vstupné u památek, horko, autosedačky, voda a cestovní doporučení.",
  "searchIntent": "plánování rodinné cesty s dětmi do SAE, Ománu, Jordánska, Egypta, Maroka nebo Turecka: souhlasy s cestou a pravidla péče o dítě, ceny vstupenek pro děti, nejlepší roční doba a horko, autosedačky a taxi, bezpečnost na plážích a ve vádí, očkování a velbloudi, pouštní kempy a cestovní doporučení",
  "intro": "Šest zemí v těchto průvodcích je na rodiny zvyklých: mnoho velkých památek pouští malé děti zdarma a zimní slunce je pro mnoho rodin vůbec důvodem cesty. Rodiče zaskočí něco jiného než ostatní cestovatele: pohraničník, který chce souhlas druhého rodiče, taxi bez zadních bezpečnostních pásů, tůň ve vádí po dešti nebo jízda na velbloudu, když zdravotní doporučení radí vyhnout se kontaktu s velbloudy. Tato stránka shrnuje, jaké doklady děti potřebují, kolik platí za památky v jednotlivých zemích, roční dobu a horko, auta a autosedačky, vodu, zdraví, noci v poušti a cestovní doporučení, aby plán, který si zarezervujete, fungoval pro celou rodinu.",
  "answer": "Zemi vybírejte podle přejezdů, nejen podle památek. SAE jsou nejsnazší začátek: děti do 5 let nebo menší než 90 cm jezdí dubajským metrem zdarma a mladší 18 let mají do Louvru Abú Dhabí vstup zdarma. Jordánsko a Egypt nejvíc nabídnou dětem školního věku: děti do 12 let mají s rodiči zdarma vstup do památek, na které platí Jordan Pass, a děti do 6 let mají zdarma vstup na plošinu v Gíze. Cestujte mezi říjnem a dubnem, kdy se horko dá vydržet. Pokud jeden rodič cestuje s dítětem sám, vezměte si s sebou podepsaný souhlas druhého rodiče. Dětské sedačky si zarezervujte spolu s půjčeným autem nebo transferem, protože mnoha taxíkům v Egyptě a Turecku chybějí funkční zadní pásy. Před rezervací si přečtěte doporučení vlastní vlády: Německo nedoporučuje cesty do SAE a Jordánska, které nejsou nezbytné, a Kanada nedoporučuje cesty do Ománu, které nejsou nezbytné.",
@@ -377,8 +377,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }
