@@ -6,7 +6,7 @@
   "title": "Amman: the Citadel, the Roman Theatre and two nights in the capital",
   "description": "Plan two nights in Amman: the Citadel and Temple of Hercules, the Roman Theatre, the Jordan Museum, downtown food, Rainbow Street, the airport and the bus to Petra.",
   "intro": "Amman is built over a cluster of steep hills, and the oldest of them, Jabal al-Qal'a, still carries the columns of a Roman temple and an Umayyad palace above the downtown valley. Below it, the Roman Theatre is cut into the hillside opposite, the souks and hummus counters fill the streets around the Grand Husseini Mosque, and the cafés of Rainbow Street and Jabal al-Weibdeh look across the valley at night. Most trips start and end here at Queen Alia airport, so the real question is how many nights to give the capital before the road south, and this guide spends two of them on the old hills and the museums.",
-  "answer": "Book two nights in Amman, in Jabal Amman or Jabal al-Hussein close to downtown: an arrival afternoon for the Jordan Museum and Rainbow Street, then a full day for the Citadel, the Roman Theatre and the souks, or for a day trip to [Jerash](jordan/jerash). The Citadel costs JOD 3 and the Roman Theatre JOD 2 for foreign visitors. If Petra is on your route, buy the Jordan Pass (from JOD 70) online before you fly: it covers both sites and waives the JOD 40 visa fee if you stay at least two whole nights (three days), as our [entry guide](jordan/entry-jordan) explains. Without a car, book the 06:30 JETT bus from Abdali to Petra next.",
+  "answer": "Book two nights in Amman, in Jabal Amman or Jabal al-Hussein close to downtown: an arrival afternoon for the Jordan Museum and Rainbow Street, then a full day for the Citadel, the Roman Theatre and the souks, or for a day trip to [Jerash](jordan/jerash). The Citadel costs JOD 3 and the Roman Theatre JOD 2 for foreign visitors. If Petra is on your route, buy the Jordan Pass (from JOD 70) online before you fly: it covers both sites and waives the JOD 40 visa fee if you stay at least three nights in Jordan, as the UK government advises (the pass site's own minimum is two nights, three days), as our [entry guide](jordan/entry-jordan) explains. Without a car, book the 06:30 JETT bus from Abdali to Petra next.",
   "duration": "2 nights in Amman",
   "base": "Jabal Amman or Jabal al-Hussein, a short ride from downtown, the Citadel and the Roman Theatre",
   "season": "Amman stands on high ground, so it is cooler than the Dead Sea and Aqaba, and spring and autumn suit long walks up the stairways between its hills. Winter brings rain and the odd cold snap, and the UK government warns of flash floods from November to March. Our best-time guide has the month-by-month picture.",
@@ -192,7 +192,7 @@
   "stayProfile": "city",
   "stayText": "Compare stays in {places}. Keep one room for both nights; downtown and Abdali are a short ride from all three.",
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "photos": [
     "amman-1",
     "amman-2",
@@ -290,6 +290,12 @@
       "url": "https://beitsitti.com/cook-and-dine/",
       "supports": "Breakfast menu with galayet bandora and manaqeesh, group session JOD 15; 16 Mohammad Ali As-Saadi Street, Jabal Al Lweibdeh.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "UK FCDO: Jordan entry requirements",
+      "url": "https://www.gov.uk/foreign-travel-advice/jordan/entry-requirements",
+      "supports": "Tourists who will stay at least 3 nights in Jordan can apply for a Jordan Pass online before arrival; it costs JOD 70-80 and includes the visa fee.",
+      "checkedOn": "2026-11-29"
     }
   ],
   "review": {
@@ -306,7 +312,7 @@
       "Consistency sweep 2026-11-28: Toledo Hotel sentence, hotelBases entry and room line removed under the destination-guide scope rule (named hotels and room budgets belong in where-to-stay and the itineraries); the cost section now prices the sights and transfers only, about JOD 77 for two (tickets 20 + RJ shuttle 2 x 4 + JETT 2 x 11 + taxis 20 = 70, +10% = 77); JETT fare in the shared wording JOD 10 a seat / JOD 11 per adult online; advisory in the canonical wording. The unused Toledo source was removed (cleanup 2026-11-28).",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, Phase B fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/jordan.md. Blocked, never got around: travel.state.gov, wadirum.jo, whc.unesco.org, customs.gov.jo, jerashfestival.jo, custodia.org."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   },
