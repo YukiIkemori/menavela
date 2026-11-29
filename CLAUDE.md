@@ -57,8 +57,9 @@ The basic English workflow (one writes, the other accepts, fixes and merges) is 
   (`letmeallez.js`). Practical guides (entry, money, safety) carry no food or hotel boxes of their own.
 - Status levels stay separate: drafted → fact-checked → photos approved → offers verified → translated →
   translation reviewed → published. Never bulk-flip a flag. Only completed pages are indexable.
-- Publish slowly: 30-50 new URLs (guides × languages) a week, the next batch only after half of the last one
-  is indexed (AsiaVela's 750-URL launch was 2% indexed after nine days).
+- Publishing pace (Yuki, 2026-11-29): publish every reviewed edition at once, in all 15 languages, as AsiaVela
+  did. This replaces the earlier 30-50 URLs a week rule. Each page still goes live only when its own reviews
+  are done.
 - Merge only through pull requests; never push to `main`. Yuki does not need to approve merges: merge when
   CI is green and publish. Ask only when something is unclear.
 - Show a proposal before changing settings (environments, permissions, external services). Account work

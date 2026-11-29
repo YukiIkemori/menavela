@@ -113,8 +113,8 @@ Open:
 
 Search Console: domain + 15 language prefixes verified (dots, 2026-11-28). Otherwise as in the build guide:
 per-path noindex, Search Console (domain + 15 language prefixes), sitemaps, Bing and
-IndexNow, llms.txt / robots.txt check; then the watch-only thread with daily, weekly and monthly tasks,
-30-50 new URLs a week.
+IndexNow, llms.txt / robots.txt check; then the watch-only thread with daily, weekly and monthly tasks.
+Everything reviewed goes live at once in all 15 languages (Yuki, 2026-11-29), not in weekly batches.
 
 ## Known gaps from the copy
 

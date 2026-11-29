@@ -28,13 +28,12 @@ the country page (`""`); never into an area under a travel advisory.
 
 ## 3. Switch on
 
-Pace (CLAUDE.md): 30-50 new indexable URLs (guides x languages) a week, and the next batch only
-after half of the last one is indexed in Search Console. A country's English guides are usually
-the first batch; its languages follow a few at a time. Overlays not yet `published` stay noindex
-and out of hreflang and the sitemaps, so mark only this batch's languages:
+Pace (Yuki, 2026-11-29): publish every reviewed guide at once, in all 15 languages, as AsiaVela did; the
+old 30-50 URLs a week rule no longer applies. Overlays not `published` stay noindex and out of hreflang and the
+sitemaps, so mark every reviewed overlay of the edition:
 
 ```bash
-for l in <this batch's languages>; do
+for l in de fr it es sv nl da no fi pl pt cs hu ro; do
   python3 tools/translation_check.py --mark published <country> $l $(ls content/<country>/$l | grep -v country.json | sed 's/.json//')
 done
 ```
