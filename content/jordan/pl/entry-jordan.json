@@ -8,7 +8,7 @@
  "description": "Kto dostaje wizę po przylocie za JOD 40, kiedy Jordan Pass ją znosi, darmowa wiza strefy Akaby, które granice lądowe wydają wizy i czego wymaga cło.",
  "searchIntent": "Wymogi wjazdowe do Jordanii dla posiadaczy paszportów brytyjskich, unijnych, amerykańskich, kanadyjskich i australijskich: opłata za wizę po przylocie, Jordan Pass i zwolnienie z opłaty wizowej, narodowości objęte ograniczeniami, e-wiza, wiza specjalnej strefy ekonomicznej Akaby, granice lądowe, podatek wyjazdowy i cło",
  "intro": "Większość podróżnych przed wylotem rozstrzyga dwie sprawy: czy zapłacić JOD 40 za wizę po przylocie, czy kupić Jordan Pass, który znosi tę opłatę, oraz przez którą granicę przejadą. Ten przewodnik wyjaśnia, kto może dostać wizę na lotnisku, jak działa Jordan Pass i kiedy się opłaca, czym jest darmowa wiza dla przybywających do Akaby, jak wyglądają przejścia z Izraela, Zachodniego Brzegu, Arabii Saudyjskiej i Egiptu oraz czego wymagają od ciebie urząd celny i przepisy zdrowotne na granicy.",
- "answer": "Większość zachodnich paszportów, w tym brytyjskie, irlandzkie, unijne, amerykańskie, kanadyjskie i australijskie, uprawnia do jednokrotnej wizy po przylocie na Międzynarodowy Port Lotniczy Queen Alia za JOD 40. Wiza pozwala na pobyt przez jeden miesiąc. Obywatele państw z listy narodowości objętych ograniczeniami prowadzonej przez Ministerstwo Spraw Wewnętrznych potrzebują wizy przed podróżą. Jeśli odwiedzisz Petrę, kup Jordan Pass online przed wylotem: kosztuje od JOD 70, obejmuje ponad 40 miejsc, w tym Petrę, i znosi opłatę wizową, jeśli zostaniesz wystarczająco długo: strona karty mówi o co najmniej dwóch nocach (trzech dniach), rząd Wielkiej Brytanii o co najmniej trzech nocach, więc planuj trzy. Paszport powinien być ważny jeszcze sześć miesięcy po dniu wyjazdu. Most Króla Husajna (Allenby) nie wydaje wiz, na każdej granicy lądowej pobierany jest podatek wyjazdowy JOD 10, a gotówkę powyżej JOD 10 000 trzeba zgłosić.",
+ "answer": "Większość zachodnich paszportów, w tym brytyjskie, irlandzkie, unijne, amerykańskie, kanadyjskie i australijskie, uprawnia do jednokrotnej wizy po przylocie na Międzynarodowy Port Lotniczy Queen Alia za JOD 40. Wiza pozwala na pobyt przez jeden miesiąc. Obywatele państw z listy narodowości objętych ograniczeniami prowadzonej przez Ministerstwo Spraw Wewnętrznych potrzebują wizy przed podróżą. Jeśli odwiedzisz Petrę, kup Jordan Pass online przed wylotem: kosztuje od JOD 70, obejmuje ponad 40 miejsc, w tym Petrę, i znosi opłatę wizową, jeśli zostaniesz wystarczająco długo: strona Jordan Pass mówi o co najmniej dwóch nocach (trzech dniach), rząd Wielkiej Brytanii o co najmniej trzech nocach, więc planuj trzy. Paszport powinien być ważny jeszcze sześć miesięcy po dniu wyjazdu. Most Króla Husajna (Allenby) nie wydaje wiz, na każdej granicy lądowej pobierany jest podatek wyjazdowy JOD 10, a gotówkę powyżej JOD 10 000 trzeba zgłosić.",
  "duration": "Planowanie wjazdu przed rezerwacją; długość pobytu wybierz w przewodniku dla debiutantów",
  "base": "Przylot na Międzynarodowy Port Lotniczy Queen Alia (AMM) koło Ammanu; Międzynarodowy Port Lotniczy King Hussein (AQJ) w Akabie to drugie lotnisko międzynarodowe",
  "season": "Przepisy obowiązują przez cały rok; granice lądowe z Izraelem i Zachodnim Brzegiem zmieniają godziny otwarcia i bywają zamykane z krótkim wyprzedzeniem",
@@ -95,7 +95,7 @@
   },
   {
    "q": "Czy Jordan Pass się opłaca?",
-   "a": "Tak, jeśli odwiedzasz Petrę. Jordan Wanderer kosztuje JOD 70 i obejmuje jeden dzień w Petrze oraz opłatę wizową, które osobno kosztowałyby JOD 90. Kup go przed przyjazdem i zaplanuj w Jordanii co najmniej trzy noce, aby zwolnienie z opłaty zadziałało: strona karty wymaga dwóch nocy (trzech dni), rząd Wielkiej Brytanii trzech."
+   "a": "Tak, jeśli odwiedzasz Petrę. Jordan Wanderer kosztuje JOD 70 i obejmuje jeden dzień w Petrze oraz opłatę wizową, które osobno kosztowałyby JOD 90. Kup go przed przyjazdem i zaplanuj w Jordanii co najmniej trzy noce, aby zwolnienie z opłaty zadziałało: strona Jordan Pass wymaga dwóch nocy (trzech dni), rząd Wielkiej Brytanii trzech."
   },
   {
    "q": "Co się stanie, jeśli z Jordan Pass wyjadę, zanim minie wymagany czas pobytu?",
@@ -246,8 +246,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

@@ -8,7 +8,7 @@
  "description": "Slik fungerer den jordanske dinaren og fils, hvor kort og minibanker er pålitelige, hva som krever kontanter, og hva visum, Jordan Pass, busser og steder koster.",
  "searchIntent": "Penger i Jordan: jordansk dinar og fils, valutakurs, minibanker, kredittkort, kontanter, veksling, kostnader for Jordan Pass og visum, busspriser og inngangsavgifter",
  "intro": "Penger i Jordan er ganske enkelt: dinaren er stabil, kort fungerer på hoteller og større restauranter, og Amman har mange minibanker. Noen ting krever planlegging: priser står ofte i fils, minibankene blir færre utenfor byene, og noen kostnader kan bare betales kontant. Denne guiden tar for seg valutaen og kursen, veksling, kort og minibanker, hva som betales kontant, og prisene på visum, Jordan Pass, bussene og de viktigste stedene.",
- "answer": "Jordans valuta er dinar (JOD). Sentralbankens kurs er 708 til 710 fils for en amerikansk dollar, så en dinar er verdt omtrent USD 1,41. Ta med et kort med lave utenlandsgebyrer og et kort til, og ta ut dinarer i en minibank i Amman eller på Queen Alia-flyplassen. Minibanker finnes i stort antall bare i Amman og de andre store byene, så ha kontanter til taxi, små butikker, suker, leiren i Wadi Rum og sør i landet. Jordan Pass koster fra JOD 70 og dekker Petra. Det fjerner også visumgebyret på JOD 40 hvis du kjøper det før ankomst og blir minst tre netter i Jordan, slik britiske myndigheter anbefaler (passnettstedets eget minimum er to netter, tre dager). JETTs buss fra Abdali-stasjonen i Amman til Petra koster JOD 10 per sete, JOD 11 per voksen totalt ved bestilling på nettet på jett.com.jo. Veksle penger i banker, på vekslingskontorer eller på hoteller, ikke hos vekslere på gaten. Reiser du ut over land, bør du ha JOD 10 i kontanter til utreiseavgiften. Når en kortterminal tilbyr å belaste deg i din egen valuta, velger du dinarer.",
+ "answer": "Jordans valuta er dinar (JOD). Sentralbankens kurs er 708 til 710 fils for en amerikansk dollar, så en dinar er verdt omtrent USD 1,41. Ta med et kort med lave utenlandsgebyrer og et kort til, og ta ut dinarer i en minibank i Amman eller på Queen Alia-flyplassen. Minibanker finnes i stort antall bare i Amman og de andre store byene, så ha kontanter til taxi, små butikker, suker, leiren i Wadi Rum og sør i landet. Jordan Pass koster fra JOD 70 og dekker Petra. Det fjerner også visumgebyret på JOD 40 hvis du kjøper det før ankomst og blir minst tre netter i Jordan, slik britiske myndigheter anbefaler (Jordan Pass-nettstedets eget minimum er to netter, tre dager). JETTs buss fra Abdali-stasjonen i Amman til Petra koster JOD 10 per sete, JOD 11 per voksen totalt ved bestilling på nettet på jett.com.jo. Veksle penger i banker, på vekslingskontorer eller på hoteller, ikke hos vekslere på gaten. Reiser du ut over land, bør du ha JOD 10 i kontanter til utreiseavgiften. Når en kortterminal tilbyr å belaste deg i din egen valuta, velger du dinarer.",
  "duration": "Ordne før du flyr: et kort med lave utenlandsgebyrer, et kort til og noen amerikanske dollar eller euro",
  "base": "Gjelder overalt i Jordan",
  "season": "Hele året; banker, bedrifter og mange butikker holder stengt hele dagen på offentlige helligdager",
@@ -97,7 +97,7 @@
   },
   {
    "q": "Lønner Jordan Pass seg?",
-   "a": "Vanligvis, hvis du besøker Petra. Fra JOD 70 inkluderer det én dag i Petra (JOD 50 alene). Det fjerner også visumgebyret på JOD 40 hvis du kjøper det før ankomst og blir minst tre netter i Jordan, slik britiske myndigheter anbefaler (passnettstedets eget minimum er to netter, tre dager); innreiseguiden har vilkårene."
+   "a": "Vanligvis, hvis du besøker Petra. Fra JOD 70 inkluderer det én dag i Petra (JOD 50 alene). Det fjerner også visumgebyret på JOD 40 hvis du kjøper det før ankomst og blir minst tre netter i Jordan, slik britiske myndigheter anbefaler (Jordan Pass-nettstedets eget minimum er to netter, tre dager); innreiseguiden har vilkårene."
   }
  ],
  "food": [],
@@ -196,8 +196,9 @@
   "alt": "Et overbygd smug med små butikker i sentrum av Amman, der belter og andre varer henger utenfor"
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

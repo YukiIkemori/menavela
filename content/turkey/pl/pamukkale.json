@@ -119,7 +119,7 @@
   },
   {
    "q": "Czy mogę wyjść ze stanowiska i wrócić na tym samym bilecie?",
-   "a": "Nie: bilet (€30, a od 1 kwietnia 2027 €35) uprawnia do jednego wejścia, więc zaplanuj jedną długą wizytę od popołudnia do zachodu słońca albo od porannego otwarcia."
+   "a": "Nie: bilet (€30, a od 1 kwietnia 2027 r. €35) uprawnia do jednego wejścia, więc zaplanuj jedną długą wizytę od popołudnia do zachodu słońca albo od porannego otwarcia."
   }
  ],
  "food": [
@@ -308,8 +308,9 @@
   "alt": "Białe trawertynowe tarasy Pamukkale nad wsią i równiną"
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

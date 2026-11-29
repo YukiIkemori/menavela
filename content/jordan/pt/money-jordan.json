@@ -8,7 +8,7 @@
  "description": "Como funcionam o dinar jordano e os fils, onde cartões e multibancos são fiáveis, o que exige numerário e quanto custam o visto, o Jordan Pass, autocarros e locais.",
  "searchIntent": "Dinheiro na Jordânia: dinar jordano e fils, taxa de câmbio, multibancos, cartões de crédito, numerário, câmbio, preço do Jordan Pass e do visto, preços dos autocarros e entradas nos locais",
  "intro": "O dinheiro na Jordânia é bastante simples: o dinar é estável, os cartões funcionam nos hotéis e nos restaurantes maiores, e Amã tem muitos multibancos. Algumas coisas exigem planeamento: os preços estão muitas vezes escritos em fils, os multibancos rareiam longe das cidades, e alguns custos só se pagam em numerário. Este guia trata da moeda e da taxa de câmbio, do câmbio, dos cartões e multibancos, do que se paga em numerário e dos preços do visto, do Jordan Pass, dos autocarros e dos principais locais.",
- "answer": "A moeda da Jordânia é o dinar (JOD). A taxa do banco central é de 708 a 710 fils por dólar americano, por isso um dinar vale cerca de USD 1,41. Traga um cartão com comissões baixas no estrangeiro e um segundo cartão, e levante dinares num multibanco em Amã ou no aeroporto Rainha Alia. Os multibancos só são comuns em Amã e nas outras cidades principais, por isso leve numerário para os táxis, as pequenas lojas, os souks, o acampamento no Wadi Rum e o sul. O Jordan Pass custa a partir de JOD 70 e inclui Petra. Também dispensa a taxa de visto de JOD 40 se o comprar antes da chegada e ficar pelo menos três noites na Jordânia, como aconselha o governo britânico (o mínimo do próprio site do passe é de duas noites, três dias). O autocarro da JETT da estação de Abdali, em Amã, para Petra custa JOD 10 por lugar, JOD 11 por adulto no total quando reservado online em jett.com.jo. Troque dinheiro em bancos, casas de câmbio ou hotéis, não com cambistas de rua. Se sair por terra, guarde JOD 10 em numerário para a taxa de saída. Quando um terminal de pagamento lhe propuser cobrar na moeda do seu país, escolha dinares.",
+ "answer": "A moeda da Jordânia é o dinar (JOD). A taxa do banco central é de 708 a 710 fils por dólar americano, por isso um dinar vale cerca de USD 1,41. Traga um cartão com comissões baixas no estrangeiro e um segundo cartão, e levante dinares num multibanco em Amã ou no aeroporto Rainha Alia. Os multibancos só são comuns em Amã e nas outras cidades principais, por isso leve numerário para os táxis, as pequenas lojas, os souks, o acampamento no Wadi Rum e o sul. O Jordan Pass custa a partir de JOD 70 e inclui Petra. Também dispensa a taxa de visto de JOD 40 se o comprar antes da chegada e ficar pelo menos três noites na Jordânia, como aconselha o governo britânico (o mínimo do próprio site do Jordan Pass é de duas noites, três dias). O autocarro da JETT da estação de Abdali, em Amã, para Petra custa JOD 10 por lugar, JOD 11 por adulto no total quando reservado online em jett.com.jo. Troque dinheiro em bancos, casas de câmbio ou hotéis, não com cambistas de rua. Se sair por terra, guarde JOD 10 em numerário para a taxa de saída. Quando um terminal de pagamento lhe propuser cobrar na moeda do seu país, escolha dinares.",
  "duration": "Prepare antes de voar: um cartão com comissões baixas no estrangeiro, um segundo cartão e alguns dólares americanos ou euros",
  "base": "Aplica-se a toda a Jordânia",
  "season": "Todo o ano; bancos, empresas e muitas lojas fecham o dia inteiro nos feriados",
@@ -97,7 +97,7 @@
   },
   {
    "q": "O Jordan Pass compensa?",
-   "a": "Normalmente sim, se visitar Petra. A partir de JOD 70, inclui um dia em Petra (JOD 50 por si só). Também dispensa a taxa de visto de JOD 40 se o comprar antes da chegada e ficar pelo menos três noites na Jordânia, como aconselha o governo britânico (o mínimo do próprio site do passe é de duas noites, três dias); o guia de entrada tem as condições."
+   "a": "Normalmente sim, se visitar Petra. A partir de JOD 70, inclui um dia em Petra (JOD 50 por si só). Também dispensa a taxa de visto de JOD 40 se o comprar antes da chegada e ficar pelo menos três noites na Jordânia, como aconselha o governo britânico (o mínimo do próprio site do Jordan Pass é de duas noites, três dias); o guia de entrada tem as condições."
   }
  ],
  "food": [],
@@ -196,8 +196,9 @@
   "alt": "Uma ruela coberta de pequenas lojas na Baixa de Amã, com cintos e outros artigos pendurados no exterior"
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

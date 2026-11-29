@@ -147,7 +147,7 @@
   },
   {
    "q": "Welche Visa brauche ich für die beiden Länder?",
-   "a": "Für Ägypten ein E-Visum für eine einmalige Einreise zu USD 30 oder ein Visum bei Ankunft (USD 30 in bar oder USD 36 für das digitale Visum per Karte am Flughafen Kairo). Kaufen Sie für Jordanien den Jordan Wanderer Pass (JOD 70) vor der Ankunft: Er erlässt die Visumgebühr von JOD 40, wenn Sie mindestens drei Nächte in Jordanien bleiben, wie es die britische Regierung empfiehlt (das eigene Minimum der Pass-Website sind zwei Nächte, drei Tage). Beide Länder verlangen einen Reisepass, der nach der Ankunft noch sechs Monate gültig ist."
+   "a": "Für Ägypten ein E-Visum für eine einmalige Einreise zu USD 30 oder ein Visum bei Ankunft (USD 30 in bar oder USD 36 für das digitale Visum per Karte am Flughafen Kairo). Kaufen Sie für Jordanien den Jordan Wanderer Pass (JOD 70) vor der Ankunft: Er erlässt die Visumgebühr von JOD 40, wenn Sie mindestens drei Nächte in Jordanien bleiben, wie es die britische Regierung empfiehlt (das eigene Minimum der Jordan-Pass-Website sind zwei Nächte, drei Tage). Beide Länder verlangen einen Reisepass, der nach der Ankunft noch sechs Monate gültig ist."
   },
   {
    "q": "Kann ich die Reise in der anderen Richtung machen?",
@@ -612,8 +612,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

@@ -147,7 +147,7 @@
   },
   {
    "q": "De que vistos preciso para os dois países?",
-   "a": "Para o Egito, um visto eletrónico de entrada única por USD 30, ou um visto à chegada (USD 30 em numerário, ou USD 36 pelo visto digital com cartão no aeroporto do Cairo). Para a Jordânia, compre o passe Jordan Wanderer (JOD 70) antes de chegar: dispensa a taxa de visto de JOD 40 se ficar pelo menos três noites na Jordânia, como aconselha o governo britânico (o mínimo do próprio site do passe é de duas noites, três dias). Os dois países pedem um passaporte válido durante seis meses após a chegada."
+   "a": "Para o Egito, um visto eletrónico de entrada única por USD 30, ou um visto à chegada (USD 30 em numerário, ou USD 36 pelo visto digital com cartão no aeroporto do Cairo). Para a Jordânia, compre o passe Jordan Wanderer (JOD 70) antes de chegar: dispensa a taxa de visto de JOD 40 se ficar pelo menos três noites na Jordânia, como aconselha o governo britânico (o mínimo do próprio site do Jordan Pass é de duas noites, três dias). Os dois países pedem um passaporte válido durante seis meses após a chegada."
   },
   {
    "q": "Posso fazer a viagem no sentido inverso?",
@@ -612,8 +612,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

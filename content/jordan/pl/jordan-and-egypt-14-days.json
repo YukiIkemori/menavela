@@ -147,7 +147,7 @@
   },
   {
    "q": "Jakich wiz potrzebuję do obu krajów?",
-   "a": "Do Egiptu e-wizy na jednokrotny wjazd za USD 30 albo wizy po przylocie (USD 30 gotówką albo USD 36 za wizę cyfrową płatną kartą na lotnisku w Kairze). Do Jordanii kup kartę Jordan Wanderer (JOD 70) przed przyjazdem: zwalnia ona z opłaty wizowej w wysokości JOD 40, gdy zostajesz w Jordanii co najmniej trzy noce, jak zaleca rząd Wielkiej Brytanii (sama strona karty wymaga minimum dwóch nocy, czyli trzech dni). Oba kraje wymagają paszportu ważnego sześć miesięcy od przyjazdu."
+   "a": "Do Egiptu e-wizy na jednokrotny wjazd za USD 30 albo wizy po przylocie (USD 30 gotówką albo USD 36 za wizę cyfrową płatną kartą na lotnisku w Kairze). Do Jordanii kup kartę Jordan Wanderer (JOD 70) przed przyjazdem: zwalnia ona z opłaty wizowej w wysokości JOD 40, gdy zostajesz w Jordanii co najmniej trzy noce, jak zaleca rząd Wielkiej Brytanii (sama strona Jordan Pass wymaga minimum dwóch nocy, czyli trzech dni). Oba kraje wymagają paszportu ważnego sześć miesięcy od przyjazdu."
   },
   {
    "q": "Czy mogę odbyć tę podróż w odwrotnym kierunku?",
@@ -612,8 +612,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

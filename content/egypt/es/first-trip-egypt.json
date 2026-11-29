@@ -296,7 +296,7 @@
   },
   {
    "label": "Portal del visado electrónico de Egipto (Ministerio del Interior): preguntas frecuentes",
-   "supports": "Tasas del visado electrónico de turista: entrada única USD 30, entradas múltiples USD 65; la página no anuncia ningún cambio de tasas para 2027."
+   "supports": "Tasas del visado electrónico de turista: entrada única 30 USD, entradas múltiples 65 USD; la página no anuncia ningún cambio de tasas para 2027."
   },
   {
    "label": "Adventure Travel Trade Association (noticia de prensa del sector): cambio en la tasa del visado de Egipto a partir de enero de 2027",
@@ -330,8 +330,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

@@ -147,7 +147,7 @@
   },
   {
    "q": "Jaká víza potřebuji do obou zemí?",
-   "a": "Do Egypta e-vízum pro jeden vstup za USD 30, nebo vízum po příletu (USD 30 v hotovosti, nebo USD 36 za digitální vízum placené kartou na letišti v Káhiře). Pro Jordánsko si před příjezdem kupte Jordan Wanderer (JOD 70): odpouští vízový poplatek JOD 40, pokud zůstanete v Jordánsku nejméně tři noci, jak doporučuje britská vláda (samotný web passu uvádí minimum dvě noci, tedy tři dny). Obě země požadují pas platný šest měsíců po příjezdu."
+   "a": "Do Egypta e-vízum pro jeden vstup za USD 30, nebo vízum po příletu (USD 30 v hotovosti, nebo USD 36 za digitální vízum placené kartou na letišti v Káhiře). Pro Jordánsko si před příjezdem kupte Jordan Wanderer (JOD 70): odpouští vízový poplatek JOD 40, pokud zůstanete v Jordánsku nejméně tři noci, jak doporučuje britská vláda (samotný web Jordan Passu uvádí minimum dvě noci, tedy tři dny). Obě země požadují pas platný šest měsíců po příjezdu."
   },
   {
    "q": "Můžu cestu absolvovat opačným směrem?",
@@ -612,8 +612,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

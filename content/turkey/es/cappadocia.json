@@ -8,7 +8,7 @@
  "description": "Dos noches en Capadocia: Göreme, Ürgüp o Uçhisar como base, vuelos en globo y cancelaciones, Museo al Aire Libre de Göreme, ciudades subterráneas y rutas por los valles.",
  "searchIntent": "Planificar dos noches en Capadocia: Göreme, Ürgüp o Uçhisar, vuelos en globo y cancelaciones, entradas al Museo al Aire Libre de Göreme, ciudades subterráneas, rutas por los valles y aeropuertos",
  "intro": "Capadocia es una meseta de toba volcánica blanda que el viento y el agua han tallado en conos, pilares y valles. Durante siglos la gente la fue vaciando: los monjes excavaron iglesias y refectorios en la roca entre los siglos IV y XIII, y los pueblos cavaron ciudades enteras bajo tierra. Las chimeneas de hadas alrededor de Göreme, los frescos del Museo al Aire Libre de Göreme, el descenso por los pisos de Kaymaklı o Derinkuyu y un cielo al amanecer lleno de globos son las razones para venir. Dos noches te dan un día completo en tierra y dos madrugadas para los globos.",
- "answer": "Reserva dos noches en Göreme, en un hotel cueva a poca distancia a pie del centro del pueblo, y reserva el globo para tu primera mañana, para que, si el tiempo obliga a cancelarlo, el vuelo pueda pasar a la segunda. Skyway Balloons, un operador con licencia, cobra entre unos 65 y 180 € por persona en fechas de finales de noviembre, y su vuelo clásico empieza en 100 € en otras fechas. El Museo al Aire Libre de Göreme cuesta 20 € para visitantes extranjeros (la Iglesia Oscura, en su interior, cuesta 6 € más); a partir del 1 de abril de 2027 cuestan 22 € y 7 €. Vuela de Estambul a Nevşehir Kapadokya (NAV), a una hora por carretera de Göreme, o a Kayseri (ASR), a 1 h 50 aproximadamente; las lanzaderas compartidas desde ambos cuestan 10 € por persona y trayecto.",
+ "answer": "Reserva dos noches en Göreme, en un hotel cueva a poca distancia a pie del centro del pueblo, y reserva el globo para tu primera mañana, para que, si el tiempo obliga a cancelarlo, el vuelo pueda pasar a la segunda. Skyway Balloons, un operador con licencia, cobra entre unos 65 y 180 € por persona en fechas de finales de noviembre, y su vuelo clásico empieza en 100 € en otras fechas. El Museo al Aire Libre de Göreme cuesta 20 € para visitantes extranjeros (la Iglesia Oscura, en su interior, cuesta 6 € más); a partir del 1 de abril de 2027 cuestan 22 € y 7 €. Vuela de Estambul a Nevşehir Kapadokya (NAV), a una hora aproximadamente por carretera de Göreme, o a Kayseri (ASR), a 1 h 50 aproximadamente; las lanzaderas compartidas desde ambos cuestan 10 € por persona y trayecto.",
  "duration": "2 noches en Capadocia",
  "base": "Göreme, el pueblo en el centro de los valles; Ürgüp o Uçhisar como alternativas más tranquilas",
  "season": "La primavera y el otoño son los meses más fáciles para recorrer los valles a pie. Los inviernos son fríos, con nieve sobre las chimeneas de hadas, y los días de verano son calurosos y secos en los senderos sin sombra. Los globos vuelan todo el año, pero la lluvia y el viento fuerte los dejan en tierra más a menudo en invierno.",
@@ -359,8 +359,9 @@
   "alt": "Yuki Ikemori con abrigo de invierno y bufanda delante de un globo aerostático rojo y blanco en Capadocia"
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

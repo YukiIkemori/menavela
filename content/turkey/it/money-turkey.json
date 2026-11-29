@@ -141,7 +141,7 @@
    "supports": "Tassi di inflazione annunciati dall'Istituto statistico turco: indice dei prezzi al consumo di ottobre 2026 29,77% su base annua e 2,58% su base mensile."
   },
   {
-   "label": "GoTürkiye (Ministero della Cultura e del Turismo): pianificare il tuo viaggio in campeggio",
+   "label": "GoTürkiye (Ministero della Cultura e del Turismo): pianificare il vostro viaggio in campeggio",
    "supports": "Valuta ufficiale la lira turca; moltissime banche e bancomat anche nei piccoli villaggi; portare contanti nelle zone remote o rurali; carte di credito e di debito di solito accettate, alcuni negozi dei piccoli villaggi solo contanti; uffici di cambio nelle città, nei capoluoghi di distretto e in tutti gli aeroporti, per tutte le valute; accettate Visa, Mastercard e le altre carte comuni."
   },
   {
@@ -246,7 +246,7 @@
   },
   {
    "label": "Ministero della Cultura e del Turismo: tariffe dei biglietti 2027 (elenco I, tramite TÜRSAB)",
-   "supports": "Prezzi per i visitatori stranieri nella tariffa 2027 (decisioni 208 del 27 agosto 2026 e 210 del 4 settembre 2026, lettera del ministero E-21871808-166.06.99-8860139): #183 Efes Örenyeri (Dijital Müze ile birlikte) €45 dal 1 aprile 2027; #291 Göreme Örenyeri €22 dal 1 aprile 2027; #156 Ayasofya Tarih ve Deneyim Müzesi €30 dal 1 gennaio 2027."
+   "supports": "Prezzi per i visitatori stranieri nella tariffa 2027 (decisioni 208 del 27 agosto 2026 e 210 del 4 settembre 2026, lettera del ministero E-21871808-166.06.99-8860139): #183 Efes Örenyeri (Dijital Müze ile birlikte) €45 dal 1.04.2027; #291 Göreme Örenyeri €22 dal 1.04.2027; #156 Ayasofya Tarih ve Deneyim Müzesi €30 dal 1.01.2027."
   }
  ],
  "airport": {
@@ -272,8 +272,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

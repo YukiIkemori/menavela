@@ -8,7 +8,7 @@
  "description": "Quem obtém o visto à chegada de JOD 40, quando o Jordan Pass o dispensa, o visto gratuito de Aqaba, que fronteiras terrestres emitem vistos e o que pede a alfândega.",
  "searchIntent": "requisitos de entrada na Jordânia para titulares de passaportes do Reino Unido, UE, EUA, Canadá e Austrália: preço do visto à chegada, Jordan Pass e dispensa do visto, nacionalidades restritas, visto eletrónico, visto da zona económica especial de Aqaba, fronteiras terrestres, taxa de saída e alfândega",
  "intro": "A maioria dos visitantes decide duas coisas antes de voar: se paga o visto à chegada de JOD 40 ou compra um Jordan Pass que o dispensa, e por que fronteira vai passar. Este guia explica quem pode obter um visto no aeroporto, como funciona o Jordan Pass e quando compensa, o visto gratuito para quem chega a Aqaba, as passagens a partir de Israel, da Cisjordânia, da Arábia Saudita e do Egito, e o que a alfândega e as regras sanitárias da fronteira lhe pedem.",
- "answer": "A maioria dos passaportes ocidentais, incluindo os britânicos, irlandeses, da UE, dos EUA, do Canadá e da Austrália, obtém um visto de entrada única à chegada ao Aeroporto Internacional Rainha Alia por JOD 40. O visto permite uma estadia de um mês. As nacionalidades da lista restrita do Ministério do Interior precisam de visto antes de viajar. Se for visitar Petra, compre um Jordan Pass online antes de voar: custa a partir de JOD 70, cobre mais de 40 locais, entre eles Petra, e dispensa a taxa de visto se ficar o tempo suficiente: o site do passe indica pelo menos duas noites (três dias), o governo britânico pelo menos três noites, por isso planeie três. O seu passaporte deve ser válido por seis meses para além da data de saída. A ponte Rei Hussein (Allenby) não emite vistos, todas as fronteiras terrestres cobram uma taxa de saída de JOD 10, e o dinheiro acima de JOD 10 000 tem de ser declarado.",
+ "answer": "A maioria dos passaportes ocidentais, incluindo os britânicos, irlandeses, da UE, dos EUA, do Canadá e da Austrália, obtém um visto de entrada única à chegada ao Aeroporto Internacional Rainha Alia por JOD 40. O visto permite uma estadia de um mês. As nacionalidades da lista restrita do Ministério do Interior precisam de visto antes de viajar. Se for visitar Petra, compre um Jordan Pass online antes de voar: custa a partir de JOD 70, cobre mais de 40 locais, entre eles Petra, e dispensa a taxa de visto se ficar o tempo suficiente: o site do Jordan Pass indica pelo menos duas noites (três dias), o governo britânico pelo menos três noites, por isso planeie três. O seu passaporte deve ser válido por seis meses para além da data de saída. A ponte Rei Hussein (Allenby) não emite vistos, todas as fronteiras terrestres cobram uma taxa de saída de JOD 10, e o dinheiro acima de JOD 10 000 tem de ser declarado.",
  "duration": "Planeamento da entrada antes de reservar; escolha a duração da estadia no guia da primeira viagem",
  "base": "Chegada ao Aeroporto Internacional Rainha Alia (AMM), perto de Amã; o Aeroporto Internacional Rei Hussein (AQJ), em Aqaba, é o segundo aeroporto internacional",
  "season": "As regras aplicam-se durante todo o ano; as fronteiras terrestres com Israel e a Cisjordânia mudam de horário e fecham com pouca antecedência",
@@ -95,7 +95,7 @@
   },
   {
    "q": "O Jordan Pass compensa?",
-   "a": "Sim, se visitar Petra. O Jordan Wanderer custa JOD 70 e inclui um dia em Petra e a taxa de visto, que custariam JOD 90 em separado. Compre-o antes da chegada e planeie pelo menos três noites na Jordânia, para que a dispensa se aplique: o site do passe pede duas noites (três dias), o governo britânico três."
+   "a": "Sim, se visitar Petra. O Jordan Wanderer custa JOD 70 e inclui um dia em Petra e a taxa de visto, que custariam JOD 90 em separado. Compre-o antes da chegada e planeie pelo menos três noites na Jordânia, para que a dispensa se aplique: o site do Jordan Pass pede duas noites (três dias), o governo britânico três."
   },
   {
    "q": "O que acontece se sair antes de ficar o tempo suficiente com o Jordan Pass?",
@@ -246,8 +246,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

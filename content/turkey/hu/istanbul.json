@@ -361,7 +361,7 @@
   },
   {
    "label": "Kulturális és Turisztikai Minisztérium: 2027-es jegydíjszabás (I. lista, a TÜRSAB-on keresztül)",
-   "supports": "Külföldi látogatói árak a 2027-es díjszabásban (a 2026. augusztus 27-i 208. és a 2026. szeptember 4-i 210. határozat, E-21871808-166.06.99-8860139 számú minisztériumi levél): #155 Galata Kulesi 35 € 2027.04.01-től; #152 Arkeoloji Müzesi - Eski Şark Eserleri Müzesi - Çinili Köşk 16 € 2027.04.01-től; #156 Ayasofya Tarih ve Deneyim Müzesi 30 € 2027.01.01-től."
+   "supports": "Külföldi látogatói árak a 2027-es díjszabásban (a 2026. augusztus 27-i 208. és a 2026. szeptember 4-i 210. határozat, E-21871808-166.06.99-8860139 számú minisztériumi levél): #155 Galata Kulesi 35 €, 2027.04.01-től; #152 Arkeoloji Müzesi - Eski Şark Eserleri Müzesi - Çinili Köşk 16 €, 2027.04.01-től; #156 Ayasofya Tarih ve Deneyim Müzesi 30 €, 2027.01.01-től."
   }
  ],
  "airport": {
@@ -403,8 +403,9 @@
   "alt": "Az isztambuli Kék mecset kupoláival és minaretjeivel a szürke ég alatt, felé látogatók sétálnak"
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

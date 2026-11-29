@@ -317,7 +317,7 @@
   },
   {
    "label": "Ministero della Cultura e del Turismo: tariffe dei biglietti 2027 (elenco I, tramite TÜRSAB)",
-   "supports": "Prezzi per i visitatori stranieri nella tariffa 2027 (decisioni 208 del 27 agosto 2026 e 210 del 4 settembre 2026, lettera del ministero E-21871808-166.06.99-8860139): #291 Göreme Örenyeri €22 dal 1 aprile 2027; #292 Göreme Karanlık Kilise €7 dal 1 aprile 2027; #293 Kaymaklı Yeraltı Şehri €15 dal 1 aprile 2027; #296 Derinkuyu Yeraltı Şehri €15 dal 1 aprile 2027; #294 Zelve - Paşabağları Örenyeri €13 dal 1 aprile 2027; #18 Ihlara Vadisi Örenyeri €16 dal 1 aprile 2027."
+   "supports": "Prezzi per i visitatori stranieri nella tariffa 2027 (decisioni 208 del 27 agosto 2026 e 210 del 4 settembre 2026, lettera del ministero E-21871808-166.06.99-8860139): #291 Göreme Örenyeri €22 dal 1.04.2027; #292 Göreme Karanlık Kilise €7 dal 1.04.2027; #293 Kaymaklı Yeraltı Şehri €15 dal 1.04.2027; #296 Derinkuyu Yeraltı Şehri €15 dal 1.04.2027; #294 Zelve - Paşabağları Örenyeri €13 dal 1.04.2027; #18 Ihlara Vadisi Örenyeri €16 dal 1.04.2027."
   }
  ],
  "airport": {
@@ -359,8 +359,9 @@
   "alt": "Yuki Ikemori con cappotto invernale e sciarpa davanti a una mongolfiera rossa e bianca in Cappadocia"
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

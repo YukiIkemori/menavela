@@ -147,7 +147,7 @@
   },
   {
    "q": "Hvilke visum trenger jeg til de to landene?",
-   "a": "Til Egypt et e-visum for én innreise til USD 30, eller et visum ved ankomst (USD 30 kontant, eller USD 36 for det digitale visumet med kort på flyplassen i Kairo). Til Jordan kjøper du passet Jordan Wanderer (JOD 70) før du kommer: visumgebyret på JOD 40 frafalles når du blir i minst tre netter i Jordan, slik britiske myndigheter anbefaler (passnettstedets eget minimum er to netter, tre dager). Begge landene krever et pass som er gyldig i seks måneder etter ankomst."
+   "a": "Til Egypt et e-visum for én innreise til USD 30, eller et visum ved ankomst (USD 30 kontant, eller USD 36 for det digitale visumet med kort på flyplassen i Kairo). Til Jordan kjøper du passet Jordan Wanderer (JOD 70) før du kommer: visumgebyret på JOD 40 frafalles når du blir i minst tre netter i Jordan, slik britiske myndigheter anbefaler (Jordan Pass-nettstedets eget minimum er to netter, tre dager). Begge landene krever et pass som er gyldig i seks måneder etter ankomst."
   },
   {
    "q": "Kan jeg gjøre reisen i motsatt retning?",
@@ -612,8 +612,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

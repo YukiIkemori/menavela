@@ -8,7 +8,7 @@
  "description": "Wer Jordaniens Visum bei Ankunft für JOD 40 erhält, wann der Jordan Pass die Gebühr erlässt, das kostenlose Aqaba-Visum, Visa an Landgrenzen und Zollregeln.",
  "searchIntent": "Einreisebestimmungen für Jordanien für Inhaber britischer, EU-, US-amerikanischer, kanadischer und australischer Pässe: Gebühr für das Visum bei Ankunft, Jordan Pass und Gebührenerlass, Staatsangehörigkeiten mit Visumpflicht vor der Reise, E-Visum, Visum der Sonderwirtschaftszone Aqaba, Landgrenzen, Ausreisesteuer und Zoll",
  "intro": "Die meisten Reisenden entscheiden vor dem Abflug zwei Dinge: ob sie das Visum bei Ankunft für JOD 40 bezahlen oder einen Jordan Pass kaufen, der diese Gebühr erlässt, und über welche Grenze sie einreisen. Dieser Ratgeber erklärt, wer am Flughafen ein Visum erhält, wie der Jordan Pass funktioniert und wann er sich lohnt, das kostenlose Visum bei Ankunft in Aqaba, die Übergänge aus Israel, dem Westjordanland, Saudi-Arabien und Ägypten sowie das, was Zoll und die Gesundheitsvorschriften an der Grenze von Ihnen verlangen.",
- "answer": "Die meisten westlichen Pässe, darunter britische, irische, EU-, US-amerikanische, kanadische und australische, erhalten am internationalen Flughafen Queen Alia ein Visum für die einmalige Einreise bei Ankunft für JOD 40. Das Visum erlaubt einen Aufenthalt von einem Monat. Staatsangehörige der Länder auf der Liste eingeschränkter Staatsangehörigkeiten des Innenministeriums brauchen das Visum vor der Reise. Wenn Sie Petra besuchen, kaufen Sie vor dem Abflug online einen Jordan Pass: Er kostet ab JOD 70, umfasst mehr als 40 Stätten, darunter Petra, und erlässt die Visumgebühr, wenn Sie lange genug bleiben: Die Pass-Website nennt mindestens zwei Nächte (drei Tage), die britische Regierung mindestens drei Nächte, planen Sie also drei ein. Ihr Pass sollte noch sechs Monate über die Ausreise hinaus gültig sein. An der King-Hussein-/Allenby-Brücke werden keine Visa ausgestellt, an jeder Landgrenze wird eine Ausreisesteuer von JOD 10 erhoben, und Bargeld über JOD 10.000 muss angemeldet werden.",
+ "answer": "Die meisten westlichen Pässe, darunter britische, irische, EU-, US-amerikanische, kanadische und australische, erhalten am internationalen Flughafen Queen Alia ein Visum für die einmalige Einreise bei Ankunft für JOD 40. Das Visum erlaubt einen Aufenthalt von einem Monat. Staatsangehörige der Länder auf der Liste eingeschränkter Staatsangehörigkeiten des Innenministeriums brauchen das Visum vor der Reise. Wenn Sie Petra besuchen, kaufen Sie vor dem Abflug online einen Jordan Pass: Er kostet ab JOD 70, umfasst mehr als 40 Stätten, darunter Petra, und erlässt die Visumgebühr, wenn Sie lange genug bleiben: Die Jordan-Pass-Website nennt mindestens zwei Nächte (drei Tage), die britische Regierung mindestens drei Nächte, planen Sie also drei ein. Ihr Reisepass sollte noch sechs Monate über die Ausreise hinaus gültig sein. An der King-Hussein-/Allenby-Brücke werden keine Visa ausgestellt, an jeder Landgrenze wird eine Ausreisesteuer von JOD 10 erhoben, und Bargeld über JOD 10.000 muss angemeldet werden.",
  "duration": "Einreise vor der Buchung planen; die Aufenthaltsdauer wählen Sie mit dem Ratgeber für die erste Reise",
  "base": "Ankunft am internationalen Flughafen Queen Alia (AMM) bei Amman; der internationale Flughafen King Hussein (AQJ) in Aqaba ist der zweite internationale Flughafen",
  "season": "Die Regeln gelten das ganze Jahr; die Landgrenzen zu Israel und zum Westjordanland ändern ihre Öffnungszeiten und schließen kurzfristig",
@@ -95,7 +95,7 @@
   },
   {
    "q": "Lohnt sich der Jordan Pass?",
-   "a": "Ja, wenn Sie Petra besuchen. Der Jordan Wanderer kostet JOD 70 und umfasst einen Tag in Petra und die Visumgebühr, die einzeln JOD 90 kosten würden. Kaufen Sie ihn vor der Ankunft und planen Sie mindestens drei Nächte in Jordanien ein, damit der Erlass gilt: Die Pass-Website verlangt zwei Nächte (drei Tage), die britische Regierung drei."
+   "a": "Ja, wenn Sie Petra besuchen. Der Jordan Wanderer kostet JOD 70 und umfasst einen Tag in Petra und die Visumgebühr, die einzeln JOD 90 kosten würden. Kaufen Sie ihn vor der Ankunft und planen Sie mindestens drei Nächte in Jordanien ein, damit der Erlass gilt: Die Jordan-Pass-Website verlangt zwei Nächte (drei Tage), die britische Regierung drei."
   },
   {
    "q": "Was passiert, wenn ich mit dem Jordan Pass abreise, bevor ich lange genug geblieben bin?",
@@ -246,8 +246,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

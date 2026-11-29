@@ -432,3 +432,8 @@ Claude fixed translation errors that the batch-2 reviewers found in already-revi
 The post-review sweep found that `dubai-stopover` sections[1].bullets[2] gave the expected start of Ramadan 2027 as "around 7 February", while the guide's own source note, `site/calendar.json` and the other guides say on or around 8 February 2027. Claude changed English to "on or around 8 February 2027" and changed only the day number (7 to 8) in the 14 overlays. Overlay statuses stay `reviewed` because the edit is a single digit. `translation_check.py uae` reports 0 ERROR.
 
 The batch-3 Norwegian precheck found "livvakt" (bodyguard) used for lifeguard. Claude replaced it with "livredder" (16 places) in the reviewed no overlays abu-dhabi, day-trips-from-dubai, health-and-safety-uae, solo-female-travel-uae and where-to-stay-uae; statuses unchanged.
+
+## 2026-11-29 Codex audit fixes (PR #43)
+
+- English fixed from Codex's report-only audit (branch codex/audit @ 7ee540fb): see PR #43 for the list (Türkiye 2027 ticket tariff, Nile cruise and Wadi Rum offers, Egypt visa/digital visa/passport validity, Menkaure rotation, Giza 07:00 or 08:00, Jordan Pass 2 vs 3 nights, residence report, Western Desert exceptions, moved sources). English independently prechecked.
+- Overlays: only the changed strings refreshed in 14 languages (translation_batch extract --since 3393b67f), applied on top of PR #40, independently prechecked by agents that did not translate (every changed string read; booking-critical fix: "the pass site" read as passport site in de da sv no fi pl cs pt). translation_check 0 errors; overlays that were reviewed on main marked reviewed again.

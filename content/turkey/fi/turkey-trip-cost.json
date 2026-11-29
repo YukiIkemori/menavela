@@ -120,7 +120,7 @@
   },
   {
    "q": "Paljonko nähtävyydet maksavat Turkissa?",
-   "a": "Noin TRY 10 700 hengeltä tällä viikolla 1. huhtikuuta 2027 alkaen (sitä ennen noin TRY 10 300): Topkapın palatsin, haaremin ja Hagia Irenen yhdistelmälippu TRY 2 750, Basilikasäiliö noin TRY 1 950, Hagia Sofian ylägalleria EUR 25, Göremen ulkomuseo EUR 20 (1. huhtikuuta 2027 alkaen EUR 22), Efesos EUR 40 (EUR 45) ja sen Rinnetalot EUR 15 (EUR 16)."
+   "a": "Noin TRY 10 700 hengeltä tämän viikon matkalla 1. huhtikuuta 2027 alkaen (sitä ennen noin TRY 10 300): Topkapın palatsin, haaremin ja Hagia Irenen yhdistelmälippu TRY 2 750, Basilikasäiliö noin TRY 1 950, Hagia Sofian ylägalleria EUR 25, Göremen ulkomuseo EUR 20 (1. huhtikuuta 2027 alkaen EUR 22), Efesos EUR 40 (EUR 45) ja sen Rinnetalot EUR 15 (EUR 16)."
   },
   {
    "q": "Paljonko kuumailmapallolento Kappadokiassa maksaa?",
@@ -356,8 +356,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

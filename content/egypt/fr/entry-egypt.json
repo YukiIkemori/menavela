@@ -127,7 +127,7 @@
  "sources": [
   {
    "label": "Portail e-Visa de l'Égypte (ministère de l'Intérieur) : FAQ",
-   "supports": "La liste des nationalités éligibles à l'e-visa ; frais de l'e-visa touristique de USD 30 pour une entrée unique et de USD 65 pour des entrées multiples ; paiement par carte de crédit ou de débit ; lien de téléchargement envoyé après le traitement ; passeport valide au moins six mois à compter de la date d'arrivée ; version imprimée de l'e-visa, itinéraire de voyage et réservations d'hôtel comme conditions d'entrée ; les autorités portuaires peuvent refuser l'entrée au titulaire d'un e-visa ; la page n'annonce aucun changement de tarif pour 2027"
+   "supports": "La liste des nationalités éligibles à l'e-visa ; frais de l'e-visa touristique de USD 30 pour une entrée unique et de USD 65 pour des entrées multiples ; paiement par carte de crédit ou de débit ; lien de téléchargement envoyé après le traitement ; passeport valide au moins six mois à compter de la date d'arrivée ; version imprimée de l'e-visa, itinéraire de voyage et réservations d'hôtel comme conditions d'entrée ; les autorités du point d'entrée peuvent refuser l'entrée au titulaire d'un e-visa ; la page n'annonce aucun changement de tarif pour 2027."
   },
   {
    "label": "Portail e-Visa de l'Égypte (ministère de l'Intérieur) : page d'accueil",
@@ -209,8 +209,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

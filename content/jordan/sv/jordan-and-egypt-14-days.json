@@ -147,7 +147,7 @@
   },
   {
    "q": "Vilka visum behöver jag för de två länderna?",
-   "a": "För Egypten ett e-visum för en inresa för USD 30, eller ett visum vid ankomst (USD 30 kontant, eller USD 36 för det digitala visumet med kort på flygplatsen i Kairo). För Jordanien köper du passet Jordan Wanderer (JOD 70) innan du anländer: visumavgiften på JOD 40 slopas när du stannar minst tre nätter i Jordanien, som den brittiska regeringen rekommenderar (passets egen webbplats anger minst två nätter, tre dagar). Båda länderna kräver ett pass som är giltigt i sex månader efter ankomsten."
+   "a": "För Egypten ett e-visum för en inresa för USD 30, eller ett visum vid ankomst (USD 30 kontant, eller USD 36 för det digitala visumet med kort på flygplatsen i Kairo). För Jordanien köper du passet Jordan Wanderer (JOD 70) innan du anländer: visumavgiften på JOD 40 slopas när du stannar minst tre nätter i Jordanien, som den brittiska regeringen rekommenderar (Jordan Pass egen webbplats anger minst två nätter, tre dagar). Båda länderna kräver ett pass som är giltigt i sex månader efter ankomsten."
   },
   {
    "q": "Kan jag göra resan åt andra hållet?",
@@ -612,8 +612,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

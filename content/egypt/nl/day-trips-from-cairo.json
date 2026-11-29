@@ -105,7 +105,7 @@
  "faqs": [
   {
    "q": "Wat is de beste dagtocht vanuit Caïro?",
-   "a": "Het plateau van Gizeh met het Grand Egyptian Museum. Zorg dat je op het plateau bent wanneer het opengaat, om 07:00 of 08:00 (controleer het de dag ervoor op egymonuments.com), en neem voor de middag een tijdslot in het museum; een buitenlandse volwassene betaalt EGP 700 en EGP 1.830."
+   "a": "Het plateau van Gizeh met het Grand Egyptian Museum. Zorg dat je op het plateau bent wanneer het opengaat, om 07:00 of 08:00 (controleer het de dag ervoor op egymonuments.com), en neem een tijdslot in het museum voor 's middags; een buitenlandse volwassene betaalt EGP 700 en EGP 1.830."
   },
   {
    "q": "Kan ik Alexandrië als dagtocht vanuit Caïro bezoeken?",
@@ -340,8 +340,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

@@ -330,7 +330,7 @@
   },
   {
    "label": "Ministère de la Culture et du Tourisme : tarifs des billets 2027 (liste I, via TÜRSAB)",
-   "supports": "Prix pour les visiteurs étrangers dans le tarif 2027 (décisions 208 du 27 août 2026 et 210 du 4 septembre 2026, lettre du ministère E-21871808-166.06.99-8860139) : #291 Göreme Örenyeri €22 à partir du 1er avril 2027 ; #183 Efes Örenyeri (Dijital Müze ile birlikte) €45 à partir du 1er avril 2027 ; #184 Yamaçevler (maisons en terrasse) €16 à partir du 1er avril 2027."
+   "supports": "Prix pour les visiteurs étrangers dans le tarif 2027 (décisions 208 du 27 août 2026 et 210 du 4 septembre 2026, lettre du ministère E-21871808-166.06.99-8860139) : #291 Göreme Örenyeri €22 à partir du 1.04.2027 ; #183 Efes Örenyeri (Dijital Müze ile birlikte) €45 à partir du 1.04.2027 ; #184 Yamaçevler (maisons en terrasse) €16 à partir du 1.04.2027."
   }
  ],
  "airport": {
@@ -356,8 +356,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

@@ -127,7 +127,7 @@
  "sources": [
   {
    "label": "Egypts e-visumportal (innenriksdepartementet): ofte stilte spørsmål",
-   "supports": "Listen over nasjonaliteter som kan få e-visum; avgifter for turist-e-visum på USD 30 for én innreise og USD 65 for flere innreiser; betaling med kreditt- eller debetkort; nedlastingslenken som sendes etter behandling; pass gyldig minst seks måneder fra ankomstdatoen; utskrift av e-visumet, reiserute og hotellbestillinger som innreisekrav; myndighetene ved innreisestedet kan nekte en innehaver av e-visum innreise; siden varsler ingen gebyrendring for 2027"
+   "supports": "Listen over nasjonaliteter som kan få e-visum; avgifter for turist-e-visum på USD 30 for én innreise og USD 65 for flere innreiser; betaling med kreditt- eller debetkort; nedlastingslenken som sendes etter behandling; pass gyldig minst seks måneder fra ankomstdatoen; utskrift av e-visumet, reiserute og hotellbestillinger som innreisekrav; myndighetene ved innreisestedet kan nekte en innehaver av e-visum innreise; siden varsler ingen gebyrendring for 2027."
   },
   {
    "label": "Egypts e-visumportal (innenriksdepartementet): forsiden",
@@ -209,8 +209,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

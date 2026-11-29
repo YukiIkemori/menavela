@@ -127,7 +127,7 @@
  "sources": [
   {
    "label": "Portale del visto elettronico egiziano (Ministero dell'Interno): domande frequenti",
-   "supports": "L'elenco delle nazionalità ammesse al visto elettronico; costi del visto elettronico turistico di USD 30 per un solo ingresso e USD 65 per ingressi multipli; pagamento con carta di credito o di debito; il link per il download inviato dopo l'elaborazione; passaporto valido almeno sei mesi dalla data di arrivo; stampa del visto elettronico, itinerario di viaggio e prenotazioni alberghiere come requisiti d'ingresso; le autorità di frontiera possono rifiutare l'ingresso al titolare di un visto elettronico; la pagina non annuncia alcuna modifica delle tariffe per il 2027"
+   "supports": "L'elenco delle nazionalità ammesse al visto elettronico; costi del visto elettronico turistico di USD 30 per un solo ingresso e USD 65 per ingressi multipli; pagamento con carta di credito o di debito; il link per il download inviato dopo l'elaborazione; passaporto valido almeno sei mesi dalla data di arrivo; stampa del visto elettronico, itinerario di viaggio e prenotazioni alberghiere come requisiti d'ingresso; le autorità di frontiera possono rifiutare l'ingresso al titolare di un visto elettronico; la pagina non annuncia alcuna modifica delle tariffe per il 2027."
   },
   {
    "label": "Portale del visto elettronico egiziano (Ministero dell'Interno): pagina iniziale",
@@ -209,8 +209,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

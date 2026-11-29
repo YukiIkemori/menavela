@@ -8,7 +8,7 @@
  "description": "Które jednodniowe wycieczki ze Stambułu warto wybrać: Wyspy Książęce promem, brzeg Bosforu, Bursa szybkim promem i Edirne autokarem, i dlaczego Troja wymaga dwóch nocy.",
  "searchIntent": "wybór jednodniowych wycieczek ze Stambułu, jak dostać się na Wyspy Książęce, wioski nad Bosforem promem, Bursa lub Edirne w jeden dzień, czy Troja, Gallipoli albo Kapadocja nadają się na jednodniową wycieczkę, ceny i czasy przejazdu",
  "intro": "Sam Stambuł wypełnia trzy dni, więc jednodniowa wycieczka to pomysł na czwarty dzień albo na drugą wizytę. Dobra wiadomość jest taka, że najlepsze z nich zaczynają się na przystani promowej, a nie na autostradzie: wyspy bez samochodów półtorej godziny rejsu w głąb Morza Marmara, twierdza i pałac nad Bosforem oraz pierwsza stolica osmańska po drugiej stronie wody. Ten przewodnik ustawia je w kolejności, podaje statek lub autobus do każdej z nich i mówi, które słynne nazwy leżą za daleko na jeden dzień.",
- "answer": "Jeśli masz jeden wolny dzień, popłyń promem miejskim na Wyspy Książęce: rejs z Kabataş na Büyükadę trwa około 1 godziny 45 minut i kosztuje TRY 151,23 w jedną stronę z kartą Istanbulkart. Jeśli masz drugi, jedź wzdłuż Bosforu do Rumeli Hisarı (€6, a od 1 kwietnia 2027 €7) i pałacu Beylerbeyi (TRY 800); oba są zamknięte w poniedziałki. Bursa to długi dzień: szybki prom BUDO z Kabataş płynie do Mudanyi 1 godzinę 50 minut, a autobus ze Stambułu jedzie około 3 godzin 10 minut, od TRY 729. Do Edirne jedzie się autokarem nieco ponad 3 godziny w jedną stronę, więc jedź tam tylko dla meczetu Selimiye. Do Troi i Gallipoli jest około 4 godzin lub więcej w jedną stronę: zamiast tego przeznacz na nie dwie noce w Çanakkale.",
+ "answer": "Jeśli masz jeden wolny dzień, popłyń promem miejskim na Wyspy Książęce: rejs z Kabataş na Büyükadę trwa około 1 godziny 45 minut i kosztuje TRY 151,23 w jedną stronę z kartą Istanbulkart. Jeśli masz drugi, jedź wzdłuż Bosforu do Rumeli Hisarı (€6, a od 1 kwietnia 2027 r. €7) i pałacu Beylerbeyi (TRY 800); oba są zamknięte w poniedziałki. Bursa to długi dzień: szybki prom BUDO z Kabataş płynie do Mudanyi 1 godzinę 50 minut, a autobus ze Stambułu jedzie około 3 godzin 10 minut, od TRY 729. Do Edirne jedzie się autokarem nieco ponad 3 godziny w jedną stronę, więc jedź tam tylko dla meczetu Selimiye. Do Troi i Gallipoli jest około 4 godzin lub więcej w jedną stronę: zamiast tego przeznacz na nie dwie noce w Çanakkale.",
  "duration": "Wyspy Książęce i Bosfor: po 1 dniu; Bursa i Edirne: po jednym długim dniu; Troja i Gallipoli: 2 noce w Çanakkale",
  "base": "Karaköy lub Sirkeci ze względu na przystanie Kabataş i Eminönü; z Sultanahmet dojedziesz tramwajem",
  "season": "Wyspy i Bosfor są najładniejsze od późnej wiosny do wczesnej jesieni, a promy na wyspy są zatłoczone w letnie weekendy, więc jedź w dzień powszedni. Bursa i Edirne sprawdzają się przez cały rok. Szybkie promy i promy mogą być odwoływane przy złej pogodzie.",
@@ -233,8 +233,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

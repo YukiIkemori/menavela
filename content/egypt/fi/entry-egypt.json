@@ -127,7 +127,7 @@
  "sources": [
   {
    "label": "Egyptin e-viisumiportaali (sisäministeriö): UKK",
-   "supports": "Luettelo e-viisumiin oikeutetuista kansallisuuksista; turistin e-viisumin maksut USD 30 kertamaahantulo ja USD 65 monikertainen maahantulo; maksu luotto- tai debit-kortilla; latauslinkki lähetetään käsittelyn jälkeen; passin oltava voimassa vähintään kuusi kuukautta saapumispäivästä; e-viisumin tuloste, matkasuunnitelma ja hotellivaraukset maahantulon edellytyksinä; rajaviranomaiset voivat evätä maahantulon e-viisumin haltijalta; sivu ei ilmoita maksumuutoksesta vuodelle 2027"
+   "supports": "Luettelo e-viisumiin oikeutetuista kansallisuuksista; turistin e-viisumin maksut USD 30 kertamaahantulo ja USD 65 monikertainen maahantulo; maksu luotto- tai debit-kortilla; latauslinkki lähetetään käsittelyn jälkeen; passin oltava voimassa vähintään kuusi kuukautta saapumispäivästä; e-viisumin tuloste, matkasuunnitelma ja hotellivaraukset maahantulon edellytyksinä; rajaviranomaiset voivat evätä maahantulon e-viisumin haltijalta; sivu ei ilmoita maksumuutoksesta vuodelle 2027."
   },
   {
    "label": "Egyptin e-viisumiportaali (sisäministeriö): etusivu",
@@ -209,8 +209,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

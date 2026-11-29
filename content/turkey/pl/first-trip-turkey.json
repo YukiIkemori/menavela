@@ -54,7 +54,7 @@
    "title": "Karty muzealne: która się opłaca",
    "paragraphs": [
     "Na tych dwóch trasach kupuj pojedyncze bilety. Dwie największe atrakcje Stambułu sprzedają własne bilety: Hagia Sophia jest czynnym meczetem, w którym zagraniczni zwiedzający płacą €25 za wejście na górną galerię, a Pałac Topkapı sprzedaje przez National Palaces bilet łączony z haremem i Hagia Irene za TRY 2 750. Szczegóły podaje [przewodnik po Stambule](turkey/istanbul).",
-    "Liczby: poza Stambułem trasa dziesięciodniowa obejmuje Muzeum na Wolnym Powietrzu w Göreme (€20), Efez (€40, z Ephesus Experience Museum), Domy na Zboczu (€15) i Hierapolis-Pamukkale (€30), razem €105, a od 1 kwietnia 2027 €118 (€22, €45, €16 i €35). Karty nie obejmują Domów na Zboczu; posiadacze kart płacą tam obniżone TRY 200. MuseumPass Türkiye kosztuje €165 na 15 dni, więc wychodzi na zero tylko wtedy, gdy odwiedzisz też Wieżę Galata (€30), Muzea Archeologiczne w Stambule (€15) i Muzeum Sztuki Tureckiej i Islamskiej (€17). Na trasie siedmiodniowej, bez Pamukkale, przy tych samych muzeach karta nadal wychodzi o około €30 drożej niż pojedyncze bilety. Od 1 kwietnia 2027 rachunek się zmienia, bo pojedyncze bilety drożeją (Wieża Galata do €35, Muzea Archeologiczne do €16, a Muzeum Sztuki Tureckiej i Islamskiej do €19): z tymi trzema muzeami bilety na trasie dziesięciodniowej kosztowałyby wtedy więcej, niż kosztuje karta dzisiaj, więc przed zakupem porównaj je z cenami kart na 2027 rok.",
+    "Liczby: poza Stambułem trasa dziesięciodniowa obejmuje Muzeum na Wolnym Powietrzu w Göreme (€20), Efez (€40, z Ephesus Experience Museum), Domy na Zboczu (€15) i Hierapolis-Pamukkale (€30), razem €105, a od 1 kwietnia 2027 r. €118 (€22, €45, €16 i €35). Karty nie obejmują Domów na Zboczu; posiadacze kart płacą tam obniżone TRY 200. MuseumPass Türkiye kosztuje €165 na 15 dni, więc wychodzi na zero tylko wtedy, gdy odwiedzisz też Wieżę Galata (€30), Muzea Archeologiczne w Stambule (€15) i Muzeum Sztuki Tureckiej i Islamskiej (€17). Na trasie siedmiodniowej, bez Pamukkale, przy tych samych muzeach karta nadal wychodzi o około €30 drożej niż pojedyncze bilety. Od 1 kwietnia 2027 rachunek się zmienia, bo pojedyncze bilety drożeją (Wieża Galata do €35, Muzea Archeologiczne do €16, a Muzeum Sztuki Tureckiej i Islamskiej do €19): z tymi trzema muzeami bilety na trasie dziesięciodniowej kosztowałyby wtedy więcej, niż kosztuje karta dzisiaj, więc przed zakupem porównaj je z cenami kart na 2027 rok.",
     "| Karta | Cena | Ważność | Obejmuje |\n| --- | ---: | --- | --- |\n| MuseumPass Türkiye | €165 | 15 dni | Ponad 350 państwowych muzeów i stanowisk w całym kraju |\n| MuseumPass İstanbul | €105 | 5 dni | 13 państwowych muzeów w Stambule |\n| MuseumPass Cappadocia | €65 | 3 dni | Ponad 10 muzeów i stanowisk, w tym Göreme, doliny Zelve-Paşabağlar oraz podziemne miasta Kaymaklı i Derinkuyu |\n| MuseumPass The Aegean | €95 | 7 dni | Ponad 40 muzeów i stanowisk w prowincjach Izmir, Aydın, Muğla i Denizli, w tym Efez, Hierapolis-Pamukkale oraz Kayaköy i Tlos koło Fethiye; Domy na Zboczu za obniżone TRY 200 |",
     "Karta opłaca się tylko wtedy, gdy dodasz znacznie więcej państwowych obiektów, niż obejmują te trasy. Każda karta pozwala wejść do każdego muzeum raz, licząc od dnia pierwszej wizyty, i nie jest ważna na wieczorne otwarcia ministerstwa po 19:00."
    ]
@@ -89,7 +89,7 @@
   },
   {
    "q": "Czy karta Museum Pass się opłaca?",
-   "a": "Nie na tych trasach. Pojedyncze bilety do Göreme, Efezu, Domów na Zboczu i Pamukkale kosztują €105, a od 1 kwietnia 2027 €118. MuseumPass Türkiye za €165 nie obejmuje Domów na Zboczu i wychodzi na zero tylko wtedy, gdy dodasz Wieżę Galata, Muzea Archeologiczne w Stambule i Muzeum Sztuki Tureckiej i Islamskiej. Od kwietnia 2027 pojedyncze bilety drożeją i sumy się zmieniają, więc porównaj je wtedy z cenami kart. Topkapı sprzedaje własny bilet."
+   "a": "Nie na tych trasach. Pojedyncze bilety do Göreme, Efezu, Domów na Zboczu i Pamukkale kosztują €105, a od 1 kwietnia 2027 r. €118. MuseumPass Türkiye za €165 nie obejmuje Domów na Zboczu i wychodzi na zero tylko wtedy, gdy dodasz Wieżę Galata, Muzea Archeologiczne w Stambule i Muzeum Sztuki Tureckiej i Islamskiej. Od kwietnia 2027 pojedyncze bilety drożeją i sumy się zmieniają, więc porównaj je wtedy z cenami kart. Topkapı sprzedaje własny bilet."
   },
   {
    "q": "Czy potrzebuję wizy do Turcji?",
@@ -332,8 +332,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }
