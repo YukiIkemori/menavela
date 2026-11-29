@@ -456,3 +456,7 @@ Re-check `afterSection` against the reviewed guide, then run
   / "chyba że z ważnego powodu" (about 45 places) for France's "imperative reason"; cs uses both "pouštní zámky"
   (amman, first-trip) and "pouštní hrady" (jordan-10-days, health-and-safety); hu writes "Jordan Passszal" (AkH
   would hyphenate a name: "Jordan Pass-szal").
+
+## Post-review sweep (2026-11-29)
+
+Claude fixed translation errors that the batch-2 reviewers found in already-reviewed overlays (branch `x-sweep-reviewed`, applied with `tools/patch_strings.py list`, each checked against the English; no English and no review status changed). 50 strings (cs 3, it 2, no 1, pl 44): pl: France's "except for an imperative reason" was "z wyjątkiem ważnego powodu" / "chyba że z ważnego powodu" -> "ważnego, nieodzownego powodu" (and "ważnych, nieodzownych powodów" for night driving), as the reviewed Oman pl overlays and day-trips-from-amman use; cs: desert castles "pouštní hrady" -> "pouštní zámky" (jordan-10-days FAQ, health-and-safety-jordan), as day-trips-from-amman; real castles (Ajloun, Kerak, Aqaba) stay "hrad"; it jordan-and-egypt-14-days KAYAK "with fees" no longer says taxes; no "turkist" -> "turkis". translation_check 0 ERROR; generate + validate pass, 0 indexable.

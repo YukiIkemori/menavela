@@ -283,3 +283,7 @@ Re-check `afterSection` against the reviewed guide, then run
 - Open (reviewed overlay, outside this task): hu `sur-and-ras-al-jinz` `sections[2].paragraphs[2]` has the same
   "hármat kereket" (should be "három"); a ready patch list is `.work/qa/oman/sample-hu-52911613.extra-list.json`
   (scratch, not committed).
+
+## Post-review sweep (2026-11-29)
+
+Claude fixed translation errors that the batch-2 reviewers found in already-reviewed overlays (branch `x-sweep-reviewed`, applied with `tools/patch_strings.py list`, each checked against the English; no English and no review status changed). 69 strings (hu 1, it 37, no 11, pl 20): hu sur-and-ras-al-jinz s2p2 "három kereket"; pl: Canada "advises against non-essential travel" was "odradza wszelkie podróże ..., które nie są niezbędne" -> "wszelkie" removed (20 strings); no: the same in "fraråder alle reiser som ikke er nødvendige" -> "alle" removed (9 strings); sentences where the English says "all travel" keep it; it: KAYAK "with fees" no longer says taxes; no "turkist" -> "turkis". translation_check 0 ERROR; generate + validate pass, 0 indexable.

@@ -501,3 +501,7 @@ Re-check `afterSection` against the reviewed guide, then run
   palace in money-turkey s5p1, turkey-trip-cost s2b3 and faqs[3].a, first-trip-turkey s3p0. Fix lists in
   `.work/qa/turkey/sample-{no-91129408,sv-91129405,fi-91129409}.out.json` (not committed).
 - Scratch (not committed): `.work/qa/turkey/sample-*-911294*.json`, `.work/rv-turkey/`.
+
+## Post-review sweep (2026-11-29)
+
+Claude fixed translation errors that the batch-2 reviewers found in already-reviewed overlays (branch `x-sweep-reviewed`, applied with `tools/patch_strings.py list`, each checked against the English; no English and no review status changed). 10 strings (fi 4, no 5, sv 1): no "turkist" -> "turkis" (antalya, fethiye, health-and-safety-turkey, transport-turkey); sv fethiye s3p0 Dockyard Island "med lämningarna av ett gammalt varv"; fi money-turkey s5p1, turkey-trip-cost s2b3 + faqs[3].a, first-trip-turkey s3p0: the Topkapı combined ticket now names the palace with the Harem and Hagia Irene. These are the pending rows of the residual samples no-91129408, sv-91129405 and fi-91129409. translation_check 0 ERROR; generate + validate pass, 0 indexable.
