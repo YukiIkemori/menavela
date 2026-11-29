@@ -426,3 +426,7 @@ Remaining 11 languages (same scope and sample method, one separate worker per la
 ## Post-review sweep (2026-11-29)
 
 Claude fixed translation errors that the batch-2 reviewers found in already-reviewed overlays (branch `x-sweep-reviewed`, applied with `tools/patch_strings.py list`, each checked against the English; no English and no review status changed). 5 strings (it 1, no 4): no "turkist" -> "turkis" (abu-dhabi, ras-al-khaimah, where-to-stay-uae); it fujairah-and-east-coast sources[19] KAYAK "with fees" no longer says taxes. translation_check 0 ERROR; generate + validate pass, 0 indexable.
+
+## Ramadan date in dubai-stopover (2026-11-29)
+
+The post-review sweep found that `dubai-stopover` sections[1].bullets[2] gave the expected start of Ramadan 2027 as "around 7 February", while the guide's own source note, `site/calendar.json` and the other guides say on or around 8 February 2027. Claude changed English to "on or around 8 February 2027" and changed only the day number (7 to 8) in the 14 overlays. Overlay statuses stay `reviewed` because the edit is a single digit. `translation_check.py uae` reports 0 ERROR.
