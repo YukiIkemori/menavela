@@ -1,0 +1,4400 @@
+{
+ "country": "bahrain",
+ "updated": "2026-11-29",
+ "advisories": [
+  {
+   "government": "UK FCDO, Bahrain warnings and insurance",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "pageDate": "2026-11-18",
+   "checkedOn": "2026-11-29",
+   "evidence": "possible flight cancellations, airspace closures, and travel disruptions"
+  },
+  {
+   "government": "US Department of State, Bahrain",
+   "source": "https://travel.state.gov/en/international-travel/travel-advisories/bahrain.html",
+   "pageDate": "2026-10-23",
+   "checkedOn": "2026-11-29",
+   "evidence": "Level 3 - Reconsider travel"
+  },
+  {
+   "government": "German Federal Foreign Office, Bahrain",
+   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+   "pageDate": "2026-11-27",
+   "checkedOn": "2026-11-29",
+   "evidence": "Von Reisen nach Bahrain wird dringend abgeraten."
+  },
+  {
+   "government": "France Diplomatie, Bahrain security alert",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bahrein/dernieres-minutes-et-alertes",
+   "pageDate": "2026-11-16",
+   "checkedOn": "2026-11-29",
+   "evidence": "il demeure déconseillé, sauf raison impérative, aux Français de se rendre au royaume de Bahreïn."
+  },
+  {
+   "government": "Government of Canada, Bahrain",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "pageDate": "2026-08-21",
+   "checkedOn": "2026-11-29",
+   "evidence": "Avoid non-essential travel to Bahrain due to the volatile security situation in the region."
+  }
+ ],
+ "claims": [
+  {
+   "id": "bahrain-food:6f9eafcfe8a4",
+   "slug": "bahrain-food",
+   "path": "duration",
+   "sentence": "For essential travel and changes to an existing booking",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "bahrain-food:97f66dd71333",
+   "slug": "bahrain-food",
+   "path": "season",
+   "sentence": "During Ramadan, ask your host where meals may be eaten in private during daylight.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "eat, drink, smoke or chew gum in public in the daytime, including in your car",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "bahrain-food:61e2532605b9",
+   "slug": "bahrain-food",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Naseef’s breakfast menu at Sa’ada Seafront in Muharraq lists balaleet and eggs with tomatoes at BHD 2.400 each.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://naseefmc.com/menu.html",
+   "evidence": "Balaleet BHD 2.400",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "sources": [
+    {
+     "source": "https://naseefmc.com/menu.html",
+     "evidence": "Balaleet BHD 2.400",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://naseefmc.com/index.html",
+     "evidence": "Sa'ada Seafront, Muharraq, Bahrain",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "bahrain-food:2b9fd641d655",
+   "slug": "bahrain-food",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "A one-person breakfast set costs BHD 6.500; ask what the day’s set contains before ordering extra plates.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://naseefmc.com/menu.html",
+   "evidence": "Set For 1 Person BHD 6.500",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "bahrain-food:40eb74a524d0",
+   "slug": "bahrain-food",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Black lime and warm spices season the rice, which may accompany chicken, lamb or fish.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "basmati rice, meat (chicken, lamb, or fish)",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "bahrain-food:f9b18aba569f",
+   "slug": "bahrain-food",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "Germany strongly advises against travel to Bahrain, France discourages it except for an imperative reason, Canada advises against non-essential travel, the US says to reconsider travel and the UK warns of disruption at short notice.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "pageDate": "2026-11-18",
+   "sources": [
+    {
+     "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+     "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-18"
+    },
+    {
+     "source": "https://travel.state.gov/en/international-travel/travel-advisories/bahrain.html",
+     "evidence": "Level 3 - Reconsider travel",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-10-23"
+    },
+    {
+     "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+     "evidence": "Von Reisen nach Bahrain wird dringend abgeraten.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-27"
+    },
+    {
+     "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bahrein/dernieres-minutes-et-alertes",
+     "evidence": "il demeure déconseillé, sauf raison impérative, aux Français de se rendre au royaume de Bahreïn.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-16"
+    },
+    {
+     "source": "https://travel.gc.ca/destinations/bahrain",
+     "evidence": "Avoid non-essential travel to Bahrain due to the volatile security situation in the region.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-08-21"
+    }
+   ]
+  },
+  {
+   "id": "best-time-bahrain:6fe90b6c486d",
+   "slug": "best-time-bahrain",
+   "path": "description",
+   "sentence": "Compare Manama’s winter and summer weather, Ramadan hours and Grand Prix dates when an essential journey to Bahrain cannot be deferred.",
+   "kind": "time",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "best-time-bahrain:04e001b1f235",
+   "slug": "best-time-bahrain",
+   "path": "intro",
+   "sentence": "If you are choosing when to hold an essential appointment, the difference between a January afternoon and an August one matters.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+   "evidence": "sehr heißen Sommern und gemäßigten Wintermonaten",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "best-time-bahrain:331db38f2b74",
+   "slug": "best-time-bahrain",
+   "path": "answer",
+   "sentence": "Keep dates flexible and ask your contact about hours during Ramadan and holidays.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "check opening hours of shops and restaurants",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "best-time-bahrain:6f9eafcfe8a4",
+   "slug": "best-time-bahrain",
+   "path": "duration",
+   "sentence": "For essential travel and changes to an existing booking",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "best-time-bahrain:f9b18aba569f",
+   "slug": "best-time-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Germany strongly advises against travel to Bahrain, France discourages it except for an imperative reason, Canada advises against non-essential travel, the US says to reconsider travel and the UK warns of disruption at short notice.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "pageDate": "2026-11-18",
+   "sources": [
+    {
+     "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+     "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-18"
+    },
+    {
+     "source": "https://travel.state.gov/en/international-travel/travel-advisories/bahrain.html",
+     "evidence": "Level 3 - Reconsider travel",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-10-23"
+    },
+    {
+     "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+     "evidence": "Von Reisen nach Bahrain wird dringend abgeraten.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-27"
+    },
+    {
+     "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bahrein/dernieres-minutes-et-alertes",
+     "evidence": "il demeure déconseillé, sauf raison impérative, aux Français de se rendre au royaume de Bahreïn.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-16"
+    },
+    {
+     "source": "https://travel.gc.ca/destinations/bahrain",
+     "evidence": "Avoid non-essential travel to Bahrain due to the volatile security situation in the region.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-08-21"
+    }
+   ]
+  },
+  {
+   "id": "best-time-bahrain:5b054be3ffd5",
+   "slug": "best-time-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Cooler weather does not remove the risk of a flight cancellation.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "best-time-bahrain:b7795fd6aab3",
+   "slug": "best-time-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "In Manama the World Meteorological Organization’s 1961–1990 averages give a daily maximum of 20°C in January, 24.7°C in March and 29.2°C in April.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/220_en.json",
+   "evidence": "\"month\":1,\"maxTemp\":\"20.0\"",
+   "note": "Historical WMO climate data; see climateMonth for months 1, 3 and 4.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "best-time-bahrain:c09cea500b80",
+   "slug": "best-time-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Avoid scheduling a long wait outside a closed building.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "best-time-bahrain:3d49f3ad5c18",
+   "slug": "best-time-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Opening hours can change during Ramadan.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "check opening hours of shops and restaurants",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "best-time-bahrain:c6e799cc4c8f",
+   "slug": "best-time-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Ask your host for the actual time of an appointment and where visitors may eat or drink in private.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "eat, drink, smoke or chew gum in public in the daytime, including in your car",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "best-time-bahrain:e032eedc4b8b",
+   "slug": "best-time-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Formula 1 schedules its 2027 Bahrain weekend for 12–14 March.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.formula1.com/en/racing/2027/bahrain",
+   "evidence": "14 Mar Race TBC",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "sources": [
+    {
+     "source": "https://www.formula1.com/en/racing/2027/bahrain",
+     "evidence": "14 Mar Race TBC",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://www.formula1.com/en/racing/2027/bahrain",
+     "evidence": "12 Mar Sprint Qualifying TBC",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "best-time-bahrain:e11f7b68723d",
+   "slug": "best-time-bahrain",
+   "path": "faqs[2].q",
+   "sentence": "Do restaurants keep their usual hours during Ramadan?",
+   "kind": "time",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "best-time-bahrain:6f6f1f85d2ef",
+   "slug": "best-time-bahrain",
+   "path": "faqs[3].q",
+   "sentence": "When is the 2027 Grand Prix scheduled?",
+   "kind": "date",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "best-time-bahrain:50db8dc54a1c",
+   "slug": "best-time-bahrain",
+   "path": "faqs[3].a",
+   "sentence": "Formula 1 lists 12–14 March, with the race on 14 March.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.formula1.com/en/racing/2027/bahrain",
+   "evidence": "14 Mar Race TBC",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "sources": [
+    {
+     "source": "https://www.formula1.com/en/racing/2027/bahrain",
+     "evidence": "14 Mar Race TBC",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://www.formula1.com/en/racing/2027/bahrain",
+     "evidence": "12 Mar Sprint Qualifying TBC",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "entry-bahrain:70f2c858514a",
+   "slug": "entry-bahrain",
+   "path": "description",
+   "sentence": "Check your passport’s visa eligibility, documents for air or land entry, customs declarations and health restrictions before an essential trip to Bahrain.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "entry-bahrain:229da0b01b61",
+   "slug": "entry-bahrain",
+   "path": "intro",
+   "sentence": "The online form asks about your own circumstances, and the document that lets you board a flight may be different from the permission needed to enter Bahrain.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.evisa.gov.bh/",
+   "evidence": "Check Visa Eligibility",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "entry-bahrain:35ae228b9758",
+   "slug": "entry-bahrain",
+   "path": "answer",
+   "sentence": "Use Bahrain’s official visa eligibility checker before paying an intermediary or collecting a bag landside.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.evisa.gov.bh/",
+   "evidence": "Check Visa Eligibility",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "entry-bahrain:fca5c4755176",
+   "slug": "entry-bahrain",
+   "path": "answer",
+   "sentence": "For British passport holders the UK lists advance and arrival visas and requires six months of passport validity from arrival.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/entry-requirements",
+   "evidence": "at least 6 months after the date you arrive",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "sources": [
+    {
+     "source": "https://www.gov.uk/foreign-travel-advice/bahrain/entry-requirements",
+     "evidence": "at least 6 months after the date you arrive",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://www.gov.uk/foreign-travel-advice/bahrain/entry-requirements",
+     "evidence": "in advance from the Bahrain Embassy in the UK",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "entry-bahrain:6f9eafcfe8a4",
+   "slug": "entry-bahrain",
+   "path": "duration",
+   "sentence": "For essential travel and changes to an existing booking",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "entry-bahrain:160d4186fd6f",
+   "slug": "entry-bahrain",
+   "path": "sections[0].title",
+   "sentence": "Which visa applies?",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "entry-bahrain:f9b18aba569f",
+   "slug": "entry-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Germany strongly advises against travel to Bahrain, France discourages it except for an imperative reason, Canada advises against non-essential travel, the US says to reconsider travel and the UK warns of disruption at short notice.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "pageDate": "2026-11-18",
+   "sources": [
+    {
+     "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+     "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-18"
+    },
+    {
+     "source": "https://travel.state.gov/en/international-travel/travel-advisories/bahrain.html",
+     "evidence": "Level 3 - Reconsider travel",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-10-23"
+    },
+    {
+     "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+     "evidence": "Von Reisen nach Bahrain wird dringend abgeraten.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-27"
+    },
+    {
+     "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bahrein/dernieres-minutes-et-alertes",
+     "evidence": "il demeure déconseillé, sauf raison impérative, aux Français de se rendre au royaume de Bahreïn.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-16"
+    },
+    {
+     "source": "https://travel.gc.ca/destinations/bahrain",
+     "evidence": "Avoid non-essential travel to Bahrain due to the volatile security situation in the region.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-08-21"
+    }
+   ]
+  },
+  {
+   "id": "entry-bahrain:ada56ff971ef",
+   "slug": "entry-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Start with its eligibility checker and read the conditions for the particular visa it returns.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.evisa.gov.bh/",
+   "evidence": "Check Visa Eligibility",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "entry-bahrain:0e1dc78a6f0c",
+   "slug": "entry-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Payment of a processing fee does not guarantee approval, and holding a visa does not guarantee admission.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.evisa.gov.bh/",
+   "evidence": "Payment of the application fee does not guarantee the approval of a Visa.",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "sources": [
+    {
+     "source": "https://www.evisa.gov.bh/",
+     "evidence": "Payment of the application fee does not guarantee the approval of a Visa.",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://www.evisa.gov.bh/",
+     "evidence": "Holding a Visa does not guarantee you entry",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "entry-bahrain:7da8f28c3c1f",
+   "slug": "entry-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "With a full British citizen passport, the expiry date must be at least six months after arrival in Bahrain.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/entry-requirements",
+   "evidence": "at least 6 months after the date you arrive",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "entry-bahrain:2786c9f0bf91",
+   "slug": "entry-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "The UK lists three options for a visit visa: online in advance, through the Bahrain Embassy in the UK or on arrival.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/entry-requirements",
+   "evidence": "in advance from the Bahrain Embassy in the UK",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "entry-bahrain:834cffa79b53",
+   "slug": "entry-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "You may be asked for evidence of onward or return travel.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/entry-requirements",
+   "evidence": "evidence of onward or return travel",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "entry-bahrain:f7c398dd32a8",
+   "slug": "entry-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "A visit visa does not allow you to start a job.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/entry-requirements",
+   "evidence": "You cannot start employment in Bahrain if you enter on a visit visa.",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "entry-bahrain:8a589bf22c2c",
+   "slug": "entry-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "For German nationals, the German Foreign Office gives a single-entry arrival visa of up to 14 days at BHD 5, payable by credit card.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+   "evidence": "eine einmalige Einreise und einen Aufenthaltszeitraum von bis zu 14 Tagen erteilt. Die Gebühr beträgt 5 BHD.",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "entry-bahrain:2cef76f609d5",
+   "slug": "entry-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Some Saudi visas allow entry by air only, so they cannot be used to enter Saudi Arabia from Bahrain via the King Fahd Causeway.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Some Saudi visas only allow for entry into the country by air",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "entry-bahrain:36b21cfee21f",
+   "slug": "entry-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Declare goods that may be restricted or liable to duty.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/entry-requirements",
+   "evidence": "You must declare anything that may be prohibited or subject to tax or duty.",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "entry-bahrain:2352b1c99aab",
+   "slug": "entry-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Carry the prescription and check the status of each medicine, including ingredients that may be legal at home.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+   "evidence": "Notwendigkeit ärztlich auf Englisch bescheinigen",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "entry-bahrain:a22faa1c42f3",
+   "slug": "entry-bahrain",
+   "path": "faqs[0].a",
+   "sentence": "You must still meet the conditions at the border.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.evisa.gov.bh/",
+   "evidence": "Holding a Visa does not guarantee you entry",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "entry-bahrain:4b9232d883c4",
+   "slug": "entry-bahrain",
+   "path": "faqs[1].q",
+   "sentence": "Does my friend’s arrival visa cover my passport too?",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "entry-bahrain:f214d18aa2de",
+   "slug": "entry-bahrain",
+   "path": "faqs[2].q",
+   "sentence": "Can I start a job with a visit visa?",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "entry-bahrain:d6593fb58175",
+   "slug": "entry-bahrain",
+   "path": "faqs[2].a",
+   "sentence": "Bahrain does not allow employment on a visit visa.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/entry-requirements",
+   "evidence": "You cannot start employment in Bahrain if you enter on a visit visa.",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "festivals-and-events-bahrain:2c6ba359ea9a",
+   "slug": "festivals-and-events-bahrain",
+   "path": "description",
+   "sentence": "The scheduled 2027 Bahrain Grand Prix weekend, Spring of Culture, Ramadan, the Eids and National Day, with the effect of travel warnings on bookings.",
+   "kind": "date",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "festivals-and-events-bahrain:e8b94e683f1e",
+   "slug": "festivals-and-events-bahrain",
+   "path": "intro",
+   "sentence": "A race ticket, an exhibition announcement and a national holiday tell you three different things.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "festivals-and-events-bahrain:3880803cbddd",
+   "slug": "festivals-and-events-bahrain",
+   "path": "intro",
+   "sentence": "Each has a different bearing on the timing or cancellation terms of an essential trip.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "festivals-and-events-bahrain:ed63bddc1e99",
+   "slug": "festivals-and-events-bahrain",
+   "path": "answer",
+   "sentence": "Formula 1 has scheduled the Bahrain Grand Prix weekend for 12–14 March 2027.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.formula1.com/en/racing/2027/bahrain",
+   "evidence": "14 Mar Race TBC",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "sources": [
+    {
+     "source": "https://www.formula1.com/en/racing/2027/bahrain",
+     "evidence": "14 Mar Race TBC",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://www.formula1.com/en/racing/2027/bahrain",
+     "evidence": "12 Mar Sprint Qualifying TBC",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "festivals-and-events-bahrain:e96f1743fee8",
+   "slug": "festivals-and-events-bahrain",
+   "path": "answer",
+   "sentence": "Bahrain’s 2026 civil aviation circular lists a two-day National Day holiday starting on 16 December.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://aim.mtt.gov.bh/eAIP/2026-03-19/html/eAIC/OB-eAIC-26-01-en-BH.html",
+   "evidence": "BAHRAIN NATIONAL DAY *16 DEC 2",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "festivals-and-events-bahrain:e7ef68a61a9d",
+   "slug": "festivals-and-events-bahrain",
+   "path": "answer",
+   "sentence": "Under the countrywide warnings, defer travel for an event and check arrangements for any existing ticket directly with its issuer.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Avoid non-essential travel to Bahrain due to the volatile security situation in the region.",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "festivals-and-events-bahrain:6f9eafcfe8a4",
+   "slug": "festivals-and-events-bahrain",
+   "path": "duration",
+   "sentence": "For essential travel and changes to an existing booking",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "festivals-and-events-bahrain:e1b1b49838c2",
+   "slug": "festivals-and-events-bahrain",
+   "path": "sections[0].title",
+   "sentence": "Sakhir’s race weekend",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.formula1.com/en/racing/2027/bahrain",
+   "evidence": "14 Mar Race TBC",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "festivals-and-events-bahrain:f9b18aba569f",
+   "slug": "festivals-and-events-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Germany strongly advises against travel to Bahrain, France discourages it except for an imperative reason, Canada advises against non-essential travel, the US says to reconsider travel and the UK warns of disruption at short notice.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "pageDate": "2026-11-18",
+   "sources": [
+    {
+     "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+     "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-18"
+    },
+    {
+     "source": "https://travel.state.gov/en/international-travel/travel-advisories/bahrain.html",
+     "evidence": "Level 3 - Reconsider travel",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-10-23"
+    },
+    {
+     "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+     "evidence": "Von Reisen nach Bahrain wird dringend abgeraten.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-27"
+    },
+    {
+     "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bahrein/dernieres-minutes-et-alertes",
+     "evidence": "il demeure déconseillé, sauf raison impérative, aux Français de se rendre au royaume de Bahreïn.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-16"
+    },
+    {
+     "source": "https://travel.gc.ca/destinations/bahrain",
+     "evidence": "Avoid non-essential travel to Bahrain due to the volatile security situation in the region.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-08-21"
+    }
+   ]
+  },
+  {
+   "id": "festivals-and-events-bahrain:0bd4b4c03083",
+   "slug": "festivals-and-events-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Formula 1 lists practice and sprint qualifying on 12 March 2027, the sprint and qualifying on 13 March, and the Grand Prix on 14 March.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.formula1.com/en/racing/2027/bahrain",
+   "evidence": "14 Mar Race TBC",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "sources": [
+    {
+     "source": "https://www.formula1.com/en/racing/2027/bahrain",
+     "evidence": "14 Mar Race TBC",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://www.formula1.com/en/racing/2027/bahrain",
+     "evidence": "12 Mar Sprint Qualifying TBC",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "festivals-and-events-bahrain:fa324a5281bf",
+   "slug": "festivals-and-events-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Bahrain’s civil aviation circular lists Eid al-Fitr and Eid al-Adha separately and notes that lunar observances may depend on the sighting of the new moon.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://aim.mtt.gov.bh/eAIP/2026-03-19/html/eAIC/OB-eAIC-26-01-en-BH.html",
+   "evidence": "the actual dates depend on the sighting of the New moon",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "festivals-and-events-bahrain:229d20a869ed",
+   "slug": "festivals-and-events-bahrain",
+   "path": "sections[3].title",
+   "sentence": "National Day in December",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://aim.mtt.gov.bh/eAIP/2026-03-19/html/eAIC/OB-eAIC-26-01-en-BH.html",
+   "evidence": "BAHRAIN NATIONAL DAY *16 DEC 2",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "festivals-and-events-bahrain:36fab15ea05e",
+   "slug": "festivals-and-events-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "The 2026 circular lists two days for Bahrain National Day beginning on 16 December and marks the date as approximate.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://aim.mtt.gov.bh/eAIP/2026-03-19/html/eAIC/OB-eAIC-26-01-en-BH.html",
+   "evidence": "BAHRAIN NATIONAL DAY *16 DEC 2",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "festivals-and-events-bahrain:ce750ff67677",
+   "slug": "festivals-and-events-bahrain",
+   "path": "faqs[0].q",
+   "sentence": "On which day is the 2027 Grand Prix scheduled?",
+   "kind": "date",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "festivals-and-events-bahrain:4cf142a4e82b",
+   "slug": "festivals-and-events-bahrain",
+   "path": "faqs[0].a",
+   "sentence": "Formula 1 lists Sunday 14 March.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.formula1.com/en/racing/2027/bahrain",
+   "evidence": "14 Mar Race TBC",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "sources": [
+    {
+     "source": "https://www.formula1.com/en/racing/2027/bahrain",
+     "evidence": "14 Mar Race TBC",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://www.formula1.com/en/racing/2027/bahrain",
+     "evidence": "12 Mar Sprint Qualifying TBC",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "festivals-and-events-bahrain:e0775ee27e1f",
+   "slug": "festivals-and-events-bahrain",
+   "path": "faqs[1].q",
+   "sentence": "Does a weekend pass specify my refund rights?",
+   "kind": "date",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "festivals-and-events-bahrain:c5362cbb66d0",
+   "slug": "festivals-and-events-bahrain",
+   "path": "faqs[1].a",
+   "sentence": "Read the terms that came with your own ticket and ask who handles a cancellation.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "festivals-and-events-bahrain:c9fdb4f0de57",
+   "slug": "festivals-and-events-bahrain",
+   "path": "faqs[3].a",
+   "sentence": "Wait for Bahrain’s announcement and ask the office to confirm its own hours.",
+   "kind": "time",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "first-trip-bahrain:1a27f5208130",
+   "slug": "first-trip-bahrain",
+   "path": "description",
+   "sentence": "Should you add a weekend in Manama or leave the airport?",
+   "kind": "date",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "first-trip-bahrain:9abc267919e7",
+   "slug": "first-trip-bahrain",
+   "path": "description",
+   "sentence": "Travel warnings, baggage, separate tickets and the costs of an unexpected overnight stay.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "first-trip-bahrain:cbccbc8732ac",
+   "slug": "first-trip-bahrain",
+   "path": "intro",
+   "sentence": "An afternoon between flights, a weekend in Manama and a three-day visit all pose the same question.",
+   "kind": "date",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "first-trip-bahrain:219072f727a1",
+   "slug": "first-trip-bahrain",
+   "path": "answer",
+   "sentence": "If your ticket already includes Bahrain, find out who will rebook each flight, where your bag will go and whether an overnight delay would require you to enter the country.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "first-trip-bahrain:6f9eafcfe8a4",
+   "slug": "first-trip-bahrain",
+   "path": "duration",
+   "sentence": "For essential travel and changes to an existing booking",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "first-trip-bahrain:f7ece5ab19f4",
+   "slug": "first-trip-bahrain",
+   "path": "season",
+   "sentence": "The security advice applies in every season.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "first-trip-bahrain:4e86898473d2",
+   "slug": "first-trip-bahrain",
+   "path": "sections[0].title",
+   "sentence": "A weekend can wait",
+   "kind": "date",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "first-trip-bahrain:f9b18aba569f",
+   "slug": "first-trip-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Germany strongly advises against travel to Bahrain, France discourages it except for an imperative reason, Canada advises against non-essential travel, the US says to reconsider travel and the UK warns of disruption at short notice.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "pageDate": "2026-11-18",
+   "sources": [
+    {
+     "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+     "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-18"
+    },
+    {
+     "source": "https://travel.state.gov/en/international-travel/travel-advisories/bahrain.html",
+     "evidence": "Level 3 - Reconsider travel",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-10-23"
+    },
+    {
+     "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+     "evidence": "Von Reisen nach Bahrain wird dringend abgeraten.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-27"
+    },
+    {
+     "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bahrein/dernieres-minutes-et-alertes",
+     "evidence": "il demeure déconseillé, sauf raison impérative, aux Français de se rendre au royaume de Bahreïn.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-16"
+    },
+    {
+     "source": "https://travel.gc.ca/destinations/bahrain",
+     "evidence": "Avoid non-essential travel to Bahrain due to the volatile security situation in the region.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-08-21"
+    }
+   ]
+  },
+  {
+   "id": "first-trip-bahrain:18de521e74d3",
+   "slug": "first-trip-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "If it requires collection in Bahrain, ask whether you must clear immigration and whether the desk will be open for your onward flight.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "first-trip-bahrain:cce42c0f49e1",
+   "slug": "first-trip-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "An airside transfer, a hotel after arrivals and a ticket on another airline are three different arrangements.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "first-trip-bahrain:89889c0125dd",
+   "slug": "first-trip-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Use Bahrain’s entry guide if you may need to pass the border.",
+   "kind": "date",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "first-trip-bahrain:62b13ca1c0d8",
+   "slug": "first-trip-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Check the cancellation terms on each part of the journey.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "first-trip-bahrain:a7629a407912",
+   "slug": "first-trip-bahrain",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "The UK records simultaneous closure of Bahrain’s airspace and the King Fahd Causeway in April 2026.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "simultaneous closure of airspace and the King Fahd Causeway to Saudi Arabia",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "first-trip-bahrain:36db4e48a449",
+   "slug": "first-trip-bahrain",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "A road exit to Saudi Arabia is therefore a poor backup for a cancelled flight.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "simultaneous closure of airspace and the King Fahd Causeway to Saudi Arabia",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "first-trip-bahrain:90f1adec4033",
+   "slug": "first-trip-bahrain",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "If your booking connects with Qatar, ask the airline about protection for the whole journey and the options if the first sector is cancelled.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "first-trip-bahrain:e8c132a9bd24",
+   "slug": "first-trip-bahrain",
+   "path": "faqs[0].a",
+   "sentence": "Ask about moving the connection or changing the ticket.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "first-trip-bahrain:d38226c14c6d",
+   "slug": "first-trip-bahrain",
+   "path": "faqs[1].a",
+   "sentence": "Ask the airline to explain where you must collect it and who can help if you cannot enter Bahrain.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "health-and-safety-bahrain:28c54ce33d59",
+   "slug": "health-and-safety-bahrain",
+   "path": "answer",
+   "sentence": "Call 999 for an ambulance, the fire service or police.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/getting-help",
+   "evidence": "999 (ambulance, fire, police)",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "health-and-safety-bahrain:6f9eafcfe8a4",
+   "slug": "health-and-safety-bahrain",
+   "path": "duration",
+   "sentence": "For essential travel and changes to an existing booking",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "health-and-safety-bahrain:fb160010bfb9",
+   "slug": "health-and-safety-bahrain",
+   "path": "season",
+   "sentence": "Regional airspace disruption can occur in any season.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "health-and-safety-bahrain:f9b18aba569f",
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Germany strongly advises against travel to Bahrain, France discourages it except for an imperative reason, Canada advises against non-essential travel, the US says to reconsider travel and the UK warns of disruption at short notice.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "pageDate": "2026-11-18",
+   "sources": [
+    {
+     "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+     "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-18"
+    },
+    {
+     "source": "https://travel.state.gov/en/international-travel/travel-advisories/bahrain.html",
+     "evidence": "Level 3 - Reconsider travel",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-10-23"
+    },
+    {
+     "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+     "evidence": "Von Reisen nach Bahrain wird dringend abgeraten.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-27"
+    },
+    {
+     "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bahrein/dernieres-minutes-et-alertes",
+     "evidence": "il demeure déconseillé, sauf raison impérative, aux Français de se rendre au royaume de Bahreïn.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-16"
+    },
+    {
+     "source": "https://travel.gc.ca/destinations/bahrain",
+     "evidence": "Avoid non-essential travel to Bahrain due to the volatile security situation in the region.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-08-21"
+    }
+   ]
+  },
+  {
+   "id": "health-and-safety-bahrain:d16e402d4954",
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "The US gives terrorism and armed conflict as the reasons for its Level 3 advisory.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.state.gov/en/international-travel/travel-advisories/bahrain.html",
+   "evidence": "terrorism and armed conflict",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "health-and-safety-bahrain:87245769b1e8",
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "The UK records simultaneous closure of the causeway and airspace in April 2026.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "simultaneous closure of airspace and the King Fahd Causeway to Saudi Arabia",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "health-and-safety-bahrain:427d2d60f7af",
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "In a crash with injuries, Canada says to leave the car where it is until a report is filed and call 999.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "If there are injuries, call 999; if there are no injuries, call 199.",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "health-and-safety-bahrain:69329ca67b48",
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "For a road accident without injuries, call 199.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "If there are injuries, call 999; if there are no injuries, call 199.",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "health-and-safety-bahrain:3c5aff2eabda",
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "In public places, including malls, the UK advises women to cover their shoulders and knees.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "expose shoulders or knees if you are a woman",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "health-and-safety-bahrain:31655b2ad93f",
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "It also reports that consensual same-sex activity between adults aged 21 or older is not prohibited, while public displays of affection can lead to arrest.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "Same-sex sexual activity between consenting adults who are at least 21 years old is not prohibited by law.",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "health-and-safety-bahrain:dbaaf8f6a7ca",
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "There is no express legal ban on unmarried couples sharing a hotel room, though a property may ask for proof of marriage.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "some hotels may request proof of marriage",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "health-and-safety-bahrain:c7f3527c6fca",
+   "slug": "health-and-safety-bahrain",
+   "path": "faqs[0].a",
+   "sentence": "Dial 999 and give your location.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/getting-help",
+   "evidence": "999 (ambulance, fire, police)",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "health-and-safety-bahrain:159a9f05e547",
+   "slug": "health-and-safety-bahrain",
+   "path": "faqs[1].a",
+   "sentence": "The UK records the land crossing and airspace closing together in April 2026.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "simultaneous closure of airspace and the King Fahd Causeway to Saudi Arabia",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "manama:d890057d44e8",
+   "slug": "manama",
+   "path": "description",
+   "sentence": "An advisory-first guide to Manama’s old souq, Bahrain National Museum, Al Fateh Grand Mosque and the layers of settlement beneath Qal’at al-Bahrain.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "manama:4ace304bdb17",
+   "slug": "manama",
+   "path": "answer",
+   "sentence": "Canada advises against non-essential travel to Bahrain.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Avoid non-essential travel to Bahrain due to the volatile security situation in the region.",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "manama:6f9eafcfe8a4",
+   "slug": "manama",
+   "path": "duration",
+   "sentence": "For essential travel and changes to an existing booking",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "manama:f9b18aba569f",
+   "slug": "manama",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Germany strongly advises against travel to Bahrain, France discourages it except for an imperative reason, Canada advises against non-essential travel, the US says to reconsider travel and the UK warns of disruption at short notice.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "pageDate": "2026-11-18",
+   "sources": [
+    {
+     "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+     "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-18"
+    },
+    {
+     "source": "https://travel.state.gov/en/international-travel/travel-advisories/bahrain.html",
+     "evidence": "Level 3 - Reconsider travel",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-10-23"
+    },
+    {
+     "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+     "evidence": "Von Reisen nach Bahrain wird dringend abgeraten.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-27"
+    },
+    {
+     "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bahrein/dernieres-minutes-et-alertes",
+     "evidence": "il demeure déconseillé, sauf raison impérative, aux Français de se rendre au royaume de Bahreïn.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-16"
+    },
+    {
+     "source": "https://travel.gc.ca/destinations/bahrain",
+     "evidence": "Avoid non-essential travel to Bahrain due to the volatile security situation in the region.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-08-21"
+    }
+   ]
+  },
+  {
+   "id": "manama:4d83a4962e06",
+   "slug": "manama",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Bahrain Film Commission’s location guide gives visitor hours of 9am to 4pm except on Fridays and public holidays and asks visitors to contact reception before entering.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://filmbahrain.com/locations/view/18",
+   "evidence": "Daily visiting hours are from 9AM to 4PM except on Fridays and public holidays.",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "money-bahrain:81af4735599c",
+   "slug": "money-bahrain",
+   "path": "description",
+   "sentence": "Read three-decimal prices in Bahraini dinars, use cards and cash machines, and tell VAT, hotel fees, restaurant service charges and tips apart.",
+   "kind": "price",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "money-bahrain:81419f034f6e",
+   "slug": "money-bahrain",
+   "path": "intro",
+   "sentence": "It is easy to misread a bus ticket or the drinks column on a menu if you are used to currencies with a hundred smaller units.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "money-bahrain:25ec93dee3f9",
+   "slug": "money-bahrain",
+   "path": "answer",
+   "sentence": "One Bahraini dinar is 1,000 fils.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://bahrainbusinesslaws.com/laws/Central-Bank-of-Bahrain-and-Financial-Institution-Law",
+   "evidence": "The Dinar is divided into 1,000 fils.",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "money-bahrain:3570b85f7fb4",
+   "slug": "money-bahrain",
+   "path": "answer",
+   "sentence": "A price of BHD 0.300 is 300 fils, while BHD 3.000 is three dinars.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://bahrainbusinesslaws.com/laws/Central-Bank-of-Bahrain-and-Financial-Institution-Law",
+   "evidence": "The Dinar is divided into 1,000 fils.",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "money-bahrain:402b61e63c18",
+   "slug": "money-bahrain",
+   "path": "answer",
+   "sentence": "Before paying a room deposit, ask for the final charge including taxes and fees.",
+   "kind": "price",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "money-bahrain:6f9eafcfe8a4",
+   "slug": "money-bahrain",
+   "path": "duration",
+   "sentence": "For essential travel and changes to an existing booking",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "money-bahrain:4d6d9ca2cb53",
+   "slug": "money-bahrain",
+   "path": "season",
+   "sentence": "Ask for current rates and written cancellation terms for your own dates.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "money-bahrain:be00e10c344e",
+   "slug": "money-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "The currency law divides a dinar into 1,000 fils.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://bahrainbusinesslaws.com/laws/Central-Bank-of-Bahrain-and-Financial-Institution-Law",
+   "evidence": "The Dinar is divided into 1,000 fils.",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "money-bahrain:001e24ec852e",
+   "slug": "money-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "For a real example, a paper bus ticket is 300 fils.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.bahrainbus.bh/fares",
+   "evidence": "Simply purchase a physical ticket to board the bus and start your journey. 300 FILS",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "money-bahrain:6425b67e5679",
+   "slug": "money-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "If a terminal shows BHD 3.000 for a 300-fils purchase, ask for the amount to be corrected before authorising it.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://bahrainbusinesslaws.com/laws/Central-Bank-of-Bahrain-and-Financial-Institution-Law",
+   "evidence": "The Dinar is divided into 1,000 fils.",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "money-bahrain:f99dece23ddc",
+   "slug": "money-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Check your own bank’s withdrawal and conversion charges before using an ATM.",
+   "kind": "price",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "money-bahrain:c5b4b95b0667",
+   "slug": "money-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Bahrain’s standard VAT rate is 10%, with zero-rated and exempt supplies also defined by the tax authority.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://nbrproduserdata-ir.s3.eu-west-1.amazonaws.com/media/TjifwIUNJsy20MvW1ueSYqyColOmV9V8vqxUZIK9.pdf",
+   "evidence": "Standard rate 10% VAT applied on goods and services",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "money-bahrain:d0f075c27174",
+   "slug": "money-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "A separate service charge can appear alongside VAT.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://wyndhamgrandmanama.com/bahrain-hotel-room-rates",
+   "evidence": "10% service charge, 5% Government Levy & 10% VAT",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "sources": [
+    {
+     "source": "https://wyndhamgrandmanama.com/bahrain-hotel-room-rates",
+     "evidence": "10% service charge, 5% Government Levy & 10% VAT",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://wyndhamgrandmanama.com/bahrain-hotel-room-rates",
+     "evidence": "An additional accommodation fee of BD3 (+ VAT) per room per night",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "money-bahrain:6ca9ddfb9387",
+   "slug": "money-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Read a restaurant bill for an existing service charge before deciding whether to add a tip.",
+   "kind": "price",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "money-bahrain:f9b18aba569f",
+   "slug": "money-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Germany strongly advises against travel to Bahrain, France discourages it except for an imperative reason, Canada advises against non-essential travel, the US says to reconsider travel and the UK warns of disruption at short notice.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "pageDate": "2026-11-18",
+   "sources": [
+    {
+     "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+     "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-18"
+    },
+    {
+     "source": "https://travel.state.gov/en/international-travel/travel-advisories/bahrain.html",
+     "evidence": "Level 3 - Reconsider travel",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-10-23"
+    },
+    {
+     "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+     "evidence": "Von Reisen nach Bahrain wird dringend abgeraten.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-27"
+    },
+    {
+     "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bahrein/dernieres-minutes-et-alertes",
+     "evidence": "il demeure déconseillé, sauf raison impérative, aux Français de se rendre au royaume de Bahreïn.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-16"
+    },
+    {
+     "source": "https://travel.gc.ca/destinations/bahrain",
+     "evidence": "Avoid non-essential travel to Bahrain due to the volatile security situation in the region.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-08-21"
+    }
+   ]
+  },
+  {
+   "id": "money-bahrain:fe7cb05cf9a0",
+   "slug": "money-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Ask who holds a refundable deposit and what notice is needed to cancel.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "money-bahrain:ed1a3b54842b",
+   "slug": "money-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Keep the quoted charges, the amount paid and any refund promise together so you can identify a difference when the card statement arrives.",
+   "kind": "price",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "money-bahrain:b335cc7381f7",
+   "slug": "money-bahrain",
+   "path": "faqs[0].q",
+   "sentence": "How much is BHD 0.275?",
+   "kind": "number",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "money-bahrain:47ebe5d8569b",
+   "slug": "money-bahrain",
+   "path": "faqs[0].a",
+   "sentence": "It is 275 fils.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://bahrainbusinesslaws.com/laws/Central-Bank-of-Bahrain-and-Financial-Institution-Law",
+   "evidence": "The Dinar is divided into 1,000 fils.",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "money-bahrain:a9649fa5cfe4",
+   "slug": "money-bahrain",
+   "path": "faqs[2].q",
+   "sentence": "Is a service charge the same thing as VAT?",
+   "kind": "price",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "muharraq:6f9eafcfe8a4",
+   "slug": "muharraq",
+   "path": "duration",
+   "sentence": "For essential travel and changes to an existing booking",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "muharraq:f9b18aba569f",
+   "slug": "muharraq",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Germany strongly advises against travel to Bahrain, France discourages it except for an imperative reason, Canada advises against non-essential travel, the US says to reconsider travel and the UK warns of disruption at short notice.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "pageDate": "2026-11-18",
+   "sources": [
+    {
+     "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+     "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-18"
+    },
+    {
+     "source": "https://travel.state.gov/en/international-travel/travel-advisories/bahrain.html",
+     "evidence": "Level 3 - Reconsider travel",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-10-23"
+    },
+    {
+     "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+     "evidence": "Von Reisen nach Bahrain wird dringend abgeraten.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-27"
+    },
+    {
+     "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bahrein/dernieres-minutes-et-alertes",
+     "evidence": "il demeure déconseillé, sauf raison impérative, aux Français de se rendre au royaume de Bahreïn.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-16"
+    },
+    {
+     "source": "https://travel.gc.ca/destinations/bahrain",
+     "evidence": "Avoid non-essential travel to Bahrain due to the volatile security situation in the region.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-08-21"
+    }
+   ]
+  },
+  {
+   "id": "muharraq:e4d6b7c0fd88",
+   "slug": "muharraq",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Those features explain the building even if the interior is closed.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "muharraq:df9dd58d7aaa",
+   "slug": "muharraq",
+   "path": "faqs[3].q",
+   "sentence": "Does the National Museum boat ticket guarantee a house visit?",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "transport-bahrain:24d9e84e6acc",
+   "slug": "transport-bahrain",
+   "path": "description",
+   "sentence": "Airport buses, GO Card fares and taxis for essential journeys in Bahrain, plus driving documents and visa restrictions at the King Fahd Causeway.",
+   "kind": "price",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "transport-bahrain:c823fef177b4",
+   "slug": "transport-bahrain",
+   "path": "answer",
+   "sentence": "A single GO Card bus ride costs 275 fils and a paper ticket costs 300 fils.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.bahrainbus.bh/fares",
+   "evidence": "SINGLE TRIPS 275 FILS",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "sources": [
+    {
+     "source": "https://www.bahrainbus.bh/fares",
+     "evidence": "SINGLE TRIPS 275 FILS",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://www.bahrainbus.bh/fares",
+     "evidence": "Simply purchase a physical ticket to board the bus and start your journey. 300 FILS",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "transport-bahrain:05f2a419ae2f",
+   "slug": "transport-bahrain",
+   "path": "answer",
+   "sentence": "If you take a taxi, agree the fare or ask the driver to use the meter.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Negotiate fares in advance, or insist that the driver use the meter",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "transport-bahrain:6f9eafcfe8a4",
+   "slug": "transport-bahrain",
+   "path": "duration",
+   "sentence": "For essential travel and changes to an existing booking",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "transport-bahrain:f9b18aba569f",
+   "slug": "transport-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Germany strongly advises against travel to Bahrain, France discourages it except for an imperative reason, Canada advises against non-essential travel, the US says to reconsider travel and the UK warns of disruption at short notice.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "pageDate": "2026-11-18",
+   "sources": [
+    {
+     "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+     "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-18"
+    },
+    {
+     "source": "https://travel.state.gov/en/international-travel/travel-advisories/bahrain.html",
+     "evidence": "Level 3 - Reconsider travel",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-10-23"
+    },
+    {
+     "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+     "evidence": "Von Reisen nach Bahrain wird dringend abgeraten.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-27"
+    },
+    {
+     "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bahrein/dernieres-minutes-et-alertes",
+     "evidence": "il demeure déconseillé, sauf raison impérative, aux Français de se rendre au royaume de Bahreïn.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-16"
+    },
+    {
+     "source": "https://travel.gc.ca/destinations/bahrain",
+     "evidence": "Avoid non-essential travel to Bahrain due to the volatile security situation in the region.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-08-21"
+    }
+   ]
+  },
+  {
+   "id": "transport-bahrain:95b88a9960a5",
+   "slug": "transport-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "The A1 connects Bahrain International Airport with Muharraq, Manama and Isa Town.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.bahrainbus.bh/a1",
+   "evidence": "Airport - Isa Town via Muharraq - Manama - Salmaniya Hospital",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "transport-bahrain:80a5702ef1de",
+   "slug": "transport-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "An adult single trip with the GO Card costs 275 fils, against 300 fils for a paper ticket.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.bahrainbus.bh/fares",
+   "evidence": "SINGLE TRIPS 275 FILS",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "sources": [
+    {
+     "source": "https://www.bahrainbus.bh/fares",
+     "evidence": "SINGLE TRIPS 275 FILS",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://www.bahrainbus.bh/fares",
+     "evidence": "Simply purchase a physical ticket to board the bus and start your journey. 300 FILS",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "transport-bahrain:b3896581e085",
+   "slug": "transport-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "The GO Card caps daily fares at 700 fils.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.bahrainbus.bh/fares",
+   "evidence": "daily fares are capped. 700 FILS",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "transport-bahrain:5fdb827341de",
+   "slug": "transport-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "The fare table is in fils, so 300 fils is a fraction of a dinar.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://bahrainbusinesslaws.com/laws/Central-Bank-of-Bahrain-and-Financial-Institution-Law",
+   "evidence": "The Dinar is divided into 1,000 fils.",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "sources": [
+    {
+     "source": "https://bahrainbusinesslaws.com/laws/Central-Bank-of-Bahrain-and-Financial-Institution-Law",
+     "evidence": "The Dinar is divided into 1,000 fils.",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://www.bahrainbus.bh/fares",
+     "evidence": "Simply purchase a physical ticket to board the bus and start your journey. 300 FILS",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "transport-bahrain:327a59d79943",
+   "slug": "transport-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Canada advises agreeing the fare in advance or insisting on the meter.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Negotiate fares in advance, or insist that the driver use the meter",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "transport-bahrain:6bd35e9a24ef",
+   "slug": "transport-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "For UK licence holders, a photocard licence can be used for up to three months.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "You can use a UK photocard driving licence to drive in Bahrain for up to 3 months.",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "transport-bahrain:1b3c1bc9f5fa",
+   "slug": "transport-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "For a longer stay, the UK specifies a 1968 international driving permit or a Bahraini licence.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "1968 version of the international driving permit",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "transport-bahrain:b743dd2fb91b",
+   "slug": "transport-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "For a hire car, ask the company who may drive, where the insurance applies and whether it authorises taking this particular car into Saudi Arabia.",
+   "kind": "date",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "transport-bahrain:45d6c8953706",
+   "slug": "transport-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "A vehicle booking cannot tell you whether you qualify for admission to either country.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "transport-bahrain:2cef76f609d5",
+   "slug": "transport-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Some Saudi visas allow entry by air only, so they cannot be used to enter Saudi Arabia from Bahrain via the King Fahd Causeway.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Some Saudi visas only allow for entry into the country by air",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "transport-bahrain:e6cf96e81652",
+   "slug": "transport-bahrain",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "In April 2026 Bahrain’s airspace and the King Fahd Causeway closed at the same time.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "simultaneous closure of airspace and the King Fahd Causeway to Saudi Arabia",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "transport-bahrain:8f1b04f1248d",
+   "slug": "transport-bahrain",
+   "path": "faqs[0].a",
+   "sentence": "The A1 serves Muharraq and Manama on its way between the airport and Isa Town.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.bahrainbus.bh/a1",
+   "evidence": "Airport - Isa Town via Muharraq - Manama - Salmaniya Hospital",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "transport-bahrain:48f24ad90470",
+   "slug": "transport-bahrain",
+   "path": "faqs[1].q",
+   "sentence": "How much is a paper ticket?",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "transport-bahrain:4c73678d2dbb",
+   "slug": "transport-bahrain",
+   "path": "faqs[1].a",
+   "sentence": "The bus operator charges 300 fils.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.bahrainbus.bh/fares",
+   "evidence": "Simply purchase a physical ticket to board the bus and start your journey. 300 FILS",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "where-to-stay-bahrain:54257f30ef52",
+   "slug": "where-to-stay-bahrain",
+   "path": "answer",
+   "sentence": "Postpone a holiday booking.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Avoid non-essential travel to Bahrain due to the volatile security situation in the region.",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "where-to-stay-bahrain:dba34cfc9c91",
+   "slug": "where-to-stay-bahrain",
+   "path": "answer",
+   "sentence": "If work, family or a medical appointment requires a stay, have the host send a map pin, building number, road, block and the entrance to use.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "where-to-stay-bahrain:2eccfd0e391d",
+   "slug": "where-to-stay-bahrain",
+   "path": "answer",
+   "sentence": "Choose only after confirming transport, cancellation terms and where to go if local authorities issue a shelter warning.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "where-to-stay-bahrain:6f9eafcfe8a4",
+   "slug": "where-to-stay-bahrain",
+   "path": "duration",
+   "sentence": "For essential travel and changes to an existing booking",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "where-to-stay-bahrain:f9b18aba569f",
+   "slug": "where-to-stay-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Germany strongly advises against travel to Bahrain, France discourages it except for an imperative reason, Canada advises against non-essential travel, the US says to reconsider travel and the UK warns of disruption at short notice.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+   "note": "",
+   "checkedOn": "2026-11-29",
+   "pageDate": "2026-11-18",
+   "sources": [
+    {
+     "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+     "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-18"
+    },
+    {
+     "source": "https://travel.state.gov/en/international-travel/travel-advisories/bahrain.html",
+     "evidence": "Level 3 - Reconsider travel",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-10-23"
+    },
+    {
+     "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+     "evidence": "Von Reisen nach Bahrain wird dringend abgeraten.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-27"
+    },
+    {
+     "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bahrein/dernieres-minutes-et-alertes",
+     "evidence": "il demeure déconseillé, sauf raison impérative, aux Français de se rendre au royaume de Bahreïn.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-11-16"
+    },
+    {
+     "source": "https://travel.gc.ca/destinations/bahrain",
+     "evidence": "Avoid non-essential travel to Bahrain due to the volatile security situation in the region.",
+     "checkedOn": "2026-11-29",
+     "pageDate": "2026-08-21"
+    }
+   ]
+  },
+  {
+   "id": "where-to-stay-bahrain:1fc54569766a",
+   "slug": "where-to-stay-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "An address near a security or military facility deserves particular attention because the UK advises keeping clear of those areas.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "stay away from areas around security or military facilities",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "where-to-stay-bahrain:9821347e50d9",
+   "slug": "where-to-stay-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Ask your host which entrance they actually use and how to reach them after normal office hours.",
+   "kind": "time",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "where-to-stay-bahrain:996107d5c039",
+   "slug": "where-to-stay-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "If a booking says only “Manama” or “near the souq”, ask for the road and block, and give the driver the exact pin.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "where-to-stay-bahrain:619f9f448f95",
+   "slug": "where-to-stay-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Check whether a host’s pickup is at the room, an office or a separate meeting place, and save that detail offline with the booking.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "where-to-stay-bahrain:73ad42eb439a",
+   "slug": "where-to-stay-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "The airport bus A1 serves both Muharraq and Manama.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.bahrainbus.bh/a1",
+   "evidence": "Airport - Isa Town via Muharraq - Manama - Salmaniya Hospital",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "where-to-stay-bahrain:e4db619fa602",
+   "slug": "where-to-stay-bahrain",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "Get the whole price for your dates and room occupancy, including lodging charges and breakfast if you need it.",
+   "kind": "price",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "where-to-stay-bahrain:b5aa02ca98d0",
+   "slug": "where-to-stay-bahrain",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "Ask the hotel what identification it requires from each guest.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "where-to-stay-bahrain:e34de08265ff",
+   "slug": "where-to-stay-bahrain",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "Bahrain has no express legal ban on unmarried couples sharing a room, but individual hotels may ask to see proof of marriage.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "some hotels may request proof of marriage",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "where-to-stay-bahrain:84d71c404538",
+   "slug": "where-to-stay-bahrain",
+   "path": "faqs[2].a",
+   "sentence": "Ask the hotel what its own policy requires before agreeing to a charge.",
+   "kind": "price",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "id": "where-to-stay-bahrain:85a531d46286",
+   "slug": "where-to-stay-bahrain",
+   "path": "faqs[3].q",
+   "sentence": "Where should I book for sightseeing?",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Reader advice, a question or an editorial label."
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "description",
+   "sentence": "How to tell machboos from muhammar, why balaleet pairs sweet noodles with eggs, and what to expect from a Bahraini breakfast or a spoonful of halwa.",
+   "id": "bahrain-food:09ffdb61ca70",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "vermicelli noodles cooked with sugar",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://misti.mit.edu/bahrain-food",
+     "evidence": "vermicelli noodles cooked with sugar",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://misti.mit.edu/bahrain-food",
+     "evidence": "typically served with a side of fried eggs",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "intro",
+   "sentence": "Sweet and savoury often share the same plate in Bahrain.",
+   "id": "bahrain-food:21483541ed45",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "vermicelli noodles cooked with sugar",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://misti.mit.edu/bahrain-food",
+     "evidence": "vermicelli noodles cooked with sugar",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://misti.mit.edu/bahrain-food",
+     "evidence": "typically served with a side of fried eggs",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "intro",
+   "sentence": "At breakfast it can be sugared vermicelli beside egg.",
+   "id": "bahrain-food:901b38fc3563",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "vermicelli noodles cooked with sugar",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://misti.mit.edu/bahrain-food",
+     "evidence": "vermicelli noodles cooked with sugar",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://misti.mit.edu/bahrain-food",
+     "evidence": "typically served with a side of fried eggs",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "intro",
+   "sentence": "At lunch it might be fried fish with sweet rice, a different dish from the fragrant rice used for machboos.",
+   "id": "bahrain-food:2bf32326556f",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "often served with grilled or fried fish",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://misti.mit.edu/bahrain-food",
+     "evidence": "often served with grilled or fried fish",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://misti.mit.edu/bahrain-food",
+     "evidence": "basmati rice, meat (chicken, lamb, or fish)",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "answer",
+   "sentence": "Look for balaleet at breakfast, machboos if you want spiced rice with meat or fish, and muhammar if you want sweet rice with fish.",
+   "id": "bahrain-food:2d3f61596fc6",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "often served with grilled or fried fish",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://misti.mit.edu/bahrain-food",
+     "evidence": "often served with grilled or fried fish",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://misti.mit.edu/bahrain-food",
+     "evidence": "basmati rice, meat (chicken, lamb, or fish)",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "answer",
+   "sentence": "Showaiter halwa is a set sweet flavoured with rosewater or saffron.",
+   "id": "bahrain-food:b35a74e2edd2",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "various flavorings like saffron and rosewater",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Balaleet pairs sweet vermicelli with egg.",
+   "id": "bahrain-food:53949f1d2523",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "vermicelli noodles cooked with sugar",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://misti.mit.edu/bahrain-food",
+     "evidence": "vermicelli noodles cooked with sugar",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://misti.mit.edu/bahrain-food",
+     "evidence": "typically served with a side of fried eggs",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Machboos is a spiced rice dish.",
+   "id": "bahrain-food:ccdd25e099ec",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "basmati rice, meat (chicken, lamb, or fish)",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Naseef lists all three versions, including hammour.",
+   "id": "bahrain-food:a2290c67ebeb",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://naseefmc.com/menu.html",
+   "evidence": "Hammour Machboos",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Muhammar takes the meal in a different direction: the rice is sweetened and often served with grilled or fried fish.",
+   "id": "bahrain-food:644567b30e5d",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "often served with grilled or fried fish",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Harees has a thick, smooth texture from wheat and meat cooked together.",
+   "id": "bahrain-food:d57c94371bff",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "The ingredients are slow-cooked until they form a smooth, thick consistency.",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "It belongs to the Ramadan table as well as other festive meals.",
+   "id": "bahrain-food:c718a6ecac9c",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "popular dish during Ramadan and other festive occasions",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Bahraini halwa has a dense, jelly-like texture.",
+   "id": "bahrain-food:552d553b2eb6",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "dense, jelly-like consistency and is often garnished with nuts",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://misti.mit.edu/bahrain-food",
+     "evidence": "dense, jelly-like consistency and is often garnished with nuts",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://misti.mit.edu/bahrain-food",
+     "evidence": "various flavorings like saffron and rosewater",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Rosewater and saffron are common flavours, and nuts can be part of the finish.",
+   "id": "bahrain-food:b2db6d0d61a1",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "dense, jelly-like consistency and is often garnished with nuts",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://misti.mit.edu/bahrain-food",
+     "evidence": "dense, jelly-like consistency and is often garnished with nuts",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://misti.mit.edu/bahrain-food",
+     "evidence": "various flavorings like saffron and rosewater",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Jamal Showaiter sells several varieties, including Al Muharraqiya.",
+   "id": "bahrain-food:b71d34ffe8d8",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://showaiter.bh/",
+   "evidence": "Halwa Al Muharraqiya is our innovative introduction",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "If your family or work keeps you in Bahrain during Ramadan, ask your host about private daytime meals.",
+   "id": "bahrain-food:53e2dc7e7d27",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "eat, drink, smoke or chew gum in public in the daytime, including in your car",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "Keep a snack or drink for a place where eating is permitted.",
+   "id": "bahrain-food:51be08ced19e",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "eat, drink, smoke or chew gum in public in the daytime, including in your car",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "faqs[0].a",
+   "sentence": "Machboos is spiced rice with meat or fish.",
+   "id": "bahrain-food:8b68c0e391f0",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "basmati rice, meat (chicken, lamb, or fish)",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "faqs[0].a",
+   "sentence": "Muhammar is sweet rice often paired with fish.",
+   "id": "bahrain-food:c4c1db9842b2",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "often served with grilled or fried fish",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "faqs[1].a",
+   "sentence": "It is served for breakfast, with egg alongside the sweet noodles.",
+   "id": "bahrain-food:fc5807c64124",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "vermicelli noodles cooked with sugar",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://misti.mit.edu/bahrain-food",
+     "evidence": "vermicelli noodles cooked with sugar",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://misti.mit.edu/bahrain-food",
+     "evidence": "typically served with a side of fried eggs",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "faqs[2].a",
+   "sentence": "Wheat and meat cook together until thick and smooth.",
+   "id": "bahrain-food:4149aca6f241",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "The ingredients are slow-cooked until they form a smooth, thick consistency.",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "food[0].description",
+   "sentence": "Sweet vermicelli and egg share a plate.",
+   "id": "bahrain-food:8ff9da13aa40",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "vermicelli noodles cooked with sugar",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://misti.mit.edu/bahrain-food",
+     "evidence": "vermicelli noodles cooked with sugar",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://misti.mit.edu/bahrain-food",
+     "evidence": "typically served with a side of fried eggs",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "food[0].whereToLook",
+   "sentence": "Naseef at Sa’ada Seafront, Muharraq, lists it on the breakfast menu.",
+   "id": "bahrain-food:4915b4169b0f",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://naseefmc.com/menu.html",
+   "evidence": "Balaleet BHD 2.400",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://naseefmc.com/menu.html",
+     "evidence": "Balaleet BHD 2.400",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://naseefmc.com/index.html",
+     "evidence": "Sa'ada Seafront, Muharraq, Bahrain",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "food[1].description",
+   "sentence": "Spiced rice carries the flavour of the chicken and aromatic seasonings.",
+   "id": "bahrain-food:b4e1754d9fce",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "basmati rice, meat (chicken, lamb, or fish)",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "food[1].whereToLook",
+   "sentence": "Naseef at Sa’ada Seafront lists chicken machboos on its main menu.",
+   "id": "bahrain-food:83aa8380c0a4",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://naseefmc.com/menu.html",
+   "evidence": "Hammour Machboos",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://naseefmc.com/menu.html",
+     "evidence": "Hammour Machboos",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://naseefmc.com/index.html",
+     "evidence": "Sa'ada Seafront, Muharraq, Bahrain",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "food[3].description",
+   "sentence": "A set sweet often scented with rosewater or saffron.",
+   "id": "bahrain-food:7a884e642152",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "various flavorings like saffron and rosewater",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "bahrain-food",
+   "path": "food[3].whereToLook",
+   "sentence": "Jamal Showaiter lists different varieties, including Al Muharraqiya.",
+   "id": "bahrain-food:7685ede3480c",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://showaiter.bh/",
+   "evidence": "Halwa Al Muharraqiya is our innovative introduction",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "best-time-bahrain",
+   "path": "intro",
+   "sentence": "So does the security situation, even when the weather is mild.",
+   "id": "best-time-bahrain:bdf5278d132c",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "possible flight cancellations, airspace closures, and travel disruptions",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "best-time-bahrain",
+   "path": "answer",
+   "sentence": "Winter generally offers milder conditions for an unavoidable visit.",
+   "id": "best-time-bahrain:e28115eb85b7",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+   "evidence": "sehr heißen Sommern und gemäßigten Wintermonaten",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "best-time-bahrain",
+   "path": "answer",
+   "sentence": "Summer heat and humidity make even an uncovered wait for a bus uncomfortable.",
+   "id": "best-time-bahrain:53b07585b050",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+   "evidence": "extremer Hitze und hoher Luftfeuchtigkeit",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "best-time-bahrain",
+   "path": "season",
+   "sentence": "Summer heat and humidity are greatest concerns for time outdoors.",
+   "id": "best-time-bahrain:fcc953165d82",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+   "evidence": "extremer Hitze und hoher Luftfeuchtigkeit",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "best-time-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Winter rain can occasionally bring flash flooding, so check local conditions after heavy rain.",
+   "id": "best-time-bahrain:11e41270c2b6",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+   "evidence": "Überschwemmungen und Sturzfluten",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "best-time-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Germany’s travel advice describes extreme summer heat and high humidity, with occasional sand or dust storms.",
+   "id": "best-time-bahrain:9df0682da4fa",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+   "evidence": "extremer Hitze und hoher Luftfeuchtigkeit",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+     "evidence": "extremer Hitze und hoher Luftfeuchtigkeit",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+     "evidence": "Es kann zudem zu Sand- und Staubstürmen kommen.",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "best-time-bahrain",
+   "path": "faqs[1].a",
+   "sentence": "Germany warns that occasional heavy winter rain can cause flash flooding.",
+   "id": "best-time-bahrain:fd6ab0e5934b",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+   "evidence": "Überschwemmungen und Sturzfluten",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "best-time-bahrain",
+   "path": "faqs[2].a",
+   "sentence": "Ask about daytime service at your particular address and follow Bahrain’s daytime public-conduct rules.",
+   "id": "best-time-bahrain:566296b97d53",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "eat, drink, smoke or chew gum in public in the daytime, including in your car",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "entry-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "The Nationality, Passports and Residence Affairs site has separate country lists for online and on-arrival visas.",
+   "id": "entry-bahrain:8072911a7a90",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.evisa.gov.bh/",
+   "evidence": "List of Online Visa Country",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "entry-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "For the King Fahd Causeway, ask immigration whether your specific authorisation is valid at the land crossing.",
+   "id": "entry-bahrain:2f23dc736355",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Some Saudi visas only allow for entry into the country by air",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "entry-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "If you are returning, check the number of entries remaining on both countries’ documents.",
+   "id": "entry-bahrain:bb31a7e1cd2f",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Some Saudi visas only allow for entry into the country by air",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "entry-bahrain",
+   "path": "faqs[3].a",
+   "sentence": "Ask about both land-border permissions and whether each document allows another entry.",
+   "id": "entry-bahrain:490f1d3682f1",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Some Saudi visas only allow for entry into the country by air",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "festivals-and-events-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "The Bahrain International Circuit is in Sakhir.",
+   "id": "festivals-and-events-bahrain:7925032ec6f5",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.formula1.com/en/racing/2027/bahrain",
+   "evidence": "14 Mar Race TBC",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "festivals-and-events-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "During Ramadan, do not eat, drink, smoke or chew gum in public during daylight, including inside a car.",
+   "id": "festivals-and-events-bahrain:ec08c81eb8e7",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "eat, drink, smoke or chew gum in public in the daytime, including in your car",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "festivals-and-events-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Eid al-Fitr follows the fasting month.",
+   "id": "festivals-and-events-bahrain:c83203ae01e5",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://islamic-relief.org/faith-based-giving/eid-al-fitr/",
+   "evidence": "Eid ul Fitr marks the end of the month of Ramadan",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "first-trip-bahrain",
+   "path": "answer",
+   "sentence": "Postpone a leisure stay in Bahrain.",
+   "id": "first-trip-bahrain:bcfdffa2440b",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Avoid non-essential travel to Bahrain due to the volatile security situation in the region.",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "first-trip-bahrain",
+   "path": "faqs[0].a",
+   "sentence": "Postpone the leisure stop.",
+   "id": "first-trip-bahrain:5a5e054fab16",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Avoid non-essential travel to Bahrain due to the volatile security situation in the region.",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "first-trip-bahrain",
+   "path": "faqs[2].a",
+   "sentence": "A single disruption can affect both road and air.",
+   "id": "first-trip-bahrain:0efdf6968f8c",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "simultaneous closure of airspace and the King Fahd Causeway to Saudi Arabia",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "health-and-safety-bahrain",
+   "path": "answer",
+   "sentence": "Postpone discretionary travel to Bahrain.",
+   "id": "health-and-safety-bahrain:d0d28889c2fd",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Avoid non-essential travel to Bahrain due to the volatile security situation in the region.",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Germany reports a risk of sudden airspace closures, including for passengers in transit.",
+   "id": "health-and-safety-bahrain:0a04126eb854",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+   "evidence": "bis hin zu kompletten Luftraumsperrungen und Flugausfällen",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "France asks people in Bahrain to shelter when instructed and stay clear of debris.",
+   "id": "health-and-safety-bahrain:4c287ab478bb",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bahrein/dernieres-minutes-et-alertes",
+   "evidence": "ne pas s’approcher des débris résultant d’interception de projectiles",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Canada reports missile and drone strikes, including on civilian infrastructure.",
+   "id": "health-and-safety-bahrain:db0c44057f7e",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Missile and drone attacks have resumed and struck targets in Bahrain, including civilian infrastructure.",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "If local authorities direct you to take shelter, go inside and stay away from windows.",
+   "id": "health-and-safety-bahrain:12ca7fd47cd2",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "stay indoors or find the nearest safe building or designated shelter",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Keep away from security and military facilities, and leave fallen debris alone.",
+   "id": "health-and-safety-bahrain:d957f9210517",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "stay away from areas around security or military facilities",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+     "evidence": "stay away from areas around security or military facilities",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bahrein/dernieres-minutes-et-alertes",
+     "evidence": "ne pas s’approcher des débris résultant d’interception de projectiles",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Summer brings extreme heat and humidity.",
+   "id": "health-and-safety-bahrain:6cc6347415fd",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+   "evidence": "extremer Hitze und hoher Luftfeuchtigkeit",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Bahrain takes a zero-tolerance approach to alcohol behind the wheel.",
+   "id": "health-and-safety-bahrain:cd3e77955670",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+   "evidence": "Im Straßenverkehr gilt eine Null-Promille-Grenze.",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Canada warns that women travelling alone can experience verbal abuse or harassment.",
+   "id": "health-and-safety-bahrain:f82a3b423e97",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Women travelling alone may be subject to some forms of harassment and verbal abuse.",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Arrange a reputable taxi and share its details with someone you trust.",
+   "id": "health-and-safety-bahrain:c3a180cd123d",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "For personal safety, only use reputable taxi companies.",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "Carry photo ID.",
+   "id": "health-and-safety-bahrain:e77b9423ccf7",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "You must carry photo ID",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "Drinking alcohol is legal but being drunk in public can bring arrest.",
+   "id": "health-and-safety-bahrain:c3d8a8bddccf",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "drunken public behaviour is against the law",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "Even a trace of illegal drugs can lead to prosecution, including in airport transit.",
+   "id": "health-and-safety-bahrain:fbcb4af9201a",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "Illegal drugs are strictly forbidden, even a residual amount.",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "During Ramadan do not eat, drink, chew gum or smoke in public by day, including in your vehicle.",
+   "id": "health-and-safety-bahrain:e4e345faf2f7",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "eat, drink, smoke or chew gum in public in the daytime, including in your car",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[5].paragraphs[0]",
+   "sentence": "Do not photograph or film military or security sites, operations or incidents, or circulate images of them.",
+   "id": "health-and-safety-bahrain:f93f1c6dee0c",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "Filming, photography, publishing or redistributing photos or videos of security and military sites, operations or incidents is prohibited.",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "health-and-safety-bahrain",
+   "path": "sections[5].paragraphs[0]",
+   "sentence": "Online posts that criticise the monarchy or government or cause cultural offence can be treated as a crime.",
+   "id": "health-and-safety-bahrain:2ea33b5443c5",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "critical of the Bahrain government or monarchy",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "health-and-safety-bahrain",
+   "path": "faqs[2].a",
+   "sentence": "Stay clear, follow local instructions and leave the photography to the authorities.",
+   "id": "health-and-safety-bahrain:a4fe80197463",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bahrein/dernieres-minutes-et-alertes",
+   "evidence": "ne pas s’approcher des débris résultant d’interception de projectiles",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "manama",
+   "path": "intro",
+   "sentence": "Defer a sightseeing visit to Manama while nationwide travel warnings apply.",
+   "id": "manama:91e91ce7270f",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Avoid non-essential travel to Bahrain due to the volatile security situation in the region.",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "manama",
+   "path": "intro",
+   "sentence": "Beyond the old market gate is the story of a trading port, while the fort at Qal’at al-Bahrain stands over the remains of a much older harbour.",
+   "id": "manama:be34e3e51f84",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/tentativelists/6354/",
+   "evidence": "the Bab al-Bahrain continues to be the entrance to the old city and market area",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://whc.unesco.org/en/tentativelists/6354/",
+     "evidence": "the Bab al-Bahrain continues to be the entrance to the old city and market area",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://whc.unesco.org/en/list/1192/",
+     "evidence": "Ancient Harbour and Capital of Dilmun",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "manama",
+   "path": "answer",
+   "sentence": "If you are already in the country, the old souq, the National Museum’s archaeology and the fort explain different parts of Bahrain’s history.",
+   "id": "manama:6c8bb4d1b33e",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/tentativelists/6354/",
+   "evidence": "including the souq area, merchant houses, shops",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://whc.unesco.org/en/tentativelists/6354/",
+     "evidence": "including the souq area, merchant houses, shops",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://www.jcic-heritage.jp/wp-content/uploads/2022/12/2012Report_Bahrain_eg.pdf",
+     "evidence": "A grave that has been rebuilt inside Bahrain National Museum",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://whc.unesco.org/en/list/1192/",
+     "evidence": "Ancient Harbour and Capital of Dilmun",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "manama",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Bab Al Bahrain marks the entrance to the old city and its market.",
+   "id": "manama:cac43f48814e",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/tentativelists/6354/",
+   "evidence": "the Bab al-Bahrain continues to be the entrance to the old city and market area",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "manama",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "The harbour shifted north, leaving the gate as a reminder of how closely the traders once worked to the water.",
+   "id": "manama:20dcbb4a1ca5",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/tentativelists/6354/",
+   "evidence": "the Bab al-Bahrain continues to be the entrance to the old city and market area",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "manama",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "The old customs house and merchant houses form part of Manama’s submission to UNESCO’s Tentative List.",
+   "id": "manama:0092945face2",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/tentativelists/6354/",
+   "evidence": "including the souq area, merchant houses, shops",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "manama",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "The Bahrain National Museum stands on the northeastern side of Bahrain Island.",
+   "id": "manama:bcdcfe9afc1f",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.jcic-heritage.jp/wp-content/uploads/2022/12/2012Report_Bahrain_eg.pdf",
+   "evidence": "It is located along King Faisal Highway in the northeastern part of Bahrain Island.",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "manama",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "A Japanese cultural heritage survey recorded a grave and stone chamber rebuilt inside the museum.",
+   "id": "manama:52b120466986",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.jcic-heritage.jp/wp-content/uploads/2022/12/2012Report_Bahrain_eg.pdf",
+   "evidence": "A grave that has been rebuilt inside Bahrain National Museum",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "manama",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "They help explain the low hills visible in photographs of western Bahrain.",
+   "id": "manama:0e46a8560ad7",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/list/1542/",
+   "evidence": "originally in the form of cylindrical low towers",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "manama",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "The Dilmun Burial Mounds there began as low, cylindrical tomb towers.",
+   "id": "manama:c755433f8a9e",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/list/1542/",
+   "evidence": "originally in the form of cylindrical low towers",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "manama",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "The large fort sits on a tell, a mound made from successive layers of human occupation.",
+   "id": "manama:0dc8ef43fb40",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/list/1192/",
+   "evidence": "the large fortress on the tell itself dating from the 16th century",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://whc.unesco.org/en/list/1192/",
+     "evidence": "the large fortress on the tell itself dating from the 16th century",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://whc.unesco.org/en/list/1192/",
+     "evidence": "Ancient Harbour and Capital of Dilmun",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "manama",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "At this ancient harbour the evidence stretches well beyond the fort visible on top.",
+   "id": "manama:f19228ae1884",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/list/1192/",
+   "evidence": "the large fortress on the tell itself dating from the 16th century",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://whc.unesco.org/en/list/1192/",
+     "evidence": "the large fortress on the tell itself dating from the 16th century",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://whc.unesco.org/en/list/1192/",
+     "evidence": "Ancient Harbour and Capital of Dilmun",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "manama",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Excavations also uncovered an older coastal fortress and traces of the town below.",
+   "id": "manama:9142e1e15106",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/list/1192/",
+   "evidence": "an excavated coastal fortress dating from around the 3rd century AD",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "manama",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "UNESCO lists Qal’at al-Bahrain as the Ancient Harbour and Capital of Dilmun.",
+   "id": "manama:464fa35340b0",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/list/1192/",
+   "evidence": "Ancient Harbour and Capital of Dilmun",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "manama",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Al Fateh is a place of worship.",
+   "id": "manama:1b1c49d5d94e",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://filmbahrain.com/locations/view/18",
+   "evidence": "accommodate over 7,000 worshippers",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "manama",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Dress conservatively and ask the guide before photographing anyone inside.",
+   "id": "manama:411f8dd23731",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "expose shoulders or knees if you are a woman",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "manama",
+   "path": "faqs[0].a",
+   "sentence": "It stands at the entrance to the old city and its market.",
+   "id": "manama:08feec7b40de",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/tentativelists/6354/",
+   "evidence": "the Bab al-Bahrain continues to be the entrance to the old city and market area",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "manama",
+   "path": "faqs[1].a",
+   "sentence": "Its trade and religious heritage is on Bahrain’s Tentative List.",
+   "id": "manama:77d9224c8a79",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/tentativelists/6354/",
+   "evidence": "including the souq area, merchant houses, shops",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "manama",
+   "path": "faqs[1].a",
+   "sentence": "Qal’at al-Bahrain is a separately inscribed World Heritage property.",
+   "id": "manama:d94ad5ba5385",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/list/1192/",
+   "evidence": "Ancient Harbour and Capital of Dilmun",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "manama",
+   "path": "faqs[2].a",
+   "sentence": "The fort stands above layers of earlier settlements at an ancient harbour.",
+   "id": "manama:d676442f51be",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/list/1192/",
+   "evidence": "the large fortress on the tell itself dating from the 16th century",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://whc.unesco.org/en/list/1192/",
+     "evidence": "the large fortress on the tell itself dating from the 16th century",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://whc.unesco.org/en/list/1192/",
+     "evidence": "Ancient Harbour and Capital of Dilmun",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "manama",
+   "path": "faqs[3].a",
+   "sentence": "The published visitor window excludes Fridays and public holidays.",
+   "id": "manama:a5397bd5e2f0",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://filmbahrain.com/locations/view/18",
+   "evidence": "Daily visiting hours are from 9AM to 4PM except on Fridays and public holidays.",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "money-bahrain",
+   "path": "intro",
+   "sentence": "The third digit after the decimal point counts in Bahrain.",
+   "id": "money-bahrain:062c09c1af31",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://bahrainbusinesslaws.com/laws/Central-Bank-of-Bahrain-and-Financial-Institution-Law",
+   "evidence": "The Dinar is divided into 1,000 fils.",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "money-bahrain",
+   "path": "answer",
+   "sentence": "Credit cards are widely accepted and ATMs are available.",
+   "id": "money-bahrain:853451e8cfac",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Automated banking machines are available.",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "money-bahrain",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "BHD and BD both appear on local price lists.",
+   "id": "money-bahrain:1966d96c91e8",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://naseefmc.com/menu.html",
+   "evidence": "Set For 1 Person BHD 6.500",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://naseefmc.com/menu.html",
+     "evidence": "Set For 1 Person BHD 6.500",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://wyndhamgrandmanama.com/bahrain-hotel-room-rates",
+     "evidence": "An additional accommodation fee of BD3 (+ VAT) per room per night",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "money-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Canada reports that credit cards are widely accepted and that cash machines are available.",
+   "id": "money-bahrain:37a532679497",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Automated banking machines are available.",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "money-bahrain",
+   "path": "faqs[1].a",
+   "sentence": "Canada lists ATMs and widespread credit-card acceptance.",
+   "id": "money-bahrain:c5fd990dbcaa",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Automated banking machines are available.",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "money-bahrain",
+   "path": "faqs[2].a",
+   "sentence": "They are separate lines.",
+   "id": "money-bahrain:1084a9073fc5",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://wyndhamgrandmanama.com/bahrain-hotel-room-rates",
+   "evidence": "10% service charge, 5% Government Levy & 10% VAT",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "muharraq",
+   "path": "intro",
+   "sentence": "Defer a leisure visit to Muharraq while nationwide travel warnings apply.",
+   "id": "muharraq:30f5f674fd81",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Avoid non-essential travel to Bahrain due to the volatile security situation in the region.",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "muharraq",
+   "path": "intro",
+   "sentence": "The former capital’s heritage lies in the connections between divers, crews and the merchants whose houses and storerooms survive on shore.",
+   "id": "muharraq:fb165d248973",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://pearlingpath.bh/en/visitor-information/",
+   "evidence": "Muharraq, Bahrain’s former capital",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://pearlingpath.bh/en/visitor-information/",
+     "evidence": "Muharraq, Bahrain’s former capital",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://whc.unesco.org/en/list/1364/",
+     "evidence": "residences of wealthy merchants, shops, storehouses and a mosque",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "muharraq",
+   "path": "answer",
+   "sentence": "For readers with ties to Muharraq, the Pearling Path visitor centre and UNESCO’s property description explain why a fort, oyster beds and merchant houses belong to one historic site.",
+   "id": "muharraq:762d52f8f46d",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/list/1364/",
+   "evidence": "seventeen buildings in Muharraq City, three offshore oyster beds",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://whc.unesco.org/en/list/1364/",
+     "evidence": "seventeen buildings in Muharraq City, three offshore oyster beds",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://whc.unesco.org/en/list/1364/",
+     "evidence": "from where boats used to set off for the oyster beds",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "muharraq",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Muharraq was Bahrain’s former capital.",
+   "id": "muharraq:d60c173129eb",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://pearlingpath.bh/en/visitor-information/",
+   "evidence": "Muharraq, Bahrain’s former capital",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "muharraq",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "The pearling trade linked a working shore to wealthy merchants, whose houses still form part of the historic town.",
+   "id": "muharraq:e2f318fa2465",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/list/1364/",
+   "evidence": "residences of wealthy merchants, shops, storehouses and a mosque",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "muharraq",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "The UNESCO property includes seventeen buildings, three offshore oyster beds, a stretch of shore and Qal’at Bu Mahir.",
+   "id": "muharraq:66a05b0caa11",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/list/1364/",
+   "evidence": "seventeen buildings in Muharraq City, three offshore oyster beds",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://whc.unesco.org/en/list/1364/",
+     "evidence": "seventeen buildings in Muharraq City, three offshore oyster beds",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://whc.unesco.org/en/list/1364/",
+     "evidence": "from where boats used to set off for the oyster beds",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "muharraq",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Storerooms and shops are as much a part of this history as merchant houses.",
+   "id": "muharraq:09471077e44f",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/list/1364/",
+   "evidence": "residences of wealthy merchants, shops, storehouses and a mosque",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "muharraq",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Look at a map of the Pearling Path and the gaps between the properties make sense: it is a group of buildings within a living town.",
+   "id": "muharraq:161386c05138",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/list/1364/",
+   "evidence": "residences of wealthy merchants, shops, storehouses and a mosque",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "muharraq",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Pearl-shaped lamps made with nacre pick out the path in its streets and alleys.",
+   "id": "muharraq:e7cc0cf7912b",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://pearlingpath.bh/en/visitor-information/",
+   "evidence": "pearl-shaped streetlamps made from a special white concrete incorporating iridescent nacre",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "muharraq",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "The heritage operator distinguishes the visitor centre from the individual houses.",
+   "id": "muharraq:d25441a75f5f",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://pearlingpath.bh/en/visitor-information/",
+   "evidence": "Pearling Path Visitor Centre, Bu Mahir Visitor Centre",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "muharraq",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Qal’at Bu Mahir stands on the southern tip of Muharraq Island, where pearl boats once set out for the oyster beds.",
+   "id": "muharraq:9766a9d8fc57",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/list/1364/",
+   "evidence": "from where boats used to set off for the oyster beds",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "muharraq",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "The visitor centre and fort are distinct from Muharraq’s central visitor centre.",
+   "id": "muharraq:ff02c5e6ec4b",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://pearlingpath.bh/en/visitor-information/",
+   "evidence": "Pearling Path Visitor Centre, Bu Mahir Visitor Centre",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "muharraq",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "The operator describes a boat service from the Bahrain National Museum.",
+   "id": "muharraq:a5914fe1c246",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://pearlingpath.bh/en/visitor-information/",
+   "evidence": "boat trips to Qal’at Bu Mahir",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "muharraq",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "This former ruler’s residence was also a centre of government.",
+   "id": "muharraq:b37c42e35474",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.archnet.org/sites/3798",
+   "evidence": "the ruler's residence and the centre of government",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "muharraq",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Its four separate quarters each have a courtyard, and a wind tower above the majlis caught the summer breeze.",
+   "id": "muharraq:0561211fe57d",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.archnet.org/sites/3798",
+   "evidence": "four quarters, each arranged around a courtyard",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://www.archnet.org/sites/3798",
+     "evidence": "four quarters, each arranged around a courtyard",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://www.archnet.org/sites/3798",
+     "evidence": "a wind tower added in 1932 by Aisha, Shaykh Isa's wife",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "muharraq",
+   "path": "faqs[0].a",
+   "sentence": "It is a dispersed heritage property linking working and domestic buildings, the shore, a fort and offshore oyster beds.",
+   "id": "muharraq:d1fb31544b23",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/list/1364/",
+   "evidence": "seventeen buildings in Muharraq City, three offshore oyster beds",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://whc.unesco.org/en/list/1364/",
+     "evidence": "seventeen buildings in Muharraq City, three offshore oyster beds",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://whc.unesco.org/en/list/1364/",
+     "evidence": "from where boats used to set off for the oyster beds",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "muharraq",
+   "path": "faqs[1].a",
+   "sentence": "It stands at the southern end of Muharraq Island, by the departure point of the historic pearl fleets.",
+   "id": "muharraq:d186bc37e9d4",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/list/1364/",
+   "evidence": "from where boats used to set off for the oyster beds",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "muharraq",
+   "path": "faqs[2].a",
+   "sentence": "Four courtyards organise the household spaces, and a wind tower cools the majlis.",
+   "id": "muharraq:39071e41515c",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.archnet.org/sites/3798",
+   "evidence": "four quarters, each arranged around a courtyard",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://www.archnet.org/sites/3798",
+     "evidence": "four quarters, each arranged around a courtyard",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://www.archnet.org/sites/3798",
+     "evidence": "a wind tower added in 1932 by Aisha, Shaykh Isa's wife",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "transport-bahrain",
+   "path": "intro",
+   "sentence": "A journey across the Saudi border brings another set of documents into play.",
+   "id": "transport-bahrain:67eab0e250ea",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Some Saudi visas only allow for entry into the country by air",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "transport-bahrain",
+   "path": "season",
+   "sentence": "Regional disruption can affect the airport and the land border together.",
+   "id": "transport-bahrain:5b021c39463c",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "evidence": "simultaneous closure of airspace and the King Fahd Causeway to Saudi Arabia",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "transport-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Use a reputable taxi company.",
+   "id": "transport-bahrain:478e82f4fd6d",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
+   "evidence": "For personal safety, only use reputable taxi companies.",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "transport-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Uber lists pickups at Bahrain International Airport.",
+   "id": "transport-bahrain:73024bf83816",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.uber.com/global/en/r/airports/bah/pickup/",
+   "evidence": "Request a pickup from Bahrain Airport",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "transport-bahrain",
+   "path": "faqs[2].a",
+   "sentence": "Uber lists airport pickups.",
+   "id": "transport-bahrain:da34245a2d26",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.uber.com/global/en/r/airports/bah/pickup/",
+   "evidence": "Request a pickup from Bahrain Airport",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "transport-bahrain",
+   "path": "faqs[3].a",
+   "sentence": "Also confirm your own permission to enter.",
+   "id": "transport-bahrain:bbea37968688",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Some Saudi visas only allow for entry into the country by air",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "where-to-stay-bahrain",
+   "path": "intro",
+   "sentence": "An appointment by the old souq and one on the Bahrain Bay waterfront can both be described as central.",
+   "id": "where-to-stay-bahrain:cc328d40e26c",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.bahrainbay.com/en/location/the-site.html",
+   "evidence": "just North of Manama's Diplomatic Area",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://www.bahrainbay.com/en/location/the-site.html",
+     "evidence": "just North of Manama's Diplomatic Area",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://whc.unesco.org/en/tentativelists/6354/",
+     "evidence": "the Bab al-Bahrain continues to be the entrance to the old city and market area",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "where-to-stay-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Bab Al Bahrain marks the entrance to the old city and market.",
+   "id": "where-to-stay-bahrain:b7287d93c5a8",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/tentativelists/6354/",
+   "evidence": "the Bab al-Bahrain continues to be the entrance to the old city and market area",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "where-to-stay-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Bahrain Bay Development describes Seef as lying to its west.",
+   "id": "where-to-stay-bahrain:e3b26599a013",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.bahrainbay.com/en/location/the-site.html",
+   "evidence": "West over King Faisal Highway / Shaikh Isa Bin Salman Causeway into Seef",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "where-to-stay-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Bahrain Bay lies on the northern waterfront, just north of the Diplomatic Area.",
+   "id": "where-to-stay-bahrain:8b75b2462677",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.bahrainbay.com/en/location/the-site.html",
+   "evidence": "just North of Manama's Diplomatic Area",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "where-to-stay-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Muharraq was the country’s former capital and its trading houses belong to the history of pearling.",
+   "id": "where-to-stay-bahrain:7a011e1e8733",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://pearlingpath.bh/en/visitor-information/",
+   "evidence": "Muharraq, Bahrain’s former capital",
+   "checkedOn": "2026-11-29",
+   "note": "",
+   "sources": [
+    {
+     "source": "https://pearlingpath.bh/en/visitor-information/",
+     "evidence": "Muharraq, Bahrain’s former capital",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://whc.unesco.org/en/list/1364/",
+     "evidence": "residences of wealthy merchants, shops, storehouses and a mosque",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "where-to-stay-bahrain",
+   "path": "faqs[0].a",
+   "sentence": "Bahrain Bay lies north of the Diplomatic Area.",
+   "id": "where-to-stay-bahrain:3cd49983cdb9",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.bahrainbay.com/en/location/the-site.html",
+   "evidence": "just North of Manama's Diplomatic Area",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "where-to-stay-bahrain",
+   "path": "faqs[0].a",
+   "sentence": "Bab Al Bahrain is at the entrance to the old market.",
+   "id": "where-to-stay-bahrain:f20ed2f80b93",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://whc.unesco.org/en/tentativelists/6354/",
+   "evidence": "the Bab al-Bahrain continues to be the entrance to the old city and market area",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "slug": "where-to-stay-bahrain",
+   "path": "faqs[3].a",
+   "sentence": "Defer a sightseeing stay while the nationwide warnings apply.",
+   "id": "where-to-stay-bahrain:44c77a79220b",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bahrain",
+   "evidence": "Avoid non-essential travel to Bahrain due to the volatile security situation in the region.",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "id": "best-time-bahrain:45ec8c01e643",
+   "slug": "best-time-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "If you already hold a pass, read the cancellation and rescheduling clauses on the ticket seller’s confirmation before agreeing to any change.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Editorial question or guidance."
+  },
+  {
+   "id": "entry-bahrain:a22f67948b4f",
+   "slug": "entry-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "The UK reports that non-Bahraini passengers who have visited an Ebola-affected country in the previous 30 days are refused entry.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/entry-requirements",
+   "evidence": "non-Bahraini passengers who have visited countries affected by the Ebola outbreak within the past 30 days will not be accepted for entry",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "festivals-and-events-bahrain:1d1c35d99209",
+   "slug": "festivals-and-events-bahrain",
+   "path": "sections[1].title",
+   "sentence": "Spring of Culture and the venue on the ticket",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Editorial question or guidance."
+  },
+  {
+   "id": "festivals-and-events-bahrain:9495507a8b6e",
+   "slug": "festivals-and-events-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "In the 2026 programme, France–Bahrain: Timeless Echoes was listed at La Fontaine for 7–30 April.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://springofculture.org/event/france-bahrain-timeless-echoes/",
+   "evidence": "Tuesday, April 7, 2026",
+   "note": "The archived item lists La Fontaine, 7 April and 30 April separately in its event details. It is described as scheduled, not as having taken place.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "festivals-and-events-bahrain:3f7c44d3c54e",
+   "slug": "festivals-and-events-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "The organiser says the season is on pause and looks ahead to a return in 2027.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://springofculture.org/",
+   "evidence": "As we take a pause for this season, our journey continues and we look forward to reuniting in 2027",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "first-trip-bahrain:1f6cc8e92d6e",
+   "slug": "first-trip-bahrain",
+   "path": "answer",
+   "sentence": "If family provides a room and internet, a day of meals, drinks and bus travel in Muharraq comes to about BHD 14–20 per adult.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://naseefmc.com/menu.html",
+   "evidence": "Chicken Machboos BHD 4.900",
+   "note": "One adult staying with family in Muharraq, unpaid room and Wi-Fi: BHD 2.400 balaleet + 2.700 falafel sandwich + 4.900 chicken or 10.500 hammour machboos + 1.000 water + 1.100 karak + 2 × 0.300 bus. Exact sum 12.700–18.300; with 10% extras 13.970–20.130, rounded to 14–20. No paid outing, airport ride or hotel assumed.",
+   "checkedOn": "2026-11-29",
+   "sources": [
+    {
+     "source": "https://naseefmc.com/menu.html",
+     "evidence": "Chicken Machboos BHD 4.900",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://www.bahrainbus.bh/fares",
+     "evidence": "Simply purchase a physical ticket to board the bus and start your journey. 300 FILS",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "first-trip-bahrain:cd666a7b1ded",
+   "slug": "first-trip-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "For one adult already staying with family in Muharraq, allow about BHD 14–20 for a day with three bought meals, drinks and two paper bus tickets.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://naseefmc.com/menu.html",
+   "evidence": "Chicken Machboos BHD 4.900",
+   "note": "One adult staying with family in Muharraq, unpaid room and Wi-Fi: BHD 2.400 balaleet + 2.700 falafel sandwich + 4.900 chicken or 10.500 hammour machboos + 1.000 water + 1.100 karak + 2 × 0.300 bus. Exact sum 12.700–18.300; with 10% extras 13.970–20.130, rounded to 14–20. No paid outing, airport ride or hotel assumed.",
+   "checkedOn": "2026-11-29",
+   "sources": [
+    {
+     "source": "https://naseefmc.com/menu.html",
+     "evidence": "Chicken Machboos BHD 4.900",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://www.bahrainbus.bh/fares",
+     "evidence": "Simply purchase a physical ticket to board the bus and start your journey. 300 FILS",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "money-bahrain:91c1cc1069f1",
+   "slug": "money-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Wyndham Grand Manama’s own rate conditions, for example, set out a service charge, government levy, VAT and a per-room nightly fee.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://wyndhamgrandmanama.com/bahrain-hotel-room-rates",
+   "evidence": "10% service charge, 5% Government Levy & 10% VAT",
+   "note": "",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "id": "muharraq:855042348638",
+   "slug": "muharraq",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "If you already hold a ticket, ask whether the sailing is operating and who will refund it if the boat stays in port.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Editorial question or guidance."
+  },
+  {
+   "id": "first-trip-bahrain:55ecde0ef5fb",
+   "slug": "first-trip-bahrain",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "Naseef’s menu gives the scale: balaleet for breakfast, a falafel sandwich at lunch, and chicken or hammour machboos for dinner.",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://naseefmc.com/menu.html",
+   "evidence": "Chicken Machboos BHD 4.900",
+   "checkedOn": "2026-11-29",
+   "note": "See the daily budget model in the same guide.",
+   "sources": [
+    {
+     "source": "https://naseefmc.com/menu.html",
+     "evidence": "Chicken Machboos BHD 4.900",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://www.bahrainbus.bh/fares",
+     "evidence": "Simply purchase a physical ticket to board the bus and start your journey. 300 FILS",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "first-trip-bahrain:da4154457ec0",
+   "slug": "first-trip-bahrain",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "Water and karak tea are included in the estimate, along with a small amount for extras.",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://naseefmc.com/menu.html",
+   "evidence": "Chicken Machboos BHD 4.900",
+   "checkedOn": "2026-11-29",
+   "note": "See the daily budget model in the same guide.",
+   "sources": [
+    {
+     "source": "https://naseefmc.com/menu.html",
+     "evidence": "Chicken Machboos BHD 4.900",
+     "checkedOn": "2026-11-29"
+    },
+    {
+     "source": "https://www.bahrainbus.bh/fares",
+     "evidence": "Simply purchase a physical ticket to board the bus and start your journey. 300 FILS",
+     "checkedOn": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "bahrain-food:cc6595af0b07",
+   "slug": "bahrain-food",
+   "path": "faqs[3].a",
+   "sentence": "Halwa is a dense sweet.",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "dense, jelly-like consistency",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "id": "bahrain-food:548ff9fed3f2",
+   "slug": "bahrain-food",
+   "path": "faqs[3].a",
+   "sentence": "Harees is a savoury dish of slow-cooked meat and wheat.",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "Harees is a savory porridge made from wheat and meat",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "id": "where-to-stay-bahrain:649478568658",
+   "slug": "where-to-stay-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Seef Mall is a useful reference for identifying an address in Seef.",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://seef.com.bh/portfolio/properties/seef-mall-seef-district/",
+   "evidence": "Ideally located in Seef District",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "id": "where-to-stay-bahrain:9d872b0f980f",
+   "slug": "where-to-stay-bahrain",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Juffair addresses include the streets around Al-Shabab Avenue.",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://thekhotel.com/",
+   "evidence": "easy access to Al-Shabab Avenue",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "id": "entry-bahrain:e03715394202",
+   "slug": "entry-bahrain",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Germany’s advice names the Democratic Republic of the Congo, South Sudan and Uganda.",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bahrainsicherheit-204112",
+   "evidence": "DR Kongo/Südsudan/Uganda",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "id": "festivals-and-events-bahrain:219e32d988dc",
+   "slug": "festivals-and-events-bahrain",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "The exhibition brought together maps, archival photographs and texts about encounters between the two countries, including the pearl trade.",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://springofculture.org/event/france-bahrain-timeless-echoes/",
+   "evidence": "historical texts, archival photographs, maps, and diplomatic documents",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "id": "entry-bahrain:5244fd59f8e5",
+   "slug": "entry-bahrain",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "If you arrive from a country listed as a yellow fever transmission risk, the UK says you must carry a yellow fever vaccination certificate.",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bahrain/entry-requirements",
+   "evidence": "you must have a certificate to prove you’ve had a yellow fever vaccination if you’re coming from a country listed as a transmission risk",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "id": "bahrain-food:02fb6823c490",
+   "slug": "bahrain-food",
+   "path": "food[2].whereToLook",
+   "sentence": "The Four Seasons Bahrain Bay’s seasonal Eid brunch menu lists harees at its Bahraini counter.",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://www.fourseasons.com/bahrain/seasonal/ramadan/",
+   "evidence": "The Bahraini corner features traditional dishes such as harees, thareed and madruoba",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "id": "bahrain-food:edf8023cefb0",
+   "slug": "bahrain-food",
+   "path": "food[2].description",
+   "sentence": "Wheat and meat are cooked to a thick, smooth consistency.",
+   "kind": "factual",
+   "verdict": "ok",
+   "source": "https://misti.mit.edu/bahrain-food",
+   "evidence": "The ingredients are slow-cooked until they form a smooth, thick consistency.",
+   "checkedOn": "2026-11-29",
+   "note": ""
+  },
+  {
+   "id": "manama:a54d5f170396",
+   "slug": "manama",
+   "path": "answer",
+   "sentence": "If an existing appointment requires entry to a site, check with the venue that day.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Editorial question or guidance."
+  }
+ ],
+ "resolved": []
+}

@@ -1,0 +1,191 @@
+{
+  "slug": "transport-qatar",
+  "region": "",
+  "name": "Getting around Qatar",
+  "kind": "planning",
+  "title": "Transport in Qatar: the airport metro, Karwa buses and taxis",
+  "description": "For an essential journey in Doha, distinguish the airport train from a feeder bus, find the right taxi and understand the paperwork for a hire car.",
+  "intro": "The important part of an airport transfer is often the last stretch. A station beside your destination, a feeder bus and a door-to-door pickup solve different problems.",
+  "answer": "For an existing essential journey, the Red Line serves Hamad International Airport Terminal 1. Msheireb is the interchange for all three metro lines. If the train is not operating or you need a door-to-door ride, use a recognised taxi company or ride app and match the registration before getting in.",
+  "duration": "Airside or ground transport?",
+  "base": "Qatar",
+  "season": "Check the current travel advice before committing to dates.",
+  "province": "Qatar",
+  "searchIntent": "Transport in Qatar: the airport metro, Karwa buses and taxis",
+  "keywords": [
+    "Getting around Qatar",
+    "The metro and the feeder bus",
+    "A Karwa bus is not always a metro feeder",
+    "Taxis and app pickups"
+  ],
+  "sections": [
+    {
+      "title": "Airside or ground transport?",
+      "paragraphs": [
+        "Germany advises against travel to Qatar, the US asks travellers to reconsider, Canada calls for a high degree of caution, France urges the greatest vigilance and the UK warns of sudden flight cancellations and airspace closures.",
+        "A through passenger can stay in the terminal and use the transfer desks. Ground transport is for someone who has cleared immigration. Before arranging a pickup, give the driver the flight number and agree how to find one another if the arrival time changes."
+      ],
+      "asOf": "2026-11-29"
+    },
+    {
+      "title": "The metro and the feeder bus",
+      "paragraphs": [
+        "The Red Line has an airport branch serving Terminal 1. Check the train destination on the platform, since Lusail and Al Wakra are on the main line. At Msheireb the Red, Green and Gold lines meet. A standard journey costs QAR 2, up to QAR 6 for the day. A reusable standard card costs QAR 10 before credit and can be bought at the airport station. Tap your card at both ends of the journey. Qatar Rail’s published regular hours are 05:00 to 01:00 from Saturday to Thursday and 09:00 to 01:00 on Friday. Use the station display or Qatar Rail app for the last train on your branch during holidays or special events."
+      ],
+      "asOf": "2026-11-29"
+    },
+    {
+      "title": "A Karwa bus is not always a metro feeder",
+      "paragraphs": [
+        "Karwa is the public bus network. Metrolink carries passengers between metro stations and surrounding neighbourhoods. Use the Karwa Journey Planner to identify the stop nearest the actual entrance to your building. A place with the same district name can still be an awkward walk, especially with luggage in hot weather."
+      ],
+      "asOf": "2026-11-29"
+    },
+    {
+      "title": "Taxis and app pickups",
+      "paragraphs": [
+        "Official Karwa taxis are turquoise and can be called through the Karwa Taxi app. Uber also operates in Qatar. Arrange the ride in the app or at the official rank, compare the registration with the car in front of you, and ask the driver whom they are collecting. A message about a different vehicle deserves a new check."
+      ],
+      "asOf": "2026-11-29"
+    },
+    {
+      "title": "Driving beyond the city",
+      "paragraphs": [
+        "Licence rules depend on the licence you bring. A UK licence holder without a local licence needs the 1968 international driving permit and the UK licence in the car. A paved-road rental is a different proposition from desert driving: the Inland Sea has no access road and requires a four-wheel-drive vehicle and an experienced off-road driver. Leave leisure excursions on hold."
+      ],
+      "asOf": "2026-11-29"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Where do all the metro lines meet?",
+      "a": "Red, Green and Gold meet at Msheireb."
+    },
+    {
+      "q": "Is Metrolink a long-distance coach?",
+      "a": "It is a feeder for metro stations. Use the Karwa Journey Planner for a separate city bus journey."
+    },
+    {
+      "q": "Should I wait at arrivals for a connecting flight?",
+      "a": "Follow the terminal’s transfer signs if you are staying airside. The transfer desks can help with boarding passes."
+    },
+    {
+      "q": "Can I take an ordinary hire car to the Inland Sea?",
+      "a": "Visit Qatar says the reserve needs a four-wheel-drive vehicle and an experienced off-road driver. Do not book the outing during the advisory."
+    }
+  ],
+  "airport": {
+    "iata": "DOH",
+    "name": "Hamad International Airport",
+    "address": "Hamad International Airport, Doha, Qatar",
+    "onward": "For an existing connection, follow transfer signs. The airport transfer desks can help with the onward boarding pass."
+  },
+  "offers": [],
+  "related": [
+    "doha-stopover",
+    "solo-female-travel-qatar",
+    "day-trips-from-doha"
+  ],
+  "sources": [
+    {
+      "label": "German Federal Foreign Office — Qatar travel advice (29 October 2026)",
+      "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/katarsicherheit-202280",
+      "supports": "Germany advises against travel to Qatar and warns that flight disruption can affect transit passengers.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "US Department of State — Qatar travel advisory (23 October 2026)",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/qatar.html",
+      "supports": "Level 3, reconsider travel because of the risk of armed conflict.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Government of Canada — Qatar travel advice (14 October 2026)",
+      "url": "https://travel.gc.ca/destinations/qatar",
+      "supports": "High degree of caution, regional missile and drone activity, possible flight cancellations.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "France Diplomatie — Qatar security advice (2 November 2026)",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/qatar/conseils-aux-voyageurs-securite",
+      "supports": "France calls on its nationals in Qatar to exercise the greatest vigilance.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "UK Foreign, Commonwealth & Development Office — warnings and insurance (18 November 2026)",
+      "url": "https://www.gov.uk/foreign-travel-advice/qatar",
+      "supports": "Regional tensions, the possibility of cancellations and airspace closures, shelter and insurance.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Hamad International Airport — transferring",
+      "url": "https://dohahamadairport.com/airport-guide/at-the-airport/transfers",
+      "supports": "Transfer concourses, assistance with missed flights, security and airside transit visa.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Visit Qatar — Doha Metro",
+      "url": "https://visitqatar.com/intl-en/plan-your-trip/getting-around/doha-metro",
+      "supports": "Red Line airport station, Msheireb interchange, travel classes, standard daily cost and Metrolink.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Visit Qatar — getting around",
+      "url": "https://visitqatar.com/intl-en/plan-your-trip/getting-around",
+      "supports": "Karwa bus and taxi services, the metro feeder network, ride-hailing.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "UK FCDO — safety and security in Qatar",
+      "url": "https://www.gov.uk/foreign-travel-advice/qatar/safety-and-security",
+      "supports": "Dress, licensed taxis, privacy, alcohol, relationships, Ramadan and driving.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Visit Qatar — Khor Al Adaid",
+      "url": "https://visitqatar.com/intl-en/things-to-do/adventure-sports/desert/khor-al-adaid",
+      "supports": "Inlet on the Saudi border, dunes and absence of a paved access road, experienced four-wheel-drive driver.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Visit Qatar — climate",
+      "url": "https://visitqatar.com/intl-en/about-qatar/climate",
+      "supports": "Cooler months and coastal summer heat and humidity.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "IECON 2026 — airport arrival and public transport",
+      "url": "https://www.iecon2026.org/arrival-guide/",
+      "supports": "Airport-branch and arrival-station ticketing, standard single fare, daily cap, reusable card price, taxi pavilion and service changes.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Qatar Tourism — Doha Metro ticket and card prices",
+      "url": "https://www.qatartourism.com/en/news-and-media/press-releases/qatar-on-a-budget-insider-travel-tips-from-qatar-tourism",
+      "supports": "The tourism authority’s fare and reusable-card price, cross-checked against the IECON 2026 arrival guide.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Qatar News Agency — Qatar Rail announces its regular service hours",
+      "url": "https://qna.org.qa/en/news/news-details?date=31%2F12%2F2024&id=qatar-rail-announces-new-service-hours-for-doha-metro-and-lusail-tram-starting-january-2025",
+      "supports": "The operator’s regular Doha Metro timetable, effective January 2025, including the separate Friday start.",
+      "checkedOn": "2026-11-29"
+    }
+  ],
+  "photos": [
+    "transport-qatar-1",
+    "transport-qatar-2",
+    "transport-qatar-3",
+    "transport-qatar-4"
+  ],
+  "publishedAt": "2026-11-29",
+  "modifiedAt": "2026-11-29",
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Germany advises against travel throughout Qatar. No leisure route, hotel recommendation or commercial offer is included.",
+      "Qatar Rail’s fare-policy PDF returned HTTP 503. Qatar Tourism’s published single fare/card issue price agrees with the conference organiser’s 2026 airport arrival guide, which also gives the day cap and card availability at Terminal 1. QNA carries the operator's timetable notice. Do not infer every Red Line train serves the airport.",
+      "Hamad International Airport’s transfers page was read successfully for the transfer desk and airside process. An optional URL-only probe later returned HTTP 503. No claim about whether a particular flight is operating."
+    ]
+  }
+}

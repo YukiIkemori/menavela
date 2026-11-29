@@ -6,7 +6,7 @@ project's dots thread.
 
 ## Decided
 
-- Countries: UAE, Oman, Jordan, Egypt, Morocco, Turkey, Saudi Arabia, Qatar, Bahrain. Saudi Arabia, Qatar and Bahrain are registered as hidden.
+- Countries: UAE, Oman, Jordan, Egypt, Morocco, Turkey, Saudi Arabia, Qatar, Bahrain. Saudi Arabia, Qatar and Bahrain are registered as hidden and on hold (Yuki, 2026-11-29: German/US advisories). Qatar and Bahrain English drafts by Codex are on main as `drafted`; Saudi Arabia has no guides (dropped).
 - Languages: the same 15 as AsiaVela (en de fr it es sv nl da no fi pl pt cs hu ro).
 - Domain: menavela.com (registered by Yuki). Separate repository: YukiIkemori/menavela.
 - Region pages: `/<lang>/middle-east/`. Brand: MenaVela.
