@@ -47,7 +47,7 @@
   {
    "title": "Dni 6–8: przez Atlas Średni na Saharę i z powrotem przez Wysoki Atlas",
    "paragraphs": [
-    "**Dzień 6 — z Fezu na wydmy:** Wycieczka wyjeżdża z Fezu rano i jedzie na południe przez Atlas Średni, obok Ifrane i jego lasu cedrowego. Droga przecina przełęcz Talghemt i schodzi przez oazy Tafilaletu do Merzougi. Visit Morocco podaje 341,8 km i około 5 h 21 min drogi między Fezem a regionem Errachidia-Midelt-Merzouga, więc to najdłuższy dzień podróży. Na skraju Erg Chebbi zamieniasz samochód na wielbłąda i wjeżdżasz w wydmy na zachód słońca. Noc 6 spędzasz w pustynnym obozie organizatora wycieczki.",
+    "**Dzień 6 — z Fezu na wydmy:** Wycieczka wyjeżdża z Fezu rano i jedzie na południe przez Atlas Średni, obok Ifrane i jego lasu cedrowego. Droga przecina przełęcz Talghemt i schodzi przez oazy Tafilaletu do Merzougi. Visit Morocco podaje 341,8 km i około 5 h 21 min drogi między Fezem a regionem Errachidia-Midelt-Merzouga, więc to najdłuższy dzień podróży. Na skraju Erg Chebbi zamieniasz samochód na wielbłąda i wjeżdżasz w wydmy na zachód słońca. Noc 6 spędzasz w pustynnym obozie organizatora wycieczki. Merzouga i jej obozy na pustyni leżą w pasie 20 km wzdłuż granicy z Algierią, w którym Kanada odradza wszelkie podróże; inne rządy podają inne zalecenia, więc przed rezerwacją sprawdź ostrzeżenia swojego rządu i swoje ubezpieczenie podróżne. Nasz [przewodnik po Merzoudze i Saharze](morocco/merzouga-and-the-sahara) wyjaśnia te zalecenia.",
     "**Dzień 7 — wąwóz Todry i Droga Kasb:** Wejdź na wydmę o wschodzie słońca, wróć na wielbłądzie i jedź na zachód. Wąwóz Todry wcina się w Wysoki Atlas powyżej gaju palmowego Tinghir, a krótki spacer w głąb wąwozu to poranny przystanek. Potem trasa biegnie Drogą Kasb na zachód, obok gajów palmowych, ogrodów różanych i ufortyfikowanych wiosek. Visit Morocco podaje wąwóz Todry jako jednodniową wycieczkę oddaloną o około 2 godziny od Errachidii i Merzougi, więc razem z dalszą jazdą na zachód to cały dzień w drodze; przy rezerwacji zapytaj organizatora o przystanki i czas jazdy tego dnia. Noc 7 to druga noc wycieczki, w drodze, w miejscu, które wyznacza organizator.",
     "**Dzień 8 — Ait Ben Haddou i przez Wysoki Atlas:** Ostatni dzień prowadzi na zachód obok Ouarzazate i przez przełęcz Tizi n'Tichka do Marrakeszu, który leży 194 km i około 3 h 45 min drogi od Ouarzazate. Ait Ben Haddou, około 30 minut od Ouarzazate, to ksar: ufortyfikowana wioska z domami i spichlerzami z suszonej cegły w obrębie murów obronnych, wpisana na Listę światowego dziedzictwa UNESCO jako wybitny przykład tradycyjnej architektury południowego Maroka. Jeśli wycieczka się tam zatrzymuje, wejdź jego uliczkami na taras na samej górze, z którego roztacza się widok. Tę górską drogę pokonuj za dnia. Brytyjskie Ministerstwo Spraw Zagranicznych (FCDO) ostrzega, że słabe oświetlenie sprawia, iż jazda nocą jest niebezpieczna, a drogi górskie są szczególnie niebezpieczne przy złej pogodzie. Nocleg w Marrakeszu.",
     "**Bez wycieczki:** wynajmij samochód w Fezie i przejedź tę samą trasę albo weź kierowcę, a pokoje na noce 6 i 7 zarezerwuj sam. Nasz przewodnik po Merzoudze i Saharze opisuje obozy, przejażdżki na wielbłądach i autobusy, które dojeżdżają do Merzougi, a przewodnik po Ouarzazate i Ait Ben Haddou opisuje nocleg przy ksarze."
@@ -357,6 +357,10 @@
   {
    "label": "ONCF: przewodnik pasażera Al Atlas",
    "supports": "Internetowa strona rezerwacji ONCF z godzinami odjazdów, cenami i biletami to www.oncf-voyages.ma (s. 9)"
+  },
+  {
+   "label": "Rząd Kanady (travel.gc.ca): ostrzeżenia dla podróżujących do Maroka",
+   "supports": "Kanada odradza wszelkie podróże w pasie 20 km od granicy z Algierią."
   }
  ],
  "airport": {
@@ -390,9 +394,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude"
  }
 }

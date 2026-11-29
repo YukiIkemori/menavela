@@ -56,7 +56,7 @@
    "title": "Jak vybrat riad, průvodce a pouštní kemp",
    "paragraphs": [
     "Riad, tradiční dům postavený kolem nádvoří, se pro ženu cestující samotnou dobře hodí: dveře bývají zamčené a hlídané personálem a hostitel zná uličky a může vám u snídaně poradit. Při rezervaci hledejte recepci nebo hostitele, který je k dispozici nepřetržitě, polohu kousek pěšky od brány medíny nebo stanoviště taxi a pokoj s vlastním zámkem a trezorem. Riad, který vám na první dopoledne zajistí licencovaného průvodce, vás ušetří mužů nabízejících své služby na ulici: Spojené království upozorňuje, že průvodce po medíně má mít oficiální odznak a povolení místního úřadu.",
-    "Pokud jde o poušť a hory, podle Německa byste horské treky a terénní výlety v pouštních oblastech kolem Zagory a Merzougy měla podnikat jen ve skupině s registrovanými místními průvodci. Německo také nedoporučuje cestovat o samotě a mimo silnice. Skupinový zájezd z Marrákeše nebo Fèsu nebo kemp rezervovaný přes renomovanou cestovní kancelář tuto radu splňuje; skupinový třídenní zájezd z Fèsu do Marrákeše je na TourRadaru nabízen od USD 274 za osobu. Soukromý stan ve společném kempu vám dá vlastní prostor, aniž byste zůstala v dunách sama. [Náš průvodce po Merzouze a Sahaře](morocco/merzouga-and-the-sahara) porovnává kempy a způsoby, jak se tam dostat.",
+    "Pokud jde o poušť a hory, podle Německa byste horské treky a terénní výlety v pouštních oblastech kolem Zagory a Merzougy měla podnikat jen ve skupině s registrovanými místními průvodci. Německo také nedoporučuje cestovat o samotě a mimo silnice. Skupinový zájezd z Marrákeše nebo Fèsu nebo kemp rezervovaný přes renomovanou cestovní kancelář tuto radu splňuje; skupinový třídenní zájezd z Fèsu do Marrákeše je na TourRadaru nabízen od USD 274 za osobu. Soukromý stan ve společném kempu vám dá vlastní prostor, aniž byste zůstala v dunách sama. Merzouga a její pouštní tábory leží v pásmu 20 km podél alžírské hranice, kde Kanada nedoporučuje jakékoli cesty; jiné vlády vymezují svá pásma jinak, proto si před rezervací ověřte doporučení své vlastní vlády a své cestovní pojištění. [Náš průvodce po Merzouze a Sahaře](morocco/merzouga-and-the-sahara) porovnává kempy a způsoby, jak se tam dostat.",
     "Buďte ostražitá vůči každému, kdo rychle navrhne romantický vztah, osobně nebo přes aplikaci. Seznamování přes seznamovací aplikace s sebou v Maroku nese právní a bezpečnostní rizika i rizika pro soukromí. Sňatkové podvody a pokusy o vydírání postihly britské občany, proto mějte zpáteční letenku, pas a své věci v bezpečí."
    ]
   },
@@ -178,6 +178,10 @@
   {
    "label": "ONCF: průvodce pro cestující Al Atlas",
    "supports": "Online rezervační web ONCF s časy vlaků, jízdným a jízdenkami je www.oncf-voyages.ma (s. 9)"
+  },
+  {
+   "label": "Vláda Kanady (travel.gc.ca): cestovní doporučení pro Maroko",
+   "supports": "Kanada nedoporučuje jakékoli cesty do pásma 20 km od alžírské hranice."
   }
  ],
  "airport": {
@@ -203,9 +207,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude"
  }
 }

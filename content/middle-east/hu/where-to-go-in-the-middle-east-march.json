@@ -36,7 +36,7 @@
     "Márciusban Marokkó az az utazás, amelyet elsőként foglalnánk le. A Visit Morocco, a nemzeti turisztikai hivatal Marrákesre és Fezre a márciustól májusig tartó időszakot adja meg tavaszi szezonként, a merzougai sivatagra pedig az októbertől áprilisig tartót. A március egyike annak a mindössze négy hónapnak, amely egyszerre kedvez a medináknak és a dűnéknek.",
     "Kövesse a [Marokkó 7 nap alatt](morocco/morocco-7-days) útitervet: két éjszaka a marrákesi medinában, ahol a Jemaa el-Fnaa tér sötétedéskor szabadtéri étteremmé változik; egy háromnapos sivatagi túra egy tábori éjszakával az Erg Chebbi narancsszínű dűnéi között; és két éjszaka Fez el-Bali sikátoraiban. Először a túrát foglalja le, mert az rögzít minden más dátumot.",
     "A hétnapos útiterv a hetét a helyszíni költségekkel fejenként körülbelül MAD 10 500-ra teszi, a repülőjegyek és a fezi repülőtérre vezető transzfer külön jön. A [marokkói utazási költségekről szóló útmutatónk](morocco/morocco-trip-cost) a hosszabb, tíznapos útvonalat középkategóriában fejenként körülbelül **MAD 11 200-ra** (körülbelül EUR 1020) teszi, repülőjegyek nélkül.",
-    "Marokkó a ramadán idején GMT szerint, az év többi részében GMT+1 szerint jár, ezért ha utazása átnyúlik a böjt végén, vesse össze a vonatok és a repülőjáratok időpontjait az óraátállítással. Merzouga és az Erg Chebbi dűnéi délkeleten, az algériai határ közelében fekszenek, ezért foglalás előtt vesse össze tábora helyét a saját kormánya utazási tanácsainak térképével. A [marokkói egészségügyi és biztonsági útmutatónkban](morocco/health-and-safety-morocco) megtalálja az egyes kormányok figyelmeztetéseinek határát."
+    "Marokkó a ramadán idején GMT szerint, az év többi részében GMT+1 szerint jár, ezért ha utazása átnyúlik a böjt végén, vesse össze a vonatok és a repülőjáratok időpontjait az óraátállítással. Merzouga és sivatagi táborai az algériai határ menti 20 km-es sávban fekszenek, ahol Kanada minden utazást ellenez; más kormányok mást tanácsolnak, ezért foglalás előtt nézze meg saját kormánya utazási tanácsait és utasbiztosítását. A [marokkói egészségügyi és biztonsági útmutatónkban](morocco/health-and-safety-morocco) megtalálja az egyes kormányok figyelmeztetéseinek határát."
    ]
   },
   {
@@ -150,7 +150,7 @@
   },
   {
    "label": "Kanada kormánya: utazási tanácsok – Marokkó (ramadán)",
-   "supports": "2027-ben a ramadán várhatóan február 7-én vagy annak környékén kezdődik."
+   "supports": "2027-ben a ramadán várhatóan február 7-én vagy annak környékén kezdődik; kerülni kell minden utazást az algériai határ 20 km-es körzetében."
   },
   {
    "label": "Brit külügyminisztérium (FCDO): utazási tanácsok – Marokkó, biztonság",
@@ -328,9 +328,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude"
  }
 }

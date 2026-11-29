@@ -47,7 +47,7 @@
   {
    "title": "6.–8. den: přes Střední Atlas na Saharu a zpět přes Vysoký Atlas",
    "paragraphs": [
-    "**6. den — z Fèsu k dunám:** Zájezd vyráží z Fèsu ráno a jede na jih přes Střední Atlas, kolem Ifrane a jeho cedrového lesa. Silnice přejíždí průsmyk Talghemt a sestupuje oázami Tafilaletu do Merzougy. Visit Morocco uvádí mezi Fèsem a regionem Errachidia-Midelt-Merzouga 341,8 km a asi 5 h 21 min po silnici, takže je to nejdelší den celé cesty. Na okraji Erg Chebbi vyměníte vůz za velblouda a k západu slunce vjedete do dun. Noc 6 strávíte v pouštním kempu zájezdu.",
+    "**6. den — z Fèsu k dunám:** Zájezd vyráží z Fèsu ráno a jede na jih přes Střední Atlas, kolem Ifrane a jeho cedrového lesa. Silnice přejíždí průsmyk Talghemt a sestupuje oázami Tafilaletu do Merzougy. Visit Morocco uvádí mezi Fèsem a regionem Errachidia-Midelt-Merzouga 341,8 km a asi 5 h 21 min po silnici, takže je to nejdelší den celé cesty. Na okraji Erg Chebbi vyměníte vůz za velblouda a k západu slunce vjedete do dun. Noc 6 strávíte v pouštním kempu zájezdu. Merzouga a její pouštní tábory leží v pásmu 20 km podél alžírské hranice, kde Kanada nedoporučuje jakékoli cesty; jiné vlády vymezují svá pásma jinak, proto si před rezervací ověřte doporučení své vlastní vlády a své cestovní pojištění. Náš [průvodce Merzougou a Saharou](morocco/merzouga-and-the-sahara) tato doporučení vysvětluje.",
     "**7. den — soutěska Todra a cesta kasb:** K východu slunce vystoupejte na dunu, vraťte se na velbloudu a jeďte na západ. Soutěska Todra se zařezává do Vysokého Atlasu nad palmovým hájem u Tinghiru a krátká procházka do ní je dopolední zastávkou. Silnice pak pokračuje po Cestě kasb na západ, kolem palmových hájů, růžových zahrad a opevněných vesnic. Visit Morocco uvádí Todru jako jednodenní výlet asi 2 hodiny od Errachidia-Merzouga, takže s další cestou na západ je to celý den na silnici; při rezervaci se pořadatele zeptejte na zastávky a dobu jízdy toho dne. Noc 7 je druhou nocí zájezdu, na cestě v místě, které určí pořadatel.",
     "**8. den — Ait Ben Haddou a přes Vysoký Atlas:** Poslední den vede na západ kolem Ouarzazate a přes průsmyk Tizi n'Tichka do Marrákeše, který je od Ouarzazate po silnici 194 km a asi 3 h 45 min. Ait Ben Haddou, asi 30 minut od Ouarzazate, je ksar: opevněná vesnice nepálených domů a sýpek uvnitř obranné hradby a výjimečný příklad tradiční architektury jižního Maroka, zapsaný na Seznamu světového dědictví UNESCO. Pokud tam váš zájezd zastaví, vystoupejte jeho uličkami až na terasu na vrcholu kvůli výhledu. Tuto horskou silnici projeďte za denního světla. Britské FCDO varuje, že kvůli špatnému osvětlení je jízda v noci nebezpečná a že horské silnice jsou za špatného počasí obzvlášť riskantní. Přespíte v Marrákeši.",
     "**Bez zájezdu:** pronajměte si auto ve Fèsu a projeďte stejnou trasu, nebo si najměte řidiče, a na noci 6 a 7 si zarezervujte vlastní ubytování. Náš průvodce po Merzouze a Sahaře popisuje kempy, jízdy na velbloudech a autobusy do Merzougy a náš průvodce po Ouarzazate a Ait Ben Haddou popisuje noc u ksaru."
@@ -357,6 +357,10 @@
   {
    "label": "ONCF: průvodce pro cestující Al Atlas",
    "supports": "Online rezervační web ONCF s časy vlaků, jízdným a jízdenkami je www.oncf-voyages.ma (s. 9)"
+  },
+  {
+   "label": "Vláda Kanady (travel.gc.ca): cestovní doporučení pro Maroko",
+   "supports": "Kanada nedoporučuje jakékoli cesty do pásma 20 km od alžírské hranice."
   }
  ],
  "airport": {
@@ -390,9 +394,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude"
  }
 }

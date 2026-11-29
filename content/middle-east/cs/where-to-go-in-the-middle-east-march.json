@@ -36,7 +36,7 @@
     "Maroko je cesta, kterou bychom si v březnu zarezervovali jako první. Visit Morocco, národní turistická centrála, uvádí březen až květen jako jarní sezónu pro Marrákeš a Fès a říjen až duben pro poušť u Merzougy. Březen je jedním z pouhých čtyř měsíců, které vyhovují medínám i dunám zároveň.",
     "Držte se itineráře [Maroko za 7 dní](morocco/morocco-7-days): dvě noci v marrákešské medíně, kde se Jemaa el-Fnaa za soumraku mění v restauraci pod širým nebem; třídenní pouštní zájezd s nocí v kempu v oranžových dunách Erg Chebbi; a dvě noci v uličkách Fès el-Bali. Zájezd si zarezervujte jako první, protože určuje všechna ostatní data.",
     "Sedmidenní itinerář oceňuje svůj týden asi na MAD 10 500 na osobu za výdaje na místě, lety a transfer na letiště ve Fèsu se platí zvlášť. Náš [průvodce náklady na cestu do Maroka](morocco/morocco-trip-cost) oceňuje delší, desetidenní trasu asi na **MAD 11 200 na osobu** ve střední třídě (asi EUR 1 020), bez letenek.",
-    "Maroko má během ramadánu čas GMT a po zbytek roku GMT+1, takže pokud vaše cesta zasahuje do konce půstu, ověřte si časy vlaků a letů s ohledem na změnu času. Merzouga a duny Erg Chebbi leží na jihovýchodě, blízko alžírské hranice, proto si před rezervací ověřte polohu svého kempu na mapě doporučení své vlastní vlády. Náš [průvodce zdravím a bezpečností v Maroku](morocco/health-and-safety-morocco) uvádí varování každé vlády."
+    "Maroko má během ramadánu čas GMT a po zbytek roku GMT+1, takže pokud vaše cesta zasahuje do konce půstu, ověřte si časy vlaků a letů s ohledem na změnu času. Merzouga a její pouštní tábory leží v pásmu 20 km podél alžírské hranice, kde Kanada nedoporučuje jakékoli cesty; jiné vlády vymezují svá pásma jinak, proto si před rezervací ověřte doporučení své vlastní vlády a své cestovní pojištění. Náš [průvodce zdravím a bezpečností v Maroku](morocco/health-and-safety-morocco) uvádí varování každé vlády."
    ]
   },
   {
@@ -150,7 +150,7 @@
   },
   {
    "label": "Vláda Kanady: cestovní doporučení pro Maroko (ramadán)",
-   "supports": "V roce 2027 by měl ramadán začít 7. února nebo kolem tohoto data."
+   "supports": "V roce 2027 by měl ramadán začít 7. února nebo kolem tohoto data; vyhnout se jakýmkoli cestám do vzdálenosti 20 km od hranice s Alžírskem."
   },
   {
    "label": "Britské ministerstvo zahraničí (FCDO): cestovní doporučení pro Maroko, bezpečnost",
@@ -328,9 +328,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude"
  }
 }

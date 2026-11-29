@@ -35,6 +35,17 @@
    "note": "JOD 5 entry: JTB entrance fees row \"Wadi Rum 1 5\" (Jordanians 1, foreigners 5); 1.5-2 h from Petra: JTB Petra page \"the drive to Petra taking about 1.5 to 2 hours over roughly 107 km\"."
   },
   {
+   "id": "desert-camps-middle-east:798d0881ec9a",
+   "slug": "desert-camps-middle-east",
+   "path": "answer",
+   "sentence": "Erg Chebbi lies inside the 20 km band along the Algerian border where Canada advises against all travel, so check your own government's advice and your travel insurance before you book.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/morocco",
+   "evidence": "Avoid all travel to the area within 20 km of the border with Algeria",
+   "note": "Merzouga inside the band: our own measurement (verifier, Natural Earth 1:10m admin-0, straight line: village about 17 km, high Erg Chebbi dunes about 12-15 km), given in the text as a measurement on a map; see the guide's review note. Canada's page last updated 26 May 2026."
+  },
+  {
    "id": "desert-camps-middle-east:40f0fc399f8e",
    "slug": "desert-camps-middle-east",
    "path": "answer",
@@ -332,26 +343,37 @@
    "note": ""
   },
   {
-   "id": "desert-camps-middle-east:b4df491f22b5",
+   "id": "desert-camps-middle-east:85694cbb96b3",
    "slug": "desert-camps-middle-east",
    "path": "sections[3].paragraphs[2]",
-   "sentence": "The dunes lie near the closed Algerian border.",
+   "sentence": "Erg Chebbi lies close to the closed Algerian border.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.gov.uk/foreign-travel-advice/morocco/regional-risks",
-   "evidence": "The authorities have closed land and sea borders between Morocco and Algeria.",
-   "note": "\"Near\": Germany names Erg Chebbi south of Merzouga with its advice on the Algerian border region; Natural Earth 1:10m puts Merzouga about 17 km from the border line (measured by the verifier, not cited)."
+   "evidence": "The authorities have closed land and sea borders between Morocco and Algeria. They patrol and closely monitor them.",
+   "note": "Merzouga inside the band: our own measurement (verifier, Natural Earth 1:10m admin-0, straight line: village about 17 km, high Erg Chebbi dunes about 12-15 km), given in the text as a measurement on a map; see the guide's review note. Canada's page last updated 26 May 2026."
   },
   {
-   "id": "desert-camps-middle-east:f4545cf6b71d",
+   "id": "desert-camps-middle-east:95c4b42c1285",
    "slug": "desert-camps-middle-east",
    "path": "sections[3].paragraphs[2]",
-   "sentence": "Canada advises against all travel within 20 km of that border.",
+   "sentence": "Measured in a straight line on a map, Merzouga village is about 17 km from it and the high dunes about 12 to 15 km, so the village and its camps are inside the 20 km band where Canada advises against all travel.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/morocco",
    "evidence": "Avoid all travel to the area within 20 km of the border with Algeria",
-   "note": ""
+   "note": "Merzouga inside the band: our own measurement (verifier, Natural Earth 1:10m admin-0, straight line: village about 17 km, high Erg Chebbi dunes about 12-15 km), given in the text as a measurement on a map; see the guide's review note. Canada's page last updated 26 May 2026."
+  },
+  {
+   "id": "desert-camps-middle-east:56d88b1d5195",
+   "slug": "desert-camps-middle-east",
+   "path": "sections[3].paragraphs[2]",
+   "sentence": "Other governments differ, so check your own government's advice and your travel insurance before you book.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Advice to check the reader's own government and insurance; no fact claimed."
   },
   {
    "id": "desert-camps-middle-east:d3859e9d703b",
@@ -363,17 +385,6 @@
    "source": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080",
    "evidence": "Wüstentouren in die Dünenlandschaften Südmarokkos (Erg Chebbi südlich von Merzouga bzw. Erg Chegaga und Erg Lihoudi südlich von Zagora) können mit einem ortskundigen Reiseveranstalter und vorzugsweise als Gruppe durchgeführt werden.",
    "note": "Next line: \"Von einem Verlassen der Hauptstraßen in Richtung Algerien wird jedoch dringend abgeraten.\""
-  },
-  {
-   "id": "desert-camps-middle-east:3523762e5cfe",
-   "slug": "desert-camps-middle-east",
-   "path": "sections[3].paragraphs[2]",
-   "sentence": "Check your camp's location against your own government's advice map before you book.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Advice to check the advisory map."
   },
   {
    "id": "desert-camps-middle-east:6a069cfd3bd9",
@@ -1190,6 +1201,40 @@
    "note": "Booking advice."
   }
  ],
- "resolved": [],
+ "resolved": [
+  {
+   "id": "desert-camps-middle-east:b4df491f22b5",
+   "slug": "desert-camps-middle-east",
+   "path": "sections[3].paragraphs[2]",
+   "sentence": "The dunes lie near the closed Algerian border.",
+   "kind": "rule",
+   "verdict": "fixed",
+   "source": "https://www.gov.uk/foreign-travel-advice/morocco/regional-risks",
+   "evidence": "The authorities have closed land and sea borders between Morocco and Algeria.",
+   "note": "\"Near\": Germany names Erg Chebbi south of Merzouga with its advice on the Algerian border region; Natural Earth 1:10m puts Merzouga about 17 km from the border line (measured by the verifier, not cited). 2026-11-28 Merzouga decision: rewritten with the plain Canada 20 km warning and Germany's Erg Chebbi wording."
+  },
+  {
+   "id": "desert-camps-middle-east:f4545cf6b71d",
+   "slug": "desert-camps-middle-east",
+   "path": "sections[3].paragraphs[2]",
+   "sentence": "Canada advises against all travel within 20 km of that border.",
+   "kind": "rule",
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/morocco",
+   "evidence": "Avoid all travel to the area within 20 km of the border with Algeria",
+   "note": "2026-11-28 Merzouga decision: rewritten with the plain Canada 20 km warning and Germany's Erg Chebbi wording."
+  },
+  {
+   "id": "desert-camps-middle-east:3523762e5cfe",
+   "slug": "desert-camps-middle-east",
+   "path": "sections[3].paragraphs[2]",
+   "sentence": "Check your camp's location against your own government's advice map before you book.",
+   "kind": "rule",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "Advice to check the advisory map. 2026-11-28 Merzouga decision: rewritten with the plain Canada 20 km warning and Germany's Erg Chebbi wording."
+  }
+ ],
  "updated": "2026-11-28"
 }

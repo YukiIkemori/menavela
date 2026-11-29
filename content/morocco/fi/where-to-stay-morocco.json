@@ -59,7 +59,7 @@
   {
    "title": "Merzouga: hotelli Erg Chebbin juurella ja yö leirissä",
    "paragraphs": [
-    "Merzouga on kylä Erg Chebbin, kaakkoisen Marokon suuren dyynikentän, juurella. Sinne tullaan kamelikaravaanin vuoksi, joka vie yöksi bivuakkiin eli aavikkoleiriin. Marrakechista tai Fèsistä lähtevä aavikkokierros, johon leiriyö sisältyy, ei vaadi täältä hotellia. Jos matkustat omin päin, vietä yksi yö hotellissa Merzougassa tai naapurikylässä Hassilabiedissa dyynien juurella ja varaa leiriyö hotellin tai kierroksen kautta. [Merzougan ja Saharan oppaamme](morocco/merzouga-and-the-sahara) vertailee leirejä ja tapoja päästä perille.",
+    "Merzouga on kylä Erg Chebbin, kaakkoisen Marokon suuren dyynikentän, juurella. Sinne tullaan kamelikaravaanin vuoksi, joka vie yöksi bivuakkiin eli aavikkoleiriin. Marrakechista tai Fèsistä lähtevä aavikkokierros, johon leiriyö sisältyy, ei vaadi täältä hotellia. Jos matkustat omin päin, vietä yksi yö hotellissa Merzougassa tai naapurikylässä Hassilabiedissa dyynien juurella ja varaa leiriyö hotellin tai kierroksen kautta. [Merzougan ja Saharan oppaamme](morocco/merzouga-and-the-sahara) vertailee leirejä ja tapoja päästä perille. Merzouga ja sen aavikkoleirit sijaitsevat Algerian rajan 20 km:n vyöhykkeellä, jolle Kanada kehottaa välttämään kaikkea matkustamista; muut hallitukset linjaavat asian eri tavoin, joten tarkista oman hallituksesi matkustustiedote ja matkavakuutuksesi ennen kuin varaat.",
     "Edullinen valinta, **Hotel Ksar Merzouga**, on hotelli, jossa on sisäuima-allas Dayet Srijin järven lähellä kylän ulkopuolella. Keskihintainen valinta, **Auberge Les Roches**, on hotelli Merzougan kylässä Dayet Srijin järven lähellä, ja sieltä kylä ja dyynit ovat kävelymatkan päässä. Ylemmän hintaluokan valinta, **Riad Madu**, on kasbah-hotelli Hassilabiedissa, ja sitä pitää Madun perhe, jolla on myös omat aavikkoleirinsä. Kahden hengen huoneet maksavat varaussivustoilla alkaen noin USD 62 yöltä Hotel Ksar Merzougassa, USD 104 Auberge Les Rochesissa ja USD 151 Riad Madussa.",
     "Lokakuusta huhtikuuhun on aavikon sesonki. Kesä on äärimmäisen kuuma, ja talviyöt ovat kylmiä, millä on eniten merkitystä teltassa."
    ]
@@ -290,6 +290,10 @@
   {
    "label": "Visit Rabat: Riad Dar Soufa",
    "supports": "Riad Dar Soufa Rabatin medinan sydämessä"
+  },
+  {
+   "label": "Kanadan hallitus (travel.gc.ca): Marokon matkustustiedote",
+   "supports": "Kanada kehottaa välttämään kaikkea matkustamista 20 km:n säteelle Algerian rajasta."
   }
  ],
  "airport": {
@@ -319,9 +323,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude"
  }
 }

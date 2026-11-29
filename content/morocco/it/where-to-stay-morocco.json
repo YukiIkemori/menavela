@@ -59,7 +59,7 @@
   {
    "title": "Merzouga: un hotel ai piedi dell'Erg Chebbi e una notte al campo",
    "paragraphs": [
-    "Merzouga è il villaggio ai piedi dell'Erg Chebbi, il grande campo di dune del sud-est. Ci si viene per la carovana di cammelli che porta a una notte in un bivacco, un campo tendato nel deserto. Un tour nel deserto da Marrakech o da Fès che include la notte al campo non richiede un hotel qui. Se viaggiate per conto vostro, passate una notte in un hotel a Merzouga o nel vicino villaggio di Hassilabied, ai piedi delle dune, e prenotate la notte al campo tramite l'hotel o un tour. La nostra [guida a Merzouga e al Sahara](morocco/merzouga-and-the-sahara) confronta i campi e i modi per arrivarci.",
+    "Merzouga è il villaggio ai piedi dell'Erg Chebbi, il grande campo di dune del sud-est. Ci si viene per la carovana di cammelli che porta a una notte in un bivacco, un campo tendato nel deserto. Un tour nel deserto da Marrakech o da Fès che include la notte al campo non richiede un hotel qui. Se viaggiate per conto vostro, passate una notte in un hotel a Merzouga o nel vicino villaggio di Hassilabied, ai piedi delle dune, e prenotate la notte al campo tramite l'hotel o un tour. La nostra [guida a Merzouga e al Sahara](morocco/merzouga-and-the-sahara) confronta i campi e i modi per arrivarci. Merzouga e i suoi campi nel deserto si trovano nella fascia di 20 km lungo il confine algerino in cui il Canada sconsiglia qualsiasi viaggio; gli altri governi tracciano limiti diversi, quindi prima di prenotare controllate gli avvisi del vostro governo e la vostra assicurazione di viaggio.",
     "La scelta economica, l'**Hotel Ksar Merzouga**, è un hotel con piscina coperta vicino al lago di Dayet Srij, fuori dal villaggio. La scelta di fascia media, l'**Auberge Les Roches**, è un hotel nel villaggio di Merzouga, vicino al lago di Dayet Srij, per una notte con il villaggio e le dune raggiungibili a piedi. La scelta di fascia alta, il **Riad Madu**, è un hotel-kasbah a Hassilabied gestito dalla famiglia Madu, che gestisce anche i propri campi nel deserto. Sui siti di prenotazione le camere per due partono da circa USD 62 a notte all'Hotel Ksar Merzouga, USD 104 all'Auberge Les Roches e USD 151 al Riad Madu.",
     "Da ottobre ad aprile è la stagione del deserto. L'estate è caldissima, e le notti d'inverno sono fredde, cosa che conta soprattutto in tenda."
    ]
@@ -290,6 +290,10 @@
   {
    "label": "Visit Rabat: Riad Dar Soufa",
    "supports": "Riad Dar Soufa nel cuore della medina di Rabat"
+  },
+  {
+   "label": "Governo del Canada (travel.gc.ca): consigli di viaggio per il Marocco",
+   "supports": "Il Canada sconsiglia tutti i viaggi entro 20 km dal confine algerino."
   }
  ],
  "airport": {
@@ -319,9 +323,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude"
  }
 }

@@ -184,7 +184,7 @@ STAY22_AID = PARTNERS['stay22Aid']
 # unlabelled Sparklinks (2026-10-24 audit, Yuki chose removal). The labelled allez links carry aid= on their own.
 VIATOR = PARTNERS['viator']
 TWELVEGO_ID = PARTNERS['twelveGoId']   # 12Go affiliate ID: the z parameter
-TWELVEGO_PLACES = {"Cairo": "cairo", "Luxor": "luxor", "Aswan": "aswan", "Alexandria": "alexandria", "Hurghada": "hurghada", "Casablanca": "casablanca", "Marrakech": "marrakesh", "Fes": "fes", "Chefchaouen": "chefchaouen", "Amman": "amman", "Petra": "petra", "Aqaba": "aqaba", "Wadi Rum": "wadi-rum", "Dubai": "dubai", "Abu Dhabi": "abu-dhabi"}   # English place -> 12Go route slug (add only places 12Go really serves; site/twelvego.json)
+TWELVEGO_PLACES = {"Cairo": "cairo", "Luxor": "luxor", "Aswan": "aswan", "Alexandria": "alexandria", "Hurghada": "hurghada", "Casablanca": "casablanca", "Marrakech": "marrakesh", "Fes": "fes", "Chefchaouen": "chefchaouen", "Amman": "amman", "Petra": "petra", "Aqaba": "aqaba", "Wadi Rum": "wadi-rum", "Dubai": "dubai", "Abu Dhabi": "abu-dhabi", "Rabat": "rabat", "Tangier": "tangier", "Essaouira": "essaouira", "Ouarzazate": "ouarzazate", "Istanbul": "istanbul", "Çanakkale": "canakkale", "Pamukkale": "pamukkale", "Fethiye": "fethiye"}   # English place -> 12Go route slug (add only places 12Go really serves; site/twelvego.json)
 KLOOK_AID = PARTNERS['klookAid']   # Klook affiliate ID
 GYG_PARTNER = PARTNERS['getYourGuidePartnerId']   # GetYourGuide affiliate partner ID
 GA_ID = PARTNERS['ga4MeasurementId']   # Google Analytics 4 (empty: no GA tag)
@@ -2275,7 +2275,7 @@ def event_jsonld(lang, r, url):
 # ---------------------------------------------------------------- generated stay boxes (site/stay-boxes.json)
 
 CAL_ROWS = {r['id']: r for r in CAL['rows']}
-FIRST_NIGHTS_RE = re.compile(r'^((entry|first-trip|best-time|money|payments)-|.*-payments$)')   # money and payment guides too (Yuki, 8 November 2026: monetisation sweep)
+FIRST_NIGHTS_RE = re.compile(r'^((entry|first-trip|best-time|money|payments|solo-female-travel)-|.*-payments$)')   # money and payment guides too (Yuki, 8 November 2026: monetisation sweep); solo female travel guides too (Yuki, 29 November 2026)
 
 
 def stay_held(country, slug):

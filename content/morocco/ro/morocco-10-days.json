@@ -47,7 +47,7 @@
   {
    "title": "Zilele 6–8: peste Atlasul Mijlociu până în Sahara și înapoi peste Atlasul Înalt",
    "paragraphs": [
-    "**Ziua 6 — de la Fes la dune:** Circuitul pleacă din Fes dimineața și merge spre sud peste Atlasul Mijlociu, pe lângă Ifrane și pădurea sa de cedri. Drumul traversează pasul Talghemt și coboară prin oazele din Tafilalet până la Merzouga. Visit Morocco indică 341,8 km și aproximativ 5 h 21 pe șosea între Fes și regiunea Errachidia-Midelt-Merzouga, așa că aceasta este cea mai lungă zi a călătoriei. La marginea Erg Chebbi schimbați vehiculul cu o cămilă și intrați în dune pentru apus. Noaptea 6 este în tabăra din deșert a circuitului.",
+    "**Ziua 6 — de la Fes la dune:** Circuitul pleacă din Fes dimineața și merge spre sud peste Atlasul Mijlociu, pe lângă Ifrane și pădurea sa de cedri. Drumul traversează pasul Talghemt și coboară prin oazele din Tafilalet până la Merzouga. Visit Morocco indică 341,8 km și aproximativ 5 h 21 pe șosea între Fes și regiunea Errachidia-Midelt-Merzouga, așa că aceasta este cea mai lungă zi a călătoriei. La marginea Erg Chebbi schimbați vehiculul cu o cămilă și intrați în dune pentru apus. Noaptea 6 este în tabăra din deșert a circuitului. Merzouga și taberele sale din deșert se află în fâșia de 20 km de-a lungul frontierei cu Algeria în care Canada recomandă evitarea oricărei călătorii; alte guverne își trasează propriile limite, așa că verificați recomandările propriului guvern și asigurarea de călătorie înainte de a rezerva. [Ghidul nostru despre Merzouga și Sahara](morocco/merzouga-and-the-sahara) explică aceste recomandări.",
     "**Ziua 7 — Defileul Todra și drumul kasbahurilor:** Urcați pe o dună pentru răsărit, întoarceți-vă și porniți spre vest. Defileul Todra taie Atlasul Înalt deasupra palmeraiei din Tinghir, iar o scurtă plimbare în el este oprirea dimineții. Drumul urmează apoi Drumul Kasbahurilor spre vest, pe lângă palmeraii, grădini de trandafiri și sate fortificate. Visit Morocco listează Todra ca excursie de o zi de aproximativ 2 ore de la Errachidia-Merzouga, așa că, împreună cu drumul mai departe spre vest, aceasta este o zi întreagă pe drum; la rezervare, cereți operatorului opririle zilei și timpul de condus. Noaptea 7 este a doua noapte a circuitului, pe drum, în locul de oprire stabilit de operator.",
     "**Ziua 8 — Ait Ben Haddou și peste Atlasul Înalt:** Ultima zi merge spre vest, pe lângă Ouarzazate și peste pasul Tizi n'Tichka, până la Marrakech, care se află la 194 km și la aproximativ 3 h 45 pe șosea de Ouarzazate. Ait Ben Haddou, la aproximativ 30 de minute de Ouarzazate, este un ksar: un sat fortificat cu case și grânare din chirpici în interiorul unui zid de apărare și un exemplu remarcabil al arhitecturii tradiționale din sudul Marocului, înscris pe Lista Patrimoniului Mondial UNESCO. Dacă circuitul se oprește acolo, urcați pe ulițele lui până la terasa din vârf, pentru priveliște. Parcurgeți acest drum de munte pe lumină. FCDO (Regatul Unit) avertizează că iluminatul slab face condusul pe timp de noapte periculos și că drumurile de munte sunt deosebit de periculoase pe vreme rea. Dormiți la Marrakech.",
     "**Fără circuit:** închiriați o mașină la Fes și parcurgeți același traseu sau luați un șofer și rezervați-vă singur camerele pentru nopțile 6 și 7. Ghidul nostru despre Merzouga și Sahara prezintă taberele, plimbările cu cămila și autobuzele care ajung la Merzouga, iar ghidul nostru despre Ouarzazate și Ait Ben Haddou prezintă o noapte lângă ksar."
@@ -357,6 +357,10 @@
   {
    "label": "ONCF: ghidul pasagerului Al Atlas",
    "supports": "Site-ul de rezervări online al ONCF pentru orare, tarife și bilete de tren este www.oncf-voyages.ma (p. 9)"
+  },
+  {
+   "label": "Guvernul Canadei (travel.gc.ca): recomandări de călătorie pentru Maroc",
+   "supports": "Canada recomandă evitarea oricărei călătorii pe o rază de 20 km de frontiera algeriană."
   }
  ],
  "airport": {
@@ -390,9 +394,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude"
  }
 }

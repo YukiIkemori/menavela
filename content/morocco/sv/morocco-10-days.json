@@ -47,7 +47,7 @@
   {
    "title": "Dag 6–8: över Mellersta Atlas till Sahara och tillbaka över Höga Atlas",
    "paragraphs": [
-    "**Dag 6 — från Fès till sanddynerna:** Turen lämnar Fès på morgonen och kör söderut över Mellersta Atlas, förbi Ifrane och dess cederskog. Vägen går över passet Talghemt och ner genom oaserna i Tafilalet till Merzouga. Visit Morocco anger 341,8 km och ungefär 5 h 21 min landvägen mellan Fès och regionen Errachidia-Midelt-Merzouga, så det här är resans längsta dag. Vid kanten av Erg Chebbi byter du fordonet mot en kamel och rider ut bland sanddynerna till solnedgången. Natt 6 tillbringar du i turens ökenläger.",
+    "**Dag 6 — från Fès till sanddynerna:** Turen lämnar Fès på morgonen och kör söderut över Mellersta Atlas, förbi Ifrane och dess cederskog. Vägen går över passet Talghemt och ner genom oaserna i Tafilalet till Merzouga. Visit Morocco anger 341,8 km och ungefär 5 h 21 min landvägen mellan Fès och regionen Errachidia-Midelt-Merzouga, så det här är resans längsta dag. Vid kanten av Erg Chebbi byter du fordonet mot en kamel och rider ut bland sanddynerna till solnedgången. Natt 6 tillbringar du i turens ökenläger. Merzouga och dess ökenläger ligger inom den 20 km breda zonen längs gränsen mot Algeriet där Kanada avråder från alla resor; andra regeringar ger andra råd, så kontrollera din egen regerings reseråd och din reseförsäkring innan du bokar. Vår [guide till Merzouga och Sahara](morocco/merzouga-and-the-sahara) förklarar råden.",
     "**Dag 7 — Todraravinen och kasbahernas väg:** Klättra upp på en sanddyn till soluppgången, rid tillbaka och kör västerut. Todraravinen skär in i Höga Atlas ovanför palmlunden vid Tinghir, och en kort promenad in i ravinen är förmiddagens stopp. Vägen följer sedan Kasbahvägen västerut, förbi palmlundar, rosodlingar och befästa byar. Visit Morocco anger Todra som en dagsutflykt på ungefär 2 timmar från Errachidia-Merzouga, så med den fortsatta bilresan västerut blir det en hel dag på vägen; fråga arrangören om dagens stopp och körtid när du bokar. Natt 7 är turens andra natt, längs vägen på det stopp som arrangören bestämmer.",
     "**Dag 8 — Ait Ben Haddou och över Höga Atlas:** Den sista dagen går västerut förbi Ouarzazate och över passet Tizi n'Tichka till Marrakech, som ligger 194 km och ungefär 3 h 45 min landvägen från Ouarzazate. Ait Ben Haddou, ungefär 30 minuter från Ouarzazate, är en ksar: en befäst by av lerhus och sädesmagasin innanför en försvarsmur, och ett enastående exempel på den traditionella arkitekturen i södra Marocko på Unescos världsarvslista. Om din tur stannar där, gå uppför gränderna till terrassen högst upp för utsikten. Kör den här bergsvägen i dagsljus. Brittiska utrikesdepartementet (FCDO) varnar för att dålig belysning gör nattkörning farlig och att bergsvägar är särskilt riskabla i dåligt väder. Övernatta i Marrakech.",
     "**Utan tur:** hyr en bil i Fès och kör samma rutt, eller ta en chaufför, och boka egna rum för natt 6 och 7. Vår guide till Merzouga och Sahara tar upp läger, kamelritter och bussarna som går till Merzouga, och vår guide till Ouarzazate och Ait Ben Haddou tar upp en natt vid ksaren."
@@ -357,6 +357,10 @@
   {
    "label": "ONCF: resenärsguide för Al Atlas",
    "supports": "ONCF:s bokningssajt på nätet för tågtider, priser och biljetter är www.oncf-voyages.ma (s. 9)"
+  },
+  {
+   "label": "Kanadas regering (travel.gc.ca): reseråd för Marocko",
+   "supports": "Kanada avråder från alla resor inom 20 km från den algeriska gränsen."
   }
  ],
  "airport": {
@@ -390,9 +394,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude"
  }
 }

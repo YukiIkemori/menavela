@@ -59,7 +59,7 @@
   {
    "title": "Merzouga: szálloda az Erg Chebbi alatt és egy éjszaka a táborban",
    "paragraphs": [
-    "Merzouga az Erg Chebbi, a délkeleti nagy dűnemező lábánál fekvő falu. Az emberek a tevekaraván miatt jönnek, amely egy bivakba, egy sivatagi táborba viszi őket éjszakára. Egy Marrákesből vagy Fezből induló, a tábori éjszakát is tartalmazó sivatagi túrához itt nem kell szálloda. Ha egyedül utazik, töltsön egy éjszakát egy szállodában Merzougában vagy a szomszédos Hassilabied faluban, a dűnék lábánál, a tábori éjszakát pedig a szállodán vagy egy túrán keresztül foglalja le. A [Merzougáról és a Szaharáról szóló kalauzunk](morocco/merzouga-and-the-sahara) összehasonlítja a táborokat és az odajutás módjait.",
+    "Merzouga az Erg Chebbi, a délkeleti nagy dűnemező lábánál fekvő falu. Az emberek a tevekaraván miatt jönnek, amely egy bivakba, egy sivatagi táborba viszi őket éjszakára. Egy Marrákesből vagy Fezből induló, a tábori éjszakát is tartalmazó sivatagi túrához itt nem kell szálloda. Ha egyedül utazik, töltsön egy éjszakát egy szállodában Merzougában vagy a szomszédos Hassilabied faluban, a dűnék lábánál, a tábori éjszakát pedig a szállodán vagy egy túrán keresztül foglalja le. A [Merzougáról és a Szaharáról szóló kalauzunk](morocco/merzouga-and-the-sahara) összehasonlítja a táborokat és az odajutás módjait. Merzouga és sivatagi táborai az algériai határ menti 20 km-es sávban fekszenek, ahol Kanada minden utazást ellenez; más kormányok mást tanácsolnak, ezért foglalás előtt nézze meg saját kormánya utazási tanácsait és utasbiztosítását.",
     "Az olcsó választás, a **Hotel Ksar Merzouga** egy fedett medencés szálloda a Dayet Srij tó közelében, a falun kívül. A közepes kategóriás választás, az **Auberge Les Roches** egy szálloda Merzouga faluban, a Dayet Srij tó közelében, olyan éjszakához, amikor a falu és a dűnék is gyalog elérhetők. A felső kategóriás választás, a **Riad Madu** egy kasbaszálloda Hassilabiedben, amelyet a Madu család üzemeltet, akik saját sivatagi táborokat is működtetnek. Kétfős szoba a foglalási oldalakon éjszakánként körülbelül USD 62-től kapható a Hotel Ksar Merzougában, USD 104-től az Auberge Les Rochesban és USD 151-től a Riad Maduban.",
     "Októbertől áprilisig tart a sivatagi szezon. A nyár rendkívül forró, a téli éjszakák pedig hidegek, ami egy sátorban számít a legtöbbet."
    ]
@@ -290,6 +290,10 @@
   {
    "label": "Visit Rabat: Riad Dar Soufa",
    "supports": "Riad Dar Soufa a rabati medina szívében"
+  },
+  {
+   "label": "Kanada kormánya (travel.gc.ca): utazási tanácsok – Marokkó",
+   "supports": "Kanada minden utazást ellenez az algériai határ 20 km-es körzetében."
   }
  ],
  "airport": {
@@ -319,9 +323,8 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "translated",
   "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28"
+  "translator": "Claude"
  }
 }
