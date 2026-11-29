@@ -41,6 +41,13 @@
 
 一致・高。 `health-and-safety-oman` sections[0].p1 の “except for an imperative reason” を照合。仏外務省はサラーラ、ドゥクム、ムサンダムとイエメン国境の移動をやむを得ない理由がある場合を除き見合わせるよう案内。国境帯の幅、ルート個別の適用、同段落のドファールでの連絡手順は未照合。引用 “déconseillés sauf raison impérative”。 [仏外務省](https://www.diplomatie.gouv.fr/fr/information-par-pays/oman/conseils-aux-voyageurs-securite)
 
+### 安全・入国の第3回照合
+
+2026-11-29 JST。保存済みの公式資料で追加2判定。
+
+- `entry-oman` sections[1].p0 の「6 months」は英国通常旅券の場合、到着から6か月以上。一致・高。仏旅券の条件はこの判定に含めない。引用 “at least 6 months after the date you arrive”。 [英国政府](https://www.gov.uk/foreign-travel-advice/oman/entry-requirements)
+- `entry-oman` sections[2].p1 の過滞在罰金は日額上限 OMR 10、総額上限 OMR 500、拘束の可能性あり。一致・高。引用 “up to 10 Omani rials a day, with a total maximum fine of 500 rials”。 [英国政府](https://www.gov.uk/foreign-travel-advice/oman/entry-requirements)
+
 ### 可変候補フィールド台帳
 
 安＝安全、入＝入国、料＝料金、時＝時刻・時刻表、日＝日付、則＝その他の規則。抽出候補であり冗長・漏れの可能性あり。上の判定表にない事実は未照合。
@@ -127,6 +134,22 @@
 
 </details>
 
+### 掲載URLの404・410の掲載箇所
+
+2026-11-29 JSTの取得記録と基準SHAの生成HTMLを照合。HTML欄は英語と14翻訳の合計。
+
+| HTTP・重要度 | 記事 | 表示箇所 | HTML出現 | 記事データ | 根拠URL |
+| --- | --- | --- | ---: | --- | --- |
+| 410・中 | `health-and-safety-oman` | 写真クレジット一覧の提供元リンク | 15 | 生成HTMLのみ | Flickr（提供者プロフィールURL省略） |
+| 410・中 | `wahiba-sands` | 写真クレジット一覧の提供元リンク | 15 | 生成HTMLのみ | Flickr（提供者プロフィールURL省略） |
+| 410・中 | `where-to-stay-oman` | 写真クレジット一覧の提供元リンク | 15 | 生成HTMLのみ | Flickr（提供者プロフィールURL省略） |
+
+### 高露出商品の保存記録照合
+
+2026-11-29 JST。保存済みHTTP 200の最終URLと同一商品の表示タイトルを照合。アンカー出現は全言語の合計。各行は一部照合・中。
+
+- ID 45715P1（135出現）。offers の箇所は oman-7-days[0]、oman-10-days[0]、oman-14-days[0]、dubai-to-muscat-overland[0]（UAE側1記事を含む横断集計）。表示タイトル “Half Day Muscat City Tour”。マスカット・半日と一致。グランドモスクや旧市街の停車は未確認。 [販売先](https://www.viator.com/Muscat/d4389-ttd/p-45715P1)
+
 ## 翻訳サンプル
 
 各区分で安全・料金表・FAQの各1フィールドを同じ原文で14言語比較。既存の厳格モードで金額・通貨・日付・否定等を検査。1人分／総額、片道／往復、時刻、強度の全対人手判定は未了。
@@ -176,3 +199,7 @@ FAQは14日上限、国籍、帰路の航空券とホテル・保険・資金の
 | 重要度 | 記事・画像ID | 所見 | 根拠 |
 | --- | --- | --- | --- |
 | — | — | 自動照合範囲で指摘なし | — |
+
+### 帰属・撮影地の追加照合
+
+2026-11-29 JST。通常生成済み英語＋14言語版で、画像クレジットの著作者表示と出典・ライセンスリンクを 1,650 出現照合。表示欠落0。HTTP 410 の提供元リンクは到達性の台帳に別記。

@@ -34,6 +34,13 @@
 
 一致・高。 `health-and-safety-jordan` sections[0].p1 の “within 3 km of the Syrian border” および “within 5 km of the Iraqi and Syrian borders” を照合。英国はシリア国境3 km内への全渡航中止。カナダは両国境5 km内とルワイシド以東（同市を越えたイラク方面国道10号を含む）への全渡航中止、ザルカ県とルワイシドを含むマフラク県西側への不要不急の渡航回避。表内の更新日はこの照合の範囲外。引用 “within 3km of the border with Syria”／“within 5 km of the borders with Iraq and Syria”。 [英政府](https://www.gov.uk/foreign-travel-advice/jordan) [カナダ政府](https://travel.gc.ca/destinations/jordan)
 
+### 安全・入国の第3回照合
+
+2026-11-29 JST。保存済みの公式資料で追加2判定。
+
+- `entry-jordan` sections[2].p2 の居住地報告。2025-10-01後に入国し、対象となる場合は14日以内、未報告 JOD 200。英国案内は観光等を除外するが、記事の観光ビザ「first 30 days」限定は資料から未確認。一部未確認・高。引用 “but not to holders of annual residency visas, tourists, pilgrims, or transit visa holders”。 [英国政府](https://www.gov.uk/foreign-travel-advice/jordan/entry-requirements)
+- `entry-jordan` sections[1].p3 の Jordan Pass の滞在要件。発行元は2泊（3日）、英国案内は3泊以上と記載。出典差・高。入国時の適用は未確認。英国案内の引用 “at least 3 nights in Jordan”。 [発行元](https://www.jordanpass.jo/Contents/Prices.aspx) [英国政府](https://www.gov.uk/foreign-travel-advice/jordan/entry-requirements)
+
 ### 可変候補フィールド台帳
 
 安＝安全、入＝入国、料＝料金、時＝時刻・時刻表、日＝日付、則＝その他の規則。抽出候補であり冗長・漏れの可能性あり。上の判定表にない事実は未照合。
@@ -137,6 +144,20 @@
 
 再確認・中。 `wadi-rum` offers[0].fit の “A three-hour jeep tour inside Wadi Rum” に対し、掲載リンクの同一ID 239613P3 は HTTP 200 の Aqaba 一覧表示に遷移し、同一IDのカードには “4 Hour Jeep Tour (morning or sunset)”、所要時間欄には “4 hours 30 minutes” とある。3時間で組んだ旅程にそのまま当てはめられない。個別予約枠、送迎条件、最終所要時間は未確認。 [販売先](https://www.viator.com/Aqaba/d4392-ttd/p-239613P3)
 
+### 掲載URLの404・410の掲載箇所
+
+2026-11-29 JSTの取得記録と基準SHAの生成HTMLを照合。HTML欄は英語と14翻訳の合計。
+
+| HTTP・重要度 | 記事 | 表示箇所 | HTML出現 | 記事データ | 根拠URL |
+| --- | --- | --- | ---: | --- | --- |
+| 410・中 | `jordan-trip-cost` | 写真クレジット一覧の提供元リンク | 15 | 生成HTMLのみ | Flickr（提供者プロフィールURL省略） |
+
+### 高露出商品の保存記録照合
+
+2026-11-29 JST。保存済みHTTP 200の最終URLと同一商品の表示タイトルを照合。アンカー出現は全言語の合計。各行は一部照合・中。
+
+- ID 133160P51（90出現）。offers の箇所は day-trips-from-amman[0]、jordan-10-days[0]、jerash[0]。表示タイトル “Exclusive 1-Day Luxury Journey: Experience Jerash & Ajloun Castle”。Jerash と Ajloun、日帰りは一致。Amman は販売先の地域分類で、ホテル送迎・復路・貸切は未確認。 [販売先](https://www.viator.com/Amman/d5503-ttd/p-133160P51)
+
 ## 翻訳サンプル
 
 各区分で安全・料金表・FAQの各1フィールドを同じ原文で14言語比較。既存の厳格モードで金額・通貨・日付・否定等を検査。1人分／総額、片道／往復、時刻、強度の全対人手判定は未了。
@@ -186,3 +207,7 @@ FAQは到着空港、JOD 40、出発前のパス購入と1か月。料金表は 
 | 重要度 | 記事・画像ID | 所見 | 根拠 |
 | --- | --- | --- | --- |
 | 情報 | solo-female-travel-jordan / where-to-stay-jordan 末尾6／2 | 大文字小文字を除くと同名だが Commons page ID と原画像ハッシュは別。重複確定に含めない。 | [出典](https://commons.wikimedia.org/wiki/File:Rainbowstreet.jpg) |
+
+### 帰属・撮影地の追加照合
+
+2026-11-29 JST。通常生成済み英語＋14言語版で、画像クレジットの著作者表示と出典・ライセンスリンクを 1,635 出現照合。表示欠落0。HTTP 410 の提供元リンクは到達性の台帳に別記。 `aqaba-3`、`aqaba-6`、`where-to-stay-jordan-2` は Commons API の LicenseUrl 欄が空だが、Public domain と帰属不要のメタデータは台帳の表示と整合。

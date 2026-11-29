@@ -22,6 +22,12 @@
 | 一致・高 | [health-and-safety-morocco](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/en/health-and-safety-morocco.json) sections[0].paragraphs[1] | Canada advises against all travel within 20 km of the Algerian border | カナダ人向けのアルジェリア国境帯。この一節だけ照合し、宿の地理は別判定。 [出典](https://travel.gc.ca/destinations/morocco) | to the area within 20 km of the border with Algeria |
 | 一致・高 | [health-and-safety-morocco](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/morocco/en/health-and-safety-morocco.json) faqs[1].a | Canada advises against all travel within 20 km of the Algerian border | カナダ人向けのアルジェリア国境帯。この一節だけ照合し、宿の地理は別判定。 [出典](https://travel.gc.ca/destinations/morocco) | to the area within 20 km of the border with Algeria |
 
+### 安全・入国の第3回照合
+
+2026-11-29 JST。保存済みの公式資料で追加1判定。
+
+- `entry-morocco` sections[0].p1 の「15 days」はカナダ通常旅券で90日を超えて滞在を延長する場合、満了の15日以上前に地元警察の外国人課へ申請。一致・高。引用 “at least 15 days prior to the expiry of the 90-day limit”。 [カナダ政府](https://travel.gc.ca/destinations/morocco)
+
 ### 可変候補フィールド台帳
 
 安＝安全、入＝入国、料＝料金、時＝時刻・時刻表、日＝日付、則＝その他の規則。抽出候補であり冗長・漏れの可能性あり。上の判定表にない事実は未照合。
@@ -134,6 +140,22 @@
 
 </details>
 
+### 掲載URLの404・410の掲載箇所
+
+2026-11-29 JSTの取得記録と基準SHAの生成HTMLを照合。HTML欄は英語と14翻訳の合計。
+
+| HTTP・重要度 | 記事 | 表示箇所 | HTML出現 | 記事データ | 根拠URL |
+| --- | --- | --- | ---: | --- | --- |
+| 410・中 | `money-morocco` | 写真クレジット一覧の提供元リンク | 30 | 生成HTMLのみ | Flickr（提供者プロフィールURL省略） |
+| 410・中 | `riad-stays-morocco` | 写真クレジット一覧の提供元リンク | 15 | 生成HTMLのみ | Flickr（提供者プロフィールURL省略） |
+| 410・中 | `where-to-stay-morocco` | 写真クレジット一覧の提供元リンク | 15 | 生成HTMLのみ | Flickr（提供者プロフィールURL省略） |
+
+### 高露出商品の保存記録照合
+
+2026-11-29 JST。保存済みHTTP 200の最終URLと同一商品の表示タイトルを照合。アンカー出現は全言語の合計。各行は一部照合・中。
+
+- ID 445985P1（90出現）。offers の箇所は morocco-14-days[0]、morocco-10-days[0]、morocco-trip-cost[0]。表示タイトル “3-Days Desert Tour From Fes to Marrakech via Merzouga”。Fes発・Marrakech着、Merzouga経由、3日と一致。砂漠キャンプの泊数、2泊目、混載条件は未確認。 [販売先](https://www.viator.com/Fez/d22151-ttd/p-445985P1)
+
 ## 翻訳サンプル
 
 各区分で安全・料金表・FAQの各1フィールドを同じ原文で14言語比較。既存の厳格モードで金額・通貨・日付・否定等を検査。1人分／総額、片道／往復、時刻、強度の全対人手判定は未了。
@@ -185,3 +207,9 @@ FAQは90日以下の否定、出国起算の6か月、入国印。料金表は M
 | 重要度 | 記事・画像ID | 所見 | 根拠 |
 | --- | --- | --- | --- |
 | — | — | 自動照合範囲で指摘なし | — |
+
+### 帰属・撮影地の追加照合
+
+2026-11-29 JST。通常生成済み英語＋14言語版で、画像クレジットの著作者表示と出典・ライセンスリンクを 1,980 出現照合。表示欠落0。HTTP 410 の提供元リンクは到達性の台帳に別記。 `chefchaouen-5` は Commons API の LicenseUrl 欄が空だが、Public domain と帰属不要のメタデータは台帳の表示と整合。
+
+GPS の外れ値は、座標4件以上の目的地記事で記事内中央値から35km超を抽出して目視。Tizi n’Tichka は Ouarzazate 記事で紹介する陸路上の峠。残る画像の撮影地全件は未確認。

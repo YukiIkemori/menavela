@@ -44,6 +44,12 @@
 
 一致・高。 `health-and-safety-turkey` sections[0].p0 のカナダ行 “within 10 km of the borders with Syria and Iraq” を照合。カナダは両国境10 km内への全渡航中止、ハッキャリ・シュルナク両県への不要不急の渡航回避を勧告。前回照合した英国のシリア国境帯とは適用先が異なる。引用 “within 10 km of the borders with Iraq and Syria”。 [カナダ政府](https://travel.gc.ca/destinations/turkey)
 
+### 安全・入国の第3回照合
+
+2026-11-29 JST。保存済みの公式資料で追加1判定。
+
+- `entry-turkey` sections[0].p1 の「90 days within 180 days」は英国市民旅券の観光・商用で確認。一致・高。引用 “up to 90 days in any 180-day period, for business or tourism”。 [英国政府](https://www.gov.uk/foreign-travel-advice/turkey/entry-requirements)
+
 ### 可変候補フィールド台帳
 
 安＝安全、入＝入国、料＝料金、時＝時刻・時刻表、日＝日付、則＝その他の規則。抽出候補であり冗長・漏れの可能性あり。上の判定表にない事実は未照合。
@@ -195,6 +201,15 @@
 
 - 一部照合・中。 `ephesus-and-selcuk`、`turkey-7-days`、`turkey-10-days`、`turkey-14-days`、`turkish-coast-10-days` の各 offers[0]（150出現）。ID 18658P5、HTTP 200。Selçuk の販売一覧の同じIDのカードに “Ephesus Small Group Day Tour from Selcuk” と “8 hours” の記載。記事の訪問先、出発地、少人数日帰りの説明と一致。`turkey-7-days` の “it suits an evening flight home” は、確定の終了・集合時刻や空港までの余裕を確認できず未確認。施設ごとの入場料の包含、当日の販売条件も未確認。 [販売先](https://www.viator.com/Selcuk/d25618-ttd/p-18658P5)
 
+### 掲載URLの404・410の掲載箇所
+
+2026-11-29 JSTの取得記録と基準SHAの生成HTMLを照合。HTML欄は英語と14翻訳の合計。
+
+| HTTP・重要度 | 記事 | 表示箇所 | HTML出現 | 記事データ | 根拠URL |
+| --- | --- | --- | ---: | --- | --- |
+| 410・中 | `fethiye` | 写真クレジット一覧の提供元リンク | 15 | 生成HTMLのみ | Flickr（提供者プロフィールURL省略） |
+| 404・中 | `money-turkey` | 出典一覧「GoTürkiye (Ministry of Culture and Tourism): planning your trip」 | 15 | sources/3/url | [掲載URL](https://adventure.goturkiye.com/planning-your-trip) [最終URL](https://goturkiye.com/adventure/planning-your-trip) |
+
 ## 翻訳サンプル
 
 各区分で安全・料金表・FAQの各1フィールドを同じ原文で14言語比較。既存の厳格モードで金額・通貨・日付・否定等を検査。1人分／総額、片道／往復、時刻、強度の全対人手判定は未了。
@@ -244,3 +259,7 @@ FAQは90日／180日とキプロス例外。料金表は TRY／EUR、1人／2人
 | 重要度 | 記事・画像ID | 所見 | 根拠 |
 | --- | --- | --- | --- |
 | — | — | 自動照合範囲で指摘なし | — |
+
+### 帰属・撮影地の追加照合
+
+2026-11-29 JST。通常生成済み英語＋14言語版で、画像クレジットの著作者表示と出典・ライセンスリンクを 1,815 出現照合。表示欠落0。HTTP 410 の提供元リンクは到達性の台帳に別記。 `health-and-safety-turkey-1` は Commons API の LicenseUrl 欄が空だが、Public domain と帰属不要のメタデータは台帳の表示と整合。

@@ -29,6 +29,14 @@
 | 一致・高 | [uae-7-days](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/uae/en/uae-7-days.json) sections[0].paragraphs[0] | Germany advises against non-essential travel to the UAE | 独政府の全国勧告。この一節のみ照合。 [出典](https://www.auswaertiges-amt.de/de/reiseundsicherheit/vereinigtearabischeemiratesicherheit-202332) | Von nicht notwendigen Reisen in die Vereinigten Arabischen Emirate wird abgeraten. |
 | 一致・高 | [uae-and-oman-10-days](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/uae/en/uae-and-oman-10-days.json) sections[0].paragraphs[3] | Germany advises against non-essential travel to the UAE | 独政府の全国勧告。この一節のみ照合。 [出典](https://www.auswaertiges-amt.de/de/reiseundsicherheit/vereinigtearabischeemiratesicherheit-202332) | Von nicht notwendigen Reisen in die Vereinigten Arabischen Emirate wird abgeraten. |
 
+### 安全・入国の第3回照合
+
+2026-11-29 JST。保存済みの公式資料で追加3判定。
+
+- `entry-uae` sections[1].p1 の乗継「3 months」は英国通常旅券で入国審査を通らない場合。乗継日から3か月以上。一致・高。引用 “at least 3 months after the date you will transit”。 [英国政府](https://www.gov.uk/foreign-travel-advice/united-arab-emirates/entry-requirements)
+- `entry-uae` sections[1].p0 のカナダ一時旅券の例外は、出国・乗継に限り、入国には使えない。一致・高。引用 “only accept Canadian temporary passports for exit and transit”。 [カナダ政府](https://travel.gc.ca/destinations/united-arab-emirates)
+- `health-and-safety-uae` sections[0].p1 のフランス勧告は強化警戒を全国に適用し、アブムーサと大小トンブおよび周辺への渡航を明確に見合わせるよう案内。一致・高。公表文中の距離表現に不整合があるため距離は未判定。引用 “il est formellement déconseillé de se rendre sur et à proximité de ces trois îles”。 [仏外務省](https://www.diplomatie.gouv.fr/fr/information-par-pays/emirats-arabes-unis/conseils-aux-voyageurs-securite)
+
 ### 可変候補フィールド台帳
 
 安＝安全、入＝入国、料＝料金、時＝時刻・時刻表、日＝日付、則＝その他の規則。抽出候補であり冗長・漏れの可能性あり。上の判定表にない事実は未照合。
@@ -135,6 +143,27 @@
 
 </details>
 
+### 掲載URLの404・410の掲載箇所
+
+2026-11-29 JSTの取得記録と基準SHAの生成HTMLを照合。HTML欄は英語と14翻訳の合計。
+
+| HTTP・重要度 | 記事 | 表示箇所 | HTML出現 | 記事データ | 根拠URL |
+| --- | --- | --- | ---: | --- | --- |
+| 410・中 | `uae-7-days` | 写真クレジット一覧の提供元リンク | 15 | 生成HTMLのみ | Flickr（提供者プロフィールURL省略） |
+| 404・中 | `money-uae` | 出典一覧「UAE government portal: taxes in tourist facilities」 | 15 | sources/4/url | [掲載URL](https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/where-to-stay-in-the-uae/taxes-in-tourist-facilities) |
+| 404・中 | `ras-al-khaimah` | 出典一覧「UAE government portal: taxes in tourist facilities」 | 15 | sources/26/url | [掲載URL](https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/where-to-stay-in-the-uae/taxes-in-tourist-facilities) |
+| 404・中 | `where-to-stay-uae` | 出典一覧「UAE Government portal: taxes in tourist facilities」 | 15 | sources/48/url | [掲載URL](https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/where-to-stay-in-the-uae/taxes-in-tourist-facilities) |
+
+3件の別の404は、シャルジャ砦（`day-trips-from-dubai`、`sharjah` の出典一覧）と観光ディルハムの2法令（`money-uae` sources[5]・[6]）の切り詰めURL。括弧を含む生成HTML・記事データ上の完全URLは、保存結果で3件とも HTTP 200。
+
+### 高露出商品の保存記録照合
+
+2026-11-29 JST。保存済みHTTP 200の最終URLと同一商品の表示タイトルを照合。アンカー出現は全言語の合計。各行は一部照合・中。
+
+- ID 168050P3（135出現）。offers の箇所は dubai-stopover[1]、uae-7-days[0]、uae-10-days[0]、day-trips-from-dubai[2]、solo-female-travel-uae[0]、uae-and-oman-10-days[0]。表示タイトル “Dubai: Luxe Desert Safari Premium Package & 5* Camp & BBQ Dinner”。ドバイ、砂漠サファリとBBQは一致。赤い砂丘、保護区、送迎、ラクダや4x4の各条件は保存タイトルから未確認。 [販売先](https://www.viator.com/Dubai/d828-ttd/p-168050P3)
+
+- ID 45715P1（135出現）。offers の箇所は uae-and-oman-10-days[1]（他4記事はオマーン台帳）。表示タイトル “Half Day Muscat City Tour”。マスカット・半日と一致。グランドモスクや旧市街の停車は未確認。 [販売先](https://www.viator.com/Muscat/d4389-ttd/p-45715P1)
+
 ## 翻訳サンプル
 
 各区分で安全・料金表・FAQの各1フィールドを同じ原文で14言語比較。既存の厳格モードで金額・通貨・日付・否定等を検査。1人分／総額、片道／往復、時刻、強度の全対人手判定は未了。
@@ -186,3 +215,7 @@ FAQは旅券別の到着ビザと無料の適用、90日／180日。原文の文
 | 重要度 | 記事・画像ID | 所見 | 根拠 |
 | --- | --- | --- | --- |
 | — | — | 自動照合範囲で指摘なし | — |
+
+### 帰属・撮影地の追加照合
+
+2026-11-29 JST。通常生成済み英語＋14言語版で、画像クレジットの著作者表示と出典・ライセンスリンクを 1,770 出現照合。表示欠落0。HTTP 410 の提供元リンクは到達性の台帳に別記。 `uae-7-days-5` は Commons API の LicenseUrl 欄が空だが、Public domain と帰属不要のメタデータは台帳の表示と整合。

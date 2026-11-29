@@ -31,6 +31,12 @@
 
 適用範囲・高。 `entry-egypt` sections[1].p0／faqs[4].a の “six months beyond the day you leave Egypt” はカナダ通常旅券向け勧告に一致。英政府の英国通常旅券向け案内は到着から6か月以上、かつ空白ページ1ページ。原文は出国日起算を一般条件として記載しているため、読者の旅券と案内元を分ける必要がある。カナダの引用 “for at least 6 months beyond the date you expect to leave Egypt”。 [カナダ政府](https://travel.gc.ca/destinations/egypt) [英国政府](https://www.gov.uk/foreign-travel-advice/egypt/entry-requirements)
 
+### 安全・入国の第3回照合
+
+2026-11-29 JST。保存済みの公式資料で追加1判定。
+
+- `entry-egypt` sections[3].p0 の「under 15 days」は英国通常旅券で、シャルム・エル・シェイク空港への空路到着かつ指定4リゾート内に限る無料入域印。一致・高。他国籍や陸路の適用は別。引用 “You will get a free entry permission stamp on arrival at Sharm El-Sheikh Airport”。 [英国政府](https://www.gov.uk/foreign-travel-advice/egypt/entry-requirements)
+
 ### 可変候補フィールド台帳
 
 安＝安全、入＝入国、料＝料金、時＝時刻・時刻表、日＝日付、則＝その他の規則。抽出候補であり冗長・漏れの可能性あり。上の判定表にない事実は未照合。
@@ -160,6 +166,20 @@
 
 再確認・中。 `egypt-10-days` offers[1].fit と `egypt-trip-cost` offers[1].fit（5–8日目）、`egypt-14-days` offers[3].fit（7–10日目）、`nile-cruise` offers[1].title の3泊案内に対し、同一ID 38481P5 は HTTP 200 の Luxor 一覧表示に遷移し、同一IDのカードには “4 Nights 5 Days 5 * Deluxe Nile River Cruise include flights”、所要時間欄には “5 days” とある。4泊なら元の旅程に1泊追加が必要。Luxor は遷移先の分類で、乗船地・方向・航空券区間・予約枠は未確認。 [販売先](https://www.viator.com/Luxor/d826-ttd/p-38481P5)
 
+### 掲載URLの404・410の掲載箇所
+
+2026-11-29 JSTの取得記録と基準SHAの生成HTMLを照合。HTML欄は英語と14翻訳の合計。
+
+| HTTP・重要度 | 記事 | 表示箇所 | HTML出現 | 記事データ | 根拠URL |
+| --- | --- | --- | ---: | --- | --- |
+| 410・中 | `red-sea-diving-egypt` | 写真クレジット一覧の提供元リンク | 15 | 生成HTMLのみ | Flickr（提供者プロフィールURL省略） |
+
+### 高露出商品の保存記録照合
+
+2026-11-29 JST。保存済みHTTP 200の最終URLと同一商品の表示タイトルを照合。アンカー出現は全言語の合計。各行は一部照合・中。
+
+- ID 175595P125（90出現）。offers の箇所は egypt-10-days[0]、egypt-14-days[0]、day-trips-from-cairo[0]。表示タイトル “Grand Egyptian Museum Giza Pyramids and Sphinx in Private Tour”。博物館・ギザ・スフィンクスと貸切は一致。カイロのホテル送迎、所要時間、入場料は未確認。 [販売先](https://www.viator.com/Cairo/d782-ttd/p-175595P125)
+
 ## 翻訳サンプル
 
 各区分で安全・料金表・FAQの各1フィールドを同じ原文で14言語比較。既存の厳格モードで金額・通貨・日付・否定等を検査。1人分／総額、片道／往復、時刻、強度の全対人手判定は未了。
@@ -209,3 +229,16 @@ FAQは事前eビザ、USD 30現金／カイロUSD 36、15日未満の到着地�
 | 重要度 | 記事・画像ID | 所見 | 根拠 |
 | --- | --- | --- | --- |
 | — | — | 自動照合範囲で指摘なし | — |
+
+### 帰属・撮影地の追加照合
+
+2026-11-29 JST。通常生成済み英語＋14言語版で、画像クレジットの著作者表示と出典・ライセンスリンクを 1,920 出現照合。表示欠落0。HTTP 410 の提供元リンクは到達性の台帳に別記。 `entry-egypt-5` は Commons API の LicenseUrl 欄が空だが、Public domain と帰属不要のメタデータは台帳の表示と整合。
+
+Commons API が Public domain と返した以下4件は、実際のファイル本体のライセンス欄を確認すると CC BY-SA 4.0。記事台帳・英語表示と一致。ページ内に別用途の Public domain 表示が併存していた。
+
+- [egypt-trip-cost-6](https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_2025_%2856750%29.jpg)
+- [giza-pyramids-3](https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_2025.jpg)
+- [money-egypt-5](https://commons.wikimedia.org/wiki/File:Egyptian_souvenirs%2C_Luxor_19.jpg)
+- [where-to-stay-egypt-5](https://commons.wikimedia.org/wiki/File:Hurghada_Marina_002.jpg)
+
+GPS の外れ値は、座標4件以上の目的地記事で記事内中央値から35km超を抽出して目視。Luxor・Kom Ombo・Esna はナイルのクルーズ経路に登場。残る画像の撮影地全件は未確認。

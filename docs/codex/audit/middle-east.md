@@ -55,6 +55,12 @@
 | 一致・高 | [where-to-go-in-the-middle-east-september](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/en/where-to-go-in-the-middle-east-september.json) sections[3].paragraphs[5] | Germany advises against non-essential travel to all of Jordan | 独政府の残余地域の水準。指定国境地域はより強い水準。この一節のみ照合。 [出典](https://www.auswaertiges-amt.de/de/service/laender/jordanien-node/jordaniensicherheit/218008) | Von nicht notwendigen Reisen in andere Landesteile Jordaniens wird abgeraten. |
 | 一致・高 | [where-to-go-in-the-middle-east-september](https://github.com/YukiIkemori/menavela/blob/7cda1359786ac0faeebcb185630f388560914fac/content/middle-east/en/where-to-go-in-the-middle-east-september.json) sections[4].bullets[1] | Canada advises against non-essential travel to Oman as a whole | カナダ人向けのオマーン全土勧告。この一節のみ照合。 [出典](https://travel.gc.ca/destinations/oman) | OMAN - AVOID NON-ESSENTIAL TRAVEL |
 
+### 安全・入国の第3回照合
+
+2026-11-29 JST。保存済みの公式資料で追加1判定。
+
+- `desert-camps-middle-east` sections[5].p1 の “its exceptions are” はカナダの西部砂漠勧告の例外を一部省略。白砂漠・黒砂漠の Oasis Road 限定と Siwa の Marsa Matruh–Siwa Road 限定は一致。Marsa Matruh Road 上のマルサ・マトルーフ、Oasis Road または Farafra–Dairut Road に限る Bahariya・Farafra・Bawati も例外で、高度の警戒は維持される。範囲差・高。引用 “The White and Black deserts via the Oasis Road only”。 [カナダ政府](https://travel.gc.ca/destinations/egypt)
+
 ### 可変候補フィールド台帳
 
 安＝安全、入＝入国、料＝料金、時＝時刻・時刻表、日＝日付、則＝その他の規則。抽出候補であり冗長・漏れの可能性あり。上の判定表にない事実は未照合。
@@ -156,3 +162,9 @@ FAQは10月～4月と夜の冷え込み。fi の「pakkasen puolella」は氷点
 | 重要度 | 記事・画像ID | 所見 | 根拠 |
 | --- | --- | --- | --- |
 | — | — | 自動照合範囲で指摘なし | — |
+
+### 帰属・撮影地の追加照合
+
+2026-11-29 JST。英語14記事のレビュー段階は `reviewed`。通常生成の対象外のため、表示帰属840出現相当（56素材×15言語）は未確認。56素材の説明と保存した Commons の題名・説明を突き合わせ、月を明示する11件はファイルページの日付と11／11一致した。該当月は April（4）、August（1・4）、June（3・4）、March記事（3・4）、May（2）、November（2・3）、September（2）。数字は各記事の写真ID末尾。
+
+撮影地未確認・中。 `travel-during-ramadan-middle-east` の写真ID `travel-during-ramadan-middle-east-4` はマラケシュの屋台とするが、Commons の説明 “layered pancake from western Morrocco” は料理の地域で、撮影地の裏付けがない。ファイルページは HTTP 200。 [Commons](https://commons.wikimedia.org/wiki/File:M%27ssemen_khlia_-_A_Moroccan_snack_-_a_bit_like_a_savoury_pancake_but_thicker_..._(6935110470).jpg)
