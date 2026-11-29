@@ -304,3 +304,47 @@ Rules for this set:
   or Bahrain; Claude makes those edits with their translations.
 - Travel advisories as in section 4, applied to every leg: strictest government wins, nothing routed through a
   warned area, one plain shared sentence per country where it changes a booking.
+
+## 11. Addendum (Yuki, 2026-11-29): Codex also translates into the 14 languages
+
+Codex translates all of this job's guides (the three countries and section 10) into de fr it es sv nl da no fi
+pl pt cs hu ro — **only after Claude has accepted and merged the English** of that country or set. Do not
+translate a draft. Claude tells you through dots which merge commit to start from, country by country.
+
+- Skill: `.claude/skills/menavela-translate/SKILL.md`, step by step; rules §13 of `docs/english-edition-rules.md`.
+  No machine-translation service of any kind: you translate yourself, in bulk by stable IDs
+  (`tools/translation_batch.py`), then `tools/translation_numbers.py` and `tools/translation_check.py` for
+  every language (0 errors). Overlays in `content/<country>/<lang>/<slug>.json` (and
+  `content/middle-east/<lang>/` for the theme guides); statuses `translated`, never `reviewed` or `published`.
+- Branches `codex/<country>-translations` (and `codex/gulf-multi-country-translations`), draft PRs; split a
+  country into a few commits by language group if it is large. Same git rules as section 0.
+- Country-level strings the new countries need in 15 languages (country.json overlays, region names, home
+  card copy) are part of this stage if they were not written in PR 1.
+- **Known error patterns — check every language for each before handover** (found on the six existing
+  countries; per-language passes missed them, only cross-language greps caught them; see
+  `docs/editions/jordan.md` and `docs/editions/*.md` "Translation precheck/review"):
+  1. A named pass or ticket (Riyadh Season pass, museum pass, Hayya, stopover pass, day pass) translated as the
+     bare word for *passport* (de Pass, da/no pas, sv pass, nl pas, fi passi, cs pas). Keep the name or say
+     ticket/card.
+  2. Advisory "lines" / "governments draw the line differently" turned into national *borders*.
+  3. "Return" fare/ticket (round trip) read as the trip *back* (da returrejse, pl lot powrotny, fi paluulippu,
+     cs). Also "one-way" vs "round trip" must survive exactly.
+  4. Per-person costs ("per person, two sharing") turned into a total for two, or the reverse.
+  5. "Book X first / before [holiday]" read as "not until" (da/no/sv først); "arrive by X" losing "at the latest".
+  6. "Plan visits around prayer times" read as "avoid/outside prayer times".
+  7. Numbers: local formats (decimal comma, thousands space), BHD and the fils (three decimals: BHD 1.500),
+     hh:mm times never turned into decimals, ranges and currency codes kept; meta descriptions that drop a
+     night count or a price.
+  8. Advisory sentences: which government says what, about which area, at which level — never softened,
+     merged or generalised; no area name changed.
+  9. Place-name and transliteration consistency (souq/souk, Al-Balad, Diriyah, At-Turaif, Hegra, AlUla, Souq
+     Waqif, Muharraq): one spelling per language across all guides; follow how the existing six countries'
+     overlays handle souq and Arabic article names.
+  10. Laws (alcohol, dress, LGBT+, photography, Ramadan) kept exactly as strict as the English.
+- Self-check before handover: a cross-language grep for patterns 1-6 over all 14 languages, a full read of the
+  booking-critical guides (entry, transport, trip-cost, health-and-safety, itineraries) in every language, and
+  the finish gate (build + validate + unit tests). Record seeds and results in `docs/editions/<country>.md`
+  ("Translation (Codex)").
+- Then STOP and report branch + commit. Claude runs the independent translation precheck and review (skills
+  `menavela-precheck-translation`, `menavela-review-translation`) with agents that did not translate, fixes and
+  merges. Nothing is published.
