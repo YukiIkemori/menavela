@@ -411,3 +411,16 @@ Re-check `afterSection` against the reviewed guide, then run
   `egypt-10-days` "Z lotniska odlatuje … ze 160 miast"; no "langs veien" in aswan, best-time-egypt, egypt-10-days,
   egypt-7-days, transport-egypt; fi "ylänkö" vs "tasanko" for the Giza plateau. Lists ready in
   `.work/rv-egypt/extra-outofscope.json` (13 strings, worker-proposed, not applied).
+- hu second pass (Claude, 2026-11-29, branch `x-eg-hu` from `x-batch3`): full fidelity read of every string of the three
+  hu overlays against the English (615 strings: day-trips 175, egypt-14-days 285, red-sea 155) by a reader that had not
+  fixed hu. 9 real errors fixed, 0 booking-critical: day-trips description ("trips that need a night" read as needing
+  night-time), s1 title (unidiomatic), s5p0 "elintézi … embereket" (deals with the sellers), source name spellings
+  (Miszr -> Misr, Port Szaíd -> Port Szaid); 14-days sources: Edfu carriage ride "in" -> "to" Edfu, Abu Simbel gods
+  placed in the hall instead of the sanctuary; red-sea title "hajók" -> "szafarihajók" (liveaboards). Not changed:
+  "hivatalosan ellenjavallt/ellenzi" for France's "formally advised against" (literal rendering of the English, used
+  the same way in reviewed hu guides of every country; a native editor may prefer "határozottan"). New residual sample
+  drawn (`translation_sample.py egypt hu 150 91129399 --skip <other slugs>`, 150 of 158 rows,
+  `.work/qa/egypt/sample-hu-91129399.json`) but **not yet read**: no independent sampling worker was available in this
+  session. hu stays `translated` until a fresh worker reads that sample and it passes (≤5 / ≤1).
+  Checks: `translation_check.py egypt hu` 0 ERROR, `translation_numbers.py` 0 changes, generate + validate pass
+  (2251 pages, 0 indexable).
