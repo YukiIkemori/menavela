@@ -1,0 +1,155 @@
+{
+ "slug": "first-trip-qatar",
+ "region": "",
+ "name": "A first trip to Qatar",
+ "kind": "planning",
+ "title": "A first trip to Qatar: a connection, a stopover or a longer stay?",
+ "description": "Weigh an existing Doha connection against a city stay, check what changing the booking costs and understand how Qatar’s travel advisories affect both.",
+ "intro": "A connection on one ticket, a night outside the airport and a four-day visit look similar on a flight search. They leave you with very different decisions if a flight moves.",
+ "answer": "Postpone a new leisure stay in Qatar. If you already have flights, ask the carrier to price a connection elsewhere before you change anything yourself. For a through-ticket via Doha, find out whether your bags go to the final airport and who will rebook the onward flight if the first leg changes.",
+ "duration": "The decision before paying",
+ "base": "Qatar",
+ "season": "Check the current travel advice before committing to dates.",
+ "province": "Qatar",
+ "searchIntent": "A first trip to Qatar: a connection, a stopover or a longer stay?",
+ "keywords": [
+  "A first trip to Qatar",
+  "Eight hours between flights",
+  "One night versus three",
+  "What changing the trip would cost"
+ ],
+ "sections": [
+  {
+   "title": "The decision before paying",
+   "paragraphs": [
+    "Germany advises against travel to Qatar, the US asks travellers to reconsider, Canada calls for a high degree of caution, France urges the greatest vigilance and the UK warns of sudden flight cancellations and airspace closures.",
+    "The first distinction is whether you need to enter Qatar. A passenger continuing through Hamad International Airport can usually deal with the next flight at a transfer desk. Collecting luggage to check it in again can mean crossing immigration, even if you never wanted to see the city. Check the baggage tag with the first airline."
+   ],
+   "asOf": "2026-11-29"
+  },
+  {
+   "title": "Eight hours between flights",
+   "paragraphs": [
+    "Our [Doha connection guide](qatar/doha-stopover) explains the transfer halls and the difference between an eight-hour wait and a night outside the airport. An eight-hour gap on the timetable includes the time it takes to leave the aircraft, pass transfer security and reach the next gate. Look for the transfer signs rather than arrivals. Ask the desk for your onward boarding pass if the first carrier could not issue it. If the flight is delayed, speak to the airline before buying a replacement."
+   ],
+   "asOf": "2026-11-29"
+  },
+  {
+   "title": "One night versus three",
+   "paragraphs": [
+    "A landside hotel adds an immigration decision. Use the [entry guide](qatar/entry-qatar) with the passport you will carry and ask the property which side of immigration its rooms are on. Extending the stay to three or four days also puts separate rooms and activities at risk. Leave the Doha base and the desert excursion unbooked while the countrywide advice applies."
+   ],
+   "asOf": "2026-11-29"
+  },
+  {
+   "title": "What changing the trip would cost",
+   "paragraphs": [
+    "For an existing stay, put three figures side by side: the airline’s change quote, the room charge still due if you cancel, and the amount already paid to any excursion operator. Ask whether the carrier can change the connection on the original ticket before cancelling the hotel. Keep the written replies for the insurer. For an essential trip already going ahead, a standard Doha Metro journey costs QAR 2 and a reusable standard card costs QAR 10 before credit."
+   ],
+   "asOf": "2026-11-29"
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can I stay in transit without a Qatar visa?",
+   "a": "Yes, if you stay airside and the gap between flights is no longer than 24 hours. If bags need collecting and rechecking, confirm entry requirements with your carriers beforehand."
+  },
+  {
+   "q": "Is a longer stopover safer from flight disruption?",
+   "a": "A longer connection gives you more time between scheduled flights. It still depends on Doha airspace and the next aircraft operating."
+  },
+  {
+   "q": "Should I reserve an Inland Sea excursion now?",
+   "a": "Leave it unbooked while Germany advises against travel to Qatar."
+  },
+  {
+   "q": "Which expenses should I check first?",
+   "a": "Get the airline’s change quote and the hotel’s last cancellation time in writing, then check any excursion deposit and insurance terms."
+  }
+ ],
+ "offers": [],
+ "related": [
+  "entry-qatar",
+  "doha-stopover",
+  "health-and-safety-qatar",
+  "where-to-stay-qatar"
+ ],
+ "sources": [
+  {
+   "label": "German Federal Foreign Office — Qatar travel advice (29 October 2026)",
+   "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/katarsicherheit-202280",
+   "supports": "Germany advises against travel to Qatar and warns that flight disruption can affect transit passengers.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "label": "US Department of State — Qatar travel advisory (23 October 2026)",
+   "url": "https://travel.state.gov/en/international-travel/travel-advisories/qatar.html",
+   "supports": "Level 3, reconsider travel because of the risk of armed conflict.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "label": "Government of Canada — Qatar travel advice (14 October 2026)",
+   "url": "https://travel.gc.ca/destinations/qatar",
+   "supports": "High degree of caution, regional missile and drone activity, possible flight cancellations.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "label": "France Diplomatie — Qatar security advice (2 November 2026)",
+   "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/qatar/conseils-aux-voyageurs-securite",
+   "supports": "France calls on its nationals in Qatar to exercise the greatest vigilance.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "label": "UK Foreign, Commonwealth & Development Office — warnings and insurance (18 November 2026)",
+   "url": "https://www.gov.uk/foreign-travel-advice/qatar",
+   "supports": "Regional tensions, the possibility of cancellations and airspace closures, shelter and insurance.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "label": "Hamad International Airport — transferring",
+   "url": "https://dohahamadairport.com/airport-guide/at-the-airport/transfers",
+   "supports": "Transfer concourses, assistance with missed flights, security and airside transit visa.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "label": "Visit Qatar — visa checker",
+   "url": "https://visitqatar.com/intl-en/plan-your-trip/visas",
+   "supports": "Normal-passport nationality and residence questions, Hayya tourist and GCC resident categories.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "label": "IECON 2026 — airport arrival and public transport",
+   "url": "https://www.iecon2026.org/arrival-guide/",
+   "supports": "Airport-branch and arrival-station ticketing, standard single fare, daily cap, reusable card price, taxi pavilion and service changes.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "label": "Qatar Tourism — Doha Metro ticket and card prices",
+   "url": "https://www.qatartourism.com/en/news-and-media/press-releases/qatar-on-a-budget-insider-travel-tips-from-qatar-tourism",
+   "supports": "The tourism authority’s fare and reusable-card price, cross-checked against the IECON 2026 arrival guide.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "label": "UK FCDO — Qatar entry requirements",
+   "url": "https://www.gov.uk/foreign-travel-advice/qatar/entry-requirements",
+   "supports": "British visitor passport and insurance conditions, restricted goods, and the 24-hour limit in the airport transit area including its hotel.",
+   "checkedOn": "2026-11-29"
+  }
+ ],
+ "photos": [
+  "first-trip-qatar-1",
+  "first-trip-qatar-2",
+  "first-trip-qatar-3",
+  "first-trip-qatar-4"
+ ],
+ "publishedAt": "2026-11-29",
+ "modifiedAt": "2026-11-29",
+ "review": {
+  "status": "drafted",
+  "notes": [
+   "Germany advises against travel throughout Qatar. No leisure route, hotel recommendation or commercial offer is included.",
+   "Hamad Airport’s transfer page was read in full. A later URL-only probe returned HTTP 503; the airport's airside visa guidance is read together with the FCDO's 24-hour limit.",
+   "The optional airport field would render a flight purchase box for this category. It is omitted while the nationwide advisory applies. Existing-airside facts remain in the text."
+  ]
+ }
+}

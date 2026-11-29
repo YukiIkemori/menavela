@@ -1,0 +1,38 @@
+{
+  "title": "Qatar travel guides: entry, Doha and current travel advice | MenaVela",
+  "description": "Qatar’s travel advisories, Hamad Airport connections, entry and money, plus reference guides to Doha’s museums, markets and the peninsula.",
+  "heading": "Qatar",
+  "intro": "Germany advises against travel to Qatar. These guides help readers weigh an existing Doha connection, understand entry formalities and find local support. The destination references describe the Corniche, Souq Waqif and the peninsula’s archaeological and natural landscapes.",
+  "regions": [
+    {
+      "slug": "doha",
+      "name": "Doha",
+      "intro": "The capital, its waterfront and Hamad International Airport."
+    },
+    {
+      "slug": "the-peninsula",
+      "name": "The peninsula beyond Doha",
+      "intro": "The former pearling town of Al Zubarah, the mangroves near Al Khor and the desert coast."
+    }
+  ],
+  "sections": [
+    {
+      "slug": "destinations",
+      "name": "Destinations",
+      "title": "Doha and the peninsula",
+      "description": "Reference guides for readers with an existing stay or connection."
+    },
+    {
+      "slug": "planning",
+      "name": "Planning",
+      "title": "Travel decisions",
+      "description": "Travel advisories, entry formalities, essential transport, money and food."
+    },
+    {
+      "slug": "itineraries",
+      "name": "Itineraries",
+      "title": "Itineraries",
+      "description": "Leisure itineraries are on hold under the countrywide travel advice."
+    }
+  ]
+}
