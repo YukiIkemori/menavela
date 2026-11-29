@@ -175,7 +175,7 @@
     "sharjah-2",
     "sharjah-3",
     "sharjah-4",
-    "sharjah-5"
+    "sharjah-6"
   ],
   "sources": [
     {
@@ -331,7 +331,8 @@
       "Prechecked by Claude (Opus) on 2026-11-28: 80 claims in the ledger (ok 76, general 4; round 1 and 2 fixed 13, softened 1, removed 0, unverifiable 0); voice rewritten (12 strings: long sentences split for translation, Rain Room booking advice from its page, 'over 60' -> 'aged 60 and over' per SMA '60+', Salik toll added to the taxi FAQ and the budget's extras); open: all four food items are at Arabian Tea House (house rule: at most two per business; no other sourced menu on the route); The Chedi Al Bait's description ('built into restored houses') and address rest on no read page and it has no rate; Al Noor Mosque tour days and times not given (cultures.ae behind Cloudflare); Salik gate amount on the Dubai-Sharjah taxi route not priced; season uses the Abu Dhabi tourism authority's UAE climate page.",
       "Consistency sweep (Claude, 2026-11-28): scope rule: The Chedi Al Bait removed from the text and hotelBases (now the Heart of Sharjah area); the sentence says only that one hotel is built into restored houses of the quarter. The Chedi items in notes 4 and 8 are superseded. Still open: all four food items at Arabian Tea House (more than two per business).",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/uae.md. Blocked or unreadable, never got around: louvreabudhabi.ae and zayednationalmuseum.ae (403), visitdubai.com (403), salik.ae (Cloudflare), zayedinternationalairport.ae (Cloudflare), qasralwatan.ae and etihadrail.ae (JavaScript only), u.ae (connection reset; saved copies used).",
-      "Re-audit fix (Claude, 2026-11-29): Al Noor Mosque: SCCC tours on Mondays at 10:00, about an hour (Visit Sharjah FAQ), with a check-before-you-go step."
+      "Re-audit fix (Claude, 2026-11-29): Al Noor Mosque: SCCC tours on Mondays at 10:00, about an hour (Visit Sharjah FAQ), with a check-before-you-go step.",
+      "2026-11-29: photos replaced because the UAE has no freedom of panorama and their main subject was a modern copyrighted building or skyline: sharjah-5 (Al Qasba canal and towers). New: sharjah-6 (Sharjah Corniche 2012 (10).jpg)."
     ],
     "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",

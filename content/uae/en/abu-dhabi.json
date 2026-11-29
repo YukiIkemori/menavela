@@ -215,7 +215,8 @@
       "Prechecked by Claude (Opus) on 2026-11-28: 84 claims (ok 59, fixed 14, softened 0, removed 0, unverifiable 0; general 11); voice rewritten; scope: named hotels (Beach Rotana, Saadiyat Rotana) and their distances/room count removed from prose and hotelBases, now areas (Al Zahiyah and the Corniche, Saadiyat Island) with a link to where-to-stay-uae, Rotana sources dropped; earlier notes on Louvre closing times, Etihad Rail fares/journey time and the two named hotels are superseded (now given from abudhabiculture.ae and visitabudhabi.ae). Open: Grand Mosque FAQ page gives the guided tour as 30-45 minutes in one answer and 45-60 in the dedicated answer (guide says about 45-60); no adult Louvre price (louvreabudhabi.ae blocked); Zayed National Museum fee and Qasr Al Watan hours not given; Viator offers unchecked.",
       "Consistency sweep (Claude, 2026-11-28): Etihad Rail start dates aligned with transport-uae (Abu Dhabi–Fujairah from 30 June 2026, Dubai from 30 September 2026) and the fare sentence given one wording (Comfort Class / Premium Class). Superseded notes on Etihad Rail fares, named hotels and the Saadiyat Rotana address removed.",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/uae.md. Blocked or unreadable, never got around: louvreabudhabi.ae and zayednationalmuseum.ae (403), visitdubai.com (403), salik.ae (Cloudflare), zayedinternationalairport.ae (Cloudflare), qasralwatan.ae and etihadrail.ae (JavaScript only), u.ae (connection reset; saved copies used).",
-      "Re-audit fix (Claude, 2026-11-29): Louvre closing times follow the museum's own page (galleries 18:30 Tue-Thu, 20:30 Fri-Sun, dome to midnight) with a check-your-date step, since DCT still lists 20:00/22:00; Palace in Motion: no show in Ramadan or on Islamic holidays (ticket terms); Grand Mosque tour-operator price AED 8 and tour length 30-60 minutes (SZGMC FAQ gives both). Photos: abu-dhabi-1 (Grand Mosque) and abu-dhabi-2 (Louvre interior) removed for architecture-rights risk (no freedom of panorama for commercial use in UAE law); abu-dhabi-6 (mangroves) and abu-dhabi-7 (Corniche beach) added; hero now abu-dhabi-4 (Qasr Al Hosn)."
+      "Re-audit fix (Claude, 2026-11-29): Louvre closing times follow the museum's own page (galleries 18:30 Tue-Thu, 20:30 Fri-Sun, dome to midnight) with a check-your-date step, since DCT still lists 20:00/22:00; Palace in Motion: no show in Ramadan or on Islamic holidays (ticket terms); Grand Mosque tour-operator price AED 8 and tour length 30-60 minutes (SZGMC FAQ gives both). Photos: abu-dhabi-1 (Grand Mosque) and abu-dhabi-2 (Louvre interior) removed for architecture-rights risk (no freedom of panorama for commercial use in UAE law); abu-dhabi-6 (mangroves) and abu-dhabi-7 (Corniche beach) added; hero now abu-dhabi-4 (Qasr Al Hosn).",
+      "2026-11-29: photos replaced because the UAE has no freedom of panorama and their main subject was a modern copyrighted building or skyline: abu-dhabi-3 (Qasr Al Watan entrance). New: abu-dhabi-8 (Heritage Village @Abu Dhabi (15858335127).jpg)."
     ],
     "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
@@ -223,7 +224,7 @@
   },
   "photos": [
     "abu-dhabi-4",
-    "abu-dhabi-3",
+    "abu-dhabi-8",
     "abu-dhabi-5",
     "abu-dhabi-6",
     "abu-dhabi-7"

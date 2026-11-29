@@ -214,7 +214,8 @@
       "Consistency sweep (Claude, 2026-11-28): Louvre AED 70 removed per the uae Louvre decision (answer, day 6, cost section: under-18s free, adult tickets on the museum's site, outside the total); fixed costs now about AED 140 for two (E101 50 + Sharjah bus 48 + Sharjah Museum of Islamic Civilization 20 + Grand Mosque 20 = 138), with the SMIC ticket added as in uae-trip-cost; the E101 AED 25 attributed to Abu Dhabi Mobility. Room rates equal where-to-stay-uae (XVA AED 495 own site, Al Ain Palace AED 181 KAYAK). Note 10 and the Louvre/AED 260 items of note 11 are superseded.",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/uae.md. Blocked or unreadable, never got around: louvreabudhabi.ae and zayednationalmuseum.ae (403), visitdubai.com (403), salik.ae (Cloudflare), zayedinternationalairport.ae (Cloudflare), qasralwatan.ae and etihadrail.ae (JavaScript only), u.ae (connection reset; saved copies used).",
       "Review follow-up 2026-11-28: Qasr Al Hosn AED 31.5 per adult added to day 5 and the week's total, following uae-trip-cost: mid-range 5,295 - rooms 1,344 + this plan's rooms 2,422 = 6,373, buffer 637, 7,010 for two, 3,505 = about 3,510 each (was 6,940 / 3,470); trip-cost figures quoted as 5,820 for two mid-range, 1,840 budget and 6,060 comfort each (were 5,750 / 1,800 / 6,020) (PR #6 review).",
-      "Re-audit fix (Claude, 2026-11-29): Louvre closing times follow the museum's own page (18:30 Tue-Thu, 20:30 Fri-Sun); Palace in Motion: no show in Ramadan or on Islamic holidays."
+      "Re-audit fix (Claude, 2026-11-29): Louvre closing times follow the museum's own page (18:30 Tue-Thu, 20:30 Fri-Sun); Palace in Motion: no show in Ramadan or on Islamic holidays.",
+      "2026-11-29: photos replaced because the UAE has no freedom of panorama and their main subject was a modern copyrighted building or skyline: uae-7-days-3 (Qasr Al Watan gardens and palace); uae-7-days-4 (Abu Dhabi skyline). New: uae-7-days-6 (AlHosn04.JPG), uae-7-days-7 (Abu Dhabi Heritage Village 5.jpg)."
     ],
     "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
@@ -483,8 +484,8 @@
   "photos": [
     "uae-7-days-1",
     "uae-7-days-2",
-    "uae-7-days-3",
-    "uae-7-days-4",
+    "uae-7-days-6",
+    "uae-7-days-7",
     "uae-7-days-5"
   ]
 }

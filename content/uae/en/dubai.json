@@ -242,20 +242,21 @@
       "Prechecked by Claude (Opus) on 2026-11-28: 94 claims (ok 56, fixed 22, softened 2, removed 2, unverifiable 0; 12 general); voice rewritten; round 3: the food estimate (AED 150 a day, no menu read) and the food bullet were cut, so the cost section covers getting around and the Burj Khalifa deck only (208 + 398 = 606, buffer 60, about AED 670 for two, AED 335 each); the Sheikh Mohammed Centre details, the Museum of the Future dates and the Burj Al Arab dates are attributed in the text to Gulf News (23 September, 26 August and 27 October 2026) and marked ok against those pages; Al Fahidi Fort 'still closed at the end of November 2026' was cut and the H1 2026 plan is attributed to the Dubai Media Office (22 February 2026); open: whether Al Fahidi Fort has opened (dubaiculture.gov.ae TLS error); cultures.ae behind Cloudflare; DXB taxi now AED 20 (AED 25 van) per the RTA taxi-fare page, as transport-uae; Etihad Rail fares AED 39/109 added from the Dubai Media Office (28 Sep 2026); Gold Souk, spice lanes, dhow wharves and Al Ras station are description without an official page; the season line gives no months (visitdubai.com 403).",
       "Consistency sweep (Claude, 2026-11-28): nol card 'water taxi and ferries' -> 'RTA's water buses' (RTA Nol-Fares; edition decision). Checked equal elsewhere: Burj Khalifa from AED 199/399 (Emaar), abra AED 1 / heritage AED 2, DXB taxi AED 20 (AED 25 van), Etihad Rail from AED 39/109, the UK advisory line. Superseded items in notes 0 and 2 (no Burj Khalifa price, At the Top from resellers) trimmed.",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/uae.md. Blocked or unreadable, never got around: louvreabudhabi.ae and zayednationalmuseum.ae (403), visitdubai.com (403), salik.ae (Cloudflare), zayedinternationalairport.ae (Cloudflare), qasralwatan.ae and etihadrail.ae (JavaScript only), u.ae (connection reset; saved copies used).",
-      "Re-audit fix (Claude, 2026-11-29): photo dubai-6 (Museum of the Future, 2022 building as the main subject) removed for architecture-rights risk; UAE copyright law has no freedom-of-panorama exception for commercial publication. Seven photos remain. Viator 91421P55 link changed to the product's canonical URL (Old-Historical-Dubai-Walking-Tour-Abra-Ride-and-Tastings), which the re-audit matched on Viator's public index; the earlier slug was built from the title."
+      "Re-audit fix (Claude, 2026-11-29): photo dubai-6 (Museum of the Future, 2022 building as the main subject) removed for architecture-rights risk; UAE copyright law has no freedom-of-panorama exception for commercial publication. Seven photos remain. Viator 91421P55 link changed to the product's canonical URL (Old-Historical-Dubai-Walking-Tour-Abra-Ride-and-Tastings), which the re-audit matched on Viator's public index; the earlier slug was built from the title.",
+      "2026-11-29: photos replaced because the UAE has no freedom of panorama and their main subject was a modern copyrighted building or skyline: dubai-1 (Dubai Marina towers (hero)); dubai-5 (Downtown from the Burj Khalifa); dubai-8 (metro train in front of the Museum of the Future). New: dubai-10 (Dhows on Dubai Creek (8722991951).jpg), dubai-11 (Al Fahidi Fort (Dubai Museum).jpg), dubai-12 (Metro Dubai 2.JPG)."
     ],
     "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   },
   "photos": [
-    "dubai-1",
+    "dubai-10",
     "dubai-2",
     "dubai-9",
     "dubai-4",
-    "dubai-5",
+    "dubai-11",
     "dubai-7",
-    "dubai-8"
+    "dubai-12"
   ],
   "sources": [
     {

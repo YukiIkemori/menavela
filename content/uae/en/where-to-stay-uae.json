@@ -285,14 +285,14 @@
     "abu-dhabi"
   ],
   "photos": [
-    "where-to-stay-uae-1",
+    "where-to-stay-uae-8",
     "where-to-stay-uae-2",
     "where-to-stay-uae-7",
     "where-to-stay-uae-4",
     "where-to-stay-uae-6"
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "sources": [
     {
       "label": "XVA Art Hotel: rooms",
@@ -604,7 +604,8 @@
       "Not done (time limit): the region map content/uae/areamaps/where-to-stay-uae.json (model: regions-uzbekistan spec with UAE admin-1 codes, pages first-trip/best-time/where-to-stay) - it should be built once by the lead for the three guides that share it. Blind editor score not run.",
       "Prechecked by Claude (Opus) on 2026-11-28: 57 claims (ok 49, general 8; round 2: fixed 1, softened 0, removed 1, unverifiable 0); voice rewritten (23 strings; descriptions of Al Fahidi/Downtown/Marina, the Corniche, Al Marjan, Al Ain now from RTA, Emaar, Experience Abu Dhabi and Visit Ras Al Khaimah pages; unsourced 'wind-tower houses', 'textile souk', 'yacht harbour', 'northernmost emirate', Corniche 'bus station a short taxi ride away' and 'Al Ain: the centre' removed; ADM Abu Dhabi->RAK AED 35 bus replaced by RAKTA RAK->Abu Dhabi AED 50, the route's direction; Al Ain row now 'bus from Abu Dhabi AED 30'; 'also charge the Tourism Dirham' -> 'charge', KAYAK inclusion unknown, so notes 1-2 above are superseded on that point). Open: KAYAK rates read for KAYAK's default dates (guests not stated), Sofitel Abu Dhabi Corniche AED 26 listing set aside; hotel street-level addresses for Citymax, Al Seef, The Heritage Hotel (ex-Manzil Downtown), Palace Downtown, Sofitel JBR, Corniche Hotel, Sofitel AD Corniche, Pullman, Rixos and Aloft are area-level and not checked on the hotels' own sites (marriott.com and rixos.com returned no text); XVA rate's VAT/fee basis not stated on its page; areamap still to build.",
       "Consistency sweep (Claude, 2026-11-28): E102 dropped from the Abu Dhabi Main Bus Station sentence (E102 runs Al Jafiliya–Musaffah–Abu Dhabi airport, edition decision); hotel names and rates checked equal in uae-trip-cost, uae-7-days and uae-10-days.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/uae.md. Blocked or unreadable, never got around: louvreabudhabi.ae and zayednationalmuseum.ae (403), visitdubai.com (403), salik.ae (Cloudflare), zayedinternationalairport.ae (Cloudflare), qasralwatan.ae and etihadrail.ae (JavaScript only), u.ae (connection reset; saved copies used)."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/uae.md. Blocked or unreadable, never got around: louvreabudhabi.ae and zayednationalmuseum.ae (403), visitdubai.com (403), salik.ae (Cloudflare), zayedinternationalairport.ae (Cloudflare), qasralwatan.ae and etihadrail.ae (JavaScript only), u.ae (connection reset; saved copies used).",
+      "2026-11-29: photos replaced because the UAE has no freedom of panorama and their main subject was a modern copyrighted building or skyline: where-to-stay-uae-1 (JBR towers above the beach). New: where-to-stay-uae-8 (Al Mamzar Beach Park, Dubai (9713309364).jpg)."
     ],
     "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
