@@ -1,7 +1,7 @@
 {
  "lang": "nl",
  "source": "desert-camps-middle-east",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Woestijnkampen in het Midden-Oosten vergeleken",
  "province": "Midden-Oosten en Noord-Afrika",
  "title": "Woestijnkampen in het Midden-Oosten: Wadi Rum, Wahiba, Sahara en Liwa",
@@ -73,7 +73,7 @@
    "title": "De Witte Woestijn en Siwa in Egypte: buiten de vergelijking",
    "paragraphs": [
     "Deze vergelijking laat de Westelijke Woestijn van Egypte weg, met de Witte Woestijn en de oase Siwa, omdat regeringen reizen in de woestijn daar beperken of ervoor waarschuwen. Het Verenigd Koninkrijk raadt alle niet-noodzakelijke reizen af naar het gebied ten westen van het Nijldal en de Nijldelta. Het zondert de Witte en de Zwarte Woestijn uit, de oasestadjes Bahariya en Farafra, Siwa en de weg Marsa Matruh–Siwa, maar zegt dat toeristen die de gebieden Bahariya, Farafra, de Witte Woestijn en de Zwarte Woestijn bezoeken vooraf vergunningen moeten aanvragen en een officiële gids moeten nemen, en het raadt alle niet-noodzakelijke reizen af over de gesloten weg tussen Bahariya en Siwa.",
-    "Canada raadt alle reizen af naar de Westelijke Woestijn ten westen van de weg Gizeh–Luxor–Aswan–Abu Simbel; de uitzonderingen zijn de Witte en de Zwarte Woestijn, alleen via de Oaseweg, en Siwa, alleen via de weg Marsa Matruh–Siwa. Frankrijk raadt reizen in de woestijn richting de Libische grens formeel af, behalve in de driehoek tussen Caïro, Farafra en El Kharga, rond de Witte Woestijn, waar het om verhoogde waakzaamheid vraagt. Duitsland waarschuwt tegen reizen naar afgelegen gebieden van de Sahara, inclusief de grensgebieden met Libië en Soedan. Onze [gids over gezondheid en veiligheid in Egypte](egypt/health-and-safety-egypt) zet de grenzen voor de rest van het land op een rij."
+    "Canada raadt alle reizen af binnen 50 km van de Libische grens en naar de Westelijke Woestijn ten westen van de weg Gizeh–Luxor–Aswan–Abu Simbel, met inbegrip van de oase Dakhla. Het maakt, met een hoge mate van voorzichtigheid, een uitzondering voor Marsa Matruh alleen via de Marsa Matruh Road, de Witte en de Zwarte Woestijn alleen via de Oaseweg, Siwa alleen via de weg Marsa Matruh–Siwa, en de oases Bahariya, Farafra en Bawati alleen via de Oaseweg en de weg Farafra–Dairut. Frankrijk raadt reizen in de woestijn richting de Libische grens formeel af, behalve in de driehoek tussen Caïro, Farafra en El Kharga, rond de Witte Woestijn, waar het om verhoogde waakzaamheid vraagt. Duitsland waarschuwt tegen reizen naar afgelegen gebieden van de Sahara, inclusief de grensgebieden met Libië en Soedan. Onze [gids over gezondheid en veiligheid in Egypte](egypt/health-and-safety-egypt) zet de grenzen voor de rest van het land op een rij."
    ]
   },
   {
@@ -276,7 +276,7 @@
   },
   {
    "label": "Regering van Canada: reisadviezen en waarschuwingen, Egypte",
-   "supports": "Vermijd alle reizen naar de Westelijke Woestijn ten westen van de weg Gizeh–Luxor–Aswan–Abu Simbel; uitzonderingen: de Witte en de Zwarte Woestijn alleen via de Oaseweg, Siwa alleen via de weg Marsa Matruh–Siwa, Bahariya, Farafra en Bawati alleen via de Oaseweg en de weg Farafra–Dairut."
+   "supports": "Vermijd alle reizen binnen 50 km van de grens met Libië en naar de Westelijke Woestijn ten westen van de weg Gizeh–Luxor–Aswan–Abu Simbel, met inbegrip van de oase Dakhla; uitzonderingen, met een hoge mate van voorzichtigheid: Marsa Matruh alleen via de Marsa Matruh Road, de Witte en de Zwarte Woestijn alleen via de Oaseweg, Siwa alleen via de weg Marsa Matruh–Siwa, Bahariya, Farafra en Bawati alleen via de Oaseweg en de weg Farafra–Dairut."
   },
   {
    "label": "France Diplomatie: Égypte, sécurité",
@@ -310,8 +310,9 @@
   }
  },
  "review": {
-  "status": "translated",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "status": "reviewed",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

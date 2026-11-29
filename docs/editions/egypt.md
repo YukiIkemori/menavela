@@ -361,3 +361,80 @@ Re-check `afterSection` against the reviewed guide, then run
 - `first-trip-egypt`: built and staged in `docs/research/egypt-staged/areamaps/`; spec `docs/research/area-maps/regions-egypt.json`.
 - `best-time-egypt`: built and staged in `docs/research/egypt-staged/areamaps/`; spec `docs/research/area-maps/regions-egypt.json`.
 - `where-to-stay-egypt`: built and staged in `docs/research/egypt-staged/areamaps/`; spec `docs/research/area-maps/regions-egypt.json`.
+
+## Translation review of the batch-2 guides (Claude, 2026-11-29)
+
+- Scope: the overlays that were still `translated` — `day-trips-from-cairo`, `egypt-14-days`, `red-sea-diving-egypt` in
+  de fr it es sv nl da no fi pl pt cs hu ro (42 overlays). Reviewer: a Claude thread that neither translated nor
+  prechecked them; skill `menavela-review-translation`, step 0b. Branch `x-rv-egypt`. Reviewed overlays of other guides
+  were not touched.
+- Mechanical: `translation_check.py egypt` 0 ERROR before and after; `translation_numbers.py` 0 changes; `translation_qa.py`
+  lang/register candidates in scope all false positives; generate + validate pass (2251 pages, 0 indexable).
+- Residual sample: 150 of the 158 long strings of the three guides per language
+  (`translation_sample.py egypt LANG 150 SEED --skip <all other slugs>`), seeds 91129301-91129314 (de..ro in site
+  order), read by fresh workers that had not fixed the language; the reviewer also read the first 49 rows
+  (`day-trips-from-cairo`) in all 14 languages side by side.
+
+| Lang | Seed | Errors / booking-critical | Result |
+|---|---|---|---|
+| de | 91129301 | 1 / 0 | PASS |
+| fr | 91129302 | 2 / 0 | PASS |
+| it | 91129303 | 5 / 0 | PASS |
+| es | 91129304 | 4 / 0 | PASS |
+| sv | 91129305 | 3 / 0 | PASS |
+| nl | 91129306 | 2 / 1 | PASS |
+| da | 91129307 | 3 / 0 | PASS |
+| no | 91129308 | 2 / 0 | PASS |
+| fi | 91129309 | 5 / 0 | PASS |
+| pl | 91129310 | 5 / 0 | PASS |
+| pt | 91129311 | 5 / 0 | PASS |
+| cs | 91129312 | 4 / 0 | PASS |
+| hu | 91129313 | 7 / 1 | **FAIL** |
+| ro | 91129314 | 2 / 0 | PASS |
+
+- Booking-critical: nl `day-trips-from-cairo` faqs[0].a "voor de middag" (reads as before noon) -> "voor 's middags"
+  (afternoon museum slot); hu `red-sea-diving-egypt` s5p1 liveaboard price "helyenként" -> "személyenként" (a place).
+  Both sentences checked in the other 13 languages: correct.
+- Patterns fixed across all languages in scope: Saqqara/Dahshur "back by late afternoon" lost "by" (table row and
+  s2p6; 12 languages); governments' advisory "lines" rendered as borders (day-trips s7p2, red-sea s9p1; it sv da no
+  fi pl cs hu nl); Bent Pyramid "part of the way up" as "halfway" (es nl pt, text and caption); Hurghada airport
+  "flights from 160 cities" read as departures/destinations (pl hu fi). Single fixes: es sailing days on the wrong
+  verb, "paseo marítimo" -> "litoral" (text and source); sv "flyttas framåt" -> "skjuts upp"; it red-sea "ne" and
+  warmest/coolest wording; fi Giftun as part of the Northern Islands; fr "Expérience requise"; hu France exception
+  wording, grammar ("tevegelést és a lovaglást"); pt/cs "mixed beach week"; no "langs veien" for "by road".
+- Marked `reviewed`: all three overlays in de fr it es sv nl da no fi pl pt cs ro (39). **hu stays `translated`**: its
+  sample failed (7/150, 1 booking-critical) after the fixes were applied; it needs a full independent fidelity read of
+  the three guides and a new sample with a new seed before marking.
+- Open (reviewed overlays, outside this scope, not changed): the same "back by late afternoon" loss in `giza-pyramids`
+  s6p1 (de fr it es sv da no fi pl pt cs ro); "halfway" for the Bent Pyramid in `giza-pyramids` (es nl pt fi, text and
+  caption; cs "v části výšky" acceptable); advisory "lines" as borders in `health-and-safety-egypt` answer (sv nl); pl
+  `egypt-10-days` "Z lotniska odlatuje … ze 160 miast"; no "langs veien" in aswan, best-time-egypt, egypt-10-days,
+  egypt-7-days, transport-egypt; fi "ylänkö" vs "tasanko" for the Giza plateau. Lists ready in
+  `.work/rv-egypt/extra-outofscope.json` (13 strings, worker-proposed, not applied).
+- hu second pass (Claude, 2026-11-29, branch `x-eg-hu` from `x-batch3`): full fidelity read of every string of the three
+  hu overlays against the English (615 strings: day-trips 175, egypt-14-days 285, red-sea 155) by a reader that had not
+  fixed hu. 9 real errors fixed, 0 booking-critical: day-trips description ("trips that need a night" read as needing
+  night-time), s1 title (unidiomatic), s5p0 "elintézi … embereket" (deals with the sellers), source name spellings
+  (Miszr -> Misr, Port Szaíd -> Port Szaid); 14-days sources: Edfu carriage ride "in" -> "to" Edfu, Abu Simbel gods
+  placed in the hall instead of the sanctuary; red-sea title "hajók" -> "szafarihajók" (liveaboards). Not changed:
+  "hivatalosan ellenjavallt/ellenzi" for France's "formally advised against" (literal rendering of the English, used
+  the same way in reviewed hu guides of every country; a native editor may prefer "határozottan"). New residual sample
+  drawn (`translation_sample.py egypt hu 150 91129399 --skip <other slugs>`, 150 of 158 rows,
+  `.work/qa/egypt/sample-hu-91129399.json`) but **not yet read**: no independent sampling worker was available in this
+  session. hu stays `translated` until a fresh worker reads that sample and it passes (≤5 / ≤1).
+  Checks: `translation_check.py egypt hu` 0 ERROR, `translation_numbers.py` 0 changes, generate + validate pass
+  (2251 pages, 0 indexable).
+  Residual sample seed 91129399 read by a fresh worker (Claude, 2026-11-29): 4/150 real errors, 0 booking-critical,
+  **PASS** (cumin "kömény" -> "római kömény", "Giftun Szugajjir" -> "Giftun Sughayer" as in the English, "best weekday"
+  read as "hétköznap", red-sea description "díjak" -> "parkdíjak"; the cumin and Sughayer fixes repeated in 6 hu files,
+  13 strings); the three hu overlays are now marked `reviewed`.
+
+
+## Post-review sweep (2026-11-29)
+
+Claude fixed translation errors that the batch-2 reviewers found in already-reviewed overlays (branch `x-sweep-reviewed`, applied with `tools/patch_strings.py list`, each checked against the English; no English and no review status changed). 100 strings (cs 1, da 2, de 1, es 3, fi 14, fr 1, hu 2, it 54, nl 4, no 12, pl 2, pt 1, ro 1, sv 2): giza-pyramids s6p1 "by late afternoon" (the "by" was lost) in da es fi no sv de fr it nl pl pt cs ro; Bent Pyramid "part of the way up" (was "halfway") in es nl fi hu, body and photo caption; health-and-safety-egypt `answer` in sv nl: the UK Foreign Office's "lines" are the areas it advises against, not borders; pl egypt-10-days s0p2 airport sentence ("Lotnisko obsługuje", as in egypt-14-days); no "langs veien" -> "med bil" / "biltur" / "biltransferen" where the English says by road (aswan, best-time-egypt, egypt-10-days, egypt-14-days, egypt-7-days, transport-egypt); fi Giza plateau "ylänkö" -> "tasanko" as in giza-pyramids and the other reviewed guides (egypt-10-days, egypt-14-days, first-trip-egypt, transport-egypt); da best-time-egypt "sætter pris på" -> "prissætter"; it: KAYAK "rates with fees" rendered as "tasse (e commissioni) incluse" -> fees only ("commissioni incluse", "supplementi inclusi") in the trip-cost, where-to-stay and itinerary guides; no "turkist" -> "turkis". hu day-trips-from-cairo, egypt-14-days and red-sea-diving-egypt untouched (another reviewer). translation_check 0 ERROR; generate + validate pass, 0 indexable.
+
+## 2026-11-29 Codex audit fixes (PR #43)
+
+- English fixed from Codex's report-only audit (branch codex/audit @ 7ee540fb): see PR #43 for the list (Türkiye 2027 ticket tariff, Nile cruise and Wadi Rum offers, Egypt visa/digital visa/passport validity, Menkaure rotation, Giza 07:00 or 08:00, Jordan Pass 2 vs 3 nights, residence report, Western Desert exceptions, moved sources). English independently prechecked.
+- Overlays: only the changed strings refreshed in 14 languages (translation_batch extract --since 3393b67f), applied on top of PR #40, independently prechecked by agents that did not translate (every changed string read; booking-critical fix: "the pass site" read as passport site in de da sv no fi pl cs pt). translation_check 0 errors; overlays that were reviewed on main marked reviewed again.

@@ -8,7 +8,7 @@
  "description": "Drie dagtrips vanuit een hotel in Amman: Jerash en Ajloun, Madaba, de berg Nebo en de Dode Zee, en Salt, met vervoer, kaartjes en de trips die we weglaten.",
  "searchIntent": "dagtrips vanuit Amman kiezen: hoe je naar Jerash en Ajloun, Madaba en de berg Nebo, de Dode Zee en Salt komt, hoe lang elke trip duurt, toegangsprijzen, en of Umm Qais, de woestijnkastelen en Petra als dagtrip werken",
  "intro": "Amman is in Jordanië de makkelijkste uitvalsbasis voor dagjes uit. De Romeinse stad Jerash ligt ongeveer 45 km naar het noorden, de mozaïeken van Madaba ongeveer 35 km naar het zuiden, en het Ottomaanse heuvelstadje Salt op 29 km. Vanaf het plateau van Madaba daalt de weg ongeveer 1.200 m naar de Dode Zee. Elke trip past in één dag en brengt je 's avonds terug naar hetzelfde hotel. Deze pagina zet de trips op volgorde en geeft voor elke trip de route erheen, de openingstijden en de prijzen voor buitenlandse bezoekers. Ze legt ook uit waarom Umm Qais, de woestijnkastelen en Petra niet op de lijst staan.",
- "answer": "Houd voor al deze trips één hotel in Amman aan; geen ervan vraagt een overnachting. Heb je één dag over, ga dan naar Jerash, de Romeinse stad 45 km naar het noorden: buitenlandse bezoekers betalen JOD 10, de site gaat om 08:00 open, en het kasteel van Ajloun, JOD 3, vult de middag. Met een tweede dag bekijk je 's ochtends Madaba en de berg Nebo, elk JOD 3 voor het kaartje van het Archeologisch Park en voor Nebo, en drijf je 's middags in de Dode Zee. Salt, 29 km van Amman, vult een rustige halve dag. JETT rijdt op deze dagen geen bus, dus boek eerst een huurauto, een chauffeur of een dagtour, en rijd terug voordat het donker wordt. Umm Qais, dat uitkijkt over de Golanhoogten, en de woestijnkastelen aan de weg naar Azraq laten we weg vanwege de reisadviezen; Petra en Wadi Rum vragen eigen overnachtingen.",
+ "answer": "Houd voor al deze trips één hotel in Amman aan; geen ervan vraagt een overnachting. Heb je één dag over, ga dan naar Jerash, de Romeinse stad 45 km naar het noorden: buitenlandse bezoekers betalen JOD 10, de site gaat om 08:00 open, en het kasteel van Ajloun, JOD 3, vult de middag. Met een tweede dag bekijk je 's ochtends Madaba en de berg Nebo, elk JOD 3 voor het kaartje van het Archeologisch Park en voor Nebo, en drijf je 's middags in de Dode Zee. Salt, 29 km van Amman, vult een rustige halve dag. JETT rijdt geen bus voor deze dagtrips, dus boek eerst een huurauto, een chauffeur of een dagtour, en rijd terug voordat het donker wordt. Umm Qais, dat uitkijkt over de Golanhoogten, en de woestijnkastelen aan de weg naar Azraq laten we weg vanwege de reisadviezen; Petra en Wadi Rum vragen eigen overnachtingen.",
  "duration": "Jerash en het kasteel van Ajloun: 1 dag; Madaba, de berg Nebo en de Dode Zee: 1 dag; Salt: een halve dag",
  "base": "Eén hotel in Amman voor elke trip, zodat je nooit opnieuw hoeft in te pakken",
  "season": "De lente en de herfst zijn geschikt voor elke trip hier. Jerash sluit van november tot april om 16:00, dus begin je winterdagen daar bij de opening om 08:00. Zomermiddagen zijn heet op de open stenen van Jerash en aan de oever van de Dode Zee, dus ga vroeg of laat drijven. Van november tot maart is er in de wadi's langs de Dode Zee kans op plotselinge overstromingen.",
@@ -301,8 +301,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)"
+  "translator": "Claude (Opus)",
+  "reviewedAt": "2026-11-29"
  }
 }

@@ -30,7 +30,7 @@
     "Puteți alege între un autobuz public din Al Ain sau din Sharjah, autocarul privat din Deira, propria mașină și un zbor de puțin peste o oră. Tabelul le compară; secțiunile de mai jos oferă detaliile fiecăruia.",
     "| Mod | De unde | Durată | Pentru cine |\n| --- | --- | --- | --- |\n| Ruta 202 Mwasalat | Autogara centrală din Al Ain (din Dubai cu autobuzul E201, din Abu Dhabi cu CX90) | Aproximativ 6½ ore din Al Ain (orarul din 2023) | Călătorii care vor să vadă Al Ain pe drum |\n| Ruta 203 Mwasalat | Autogara Al Jubail, Sharjah | Aproximativ 8 ore; trei plecări pe zi | Cel mai rapid autobuz public din zona Dubai |\n| Autocarul Al Khanjry Transport | Deira, Dubai | Aproximativ șase ore | Călătorii care vor să urce chiar în Dubai |\n| Propria mașină | Orice emirat, prin punctul Al Wajajah de după Hatta | Patru-cinci ore de condus, plus frontiera | Rezidenții din EAU cu o mașină asigurată pentru Oman |\n| Avion | Dubai (DXB) sau Abu Dhabi (AUH) | Aproximativ 1 oră și 10 minute de zbor | Oricine are puțin timp |",
     "Planul nostru alege primul mod și îi acordă trei zile. Ziua 1 este autobuzul din Dubai la Al Ain, oaza de palmieri și apusul pe Jebel Hafeet. Ziua 2 este autobuzul Mwasalat prin Buraimi și în jos pe coasta Batinah până la Muscat. Ziua 3 înseamnă Marea Moschee și Mutrah, în Muscat, unde încep itinerariile noastre prin Oman. Dacă veniți din Abu Dhabi, autobuzul Capital Express CX90 spre Al Ain înlocuiește E201; [ghidul Al Ain](uae/al-ain) are orele.",
-    "Guvernele au păreri diferite despre cele două țări. Pentru EAU, Germania recomandă evitarea călătoriilor neesențiale, iar Canada le cere călătorilor să dea dovadă de un grad ridicat de prudență. Canada recomandă de asemenea evitarea călătoriilor neesențiale în împrejurimile bazei aeriene Al Minhad, la sud de Dubai; E66, autostrada din Dubai spre Al Ain, trece de-a lungul marginii de nord-est a acestei zone. Pentru Oman, Canada recomandă evitarea călătoriilor neesențiale în toată țara, iar Franța și Germania recomandă evitarea unor zone care nu se află pe acest traseu (Musandam și frontiera cu Yemenul, iar Franța și regiunea Salalah și Duqm). Regatul Unit nu recomandă evitarea niciuneia dintre cele două țări. Citiți [sănătate și siguranță în Oman](oman/health-and-safety-oman), [sănătate și siguranță în EAU](uae/health-and-safety-uae) și recomandările propriului guvern înainte de a rezerva."
+    "Guvernele au păreri diferite despre cele două țări. Pentru EAU, Germania recomandă evitarea călătoriilor neesențiale, iar Canada le cere călătorilor să dea dovadă de un grad ridicat de prudență. Canada recomandă de asemenea evitarea călătoriilor neesențiale în împrejurimile bazei aeriene Al Minhad, la sud de Dubai; E66, autostrada din Dubai spre Al Ain, trece de-a lungul marginii de nord-est a acestei zone. Pentru Oman, Canada recomandă evitarea călătoriilor neesențiale în toată țara, iar Franța și Germania recomandă evitarea unor zone care nu se află pe acest traseu (Musandam și frontiera cu Yemenul, iar, în cazul Franței, și regiunea Salalah și Duqm). Regatul Unit nu recomandă evitarea niciuneia dintre cele două țări. Citiți [sănătate și siguranță în Oman](oman/health-and-safety-oman), [sănătate și siguranță în EAU](uae/health-and-safety-uae) și recomandările propriului guvern înainte de a rezerva."
    ],
    "bullets": [
     "**Ziua 1:** autobuzul E201 de la Al Ghubaiba la Al Ain; Oaza Al Ain și Fortul Al Jahili; Jebel Hafeet la apus. Noaptea: Al Ain.",
@@ -101,7 +101,7 @@
    "title": "Zborul, ca alternativă",
    "paragraphs": [
     "Zborul durează aproximativ 1 oră și 10 minute de la Aeroportul Internațional Dubai (DXB) la Aeroportul Internațional Muscat (MCT). Oman Air, flydubai și Emirates operează ruta fără escală, iar Etihad zboară fără escală din Abu Dhabi (AUH). Pe KAYAK, tarifele dus-întors din Dubai erau de regulă între USD 184 și USD 273, iar cele doar dus începeau de la USD 83; tarifele dus-întors din Abu Dhabi erau de regulă între USD 154 și USD 275.",
-    "Zborul se potrivește unei călătorii care începe cu o mașină închiriată de la aeroportul din Muscat, cum fac itinerariile noastre prin Oman, și evită problema trecerii unei mașini peste frontieră. Autobuzul costă mai puțin și vă arată țara dintre cele două capitale. Regatul Unit avertizează că tensiunile regionale pot închide spațiul aerian fără preaviz, așa că, oricare ar fi planul, rezervați un tarif pe care îl puteți modifica."
+    "Zborul se potrivește unei călătorii care începe cu o mașină închiriată de la aeroportul din Muscat, cum fac itinerariile noastre prin Oman, și evită problema trecerii unei mașini peste frontieră. Autobuzul costă mai puțin și vă arată țara dintre cele două capitale. Regatul Unit avertizează că tensiunile regionale pot închide spațiul aerian din scurt, așa că, oricare ar fi planul, rezervați un tarif pe care îl puteți modifica."
    ]
   },
   {
@@ -273,7 +273,7 @@
   },
   {
    "label": "FCDO (Regatul Unit): recomandări de călătorie pentru Oman",
-   "supports": "Tensiuni regionale; aeroporturile și spațiul aerian se pot închide fără preaviz."
+   "supports": "Tensiuni regionale; aeroporturile și spațiul aerian se pot închide din scurt."
   },
   {
    "label": "RTA Wojhati: planificator de călătorii (autobuze interurbane)",
@@ -451,8 +451,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

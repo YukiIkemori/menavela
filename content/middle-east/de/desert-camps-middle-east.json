@@ -1,7 +1,7 @@
 {
  "lang": "de",
  "source": "desert-camps-middle-east",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Wüstencamps im Nahen Osten im Vergleich",
  "province": "Naher Osten und Nordafrika",
  "title": "Wüstencamps im Nahen Osten im Vergleich: Wadi Rum, Wahiba, Sahara und Liwa",
@@ -73,7 +73,7 @@
    "title": "Die Weiße Wüste und Siwa in Ägypten: ausgelassen",
    "paragraphs": [
     "Dieser Vergleich lässt die Westliche Wüste Ägyptens mit der Weißen Wüste und der Oase Siwa aus, weil Regierungen Wüstenreisen dort einschränken oder davor warnen. Großbritannien rät von allen nicht notwendigen Reisen westlich des Niltals und des Nildeltas ab. Es nimmt die Weiße und die Schwarze Wüste, die Oasenorte Bahariya und Farafra, Siwa und die Straße Marsa Matruh–Siwa davon aus, sagt aber, dass Touristen, die in die Gebiete Bahariya, Farafra, Weiße Wüste und Schwarze Wüste reisen, vorab Genehmigungen beantragen und einen offiziellen Führer nehmen müssen, und es rät von allen nicht notwendigen Reisen auf der gesperrten Straße zwischen Bahariya und Siwa ab.",
-    "Kanada rät von allen Reisen in die Westliche Wüste westlich der Straße Gizeh–Luxor–Assuan–Abu Simbel ab; seine Ausnahmen sind die Weiße und die Schwarze Wüste, nur über die Oasenstraße, und Siwa, nur über die Straße Marsa Matruh–Siwa. Frankreich rät ausdrücklich von Reisen in der Wüste in Richtung der libyschen Grenze ab, außer im Dreieck zwischen Kairo, Farafra und El Kharga rund um die Weiße Wüste, wo es erhöhte Wachsamkeit verlangt. Deutschland warnt vor Reisen in entlegene Gebiete der Sahara, einschließlich der Grenzgebiete zu Libyen und zum Sudan. Unser [Ratgeber zu Gesundheit und Sicherheit in Ägypten](egypt/health-and-safety-egypt) legt die Grenzen für den Rest des Landes dar."
+    "Kanada rät von allen Reisen im Umkreis von 50 km um die libysche Grenze und in die Westliche Wüste westlich der Straße Gizeh–Luxor–Assuan–Abu Simbel ab, einschließlich der Oase Dachla. Davon nimmt es, bei einem hohen Maß an Vorsicht, Marsa Matruh nur über die Marsa Matruh Road, die Weiße und die Schwarze Wüste nur über die Oasenstraße, Siwa nur über die Straße Marsa Matruh–Siwa und die Oasen Bahariya, Farafra und Bawati nur über die Oasenstraße und die Straße Farafra–Dairut aus. Frankreich rät ausdrücklich von Reisen in der Wüste in Richtung der libyschen Grenze ab, außer im Dreieck zwischen Kairo, Farafra und El Kharga rund um die Weiße Wüste, wo es erhöhte Wachsamkeit verlangt. Deutschland warnt vor Reisen in entlegene Gebiete der Sahara, einschließlich der Grenzgebiete zu Libyen und zum Sudan. Unser [Ratgeber zu Gesundheit und Sicherheit in Ägypten](egypt/health-and-safety-egypt) legt die Grenzen für den Rest des Landes dar."
    ]
   },
   {
@@ -276,7 +276,7 @@
   },
   {
    "label": "Regierung von Kanada: Reisehinweise und Warnungen, Ägypten",
-   "supports": "Alle Reisen in die Westliche Wüste westlich der Straße Gizeh–Luxor–Assuan–Abu Simbel vermeiden; Ausnahmen: die Weiße und die Schwarze Wüste nur über die Oasenstraße, Siwa nur über die Straße Marsa Matruh–Siwa, Bahariya, Farafra und Bawati nur über die Oasenstraße und die Straße Farafra–Dairut."
+   "supports": "Alle Reisen im Umkreis von 50 km um die Grenze zu Libyen und in die Westliche Wüste westlich der Straße Gizeh–Luxor–Assuan–Abu Simbel vermeiden, einschließlich der Oase Dachla; Ausnahmen, bei einem hohen Maß an Vorsicht: Marsa Matruh nur über die Marsa Matruh Road, die Weiße und die Schwarze Wüste nur über die Oasenstraße, Siwa nur über die Straße Marsa Matruh–Siwa, Bahariya, Farafra und Bawati nur über die Oasenstraße und die Straße Farafra–Dairut."
   },
   {
    "label": "France Diplomatie: Égypte, sécurité (Ägypten, Sicherheit)",
@@ -310,8 +310,9 @@
   }
  },
  "review": {
-  "status": "translated",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)"
+  "status": "reviewed",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

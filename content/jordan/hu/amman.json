@@ -1,14 +1,14 @@
 {
  "lang": "hu",
  "source": "amman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Amman",
  "province": "Amman",
  "title": "Amman: a Fellegvár, a római színház és két éjszaka a fővárosban",
  "description": "Két éjszaka Ammanban: a Fellegvár és a Héraklész-templom, a római színház, a Jordániai Múzeum, belvárosi ételek, Rainbow Street, a reptér és a petrai busz.",
  "searchIntent": "Két éjszaka Ammanban: a Fellegvár, a római színház, a Jordániai Múzeum, belvárosi ételek, szállások, repülőtéri transzfer és a petrai busz",
  "intro": "Amman meredek dombok csoportjára épült, és ezek közül a legrégebbin, a Jabal al-Qal'án ma is egy római templom oszlopai és egy Omajjád palota állnak a belvárosi völgy fölött. Alatta a szemközti domboldalba vájták a római színházat, a Nagy Husszeini-mecset körüli utcákat sukok és hummuszpultok töltik meg, a Rainbow Street és a Jabal al-Weibdeh kávézóiból pedig éjjel a völgyön át látni a túloldalra. A legtöbb utazás itt, az Alia Királyné repülőtéren kezdődik és végződik, így az igazi kérdés az, hány éjszakát szánjon a fővárosra a déli út előtt; ez az útmutató kettőt tölt a régi dombokon és a múzeumokban.",
- "answer": "Foglaljon két éjszakát Ammanban, Jabal Ammanban vagy Jabal al-Husseinben, a belváros közelében: egy érkezési délutánt a Jordániai Múzeumra és a Rainbow Streetre, majd egy teljes napot a Fellegvárra, a római színházra és a sukokra, vagy egy [dzserasi](jordan/jerash) egynapos kirándulásra. A Fellegvár külföldi látogatóknak JOD 3, a római színház JOD 2. Ha Petra is szerepel az útvonalán, indulás előtt vegye meg online a Jordan Passt (JOD 70-től): mindkét helyszínt fedezi, és elengedi a JOD 40-es vízumdíjat, ha legalább két teljes éjszakát (három napot) az országban tölt, ahogy [beutazási útmutatónk](jordan/entry-jordan) elmagyarázza. Autó nélkül ezután a JETT 06:30-as, Abdaliból Petrába tartó buszát foglalja le.",
+ "answer": "Foglaljon két éjszakát Ammanban, Jabal Ammanban vagy Jabal al-Husseinben, a belváros közelében: egy érkezési délutánt a Jordániai Múzeumra és a Rainbow Streetre, majd egy teljes napot a Fellegvárra, a római színházra és a sukokra, vagy egy [dzserasi](jordan/jerash) egynapos kirándulásra. A Fellegvár külföldi látogatóknak JOD 3, a római színház JOD 2. Ha Petra is szerepel az útvonalán, indulás előtt vegye meg online a Jordan Passt (JOD 70-től): mindkét helyszínt fedezi, és elengedi a JOD 40-es vízumdíjat, ha legalább három éjszakát Jordániában tölt, ahogy azt az Egyesült Királyság kormánya tanácsolja (a bérlet saját oldala szerint a minimum két éjszaka, három nap); mindezt [beutazási útmutatónk](jordan/entry-jordan) magyarázza el. Autó nélkül ezután a JETT 06:30-as, Abdaliból Petrába tartó buszát foglalja le.",
  "duration": "2 éjszaka Ammanban",
  "base": "Jabal Amman vagy Jabal al-Hussein, rövid útra a belvárostól, a Fellegvártól és a római színháztól",
  "season": "Amman magasan fekszik, ezért hűvösebb a Holt-tengernél és Akabánál, a tavasz és az ősz pedig kedvez a dombjai közötti lépcsősorokon tett hosszú sétáknak. A tél esőt és olykor hideghullámot hoz, a brit kormány pedig novembertől márciusig villámárvizekre figyelmeztet. A havi képet a mikor érdemes utazni útmutatónk mutatja be.",
@@ -215,6 +215,10 @@
   {
    "label": "Beit Sitti: főzés és vacsora",
    "supports": "Reggelimenü galayet bandorával és manakíssal, csoportos foglalkozás JOD 15; 16 Mohammad Ali As-Saadi Street, Jabal Al Lweibdeh."
+  },
+  {
+   "label": "Az Egyesült Királyság külügyminisztériuma (FCDO): Jordánia beutazási feltételei",
+   "supports": "Azok a turisták, akik legalább 3 éjszakát töltenek Jordániában, érkezés előtt online igényelhetnek Jordan Passt; ára JOD 70–80, és tartalmazza a vízumdíjat."
   }
  ],
  "airport": {
@@ -243,14 +247,14 @@
    "caption": "Amman belvárosa, házai a völgy két oldalán kapaszkodnak fel a dombokra"
   }
  },
- "review": {
-  "status": "reviewed",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28"
- },
  "experience": {
   "text": "2018 februárjában másfél napom volt Ammanban. Azon az egy teljes napomon esett az eső, így a római színház csak az enyém volt, és a színpadról énekeltem az üres üléseknek. Utána eltettem a térképet, és sikátorokon és lépcsőkön mentem, amíg egy, a dombokra néző kilátóponthoz nem értem. Előző nap több embertől is megkérdeztem az utat a Jordániai Múzeumhoz, és nem is egyszer rossz irányba küldtek. Egy órával zárás előtt értem oda, és húsz percig egyedül álltam a holt-tengeri tekercsek előtt.",
   "alt": "Az üres ammani római színház egy esős reggelen, mögötte házak a domboldalon"
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

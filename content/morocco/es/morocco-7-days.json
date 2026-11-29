@@ -259,7 +259,7 @@
   },
   {
    "label": "KAYAK: Riyad El Cadi",
-   "supports": "Tarifa más baja en portales de reservas («Deals from», 2 huéspedes, 1 habitación): USD 180 la noche con tasas."
+   "supports": "Tarifa más baja en portales de reservas («Deals from», 2 huéspedes, 1 habitación): USD 180 la noche con comisiones."
   },
   {
    "label": "TourRadar: Shared Group 3 Day Desert Tour Marrakesh To Fes (Travel Morocco Vacation)",
@@ -333,8 +333,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

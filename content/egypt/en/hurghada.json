@@ -78,10 +78,10 @@
       "title": "Getting there: Hurghada airport and the transfer",
       "paragraphs": [
         "**Hurghada International Airport (HRG)** is on the outskirts of town and is Egypt's second-busiest airport. Around 60 flights a day by 80 airlines arrive from 160 cities, and the flight from Europe's major capitals takes about four hours; EgyptAir also flies to and from Hurghada. Uber and Careem both pick up at the airport and show the fare in the app before you confirm; Uber's rides from the airport average 18 minutes. Most hotels and tour operators also offer a transfer, so ask for its price when you book the room: El Gouna is less than 40 minutes away, and the Sahl Hasheesh resorts lie south of the airport.",
-        "If you need a visa, the simplest course is an e-visa before you travel. A visa on arrival is sold at approved airports for USD 30 in cash, valid for up to 30 days; our [entry guide](egypt/entry-egypt) explains who needs which and where it is sold. The free 15-day entry stamp for South Sinai does not cover Hurghada, which is on the mainland coast.",
+        "If you need a visa, the simplest course is an e-visa before you travel. A visa on arrival is sold at approved airports for USD 30 in cash, valid for up to 30 days. Press reports describe a change to Egypt's visa fees from January 2027 that no official Egyptian page has confirmed, so check the fee on visa2egypt.gov.eg before you pay. Our [entry guide](egypt/entry-egypt) explains who needs which and where it is sold. The free 15-day entry stamp for South Sinai does not cover Hurghada, which is on the mainland coast.",
         "Go Bus runs intercity buses, limousines and shuttles to El Gouna, and SIXT runs El Gouna's taxis and e-cabs, booked through your hotel or on 19670. For buses and flights to Cairo, Luxor and Aswan, see our [transport guide](egypt/transport-egypt)."
       ],
-      "asOf": "2026-11-28"
+      "asOf": "2026-11-29"
     },
     {
       "title": "What the boats, dives and tickets cost",
@@ -241,7 +241,7 @@
   ],
   "stayProfile": "beach",
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "photos": [
     "hurghada-1",
     "hurghada-2",
@@ -269,7 +269,7 @@
       "Consistency sweep 2026-11-28: decree 360/2025 postponement now attributed in the text to Egypt Telegraph (11 June 2026).",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes (licences checked on each Commons file page), checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/egypt.md. Blocked, never got around: whc.unesco.org (403), viator.com (403), onda-style bot walls; Sinai, Siwa/Western Desert and Marsa Alam are outside this edition by decision."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   },
@@ -411,6 +411,18 @@
       "url": "https://www.careem.com/en-EG/ride/",
       "supports": "Airport rides in Hurghada, Luxor and Port Said; upfront fares.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Egypt e-Visa Portal (Ministry of Interior): FAQ",
+      "url": "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+      "supports": "Tourist e-visa fees: single entry USD 30, multiple entries USD 65; the page announces no fee change for 2027.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Adventure Travel Trade Association (trade press report): Egypt visa fee change from January 2027",
+      "url": "https://atta.travel/resource/egypt-to-raise-single-entry-visa-fee-to-33-from-january-2027.html",
+      "supports": "Press report (24 September 2026, citing a visa news site and an Egyptian travel agents' circular) of a change to Egypt's entry visa fees from 1 January 2027; the official e-visa prices had not been updated. Cited only for the existence of the report, not for any figure.",
+      "checkedOn": "2026-11-29"
     }
   ]
 }

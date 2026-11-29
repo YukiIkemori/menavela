@@ -1,7 +1,7 @@
 {
  "lang": "fr",
  "source": "desert-camps-middle-east",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Les camps dans le désert au Moyen-Orient comparés",
  "province": "Moyen-Orient et Afrique du Nord",
  "title": "Camps dans le désert au Moyen-Orient : Wadi Rum, Wahiba, Sahara et Liwa",
@@ -73,7 +73,7 @@
    "title": "Le Désert blanc et Siwa en Égypte : laissés de côté",
    "paragraphs": [
     "Cette comparaison laisse de côté le désert Occidental égyptien, avec le Désert blanc et l'oasis de Siwa, parce que des gouvernements y restreignent les voyages dans le désert ou mettent en garde contre eux. Le Royaume-Uni déconseille tout voyage non essentiel à l'ouest de la vallée du Nil et du delta du Nil. Il en excepte le Désert blanc et le Désert noir, les villes-oasis de Bahariya et de Farafra, Siwa et la route Marsa Matrouh–Siwa, mais indique que les touristes qui entrent dans les zones de Bahariya, de Farafra, du Désert blanc et du Désert noir doivent demander des permis à l'avance et faire appel à un guide officiel, et il déconseille tout voyage non essentiel sur la route fermée entre Bahariya et Siwa.",
-    "Le Canada recommande d'éviter tout voyage dans le désert Occidental à l'ouest de la route Gizeh–Louxor–Assouan–Abou Simbel ; ses exceptions sont le Désert blanc et le Désert noir, uniquement par la route des Oasis, et Siwa, uniquement par la route Marsa Matrouh–Siwa. La France déconseille formellement les déplacements dans le désert en direction de la frontière libyenne, sauf dans le triangle entre Le Caire, Farafra et El Kharga, autour du Désert blanc, où elle demande une vigilance renforcée. L'Allemagne met en garde contre les voyages dans les régions reculées du Sahara, y compris les zones frontalières avec la Libye et le Soudan. Notre [guide santé et sécurité en Égypte](egypt/health-and-safety-egypt) présente les limites pour le reste du pays."
+    "Le Canada recommande d'éviter tout voyage à moins de 50 km de la frontière libyenne et dans le désert Occidental à l'ouest de la route Gizeh–Louxor–Assouan–Abou Simbel, y compris l'oasis de Dakhla. Il fait des exceptions, avec un degré élevé de prudence, pour Marsa Matrouh, uniquement par la route de Marsa Matrouh, pour le Désert blanc et le Désert noir, uniquement par la route des Oasis, pour Siwa, uniquement par la route Marsa Matrouh–Siwa, et pour les oasis de Bahariya, Farafra et Bawati, uniquement par la route des Oasis et la route Farafra–Dairout. La France déconseille formellement les déplacements dans le désert en direction de la frontière libyenne, sauf dans le triangle entre Le Caire, Farafra et El Kharga, autour du Désert blanc, où elle demande une vigilance renforcée. L'Allemagne met en garde contre les voyages dans les régions reculées du Sahara, y compris les zones frontalières avec la Libye et le Soudan. Notre [guide santé et sécurité en Égypte](egypt/health-and-safety-egypt) présente les limites pour le reste du pays."
    ]
   },
   {
@@ -276,7 +276,7 @@
   },
   {
    "label": "Gouvernement du Canada : conseils aux voyageurs et avertissements, Égypte",
-   "supports": "Éviter tout voyage dans le désert Occidental à l'ouest de la route Gizeh–Louxor–Assouan–Abou Simbel ; exceptions : le Désert blanc et le Désert noir uniquement par la route des Oasis, Siwa uniquement par la route Marsa Matrouh–Siwa, Bahariya, Farafra et Bawati uniquement par la route des Oasis et la route Farafra–Dairout."
+   "supports": "Éviter tout voyage à moins de 50 km de la frontière avec la Libye et dans le désert Occidental à l'ouest de la route Gizeh–Louxor–Assouan–Abou Simbel, y compris l'oasis de Dakhla ; exceptions, avec un degré élevé de prudence : Marsa Matrouh uniquement par la route de Marsa Matrouh, le Désert blanc et le Désert noir uniquement par la route des Oasis, Siwa uniquement par la route Marsa Matrouh–Siwa, Bahariya, Farafra et Bawati uniquement par la route des Oasis et la route Farafra–Dairout."
   },
   {
    "label": "France Diplomatie : Égypte, sécurité",
@@ -310,8 +310,9 @@
   }
  },
  "review": {
-  "status": "translated",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)"
+  "status": "reviewed",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

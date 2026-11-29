@@ -76,11 +76,13 @@ READERS = json.loads((SITE / 'readers.json').read_text())
 # Calendar rows that also get schema.org Event JSON-LD (attendable events at a named place; see the file's note).
 EVENT_ROWS = json.loads((SITE / 'event-markup.json').read_text())['rows']
 # ISO 3166-1 alpha-2 code per country slug, for PostalAddress.addressCountry in structured data.
-COUNTRY_ISO = {'uae': 'AE', 'oman': 'OM', 'jordan': 'JO', 'egypt': 'EG', 'morocco': 'MA', 'turkey': 'TR'}
+COUNTRY_ISO = {'uae': 'AE', 'oman': 'OM', 'jordan': 'JO', 'egypt': 'EG', 'morocco': 'MA', 'turkey': 'TR',
+               'saudi-arabia': 'SA', 'qatar': 'QA', 'bahrain': 'BH'}
 ORIGIN = 'https://menavela.com'
-SLUGS = ['uae', 'oman', 'jordan', 'egypt', 'morocco', 'turkey']
-CITIES = [['Dubai', 'Abu Dhabi', 'Sharjah'], ['Muscat', 'Nizwa', 'Wahiba Sands'], ['Petra', 'Amman', 'Wadi Rum'], ['Cairo', 'Luxor', 'Aswan'], ['Marrakesh', 'Fes', 'Chefchaouen'], ['Istanbul', 'Cappadocia', 'Antalya']]
-COLORS = ['#b8484f', '#2f6f8f', '#a65f38', '#8c6f1f', '#547c64', '#985582']
+SLUGS = ['uae', 'oman', 'jordan', 'egypt', 'morocco', 'turkey', 'saudi-arabia', 'qatar', 'bahrain']
+CITIES = [['Dubai', 'Abu Dhabi', 'Sharjah'], ['Muscat', 'Nizwa', 'Wahiba Sands'], ['Petra', 'Amman', 'Wadi Rum'], ['Cairo', 'Luxor', 'Aswan'], ['Marrakesh', 'Fes', 'Chefchaouen'], ['Istanbul', 'Cappadocia', 'Antalya'],
+          ['Riyadh', 'AlUla', 'Jeddah'], ['Doha', 'Al Zubarah', 'Khor Al Adaid'], ['Manama', 'Muharraq', 'Qal’at al-Bahrain']]
+COLORS = ['#b8484f', '#2f6f8f', '#a65f38', '#8c6f1f', '#547c64', '#985582', '#3b796f', '#844969', '#ae6548']
 POLICY = json.loads((SITE / 'country-policy.json').read_text())
 COUNTRY_STATES = POLICY.get('countries', {})
 if set(COUNTRY_STATES) != set(SLUGS):

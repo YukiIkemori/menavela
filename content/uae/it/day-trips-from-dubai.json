@@ -5,7 +5,7 @@
  "name": "Gite in giornata da Dubai",
  "province": "Dubai, Abu Dhabi, Sharjah, Fujairah e Ras Al Khaimah",
  "title": "Gite in giornata da Dubai: Abu Dhabi, Sharjah, Hatta, Al Ain e le coste",
- "description": "Sette gite in giornata da Dubai in autobus, treno o auto: Abu Dhabi, Sharjah, Hatta, Al Ain, la costa orientale, il Jebel Jais e il deserto, con le tariffe.",
+ "description": "Sette gite in giornata da Dubai in autobus, treno o auto: Abu Dhabi, Sharjah, Hatta, Al Ain, costa orientale, Jebel Jais e deserto, con tariffe e cosa sta in un giorno.",
  "searchIntent": "migliori gite in giornata da Dubai senza auto: gita da Dubai ad Abu Dhabi in autobus o in treno, Sharjah da Dubai, autobus per Hatta, Al Ain, Fujairah e Khor Fakkan, Jebel Jais, safari nel deserto, quanto dura e quanto costa ciascuna",
  "intro": "Dubai si trova al centro di un paese piccolo, e la maggior parte degli Emirati Arabi Uniti è a meno di due ore di distanza. Un autobus da AED 12 raggiunge i musei di Sharjah. Con AED 25 si paga il viaggio fino alla moschea di marmo bianco di Abu Dhabi o fino a un kayak su un lago di montagna a Hatta. Un nuovo treno attraversa i monti Hajar fino al Golfo dell'Oman in 69 minuti. Questa guida mette in ordine di preferenza le gite in giornata che potete fare da un hotel di [Dubai](uae/dubai), spiega come raggiungere ciascuna senza auto e dice con franchezza quali luoghi meritano invece una notte.",
  "answer": "Per una sola gita in giornata, scegliete Abu Dhabi: l'autobus E101 da Ibn Battuta costa AED 25 a tratta e impiega circa 1 ora e 45 minuti, e la giornata basta per la Grande Moschea Sheikh Zayed (AED 10, da prenotare online) e un'altra attrazione. Per mezza giornata, prendete l'autobus da AED 12 per il quartiere antico e i musei di Sharjah, in qualsiasi giorno tranne il venerdì mattina. Per la montagna, salite sull'Hatta Express da AED 25 dal Dubai Mall e andate in kayak sul lago della diga; andateci tra ottobre e l'inizio di maggio. Al Ain, la costa orientale e il Jebel Jais sono giornate lunghe, con due ore o più di viaggio per tratta, e rendono di più con una notte. Liwa e l'Oman non sono gite in giornata.",
@@ -372,8 +372,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

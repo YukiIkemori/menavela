@@ -1,7 +1,7 @@
 {
  "lang": "no",
  "source": "desert-camps-middle-east",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Ørkenleirer i Midtøsten sammenlignet",
  "province": "Midtøsten og Nord-Afrika",
  "title": "Ørkenleirer i Midtøsten sammenlignet: Wadi Rum, Wahiba, Sahara og Liwa",
@@ -73,7 +73,7 @@
    "title": "Den hvite ørkenen og Siwa i Egypt: utelatt",
    "paragraphs": [
     "Denne sammenligningen utelater Vestørkenen i Egypt, med Den hvite ørkenen og oasen Siwa, fordi myndighetene begrenser eller advarer mot ørkenreiser der. Storbritannia fraråder alle reiser som ikke er strengt nødvendige, til området vest for Nildalen og Nildeltaet. Landet unntar Den hvite og Den svarte ørkenen, oasebyene Bahariya og Farafra, Siwa og veien Marsa Matruh–Siwa, men sier at turister som reiser inn i områdene Bahariya, Farafra, Den hvite ørkenen og Den svarte ørkenen, må søke om tillatelse på forhånd og bruke en offisiell guide, og det fraråder alle reiser som ikke er strengt nødvendige, på den stengte veien mellom Bahariya og Siwa.",
-    "Canada fraråder alle reiser til Vestørkenen vest for veien Giza–Luxor–Aswan–Abu Simbel; unntakene er Den hvite og Den svarte ørkenen, bare via Oaseveien, og Siwa, bare via veien Marsa Matruh–Siwa. Frankrike fraråder formelt reiser i ørkenen i retning grensen mot Libya, unntatt i triangelet mellom Kairo, Farafra og El Kharga, rundt Den hvite ørkenen, der landet ber om skjerpet årvåkenhet. Tyskland advarer mot reiser til avsidesliggende områder i Sahara, inkludert grenseområdene mot Libya og Sudan. [Guiden vår om helse og sikkerhet i Egypt](egypt/health-and-safety-egypt) går gjennom grensene for resten av landet."
+    "Canada fraråder alle reiser innenfor 50 km fra grensen mot Libya og til Vestørkenen vest for veien Giza–Luxor–Aswan–Abu Simbel, inkludert oasen Dakhla. Med stor forsiktighet gjør landet unntak for Marsa Matruh, bare via Marsa Matruh-veien, Den hvite og Den svarte ørkenen, bare via Oaseveien, Siwa, bare via veien Marsa Matruh–Siwa, og oasene Bahariya, Farafra og Bawati, bare via Oaseveien og veien Farafra–Dairut. Frankrike fraråder formelt reiser i ørkenen i retning grensen mot Libya, unntatt i triangelet mellom Kairo, Farafra og El Kharga, rundt Den hvite ørkenen, der landet ber om skjerpet årvåkenhet. Tyskland advarer mot reiser til avsidesliggende områder i Sahara, inkludert grenseområdene mot Libya og Sudan. [Guiden vår om helse og sikkerhet i Egypt](egypt/health-and-safety-egypt) går gjennom grensene for resten av landet."
    ]
   },
   {
@@ -276,7 +276,7 @@
   },
   {
    "label": "Canadas regjering: reiseråd og advarsler, Egypt",
-   "supports": "Unngå alle reiser til Vestørkenen vest for veien Giza–Luxor–Aswan–Abu Simbel; unntak: Den hvite og Den svarte ørkenen bare via Oaseveien, Siwa bare via veien Marsa Matruh–Siwa, Bahariya, Farafra og Bawati bare via Oaseveien og veien Farafra–Dairut."
+   "supports": "Unngå alle reiser innenfor 50 km fra grensen mot Libya og til Vestørkenen vest for veien Giza–Luxor–Aswan–Abu Simbel, inkludert oasen Dakhla; unntak, med stor forsiktighet: Marsa Matruh bare via Marsa Matruh-veien, Den hvite og Den svarte ørkenen bare via Oaseveien, Siwa bare via veien Marsa Matruh–Siwa, Bahariya, Farafra og Bawati bare via Oaseveien og veien Farafra–Dairut."
   },
   {
    "label": "France Diplomatie: Égypte, sécurité",
@@ -310,8 +310,9 @@
   }
  },
  "review": {
-  "status": "translated",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "status": "reviewed",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

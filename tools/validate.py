@@ -38,7 +38,10 @@ RETIRED_ARCHIVE = ROOT / POLICY.get('retiredArchive', '')
 FRONT_IMAGES = json.loads((ROOT / 'site' / 'image-licenses.json').read_text())
 GEO = {'uae': ('United Arab Emirates', (51.5, 56.4, 22.6, 26.1)), 'oman': ('Oman', (51.9, 59.9, 16.6, 26.4)),
        'jordan': ('Jordan', (34.9, 39.3, 29.2, 33.4)), 'egypt': ('Egypt', (24.7, 36.9, 22.0, 31.7)),
-       'morocco': ('Morocco', (-13.2, -1.0, 27.6, 35.95)), 'turkey': ('Türkiye', (25.6, 44.8, 35.8, 42.1))}
+       'morocco': ('Morocco', (-13.2, -1.0, 27.6, 35.95)), 'turkey': ('Türkiye', (25.6, 44.8, 35.8, 42.1)),
+       'saudi-arabia': ('Saudi Arabia', (34.5, 55.7, 16.3, 32.2)),
+       'qatar': ('Qatar', (50.7, 51.7, 24.5, 26.2)),
+       'bahrain': ('Bahrain', (50.3, 50.9, 25.5, 26.3))}
 # content/<region>/ (region-wide guides at /<lang>/<region>/<slug>/, hub /<lang>/<region>/) is checked like a public country,
 # with a bounding box over the whole region; it is not in the country policy.
 ASIA = POLICY.get('regionPages', {}).get('slug', 'middle-east')   # region-wide guides (AsiaVela's content/asia/)
