@@ -1,7 +1,7 @@
 {
  "lang": "fr",
  "source": "dubai-stopover",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Guide de l'escale à Dubaï",
  "province": "Dubaï",
  "title": "Escale à Dubaï : que faire en quelques heures, une nuit ou deux",
@@ -28,7 +28,7 @@
    "paragraphs": [
     "Si vous ne faites que changer d'avion et restez dans la zone de transit, vous ne passez pas l'immigration et vous n'avez pas besoin de visa. Le Royaume-Uni précise que votre passeport doit alors être valable au moins trois mois après la date du transit.",
     "Pour aller en ville, vous devez entrer aux EAU. Dubai Airports énumère les passeports qui obtiennent un visa gratuit à l'arrivée : ceux du Royaume-Uni, de l'Irlande, des États-Unis, du Canada, de l'Australie, de la Nouvelle-Zélande, du Japon, de la Corée du Sud, de Singapour, de la Malaisie, de la Chine, de Hong Kong, de la Russie, de la Suisse, de la Norvège, de l'Islande et des pays de l'UE, entre autres. Vous n'avez rien à remplir avant le vol. Les titulaires de ces passeports qui ont un passeport biométrique peuvent utiliser les Smart Gates au contrôle des passeports, et le passeport doit être valable au moins six mois à compter du jour de votre arrivée. Le séjour est de 30 ou de 90 jours selon la nationalité, bien plus qu'il n'en faut pour une escale ; notre [guide de l'entrée](uae/entry-uae) donne la règle pour chaque passeport et les limites douanières.",
-    "Les voyageurs munis d'un autre passeport ont besoin d'un visa avant d'atterrir. Pour une escale, les EAU ont deux visas de transit, l'un de 48 heures, qui est gratuit, et l'autre de 96 heures, qui coûte AED 50. Seules les compagnies aériennes basées aux EAU peuvent les obtenir, et elles doivent le faire avant votre voyage : demandez donc à Emirates, flydubai ou Etihad au moment de réserver. Il vous faut un passeport valable trois mois pour le visa de 48 heures ou six mois pour celui de 96 heures, et un billet de continuation vers un pays tiers. Aucun des deux visas ne peut être prolongé.",
+    "Les voyageurs munis d'un autre passeport ont besoin d'un visa avant d'atterrir. Pour une escale, les EAU ont deux visas de transit, l'un de 48 heures et l'autre de 96 heures. Le visa de 48 heures n'entraîne aucuns frais gouvernementaux, et celui de 96 heures en coûte AED 50, mais la compagnie aérienne ajoute ses propres frais. Emirates, par exemple, demande US$10 et US$49, et uniquement aux passagers qui poursuivent leur voyage avec Emirates. Seules les compagnies aériennes basées aux EAU peuvent obtenir ces visas, et elles doivent le faire avant votre voyage : demandez donc à Emirates, flydubai ou Etihad au moment de réserver. Emirates vous demande de faire la demande au moins quatre jours ouvrables avant d'atterrir. Prévoyez un passeport valable six mois. Emirates exige six mois pour les deux visas, et le service de l'immigration de Dubaï pour celui de 96 heures, même si le portail du gouvernement indique trois mois pour le visa de 48 heures. Il vous faut aussi un billet de continuation vers un pays tiers. Aucun des deux visas ne peut être prolongé.",
     "Depuis le conflit régional qui a commencé début 2026, l'Allemagne déconseille les voyages non essentiels aux EAU. Le Royaume-Uni ne le fait pas, mais il met en garde contre des annulations de vols et des fermetures de l'espace aérien à bref délai, ce qui compte surtout pour un passager qui a une correspondance à prendre. Lisez notre [guide santé et sécurité](uae/health-and-safety-uae) avant de prévoir du temps en ville, et gardez l'application de votre compagnie aérienne sur votre téléphone pour suivre les changements du vol suivant."
    ]
   },
@@ -263,6 +263,14 @@
   {
    "label": "Diyanet (Turquie) : jours religieux 2027",
    "supports": "Calendrier calculé : le Ramadan 1448 commence le 8 février 2027 ; Aïd el-Fitr le 9 mars 2027 ; Aïd el-Adha le 16 mai 2027."
+  },
+  {
+   "label": "Emirates : informations sur les visas des EAU (visas de transit)",
+   "supports": "Visa de transit de 48 heures US$10 et de 96 heures US$49, TVA comprise, valables pour un voyage avec des billets Emirates au départ de Dubaï, non prolongeables ; passeport valable au moins six mois ; demandes en ligne au moins quatre jours ouvrables internationaux avant l'arrivée ; frais non remboursables."
+  },
+  {
+   "label": "GDRFA Dubaï : délivrance d'un visa de transit de 96 heures",
+   "supports": "AED 50 plus les frais de service de la compagnie aérienne (intermédiaire) ; passeport ou document de voyage valable au moins six mois ; aucune interdiction d'entrée dans le pays."
   }
  ],
  "airport": {
@@ -289,8 +297,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

@@ -1,7 +1,7 @@
 {
  "lang": "sv",
  "source": "uae-10-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Förenade Arabemiraten på tio dagar",
  "province": "Dubai, Sharjah, Ras Al Khaimah och Abu Dhabi",
  "title": "Förenade Arabemiraten på 10 dagar: Dubai, Ras Al Khaimah, Abu Dhabi och Al Ain",
@@ -54,13 +54,13 @@
    "title": "Dag 7: direktbussen till Abu Dhabi",
    "paragraphs": [
     "RAKTA kör en direktbuss från Al Dhait till Abu Dhabi kl. **09:00, 13:00 och 17:00** för **AED 50**. Visit Ras Al Khaimah anger omkring 2,5 till 3 timmar för resan, som går längs hela kusten genom Dubai, så med bussen kl. 09:00 är du i Abu Dhabi senast tidigt på eftermiddagen. I Abu Dhabi tar du taxi till Corniche.",
-    "Promenera längs vattnet på Corniche sent på eftermiddagen och se **Qasr Al Hosn**, fortet som Abu Dhabi växte fram ur, öppet till 20:00 (från 14:00 på fredagar); biljetten till fortet kostar AED 31,5 för vuxna, och den som är under 18 år går in gratis. På kvällen tar du taxi till Qasr Al Watan, presidentpalatset, för ljusshowen Palace in Motion kl. 20:00, som är omkring 15 minuter lång; bara showen kostar från AED 25 för vuxna. [Guiden om Abu Dhabi](uae/abu-dhabi) går igenom Saadiyat, Yas Island och ett fullständigt besök på Qasr Al Watan. Sov i Abu Dhabi, natt 7."
+    "Promenera längs vattnet på Corniche sent på eftermiddagen och se **Qasr Al Hosn**, fortet som Abu Dhabi växte fram ur, öppet till 20:00 (från 14:00 på fredagar); biljetten till fortet kostar AED 31,5 för vuxna, och den som är under 18 år går in gratis. På kvällen tar du taxi till Qasr Al Watan, presidentpalatset, för ljusshowen Palace in Motion, som oftast börjar kl. 20:00 och är omkring 15 minuter lång; bara showen kostar från AED 25 för vuxna. Det blir ingen show under ramadan eller på islamiska helgdagar, så kontrollera datumet. [Guiden om Abu Dhabi](uae/abu-dhabi) går igenom Saadiyat, Yas Island och ett fullständigt besök på Qasr Al Watan. Sov i Abu Dhabi, natt 7."
    ]
   },
   {
    "title": "Dag 8: Louvren och Sheikh Zayed-moskén",
    "paragraphs": [
-    "Ta taxi till Saadiyat Island för **Louvre Abu Dhabi** när det öppnar kl. 10:00, och låt inte dag 8 infalla på en måndag, då museet är stängt. **Den som är under 18 år går in gratis**, och biljetter för vuxna säljs på museets egen webbplats. Salarna ligger under Jean Nouvels silverkupol, som är 180 meter bred och består av 7 850 stjärnor i åtta lager, vilket låter rörliga mönster av solljus falla på rummen under. Museet stänger kl. 20:00 lördag, söndag, tisdag och onsdag och kl. 22:00 torsdag och fredag.",
+    "Ta taxi till Saadiyat Island för **Louvre Abu Dhabi** när det öppnar kl. 10:00, och låt inte dag 8 infalla på en måndag, då museet är stängt. **Den som är under 18 år går in gratis**, och biljetter för vuxna säljs på museets egen webbplats. Salarna ligger under Jean Nouvels silverkupol, som är 180 meter bred och består av 7 850 stjärnor i åtta lager, vilket låter rörliga mönster av solljus falla på rummen under. Museet anger att gallerierna stänger kl. 18:30 tisdag till torsdag och kl. 20:30 fredag till söndag; kontrollera tiden för ditt datum på museets webbplats.",
     "Efter lunch åker du till **Sheikh Zayed-moskén**, så att du är där omkring 16:00 med ditt inträdespass från nätet, och stannar tills solen har gått ner. Besökare från länder utanför Förenade Arabemiraten betalar **AED 10**, och kostnadsfria guidade visningar utan förbokning går dagligen. Från lördag till torsdag är moskén öppen från 09:00 till 20:30. På fredagar är den öppen från 09:00 till 11:30 och från 14:30 till 20:30. Under ramadan gäller egna öppettider. Bär långa, löst sittande kläder ända ner till fotknölarna; kvinnor täcker håret. Sov i Abu Dhabi, natt 8."
    ]
   },
@@ -432,6 +432,10 @@
   {
    "label": "Experience Abu Dhabi (DCT Abu Dhabi): Bait Al Gahwa vid Qasr Al Hosn",
    "supports": "Allmänt inträde AED 31,5 för vuxna (18+), gratis för personer under 18 år; en biljett gäller för Qasr Al Hosn, House of Artisans och Bait Al Gahwa."
+  },
+  {
+   "label": "Louvre Abu Dhabi: besök oss",
+   "supports": "Öppet 10:00 till midnatt; gallerierna och utställningarna stänger 18:30 på vardagar och 20:30 fredag till söndag; kupolen är öppen till midnatt, sista inträde 23:00; stängt på måndagar; under 18 år gratis. (Vårt hämtverktyg fick 403; läst via ett sammanfattande hämtverktyg och omgranskningens läsning. DCT:s uppgifter på abudhabiculture.ae anger fortfarande 20:00 och 22:00.)"
   }
  ],
  "airport": {
@@ -462,9 +466,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

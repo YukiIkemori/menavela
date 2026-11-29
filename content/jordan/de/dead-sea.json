@@ -1,7 +1,7 @@
 {
  "lang": "de",
  "source": "dead-sea",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Das Tote Meer",
  "province": "Balqa und Madaba",
  "title": "Totes Meer: im Salzwasser treiben, Wadi Mujib und heiße Quellen von Ma'in",
@@ -57,7 +57,7 @@
   {
    "title": "Anreise zum Toten Meer und Weiterfahrt nach Petra",
    "paragraphs": [
-    "Zum Toten Meer fährt kein täglicher Bus: Die JETT-Strecke ab Abdali und 7th Circle für JOD 10 pro Erwachsenem hatte von Dezember 2026 bis April 2027 keine Abfahrten im Verkauf. Kommen Sie mit Mietwagen, Taxi oder Fahrdienst, auf einer Tagestour ab Amman oder mit einem Transfer, den Ihr Hotel organisiert. Die Hotels liegen auf der Straße etwa 65 km vom Flughafen Queen Alia entfernt, die Entfernung, die das Kempinski Hotel Ishtar für seine eigene Anfahrt nennt. Eine offizielle Fahrzeit ab Amman oder dem Flughafen ist nicht veröffentlicht: Prüfen Sie die Strecke vor der Abfahrt in einer Karten-App und fahren Sie so los, dass Sie bis zum frühen Nachmittag bei Tageslicht ankommen. Unser [Ratgeber zu Verkehrsmitteln](jordan/transport-jordan) beschreibt Mietwagen und Verkehrsregeln.",
+    "Zum Toten Meer fährt kein täglicher Bus: Die JETT-Strecke ab Abdali und 7th Circle für JOD 10 pro Erwachsenem hatte für Dezember 2026 keine Abfahrten im Verkauf. JETT verkauft Plätze nur etwa einen Monat im Voraus, prüfen Sie also jett.com.jo für Ihre Reisedaten. Kommen Sie mit Mietwagen, Taxi oder Fahrdienst, auf einer Tagestour ab Amman oder mit einem Transfer, den Ihr Hotel organisiert. Die Hotels liegen auf der Straße etwa 65 km vom Flughafen Queen Alia entfernt, die Entfernung, die das Kempinski Hotel Ishtar für seine eigene Anfahrt nennt. Eine offizielle Fahrzeit ab Amman oder dem Flughafen ist nicht veröffentlicht: Prüfen Sie die Strecke vor der Abfahrt in einer Karten-App und fahren Sie so los, dass Sie bis zum frühen Nachmittag bei Tageslicht ankommen. Unser [Ratgeber zu Verkehrsmitteln](jordan/transport-jordan) beschreibt Mietwagen und Verkehrsregeln.",
     "Vom Toten Meer nach [Petra](jordan/petra) sind es etwa 188 km und etwa drei Stunden: nach Süden über den Dead Sea Highway am Wadi Mujib vorbei, dann hinauf zum Desert Highway. Fahren Sie nach dem Frühstück los, damit die ganze Fahrt bei Tageslicht stattfindet. Frankreich rät außer aus zwingendem Grund von Nachtfahrten ab, besonders auf der Straße am Toten Meer. [Madaba und der Berg Nebo](jordan/madaba-and-mount-nebo) liegen am Anstieg zurück auf das Plateau und ergeben auf der Hin- oder Rückfahrt einen natürlichen halben Tag."
    ]
   },
@@ -235,6 +235,10 @@
   {
    "label": "Nachrichtenagentur Petra: Kraftstoffpreise November 2026",
    "supports": "Benzin mit Oktan 90 für November 2026 auf höchstens JOD 1,080 pro Liter begrenzt."
+  },
+  {
+   "label": "JETT: öffentliche Streckenliste (Daten des Live-Fahrplans)",
+   "supports": "Amman Daily Tours–Totes Meer und Totes Meer–Abdali mit JOD 10 aufgeführt; aufgeführte Strecken bestätigen keine Abfahrten."
   }
  ],
  "airport": {
@@ -263,15 +267,15 @@
    "caption": "Sonnenschirme an einem Strand am jordanischen Ufer des Toten Meeres"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "Im Februar 2018 fuhr ich am Morgen meiner Landung mit dem Taxi von Amman ans Tote Meer, weil für den nächsten Tag Regen vorhergesagt war. Ich nutzte den öffentlichen Amman Tourist Beach, der einen Pool, Schließfächer und Duschen hatte. Das Wasser war kühl, aber ich konnte hineingehen, und mein Körper trieb einfach, selbst mit Armen und Beinen in der Luft. Ich zahlte dafür, mit Schlamm eingerieben zu werden, und ihn im Meer abzuwaschen dauerte lange. Ein Tropfen des Wassers auf meiner Zunge war weit salziger, als ich erwartet hatte. Außerdem ließ ich meinen Schließfachschlüssel ins Meer fallen und fand ihn erst nach langem Suchen auf dem Grund; benutzen Sie also eine Tasche, die sich verschließen lässt.",
   "alt": "Yuki Ikemori treibt im Toten Meer, Arme und Füße aus dem Wasser gestreckt"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

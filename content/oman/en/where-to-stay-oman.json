@@ -74,7 +74,7 @@
     {
       "title": "Sur and Ras al Jinz: the dhow town or the turtle beach",
       "paragraphs": [
-        "Sur is the old shipbuilding town of the east coast: the dhow factory with its gallery of the craft, and the lanes and lighthouse of Al Ayjah. The night here is about the green turtles that nest at Ras al Jinz, past Ras al Hadd, which Experience Oman puts about 35 km from the centre of Sur, so choose between a town room and a room at the reserve itself.",
+        "Sur is the old shipbuilding town of the east coast: the dhow factory with its gallery of the craft, and the lanes and lighthouse of Al Ayjah. The night here is about the green turtles that nest at Ras al Jinz, past Ras al Hadd; Experience Oman puts Ras al Jinz about 35 km from the centre of Sur, so choose between a town room and a room at the reserve itself. A room at the reserve also saves the drive back to Sur in the dark after the 21:00 walk; Germany advises against driving outside Muscat in darkness.",
         "In town, **Sur Hotel** is the budget choice and **Best Western Sur** (the former Sur Plaza Hotel) the mid-range one. **Ras Al Jinz Turtle Reserve** has its own rooms at the reserve, so after the evening tour you walk back to bed instead of driving back to Sur in the dark. Its rate includes buffet breakfast, the evening and dawn turtle walks and the visitor centre, so a reserve room from USD 84 a night for two compares well with a Sur room plus the walk at OMR 12 per tourist adult. The [Sur and Ras al Jinz guide](oman/sur-and-ras-al-jinz) has the turtle visit, the tickets and the times.",
         "On day 7 the coast road takes you from Sur back to Muscat past Wadi Shab and the Bimmah Sinkhole, so no night is needed between them."
       ]
@@ -106,7 +106,7 @@
     },
     {
       "q": "Should I sleep in Sur or at Ras al Jinz?",
-      "a": "At Ras al Jinz if you want to walk back to your room after the evening turtle visit; in Sur if you want the town, the dhow yard and a cheaper room, with a drive past Ras al Hadd, about 35 km from the centre of Sur, each way."
+      "a": "At Ras al Jinz if you want to walk back to your room after the evening turtle visit; in Sur if you want the town, the dhow yard and a cheaper room, with a drive of about 35 km each way from the centre of Sur, past Ras al Hadd, to the reserve."
     },
     {
       "q": "Are Salalah and Musandam on the first-trip loop?",
@@ -307,7 +307,7 @@
     "where-to-stay-oman-4"
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "sources": [
     {
       "label": "France Diplomatie: Oman, Dernières minutes et alertes",
@@ -536,6 +536,12 @@
       "url": "https://www.kayak.com/Muscat-Hotels-Al-Bustan-Palace-Ritz-Carlton-Hotel.621686.ksp",
       "supports": "Deals from USD 237 a night, nightly with fees, 2 guests, 1 room; 5-star; against the Al Hajar mountains overlooking the Sea of Oman, on more than half a mile of beachfront; 250 rooms and suites; nearby places include the National Museum and Bait Al Zubair.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "German Federal Foreign Office: Oman travel and safety advice (German)",
+      "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/omansicherheit-204160",
+      "supports": "Higher accident risk outside greater Muscat, especially in darkness, partly because of free-roaming camels; advice to avoid driving outside Muscat in darkness (as of 29 November 2026)",
+      "checkedOn": "2026-11-29"
     }
   ],
   "review": {
@@ -548,13 +554,14 @@
       "No drive times or distances given (owner transport-oman). Germany and the US positions not stated, per the brief. offers left empty: no Viator product fits a stay guide.",
       "Photos: four approved (Mutrah Corniche hero, a Wahiba Sands camp near Bidiyah, a dhow at Al Ayjah in Sur, Nizwa souq square); contact sheets and -800 files viewed. Al Ayjah lighthouse, Mutrah Fort seaside and Al Sharaijah were already taken by other guides.",
       "Checks 2026-11-28: article_check shows only the missing factCheckedOn (left unset per the brief) and link targets of sibling guides not yet written. edition_lint: one WARN on sources[11] 'InterContinental' (the brand's own spelling, kept). Transport line reworded at the transport writer's request: transport-oman gives no airport taxi fare.",
-      "2026-11-28: shared advisory sentence updated with Germany's advice (Auswärtiges Amt, Stand 28.11.2026: Musandam exclave and the immediate Yemen border region), read with readpage.py.",
-      "Precheck claims 2026-11-28: Al Bustan Palace removed from the Mutrah picks (its own page: closed for renovation from 1 July 2026), so Mutrah and Old Muscat has two named hotels; the coordinator should choose an upper replacement with its own page. Hotel notes cut back to band and district where only booking sites describe the hotel. KAYAK rates are 'Deals from' figures, nightly with fees, 2 guests, 1 room. Auswärtiges Amt showed an Enodia bot wall in this round; the Germany clause rests on the reading by health-and-safety-oman (Stand 28.11.2026).",
+      "2026-11-28: shared advisory sentence updated with Germany's advice (Auswärtiges Amt, as of 28 November 2026: Musandam exclave and the immediate Yemen border region), read with readpage.py.",
+      "Precheck claims 2026-11-28: Al Bustan Palace removed from the Mutrah picks (its own page: closed for renovation from 1 July 2026), so Mutrah and Old Muscat has two named hotels; the coordinator should choose an upper replacement with its own page. Hotel notes cut back to band and district where only booking sites describe the hotel. KAYAK rates are 'Deals from' figures, nightly with fees, 2 guests, 1 room. Auswärtiges Amt showed an Enodia bot wall in this round; the Germany clause rests on the reading by health-and-safety-oman (as of 28 November 2026).",
       "Prechecked by Claude (Opus) on 2026-11-28: 71 claims (ok 31, fixed 13, softened 3, removed 2, unverifiable 3, general 19); voice rewritten; open: lint WARN on hotelBases[0] (two hotels) is deliberate: Al Bustan Palace is closed for renovation from 1 July 2026 (ritzcarlton.com) and no other upper-band hotel in Mutrah or Old Muscat has a readable own page, so the text sends upper-band readers to InterContinental Muscat in Shatti al Qurum; Crowne Plaza Muscat's Qurum location rests on no readable own page (ihg.com 403), so its address no longer says Qurum, but it stays in the Qurum base; camp meeting points and the camp driver (3 claims) are camps' practice with no readable camp page (as in oman-7-days); all 17 KAYAK rates re-read 2026-11-28 and equal oman-trip-cost, oman-7-days and oman-10-days; Al Bustan source dropped; notes[2]-[3] and [9] predate this precheck.",
       "Consistency sweep 2026-11-28 (Claude): camp meeting point and camp driver claims (section 4, FAQ 4) replaced by the camp-pickup DECISION sentence.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/oman.md. Unreachable from here, never got around: mwasalat.om (connection reset), nfc.om (proxy 502), rohmuscat.org.om (TLS), visitdubai/Cloudflare-walled pages."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/oman.md. Unreachable from here, never got around: mwasalat.om (connection reset), nfc.om (proxy 502), rohmuscat.org.om (TLS), visitdubai/Cloudflare-walled pages.",
+      "Re-audit fix (Claude, 2026-11-29): Sur/Ras al Jinz section: a room at the reserve saves the night drive back to Sur (Germany advises against driving outside Muscat in darkness)."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   }

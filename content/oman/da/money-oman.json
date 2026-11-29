@@ -1,7 +1,7 @@
 {
  "lang": "da",
  "source": "money-oman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Penge og betaling i Oman",
  "province": "Oman",
  "title": "Kontanter eller kort i Oman? Rial, baisa, hæveautomater og moms",
@@ -64,7 +64,7 @@
    "title": "Før du flyver hjem: bøder, regninger og told",
    "paragraphs": [
     "Gør alt op, før du rejser. Udenlandske besøgende skal betale al gæld og alle trafikbøder før afrejse. Du kan tjekke en lejebils bøder via Royal Oman Polices app eller dens onlinetjeneste til betaling af trafikforseelser. Ubetalte hotel- eller billejeregninger kan føre til bøde, fængsel eller udrejseforbud. Lægeregninger fungerer på samme måde: private klinikker beder som regel om et betydeligt depositum eller en garanti før behandling, og en besøgende, der ikke kan betale, kan blive forhindret i at rejse ud, indtil regningen er betalt. Hav dit forsikringsselskabs nødnummer med og et kort med tilstrækkelig kredit.",
-    "Kontanter, ædelmetaller eller ædelsten til en værdi af mere end OMR 6.000 skal angives i tolden, både ved ankomst og ved afrejse. Brug eller veksl overskydende baisa-mønter og små sedler i lufthavnen, før du rejser."
+    "Kontanter, ædelmetaller eller ædelsten til en værdi af OMR 6.000 eller mere, eller samme værdi i andre valutaer, skal angives i tolden, både ved ankomst og ved afrejse. Brug eller veksl overskydende baisa-mønter og små sedler i lufthavnen, før du rejser."
    ]
   }
  ],
@@ -172,7 +172,7 @@
   },
   {
    "label": "Royal Oman Police, generaldirektoratet for told: tjenester for rejsende",
-   "supports": "Angivelse af valuta, ædelmetaller eller ædelsten over 6.000 rial ved ankomst og afrejse"
+   "supports": "Rejsende angiver valuta, ihændehaverpapirer, ædelmetaller eller ædelsten over 6.000 rial, og angivelsesblanketten skal udfyldes af den, der medbringer 6.000 omanske rial eller mere eller tilsvarende; den grønne eller røde kanal gælder som angivelse; gaver op til 300 rial; 2 liter vin og 48 dåser øl for ikke-muslimer"
   },
   {
    "label": "Oman Observer: Fuel prices in Oman set to continue at October 2021 rates (1. januar 2024)",
@@ -197,6 +197,10 @@
   {
    "label": "Ooredoo Oman: Tourist Pack",
    "supports": "Tourist 5: 8 GB data, 50 lokale minutter, gyldig i 10 dage, 5 + 5 % moms; Tourist 10: 18 GB, 15 dage, 10 + 5 % moms."
+  },
+  {
+   "label": "Gov.om (Royal Oman Police): indsend en anmodning om tolddeklaration",
+   "supports": "Beløb til en værdi af OMR 6.000 eller mere, eller tilsvarende i andre valutaer, smykker eller ædelsten, oplyses ved udførsel, indførsel eller transit"
   }
  ],
  "airport": {
@@ -223,9 +227,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

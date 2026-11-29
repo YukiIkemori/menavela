@@ -8,7 +8,7 @@
  "description": "Dez dias de Rabat a Marraquexe por Chefchaouen, Fez e o Saara: cerca de MAD 9600 por pessoa no económico, 11 200 no intermédio ou 18 400 no confortável.",
  "searchIntent": "quanto custa uma viagem a Marrocos, orçamento Marrocos 10 dias, custo por dia em Marrocos, preço excursão ao deserto Fez Marraquexe, preço riad Marraquexe Fez, orçamento Marrocos para dois, preço dos bilhetes dos monumentos Marrocos, preço autocarro CTM Rabat Chefchaouen",
  "intro": "A primeira viagem clássica a Marrocos atravessa o país uma vez: uma noite em Rabat, duas na cidade azul de Chefchaouen, duas em Fez, uma excursão de três dias ao deserto de Fez a Marraquexe pelo Saara, e duas noites em Marraquexe antes do voo de regresso. Há duas coisas que decidem a conta: a excursão ao deserto, que é o maior custo individual em todos os níveis, e os riads que escolhe em Fez e em Marraquexe. Este guia calcula o preço desse percurso em três níveis a partir dos preços publicados de quartos, excursões e ementas, com refeições em todos os dias, e indica as duas tarifas que deve consultar para a sua própria data.",
- "answer": "Dez dias e nove noites em Marrocos custam cerca de **MAD 9600 por pessoa no nível económico**, **MAD 11 200 no intermédio** ou **MAD 18 400 no confortável** (cerca de EUR 870, 1020 ou 1670), para duas pessoas a partilhar um quarto, sem os voos. Isto cobre sete noites em riads em Rabat, Chefchaouen, Fez e Marraquexe, uma excursão de três dias ao deserto de Fez a Marraquexe com as suas duas noites, o autocarro para Chefchaouen, o táxi para o aeroporto de Marraquexe, os bilhetes dos principais monumentos e do Jardin Majorelle, refeições em todos os dias, um cartão SIM local e uma margem de 10%. Os dois preços-chave são a excursão partilhada de três dias ao deserto de Fez a Marraquexe, anunciada a partir de cerca de USD 274 por pessoa no TourRadar a 28 de novembro de 2026, e o autocarro da CTM de Rabat para Chefchaouen, a partir de MAD 135. Reserve primeiro a excursão ao deserto e depois os quartos em Fez e Marraquexe. Os voos de ida e volta de Londres para Casablanca acrescentam cerca de MAD 2000 a 4900 por pessoa, e há duas tarifas que dependem da sua data: o comboio do aeroporto para Rabat e o troço Chefchaouen–Fez.",
+ "answer": "Dez dias e nove noites em Marrocos custam cerca de **MAD 9600 por pessoa no nível económico**, **MAD 11 200 no intermédio** ou **MAD 18 400 no confortável** (cerca de EUR 870, 1020 ou 1670), para duas pessoas a partilhar um quarto, sem os voos. Isto cobre sete noites em riads em Rabat, Chefchaouen, Fez e Marraquexe, uma excursão de três dias ao deserto de Fez a Marraquexe com as suas duas noites, o autocarro para Chefchaouen, o táxi para o aeroporto de Marraquexe, os bilhetes dos principais monumentos e do Jardin Majorelle, refeições em todos os dias, um cartão SIM local e uma margem de 10%. Merzouga e os seus acampamentos no deserto ficam dentro da faixa de 20 km ao longo da fronteira com a Argélia em que o Canadá desaconselha todas as viagens; outros governos têm posições diferentes, por isso verifique os conselhos do seu próprio governo, o seu seguro de viagem e a localização exata do acampamento antes de reservar. Os dois preços-chave são a excursão partilhada de três dias ao deserto de Fez a Marraquexe, anunciada a partir de cerca de USD 274 por pessoa no TourRadar a 28 de novembro de 2026, e o autocarro da CTM de Rabat para Chefchaouen, a partir de MAD 135. Reserve primeiro a excursão ao deserto e depois os quartos em Fez e Marraquexe. Os voos de ida e volta de Londres para Casablanca acrescentam cerca de MAD 2000 a 4900 por pessoa, e há duas tarifas que dependem da sua data: o comboio do aeroporto para Rabat e o troço Chefchaouen–Fez.",
  "duration": "10 dias, 9 noites: Rabat 1, Chefchaouen 2, Fez 2, uma excursão ao deserto com 2 noites, Marraquexe 2",
  "base": "Rabat, Chefchaouen, Fez e Marraquexe, com o acampamento de Merzouga e a segunda noite da excursão incluídos na excursão ao deserto",
  "season": "Preços de quartos, excursões e ementas consultados a 28 de novembro de 2026",
@@ -307,7 +307,7 @@
   },
   {
    "label": "Governo do Canadá (travel.gc.ca): conselhos de viagem para Marrocos",
-   "supports": "O Canadá desaconselha todas as viagens a menos de 20 km da fronteira com a Argélia."
+   "supports": "Evitar qualquer viagem a menos de 20 km da fronteira com a Argélia (presença militar, segurança instável, a fronteira exata é difícil de localizar); a fronteira está fechada."
   }
  ],
  "airport": {
@@ -338,8 +338,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

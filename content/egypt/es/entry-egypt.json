@@ -73,7 +73,7 @@
    "title": "Aduanas: efectivo, cámaras, drones y medicamentos",
    "paragraphs": [
     "Puedes entrar o salir del país con hasta EGP 5.000 en libras egipcias. No hay límite para las divisas extranjeras, pero debes declarar a la llegada más de USD 10.000, o su equivalente; las cantidades superiores solo pueden volver a sacarse del país si se declararon. La [guía del dinero](egypt/money-egypt) explica las tarjetas, los cajeros y cuánto efectivo llevar.",
-    "Declara a la llegada los aparatos electrónicos de gran valor y los equipos de grabación. No se pueden introducir drones sin un permiso previo de la autoridad de aviación civil de Egipto: la aduana los confisca, y sus propietarios pueden ser detenidos y procesados. Sin la autorización del ministerio de telecomunicaciones, es probable que se confisquen los teléfonos por satélite, los equipos de radio y los walkie-talkies. Lo mismo se aplica a los drones de buceo, los telescopios y algunos dispositivos GPS.",
+    "Declara a la llegada los aparatos electrónicos de gran valor y los equipos de grabación. No se pueden introducir drones sin la aprobación previa del Ministerio de Defensa de Egipto. Desde una circular de aduanas de enero de 2026, la aduana no entrega un dron a nadie que no la tenga, tampoco a los viajeros particulares. Los drones sin aprobación se confiscan, y sus propietarios pueden ser detenidos y procesados. Para volarlo hace falta un permiso aparte del ministerio de aviación civil, que solo puedes solicitar después de que el Ministerio de Defensa lo haya aprobado. Sin la autorización del ministerio de telecomunicaciones, es probable que se confisquen los teléfonos por satélite, los equipos de radio y los walkie-talkies. Lo mismo se aplica a los drones de buceo, los telescopios y algunos dispositivos GPS.",
     "Lleva los medicamentos con receta en su envase original junto con la receta original, y no más de la cantidad para tres meses. Las autoridades egipcias confiscan los medicamentos estupefacientes y psicotrópicos incluso con receta, así que pregunta a tu médico por alternativas antes de viajar.",
     "Al salir de Egipto, no puedes exportar antigüedades, coral, conchas ni madera petrificada, aunque una tienda te los haya vendido abiertamente."
    ]
@@ -82,7 +82,7 @@
    "title": "Normas sanitarias en la frontera",
    "paragraphs": [
     "Egipto exige un certificado de vacunación contra la fiebre amarilla a los viajeros de nueve meses o más que lleguen de un país con riesgo de fiebre amarilla o de Eritrea, Ruanda, Somalia, Tanzania o Zambia, o que hayan pasado más de 12 horas en tránsito allí; sin él, pueden retenerte en cuarentena hasta seis días. Si llegas directamente desde Europa, no necesitas ningún certificado.",
-    "Los viajeros que lleguen de la República Democrática del Congo, Kenia, Níger o Siria deben acreditar una vacuna contra la polio administrada entre 12 meses y cuatro semanas antes de la entrada, registrada en el certificado internacional de vacunación.",
+    "Las recomendaciones de viaje de Alemania indican que los viajeros que lleguen de la República Democrática del Congo, Kenia, Níger o Siria deben acreditar una vacuna contra la polio administrada entre 12 meses y cuatro semanas antes de la entrada, registrada en el certificado internacional de vacunación. La lista cambia con los brotes de polio, y las fuentes difieren: un aviso de EgyptAir de 2024 mencionaba también Afganistán, Pakistán, Malaui, Mozambique y Madagascar, para los residentes y para los visitantes que hubieran pasado allí más de cuatro semanas. Si has pasado tiempo en un país con casos de polio, consulta la norma vigente con tu aerolínea o con una embajada egipcia antes de volar.",
     "Para las vacunas recomendadas, el calor, el agua y el seguro de viaje, consulta la [guía de salud y seguridad](egypt/health-and-safety-egypt)."
    ]
   },
@@ -180,6 +180,18 @@
   {
    "label": "Adventure Travel Trade Association (noticia de prensa del sector): cambio en la tasa del visado de Egipto a partir de enero de 2027",
    "supports": "Noticia de prensa (24 de septiembre de 2026, que cita una web de noticias sobre visados y una circular de las agencias de viajes egipcias) sobre un cambio en las tasas del visado de entrada a Egipto a partir del 1 de enero de 2027; los precios oficiales del visado electrónico no se habían actualizado. Se cita solo por la existencia de la noticia, no por ninguna cifra."
+  },
+  {
+   "label": "Autoridad de Aduanas de Egipto: circular de control de importaciones n.º 2 de 2026 (en árabe)",
+   "supports": "Con fecha de 10 de enero de 2026: la aduana no puede entregar drones a ningún ministerio, organismo, empresa ni persona privada o física salvo con la aprobación del Ministerio de Defensa; inspecciones más estrictas contra la importación ilegal."
+  },
+  {
+   "label": "Ministerio de Aviación Civil: preguntas frecuentes (en árabe)",
+   "supports": "Para traer un dron del extranjero para uso personal, hay que solicitarlo al Ministerio de Defensa (mod.gov.eg); tras su aprobación, se solicita en el centro de atención al cliente del ministerio de aviación civil un permiso de vuelo para el dron."
+  },
+  {
+   "label": "EgyptAir: requisitos sanitarios para los pasajeros (aviso de 2024)",
+   "supports": "Aviso del 3 de octubre de 2024: países con riesgo de poliovirus Afganistán, Malaui, Mozambique, Pakistán, Madagascar y RD del Congo; los residentes y los visitantes de más de 4 semanas necesitan una dosis de bOPV o IPV administrada entre 4 semanas y 12 meses antes de viajar a Egipto, registrada en un certificado internacional."
   }
  ],
  "airport": {
@@ -211,7 +223,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

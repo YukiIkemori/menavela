@@ -1,14 +1,14 @@
 {
  "lang": "cs",
  "source": "transport-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Doprava v Jordánsku",
  "province": "Ammán, Ma'án, Akaba a Balká",
  "title": "Doprava v Jordánsku: autobusy JETT, půjčení auta, dálnice a letiště",
  "description": "Po Jordánsku: autobus JETT do Petry, autem po Pouštní dálnici, Královské cestě a silnici u Mrtvého moře, letištní autobusy, taxi, aplikace a kam autobus nejede.",
  "searchIntent": "jak cestovat po Jordánsku: časy a jízdné autobusu JETT z Ammánu do Petry, půjčení auta a pravidla řízení, Pouštní dálnice vs. Královská cesta, z letiště královny Alii do Ammánu, taxi a Careem nebo Uber",
  "intro": "Jordánsko projedete autem z jednoho konce na druhý zhruba za den a jedna silnice, Pouštní dálnice, nese většinu dopravy z Ammánu na jih do Petry. Žádný osobní vlak nejezdí, takže volíte mezi půjčeným autem a autobusy JETT, s taxi a transfery na doplnění. Tento průvodce uvádí jízdní řády a jízdné JETT, tři silnice na jih s jejich vzdálenostmi, pravidla řízení a jak se dostat tam, kam JETT nejezdí: do Wadi Rum, k Mrtvému moři, do Džeraše a Madaby.",
- "answer": "Na týden, který zahrnuje Petru, Wadi Rum a Mrtvé moře, si půjčte auto na mezinárodním letišti královny Alii a jezděte jen za denního světla. Návštěvnické centrum Petry je od letiště asi 209 km, asi dvě a půl hodiny po Pouštní dálnici, a benzin s oktanovým číslem 90 stojí podle maximální ceny na listopad 2026 JOD 1,080 za litr. KAYAK tam uváděl auta střední třídy za USD 12 až 22 za den. Bez auta jeďte autobusem JETT v 06:30 z ammánského terminálu Abdali: do Petry přijíždí v 10:30 a stojí JOD 10 za místo, celkem JOD 11 za dospělého při online rezervaci na jett.com.jo, a zpět jede z Petry v 17:00. JETT do Wadi Rum nejezdí; Wadi Musu a Wadi Rum spojuje soukromý kyvadlový autobus (Rum Bus) a taxi. JETT nemá ani denní autobus k Mrtvému moři, takže tam jeďte autem nebo s jednodenním výletem.",
+ "answer": "Na týden, který zahrnuje Petru, Wadi Rum a Mrtvé moře, si půjčte auto na mezinárodním letišti královny Alii a jezděte jen za denního světla. Návštěvnické centrum Petry je od letiště asi 209 km, asi dvě a půl hodiny po Pouštní dálnici, a benzin s oktanovým číslem 90 stojí podle maximální ceny na listopad 2026 JOD 1,080 za litr. KAYAK tam uváděl auta střední třídy za USD 12 až 22 za den. Bez auta jeďte autobusem JETT v 06:30 z ammánského terminálu Abdali: do Petry přijíždí v 10:30 a stojí JOD 10 za místo, celkem JOD 11 za dospělého při online rezervaci na jett.com.jo, a zpět jede z Petry v 17:00. JETT nemá žádný autobus mezi Petrou a Wadi Rum; Wadi Musu a Wadi Rum spojuje soukromý kyvadlový autobus (Rum Bus) a taxi. JETT nemá ani denní autobus k Mrtvému moři, takže tam jeďte autem nebo s jednodenním výletem.",
  "duration": "Autobusy, půjčená auta, taxi a transfery na cestu na 7 až 10 dní z Ammánu",
  "base": "Ammán kvůli příletu a terminálům JETT; Wadi Musa (Petra), Wadi Rum a hotely u Mrtvého moře po trase",
  "season": "Od listopadu do března hrozí ve vádí bleskové povodně a sníh může v zimě uzavřít horské silnice kolem Petry.",
@@ -50,8 +50,8 @@
   {
    "title": "Z letiště královny Alii do Ammánu",
    "paragraphs": [
-    "Mezinárodní letiště královny Alii leží asi 35 km jižně od Ammánu. Autobus Sariyah Airport Express odjíždí od chodníku před příletovou halou a jezdí podle pravidelného jízdního řádu přes sedmý, šestý, pátý a čtvrtý okruh a komplex Housing Bank k Severnímu autobusovému nádraží. Podle Jordan Tourism Board odjíždějí kyvadlové autobusy z letiště na autobusové nádraží v centru každou půlhodinu. Pokud jde o jízdné a úplný jízdní řád, letiště odkazuje na vlastní web Sariyah. Pro cestující Royal Jordanian provozuje letecká společnost vlastní City Terminal Shuttle každých 30 minut ke svému terminálu u 7. okruhu za JOD 4 za cestujícího.",
-    "Letištní taxi čekají u chodníku před příletovou halou (brána 2), s přepážkou u výstupu z celnice. Jejich ceny stanovuje Komise pro regulaci pozemní dopravy a jsou vyvěšené na stanovištích taxi. Jordan Tourism Board uvádí jízdu do centra Ammánu asi za JOD 15 a 30 až 45 minut; než nastoupíte, přečtěte si ceník. Jízdu přes aplikaci si objednáte v telefonu nebo ve stánku u příletové brány 3.",
+    "Mezinárodní letiště královny Alii leží asi 35 km jižně od Ammánu. Autobus Sariyah Airport Express odjíždí od chodníku před příletovou halou a jezdí podle pravidelného jízdního řádu přes sedmý, šestý, pátý a čtvrtý okruh a komplex Housing Bank k Severnímu autobusovému nádraží. Vlastní web společnosti Sariyah uvádí jízdné JOD 3,40, které lze zaplatit kartou Visa, a jízdní řád: autobusy jezdí přes den zhruba každou půlhodinu a v pátek každou hodinu. Pro cestující Royal Jordanian provozuje letecká společnost vlastní City Terminal Shuttle každých 30 minut ke svému terminálu u 7. okruhu za JOD 4 za cestujícího.",
+    "Letištní taxi čekají u chodníku před příletovou halou (brána 2), s přepážkou u výstupu z celnice. Jejich ceny stanovuje Komise pro regulaci pozemní dopravy a jsou vyvěšené na stanovištích taxi. Zveřejněná tabulka regulátora uvádí JOD 21,50 do centra Ammánu, na Džabal Ammán a Džabal al-Husajn; tabulka je starší, proto si před nastoupením přečtěte tabuli na stanovišti. Jízdu přes aplikaci si objednáte v telefonu nebo ve stánku u příletové brány 3.",
     "Letiště leží na hlavní silnici mezi Ammánem a Akabou, takže s autem vyzvednutým tam se dostanete rovnou na Pouštní dálnici na jih, aniž byste nejdřív museli jet do města."
    ]
   },
@@ -76,8 +76,8 @@
   {
    "title": "Wadi Rum, Mrtvé moře, Džeraš a Madaba bez auta",
    "paragraphs": [
-    "**[Wadi Rum](jordan/wadi-rum).** JETT do Wadi Rum nejezdí; Wadi Musu a Wadi Rum spojuje soukromý kyvadlový autobus (Rum Bus) a taxi. Rum Bus vyzvedává u hotelů ve Wadi Musa mezi 06:00 a 06:30 a do vesnice Rum přijíždí kolem 09:00, za JOD 10 na osobu; taxi stojí JOD 40 za auto a jede asi 2 hodiny. Kempy také zajišťují soukromé transfery na 107 km dlouhou cestu, za cenu dohodnutou při rezervaci noclehu. Na příjezdové silnici se zastavte v návštěvnickém centru Wadi Rum a zaplaťte vstupné JOD 5, nebo předložte Jordan Pass. Běžná auta končí ve vesnici Rum a většina kempů v chráněné oblasti si vás tam vyzvedne vozem 4x4.",
-    "**[Mrtvé moře](jordan/dead-sea).** JETT uvádí výlet k Mrtvému moři mezi svými denními výlety z Ammánu za JOD 10 za cestu, ale do dubna 2027 na něj neprodává žádné odjezdy. Bez auta jeďte taxíkem nebo přes aplikaci, rezervujte si jednodenní výlet z Ammánu, nebo nechte transfer zajistit svůj hotel u Mrtvého moře. Místo křtu je asi 50 minut jízdy z Ammánu a 20 minut od hotelů u Mrtvého moře.",
+    "**[Wadi Rum](jordan/wadi-rum).** JETT nemá žádný autobus mezi Petrou a Wadi Rum. Uvádí linku Akaba–Wadi Rum za JOD 5, ale na prosinec 2026 na ni neměl v prodeji žádná místa, takže si své termíny ověřte na jett.com.jo. Wadi Musu a Wadi Rum spojuje soukromý kyvadlový autobus (Rum Bus) a taxi. Rum Bus vyzvedává u hotelů ve Wadi Musa mezi 06:00 a 06:30 a do vesnice Rum přijíždí kolem 09:00, za JOD 10 na osobu; taxi stojí JOD 40 za auto a jede asi 2 hodiny. Kempy také zajišťují soukromé transfery na 107 km dlouhou cestu, za cenu dohodnutou při rezervaci noclehu. Na příjezdové silnici se zastavte v návštěvnickém centru Wadi Rum a zaplaťte vstupné JOD 5, nebo předložte Jordan Pass. Běžná auta končí ve vesnici Rum a většina kempů v chráněné oblasti si vás tam vyzvedne vozem 4x4.",
+    "**[Mrtvé moře](jordan/dead-sea).** JETT uvádí výlet k Mrtvému moři mezi svými denními výlety z Ammánu za JOD 10 za cestu, ale na prosinec 2026 na něj neměl v prodeji žádné odjezdy. Své termíny si ověřte na jett.com.jo. Bez auta jeďte taxíkem nebo přes aplikaci, rezervujte si jednodenní výlet z Ammánu, nebo nechte transfer zajistit svůj hotel u Mrtvého moře. Místo křtu je asi 50 minut jízdy z Ammánu a 20 minut od hotelů u Mrtvého moře.",
     "**Džeraš a Madaba.** [Džeraš](jordan/jerash) leží asi 45 km severně od Ammánu a Madaba asi 35 km jižně, ale ani do jednoho nejezdí linka JETT. Nejjednodušší cestou do obou je jízda přes Careem nebo Uber, nebo řidič objednaný přes hotel.",
     "**Vádí v období dešťů.** Od listopadu do března mohou bleskové povodně zaplavit vádí a uzavřít silnice, zejména v Jordánském údolí a u Mrtvého moře. Než vjedete do kaňonu nebo se jím vydáte pěšky, zkontrolujte předpověď a povodňová varování úřadů."
    ]
@@ -103,7 +103,7 @@
   },
   {
    "q": "Mám si v Jordánsku půjčit auto?",
-   "a": "Ano, pokud vaše trasa zahrnuje Wadi Rum, Mrtvé moře nebo Královskou cestu, kam JETT nejezdí. KAYAK uváděl auta střední třídy na letišti královny Alii za USD 12 až 22 za den."
+   "a": "Ano, pokud vaše trasa zahrnuje Wadi Rum, Mrtvé moře nebo Královskou cestu, kde JETT nemá žádný autobus, na který byste se mohli spolehnout. KAYAK uváděl auta střední třídy na letišti královny Alii za USD 12 až 22 za den."
   },
   {
    "q": "Jak dlouho trvá jízda z Ammánu do Petry?",
@@ -111,11 +111,11 @@
   },
   {
    "q": "Jak se dostanu z letiště královny Alii do Ammánu?",
-   "a": "Jeďte autobusem Sariyah Airport Express k Severnímu autobusovému nádraží, kyvadlovým autobusem Royal Jordanian City Terminal Shuttle k 7. okruhu za JOD 4, pokud jste letěli s Royal Jordanian, letištním taxi za cenu vyvěšenou na stanovišti (asi JOD 15 do centra Ammánu, podle Jordan Tourism Board), nebo vozem z aplikace objednaným v telefonu či ve stánku u brány 3."
+   "a": "Jeďte autobusem Sariyah Airport Express k Severnímu autobusovému nádraží, kyvadlovým autobusem Royal Jordanian City Terminal Shuttle k 7. okruhu za JOD 4, pokud jste letěli s Royal Jordanian, letištním taxi za cenu vyvěšenou na stanovišti (JOD 21,50 do centra Ammánu podle tabulky regulátora), nebo vozem z aplikace objednaným v telefonu či ve stánku u brány 3."
   },
   {
    "q": "Jezdí z Petry do Wadi Rum autobus?",
-   "a": "JETT do Wadi Rum nejezdí; Wadi Musu a Wadi Rum spojuje soukromý kyvadlový autobus (Rum Bus) a taxi. Rum Bus vyzvedává u hotelů ve Wadi Musa mezi 06:00 a 06:30 a do vesnice Rum přijíždí kolem 09:00, za JOD 10 na osobu; taxi stojí JOD 40 za auto a jede asi 2 hodiny. Kempy také zajišťují soukromé transfery."
+   "a": "JETT nemá žádný autobus mezi Petrou a Wadi Rum; Wadi Musu a Wadi Rum spojuje soukromý kyvadlový autobus (Rum Bus) a taxi. Rum Bus vyzvedává u hotelů ve Wadi Musa mezi 06:00 a 06:30 a do vesnice Rum přijíždí kolem 09:00, za JOD 10 na osobu; taxi stojí JOD 40 za auto a jede asi 2 hodiny. Kempy také zajišťují soukromé transfery."
   },
   {
    "q": "Mohu v Jordánsku používat Uber nebo Careem?",
@@ -240,6 +240,18 @@
   {
    "label": "Wadi Rum Nomads: jak se dostat do Wadi Rum",
    "supports": "Rum Bus (Petra–Wadi Rum) vyzvedává u ubytování ve Wadi Musa mezi 06:00 a 06:30 a ke kanceláři ve vesnici Wadi Rum přijíždí kolem 09:00, JOD 10 na osobu; taxi Wadi Musa–Wadi Rum 2 hodiny, JOD 40 za auto."
+  },
+  {
+   "label": "Sariyah Express: Airport Express",
+   "supports": "Jízdenka JOD 3,4 pro cestující, možnost platby kartou Visa; jízdní řád na stránce; v pátek každou hodinu."
+  },
+  {
+   "label": "Komise pro regulaci pozemní dopravy: ceny letištních taxi (PDF v arabštině)",
+   "supports": "Pevná cena letištního taxi JOD 21,5 do centra, na Džabal Ammán a Džabal al-Husajn; PDF z února 2018."
+  },
+  {
+   "label": "JETT: veřejný seznam linek (data aktuálního jízdního řádu)",
+   "supports": "Linky Akaba–Wadi Rum a Wadi Rum–Akaba (JOD 5), Amman Daily Tours–Dead Sea a Dead Sea–Abdali (JOD 10); žádná linka Petra–Wadi Rum. Uvedené linky nepotvrzují odjezdy."
   }
  ],
  "airport": {
@@ -268,14 +280,14 @@
    "caption": "Žluté taxi v Ammánu"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "V únoru 2018 jsem jel autobusem JETT v 06:30 z Ammánu do Petry. Byl to obyčejný, pohodlný dálkový autobus, udělal jednu zastávku na toaletu a dorazil asi po třech hodinách, dost brzy na celý den v areálu. O dva dny později jsem jel autobusem v 16:00 zpět a do Ammánu jsem dorazil v 19:30. První ráno jsem vystoupil z letištního autobusu a rozhodl se, že těch patnáct minut do hotelu dojdu pěšky. Nedokázal jsem přejít hlavní silnice a zabloudil jsem a nakonec mě tam za 2 dináry dovezlo taxi. Od autobusové zastávky bych si vzal taxi."
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

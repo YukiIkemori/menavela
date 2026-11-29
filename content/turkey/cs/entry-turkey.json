@@ -8,7 +8,7 @@
  "description": "Které pasy vstupují do Turecka bez víza na 90 dní ze 180, kdo potřebuje e-Visa z evisa.gov.tr, pravidlo 150 dní u pasu, clo a přílet do Istanbulu.",
  "searchIntent": "Podmínky vstupu do Turecka pro držitele britských, unijních, amerických, kanadských a australských pasů: bez víza 90 dní ze 180, e-Visa na evisa.gov.tr, platnost pasu, clo a hotovost a cesta z letiště Istanbul a Sabiha Gökçen do města",
  "intro": "Vstup do Turecka závisí na třech otázkách: zda je váš pas na seznamu bezvízových zemí, zda platí dostatečně dlouho a zda se vaše cesta vejde do 90 dní v jakémkoli období 180 dní. Tento průvodce na ně odpovídá v tomto pořadí a pak popisuje clo, pravidla platná po příjezdu do země a první cestu z letiště Istanbul nebo Sabiha Gökçen do města.",
- "answer": "Držitelé pasů Spojeného království, Irska, USA, Kanady, Austrálie, Nového Zélandu a EU (kromě Kypru) nepotřebují na turistický pobyt do 90 dní žádné vízum; u většiny těchto pasů se 90 dní počítá v rámci období 180 dní. Většina ostatních cestujících žádá na evisa.gov.tr, vlastním webu ministerstva zahraničí pro e-Visa, a poplatek podle své národnosti platí online. Držitelé běžných pasů z Indie, Pákistánu a Bangladéše, kteří mají platné schengenské, americké, britské nebo irské vízum či povolení k pobytu, mohou získat jednoměsíční e-Visa pro jeden vstup, pokud splní určité podmínky. Pro 90denní pobyt musí váš pas platit 150 dní od příjezdu, pokud vaše země není na seznamu zemí, jejichž občané mohou podle ministerstva vstoupit s občanským průkazem, a ministerstvo doporučuje šest měsíců. Z letiště Istanbul stojí autobus Havaist do čtvrti Sultanahmet 8 €; ze Sabihy Gökçen jezdí do Kadıköy metro M4 za plné jízdné s kartou Istanbulkart TRY 46,20.",
+ "answer": "Držitelé pasů Spojeného království, Irska, USA, Kanady, Austrálie, Nového Zélandu a EU (kromě Kypru) nepotřebují na turistický pobyt do 90 dní žádné vízum; ministerstvo započítává každý pobyt, u každého pasu, v rámci jakéhokoli období 180 dní. Mnoho ostatních cestujících žádá na evisa.gov.tr, vlastním webu ministerstva zahraničí pro e-Visa, a poplatek podle své národnosti platí online; s některými pasy lze vízum získat jen na tureckém velvyslanectví nebo konzulátu. Držitelé běžných pasů z Indie, Pákistánu a Bangladéše, kteří mají platné schengenské, americké, britské nebo irské vízum či povolení k pobytu, mohou získat jednoměsíční e-Visa pro jeden vstup, pokud splní určité podmínky. Pro 90denní pobyt musí váš pas platit 150 dní od příjezdu, pokud vaše země není na seznamu zemí, jejichž občané mohou podle ministerstva vstoupit s občanským průkazem, a ministerstvo doporučuje šest měsíců. Z letiště Istanbul stojí autobus Havaist do čtvrti Sultanahmet 8 €; ze Sabihy Gökçen jezdí do Kadıköy metro M4 za plné jízdné s kartou Istanbulkart TRY 46,20.",
  "duration": "Plánování vstupu před rezervací; délku cesty si vyberte v průvodci první cestou",
  "base": "Přílet na letiště Istanbul (IST) nebo Sabiha Gökçen (SAW); obě jsou s městem spojena metrem a letištním autobusem",
  "season": "Pravidla platí po celý rok; než si vyberete termíny, spočítejte si dny vůči limitu 90 dní ze 180",
@@ -25,15 +25,15 @@
   {
    "title": "Kdo může vstoupit bez víza",
    "paragraphs": [
-    "Běžné pasy z těchto zemí nepotřebují na pobyt do 90 dní žádné vízum: Spojené království, Irsko, Spojené státy, Kanada, Austrálie, Nový Zéland, všechny země EU kromě Kypru, Norsko, Švýcarsko, Island, Japonsko, Jižní Korea, Singapur, Malajsie, Argentina, Brazílie a Chile. U Spojeného království, Irska, USA, Kanady, Austrálie a většiny zemí EU počítá ministerstvo těchto 90 dní v rámci období 180 dní; u Německa, Francie, Itálie, Řecka, České republiky, Dánska a Lucemburska jeho seznam žádné období neuvádí. Australské běžné pasy jsou pro turistiku a tranzit bez víza od 17. dubna 2026 a čínské běžné pasy od 2. ledna 2026.",
+    "Běžné pasy z těchto zemí nepotřebují na pobyt do 90 dní žádné vízum: Spojené království, Irsko, Spojené státy, Kanada, Austrálie, Nový Zéland, všechny země EU kromě Kypru, Norsko, Švýcarsko, Island, Japonsko, Jižní Korea, Singapur, Malajsie, Argentina, Brazílie a Chile. Obecné pravidlo ministerstva zavazuje každého návštěvníka: pobyty na vízum nebo v rámci bezvízového režimu nesmějí v jakémkoli období 180 dní dohromady přesáhnout 90 dní, a to i tam, kde jeho seznam zemí uvádí jen 90 dní. Australské běžné pasy jsou pro turistiku a tranzit bez víza od 17. dubna 2026 a čínské běžné pasy od 2. ledna 2026.",
     "Výjimka platí pro turistiku; Spojené království uvádí, že britští občané mohou přijet i služebně. Práce a studium vyžadují vízum z tureckého velvyslanectví nebo konzulátu před cestou a pobyt delší než 90 dní vyžaduje povolení k pobytu.",
-    "Tři výjimky lidi zaskočí. Kyperské pasy (Kyperské republiky) potřebují vízum, z evisa.gov.tr nebo z turecké mise. Britské pasy jiné než pas britského občana (British citizen passport), například British National Overseas, potřebují vízum z mise. A indonéské a thajské pasy umožňují 30 dní na jednu návštěvu, ruské 60."
+    "Tři výjimky lidi zaskočí. Kyperské pasy (Kyperské republiky) potřebují vízum, z evisa.gov.tr nebo z turecké mise. Britské pasy jiné než pas britského občana (British citizen passport), například British National Overseas, potřebují vízum z mise. A indonéské a thajské pasy umožňují 30 dní na jednu návštěvu, ruské 60, vždy v rámci 90 dní v jakémkoli období 180 dní."
    ]
   },
   {
    "title": "E-Visa: kdo ho potřebuje a jak o něj požádat",
    "paragraphs": [
-    "Pokud váš pas není bezvízový, požádejte o e-Visa na **evisa.gov.tr**, vlastním systému ministerstva zahraničí. Zadáte své osobní údaje, údaje z pasu a termíny cesty a poplatek podle své národnosti zaplatíte online. E-Visa se vydává online zhruba za tři minuty. Platí jen pro turistiku a obchodní cesty; o pracovní nebo studijní vízum žádáte na velvyslanectví.",
+    "Pokud váš pas není bezvízový, nejdřív si na seznamu ministerstva najděte svou národnost. S mnoha pasy lze požádat o e-Visa na **evisa.gov.tr**, vlastním systému ministerstva zahraničí. Zadáte své osobní údaje, údaje z pasu a termíny cesty a poplatek podle své národnosti zaplatíte online. E-Visa se vydává online zhruba za tři minuty. Platí jen pro turistiku a obchodní cesty; o pracovní nebo studijní vízum žádáte na velvyslanectví. S některými pasy lze vízum získat jen na tureckém velvyslanectví nebo konzulátu, s termínem rezervovaným přes systém předběžných žádostí ministerstva na visa.gov.tr: například běžné pasy Nauru tak dostávají vízum na 15 dní. Ministerstvo doporučuje žádat nejméně měsíc předem.",
     "Několik velkých skupin se kvalifikuje jen s podpůrným dokladem. Držitelé běžných pasů z Indie, Pákistánu a Bangladéše mohou získat jednoměsíční e-Visa pro jeden vstup, pokud mají platné schengenské, americké, britské nebo irské vízum či povolení k pobytu a splní určité podmínky; jinak žádají na turecké misi. Držitelé egyptských pasů mladší 15 nebo starší 45 let mohou získat e-Visa bez této podmínky, kdežto lidé ve věku 15 až 45 let potřebují stejné vízum nebo povolení a let se společností Turkish Airlines, AJet, Pegasus, EgyptAir nebo Air Cairo. Držitelé mexických a vietnamských běžných pasů mohou získat 30denní e-Visa pro jeden vstup bez podpůrného dokladu.",
     "Držitelé jihoafrických běžných pasů jsou jedinou výjimkou, kterou ministerstvo jmenuje. Získají 30denní e-Visa pro více vstupů přes dtvgroup.com.tr, nebo 90denní vízum pro více vstupů z turecké mise. Žádejte jen na oficiálním webu, který ministerstvo pro vaši národnost uvádí."
    ]
@@ -43,13 +43,13 @@
    "paragraphs": [
     "Váš pas musí platit nejméně 60 dní po skončení pobytu, který vám vízum nebo výjimka umožňuje: 150 dní ode dne příjezdu u 90denního bezvízového pobytu a 90 dní u 30denního e-Visa. Ministerstvo také doporučuje šest měsíců od příjezdu a Spojené království požaduje nejméně jednu prázdnou stránku, proto pas, který nevyhovuje, obnovte ještě před rezervací.",
     "Občané zemí, kteří mohou podle dohody Rady Evropy vstoupit s občanským průkazem, jsou z pravidla 60 dní vyňati. Seznam těchto zemí vedený ministerstvem obsahuje 21 zemí, mimo jiné Německo, Francii, Itálii, Španělsko, Nizozemsko, Belgii, Švýcarsko, Portugalsko, Řecko, Polsko, Maďarsko, Bulharsko a Rumunsko; Spojené království a Irsko na něm nejsou.",
-    "Tam, kde seznam ministerstva uvádí 90 dní v jakémkoli období 180 dní, se dny počítají v rámci tohoto období a každým novým vstupem se nenulují. Kanada upozorňuje, že po 90 dnech v zemi musíte zůstat 90 dní mimo ni, než můžete znovu vstoupit bez víza. Dbejte na to, aby vám úředník při příjezdu dal do pasu razítko."
+    "Ministerstvo uplatňuje pravidlo 90 dní v jakémkoli období 180 dní na každého návštěvníka, ať jeho seznam zemí uvádí cokoli. Dny se počítají v rámci tohoto období, každým novým vstupem se nenulují a dva pasy nedávají dva nároky. Kanada upozorňuje, že po 90 dnech v zemi musíte zůstat 90 dní mimo ni, než můžete znovu vstoupit bez víza. Dbejte na to, aby vám úředník při příjezdu dal do pasu razítko."
    ]
   },
   {
    "title": "Clo: hotovost, léky a starožitnosti",
    "paragraphs": [
-    "Hotovosti můžete dovézt, kolik chcete. Při odjezdu ji přihlaste celníkovi, pokud vezete více než TRY 25 000 v lirách nebo více než 10 000 € či jejich protihodnotu v zahraniční hotovosti; pod těmito částkami se nic nepřihlašuje. Oba limity se nesčítají: celníci počítají vaše liry a zahraniční hotovost dohromady vůči limitu a pro kombinaci neuvádějí žádnou samostatnou částku, takže pokud vezete liry i zahraniční hotovost, bezpečné je při odjezdu přihlásit všechno. Za nepřihlášenou hotovost nad limit hrozí pokuta.",
+    "Hotovosti na cestu můžete dovézt, kolik chcete. Hotovost určená ke splacení osobního dluhu nebo dovážená jako dar, příspěvek, věno či dědictví smí být dovezena jen přes banku a celníci se mohou ptát, odkud vaše hotovost pochází. Při odjezdu ji přihlaste celníkovi, pokud vezete více než TRY 185 000 v lirách nebo více než 10 000 € či jejich protihodnotu v zahraniční hotovosti. Limit pro liry byl v březnu 2025 zvýšen z TRY 25 000, ale některé celní stránky stále uvádějí starou částku; přihlášení nic nestojí. Oba limity se nesčítají: celníci počítají vaše liry a zahraniční hotovost dohromady vůči limitu a pro kombinaci neuvádějí žádnou samostatnou částku, takže pokud vezete liry i zahraniční hotovost, bezpečné je při odjezdu přihlásit všechno. Za nepřihlášenou hotovost nad limit hrozí pokuta.",
     "Léky pro vlastní léčbu si přivezte v přiměřeném množství s receptem nebo lékařskou zprávou, kterou musíte celníkům ukázat. Dárky a zboží koupené v zahraničí jsou osvobozeny od cla do 430 € na cestujícího, u dětí mladších 15 let do 150 €.",
     "Starožitnosti nechte být. Jejich nákup nebo vývoz je nezákonný, některé předměty legálně prodávané v obchodech nelze ze země vyvézt a trestem může být odnětí svobody na 5 až 12 let. U každého koberce nebo staře vypadajícího předmětu, který koupíte, si schovejte účtenku a doklady z obchodu."
    ]
@@ -67,7 +67,7 @@
    "paragraphs": [
     "Většina dálkových letů přistává na letišti Istanbul (IST), severozápadně od města u Černého moře. Do města vedou tři cesty: autobus Havaist, metro M11 a taxi s taxametrem. Autobus ani taxi nemají pevnou dobu jízdy, protože oba závisí na provozu.",
     "Letištní autobus **Havaist** je se zavazadly nejjednodušší. Odjíždí z dopravního podlaží −2 na 11 linkách; linka do čtvrti Sultanahmet stojí 8 €, placených kartou ve voze, a jede přes Şişhane a přístaviště Eminönü do Çatladıkapı na okraji Sultanahmetu. Další linky jezdí na Taksim, do Beşiktaşe a do Kadıköy.",
-    "**Metro M11** odjíždí zpod terminálu. Kupte si kartu Istanbulkart (TRY 165 za kartu) a nabijte ji. Jeďte M11 na východ do Gayrettepe a tam přestupte na zbytek sítě metra; od 20. června 2026 jezdí linka z letiště také na západ do Halkalı. M11 účtuje podle počtu stanic, od TRY 37,40 do TRY 73,19: turniket strhne nejvyšší jízdné a při výstupu vrátí rozdíl. Na zbytku sítě je plné jízdné TRY 46,20.",
+    "**Metro M11** odjíždí zpod terminálu. Kupte si kartu Istanbulkart (TRY 165 za kartu) a nabijte ji. Jeďte M11 na východ do Gayrettepe a tam přestupte na zbytek sítě metra; od 20. června 2026 jezdí linka z letiště také na západ do Halkalı. M11 účtuje podle počtu stanic, od TRY 37,40 do TRY 73,19: turniket při vstupu strhne nejvyšší jízdné. Město rozdíl vrací jen na personalizovanou kartu Istanbulkart, takže na kartě koupené na letišti počítejte s nejvyšším jízdným. Na zbytku sítě je plné jízdné TRY 46,20.",
     "**Taxíky** čekají před příletovou halou a jezdí podle taxametru: podle sazebníku městské rady platného od 20. července 2026 začíná běžné taxi na TRY 71,94 a přidává TRY 47,92 za kilometr, s minimem TRY 230. [Průvodce dopravou](turkey/transport-turkey) popisuje navazující vnitrostátní lety."
    ]
   },
@@ -91,11 +91,11 @@
  "faqs": [
   {
    "q": "Potřebuji jako občan Spojeného království, USA nebo EU do Turecka vízum?",
-   "a": "Ne, na turistický pobyt do 90 dní ne. U britských, amerických a většiny unijních pasů počítá ministerstvo 90 dní v rámci období 180 dní. Spojené království, USA, Kanada, Irsko, Austrálie a všechny země EU kromě Kypru jsou na bezvízovém seznamu tureckého ministerstva zahraničí."
+   "a": "Ne, na turistický pobyt do 90 dní ne. U každého pasu počítá ministerstvo 90 dní v rámci jakéhokoli období 180 dní. Spojené království, USA, Kanada, Irsko, Austrálie a všechny země EU kromě Kypru jsou na bezvízovém seznamu tureckého ministerstva zahraničí."
   },
   {
    "q": "Kde mám požádat o turecké e-Visa?",
-   "a": "Na evisa.gov.tr, vlastním systému tureckého ministerstva zahraničí. Vyplníte formulář a poplatek podle své národnosti zaplatíte online; e-Visa se vydává zhruba za tři minuty. Držitelé jihoafrických pasů používají dtvgroup.com.tr, web, který pro ně ministerstvo uvádí."
+   "a": "Na evisa.gov.tr, vlastním systému tureckého ministerstva zahraničí. Vyplníte formulář a poplatek podle své národnosti zaplatíte online; e-Visa se vydává zhruba za tři minuty. Držitelé jihoafrických pasů používají dtvgroup.com.tr, web, který pro ně ministerstvo uvádí. Některé pasy nemohou e-Visa použít a potřebují vízum z turecké mise, proto si nejdřív ověřte svůj pas na seznamu ministerstva."
   },
   {
    "q": "Jak dlouho musí být můj pas pro Turecko platný?",
@@ -111,7 +111,7 @@
   },
   {
    "q": "Kolik hotovosti mohu vyvézt z Turecka?",
-   "a": "Bez přihlášení až TRY 25 000 v lirách nebo 10 000 € či jejich protihodnotu v zahraniční hotovosti. Nad kteroukoli z těchto částek ji při odjezdu přihlaste celníkům. Oba limity se nesčítají: celníci počítají liry a zahraniční hotovost dohromady, takže pokud vezete obojí, bezpečné je ji přihlásit."
+   "a": "Bez přihlášení až TRY 185 000 v lirách nebo 10 000 € či jejich protihodnotu v zahraniční hotovosti. Některé celní stránky stále uvádějí starý limit pro liry TRY 25 000. Nad kteroukoli z těchto částek hotovost při odjezdu přihlaste celníkům. Oba limity se nesčítají: celníci počítají liry a zahraniční hotovost dohromady, takže pokud vezete obojí, bezpečné je přihlásit všechno."
   },
   {
    "q": "Jak se dostanu z letiště Istanbul do čtvrti Sultanahmet?",
@@ -124,7 +124,7 @@
  "sources": [
   {
    "label": "Ministerstvo zahraničních věcí Turecké republiky: vízové informace pro cizince",
-   "supports": "Systém e-Visa na evisa.gov.tr (spuštěn 17. dubna 2013, zhruba tři minuty, platba online, jen turistika nebo obchod, poplatky zveřejňuje ministerstvo); doporučení mít pas platný šest měsíců od příjezdu; zákon 6458 čl. 7.1b vyžadující platnost 60 dní po délce pobytu, s příklady 150 dní a 90 dní a s výjimkou pro země s občanskými průkazy; vízové pravidlo podle národnosti, včetně 90 dní v jakémkoli období 180 dní pro běžné pasy Spojeného království (turistika), Irska, USA, Kanady, Austrálie (turistika a tranzit), Rakouska, Belgie, Nizozemska, Španělska, Portugalska, Polska, Norska, Chorvatska a 90 dní v rámci 180 pro Švédsko, Finsko a Maďarsko; až 90 dní pro Německo, Francii, Itálii, Řecko, Českou republiku, Dánsko, Švýcarsko, Nový Zéland, Japonsko, Jižní Koreu, Singapur, Malajsii, Argentinu a Brazílii; Čína bez víza 90 dní ze 180 od 2. ledna 2026; Indonésie a Thajsko 30 dní, Rusko 60 dní; pasy BNO, British Subject a British Protected Person vyžadují vízum z mise; jednoměsíční e-Visa pro jeden vstup pro Indii, Pákistán a Bangladéš s platným schengenským, americkým, britským nebo irským vízem či povolením k pobytu; egyptské podmínky věku a aerolinek; Mexiko a Vietnam 30denní e-Visa pro jeden vstup; Jihoafrická republika e-Visa přes dtvgroup.com.tr nebo 90denní víza pro více vstupů z misí; pracovní a studijní víza z misí. Kyperské pasy (Správa kyperských Řeků) vyžadují vízum z evisa.gov.tr nebo z mise; Chile, Island, Lichtenštejnsko a Lucembursko bez víza do 90 dní. Občanské průkazy uvedené pro bulharské a rumunské občany a pro Nory cestující z Norska za turistikou; s platným vízem není do 90 dní potřeba povolení k pobytu."
+   "supports": "Systém e-Visa na evisa.gov.tr (spuštěn 17. dubna 2013, zhruba tři minuty, platba online, jen turistika nebo obchod, poplatky zveřejňuje ministerstvo); doporučení mít pas platný šest měsíců od příjezdu; zákon 6458 čl. 7.1b vyžadující platnost 60 dní po délce pobytu, s příklady 150 dní a 90 dní a s výjimkou pro země s občanskými průkazy; vízové pravidlo podle národnosti, včetně 90 dní v jakémkoli období 180 dní pro běžné pasy Spojeného království (turistika), Irska, USA, Kanady, Austrálie (turistika a tranzit), Rakouska, Belgie, Nizozemska, Španělska, Portugalska, Polska, Norska, Chorvatska a 90 dní v rámci 180 pro Švédsko, Finsko a Maďarsko; až 90 dní pro Německo, Francii, Itálii, Řecko, Českou republiku, Dánsko, Švýcarsko, Nový Zéland, Japonsko, Jižní Koreu, Singapur, Malajsii, Argentinu a Brazílii; Čína bez víza 90 dní ze 180 od 2. ledna 2026; Indonésie a Thajsko 30 dní, Rusko 60 dní; pasy BNO, British Subject a British Protected Person vyžadují vízum z mise; jednoměsíční e-Visa pro jeden vstup pro Indii, Pákistán a Bangladéš s platným schengenským, americkým, britským nebo irským vízem či povolením k pobytu; egyptské podmínky věku a aerolinek; Mexiko a Vietnam 30denní e-Visa pro jeden vstup; Jihoafrická republika e-Visa přes dtvgroup.com.tr nebo 90denní víza pro více vstupů z misí; pracovní a studijní víza z misí. Kyperské pasy (Správa kyperských Řeků) vyžadují vízum z evisa.gov.tr nebo z mise; Chile, Island, Lichtenštejnsko a Lucembursko bez víza do 90 dní. Občanské průkazy uvedené pro bulharské a rumunské občany a pro Nory cestující z Norska za turistikou; s platným vízem není do 90 dní potřeba povolení k pobytu. Nauru: držitelé běžných pasů dostávají víza na 15 dní na tureckých diplomatických zastoupeních v zahraničí."
   },
   {
    "label": "Britské ministerstvo zahraničí (FCDO): podmínky vstupu do Turecka",
@@ -168,7 +168,7 @@
   },
   {
    "label": "Ministerstvo obchodu, celní dohled: časté otázky (turecky)",
-   "supports": "Cestující, kteří vyvážejí více než TRY 25 000 v turecké měně nebo více než 10 000 EUR či jejich protihodnotu v zahraniční hotovosti, je musí přihlásit celníkovi, menší částky přihlašovat netřeba a obě částky nelze vyvézt společně; léky pro vlastní léčbu v přiměřeném množství se zprávou nebo receptem; dárky do 430 EUR bez cla (150 EUR do 15 let); červený a zelený kanál."
+   "supports": "Stále uvádí TRY 25 000 v turecké měně (nahrazeno rozhodnutím 9595) a 10 000 EUR či jejich protihodnotu v zahraniční hotovosti jako hranice pro přihlášení při výjezdu; obě částky nelze vyvézt společně; z přihlášené hotovosti se neplatí žádný poplatek ani daň; za nepřihlášenou hotovost hrozí pokuta; hotovost na osobní dluhy, dary, příspěvky, věno, dědictví, majetek migrantů a zahraniční půjčky smí být dovezena jen přes banky; úředníci se mohou ptát na výši a původ hotovosti; léky pro vlastní léčbu v přiměřeném množství se zprávou nebo receptem."
   },
   {
    "label": "İstanbulkart: poplatky a limity (turecky)",
@@ -201,6 +201,14 @@
   {
    "label": "Ministerstvo zahraničních věcí Turecké republiky: země, jejichž občané mohou do Turecka vstoupit s občanským průkazem",
    "supports": "Těchto 21 zemí: Německo, Belgie, Francie, Gruzie, Nizozemsko, Španělsko, Švýcarsko, Itálie, Severokyperská turecká republika, Lichtenštejnsko, Lucembursko, Malta, Portugalsko, Ukrajina, Řecko, Polsko, Bulharsko, Maďarsko, Moldavsko, Ázerbájdžán a Rumunsko."
+  },
+  {
+   "label": "Ministerstvo zahraničních věcí Turecké republiky: obecné informace o tureckých vízech",
+   "supports": "Délka pobytu na vízum nebo v rámci osvobození od víz nesmí v každém období 180 dní přesáhnout 90 dní, závazné pro všechny cizince; dva pasy nedávají dva pobyty po 90 dnech; návštěvníci bez osvobození získávají víza nebo si rezervují konzulární termín přes visa.gov.tr; žádejte nejméně měsíc předem."
+  },
+  {
+   "label": "Ministerstvo financí a pokladu: rozhodnutí č. 32 o ochraně hodnoty turecké měny, konsolidované znění (turecky, PDF)",
+   "supports": "Čl. 3 písm. d): na tureckou měnu nad TRY 185 000 vyváženou do zahraničí se vztahují pravidla ministerstva; poznámka pod čarou: prezidentské rozhodnutí 9595 ze 14. března 2025 (Úřední věstník z 15. března 2025) nahradilo „TRY 25 000“ částkou „TRY 185 000“. Čl. 4 písm. a): dovoz a vývoz cizí měny je volný."
   }
  ],
  "airport": {
@@ -208,17 +216,17 @@
   "onward": "Letištní autobusy Havaist jezdí do města z podlaží −2 na 11 linkách, mimo jiné linka do čtvrti Sultanahmet za 8 €, a metro M11 jezdí do Gayrettepe, kde přestoupíte na městské metro. Letiště Sabiha Gökçen (SAW) na asijské straně má vlastní stanici metra M4 do Kadıköy."
  },
  "photos": {
-  "entry-turkey-1": {
-   "alt": "Světlá odletová hala pro mezinárodní lety na letišti Istanbul s vysokým stropem, ostrůvky odbavovacích přepážek a cestujícími",
-   "caption": "Odletová hala pro mezinárodní lety na letišti Istanbul (IST)"
-  },
   "entry-turkey-4": {
    "alt": "Zakřivená střecha a prosklené průčelí terminálu letiště Istanbul při pohledu ze silnice před ním",
    "caption": "Terminál letiště Istanbul (IST), kde přistává většina dálkových letů"
   },
-  "entry-turkey-2": {
-   "alt": "Klenutá střecha haly terminálu na letišti Sabiha Gökçen s transparenty destinací zavěšenými nad halou",
-   "caption": "Interiér terminálu na letišti Sabiha Gökçen (SAW), istanbulském letišti na asijské straně"
+  "entry-turkey-5": {
+   "alt": "Auta a žluté taxi na příjezdové silnici k letišti Istanbul, pod modrými tabulemi pro odlety a přílety",
+   "caption": "Silnice k letišti Istanbul (IST) s tabulemi pro odlety a přílety"
+  },
+  "entry-turkey-6": {
+   "alt": "Eskalátory vedoucí dolů k otevřenému vchodu do stanice metra na letišti Sabiha Gökçen, v pozadí terminál",
+   "caption": "Otevřený vchod do stanice metra M4 na letišti Sabiha Gökçen (SAW)"
   },
   "entry-turkey-3": {
    "alt": "Budky pasové kontroly na letišti Antalya",
@@ -227,9 +235,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

@@ -1,7 +1,7 @@
 {
  "lang": "sv",
  "source": "money-oman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Pengar och betalningar i Oman",
  "province": "Oman",
  "title": "Kontant eller kort i Oman? Rial, baisa, bankomater och moms",
@@ -64,7 +64,7 @@
    "title": "Innan du flyger hem: böter, räkningar och tull",
    "paragraphs": [
     "Gör upp allt innan du åker. Utländska besökare måste betala alla skulder och trafikböter före avresan. Du kan kontrollera böter på en hyrbil via Royal Oman Polices app eller dess onlinetjänst för betalning av trafikförseelser. Obetalda hotell- eller hyrbilsräkningar kan leda till böter, fängelse eller att du hindras från att lämna landet. Sjukvårdsräkningar fungerar på samma sätt: privata kliniker begär oftast en betydande deposition eller en garanti före behandling, och en besökare som inte kan betala kan hindras från att lämna landet tills räkningen är betald. Ha med dig ditt försäkringsbolags nödnummer och ett kort med tillräckligt kreditutrymme.",
-    "Kontanter, ädelmetaller eller ädelstenar till ett värde av mer än OMR 6 000 måste deklareras i tullen, både vid ankomst och vid avresa. Gör av med eller växla överblivna baisamynt och små sedlar på flygplatsen innan du reser."
+    "Kontanter, ädelmetaller eller ädelstenar till ett värde av OMR 6 000 eller mer, eller samma värde i andra valutor, måste deklareras i tullen, både vid ankomst och vid avresa. Gör av med eller växla överblivna baisamynt och små sedlar på flygplatsen innan du reser."
    ]
   }
  ],
@@ -172,7 +172,7 @@
   },
   {
    "label": "Royal Oman Police, generaldirektoratet för tull: tjänster för resenärer",
-   "supports": "Deklaration av valuta, ädelmetaller eller ädelstenar till ett värde över 6 000 rial vid ankomst och avresa"
+   "supports": "Resenärer deklarerar valuta, innehavarpapper, ädelmetaller eller ädelstenar över 6 000 rial, och deklarationsblanketten måste fyllas i av den som har med sig 6 000 omanska rial eller mer eller motsvarande; den gröna eller röda filen räknas som deklaration; gåvor upp till 300 rial; 2 liter vin och 48 burkar öl för icke-muslimer"
   },
   {
    "label": "Oman Observer: Bensinpriserna i Oman ligger kvar på oktober 2021-nivå (1 januari 2024)",
@@ -197,6 +197,10 @@
   {
    "label": "Ooredoo Oman: Tourist Pack",
    "supports": "Tourist 5: 8 GB data, 50 lokala minuter, giltigt i 10 dagar, 5 + 5 % moms; Tourist 10: 18 GB, 15 dagar, 10 + 5 % moms."
+  },
+  {
+   "label": "Gov.om (Royal Oman Police): lämna in en begäran om tulldeklaration",
+   "supports": "Belopp värda 6 000 OMR eller mer, eller motsvarande i andra valutor, smycken eller ädelstenar, ska uppges vid export, import eller transit"
   }
  ],
  "airport": {
@@ -223,9 +227,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

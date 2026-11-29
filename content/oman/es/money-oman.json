@@ -1,7 +1,7 @@
 {
  "lang": "es",
  "source": "money-oman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Dinero y pagos en Omán",
  "province": "Omán",
  "title": "¿Efectivo o tarjeta en Omán? Riales, baisas, cajeros e IVA",
@@ -64,7 +64,7 @@
    "title": "Antes de volver a casa: multas, facturas y aduana",
    "paragraphs": [
     "Déjalo todo saldado antes de irte. Los visitantes extranjeros deben pagar todas las deudas y multas de tráfico antes de la salida. Puedes consultar las multas de un coche de alquiler a través de la aplicación de la Policía Real de Omán o de su servicio en línea de pago de infracciones de tráfico. Las facturas de hotel o de alquiler de coche sin pagar pueden acarrear una multa, la cárcel o la prohibición de salir del país. Con las facturas médicas pasa lo mismo: las clínicas privadas suelen pedir un depósito considerable o una garantía antes del tratamiento, y a un visitante que no puede pagar se le puede impedir salir del país hasta que salde la factura. Lleva el número de emergencias de tu aseguradora y una tarjeta con crédito suficiente.",
-    "El efectivo, los metales preciosos o las piedras preciosas por valor de más de OMR 6.000 deben declararse en la aduana, tanto a la llegada como a la salida. Gasta o cambia las monedas de baisa y los billetes pequeños que te sobren en el aeropuerto antes de irte."
+    "El efectivo, los metales preciosos o las piedras preciosas por valor de OMR 6.000 o más, o el mismo valor en otras divisas, deben declararse en la aduana, tanto a la llegada como a la salida. Gasta o cambia las monedas de baisa y los billetes pequeños que te sobren en el aeropuerto antes de irte."
    ]
   }
  ],
@@ -172,7 +172,7 @@
   },
   {
    "label": "Policía Real de Omán, Dirección General de Aduanas: servicios para viajeros",
-   "supports": "Declaración de divisas, metales preciosos o piedras preciosas por encima de 6.000 riales a la llegada y a la salida"
+   "supports": "Los viajeros declaran las divisas, los títulos al portador, los metales preciosos o las piedras preciosas por encima de 6.000 riales, y el formulario de declaración debe rellenarlo quien lleve 6.000 riales omaníes o más o su equivalente; el canal verde o el rojo cuenta como declaración; regalos de hasta 300 riales; 2 litros de vino y 48 latas de cerveza para los no musulmanes"
   },
   {
    "label": "Oman Observer: los precios del combustible en Omán seguirán en los niveles de octubre de 2021 (1 de enero de 2024)",
@@ -197,6 +197,10 @@
   {
    "label": "Ooredoo Oman: Tourist Pack",
    "supports": "Tourist 5: 8 GB de datos, 50 minutos locales, 10 días de validez, 5 + 5 % de IVA; Tourist 10: 18 GB, 15 días, 10 + 5 % de IVA."
+  },
+  {
+   "label": "Gov.om (Policía Real de Omán): presentar una solicitud de declaración de aduanas",
+   "supports": "Las cantidades por valor de 6.000 OMR o más, o su equivalente en otras divisas, joyas o piedras preciosas, se declaran a la exportación, a la importación o en tránsito"
   }
  ],
  "airport": {
@@ -223,9 +227,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

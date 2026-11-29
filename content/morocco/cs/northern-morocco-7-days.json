@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "northern-morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Severní Maroko za 7 dní",
  "province": "Tanger-Tetuán-Al Hoceima, Fès-Meknes a Rabat-Salé-Kénitra",
  "title": "Severní Maroko za 7 dní: Tanger, Šafšáwan, Fès, Volubilis a Rabat",
@@ -33,7 +33,7 @@
   {
    "title": "1. den: Tanger, Grand Socco a kasba",
    "paragraphs": [
-    "**1. den — přílet do Tangeru.** Z letiště Ibn Battúta jeďte do města taxíkem a cenu si domluvte předem, než vyrazíte. Z trajektového přístavu Tanger Med za městem jezdí do Tangeru taxi, autobusy i vlaky. Nechte si zavazadla v ubytování, dojděte na **Grand Socco**, velké náměstí pod hradbami kasby, a vystoupejte vápnem bílenými uličkami medíny ke **kasbě**, pevnosti, která se nad ní tyčí.",
+    "**1. den — přílet do Tangeru.** Z letiště Ibn Battúta jeďte do města taxíkem a cenu si domluvte předem, než vyrazíte. Z trajektového přístavu Tanger Med za městem jezdí do Tangeru od námořní stanice taxi a autobusy ALSA. Přístav má také železniční nádraží, ale než se na vlak spolehnete, ověřte si u ONCF spoj na své datum. Nechte si zavazadla v ubytování, dojděte na **Grand Socco**, velké náměstí pod hradbami kasby, a vystoupejte vápnem bílenými uličkami medíny ke **kasbě**, pevnosti, která se nad ní tyčí.",
     "**Muzeum kasby středomořských kultur** sídlí ve starém Dar el-Makhzen, sultánově paláci na východní straně kasby, postaveném v letech 1737–1738 kolem nádvoří s velkou zahradou. Jeho archeologické a národopisné sbírky vyprávějí příběh Tangeru a Středomoří. Je otevřené denně od 10:00 do 18:00 kromě úterý a dospělí nad 18 let platí MAD 30. Den zakončete mátovým čajem v **Café Hafa**, kde svůj čaj kdysi pili Sean Connery a Rolling Stones. Noc strávíte v Tangeru, 1. noc.",
     "Pokud přiletíte brzy, zajeďte si taxíkem na **mys Spartel** a k **Herkulovým jeskyním**, vytesaným do žuly mysu v místě, kde se setkává s Atlantikem."
    ]
@@ -199,7 +199,7 @@
   },
   {
    "label": "Přístavní správa Tanger Med: cestující",
-   "supports": "Taxi, autobusy a vlaky do Tangeru a z Tangeru; železniční a autobusové nádraží u trajektového terminálu."
+   "supports": "Taxi, autobusy a vlaky do Tangeru a z Tangeru uvedené pro pěší cestující; železniční a autobusové nádraží u trajektového terminálu (žádný aktuální odjezd vlaku neověřen)."
   },
   {
    "label": "CTM: Tanger–Šafšáwan dálkovým autobusem",
@@ -352,6 +352,10 @@
   {
    "label": "Dar El Kebira, Rabat: restaurace",
    "supports": "Restaurace na Rue des Consuls, 1 Impasse Belghazi, rabatská medína; kompletní menu (předkrm, hlavní chod, dezert) 300 dh; telecí nebo kuřecí tažín se sušenými švestkami a mandlemi."
+  },
+  {
+   "label": "Tanger Med Passagers: příjezd do Tanger Med",
+   "supports": "Pěší cestující jedou kyvadlovým autobusem k námořní stanici na celní kontrolu; dál taxíkem nebo městským autobusem ALSA od námořní stanice."
   }
  ],
  "airport": {
@@ -382,8 +386,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

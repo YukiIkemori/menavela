@@ -1,7 +1,7 @@
 {
  "lang": "sv",
  "source": "solo-female-travel-morocco",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Att resa ensam som kvinna i Marocko",
  "province": "Marocko",
  "title": "Ensam som kvinna i Marocko: uppmärksamhet, klädsel, taxi, riader och hjälp",
@@ -73,7 +73,7 @@
     "Tyska resenärer kan registrera sig på tyska utrikesministeriets krislista Elefand, och franska resenärer på Fil d'Ariane, för att få varningar. Spara de här numren innan du kommer fram:",
     "| Vem | Nummer |\n| --- | --- |\n| Polis | 190 |\n| Ambulans och brandkår | 150 |\n| Gendarmeriet (kungliga gendarmeriet) | 177 |\n| Brittiska ambassaden i Rabat, för brittiska medborgare (24 timmar om dygnet) | +212 537 633333 |\n| Franska ambassaden i Rabat | +212 5 37 68 97 00 |\n| Tyska ambassaden i Rabat, juridiska och konsulära avdelningen | +212 537 63 54 00 |",
     "Om du utsätts för ett övergrepp kan du anmäla det till polisen på 190 eller på närmaste polisstation. Du kan be polisen att underrätta brittiska ambassaden, som kan skicka en konsulär tjänsteman om tid och plats tillåter. Om du föredrar det kan en kvinnlig konsulär tjänsteman tala med dig. Anmäl så snart du kan, så att rättsmedicinska bevis kan säkras: om du tvättar dig eller dina kläder kan det bli svårare, och om du byter kläder, ta med dem du hade på dig till polisen. Berätta för polisen om du tror att du blev drogad. Du kan be att få tala med en kvinnlig polis, även om det inte alltid finns någon tillgänglig. Polisanmälningar skrivs oftast på arabiska. Du behöver inte lämna ifrån dig passet, men polisen kan kopiera det.",
-    "Uppsök en läkare även om du inte anmäler övergreppet. Offer undersöks oftast av gynekologer, och du kan be att en kvinnlig anställd är närvarande. Hiv-förebyggande medicin efter exponering och akut-p-piller måste påbörjas inom 72 timmar för att verka. Akut-p-piller säljs över disk, utan recept, på nästan alla apotek. Sjukhus kan kräva full betalning innan de skriver ut dig, och offentliga sjukhus och vissa privata tar kanske inte kort, så ha kontanter med dig. Ring också ditt försäkringsbolags larmnummer; [vår guide till hälsa och säkerhet](morocco/health-and-safety-morocco) förklarar vad försäkringen bör täcka."
+    "Uppsök en läkare även om du inte anmäler övergreppet. Offer undersöks oftast av gynekologer, och du kan be att en kvinnlig anställd är närvarande. Gör det så snart du kan. Hiv-förebyggande medicin efter exponering måste påbörjas inom 72 timmar för att verka. Akut-p-piller fungerar bäst ju tidigare de tas, men WHO säger att de fortfarande kan användas upp till fem dagar efteråt, så fråga en läkare även om det har gått mer än tre dagar. Den brittiska regeringen säger att akut-p-piller säljs över disk, utan recept, på nästan alla apotek. Sjukhus kan kräva full betalning innan de skriver ut dig, och offentliga sjukhus och vissa privata tar kanske inte kort, så ha kontanter med dig. Ring också ditt försäkringsbolags larmnummer; [vår guide till hälsa och säkerhet](morocco/health-and-safety-morocco) förklarar vad försäkringen bör täcka."
    ]
   }
  ],
@@ -113,7 +113,7 @@
   },
   {
    "label": "Brittiska utrikesdepartementet (GOV.UK): Marocko, information till offer för våldtäkt och sexuella övergrepp",
-   "supports": "Polisens nödnummer 190; brittiska ambassaden +212 537 633333; konsulär tjänsteman om tid och plats tillåter; anmäl så snart som möjligt, undvik att tvätta dig; berätta för polisen om drogning; kvinnlig polis kan begäras, inte alltid möjligt; polisanmälningar oftast på arabiska; passet behöver inte lämnas ifrån sig, kan kopieras; offer undersöks oftast av gynekologer, kvinnlig personal kan vara närvarande; PEP och akut-p-piller inom 72 timmar; akut-p-piller receptfritt på nästan alla apotek utan recept; offentliga och vissa privata sjukhus tar kanske inte kort"
+   "supports": "Polisens nödnummer 190; brittiska ambassaden +212 537 633333; konsulär tjänsteman om tid och plats tillåter; anmäl så snart som möjligt, undvik att tvätta dig; berätta för polisen om drogning; kvinnlig polis kan begäras, inte alltid möjligt; polisanmälningar oftast på arabiska; passet behöver inte lämnas ifrån sig, kan kopieras; offer undersöks oftast av gynekologer, kvinnlig personal kan vara närvarande; hiv-PEP inom 72 timmar (sidan anger samma 72 timmar för akut-p-piller, vilket WHO förlänger till 120 timmar); akut-p-piller receptfritt på nästan alla apotek utan recept; offentliga och vissa privata sjukhus tar kanske inte kort"
   },
   {
    "label": "Brittiska utrikesdepartementet (GOV.UK): Marocko, att få hjälp",
@@ -182,6 +182,10 @@
   {
    "label": "Kanadas regering (travel.gc.ca): reseråd för Marocko",
    "supports": "Kanada avråder från alla resor inom 20 km från den algeriska gränsen."
+  },
+  {
+   "label": "Världshälsoorganisationen: faktablad om akut preventivmedel",
+   "supports": "Akut preventivmedel rekommenderas inom 5 dagar (120 timmar) efter samlag, mer effektivt ju tidigare det används; piller med ulipristal är mer effektiva än andra piller mellan 72 och 120 timmar; kopparspiral inom 5 dagar är den mest effektiva metoden."
   }
  ],
  "airport": {
@@ -208,8 +212,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

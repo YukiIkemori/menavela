@@ -1,7 +1,7 @@
 {
  "lang": "nl",
  "source": "solo-female-travel-morocco",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Als vrouw alleen reizen in Marokko",
  "province": "Marokko",
  "title": "Als vrouw alleen in Marokko: aandacht, kleding, taxi's, riads en hulp",
@@ -73,7 +73,7 @@
     "Duitse reizigers kunnen zich registreren op de crisislijst Elefand van het Duitse ministerie van Buitenlandse Zaken, en Franse reizigers op Fil d'Ariane om waarschuwingen te ontvangen. Sla deze nummers op voordat je aankomt:",
     "| Wie | Nummer |\n| --- | --- |\n| Politie | 190 |\n| Ambulance en brandweer | 150 |\n| Gendarmerie (Koninklijke Gendarmerie) | 177 |\n| Britse ambassade in Rabat, voor Britse staatsburgers (24 uur) | +212 537 633333 |\n| Franse ambassade in Rabat | +212 5 37 68 97 00 |\n| Duitse ambassade in Rabat, juridische en consulaire afdeling | +212 537 63 54 00 |",
     "Als je wordt aangerand, kun je aangifte doen bij de politie via 190 of op het dichtstbijzijnde politiebureau. Je kunt de politie vragen de Britse ambassade in te lichten, die een consulair medewerker kan sturen als tijd en plaats het toelaten. Als je dat liever hebt, kan een vrouwelijke consulair medewerker met je praten. Doe zo snel mogelijk aangifte, zodat forensisch bewijs kan worden bewaard: jezelf of je kleding wassen kan dat moeilijker maken, en als je andere kleding aantrekt, neem dan de kleding die je droeg mee naar de politie. Zeg het tegen de politie als je denkt dat je gedrogeerd bent. Je kunt vragen om met een vrouwelijke agent te spreken, al is die niet altijd beschikbaar. Politierapporten zijn meestal in het Arabisch. Je hoeft je paspoort niet af te geven, al mag de politie het kopiëren.",
-    "Ga naar een arts, ook als je geen aangifte doet van de aanranding. Slachtoffers worden meestal door gynaecologen onderzocht, en je kunt vragen of er een vrouwelijke medewerker aanwezig is. Post-expositiemedicatie tegen hiv en noodanticonceptie moeten binnen 72 uur worden gestart om te werken. De morning-afterpil wordt in bijna alle apotheken zonder recept, gewoon over de toonbank, verkocht. Ziekenhuizen kunnen volledige betaling vragen voordat ze je laten gaan, en openbare ziekenhuizen en sommige particuliere accepteren misschien geen kaarten, dus neem contant geld mee. Bel ook het alarmnummer van je verzekeraar; [onze gids over gezondheid en veiligheid](morocco/health-and-safety-morocco) legt uit wat de polis moet dekken."
+    "Ga naar een arts, ook als je geen aangifte doet van de aanranding. Slachtoffers worden meestal door gynaecologen onderzocht, en je kunt vragen of er een vrouwelijke medewerker aanwezig is. Ga zo snel als je kunt. Post-expositiemedicatie tegen hiv moet binnen 72 uur worden gestart om te werken. Noodanticonceptie werkt beter naarmate je die eerder neemt, maar volgens de WHO kun je die tot vijf dagen erna nog gebruiken, dus vraag het een arts, ook als er meer dan drie dagen voorbij zijn. Volgens de Britse regering wordt de morning-afterpil in bijna alle apotheken zonder recept, gewoon over de toonbank, verkocht. Ziekenhuizen kunnen volledige betaling vragen voordat ze je laten gaan, en openbare ziekenhuizen en sommige particuliere accepteren misschien geen kaarten, dus neem contant geld mee. Bel ook het alarmnummer van je verzekeraar; [onze gids over gezondheid en veiligheid](morocco/health-and-safety-morocco) legt uit wat de polis moet dekken."
    ]
   }
  ],
@@ -113,7 +113,7 @@
   },
   {
    "label": "Brits ministerie van Buitenlandse Zaken (Foreign Office, GOV.UK): Marokko, informatie voor slachtoffers van verkrachting en aanranding",
-   "supports": "Alarmnummer van de politie 190; Britse ambassade +212 537 633333; een consulair medewerker als tijd en plaats het toelaten; doe zo snel mogelijk aangifte, was je niet; vertel de politie over drogering; je kunt om een vrouwelijke agent vragen, niet altijd mogelijk; politierapporten meestal in het Arabisch; paspoort hoeft niet te worden afgegeven, mag worden gekopieerd; slachtoffers meestal onderzocht door gynaecologen, vrouwelijk personeel kan aanwezig zijn; PEP en noodanticonceptie binnen 72 uur; de morning-afterpil in bijna alle apotheken zonder recept over de toonbank; openbare en sommige particuliere ziekenhuizen accepteren mogelijk geen kaarten"
+   "supports": "Alarmnummer van de politie 190; Britse ambassade +212 537 633333; een consulair medewerker als tijd en plaats het toelaten; doe zo snel mogelijk aangifte, was je niet; vertel de politie over drogering; je kunt om een vrouwelijke agent vragen, niet altijd mogelijk; politierapporten meestal in het Arabisch; paspoort hoeft niet te worden afgegeven, mag worden gekopieerd; slachtoffers meestal onderzocht door gynaecologen, vrouwelijk personeel kan aanwezig zijn; hiv-PEP binnen 72 uur (de pagina noemt dezelfde 72 uur voor noodanticonceptie, wat de WHO verlengt tot 120 uur); de morning-afterpil in bijna alle apotheken zonder recept over de toonbank; openbare en sommige particuliere ziekenhuizen accepteren mogelijk geen kaarten"
   },
   {
    "label": "Brits ministerie van Buitenlandse Zaken (Foreign Office, GOV.UK): Marokko, hulp krijgen",
@@ -182,6 +182,10 @@
   {
    "label": "Regering van Canada (travel.gc.ca): reisadvies Marokko",
    "supports": "Canada raadt alle reizen binnen 20 km van de Algerijnse grens af."
+  },
+  {
+   "label": "Wereldgezondheidsorganisatie: factsheet over noodanticonceptie",
+   "supports": "Noodanticonceptie aanbevolen binnen 5 dagen (120 uur) na de geslachtsgemeenschap, effectiever naarmate ze eerder wordt gebruikt; pillen met ulipristal tussen 72 en 120 uur effectiever dan andere pillen; een koperspiraal binnen 5 dagen is de effectiefste methode."
   }
  ],
  "airport": {
@@ -208,8 +212,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

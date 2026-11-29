@@ -35,11 +35,11 @@
   "sections": [
     {
       "title": "Can you leave the airport? Visas and passports",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "paragraphs": [
         "If you only change planes and stay in the transit area, you do not pass through immigration and you need no visa. The UK notes that your passport must then be valid for at least three months after the date of transit.",
         "To go into the city you must enter the UAE. Dubai Airports lists the passports that get a free visa on arrival: those of the UK, Ireland, the United States, Canada, Australia, New Zealand, Japan, South Korea, Singapore, Malaysia, China, Hong Kong, Russia, Switzerland, Norway, Iceland and the EU countries, among others. You fill in nothing before you fly. Holders of these passports who have a biometric passport can use the Smart Gates at passport control, and the passport must be valid for at least six months from the day you arrive. The stay is 30 or 90 days by nationality, far more than a stopover needs; our [entry guide](uae/entry-uae) gives the rule for each passport and the customs limits.",
-        "Travellers with other passports need a visa before they land. For a stopover the UAE has two transit visas, one for 48 hours, which is free, and one for 96 hours, which costs AED 50. Only airlines based in the UAE can arrange them, and they must do so before your journey, so ask Emirates, flydubai or Etihad when you book. You need a passport valid for three months for the 48-hour visa or six months for the 96-hour one, and an onward ticket to a third country. Neither visa can be extended.",
+        "Travellers with other passports need a visa before they land. For a stopover the UAE has two transit visas, one for 48 hours and one for 96 hours. The government fee is nothing for the 48-hour visa and AED 50 for the 96-hour one, but the airline adds its own charge. Emirates, for example, charges US$10 and US$49, and only for passengers flying on with Emirates. Only airlines based in the UAE can arrange these visas, and they must do so before your journey, so ask Emirates, flydubai or Etihad when you book. Emirates asks you to apply at least four working days before you land. Plan on a passport valid for six months. Emirates asks for six months for both visas, and Dubai's immigration office for the 96-hour one, though the government portal gives three months for the 48-hour visa. You also need an onward ticket to a third country. Neither visa can be extended.",
         "Since the regional conflict that began in early 2026, Germany advises against non-essential travel to the UAE. The UK does not, but it warns of flight cancellations and airspace closures at short notice, which matters most to a passenger with a connection to catch. Read our [health and safety guide](uae/health-and-safety-uae) before you plan time in the city, and keep your airline's app on your phone for changes to the onward flight."
       ]
     },
@@ -152,7 +152,7 @@
     {
       "id": "stopover-dubai-old-town",
       "title": "Dubai Old Town, souks and street food guided tour with an abra ride",
-      "url": "https://www.viator.com/tours/Dubai/Old-Town-Souks-Street-Food-Guided-Tour-and-Abra-Ride/d828-91421P55",
+      "url": "https://www.viator.com/tours/Dubai/Old-Historical-Dubai-Walking-Tour-Abra-Ride-and-Tastings/d828-91421P55",
       "location": "Dubai",
       "fit": "A guided walk through old Dubai and the souks with an abra crossing and street-food tastings: the creek stop above with a guide, for travellers who have a night or a long afternoon.",
       "type": "tour",
@@ -179,7 +179,7 @@
     "health-and-safety-uae"
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "review": {
     "status": "published",
     "notes": [
@@ -196,9 +196,10 @@
       "Stopover photos chosen without buildings as the subject (the UAE has no freedom of panorama): abra, metro train, spices, dunes.",
       "Blind editor score (briefs/editor.md) not run at the writer stage: this writer session had no tool to start a fresh worker. The writer re-read the guide against the rubric (not blind); the precheck or review should run the blind score and fix to 8.5.",
       "Independent verification 2026-11-28 (precheck and review skills, by an agent that did not write the guide): 95 claims in the ledger (73 ok with a quote, 22 general); 3 fixed, 2 softened, 1 removed. Transit visas: the UAE government portal page was read again through the session fetch tool (readpage.py still cannot connect; not a 403 or bot wall) and states 48 hours free, 96 hours AED 50, UAE-based airlines only before the journey, passport 3 or 6 months, onward ticket, not extendable; the paragraph stays. Fixed: terminals and gates now as Dubai Airports' transfers page gives them (A, B, C gates Terminal 3; D gates Terminal 1; F gates Terminal 2); Terminal 1 left-luggage location added from the baggage page; advisory wording (Germany advises against non-essential travel, the UK does not). Softened: arrival allowance ('allow an hour, and more when several flights land together' is our estimate), hotel access (as the hotel page words it). Removed: the unsourced reason for leaving a meal out of the Downtown column. Taxi flag fall stays AED 20 (AED 25 van) from RTA's fare page, the edition's decision; Dubai Airports' taxi page says AED 25. Not available: operator minutes from DXB to Downtown or the creek (RTA's planner did not resolve the airport stations), so none is printed and the reader is sent to S'hail; Emirates' Dubai Connect (emirates.com unreadable) is left out; the hotel's hourly rate is not published. 'Arrivals level lies beyond passport control' is our reading of the terminal layout, not a quoted sentence. Advisories read today (UK, Germany, France, Canada). Photos: 4 opened, captions match, Commons licences match, no NoFoP template, none reused. Offers: both confirmed by search results only (viator.com not opened). Blind editor score 8.5.",
-      "Fixes after the translation checks (2026-11-28): the desert-evening sentence now says what the return time means ('You are back too late to catch a flight that leaves the same evening or around midnight'; 'fly before the early hours' was read as 'before morning' in two languages); the luggage FAQ names Terminal 1 and Terminal 2 separately so that each price reads with its terminal (same Dubai Airports evidence). Ledger re-verified; carried into the 14 overlays."
+      "Fixes after the translation checks (2026-11-28): the desert-evening sentence now says what the return time means ('You are back too late to catch a flight that leaves the same evening or around midnight'; 'fly before the early hours' was read as 'before morning' in two languages); the luggage FAQ names Terminal 1 and Terminal 2 separately so that each price reads with its terminal (same Dubai Airports evidence). Ledger re-verified; carried into the 14 overlays.",
+      "Re-audit fix (Claude, 2026-11-29): transit visas: the government fee (free / AED 50) is now separated from the airline's charge (Emirates US$10 / US$49, Emirates passengers only, four working days); six months' passport validity advised (Emirates, GDRFA). Viator 91421P55 link changed to the product's canonical URL (Old-Historical-Dubai-Walking-Tour-Abra-Ride-and-Tastings), which the re-audit matched on Viator's public index; the earlier slug was built from the title."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   },
@@ -382,6 +383,18 @@
       "url": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
       "supports": "Calculated calendar: Ramadan 1448 begins 8 February 2027; Eid al-Fitr 9 March 2027; Eid al-Adha 16 May 2027.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Emirates: UAE visa information (transit visas)",
+      "url": "https://www.emirates.com/english/before-you-fly/visa-passport-information/uae-visa-information/",
+      "supports": "transit visa US$10 for 48 hours and US$49 for 96 hours, including VAT, valid for travel with Emirates tickets outbound from Dubai, not extendable; passport at least six months' validity; online applications at least four international working days before arrival; fees non-refundable.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "GDRFA Dubai: issuance of a transit visa for 96 hours",
+      "url": "https://www.gdrfad.gov.ae/en/services/ee043e3c-5c61-11ea-0320-0050569629e8",
+      "supports": "AED 50 plus the airline's (mediator) service fee; passport or travel document valid at least six months; no restriction on entering the country.",
+      "checkedOn": "2026-11-29"
     }
   ],
   "photos": [

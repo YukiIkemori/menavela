@@ -65,7 +65,7 @@
    "paragraphs": [
     "**Päivä 4 — bussilla Abu Dhabiin.** Mene metrolla Ibn Battutaan ja nouse Ibn Battuta Bus Stationilla linjalle **E101**, joka vie Abu Dhabi Main Bus Stationille; matka maksaa **AED 25** suuntaansa ja kestää noin 1 tunnin 45 minuuttia. Myös Etihad Railin junat yhdistävät nämä kaksi kaupunkia 57 minuutissa, alkaen AED 39, mutta molemmat asemat ovat kaukana tämän suunnitelman hotelleista; [Arabiemiirikuntien liikenneopas](uae/transport-uae) vertailee niitä. Bussiasemalta taksi vie sinut Cornichen hotelliin.",
     "Kirjauduttuasi sisään katso **Qasr Al Hosn**, linnake, josta Abu Dhabi kasvoi: vuoden 1790 vartiotorni, josta tuli sisälinnake vuonna 1795. Alue on avoinna lauantaista torstaihin kello 09:00–20:00 ja perjantaisin kello 14:00 alkaen; linnakkeen lippu maksaa aikuisilta AED 31,5, ja alle 18-vuotiaat pääsevät ilmaiseksi. Mene sitten taksilla **Sheikh Zayedin suurmoskeijalle** noin kello 16:00 verkossa varatun kulkulupasi kanssa ja viivy auringonlaskun jälkeen, kun valkoinen marmori ja sen 82 kupolia muuttuvat kultaisiksi ja sitten sinisiksi. Arabiemiirikuntien ulkopuolelta tulevat vierailijat maksavat AED 10. Aukioloajat ovat lauantaista torstaihin kello 09:00–20:30 ja perjantaisin kello 09:00–11:30 ja 14:30–20:30; ramadanin aikana aukioloajat ovat omansa. Miehet ja naiset pukeutuvat pitkiin, väljiin, nilkkoihin asti ulottuviin vaatteisiin, ja naiset peittävät hiuksensa. Yö 4 Abu Dhabissa.",
-    "**Päivä 5 — Louvre ja Qasr Al Watan.** Mene taksilla Saadiyat-saarelle **Louvre Abu Dhabiin**, kun se aukeaa kello 10:00. Jean Nouvel sijoitti sen galleriat 180 metriä leveän hopeisen kupolin alle; kupoli koostuu 7 850 tähdestä kahdeksassa kerroksessa, jotka päästävät alla oleviin saleihin liikkuvia auringonvalon kuvioita. Alle 18-vuotiaat pääsevät sisään ilmaiseksi, ja aikuisten liput myydään museon omalla sivustolla. Se on suljettu maanantaisin. Lounaan jälkeen mene taksilla **Qasr Al Wataniin**, toimivaan presidentinpalatsiin, katsomaan Great Hallia, presidentin lahjoja ja kirjastoa. Liput maksavat aikuisilta AED 65, ja niihin sisältyy Palace in Motion -valoshow, joka esitetään joka ilta kello 20:00 alkaen ja kestää noin 15 minuuttia. Polvien ja olkapäiden on oltava peitettyinä. Yö 5 Abu Dhabissa."
+    "**Päivä 5 — Louvre ja Qasr Al Watan.** Mene taksilla Saadiyat-saarelle **Louvre Abu Dhabiin**, kun se aukeaa kello 10:00. Jean Nouvel sijoitti sen galleriat 180 metriä leveän hopeisen kupolin alle; kupoli koostuu 7 850 tähdestä kahdeksassa kerroksessa, jotka päästävät alla oleviin saleihin liikkuvia auringonvalon kuvioita. Alle 18-vuotiaat pääsevät sisään ilmaiseksi, ja aikuisten liput myydään museon omalla sivustolla. Se on suljettu maanantaisin. Lounaan jälkeen mene taksilla **Qasr Al Wataniin**, toimivaan presidentinpalatsiin, katsomaan Suurta salia, presidentin lahjoja ja kirjastoa. Liput maksavat aikuisilta AED 65, ja niihin sisältyy Palace in Motion -valoshow, joka alkaa yleensä kello 20:00 ja kestää noin 15 minuuttia; showta ei esitetä ramadanin aikana eikä islamilaisina juhlapäivinä. Polvien ja olkapäiden on oltava peitettyinä. Yö 5 Abu Dhabissa."
    ]
   },
   {
@@ -116,7 +116,7 @@
     "**Päivä 2 — vanha Dubai:** Al Fahidi, abralla Creekin yli ja Deiran souqit. Yö: Dubai.",
     "**Päivä 3 — Downtown ja aavikko:** Burj Khalifa ja sitten ilta dyyneillä. Yö: Dubai.",
     "**Päivä 4 — E101:llä Abu Dhabiin:** Qasr Al Hosn ja sitten Sheikh Zayedin suurmoskeija, jossa viivyt, kunnes aurinko on laskenut. Yö: Abu Dhabi.",
-    "**Päivä 5 — Abu Dhabi:** Louvre Abu Dhabi, sitten Qasr Al Watan ja sen valoshow kello 20:00. Yö: Abu Dhabi.",
+    "**Päivä 5 — Abu Dhabi:** Louvre Abu Dhabi, sitten Qasr Al Watan ja sen valoshow kello 20:00, jos se esitetään sinä päivänä. Yö: Abu Dhabi.",
     "**Päivä 6 — Lento Muscatiin:** auton nouto, sitten Mutrahin rantakatu ja souq. Yö: Muscat.",
     "**Päivä 7 — Muscat:** Sulttaani Qaboosin suuri moskeija ennen kello 11:00, sitten Vanha Muscat ja kansallismuseo. Yö: Muscat.",
     "**Päivä 8 — Ajo Nizwaan:** pyöreä linnoitus ja souq. Yö: Nizwa.",
@@ -550,6 +550,10 @@
   {
    "label": "Emirates Drug Establishment: lupa omaan käyttöön tarkoitettujen lääkkeiden tuontiin",
    "supports": "Sähköinen ennakkolupa huumaavien ja valvottujen lääkkeiden tuomiseen on vapaaehtoinen vierailijoille, jotka saavat tuoda niitä enintään kolmen kuukauden tarpeen; resepti kirjoitettu viimeisten kolmen kuukauden ja lääkärinlausunto viimeisen vuoden aikana, molemmissa hoitavan laitoksen leima sekä potilaan nimi, lääke, annos, lääkemuoto ja kesto; mukana pidettävät asiakirjat huumaaville tai psykotrooppisille lääkkeille; muut kuin huumaavat tai psykotrooppiset lääkkeet eivät vaadi ennakkoilmoitusta; kirjautuminen UAE PASS -palvelulla; maksuton; 1 työpäivä; lupaa ei tarvita kauttakulussa, jos lentoasemalta ei poistuta"
+  },
+  {
+   "label": "Qasr Al Watan: lippuehdot",
+   "supports": "Lippuun sisältyy Palace in Motion -show vain, jos se esitetään käyntipäivänä; ei showta ramadanin aikana eikä islamilaisina juhlapäivinä (päivämäärät riippuvat kuun havaitsemisesta); show voidaan toisinaan perua muista syistä; sisäänpääsy kapasiteetin mukaan."
   }
  ],
  "airport": {

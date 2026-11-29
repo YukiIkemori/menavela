@@ -69,7 +69,7 @@
     "**Päivä 5 – lento etelään:** EgyptAirin aikataulun mukaan Kairon ja Assuanin välillä on päivittäisiä lentoja, ja lento kestää 1 h 20 – 1 h 25. KAYAKin reittisivulla tyypilliset yhdensuuntaiset hinnat ovat USD 82–158. Valitse aamulähtö, niin olet Assuanissa viimeistään lounasaikaan.",
     "Assuan on reitin leppoisin pysähdyspaikka: graniittilohkareita joessa, Elefantiinisaaren vehreyttä ja länsirannan aavikkokukkuloita. Vietä myöhäinen iltapäivä felukalla, yhdellä Cornichen varrella odottavista valkopurjeisista veneistä. Felukan voi vuokrata kokonaisena veneenä laiturilta tai varata etukäteen: Luxor and Aswan Travelin kahden tunnin felukkaretki, johon kuuluvat hotellinouto ja noin tunti vesillä, maksaa USD 60 aikuiselta, kun kaksi varaa yhdessä. Mene aikaisin nukkumaan. Yö Assuanissa: yö 5. [Assuanin oppaamme](egypt/aswan) kattaa saaret ja nubialaiskylät.",
     "**Päivä 6 – Abu Simbel:** Lennä sinne ja takaisin. EgyptAirin aikataulussa on kolme lentoa päivässä Assuanista maanantaista lauantaihin kello 06:55, 09:40 ja 12:15, ja lento kestää 45 minuuttia. Luxor and Aswan Travelin lentopäivä kestää noin kuusi tuntia ja maksaa USD 625 aikuiselta, kun kaksi varaa yhdessä, ja siihen sisältyvät lennot, yksityinen pakettiauto lentoaseman ja temppelien välillä sekä temppelilippu.",
-    "**Suuri temppeli** hakattiin kallioon Ramses II:lle noin vuonna 1264 eaa. Sen julkisivun täyttää neljä kuninkaan istuvaa kolossia, ja sisällä seisovat Ramseksen patsaat reunustavat salia, joka johtaa pyhäkköön. Lyhyen kävelymatkan päässä pohjoisessa **pieni temppeli** kunnioittaa Hathoria ja kuningatar Nefertaria, jonka patsaat ovat yhtä korkeita kuin kuninkaan. Molemmat siirrettiin korkeammalle vuonna 1968, kun Korkea pato uhkasi hukuttaa ne. Alue on avoinna kello 06:00–17:00, ja pelkkä lippu maksaa ulkomaiselle aikuiselle EGP 750 tai EGP 1 200 22. helmikuuta ja 22. lokakuuta, jotka ovat aurinkojuhlan kaksi päivää.",
+    "**Suuri temppeli** hakattiin kallioon Ramses II:lle noin vuonna 1264 eaa. Sen julkisivun täyttää neljä kuninkaan istuvaa kolossia, ja sisällä seisovat Ramseksen patsaat reunustavat salia, joka johtaa pyhäkköön. Lyhyen kävelymatkan päässä pohjoisessa **pieni temppeli** kunnioittaa Hathoria ja kuningatar Nefertaria, jonka patsaat ovat yhtä korkeita kuin kuninkaan. Molemmat siirrettiin korkeammalle vuonna 1968, kun suurpato uhkasi hukuttaa ne. Alue on avoinna kello 06:00–17:00, ja pelkkä lippu maksaa ulkomaiselle aikuiselle EGP 750 (virallisella varaussivustolla EGP 822) tai EGP 1 200 (EGP 1 272) 22. helmikuuta ja 22. lokakuuta, jotka ovat aurinkojuhlan kaksi päivää.",
     "Maantie on halvempi tapa. Tie kulkee noin 280 km Assuanista etelään aavikon halki, ja ajomatka kestää kolme tuntia suuntaansa. Luxor and Aswan Travelin yksityinen maantieretki maksaa USD 200 aikuiselta, kun kaksi varaa yhdessä, temppelilippu mukaan lukien, mutta se lähtee Assuanista kello 04:30 ja ajaa alkumatkan pimeässä. Britannian, Ranskan ja Saksan hallitukset kehottavat välttämään maantiematkoja kaupunkien ulkopuolella öisin, ja Ranska sanoo niin jopa luotettavan matkatoimiston kautta varatusta linja-autosta. Jos menet maanteitse, vuokraa Assuanin hotellisi kautta yksityisauto ja kuljettaja, lähde päivän valjetessa ja lähde paluumatkalle viimeistään varhain iltapäivällä, jotta molemmat ajomatkat osuvat valoisaan aikaan. Temppelit ovat auki kello 17:00 asti. Maanantain lähdöllä päivä 6 on sunnuntai, jolloin EgyptAir ei lennä reittiä, ja tämä valoisan ajan ajomatka on silloin oikea tapa.",
     "Lepää lounaan jälkeen ja käy sitten **Nubian museossa**, joka kertoo Korkean padon veden alle jättämän maan tarinan: kolme kerrosta esineitä Egyptin ja Nubian historiasta ja puutarha, jossa on uudelleen rakennettu nubialaistalo. Se on avoinna kello 09:00–17:00, lipunmyynti sulkeutuu kello 16:00, ja ulkomainen aikuinen maksaa EGP 400. Yö Assuanissa: yö 6. [Abu Simbel -oppaamme](egypt/abu-simbel) vertailee maantietä, lentoa ja yötä temppelien vieressä."
    ]
@@ -515,6 +515,10 @@
   {
    "label": "Egymonuments (virallinen lippusivusto): Gizan pyramidit",
    "supports": "Muiden kansalaisuuksien aikuiset EGP 700, opiskelijat EGP 350; kesä- ja talviaukioloajat kello 07:00 alkaen, viimeinen sisäänpääsy kello 16:00 (ramadanin aikana kello 08:00 alkaen, viimeinen sisäänpääsy kello 15:30)."
+  },
+  {
+   "label": "EgyMonuments (virallinen lippualusta): Abu Simbel",
+   "supports": "Verkkohinnat EGP 822 ulkomaalaiselta aikuiselta ja EGP 445,50 ulkomaalaiselta opiskelijalta; EGP 1 272 ja EGP 670,50 22. helmikuuta ja 22. lokakuuta (myös varaussivulla egymonuments.com/book-date/9); avautuu kello 06:00, viimeinen sisäänpääsy kello 16:00 kesällä, talvella ja ramadanin aikana."
   }
  ],
  "airport": {
@@ -546,7 +550,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

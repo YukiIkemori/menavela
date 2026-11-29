@@ -1,7 +1,7 @@
 {
  "lang": "it",
  "source": "sharjah",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Sharjah",
  "province": "Sharjah",
  "title": "Sharjah da Dubai: il vecchio forte, i musei e i souk",
@@ -41,7 +41,7 @@
   {
    "title": "Moschee, il Blue Souk e la laguna al tramonto",
    "paragraphs": [
-    "Il volto più recente di Sharjah è intorno alla Khalid Lagoon. La **moschea Al Noor**, sulla Buhaira Corniche, ha cupole a cascata e due minareti in stile ottomano, e all'interno le pareti sono ornate di calligrafie con versetti del Corano. I non musulmani possono entrare con una visita guidata, e all'ingresso vengono offerti abiti tradizionali emiratini. Non viene pubblicato un calendario delle visite, quindi in una gita in giornata contate di vedere la moschea dalla Corniche. Dopo il tramonto la moschea è illuminata, il che la rende una delle tappe serali più frequentate della città.",
+    "Il volto più recente di Sharjah è intorno alla Khalid Lagoon. La **moschea Al Noor**, sulla Buhaira Corniche, ha cupole a cascata e due minareti in stile ottomano, e all'interno le pareti sono ornate di calligrafie con versetti del Corano. I non musulmani possono entrare con una visita guidata, e all'ingresso vengono offerti abiti tradizionali emiratini. L'ente del turismo di Sharjah indica che lo Sharjah Centre for Cultural Communication organizza visite il lunedì alle 10:00, della durata di circa un'ora. Verificate prima di andare; negli altri giorni, guardate la moschea dalla Corniche. Dopo il tramonto la moschea è illuminata, il che la rende una delle tappe serali più frequentate della città.",
     "Il **Central Souk**, chiamato anche Blue Souk, si trova tra la King Faisal Road e la Khalid Lagoon. L'edificio rivestito di piastrelle blu compare sulla banconota da AED 5 e ospita più di 600 negozi su due livelli, che vendono di tutto, dagli orologi e dai vestiti ai souvenir: tappeti, kilim e artigianato al piano superiore, e una fila di negozi di gioielli beduini e oro sul lato della laguna. È aperto fino alle 22:00 tutti i giorni.",
     "**Al Qasba** è un canale lungo un chilometro tra la Khalid Lagoon e la Al Khan Lagoon, fiancheggiato da caffè e ristoranti, sede del Maraya Art Centre e con giri in abra sull'acqua. **Al Noor Island**, sull'altra sponda della laguna rispetto alla moschea, ha una Butterfly House con più di 500 specie, giardini e installazioni luminose la sera.",
     "La **moschea di Sharjah**, la più grande dell'emirato, ha aperto nel 2019 e accoglie più di 25.000 fedeli. Ha spazi per i visitatori non musulmani, una biblioteca e un percorso pedonale attorno all'edificio. La moschea si trova a circa 20 minuti d'auto dalla città, quindi si adatta meglio a una giornata in taxi che a una in autobus."
@@ -109,7 +109,7 @@
   },
   {
    "q": "I non musulmani possono visitare la moschea Al Noor?",
-   "a": "Sì, con una visita guidata; non viene pubblicato un calendario delle visite, quindi chiedete alla moschea. All'ingresso vengono offerti abiti tradizionali emiratini, e la moschea si trova sulla Buhaira Corniche, accanto alla Khalid Lagoon."
+   "a": "Sì, con una visita guidata, che l'ente del turismo di Sharjah indica il lunedì alle 10:00 per circa un'ora; verificate prima di andare. All'ingresso vengono offerti abiti tradizionali emiratini, e la moschea si trova sulla Buhaira Corniche, accanto alla Khalid Lagoon."
   }
  ],
  "food": [
@@ -233,6 +233,10 @@
   {
    "label": "Visit Sharjah: guida gastronomica di Sharjah",
    "supports": "Al Arsa Cafe nel Souq Al Arsah, il souk più antico di Sharjah: biryani, dal e chana cucinati in grandi pentoloni, frequentato dai lavoratori del posto per il tè; la sede di Al Fanar a Sharjah, ad Al Majaz, con vista sulla Khalid Lagoon, che serve machboos, saloona e harees."
+  },
+  {
+   "label": "Visit Sharjah (Sharjah Commerce and Tourism Development Authority): domande frequenti",
+   "supports": "Lo Sharjah Centre for Cultural Communication (SCCC) organizza visite guidate della moschea Al Noor sulla Buhaira Corniche il lunedì alle 10:00; la visita dura circa un'ora."
   }
  ],
  "airport": {
@@ -263,9 +267,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

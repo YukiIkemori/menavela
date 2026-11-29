@@ -1,7 +1,7 @@
 {
  "lang": "pl",
  "source": "uae-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "ZEA w siedem dni",
  "province": "Dubaj, Szardża i Abu Zabi",
  "title": "ZEA w 7 dni: Dubaj, Szardża i Abu Zabi",
@@ -58,8 +58,8 @@
   {
    "title": "Dzień 6: Luwr i Qasr Al Watan",
    "paragraphs": [
-    "Pojedź taksówką na wyspę Saadiyat do **Louvre Abu Dhabi** na otwarcie o 10:00. Jean Nouvel umieścił galerie pod srebrną kopułą o szerokości 180 metrów, złożoną z 7850 gwiazd w ośmiu warstwach, przez które na sale poniżej padają ruchome wzory światła słonecznego. Własna kolekcja muzeum wisi obok wypożyczeń z Musée du Louvre, Musée d'Orsay i Centre Pompidou. **Osoby poniżej 18 lat wchodzą za darmo**, a bilety dla dorosłych są sprzedawane na własnej stronie muzeum. Muzeum zamyka się o 20:00 w sobotę, niedzielę, wtorek i środę, a o 22:00 w czwartek i piątek, a w poniedziałki jest zamknięte, więc nie planuj dnia 6 na poniedziałek.",
-    "Po obiedzie na Saadiyat pojedź taksówką do **Qasr Al Watan**, czynnego pałacu prezydenckiego, który jest otwarty dla zwiedzających: Wielka Sala, prezydenckie dary i biblioteka. Bilety kosztują **AED 65** dla dorosłych i AED 30 dla dzieci i obejmują pokaz świateł Palace in Motion, który odbywa się co wieczór od 20:00 i trwa około 15 minut. Kolana i ramiona muszą być zakryte. Śpisz w Abu Zabi, noc 6."
+    "Pojedź taksówką na wyspę Saadiyat do **Louvre Abu Dhabi** na otwarcie o 10:00. Jean Nouvel umieścił galerie pod srebrną kopułą o szerokości 180 metrów, złożoną z 7850 gwiazd w ośmiu warstwach, przez które na sale poniżej padają ruchome wzory światła słonecznego. Własna kolekcja muzeum wisi obok wypożyczeń z Musée du Louvre, Musée d'Orsay i Centre Pompidou. **Osoby poniżej 18 lat wchodzą za darmo**, a bilety dla dorosłych są sprzedawane na własnej stronie muzeum. Muzeum podaje, że galerie zamykają się o 18:30 od wtorku do czwartku i o 20:30 od piątku do niedzieli, a w poniedziałki jest zamknięte, więc nie planuj dnia 6 na poniedziałek i sprawdź godzinę na swój dzień na jego stronie.",
+    "Po obiedzie na Saadiyat pojedź taksówką do **Qasr Al Watan**, czynnego pałacu prezydenckiego, który jest otwarty dla zwiedzających: Wielka Sala, prezydenckie dary i biblioteka. Bilety kosztują **AED 65** dla dorosłych i AED 30 dla dzieci i obejmują pokaz świateł Palace in Motion, który zwykle zaczyna się o 20:00 i trwa około 15 minut. W ramadanie i w święta islamskie pokazu nie ma, więc sprawdź datę. Kolana i ramiona muszą być zakryte. Śpisz w Abu Zabi, noc 6."
    ]
   },
   {
@@ -86,7 +86,7 @@
     "**Dzień 3 — Downtown i pustynia:** Burdż Chalifa, a potem wieczorne safari. Nocleg: Dubaj.",
     "**Dzień 4 — jednodniowa wycieczka do Szardży:** Museum of Islamic Civilization i Heart of Sharjah. Nocleg: Dubaj.",
     "**Dzień 5 — E101 do Abu Zabi:** Qasr Al Hosn, a potem Wielki Meczet Szejka Zayeda aż do czasu po zachodzie słońca. Nocleg: Abu Zabi.",
-    "**Dzień 6 — Abu Zabi:** Louvre Abu Dhabi, a potem Qasr Al Watan i pokaz Palace in Motion o 20:00. Nocleg: Abu Zabi.",
+    "**Dzień 6 — Abu Zabi:** Louvre Abu Dhabi, a potem Qasr Al Watan i pokaz Palace in Motion o 20:00, jeśli tego dnia się odbywa. Nocleg: Abu Zabi.",
     "**Dzień 7 — wyjazd** z AUH albo autobusem do Dubaju na lot z DXB."
    ]
   }
@@ -326,6 +326,14 @@
   {
    "label": "Experience Abu Dhabi (DCT Abu Dhabi): Bait Al Gahwa w Qasr Al Hosn",
    "supports": "Bilet ogólny AED 31,5 dla dorosłych (18+), bezpłatnie dla osób poniżej 18 lat; jeden bilet obejmuje Qasr Al Hosn, House of Artisans i Bait Al Gahwa."
+  },
+  {
+   "label": "Louvre Abu Dhabi: odwiedź nas",
+   "supports": "Otwarte od 10:00 do północy; galerie i wystawy zamykają się o 18:30 w dni powszednie i o 20:30 od piątku do niedzieli; kopuła pozostaje otwarta do północy, ostatnie wejście o 23:00; zamknięte w poniedziałek; osoby poniżej 18 lat bezpłatnie. (Nasze narzędzie do pobierania dostało błąd 403; odczytane przez narzędzie streszczające i w ponownej weryfikacji. Wykaz DCT na abudhabiculture.ae wciąż podaje 20:00 i 22:00)."
+  },
+  {
+   "label": "Qasr Al Watan: warunki biletów",
+   "supports": "Bilet obejmuje pokaz Palace in Motion tylko wtedy, gdy odbywa się on w dniu wizyty; brak pokazu w ramadanie i w święta islamskie (daty zależą od obserwacji księżyca); pokaz może zostać sporadycznie odwołany z innych powodów; wstęp zależny od dostępności miejsc."
   }
  ],
  "airport": {
@@ -356,9 +364,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

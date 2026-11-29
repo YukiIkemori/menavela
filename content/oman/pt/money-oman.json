@@ -1,7 +1,7 @@
 {
  "lang": "pt",
  "source": "money-oman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Dinheiro e pagamentos em Omã",
  "province": "Omã",
  "title": "Numerário ou cartão em Omã? Riais, baisa, multibancos e IVA",
@@ -64,7 +64,7 @@
    "title": "Antes de voar para casa: multas, contas e alfândega",
    "paragraphs": [
     "Regularize tudo antes de partir. Os visitantes estrangeiros têm de pagar todas as dívidas e multas de trânsito antes da partida. Pode consultar as multas de um carro de aluguer na aplicação da Polícia Real de Omã ou no seu serviço online de pagamento de infrações de trânsito. Contas de hotel ou de aluguer de carro por pagar podem levar a uma multa, a prisão ou à proibição de sair do país. As contas médicas funcionam da mesma forma: as clínicas privadas costumam pedir um depósito avultado ou uma garantia antes do tratamento, e um visitante que não consiga pagar pode ser impedido de sair até a conta estar paga. Leve consigo o número de emergência da sua seguradora e um cartão com crédito suficiente.",
-    "O numerário, os metais preciosos ou as pedras preciosas de valor superior a OMR 6000 têm de ser declarados na alfândega, tanto à chegada como à partida. Gaste ou troque as moedas de baisa e as notas pequenas que sobrarem no aeroporto, antes de partir."
+    "O numerário, os metais preciosos ou as pedras preciosas no valor de OMR 6000 ou mais, ou o mesmo valor noutras moedas, têm de ser declarados na alfândega, tanto à chegada como à partida. Gaste ou troque as moedas de baisa e as notas pequenas que sobrarem no aeroporto, antes de partir."
    ]
   }
  ],
@@ -172,7 +172,7 @@
   },
   {
    "label": "Polícia Real de Omã, Direção-Geral das Alfândegas: serviços aos viajantes",
-   "supports": "Declaração de moedas, metais preciosos ou pedras preciosas acima de 6000 riais à chegada e à partida"
+   "supports": "Os viajantes declaram moedas, títulos ao portador, metais preciosos ou pedras preciosas acima de 6000 riais, e o formulário de declaração tem de ser preenchido por quem transporte 6000 riais omanenses ou mais, ou o equivalente; o canal verde ou o vermelho conta como declaração; presentes até 300 riais; 2 litros de vinho e 48 latas de cerveja para não muçulmanos"
   },
   {
    "label": "Oman Observer: Fuel prices in Oman set to continue at October 2021 rates (1 de janeiro de 2024)",
@@ -197,6 +197,10 @@
   {
    "label": "Ooredoo Oman: Tourist Pack",
    "supports": "Tourist 5: 8 GB de dados, 50 minutos de chamadas locais, validade de 10 dias, 5 + 5% de IVA; Tourist 10: 18 GB, 15 dias, 10 + 5% de IVA."
+  },
+  {
+   "label": "Gov.om (Polícia Real de Omã): apresentar um pedido de declaração aduaneira",
+   "supports": "Os montantes no valor de 6000 OMR ou mais, ou o equivalente noutras moedas, joias ou pedras preciosas, são declarados na exportação, na importação ou em trânsito"
   }
  ],
  "airport": {
@@ -223,9 +227,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

@@ -8,7 +8,7 @@
  "description": "Dziesięć dni z Rabatu przez Szafszawan i Fez na Saharę i do Marrakeszu: ok. MAD 9 600 na osobę w wersji budżetowej, 11 200 w średniej lub 18 400 w komfortowej.",
  "searchIntent": "ile kosztuje wyjazd do Maroka, Maroko 10 dni budżet, Maroko koszt dzienny, cena wycieczki na pustynię z Fezu do Marrakeszu, cena riadu Marrakesz Fez, Maroko budżet dla dwojga, ceny biletów do zabytków Maroko, cena autokaru CTM Rabat Szafszawan",
  "intro": "Klasyczna pierwsza podróż do Maroka przecina kraj raz: noc w Rabacie, dwie w niebieskim mieście Szafszawan, dwie w Fezie, trzydniowa wycieczka z Fezu przez Saharę do Marrakeszu i dwie noce w Marrakeszu przed lotem do domu. O rachunku decydują dwie rzeczy: wycieczka na pustynię, która na każdym poziomie jest największym pojedynczym wydatkiem, oraz riady, które wybierzesz w Fezie i Marrakeszu. Ten przewodnik wycenia tę trasę na trzech poziomach na podstawie podanych cen pokoi, wycieczek i dań z karty, z posiłkami na każdy dzień, i wymienia dwie ceny biletów, które musisz sprawdzić dla swojej daty.",
- "answer": "Dziesięć dni i dziewięć nocy w Maroku kosztuje około **MAD 9 600 na osobę w wersji budżetowej**, **MAD 11 200 w wersji średniej** lub **MAD 18 400 w wersji komfortowej** (około EUR 870, 1 020 lub 1 670) przy dwóch osobach w jednym pokoju, bez lotów. Kwota obejmuje siedem nocy w riadach w Rabacie, Szafszawanie, Fezie i Marrakeszu, trzydniową wycieczkę na pustynię z Fezu do Marrakeszu z jej dwoma noclegami, autokar do Szafszawanu, taksówkę na lotnisko w Marrakeszu, bilety do głównych zabytków i do Jardin Majorelle, posiłki na każdy dzień, lokalną kartę SIM i 10% rezerwy. Dwie kluczowe ceny to grupowa trzydniowa wycieczka na pustynię z Fezu do Marrakeszu, oferowana na TourRadar 28 listopada 2026 roku od około USD 274 na osobę, oraz autokar CTM z Rabatu do Szafszawanu, od MAD 135. Najpierw zarezerwuj wycieczkę na pustynię, potem pokoje w Fezie i Marrakeszu. Loty w obie strony z Londynu do Casablanki to dodatkowo około MAD 2 000 do 4 900 na osobę, a dwie ceny zależą od twojej daty: pociąg z lotniska do Rabatu i odcinek Szafszawan–Fez.",
+ "answer": "Dziesięć dni i dziewięć nocy w Maroku kosztuje około **MAD 9 600 na osobę w wersji budżetowej**, **MAD 11 200 w wersji średniej** lub **MAD 18 400 w wersji komfortowej** (około EUR 870, 1 020 lub 1 670) przy dwóch osobach w jednym pokoju, bez lotów. Kwota obejmuje siedem nocy w riadach w Rabacie, Szafszawanie, Fezie i Marrakeszu, trzydniową wycieczkę na pustynię z Fezu do Marrakeszu z jej dwoma noclegami, autokar do Szafszawanu, taksówkę na lotnisko w Marrakeszu, bilety do głównych zabytków i do Jardin Majorelle, posiłki na każdy dzień, lokalną kartę SIM i 10% rezerwy. Merzouga i jej pustynne obozy leżą w pasie 20 km wzdłuż granicy z Algierią, w którym Kanada odradza wszelkie podróże; inne rządy mają odmienne zalecenia, więc przed rezerwacją sprawdź zalecenia własnego rządu, swoje ubezpieczenie podróżne i dokładne położenie obozu. Dwie kluczowe ceny to grupowa trzydniowa wycieczka na pustynię z Fezu do Marrakeszu, oferowana na TourRadar 28 listopada 2026 roku od około USD 274 na osobę, oraz autokar CTM z Rabatu do Szafszawanu, od MAD 135. Najpierw zarezerwuj wycieczkę na pustynię, potem pokoje w Fezie i Marrakeszu. Loty w obie strony z Londynu do Casablanki to dodatkowo około MAD 2 000 do 4 900 na osobę, a dwie ceny zależą od twojej daty: pociąg z lotniska do Rabatu i odcinek Szafszawan–Fez.",
  "duration": "10 dni, 9 nocy: Rabat 1, Szafszawan 2, Fez 2, wycieczka na pustynię z 2 noclegami, Marrakesz 2",
  "base": "Rabat, Szafszawan, Fez i Marrakesz, przy czym obóz w Merzoudze i druga noc wycieczki są wliczone w wycieczkę na pustynię",
  "season": "Ceny pokoi, wycieczek i dań sprawdzone 28 listopada 2026 roku",
@@ -307,7 +307,7 @@
   },
   {
    "label": "Rząd Kanady (travel.gc.ca): ostrzeżenia dla podróżujących do Maroka",
-   "supports": "Kanada odradza wszelkie podróże w pasie 20 km od granicy z Algierią."
+   "supports": "Unikaj wszelkich podróży w pasie 20 km od granicy z Algierią (obecność wojska, niestabilna sytuacja bezpieczeństwa, dokładny przebieg granicy trudno ustalić); granica jest zamknięta."
   }
  ],
  "airport": {
@@ -338,8 +338,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

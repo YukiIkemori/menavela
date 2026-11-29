@@ -1,7 +1,7 @@
 {
  "lang": "ro",
  "source": "dubai-stopover",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Ghid pentru o escală în Dubai",
  "province": "Dubai",
  "title": "Escală în Dubai: ce încape în câteva ore, într-o noapte sau în două",
@@ -28,7 +28,7 @@
    "paragraphs": [
     "Dacă doar schimbați avionul și rămâneți în zona de tranzit, nu treceți prin controlul de imigrare și nu aveți nevoie de viză. Regatul Unit precizează că, în acest caz, pașaportul trebuie să fie valabil cel puțin trei luni după data tranzitului.",
     "Ca să mergeți în oraș trebuie să intrați în EAU. Dubai Airports enumeră pașapoartele care primesc o viză gratuită la sosire: cele din Regatul Unit, Irlanda, Statele Unite, Canada, Australia, Noua Zeelandă, Japonia, Coreea de Sud, Singapore, Malaysia, China, Hong Kong, Rusia, Elveția, Norvegia, Islanda și țările UE, printre altele. Nu completați nimic înainte de zbor. Titularii acestor pașapoarte care au un pașaport biometric pot folosi porțile Smart Gates la controlul pașapoartelor, iar pașaportul trebuie să fie valabil cel puțin șase luni din ziua sosirii. Șederea este de 30 sau 90 de zile, în funcție de cetățenie, mult mai mult decât cere o escală; [ghidul nostru de intrare](uae/entry-uae) dă regula pentru fiecare pașaport și limitele vamale.",
-    "Călătorii cu alte pașapoarte au nevoie de o viză înainte să aterizeze. Pentru o escală, EAU au două vize de tranzit, una de 48 de ore, care este gratuită, și una de 96 de ore, care costă AED 50. Numai companiile aeriene cu sediul în EAU le pot obține, și trebuie să o facă înainte de călătoria dumneavoastră, așa că întrebați la Emirates, flydubai sau Etihad atunci când rezervați. Aveți nevoie de un pașaport valabil trei luni pentru viza de 48 de ore sau șase luni pentru cea de 96 de ore și de un bilet de continuare a călătoriei spre o țară terță. Niciuna dintre cele două vize nu poate fi prelungită.",
+    "Călătorii cu alte pașapoarte au nevoie de o viză înainte să aterizeze. Pentru o escală, EAU au două vize de tranzit, una de 48 de ore și una de 96 de ore. Statul nu percepe nicio taxă pentru viza de 48 de ore și percepe AED 50 pentru cea de 96 de ore, dar compania aeriană adaugă propria taxă. Emirates, de exemplu, cere US$10 și US$49, și numai pentru pasagerii care își continuă zborul cu Emirates. Numai companiile aeriene cu sediul în EAU pot obține aceste vize, și trebuie să o facă înainte de călătoria dumneavoastră, așa că întrebați la Emirates, flydubai sau Etihad atunci când rezervați. Emirates vă cere să depuneți cererea cu cel puțin patru zile lucrătoare înainte de aterizare. Asigurați-vă că pașaportul este valabil încă șase luni. Emirates cere șase luni pentru ambele vize, iar biroul de imigrare din Dubai pentru cea de 96 de ore, deși portalul guvernamental indică trei luni pentru viza de 48 de ore. Aveți nevoie și de un bilet de continuare a călătoriei spre o țară terță. Niciuna dintre cele două vize nu poate fi prelungită.",
     "De la conflictul regional care a început la începutul anului 2026, Germania recomandă evitarea călătoriilor neesențiale în EAU. Regatul Unit nu face acest lucru, dar avertizează asupra anulărilor de zboruri și a închiderilor spațiului aerian anunțate din scurt, ceea ce contează cel mai mult pentru un pasager care are de prins o legătură. Citiți [ghidul nostru de sănătate și siguranță](uae/health-and-safety-uae) înainte să vă planificați timp în oraș și păstrați pe telefon aplicația companiei aeriene, pentru modificările zborului următor."
    ]
   },
@@ -263,6 +263,14 @@
   {
    "label": "Diyanet (Turcia): zilele religioase din 2027",
    "supports": "Calendar calculat: Ramadanul 1448 începe pe 8 februarie 2027; Eid al-Fitr pe 9 martie 2027; Eid al-Adha pe 16 mai 2027."
+  },
+  {
+   "label": "Emirates: informații despre vizele EAU (vize de tranzit)",
+   "supports": "Viză de tranzit de 48 de ore US$10 și de 96 de ore US$49, cu TVA inclus, valabile pentru călătoria cu bilete Emirates cu plecare din Dubai, neprelungibile; pașaport valabil cel puțin șase luni; cereri online cu cel puțin patru zile lucrătoare internaționale înainte de sosire; taxe nerambursabile."
+  },
+  {
+   "label": "GDRFA Dubai: eliberarea unei vize de tranzit de 96 de ore",
+   "supports": "AED 50 plus taxa de serviciu a companiei aeriene (intermediarul); pașaport sau document de călătorie valabil cel puțin șase luni; nicio restricție privind intrarea în țară."
   }
  ],
  "airport": {
@@ -289,8 +297,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

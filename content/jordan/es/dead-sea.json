@@ -1,7 +1,7 @@
 {
  "lang": "es",
  "source": "dead-sea",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "El mar Muerto",
  "province": "Balqa y Madaba",
  "title": "El mar Muerto: flotar, Wadi Mujib y las aguas termales de Ma'in",
@@ -57,7 +57,7 @@
   {
    "title": "Cómo llegar al mar Muerto y seguir hasta Petra",
    "paragraphs": [
-    "No hay autocar diario al mar Muerto: la ruta de JETT desde Abdali y el 7th Circle, a JOD 10 por adulto, no tenía salidas a la venta de diciembre de 2026 a abril de 2027. Ven en coche de alquiler, en taxi o en coche por app, con una excursión de un día desde Amán o con un traslado que organice tu hotel. Los hoteles están a unos 65 km por carretera del aeropuerto Reina Alia, la distancia que el Kempinski Hotel Ishtar da para su propio trayecto. No se publica ningún tiempo de trayecto oficial desde Amán ni desde el aeropuerto: consulta la ruta en una app de mapas antes de salir, y sal de forma que llegues como muy tarde a primera hora de la tarde, con luz de día. Nuestra [guía de transporte](jordan/transport-jordan) trata el alquiler de coches y las normas de circulación.",
+    "No hay autocar diario al mar Muerto: la ruta de JETT desde Abdali y el 7th Circle, a JOD 10 por adulto, no tenía salidas a la venta para diciembre de 2026. JETT solo vende plazas con aproximadamente un mes de antelación, así que consulta jett.com.jo para tus fechas. Ven en coche de alquiler, en taxi o en coche por app, con una excursión de un día desde Amán o con un traslado que organice tu hotel. Los hoteles están a unos 65 km por carretera del aeropuerto Reina Alia, la distancia que el Kempinski Hotel Ishtar da para su propio trayecto. No se publica ningún tiempo de trayecto oficial desde Amán ni desde el aeropuerto: consulta la ruta en una app de mapas antes de salir, y sal de forma que llegues como muy tarde a primera hora de la tarde, con luz de día. Nuestra [guía de transporte](jordan/transport-jordan) trata el alquiler de coches y las normas de circulación.",
     "Del mar Muerto a [Petra](jordan/petra) hay unos 188 km y unas tres horas: hacia el sur por la carretera del mar Muerto pasando por Wadi Mujib, y luego subiendo hasta la Autopista del Desierto. Sal después del desayuno para hacer todo el trayecto de día. Francia desaconseja conducir de noche salvo por un motivo imperativo, sobre todo por la carretera del mar Muerto. [Madaba y el monte Nebo](jordan/madaba-and-mount-nebo) quedan en la subida de vuelta a la meseta y son una media jornada natural a la ida o a la vuelta."
    ]
   },
@@ -235,6 +235,10 @@
   {
    "label": "Agencia de Noticias Petra: precios del combustible de noviembre de 2026",
    "supports": "Gasolina de 90 octanos con precio máximo de JOD 1,080 el litro para noviembre de 2026."
+  },
+  {
+   "label": "JETT: lista pública de rutas (datos de horarios en tiempo real)",
+   "supports": "Amman Daily Tours–Dead Sea y Dead Sea–Abdali figuran a JOD 10; las rutas listadas no confirman salidas."
   }
  ],
  "airport": {
@@ -263,15 +267,15 @@
    "caption": "Sombrillas en una playa del mar Muerto, en la orilla jordana"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "En febrero de 2018 fui al mar Muerto en taxi desde Amán la misma mañana en que aterricé, porque para el día siguiente había previsión de lluvia. Usé la playa pública Amman Tourist Beach, que tenía piscina, taquillas y duchas. El agua estaba fresca, pero pude meterme, y mi cuerpo sencillamente flotaba, incluso con los brazos y las piernas en el aire. Pagué para que me cubrieran de barro, y quitármelo en el mar me llevó mucho tiempo. Una sola gota de esa agua en la lengua resultó mucho más salada de lo que esperaba. También se me cayó al mar la llave de la taquilla y solo la encontré en el fondo después de buscar un buen rato, así que usa un bolsillo que se cierre.",
   "alt": "Yuki Ikemori flotando en el mar Muerto, con los brazos y los pies levantados fuera del agua"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

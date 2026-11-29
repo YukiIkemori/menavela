@@ -38,10 +38,10 @@
     },
     {
       "title": "Arriving at IST or SAW: the ride into the city",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "paragraphs": [
         "| From | To the old city (Sultanahmet) | Fare |\n| --- | --- | --- |\n| Istanbul Airport (IST) | Havaist bus, Sultanahmet line, to Çatladıkapı (Sultanahmet) | €8 |\n| Istanbul Airport (IST) | M11 metro east to Gayrettepe, then the city metro and tram | M11: by number of stations, TRY 37.40 to TRY 73.19. City metro and tram: TRY 46.20 a ride |\n| Sabiha Gökçen (SAW) | M4 metro to Kadıköy, then the ferry to Eminönü | TRY 46.20 for the metro, TRY 65.21 for the ferry |",
-        "**Istanbul Airport (IST)** lies north of the city. **Havaist** buses leave from level −2 on 11 routes. The Sultanahmet line costs €8 and runs by way of Şişhane and Eminönü Pier to Çatladıkapı in Sultanahmet; the buses take credit cards. The **M11** metro runs east from the airport to Gayrettepe, where it meets the city's metro network; since 20 June 2026 it also runs west to Halkalı. It charges by the number of stations, from TRY 37.40 to TRY 73.19: the gate takes the top fare and refunds the difference when you leave.",
+        "**Istanbul Airport (IST)** lies north of the city. **Havaist** buses leave from level −2 on 11 routes. The Sultanahmet line costs €8 and runs by way of Şişhane and Eminönü Pier to Çatladıkapı in Sultanahmet; the buses take credit cards. The **M11** metro runs east from the airport to Gayrettepe, where it meets the city's metro network; since 20 June 2026 it also runs west to Halkalı. It charges by the number of stations, from TRY 37.40 to TRY 73.19: the gate takes the top fare when you enter. The city refunds the difference only on a personalised Istanbulkart, so on a card bought at the airport, count on the top fare.",
         "**Sabiha Gökçen (SAW)** is in Pendik on the Asian side, 40 km from Kadıköy and 50 km from Taksim. The **M4** metro runs from the airport's own station to Kadıköy, where city ferries cross to Eminönü; Havabus buses run to Kadıköy for TRY 300 and to Taksim for TRY 485.",
         "Both metros, the trams, the city buses and the ferries take the **Istanbulkart**. The card costs TRY 165, and a full fare is TRY 46.20 on the city council's tariff in force since 20 July 2026. If you stay only a few days, the ONgeç ticket gives ten journeys for TRY 530. The Kadıköy–Eminönü ferry costs TRY 65.21 on the same tariff. The ferry is the most pleasant way across the Bosphorus.",
         "For a taxi, the **BiTaksi** app calls a taxi to your door and takes cash, a card or an Istanbulkart. Late at night or with heavy bags, a taxi is easier than the metro. Which district to sleep in is in our [where-to-stay guide](turkey/where-to-stay-turkey)."
@@ -159,7 +159,7 @@
     "entry-turkey"
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "sources": [
     {
       "label": "DHMİ (State Airports Authority): domestic flight destinations by airline",
@@ -439,9 +439,10 @@
       "Precheck (claims, 2026-11-28): Kayseri–Izmir in the shared wording (DHMİ: SunExpress; Pegasus 2 non-stop a week, 1 h 35), obilet no longer used for frequency; Pegasus 29 a week stated in the Kayseri->Istanbul direction; Istanbul fares attributed to Euronews (17 Jul 2026) and Evrensel (12 Feb 2026), 'about TRY 73' cut; OSM straight-line distances and the IST–SAW 80 km cut; Suntransfers named for private-car prices and times; İZBAN 'about 1.5 h' replaced by the timetable gaps; Selçuk–Denizli in the shared wording; canonical advisory sentence; 3-40 fare from MUTTAŞ tariff 61; Kayseri car-hire desks dropped (no readable page); BiTaksi 'licensed yellow', 'Every town has a bus station', 'seats are assigned', 'avoid driving at dusk', 'tolled electronically' and SunExpress 'based in Izmir and Antalya' cut as unsourced.",
       "Prechecked by Claude (Opus) on 2026-11-28: 75 claims (ok 65, fixed 30, softened 1, removed 0, unverifiable 2; general 8); voice rewritten; open: TCDD ticket sentences (Selçuk–Denizli, YHT) softened to 'tickets are sold by TCDD Taşımacılık' and unverifiable (TCDD e-bilet is a JavaScript app; no GoTürkiye or ministry page names the e-ticket site); Selçuk station ticket office rests on the e-yasamrehberi copy of the TCDD page; 'disposable' cut from ONgeç (Istanbulkart page lists BİRgeç–ONgeç only); 'Sun Express' in sources[0]/[25] uses DHMİ's spelling to clear the lint false positive; Viator transfer products still to be opened in the offer check.",
       "Consistency sweep 2026-11-28 (Claude): obilet source spelled 'SunExpress' (DHMİ spelling only on DHMİ). Changed claims re-verified in the ledger; claims.py check passes.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/turkey.md. Unreachable from here, never got around: tcdd.gov.tr / ebilet (script shell), sehirhatlari.istanbul (403), viator.com (403), HavaUlasim and Havas fare pages (connection reset / script)."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/turkey.md. Unreachable from here, never got around: tcdd.gov.tr / ebilet (script shell), sehirhatlari.istanbul (403), viator.com (403), HavaUlasim and Havas fare pages (connection reset / script).",
+      "Re-audit fix (Claude, 2026-11-29): M11 distance refund limited to personalised Istanbulkarts (IBB rule since 1 January 2023, per the audit; ibb.istanbul and metro.istanbul reset the connection), so the guide budgets the top fare."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   },

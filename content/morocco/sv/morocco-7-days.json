@@ -1,14 +1,14 @@
 {
  "lang": "sv",
  "source": "morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Marocko på 7 dagar",
  "province": "Marrakech-Safi, Drâa-Tafilalet och Fès-Meknès",
  "title": "Marocko på 7 dagar: Marrakech, Sahara vid Merzouga och Fès",
  "description": "Sju dagar och sex nätter från Marrakech över Höga Atlas till ett ökenläger i Merzouga och vidare till Fès: nätterna, ökenturen och riaderna.",
  "searchIntent": "Planera sju dagar i Marocko från Marrakech till Fès med en natt i Sahara vid Merzouga: nätter, ökenturen, hotell och vad du ser varje dag",
  "intro": "Sju dagar räcker för Marockos två stora medinor och en natt i Sahara, om du reser åt ett håll. Du landar i Marrakech, korsar Höga Atlas via passet Tizi n'Tichka till kasborna i söder, sover en natt längs vägen, på det stopp som arrangören bestämmer, och sedan i ett läger bland sanddynerna i Erg Chebbi vid [Merzouga](morocco/merzouga-and-the-sahara), och avslutar i [Fès](morocco/fes), varifrån du flyger hem. De tre dagarna på vägen är resans hjärta, och de är enklast att boka som en enda tur.",
- "answer": "Boka sex nätter: två i Marrakech, två på en tredagars ökentur från Marrakech till Fès och två i Fès, och flyg sedan hem från Fès dag 7. Turen täcker natt 3 och 4: en natt längs vägen på det stopp som arrangören bestämmer och en natt i ett ökenläger i Merzouga. Boka först en gaffelbiljett med flyg in till Marrakech (RAK) och ut från Fès (FEZ), sedan turen; en delad tredagars tur från Marrakech till Fès listas från ungefär USD 312 per person på TourRadar. I Marrakech kostar Jardin Majorelle MAD 170 i vanligt inträde och säljer sina biljetter endast på nätet. För två personer som delar rum kostar de sju dagarna ungefär MAD 20 900 på plats, ungefär MAD 10 500 per person: turen, fyra nätter på riad, flygplatstaxin i Marrakech, biljetterna i Marrakech, måltider alla dagar, ett SIM-kort per person och en buffert på 10 %. Flygen och transferen till flygplatsen i Fès tillkommer.",
+ "answer": "Boka sex nätter: två i Marrakech, två på en tredagars ökentur från Marrakech till Fès och två i Fès, och flyg sedan hem från Fès dag 7. Turen täcker natt 3 och 4: en natt längs vägen på det stopp som arrangören bestämmer och en natt i ett ökenläger i Merzouga. Merzouga och dess ökenläger ligger inom den 20 km breda zonen längs gränsen mot Algeriet där Kanada avråder från alla resor; andra regeringar gör andra bedömningar, så kontrollera ditt eget lands reseråd, din reseförsäkring och lägrets exakta läge innan du bokar. Boka först en gaffelbiljett med flyg in till Marrakech (RAK) och ut från Fès (FEZ), sedan turen; en delad tredagars tur från Marrakech till Fès listas från ungefär USD 312 per person på TourRadar. I Marrakech kostar Jardin Majorelle MAD 170 i vanligt inträde och säljer sina biljetter endast på nätet. För två personer som delar rum kostar de sju dagarna ungefär MAD 20 900 på plats, ungefär MAD 10 500 per person: turen, fyra nätter på riad, flygplatstaxin i Marrakech, biljetterna i Marrakech, måltider alla dagar, ett SIM-kort per person och en buffert på 10 %. Flygen och transferen till flygplatsen i Fès tillkommer.",
  "duration": "7 dagar / 6 nätter: Marrakech 2, ökentur 2 (en natt längs vägen, sedan ett ökenläger i Merzouga), Fès 2",
  "base": "Natt 1–2 i Marrakechs medina; natt 3 längs vägen på det stopp som arrangören bestämmer och natt 4 i ett läger bland sanddynerna i Erg Chebbi, båda på turen; natt 5–6 i medinan i Fès",
  "season": "Bäst från mars till maj och från september till november. Sommardagarna är mycket heta i öknen, och vinternätterna i lägret är kalla, med risk för snö på Tizi n'Tichka.",
@@ -303,7 +303,7 @@
   },
   {
    "label": "Kanadas regering (travel.gc.ca): reseråd för Marocko",
-   "supports": "Kanada avråder från alla resor inom 20 km från den algeriska gränsen."
+   "supports": "Undvik alla resor inom 20 km från gränsen mot Algeriet (militär närvaro, instabil säkerhet, den exakta gränsen är svår att lokalisera); gränsen är stängd."
   }
  ],
  "airport": {
@@ -334,8 +334,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

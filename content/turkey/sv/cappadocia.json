@@ -77,7 +77,7 @@
   {
    "title": "Biljetter, öppettider och Kappadokienpasset",
    "paragraphs": [
-    "Kultur- och turismministeriets priser för utländska besökare från 8 år: Göreme friluftsmuseum €20, Mörka kyrkan €6, de underjordiska städerna Kaymaklı och Derinkuyu €13 vardera, Zelve-Paşabağı €12 och Ihlaradalen €15. Från 1 april 2027 höjs priserna till €22, €7, €15 vardera, €13 och €16. Barn under 8 år går in gratis. Platserna i Göreme, de underjordiska städerna och Zelve öppnar varje dag 08:00; från 1 april till 1 oktober stänger de 19:00 (biljettkassan 18:15), och på vintern 17:00 (biljettkassan 16:15, Mörka kyrkan 16:45). Ihlaradalen öppnar 08:30 och stänger 17:00.",
+    "Kultur- och turismministeriets priser för utländska besökare från 9 år: Göreme friluftsmuseum €20, Mörka kyrkan €6, de underjordiska städerna Kaymaklı och Derinkuyu €13 vardera, Zelve-Paşabağı €12 och Ihlaradalen €15. Från 1 april 2027 höjs priserna till €22, €7, €15 vardera, €13 och €16. Barn upp till och med 8 år går in gratis, utom i Mörka kyrkan, som har ett eget pris och är gratis bara för barn under 8 år. Platserna i Göreme, de underjordiska städerna och Zelve öppnar varje dag 08:00; från 1 april till 1 oktober stänger de 19:00 (biljettkassan 18:15), och på vintern 17:00 (biljettkassan 16:15, Mörka kyrkan 16:45). Ihlaradalen öppnar 08:30 och stänger 17:00.",
     "Museum Pass Cappadocia kostar €65 för tre dagar och gäller för mer än tio av ministeriets museer och platser i provinserna Nevşehir och Aksaray, med ett inträde på varje; Mörka kyrkan ingår inte, och den som har museipasset betalar en reducerad avgift där. Friluftsmuseet, Zelve och båda de underjordiska städerna blir €58 med enkelbiljetter, så museipasset lönar sig bara om du också åker till Ihlaradalen (€73 med enkelbiljetter). Från 1 april 2027 blir samma biljetter €65, alltså vad museipasset kostar i dag, eller €81 med Ihlara, så kontrollera museipassets pris innan du köper. Vår [guide för en första resa](turkey/first-trip-turkey) förklarar det nationella Museum Pass."
    ]
   },
@@ -117,7 +117,7 @@
   },
   {
    "q": "Vad kostar Göreme friluftsmuseum?",
-   "a": "€20 för utländska besökare från 8 år, och €6 extra för Mörka kyrkan; från den 1 april 2027 kostar de €22 och €7. Det öppnar 08:00 varje dag och stänger 19:00 från 1 april till 1 oktober och 17:00 på vintern."
+   "a": "€20 för utländska besökare från 9 år, och €6 extra för Mörka kyrkan; från den 1 april 2027 kostar de €22 och €7. Det öppnar 08:00 varje dag och stänger 19:00 från 1 april till 1 oktober och 17:00 på vintern."
   },
   {
    "q": "Kaymaklı eller Derinkuyu?",
@@ -248,8 +248,8 @@
    "supports": "Biljett €15; 08:30–17:00, biljettkassan 16:15, öppet varje dag; Güzelyurt, Aksaray; kanjon 14 km lång och upp till 120 m djup; klipphuggna kyrkor; fresker i Ağaçaltıkyrkan från 800–1000-talen; Kırkdamaltıkyrkan (Sankt Georg) vid Belisırma, dekorerad 1283–1295."
   },
   {
-   "label": "Kultur- och turismministeriet: direktiv om inträde till museer och arkeologiska platser (på engelska, februari 2026)",
-   "supports": "Prisbilaga: Göreme €20, Mörka kyrkan €6 med reducerad avgift för innehavare av Museum Pass, Kaymaklı €13, Ihlara €15; Museumpass Kapadokya €65 för 3 dagar i Nevşehir och Aksaray; vanliga biljetter gäller för ett inträde."
+   "label": "Kultur- och turismministeriet: direktiv om inträde till museer och arkeologiska platser (på engelska, PDF)",
+   "supports": "Art. 6(4): priser som anges i utländsk valuta räknas om till och betalas endast i turkisk lira, enligt centralbankens effektiva säljkurs från föregående bankdag. Bilaga 4 nr 10: utländska barn upp till och med 8 år går in gratis med pass eller id-kort; den turkiska texten tillägger att vid delar med separat pris (Terrasshusen i Efesos, Mörka kyrkan i Göreme med flera) går endast barn under 8 år in gratis."
   },
   {
    "label": "Skyway Balloons (Göktürk Balonculuk): flygningar och priser",
@@ -361,7 +361,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

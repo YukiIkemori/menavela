@@ -1,14 +1,14 @@
 {
  "lang": "cs",
  "source": "transport-oman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Doprava v Ománu",
  "province": "Muscat, Ad Dakhiliyah, Severní Ash Sharqiyah a Jižní Ash Sharqiyah",
  "title": "Doprava v Ománu: půjčená auta, kontrola na Jebel Akhdar, autobusy a lety",
  "description": "Cestování po Ománu: půjčené auto z letiště v Muscatu, kdy potřebujete 4x4, okruh Nizwa–Wahiba–Sur, autobusy Mwasalat, taxi a lety do Salalah a Khasabu.",
  "searchIntent": "jak cestovat po Ománu: půjčené auto z letiště v Muscatu, 4x4 kvůli kontrolnímu stanovišti na Jebel Akhdar, doby jízdy Muscat Nizwa Wahiba Sur, autobusy Mwasalat, aplikace na taxi, lety do Salalah a Khasabu, trajekt na Musandam",
  "intro": "Severní Omán je cesta autem. Muscat, Nizwa, poušť Wahiba Sands a Sur leží na okruhu rychlých, dobře postavených dálnic, ale pouštní kempy, horské náhorní plošiny a vádí leží mimo autobusové linky, takže téměř každá první návštěva začíná u přepážky autopůjčovny v příletové hale v Muscatu. Otázkou je, jaké auto si rezervovat, zda trasa vede nahoru na Jebel Akhdar, kde kontrolní stanoviště pouští jen auta s pohonem všech kol a elektromobily, a jak si rozvrhnout jednotlivé dny za volantem.",
- "answer": "Půjčte si auto na mezinárodním letišti Muscat na celou cestu: sedmidenní okruh vede přes Nizwu, poušť Wahiba Sands a Sur a po pobřežní silnici zpět do Muscatu. Pokud pojedete nahoru na Jebel Akhdar, rezervujte si auto s pohonem všech kol nebo elektromobil, protože kontrolní stanoviště v Birkat Al Mouz jiná auta vrací. Zbytek okruhu, včetně Jebel Shams, zvládne obyčejné auto. Discover Cars uvádí na letišti v Muscatu SUV střední třídy asi za USD 42 na den a benzín M91 stojí OMR 0,229 za litr. Autobusy Mwasalat spojují Muscat s Nizwou a dalšími městy, ale do pouště, na náhorní plošiny ani do vádí nejezdí.",
+ "answer": "Půjčte si auto na mezinárodním letišti Muscat na celou cestu: sedmidenní okruh vede přes Nizwu, poušť Wahiba Sands a Sur a po pobřežní silnici zpět do Muscatu. Pokud pojedete nahoru na Jebel Akhdar, rezervujte si auto s pohonem všech kol nebo elektromobil, protože kontrolní stanoviště v Birkat Al Mouz jiná auta vrací. Zbytek okruhu zvládne obyčejné auto; na strmý poslední průsmyk na Jebel Shams doporučuje Jebel Shams Resort vůz 4x4 nebo auto s vyšší světlou výškou. Discover Cars uvádí na letišti v Muscatu SUV střední třídy asi za USD 42 na den a benzín M91 stojí OMR 0,229 za litr. Autobusy Mwasalat spojují Muscat s Nizwou a dalšími městy, ale do pouště, na náhorní plošiny ani do vádí nejezdí.",
  "duration": "Půjčené auto, autobusy, taxi, lety a trajekty na 7 až 10denní cestu po severním Ománu",
  "base": "Mezinárodní letiště Muscat kvůli půjčenému autu; Nizwa, Wahiba Sands a Sur na okruhu",
  "season": "Chladná sezóna trvá podle Ministerstva kulturního dědictví a cestovního ruchu od listopadu do začátku března; od října do března mohou vádí po silném dešti zaplavit povodně.",
@@ -33,7 +33,7 @@
    "title": "Půjčení auta: řidičský průkaz, věk a jaké auto",
    "paragraphs": [
     "Na mezinárodním letišti Muscat jsou ve veřejné příletové hale autopůjčovny otevřené 24 hodin denně a vrácená auta se odstavují na vyznačeném místě v podlaží 0 parkoviště P2. Královská ománská policie umožňuje zahraničním návštěvníkům řídit na řidičský průkaz své domovské země při turistice nebo tranzitu, a to až tři měsíce od vstupu. Britští řidiči by se měli řídit užším doporučením britské vlády: britský řidičský průkaz s fotografií platí pro půjčené auto prvních šest týdnů po příjezdu. Autopůjčovny často přidávají vlastní podmínky, například vyšší minimální věk, rok řidičské praxe nebo mezinárodní řidičský průkaz.",
-    "Obyčejné auto zvládne Muscat, Nizwu, Bahlu a Jabrin, silnici nahoru na Jebel Shams k penzionům na začátku stezky Balcony Walk, silnici do Suru i pobřežní silnici zpět. Na Jebel Akhdar potřebujete auto s pohonem všech kol nebo elektromobil (další oddíl). Transfer kempu z dálnice si rezervujte zároveň s nocí, protože poslední úsek vede po písku; Spojené království doporučuje pro jízdu pouští auto s pohonem všech kol. Náš [průvodce po Wahiba Sands](oman/wahiba-sands) popisuje kempy.",
+    "Obyčejné auto zvládne Muscat, Nizwu, Bahlu a Jabrin, silnici do Suru i pobřežní silnici zpět. Silnice nahoru na Jebel Shams k penzionům na začátku stezky Balcony Walk končí strmým průsmykem: Jebel Shams Resort na něj doporučuje vůz 4x4 nebo auto s vyšší světlou výškou, případně transfer, který může zajistit. Na Jebel Akhdar potřebujete auto s pohonem všech kol nebo elektromobil (další oddíl). Transfer kempu z dálnice si rezervujte zároveň s nocí, protože poslední úsek vede po písku; Spojené království doporučuje pro jízdu pouští auto s pohonem všech kol. Náš [průvodce po Wahiba Sands](oman/wahiba-sands) popisuje kempy.",
     "Pro orientaci v cenách: Discover Cars uvádí na letišti v Muscatu SUV přibližně od USD 37 na den: MG ZS asi za USD 39, Peugeot 3008 (SUV střední třídy) asi za USD 42 a Nissan X-Trail asi za USD 43. Jeho průměrná denní sazba za všechna auta tam je USD 42 v lednu a USD 50 v prosinci, nejdražším měsíci, oproti USD 37 v průměru za celý rok. Tato SUV nemají všechna pohon všech kol, takže na Jebel Akhdar si rezervujte auto označené jako 4x4, které může stát víc. Palivo je levné: benzín M91 stojí OMR 0,229 za litr, M95 OMR 0,239 a nafta OMR 0,258, ceny, které vláda drží od října 2021. V říjnu 2026 vláda dočasně omezila čerpací stanice do 50 km od hraničního přechodu na 30 litrů na jedno tankování, což se vás týká, jen pokud jedete směrem k hranici."
    ]
   },
@@ -41,7 +41,7 @@
    "title": "Jebel Akhdar: kontrolní stanoviště v Birkat Al Mouz",
    "paragraphs": [
     "Silnice na [Jebel Akhdar](oman/jebel-akhdar) odbočuje ze silnice do Nizwy v Birkat Al Mouz a stoupá po strmém klikatém asfaltu do Saiqu na náhorní plošině. Kontrolní stanoviště v Birkat Al Mouz pouští na Jebel Akhdar jen auta s pohonem všech kol a elektromobily. Každé jiné auto tam vrátí zpět, i při jednodenních výletech, takže si auto s pohonem všech kol nebo elektromobil rezervujte na letišti a nespoléhejte na to, že auto vyměníte v Nizwě.",
-    "Na desetidenní trase vyjedete nahoru 3. den a druhý den ráno sjedete do Nizwy, a proto tento itinerář potřebuje auto s pohonem všech kol nebo elektromobil po celou dobu pronájmu; SUV nemá vždy pohon všech kol, takže si rezervujte auto označené jako 4x4. Sedmidenní trasa může Jebel Akhdar vynechat a místo toho navštívit Jebel Shams jako jednodenní výlet z Nizwy, přes Al Hamru do Al Khitaym u okraje kaňonu, s obyčejným autem."
+    "Na desetidenní trase vyjedete nahoru 3. den a druhý den ráno sjedete do Nizwy, a proto tento itinerář potřebuje auto s pohonem všech kol nebo elektromobil po celou dobu pronájmu; SUV nemá vždy pohon všech kol, takže si rezervujte auto označené jako 4x4. Sedmidenní trasa může Jebel Akhdar vynechat a místo toho navštívit Jebel Shams jako jednodenní výlet z Nizwy, přes Al Hamru do Al Khitaym u okraje kaňonu, nejlépe v autě s vyšší světlou výškou nebo ve voze 4x4 kvůli strmému poslednímu průsmyku."
    ]
   },
   {
@@ -98,7 +98,7 @@
  "faqs": [
   {
    "q": "Potřebuji v Ománu auto 4x4?",
-   "a": "Jen na Jebel Akhdar, kde kontrolní stanoviště v Birkat Al Mouz pouští nahoru jen auta s pohonem všech kol a elektromobily. Obyčejné auto zvládne Muscat, Nizwu, Jebel Shams, Sur a pobřežní silnici. Pokud jde o jízdu po písku ve Wahiba Sands, britská vláda varuje, že výlety do pouště mohou být bez dobře vybaveného auta 4x4 nebezpečné."
+   "a": "Jen na Jebel Akhdar, kde kontrolní stanoviště v Birkat Al Mouz pouští nahoru jen auta s pohonem všech kol a elektromobily. Obyčejné auto zvládne Muscat, Nizwu, Sur a pobřežní silnici; na strmý poslední průsmyk na Jebel Shams doporučuje Jebel Shams Resort vůz 4x4 nebo auto s vyšší světlou výškou. Pokud jde o jízdu po písku ve Wahiba Sands, britská vláda varuje, že výlety do pouště mohou být bez dobře vybaveného auta 4x4 nebezpečné."
   },
   {
    "q": "Mohu v Ománu řídit na svůj řidičský průkaz?",
@@ -256,6 +256,10 @@
   {
    "label": "KAYAK: lety z Muscatu do Salalah",
    "supports": "Salam Air a Oman Air létají přímo; nedávné nabídky zpátečních letenek od USD 111 (Salam Air) a USD 179 (Oman Air)."
+  },
+  {
+   "label": "Jebel Shams Resort: cesta na Jebel Shams",
+   "supports": "Asi 237 km od Mezinárodního letiště Muscat přes Nizwu a Al Hamru; poslední úsek stoupá strmým horským průsmykem, proto se doporučuje vůz 4x4 nebo vozidlo s vyšší světlou výškou; resort může zajistit vyzvednutí na letišti i odvoz"
   }
  ],
  "airport": {
@@ -282,9 +286,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

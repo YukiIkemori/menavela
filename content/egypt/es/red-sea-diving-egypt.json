@@ -1,7 +1,7 @@
 {
  "lang": "es",
  "source": "red-sea-diving-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Buceo en el mar Rojo en Egipto",
  "province": "Mar Rojo",
  "title": "Buceo en el mar Rojo: Hurghada, Safaga, Marsa Alam y cruceros de buceo",
@@ -102,7 +102,7 @@
    "paragraphs": [
     "Un decreto de 2025 sube las tasas a USD 10 para las islas Giftun y USD 15 para Dolphin House, pero su entrada en vigor se ha aplazado hasta mediados de diciembre de 2026, así que pregunta a la compañía del barco qué tasa se aplica en tu fecha y si su precio la incluye. Un crucero de buceo puede cobrar a bordo las tasas del parque y del puerto, como hace Master Liveaboards.",
     "Contrata un seguro de buceo además de un seguro de viaje con cobertura médica y repatriación, y no bajes más allá del límite de profundidad de tu póliza: si bajas más, pierdes la cobertura. Hay cámaras de descompresión al servicio de la costa continental en Hurghada (dos), El Gouna, Safaga y Marsa Alam. Los ataques de tiburón son raros, pero se han producido en el mar Rojo, así que sigue las instrucciones del centro de buceo. Toma en serio los cortes con coral, porque se infectan con facilidad, y nunca rompas ni te lleves coral: Egipto lo protege y castiga los daños. Nuestra [guía de salud y seguridad](egypt/health-and-safety-egypt) trata los hospitales, el seguro y los números de emergencia.",
-    "Planifica el vuelo de vuelta en función de tu última inmersión. La Divers Alert Network recomienda al menos 12 horas entre una sola inmersión sin descompresión y un vuelo, y al menos 18 horas después de varios días de inmersiones repetidas, así que una semana de buceo termina con un día sin bucear junto a la piscina o haciendo esnórquel."
+    "Planifica el vuelo de vuelta en función de tu última inmersión. Para los buceadores sin síntomas, la Divers Alert Network recomienda al menos 12 horas entre una sola inmersión sin descompresión y un vuelo. Después de más de una inmersión en un día, o de varios días de buceo, recomienda al menos 18 horas, y después de inmersiones que necesitaron paradas de descompresión, al menos 24 horas. Un día normal en barco tiene dos inmersiones, así que cuenta con 18 horas. Lo más sencillo es dejar el último día sin bucear, junto a la piscina o haciendo esnórquel."
    ]
   },
   {
@@ -148,7 +148,7 @@
   },
   {
    "q": "¿Cuánto tiempo hay que esperar para volar después de bucear?",
-   "a": "La Divers Alert Network recomienda al menos 12 horas después de una sola inmersión sin descompresión y al menos 18 horas después de varios días de buceo, así que deja libre de inmersiones el último día antes de tu vuelo."
+   "a": "Si no tienes síntomas, la Divers Alert Network recomienda al menos 12 horas después de una sola inmersión sin descompresión, al menos 18 horas después de dos o más inmersiones en un día o de varios días de buceo, y al menos 24 horas después de inmersiones con paradas de descompresión. Un día en barco con dos inmersiones exige 18 horas, así que deja libre de inmersiones el último día antes de tu vuelo."
   }
  ],
  "food": [],
@@ -208,7 +208,7 @@
   },
   {
    "label": "Divers Alert Network: pautas para volar después de bucear",
-   "supports": "Un intervalo en superficie mínimo de 12 horas recomendado después de una sola inmersión sin descompresión y de 18 horas después de inmersiones repetidas durante varios días; bastante más largo después de inmersiones con descompresión obligatoria."
+   "supports": "Para buceadores sin síntomas: al menos 12 horas después de una sola inmersión sin descompresión; al menos 18 horas después de varias inmersiones en un día o de varios días de buceo; al menos 24 horas después de inmersiones que requieren paradas de descompresión."
   },
   {
    "label": "Master Liveaboards: Brothers, Daedalus y Elphinstone",
@@ -277,6 +277,10 @@
   {
    "label": "France Diplomatie: Jordanie, sécurité",
    "supports": "Actualizado el 30 de octubre de 2026: la ciudad de Aqaba y sus alrededores, desaconsejados salvo por un motivo imperativo."
+  },
+  {
+   "label": "Divers Alert Network: guía médica del viajero, esnórquel y buceo",
+   "supports": "Buceadores sin síntomas de enfermedad descompresiva: intervalo en superficie antes del vuelo de al menos 12 horas después de una sola inmersión sin paradas de descompresión, al menos 18 horas después de varias inmersiones en un día o de varios días de buceo, al menos 24 horas después de inmersiones que requieren paradas de descompresión."
   }
  ],
  "airport": {
@@ -307,8 +311,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

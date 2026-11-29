@@ -8,12 +8,12 @@
  "description": "Tervezzen egy éjszakát a Ras al Jinz-i teknősökhöz: jegyek és időpontok, rezervátum vagy suri szálloda, a dauépítő műhely, a Fath Al Khair és útközben a Wadi Shab.",
  "searchIntent": "Egy éjszaka megtervezése Surban és Ras al Jinzben: jegyek és sétaidőpontok a teknősrezervátumban, szállás a rezervátumban vagy Surban, a dauépítő műhely, a Fath Al Khair, a Wadi Shab, a Bibi Maryam-mauzóleum és a Bimmah-víznyelő",
  "intro": "Sur a régi hajóépítő város Omán tengerparti útjának keleti végén, ahol ma is működik egy dauépítő műhely, és egy régi világítótorony magasodik Al Ayjah sikátorai fölé. Körülbelül 35 km-rel távolabb fekszik Ras al Hadd, az Arab-félsziget első pontja, ahol felkel a nap, a közvetlenül mögötte lévő Ras al Jinz strandjára pedig sötétedés után kijönnek a levesteknősök, hogy kiássák fészküket. Egy éjszaka mindkettőre elég: egy délután Surban, a teknősnéző séta 21:00 után, a hajnali séta, ha a rezervátumban alszik, majd a tengerparti út vissza Muscatba, útközben egy fürdéssel a Wadi Shabban.",
- "answer": "Foglaljon egy éjszakát. Aludjon vagy a rezervátum saját szobáiban Ras al Jinzben, ahol a reggeli, az esti és a hajnali teknősnéző séta és a látogatóközpont is benne van az árban, vagy Sur városában. Surból az esti sétához hajtson ki Ras al Hadd mellett, amely körülbelül 35 km-re van Sur központjától. Rezervátumbeli szoba nélkül a teknősnéző séta felnőtt turistáknak (12 éves kortól) OMR 12, gyermekenként (a rezervátum árlistája szerint 6–12 évesek) OMR 6; a 21:00-s sétához legkésőbb 20:30-ra érjen a rezervátumba. A Fath Al Khair, Sur tengerészeti múzeuma, a nem ománi, 12 éves és idősebb látogatóknak OMR 3. Először a szobát vagy a sétát foglalja le, a rezervátum foglalási irodáján keresztül, mert az este miatt érdemes itt éjszakázni.",
+ "answer": "Foglaljon egy éjszakát. Ha teheti, a rezervátum saját szobáiban aludjon Ras al Jinzben: a reggeli, az esti és a hajnali teknősnéző séta és a látogatóközpont is benne van az árban, és sötétedés után nem kell vezetnie. Sur városa a tartalék megoldás; onnan az esti séta azt jelenti, hogy Ras al Hadd mellett irányonként körülbelül 35 km-t vezet, visszafelé sötétben. Rezervátumbeli szoba nélkül a teknősnéző séta felnőtt turistáknak (12 éves kortól) OMR 12, gyermekenként (a rezervátum árlistája szerint 6–12 évesek) OMR 6; a 21:00-s sétához legkésőbb 20:30-ra érjen a rezervátumba. A Fath Al Khair, Sur tengerészeti múzeuma, a nem ománi, 12 éves és idősebb látogatóknak OMR 3. Először a szobát vagy a sétát foglalja le, a rezervátum foglalási irodáján keresztül, mert az este miatt érdemes itt éjszakázni.",
  "duration": "1 éjszaka: egy délután Surban, a teknősök sötétedés után és hajnalban",
  "base": "A Ras al Jinz-i teknősrezervátum saját szobái, vagy Sur városa és egy autóút Ras al Hadd mellett",
  "season": "A rezervátum minden éjjel szervez vezetett teknősnéző sétákat. A rezervátum vezető idegenvezetője szerint a fészkelési időszak júniustól októberig tart, télen kevesebb teknős jön ki a partra. A rezervátum szerint a kikelő teknősök megfigyelésére májustól szeptemberig a legjobb az idő, Ras al Hadd időjárását pedig egész évben kellemesnek nevezi, nyáron átlagosan 25 °C és 36 °C között.",
  "cta": "Foglaljon szobát a Ras al Jinz-i teknősrezervátumban, vagy az esti sétát egy suri szobával, majd ehhez igazítva tervezze meg a suri délutánt és a visszautat a tengerparton.",
- "stayText": "Hasonlítsa össze a szobákat itt: {places}. Ras al Jinzben aludjon, ha mindkét teknősnéző sétára el akar menni, Surban pedig, ha a várost és az esti sétát szeretné.",
+ "stayText": "Hasonlítsa össze a szobákat itt: {places}. Ras al Jinzben aludjon, ha mindkét teknősnéző sétára el akar menni, és nem akar sötétedés után vezetni, Surban pedig a város kedvéért.",
  "keywords": [
   "Ras al Jinz teknősrezervátum",
   "Ras al Jinz jegyek",
@@ -36,7 +36,7 @@
    "title": "Szállás a rezervátumban vagy Surban",
    "paragraphs": [
     "**Aludjon a rezervátumban**, ha a teknősök miatt utazik. A Ras al Jinz-i teknősrezervátumnak 17 légkondicionált, kétágyas vagy franciaágyas szobája és két emeletes ágyas szobája van, valamint 15 légkondicionált ökosátra egy közeli kis dombon, mindegyik saját fürdőszobával. Áraik tartalmazzák a büféreggelit, mindkét teknősnéző sétát és a látogatóközpontot, és az évszaktól és a hét napjától függően változnak. A hajnali séta így csak néhány lépésre van a szobájától.",
-    "**Aludjon Surban**, ha a várost és az éttermeit szeretné, vagy ha a rezervátum megtelt. Surból a 21:00-s sétához Ras al Hadd mellett hajt ki, amely körülbelül 35 km-re van a városközponttól, majd utána vissza, sötétben, ezért vezessen lassan; kevés olvasó akarja majd a 05:00-s sétához is megtenni ugyanezt az utat.",
+    "**Csak akkor aludjon Surban**, ha a rezervátum megtelt, vagy ha a várost és az éttermeit szeretné. Surból a 21:00-s sétához Ras al Hadd mellett körülbelül 35 km-t hajt ki a városközponttól, majd utána vissza, sötétben. Németország nem javasolja a sötétben vezetést Muscaton kívül, és ezekre az utakra tevék és kecskék tévednek, ezért vezessen nagyon lassan, vagy hagyja ki a sétát; kevés olvasó akarja majd a 05:00-s sétához is megtenni ugyanezt az utat.",
     "A [szállásról szóló útmutatónk](oman/where-to-stay-oman) árakkal együtt nevez meg suri szállodákat, a [hétnapos útvonal](oman/oman-7-days) pedig ezt az éjszakát a Wahiba-sivatag és a Muscatba visszavezető tengerparti út közé teszi."
    ]
   },
@@ -96,7 +96,7 @@
   },
   {
    "q": "A rezervátumban vagy Surban szálljak meg?",
-   "a": "A rezervátumban, ha a teknősök miatt jön: a reggeli és mindkét séta benne van az árban, a hajnali séta pedig közvetlenül a szállása előtt indul. Surban szálljon meg az éttermek és a város kedvéért, és az esti sétához hajtson ki Ras al Hadd mellett."
+   "a": "A rezervátumban, ha a teknősök miatt jön: a reggeli és mindkét séta benne van az árban, a hajnali séta pedig közvetlenül a szállása előtt indul. Surban az éttermek és a város kedvéért szálljon meg, de ekkor az esti séta után sötétben kell visszavezetnie, amit Németország Muscaton kívül nem javasol."
   },
   {
    "q": "Fényképezhetem a teknősöket?",
@@ -144,7 +144,7 @@
   },
   {
    "name": "Sur városa",
-   "note": "A dauk városa, az éttermek miatt, az esti sétához pedig autóval Ras al Hadd mellett."
+   "note": "A dauk városa, az éttermek miatt; az esti séta után ekkor 35 km-t kell sötétben visszavezetni."
   }
  ],
  "offers": [
@@ -262,6 +262,10 @@
   {
    "label": "Experience Oman (Örökségvédelmi és Turisztikai Minisztérium): Sur and Wadi Shab tour package",
    "supports": "A látogatók halászcsónakkal kelnek át a holtágon, majd a főúttól körülbelül 45 percet gyalogolnak a Wadi Shab medencéjéig."
+  },
+  {
+   "label": "Német Szövetségi Külügyminisztérium: utazási és biztonsági tanácsok Ománra (németül)",
+   "supports": "Nagy-Muscaton kívül nagyobb a balesetveszély, különösen sötétben, részben a szabadon kóborló tevék miatt; azt tanácsolja, hogy Muscaton kívül sötétben ne vezessenek (állapot: 2026. november 29.)"
   }
  ],
  "airport": {
@@ -296,9 +300,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

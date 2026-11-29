@@ -1,7 +1,7 @@
 {
  "lang": "da",
  "source": "day-trips-from-amman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Dagsture fra Amman",
  "province": "Amman, Jerash, Ajloun, Madaba og Balqa",
  "title": "Dagsture fra Amman: Jerash og Ajloun, Madaba og Det Døde Hav, Salt",
@@ -70,7 +70,7 @@
   {
    "title": "Sådan kommer du derhen: lejebil, tur via app, chauffør eller tur",
    "paragraphs": [
-    "JETT, busselskabet der betjener Petra og Aqaba, har ingen rute til Jerash eller Madaba og sælger ingen afgange til Det Døde Hav til og med april 2027. Så er der fire måder at tage disse ture på: kør selv, tag en tur via app, lej en chauffør, eller book en dagstur.",
+    "JETT, busselskabet der betjener Petra og Aqaba, har ingen rute til Jerash eller Madaba og havde ingen afgange til Det Døde Hav til salg for december 2026. Så er der fire måder at tage disse ture på: kør selv, tag en tur via app, lej en chauffør, eller book en dagstur.",
     "**Lejebil.** Internationale biludlejningsfirmaer har kontorer i Queen Alia-lufthavnen, og KAYAK's typiske pris dér er omkring USD 19 om dagen for en lille bil. Oktan 90-benzin kostede JOD 1,080 pr. liter til maksimalprisen for november 2026. En bil, du henter til en uges rundrejse, dækker også disse dage.",
     "**Tur via app eller chauffør.** Careem har licens i Amman, Madaba og Salt, og turistrådet nævner også Uber. Storbritannien råder til at bruge Uber eller Careem frem for gule taxaer og til at bede hotellet anbefale en pålidelig chauffør til længere ture. Der offentliggøres ingen priser for en tur via app eller en chauffør for hele dagen, så aftal chaufførens pris, ventetid inklusive, når du booker.",
     "**Dagstur.** En booket tur er den enkleste måde at se Jerash med Ajloun, eller Madaba, Nebo og Det Døde Hav, på én dag uden selv at køre: turene på denne side begynder og slutter i Amman.",
@@ -276,6 +276,10 @@
   {
    "label": "Canadas regering (travel.gc.ca): rejsevejledning for Jordan",
    "supports": "Senest opdateret 28. oktober 2026: undgå alle rejser inden for 5 km af grænserne til Irak og Syrien og øst for Ruwaished; undgå ikke-nødvendige rejser til Zarqa-guvernementet og Mafraq-guvernementet vest for og inklusive Ruwaished; der er jævnligt demonstrationer, ofte fredag eftermiddag; andre byer, hvor der kan være store demonstrationer, omfatter Irbid, Karak, Ma'an, Madaba, Mafraq, Salt og Zarqa."
+  },
+  {
+   "label": "JETT: offentlig ruteliste (data fra den aktuelle køreplan)",
+   "supports": "Ingen rute til Jerash eller Madaba; Amman Daily Tours–Det Døde Hav opført til JOD 10; opførte ruter bekræfter ikke afgange."
   }
  ],
  "airport": {
@@ -302,8 +306,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

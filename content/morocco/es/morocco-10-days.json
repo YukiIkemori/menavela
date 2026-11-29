@@ -8,7 +8,7 @@
  "description": "Diez días y nueve noches de Rabat a las dunas de Merzouga por Chefchaouen y Fez, con Ait Ben Haddou, Marrakech, alojamientos concretos y los días del desierto.",
  "searchIntent": "Planificar diez días y nueve noches en Marruecos desde Rabat, pasando por Chefchaouen y Fez, hasta el Sáhara y Marrakech",
  "intro": "Con diez días puedes cruzar Marruecos una sola vez, desde la capital atlántica hasta el Sáhara y de vuelta a Marrakech, sin desandar camino. Llegas en avión a Casablanca y te vas desde Marrakech. La ruta pasa una noche en Rabat, dos en la ciudad azul de Chefchaouen y dos en Fez; después, dos en un circuito de tres días por el desierto desde Fez, la primera en un campamento en las dunas de Merzouga, y dos en Marrakech. Los días 6 a 8 son el largo trayecto a través del Atlas, en un circuito por el desierto desde Fez, con conductor o en coche de alquiler.",
- "answer": "Reserva nueve noches: una en Rabat, dos en Chefchaouen, dos en Fez, dos en un circuito de tres días por el desierto de Fez a Marrakech y dos en Marrakech. El circuito cubre las noches 6 y 7: un campamento en las dunas del Erg Chebbi, en Merzouga, y después una noche en ruta hacia el oeste, en la parada que fije el operador. Llega en avión a Casablanca (CMN) y vuelve a casa desde Marrakech (RAK) el día 10. Reserva primero el circuito; uno compartido figura en TourRadar desde unos USD 274 por persona. El autocar de CTM de Rabat a Chefchaouen cuesta desde MAD 135, y el Jardin Majorelle vende las entradas solo por internet (entrada general MAD 170). Para dos personas que comparten habitación, el viaje cuesta unos MAD 22.400 sin los vuelos, unos MAD 11.200 por persona, con habitaciones de gama media, el circuito compartido, el autocar y el taxi al aeropuerto de Marrakech, las entradas, las comidas de todos los días, una tarjeta SIM para cada uno y un margen del 10 %; añade el billete del tren del aeropuerto, que consultas en oncf-voyages.ma, y el tramo de Chefchaouen a Fez para tu fecha.",
+ "answer": "Reserva nueve noches: una en Rabat, dos en Chefchaouen, dos en Fez, dos en un circuito de tres días por el desierto de Fez a Marrakech y dos en Marrakech. El circuito cubre las noches 6 y 7: un campamento en las dunas del Erg Chebbi, en Merzouga, y después una noche en ruta hacia el oeste, en la parada que fije el operador. Merzouga y sus campamentos del desierto quedan dentro de la franja de 20 km a lo largo de la frontera con Argelia en la que Canadá desaconseja todo viaje; otros gobiernos opinan distinto, así que consulta las recomendaciones de tu propio gobierno, tu seguro de viaje y la ubicación exacta del campamento antes de reservar. Llega en avión a Casablanca (CMN) y vuelve a casa desde Marrakech (RAK) el día 10. Reserva primero el circuito; uno compartido figura en TourRadar desde unos USD 274 por persona. El autocar de CTM de Rabat a Chefchaouen cuesta desde MAD 135, y el Jardin Majorelle vende las entradas solo por internet (entrada general MAD 170). Para dos personas que comparten habitación, el viaje cuesta unos MAD 22.400 sin los vuelos, unos MAD 11.200 por persona, con habitaciones de gama media, el circuito compartido, el autocar y el taxi al aeropuerto de Marrakech, las entradas, las comidas de todos los días, una tarjeta SIM para cada uno y un margen del 10 %; añade el billete del tren del aeropuerto, que consultas en oncf-voyages.ma, y el tramo de Chefchaouen a Fez para tu fecha.",
  "duration": "10 días / 9 noches: Rabat 1, Chefchaouen 2, Fez 2, circuito por el desierto 2 (campamento en Merzouga y después una noche en ruta), Marrakech 2",
  "base": "Rabat, noche 1; Chefchaouen, noches 2–3; Fez, noches 4–5; circuito por el desierto, noches 6–7 (un campamento en Merzouga y después una noche en ruta, en la parada que fije el operador); Marrakech, noches 8–9.",
  "season": "La primavera y el otoño son buenos para toda la ruta: Visit Morocco, la oficina nacional de turismo, indica de abril a junio y de septiembre a octubre para Rabat y Chefchaouen, y de marzo a mayo y de septiembre a noviembre para Marrakech. Los veranos en Marrakech y en el desierto son muy calurosos, y en invierno puede llover en el norte.",
@@ -360,7 +360,7 @@
   },
   {
    "label": "Gobierno de Canadá (travel.gc.ca): recomendaciones de viaje para Marruecos",
-   "supports": "Canadá desaconseja todo viaje a menos de 20 km de la frontera con Argelia."
+   "supports": "Evitar todo viaje a menos de 20 km de la frontera con Argelia (presencia militar, seguridad inestable, la frontera exacta es difícil de localizar); la frontera está cerrada."
   }
  ],
  "airport": {
@@ -395,8 +395,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

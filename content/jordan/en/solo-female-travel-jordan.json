@@ -47,7 +47,7 @@
       "asOf": "2026-11-28",
       "paragraphs": [
         "In Amman, use Uber or Careem, or a taxi your hotel calls. Licensed taxis carry a government sticker on the windscreen; do not hail taxis in the street. Always take the back seat.",
-        "Between towns, take the coach rather than local minibuses: the small 'coaster' buses are often overcrowded and poorly maintained. JETT's 06:30 coach from Amman's Abdali terminal reaches Petra at 10:30 and costs JOD 10 a seat, JOD 11 per adult in total when booked online on jett.com.jo, and the return leaves Petra at 17:00. JETT runs no Wadi Rum service; a private shuttle (the Rum Bus) and taxis link Wadi Musa and Wadi Rum. The Rum Bus picks up at Wadi Musa hotels between 06:00 and 06:30 and reaches Rum village around 09:00 for JOD 10 a person; a taxi costs JOD 40 per car and takes about 2 hours. Your camp can also arrange a transfer when you reserve the night. A private driver for the day, booked through your hotel or a tour company, is the way to reach Jerash, Madaba and the Dead Sea.",
+        "Between towns, take the coach rather than local minibuses: the small 'coaster' buses are often overcrowded and poorly maintained. JETT's 06:30 coach from Amman's Abdali terminal reaches Petra at 10:30 and costs JOD 10 a seat, JOD 11 per adult in total when booked online on jett.com.jo, and the return leaves Petra at 17:00. JETT has no coach between Petra and Wadi Rum; a private shuttle (the Rum Bus) and taxis link Wadi Musa and Wadi Rum. The Rum Bus picks up at Wadi Musa hotels between 06:00 and 06:30 and reaches Rum village around 09:00 for JOD 10 a person; a taxi costs JOD 40 per car and takes about 2 hours. Your camp can also arrange a transfer when you reserve the night. A private driver for the day, booked through your hotel or a tour company, is the way to reach Jerash, Madaba and the Dead Sea.",
         "Travel between towns only in daylight, and plan each transfer to arrive before sunset, which comes early in winter. In remote areas, go with people you trust and tell someone where you are going."
       ]
     },
@@ -157,7 +157,7 @@
     {
       "label": "Germany's Federal Foreign Office (Auswärtiges Amt): Jordanien, Reise- und Sicherheitshinweise",
       "url": "https://www.auswaertiges-amt.de/de/service/laender/jordanien-node/jordaniensicherheit/218008",
-      "supports": "Stand 28.11.2026; strongly against the immediate Syrian border area, the north-east and the Iraqi border region; against non-essential travel to other parts of Jordan; isolated sexual offences such as verbal and physical harassment by individuals or groups of young men, especially at busy tourist places (Dead Sea/Wadi Mujib) and in rural areas; women travelling alone should be especially careful and be accompanied by trusted people where possible; avoid overland journeys after dark; desert trips only in groups of several off-road vehicles",
+      "supports": "as of 28 November 2026; strongly against the immediate Syrian border area, the north-east and the Iraqi border region; against non-essential travel to other parts of Jordan; isolated sexual offences such as verbal and physical harassment by individuals or groups of young men, especially at busy tourist places (Dead Sea/Wadi Mujib) and in rural areas; women travelling alone should be especially careful and be accompanied by trusted people where possible; avoid overland journeys after dark; desert trips only in groups of several off-road vehicles",
       "checkedOn": "2026-11-28"
     },
     {
@@ -234,7 +234,7 @@
     }
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "photos": [
     "solo-female-travel-jordan-2",
     "solo-female-travel-jordan-1",
@@ -246,7 +246,7 @@
     "status": "published",
     "notes": [
       "Writer stage 2026-11-28 (Jordan trial, jo-safety). Every source read with tools/readpage.py or pdftotext on 2026-11-28; dumps in .work/research/jordan/pages/. Snippet-only claims: none.",
-      "US State Department (travel.state.gov) returned a Cloudflare block to scripts and was not worked around; jo.usembassy.gov showed a human-verification wall; Australia's Smartraveller page rendered empty. The US advisory level is therefore not given (search results showed only titles, no text). Advisory comparison rests on four governments read in full on 2026-11-28: UK FCDO (updated 18 Nov 2026), Germany Auswärtiges Amt (Stand 28.11.2026, unchanged since 29.10.2026), France Diplomatie (full country PDF; security page 30 Oct 2026, zones 22 Jul 2026, Azraq/Mafraq alert 19 Jul 2026) and Canada (28 Oct 2026). France's HTML security page URL returned only navigation; the official PDF of the same country page was used.",
+      "US State Department (travel.state.gov) returned a Cloudflare block to scripts and was not worked around; jo.usembassy.gov showed a human-verification wall; Australia's Smartraveller page rendered empty. The US advisory level is therefore not given (search results showed only titles, no text). Advisory comparison rests on four governments read in full on 2026-11-28: UK FCDO (updated 18 Nov 2026), Germany Auswärtiges Amt (as of 28 November 2026, unchanged since 29 October 2026), France Diplomatie (full country PDF; security page 30 Oct 2026, zones 22 Jul 2026, Azraq/Mafraq alert 19 Jul 2026) and Canada (28 Oct 2026). France's HTML security page URL returned only navigation; the official PDF of the same country page was used.",
       "Women-specific advice: France is the strictest (recommends women do not travel alone, preferably by day, sober dress); the answer box leads with it, then Germany (be especially careful, be accompanied by trusted people where possible), Canada and the UK, each with its own wording.",
       "Recommendations without a government source, written as advice not fact: book a Wadi Rum camp that collects you at the village and runs its own jeep tours; stay close to the Petra visitor centre. The reviewer may want to tie the camp advice to the wadi-rum guide's wording.",
       "Airport: only the RJ City Terminal Shuttle (RJ passengers only, every 30 minutes, JOD 4, to near 7th Circle) and the airport taxi kiosk outside arrivals (rj.com) are given; Uber/Careem rest on the FCDO safety page, not on an airport booth. The Jordan Tourism Board airports page gives an undated taxi fare of about JOD 15 and two different shuttle descriptions, so no taxi fare is given; transport-jordan owns the fares.",
@@ -256,7 +256,8 @@
       "Not done: blind editor score (time box); no Viator offers or tripNeeds (none chosen; a women-only or small-group Wadi Rum tour could be added after a search).",
       "Prechecked by Claude (Opus) on 2026-11-28: 53 claims (ok 38, fixed 7, softened 1, removed 0, unverifiable 0; general 7); voice rewritten (14 strings: long sentences split, repeated back-seat and lifts cautions cut, 'long skirt' replaced by long trousers because France lists skirts to avoid, RJ shuttle now 'to its terminal near 7th Circle'); open: the answer box's second price is the UK's broken-leg-in-Spain insurance example (JOD 4 shuttle is the first) - the reviewer may prefer a Jordan price such as the JETT Abdali-Petra fare, but saved JETT API data shows JOD 10 for December 2026 and JOD 11 for 5 Jan 2027, so it was not added; camp and Petra-hotel advice remain the guide's own (general).",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, Phase B fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/jordan.md. Blocked, never got around: travel.state.gov, wadirum.jo, whc.unesco.org, customs.gov.jo, jerashfestival.jo, custodia.org.",
-      "Superseded: the hero line above describes the old hero; the review photo fix chose a new hero (see content/jordan/photos.json and .work/review/jordan/photo-fix.md)."
+      "Superseded: the hero line above describes the old hero; the review photo fix chose a new hero (see content/jordan/photos.json and .work/review/jordan/photo-fix.md).",
+      "Re-audit fix (Claude, 2026-11-29): JETT wording aligned with transport-jordan (no Petra-Wadi Rum coach; an Aqaba-Wadi Rum route exists)."
     ],
     "factCheckedOn": "2026-11-28",
     "photosApprovedOn": "2026-11-28",

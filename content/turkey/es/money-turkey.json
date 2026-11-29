@@ -90,7 +90,7 @@
   {
    "title": "Cuánto efectivo puedes introducir y sacar",
    "paragraphs": [
-    "No hay límite para el efectivo que introduces en Turquía. A la salida, decláralo al agente de aduanas si llevas más de 25.000 TRY en liras o más de 10.000 € o su equivalente en efectivo extranjero; por debajo de esas cantidades no hace falta declarar. Los dos límites no se suman: la aduana cuenta juntos tus liras y tu efectivo extranjero frente al límite y no da una cifra aparte para una combinación, así que si llevas liras y efectivo extranjero a la vez, lo seguro es declararlo todo a la salida. Nuestra [guía de entrada a Turquía](turkey/entry-turkey) tiene el resto de las normas de llegada."
+    "No hay límite para el efectivo que introduces en Turquía para tu viaje, pero el efectivo destinado a saldar una deuda personal, o traído como regalo, donación, dote o herencia, solo puede entrar a través de un banco. A la salida, decláralo al agente de aduanas si llevas más de 185.000 TRY en liras o más de 10.000 € o su equivalente en efectivo extranjero. El límite en liras se subió desde 25.000 TRY en marzo de 2025, pero algunas páginas de aduanas todavía muestran la cifra antigua; la declaración no cuesta nada. Los dos límites no se suman: la aduana cuenta juntos tus liras y tu efectivo extranjero frente al límite y no da una cifra aparte para una combinación, así que si llevas liras y efectivo extranjero a la vez, lo seguro es declararlo todo a la salida. Nuestra [guía de entrada a Turquía](turkey/entry-turkey) tiene el resto de las normas de llegada."
    ]
   }
  ],
@@ -121,7 +121,7 @@
   },
   {
    "q": "¿Cuánto efectivo puedo sacar de Turquía?",
-   "a": "Hasta 25.000 TRY en liras o 10.000 € o su equivalente en efectivo extranjero sin declararlo. Por encima de cualquiera de esas cantidades, decláralo a la aduana al salir. Los dos límites no se suman: la aduana cuenta juntos las liras y el efectivo extranjero, así que si llevas ambos, lo seguro es declararlo."
+   "a": "Hasta 185.000 TRY en liras o 10.000 € o su equivalente en efectivo extranjero sin declararlo. Algunas páginas de aduanas todavía muestran el antiguo límite en liras de 25.000 TRY. Por encima de cualquiera de esas cantidades, decláralo a la aduana al salir. Los dos límites no se suman: la aduana cuenta juntos las liras y el efectivo extranjero, así que si llevas ambos, lo seguro es declararlo."
   }
  ],
  "food": [],
@@ -182,7 +182,7 @@
   },
   {
    "label": "Ministerio de Comercio, control aduanero: preguntas frecuentes (en turco)",
-   "supports": "Los viajeros que saquen más de 25.000 TRY en moneda turca o más de 10.000 EUR o su equivalente en efectivo extranjero deben declararlo al agente de aduanas; las cantidades menores no requieren declaración, y las dos cantidades no pueden sacarse a la vez."
+   "supports": "Todavía indica 25.000 TRY (sustituido por la Decisión 9595) y 10.000 EUR o su equivalente en efectivo extranjero como umbrales de declaración a la salida; las dos cantidades no pueden sacarse a la vez; no hay tasa sobre el efectivo declarado; el efectivo para deudas personales, regalos, donaciones, dotes, herencias y fines similares solo puede entrar a través de bancos."
   },
   {
    "label": "Ministerio de Asuntos Exteriores del Reino Unido (GOV.UK): requisitos de entrada en Turquía",
@@ -247,6 +247,10 @@
   {
    "label": "Ministerio de Cultura y Turismo: tarifa de entradas de 2027 (Lista I, a través de TÜRSAB)",
    "supports": "Precios para visitantes extranjeros en la tarifa de 2027 (decisiones 208 del 27 de agosto de 2026 y 210 del 4 de septiembre de 2026, oficio del ministerio E-21871808-166.06.99-8860139): #183 Efes Örenyeri (Dijital Müze ile birlikte): 45 € desde el 1.04.2027; #291 Göreme Örenyeri: 22 € desde el 1.04.2027; #156 Ayasofya Tarih ve Deneyim Müzesi: 30 € desde el 1.01.2027."
+  },
+  {
+   "label": "Ministerio del Tesoro y Finanzas: Decisión n.º 32 sobre la protección del valor de la moneda turca, texto consolidado (en turco, PDF)",
+   "supports": "Art. 3(d): la moneda turca por encima de 185.000 TRY que se saca al extranjero está sujeta a las normas del ministerio; nota a pie de página: la Decisión Presidencial 9595 del 14 de marzo de 2025 (Boletín Oficial del 15 de marzo de 2025) sustituyó «25.000 TRY» por «185.000 TRY»."
   }
  ],
  "airport": {
@@ -274,7 +278,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

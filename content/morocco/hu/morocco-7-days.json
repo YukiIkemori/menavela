@@ -1,14 +1,14 @@
 {
  "lang": "hu",
  "source": "morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Marokkó 7 nap alatt",
  "province": "Marrákes-Szafi, Drâa-Tafilalet és Fez-Meknész",
  "title": "Marokkó 7 nap alatt: Marrákes, a Szahara Merzougánál és Fez",
  "description": "Hét nap és hat éjszaka Marrákesből a Magas-Atlaszon át egy merzougai sivatagi táborig, majd tovább Fezig: az éjszakák, a sivatagi túra és a riadok.",
  "searchIntent": "Hét nap megtervezése Marokkóban Marrákestől Fezig, egy éjszakával a Szaharában, Merzougánál: éjszakák, a sivatagi túra, szállodák és a napi látnivalók",
  "intro": "Hét nap elég Marokkó két nagy medinájára és egy éjszakára a Szaharában, ha egy irányba utazik. Marrákesben száll le, a Tizi n'Tichka-hágón át átkel a Magas-Atlaszon a déli kasbákhoz, egy éjszakát úton tölt, azon a szálláshelyen, amelyet a szervező kijelöl, majd egyet egy táborban az Erg Chebbi dűnéi között [Merzougánál](morocco/merzouga-and-the-sahara), végül [Fezben](morocco/fes) fejezi be az utat, és onnan repül haza. Az utazás lényege az úton töltött három nap, és ezeket a legegyszerűbb egyetlen túraként lefoglalni.",
- "answer": "Hat éjszakát foglaljon: kettőt Marrákesben, kettőt egy háromnapos, Marrákesből Fezbe tartó sivatagi túrán és kettőt Fezben, majd a 7. napon Fezből repüljön haza. A túra a 3. és a 4. éjszakát fedi le: egy éjszaka úton, azon a szálláshelyen, amelyet a szervező kijelöl, és egy éjszaka egy merzougai sivatagi táborban. Először foglaljon egy olyan (open-jaw) repülőjegyet, amellyel Marrákesbe (RAK) érkezik, és Fezből (FEZ) repül haza, utána a túrát; egy háromnapos csoportos túra Marrákesből Fezbe a TourRadaron fejenként körülbelül USD 312-től szerepel. Marrákesben a Jardin Majorelle normál belépője MAD 170, és jegyet csak online árul. Két fő esetén, közös szobában a hét nap a helyszínen körülbelül MAD 20 900, fejenként körülbelül MAD 10 500: a túra, négy éjszaka riadban, a repülőtéri taxi Marrákesben, a marrákesi belépők, minden napi étkezés, fejenként egy SIM-kártya és 10% tartalék. A repülőjegyek és a fezi repülőtérre vivő transzfer külön fizetendők.",
+ "answer": "Hat éjszakát foglaljon: kettőt Marrákesben, kettőt egy háromnapos, Marrákesből Fezbe tartó sivatagi túrán és kettőt Fezben, majd a 7. napon Fezből repüljön haza. A túra a 3. és a 4. éjszakát fedi le: egy éjszaka úton, azon a szálláshelyen, amelyet a szervező kijelöl, és egy éjszaka egy merzougai sivatagi táborban. Merzouga és sivatagi táborai az algériai határ menti 20 km-es sávban fekszenek, ahová Kanada minden utazást ellenez; más kormányok másként ítélik meg, ezért foglalás előtt ellenőrizze saját kormánya tanácsait, az utasbiztosítását és a tábor pontos helyét. Először foglaljon egy olyan (open-jaw) repülőjegyet, amellyel Marrákesbe (RAK) érkezik, és Fezből (FEZ) repül haza, utána a túrát; egy háromnapos csoportos túra Marrákesből Fezbe a TourRadaron fejenként körülbelül USD 312-től szerepel. Marrákesben a Jardin Majorelle normál belépője MAD 170, és jegyet csak online árul. Két fő esetén, közös szobában a hét nap a helyszínen körülbelül MAD 20 900, fejenként körülbelül MAD 10 500: a túra, négy éjszaka riadban, a repülőtéri taxi Marrákesben, a marrákesi belépők, minden napi étkezés, fejenként egy SIM-kártya és 10% tartalék. A repülőjegyek és a fezi repülőtérre vivő transzfer külön fizetendők.",
  "duration": "7 nap / 6 éjszaka: Marrákes 2, sivatagi túra 2 (egy éjszaka úton, majd egy merzougai sivatagi tábor), Fez 2",
  "base": "1–2. éjszaka a marrákesi medinában; a 3. éjszaka úton, azon a szálláshelyen, amelyet a szervező kijelöl, a 4. éjszaka egy táborban az Erg Chebbi dűnéi között, mindkettő a túra része; 5–6. éjszaka a fezi medinában",
  "season": "A legjobb időszak márciustól májusig és szeptembertől novemberig. Nyáron a nappalok nagyon forrók a sivatagban, télen az éjszakák hidegek a táborban, a Tizi n'Tichkán pedig havazás is lehetséges.",
@@ -303,7 +303,7 @@
   },
   {
    "label": "Kanada kormánya (travel.gc.ca): utazási tanácsok – Marokkó",
-   "supports": "Kanada minden utazást ellenez az algériai határ 20 km-es körzetében."
+   "supports": "Kerüljön minden utazást az algériai határ 20 km-es körzetében (katonai jelenlét, instabil biztonsági helyzet, a határ pontos vonala nehezen azonosítható); a határ zárva van."
   }
  ],
  "airport": {
@@ -334,8 +334,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

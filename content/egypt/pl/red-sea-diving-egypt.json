@@ -1,7 +1,7 @@
 {
  "lang": "pl",
  "source": "red-sea-diving-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Nurkowanie w Morzu Czerwonym w Egipcie",
  "province": "Morze Czerwone",
  "title": "Nurkowanie w Morzu Czerwonym w Egipcie: Hurghada, Safaga, Marsa Alam i safari",
@@ -102,7 +102,7 @@
    "paragraphs": [
     "Rozporządzenie z 2025 roku podnosi opłaty do USD 10 za wyspy Giftun i USD 15 za Dolphin House, ale jego wejście w życie odłożono do połowy grudnia 2026, więc zapytaj firmę organizującą rejs, która opłata obowiązuje w twoim terminie i czy jest wliczona w cenę. Na safari nurkowym opłaty za parki morskie i opłaty portowe mogą być pobierane na pokładzie, tak jak robi to Master Liveaboards.",
     "Oprócz ubezpieczenia podróżnego z pokryciem kosztów leczenia i transportu do kraju kup też ubezpieczenie nurkowe i nie schodź poniżej limitu głębokości określonego w polisie: zejście głębiej unieważnia ochronę. Komory dekompresyjne obsługują wybrzeże lądu stałego w Hurghadzie (dwie), El Gouna, Safadze i Marsa Alam. Ataki rekinów są rzadkie, ale zdarzały się w Morzu Czerwonym, więc stosuj się do instrukcji centrum nurkowego. Traktuj skaleczenia o koralowce poważnie, bo łatwo ulegają zakażeniu, i nigdy nie łam ani nie zabieraj koralowców: Egipt je chroni i karze za ich niszczenie. Nasz [przewodnik o zdrowiu i bezpieczeństwie](egypt/health-and-safety-egypt) omawia szpitale, ubezpieczenie i numery alarmowe.",
-    "Zaplanuj lot powrotny z uwzględnieniem ostatniego nurkowania. Divers Alert Network zaleca co najmniej 12 godzin między pojedynczym nurkowaniem bezdekompresyjnym a lotem i co najmniej 18 godzin po kilku dniach powtarzanych nurkowań, więc tydzień nurkowy kończy się suchym dniem przy basenie albo snorkelingiem."
+    "Zaplanuj lot powrotny z uwzględnieniem ostatniego nurkowania. Nurkom bez objawów Divers Alert Network zaleca co najmniej 12 godzin między pojedynczym nurkowaniem bezdekompresyjnym a lotem. Po więcej niż jednym nurkowaniu w ciągu dnia albo po kilku dniach nurkowania zaleca co najmniej 18 godzin, a po nurkowaniach wymagających przystanków dekompresyjnych co najmniej 24 godziny. Zwykły dzień na łodzi obejmuje dwa nurkowania, więc licz 18 godzin. Najprostszy plan to suchy ostatni dzień przy basenie albo snorkeling."
    ]
   },
   {
@@ -148,7 +148,7 @@
   },
   {
    "q": "Jak długo trzeba czekać z lotem po nurkowaniu?",
-   "a": "Divers Alert Network zaleca co najmniej 12 godzin po pojedynczym nurkowaniu bezdekompresyjnym i co najmniej 18 godzin po kilku dniach nurkowania, więc ostatni dzień przed lotem zostaw bez nurkowań."
+   "a": "Jeśli nie masz żadnych objawów, Divers Alert Network zaleca co najmniej 12 godzin po pojedynczym nurkowaniu bezdekompresyjnym, co najmniej 18 godzin po dwóch lub więcej nurkowaniach w ciągu dnia albo po kilku dniach nurkowania i co najmniej 24 godziny po nurkowaniach z przystankami dekompresyjnymi. Dzień na łodzi z dwoma nurkowaniami wymaga 18 godzin, więc ostatni dzień przed lotem zostaw bez nurkowań."
   }
  ],
  "food": [],
@@ -208,7 +208,7 @@
   },
   {
    "label": "Divers Alert Network: wytyczne dotyczące latania po nurkowaniu",
-   "supports": "Zalecana minimalna przerwa powierzchniowa 12 godzin po pojedynczym nurkowaniu bezdekompresyjnym i 18 godzin po kilkudniowym powtarzanym nurkowaniu; znacznie dłuższa po nurkowaniach z obowiązkową dekompresją."
+   "supports": "Dla nurków bez objawów: co najmniej 12 godzin po pojedynczym nurkowaniu bezdekompresyjnym; co najmniej 18 godzin po kilku nurkowaniach dziennie lub kilku dniach nurkowania; co najmniej 24 godziny po nurkowaniach wymagających przystanków dekompresyjnych."
   },
   {
    "label": "Master Liveaboards: Brothers, Daedalus i Elphinstone",
@@ -277,6 +277,10 @@
   {
    "label": "France Diplomatie: Jordanie, sécurité (Jordania, bezpieczeństwo)",
    "supports": "Zaktualizowane 30 października 2026: podróże do miasta Akaba i okolic odradzane, chyba że istnieje ważny powód."
+  },
+  {
+   "label": "Divers Alert Network: medyczny przewodnik podróżnika, snorkeling i nurkowanie",
+   "supports": "Nurkowie bez objawów choroby dekompresyjnej (DCI): przerwa powierzchniowa przed lotem co najmniej 12 godzin po pojedynczym nurkowaniu bez przystanków dekompresyjnych, co najmniej 18 godzin po kilku nurkowaniach dziennie lub kilku dniach nurkowania, co najmniej 24 godziny po nurkowaniach wymagających przystanków dekompresyjnych."
   }
  ],
  "airport": {
@@ -307,8 +311,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

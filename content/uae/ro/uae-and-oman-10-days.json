@@ -65,7 +65,7 @@
    "paragraphs": [
     "**Ziua 4 — autobuzul spre Abu Dhabi.** Luați metroul până la Ibn Battuta și urcați pe ruta **E101** la Ibn Battuta Bus Station, spre Abu Dhabi Main Bus Station; drumul costă **AED 25** pe sens și durează aproximativ 1 oră și 45 de minute. Și trenurile Etihad Rail leagă cele două orașe în 57 de minute, de la AED 39, dar ambele stații sunt departe de hotelurile din acest plan; [ghidul de transport din EAU](uae/transport-uae) le compară. De la autogară, un taxi vă duce la hotelul de pe Corniche.",
     "După cazare, vedeți **Qasr Al Hosn**, fortul din care a crescut Abu Dhabi: un turn de veghe din 1790 care a devenit Fortul Interior în 1795. Situl este deschis de la 09:00 la 20:00 de sâmbătă până joi și de la 14:00 vinerea; biletul pentru fort costă AED 31,5 pentru adulți, iar cei sub 18 ani intră gratuit. Apoi luați un taxi până la **Marea Moschee Sheikh Zayed**, ca să fiți acolo pe la 16:00 cu permisul de acces online, și rămâneți până după apus, când marmura albă și cele 82 de cupole devin aurii și apoi albastre. Vizitatorii din afara EAU plătesc AED 10. Programul de vizitare este 09:00–20:30 de sâmbătă până joi, iar vinerea 09:00–11:30 și 14:30–20:30; în Ramadan programul este diferit. Bărbații și femeile poartă haine lungi și largi, până la gleznă, iar femeile își acoperă părul. Dormiți în Abu Dhabi, noaptea 4.",
-    "**Ziua 5 — Luvrul și Qasr Al Watan.** Luați un taxi până pe insula Saadiyat, ca să fiți la **Louvre Abu Dhabi** când se deschide, la 10:00. Jean Nouvel i-a așezat galeriile sub o cupolă argintie lată de 180 de metri, alcătuită din 7.850 de stele în opt straturi, care lasă modele mișcătoare de lumină solară să cadă pe sălile de dedesubt. Cei sub 18 ani intră gratuit, iar biletele pentru adulți se vând pe site-ul propriu al muzeului. Este închis lunea. După prânz, luați un taxi până la **Qasr Al Watan**, palatul prezidențial în funcțiune, pentru Marea Sală, darurile prezidențiale și bibliotecă. Biletele costă AED 65 pentru adulți și includ spectacolul de lumini Palace in Motion, care are loc în fiecare seară de la 20:00 și durează aproximativ 15 minute. Genunchii și umerii trebuie să fie acoperiți. Dormiți în Abu Dhabi, noaptea 5."
+    "**Ziua 5 — Luvrul și Qasr Al Watan.** Luați un taxi până pe insula Saadiyat, ca să fiți la **Louvre Abu Dhabi** când se deschide, la 10:00. Jean Nouvel i-a așezat galeriile sub o cupolă argintie lată de 180 de metri, alcătuită din 7.850 de stele în opt straturi, care lasă modele mișcătoare de lumină solară să cadă pe sălile de dedesubt. Cei sub 18 ani intră gratuit, iar biletele pentru adulți se vând pe site-ul propriu al muzeului. Este închis lunea. După prânz, luați un taxi până la **Qasr Al Watan**, palatul prezidențial în funcțiune, pentru Marea Sală, darurile prezidențiale și biblioteca. Biletele costă AED 65 pentru adulți și includ spectacolul de lumini Palace in Motion, care are loc de obicei de la 20:00 și durează aproximativ 15 minute; nu există spectacol în Ramadan sau în sărbătorile islamice. Genunchii și umerii trebuie să fie acoperiți. Dormiți în Abu Dhabi, noaptea 5."
    ]
   },
   {
@@ -116,7 +116,7 @@
     "**Ziua 2 — Vechiul Dubai:** Al Fahidi, o abra peste Dubai Creek și souk-urile din Deira. Noaptea: Dubai.",
     "**Ziua 3 — Downtown și deșertul:** Burj Khalifa, apoi o seară printre dune. Noaptea: Dubai.",
     "**Ziua 4 — E101 spre Abu Dhabi:** Qasr Al Hosn, apoi Marea Moschee Sheikh Zayed până după apus. Noaptea: Abu Dhabi.",
-    "**Ziua 5 — Abu Dhabi:** Louvre Abu Dhabi, apoi Qasr Al Watan și spectacolul său de lumini de la 20:00. Noaptea: Abu Dhabi.",
+    "**Ziua 5 — Abu Dhabi:** Louvre Abu Dhabi, apoi Qasr Al Watan și spectacolul său de lumini de la 20:00, dacă are loc în ziua respectivă. Noaptea: Abu Dhabi.",
     "**Ziua 6 — Zborul la Muscat:** preluați mașina, apoi Corniche-ul și souk-ul din Mutrah. Noaptea: Muscat.",
     "**Ziua 7 — Muscat:** Marea Moschee Sultan Qaboos înainte de 11:00, apoi Muscatul Vechi și Muzeul Național. Noaptea: Muscat.",
     "**Ziua 8 — Drumul spre Nizwa:** fortul rotund și souk-ul. Noaptea: Nizwa.",
@@ -550,6 +550,10 @@
   {
    "label": "Emirates Drug Establishment: permis pentru importul medicamentelor de uz personal",
    "supports": "Aprobarea electronică prealabilă pentru aducerea medicamentelor narcotice și controlate este opțională pentru vizitatori, care le pot aduce în cantitatea necesară pentru cel mult trei luni; rețetă emisă în ultimele trei luni și raport medical emis în ultimul an, ambele ștampilate de unitatea medicală care tratează pacientul, cu numele pacientului, medicamentul, doza, forma farmaceutică și durata; documentele de avut asupra dumneavoastră pentru medicamentele narcotice sau psihotrope; medicamentele care nu sunt narcotice sau psihotrope nu necesită depunere prealabilă; autentificare cu UAE PASS; gratuit; 1 zi lucrătoare; nu este nevoie de aprobare în tranzit, fără ieșire din aeroport"
+  },
+  {
+   "label": "Qasr Al Watan: condițiile biletelor",
+   "supports": "Biletul include spectacolul Palace in Motion numai dacă acesta are loc în data vizitei; nu există spectacol în Ramadan și în sărbătorile islamice (date în funcție de observarea lunii); spectacolul poate fi anulat ocazional și din alte motive; intrarea depinde de capacitate."
   }
  ],
  "airport": {

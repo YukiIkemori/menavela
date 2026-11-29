@@ -1,7 +1,7 @@
 {
  "lang": "da",
  "source": "dubai-stopover",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Guide til stopover i Dubai",
  "province": "Dubai",
  "title": "Stopover i Dubai: hvad du kan nå på et par timer, én nat eller to",
@@ -28,7 +28,7 @@
    "paragraphs": [
     "Hvis du kun skifter fly og bliver i transitområdet, går du ikke gennem paskontrollen og behøver intet visum. Storbritannien bemærker, at dit pas i så fald skal være gyldigt i mindst tre måneder efter transitdatoen.",
     "For at tage ind til byen skal du rejse ind i UAE. Dubai Airports opregner de pas, der får et gratis visum ved ankomst: blandt andre pas fra Storbritannien, Irland, USA, Canada, Australien, New Zealand, Japan, Sydkorea, Singapore, Malaysia, Kina, Hongkong, Rusland, Schweiz, Norge, Island og EU-landene. Du udfylder ingenting, før du flyver. Indehavere af disse pas, som har et biometrisk pas, kan bruge Smart Gates i paskontrollen, og passet skal være gyldigt i mindst seks måneder fra den dag, du ankommer. Opholdet er på 30 eller 90 dage alt efter nationalitet, langt mere end en stopover kræver; vores [indrejseguide](uae/entry-uae) giver reglen for hvert pas og toldgrænserne.",
-    "Rejsende med andre pas skal have et visum, før de lander. Til en stopover har UAE to transitvisa, ét til 48 timer, som er gratis, og ét til 96 timer, som koster AED 50. Kun flyselskaber med base i UAE kan ordne dem, og de skal gøre det før din rejse, så spørg Emirates, flydubai eller Etihad, når du booker. Du skal have et pas, der er gyldigt i tre måneder til 48-timersvisummet eller seks måneder til 96-timersvisummet, og en billet til videre rejse til et tredje land. Ingen af de to visa kan forlænges.",
+    "Rejsende med andre pas skal have et visum, før de lander. Til en stopover har UAE to transitvisa, ét til 48 timer og ét til 96 timer. Staten opkræver intet gebyr for 48-timersvisummet og AED 50 for 96-timersvisummet, men flyselskabet lægger sit eget gebyr til. Emirates tager for eksempel US$10 og US$49, og kun for passagerer, der flyver videre med Emirates. Kun flyselskaber med base i UAE kan ordne disse visa, og de skal gøre det før din rejse, så spørg Emirates, flydubai eller Etihad, når du booker. Emirates beder dig søge mindst fire arbejdsdage før, du lander. Regn med et pas, der er gyldigt i seks måneder. Emirates kræver seks måneder for begge visa, og Dubais immigrationskontor for 96-timersvisummet, selv om regeringens portal angiver tre måneder for 48-timersvisummet. Du skal også have en billet til videre rejse til et tredje land. Ingen af de to visa kan forlænges.",
     "Siden den regionale konflikt, der begyndte i starten af 2026, har Tyskland frarådet ikke-nødvendige rejser til UAE. Det gør Storbritannien ikke, men landet advarer om aflyste fly og lukninger af luftrummet med kort varsel, hvilket betyder mest for en passager, der skal nå en forbindelse. Læs vores [guide til sundhed og sikkerhed](uae/health-and-safety-uae), før du planlægger tid i byen, og hav dit flyselskabs app på telefonen, så du ser ændringer af det videre fly."
    ]
   },
@@ -263,6 +263,14 @@
   {
    "label": "Diyanet (Tyrkiet): religiøse dage i 2027",
    "supports": "Beregnet kalender: ramadan 1448 begynder 8. februar 2027; eid al-fitr 9. marts 2027; eid al-adha 16. maj 2027."
+  },
+  {
+   "label": "Emirates: information om visum til UAE (transitvisa)",
+   "supports": "Transitvisum til 48 timer US$10 og til 96 timer US$49 inklusive moms, gælder til rejser med Emirates-billetter videre fra Dubai, kan ikke forlænges; pas med mindst seks måneders gyldighed; onlineansøgning mindst fire internationale arbejdsdage før ankomst; gebyrer refunderes ikke."
+  },
+  {
+   "label": "GDRFA Dubai: udstedelse af et transitvisum til 96 timer",
+   "supports": "AED 50 plus flyselskabets (mellemmandens) servicegebyr; pas eller rejsedokument gyldigt i mindst seks måneder; ingen begrænsning for indrejse i landet."
   }
  ],
  "airport": {
@@ -289,8 +297,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

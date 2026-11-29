@@ -1,7 +1,7 @@
 {
  "lang": "sv",
  "source": "cairo",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Kairo",
  "province": "Kairo",
  "title": "Kairo: islamiska Kairo, koptiska Kairo och museerna på tre nätter",
@@ -49,7 +49,7 @@
    "paragraphs": [
     "Det gamla Kairo växte fram ur **Fustat**, Egyptens första islamiska huvudstad, grundad av ‘Amr ibn al-‘As efter erövringen 640–641. Tunnelbanan tar dig dit: stationen Mar Girgis på linje 1 ligger vid Hängande kyrkan och Sankt Georgskyrkan. **Hängande kyrkan** har fått sitt namn efter sitt läge, byggd ovanpå ruinerna av gamla Kairos romerska fästning. Inne i kyrkan ramar tre rader marmorkolonner, ett trätak format som Noaks ark och en predikstol i marmor från 1000-talet på tio kolonner in väggar fulla av ikoner, de äldsta från 1400-talet. Den har öppet dagligen från 09:00 till 16:00.",
     "Nära kyrkan rymmer **Koptiska museet**, öppnat 1910, världens största samling koptisk konst: snidat trä, ikoner, illuminerade handskrifter och fresker hämtade från kloster och kyrkor. Biljetterna kostar EGP 280 för en utländsk vuxen och EGP 140 för en student. Museet har öppet dagligen från 09:00 till 17:00. Också i gamla Kairo ligger **Ben Ezra-synagogan**, den äldsta i Egypten, som har en hekhal med inläggningar av pärlemor. Dess förrådsrum, Kairogenizan, innehöll dokument från 850 år som i dag finns i bibliotek runt om i världen. Synagogan har öppet dagligen från 09:00 till 16:00. **‘Amr ibn al-‘As moské**, Fustats första byggnad, finns kvar som en rekonstruktion från 1900-talet.",
-    "**Nationalmuseet för egyptisk civilisation (NMEC)**, också i Fustat, berättar Egyptens historia från förhistorisk tid till i dag. Dess **galleri för de kungliga mumierna** visar de 22 kungliga mumier som flyttades dit från Egyptiska museet i en tv-sänd procession 2021. Biljetterna kostar EGP 550 för en utländsk vuxen och EGP 300 för en student. Museet har öppet dagligen från 09:00 till 17:00, och igen på kvällen från 18:00 till 21:00, med sista biljettförsäljning 20:00."
+    "**Nationalmuseet för egyptisk civilisation (NMEC)**, också i Fustat, berättar Egyptens historia från förhistorisk tid till i dag. Dess **galleri för de kungliga mumierna** visar de 22 kungliga mumier som flyttades dit från Egyptiska museet i en tv-sänd procession 2021. Biljetterna kostar EGP 550 för en utländsk vuxen och EGP 300 för en student. Museet har öppet dagligen från 09:00 till 17:00, med sista biljettförsäljning 16:00. Bara på fredagar öppnar det igen på kvällen från 18:00 till 21:00, med sista biljettförsäljning 20:00."
    ]
   },
   {
@@ -346,6 +346,10 @@
   {
    "label": "Experience Egypt (Egyptens turistmyndighet): användbar information",
    "supports": "Taxibilar måste enligt lag ha en fungerande taxameter; se till att taxametern slås på när resan börjar."
+  },
+  {
+   "label": "NMEC: planera ditt besök (öppettider)",
+   "supports": "Lördag till torsdag 09:00-17:00, sista biljett 16:00; fredag 09:00-17:00 (sista biljett 16:00) och 18:00-21:00 (sista biljett 20:00)."
   }
  ],
  "airport": {
@@ -386,15 +390,15 @@
    "caption": "Muhammad Alis moské på citadellet"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "I februari 2010 lämnade jag min gruppresa för en dag och gick runt i Gamla Kairo. På stationens östra sida ligger kyrkorna. Jag frågade en polis om gatorna på den västra sidan, och han sa att de var smutsiga men säkra. De var fattiga och fulla av flugor, fisk såldes ur baljor i värmen, och folk var vänliga mot mig överallt. Senare stängde en taxi med taxameter av mätaren på en resa tvärs över staden, föraren bad gång på gång om dricks, och resan tog en och en halv timme. Taxin som ett hotell ringde efter för vägen tillbaka tog 40 minuter och kostade ungefär en tredjedel så mycket.",
   "alt": "En gata i Gamla Kairo med stängda blåmålade butiker och män som sitter utanför ett kafé"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

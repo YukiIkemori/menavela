@@ -1,7 +1,7 @@
 {
  "lang": "pl",
  "source": "day-trips-from-amman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Jednodniowe wycieczki z Ammanu",
  "province": "Amman, Dżerasz, Adżlun, Madaba i Balka",
  "title": "Wycieczki z Ammanu: Dżerasz i Adżlun, Madaba i Morze Martwe, As-Salt",
@@ -70,7 +70,7 @@
   {
    "title": "Dojazd: wynajęty samochód, przejazd z aplikacji, kierowca lub wycieczka",
    "paragraphs": [
-    "JETT, przewoźnik autokarowy obsługujący Petrę i Akabę, nie ma trasy do Dżeraszu ani Madaby i do końca kwietnia 2027 roku nie sprzedaje żadnych kursów nad Morze Martwe. Zostają więc cztery sposoby na te wycieczki: jechać samemu, wziąć przejazd z aplikacji, wynająć kierowcę albo zarezerwować wycieczkę jednodniową.",
+    "JETT, przewoźnik autokarowy obsługujący Petrę i Akabę, nie ma trasy do Dżeraszu ani Madaby i nie miał w sprzedaży żadnych kursów nad Morze Martwe na grudzień 2026 roku. Zostają więc cztery sposoby na te wycieczki: jechać samemu, wziąć przejazd z aplikacji, wynająć kierowcę albo zarezerwować wycieczkę jednodniową.",
     "**Wynajęty samochód.** Międzynarodowe wypożyczalnie działają na lotnisku Queen Alia, a typowa cena w KAYAK wynosi tam około USD 19 za dzień za mały samochód. Benzyna o liczbie oktanowej 90 kosztowała JOD 1,080 za litr według ceny maksymalnej na listopad 2026 roku. Samochód, który odbierasz na tydzień objazdu, wystarczy też na te dni.",
     "**Przejazd z aplikacji lub kierowca.** Careem ma licencję w Ammanie, Madabie i As-Salt, a rada turystyki wymienia też Ubera. Brytyjskie MSZ zaleca korzystanie z Ubera lub Careem zamiast żółtych taksówek i proszenie hotelu o polecenie rzetelnego kierowcy na dłuższe trasy. Ceny przejazdu z aplikacji ani kierowcy na cały dzień nie są publikowane, więc przy rezerwacji uzgodnij cenę kierowcy razem z czasem oczekiwania.",
     "**Wycieczka jednodniowa.** Zarezerwowana wycieczka to najprostszy sposób, by w jeden dzień zobaczyć Dżerasz z Adżlunem albo Madabę, Nebo i Morze Martwe bez prowadzenia samochodu: wycieczki proponowane na tej stronie zaczynają się i kończą w Ammanie.",
@@ -276,6 +276,10 @@
   {
    "label": "Rząd Kanady (travel.gc.ca): Jordania – ostrzeżenia dla podróżnych",
    "supports": "Ostatnia aktualizacja 28 października 2026 roku: unikaj wszelkich podróży w promieniu 5 km od granic z Irakiem i Syrią oraz na wschód od Ruwajszid; unikaj podróży, które nie są konieczne, do muhafazy Zarka i do muhafazy Mafrak na zachód od Ruwajszid, wraz z samym Ruwajszid; demonstracje odbywają się regularnie, często w piątkowe popołudnia; inne miasta, w których mogą się odbywać duże demonstracje, to m.in. Irbid, Karak, Ma'an, Madaba, Mafrak, As-Salt i Zarka."
+  },
+  {
+   "label": "JETT: publiczna lista tras (dane rozkładu na żywo)",
+   "supports": "Brak trasy do Dżeraszu i Madaby; trasa Amman Daily Tours–Dead Sea podana za JOD 10; wymienione trasy nie potwierdzają odjazdów."
   }
  ],
  "airport": {
@@ -302,8 +306,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

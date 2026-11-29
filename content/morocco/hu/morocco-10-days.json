@@ -8,7 +8,7 @@
  "description": "Tíz nap és kilenc éjszaka Rabattól Chefchaouenen és Fezen át a merzougai dűnékig, Ait Ben Haddouig és Marrákesig, konkrét szállásokkal és a sivatagi napokkal.",
  "searchIntent": "Tíz nap és kilenc éjszaka megtervezése Marokkóban Rabattól Chefchaouenen és Fezen át a Szaharáig és Marrákesig",
  "intro": "Tíz nap alatt egyszer, visszafordulás nélkül szelheti át Marokkót, az atlanti-óceáni fővárostól a Szaharáig, majd vissza Marrákesig. Casablancába repüljön, és Marrákesből induljon haza. Az útvonal egy éjszakát tölt Rabatban, kettőt a kék városban, Chefchaouenben és kettőt Fezben, majd kettőt egy háromnapos, Fezből induló sivatagi túrán, az elsőt egy táborban a merzougai dűnéknél, végül kettőt Marrákesben. A 6–8. nap a hosszú út az Atlaszon át: fezi sivatagi túrával, sofőrrel vagy bérelt autóval.",
- "answer": "Kilenc éjszakát foglaljon: Rabatban egyet, Chefchaouenben kettőt, Fezben kettőt, kettőt egy háromnapos, Fezből Marrákesbe tartó sivatagi túrán és Marrákesben kettőt. A túra a 6. és a 7. éjszakát fedi le: egy tábor az Erg Chebbi dűnéi között Merzougánál, majd egy éjszaka nyugat felé úton, azon a szálláshelyen, amelyet a szervező kijelöl. Casablancába (CMN) érkezzen, és a 10. napon Marrákesből (RAK) repüljön haza. Először a túrát foglalja le; a csoportos túra a TourRadaron fejenként körülbelül USD 274-től szerepel. A CTM távolsági busza Rabatból Chefchaouenbe MAD 135-től indul, a Jardin Majorelle pedig csak online árul jegyet (normál belépő MAD 170). Két fő esetén, közös szobában az utazás repülőjegyek nélkül körülbelül MAD 22 400, fejenként körülbelül MAD 11 200, középkategóriás szobákkal, a csoportos túrával, a távolsági busszal és a marrákesi repülőtérre vivő taxival, a belépőkkel, minden napi étkezéssel, fejenként egy SIM-kártyával és 10% tartalékkal; ehhez adja hozzá a repülőtéri vonat jegyárát az oncf-voyages.ma oldalról, valamint a Chefchaouen–Fez szakaszt az Ön dátumára.",
+ "answer": "Kilenc éjszakát foglaljon: Rabatban egyet, Chefchaouenben kettőt, Fezben kettőt, kettőt egy háromnapos, Fezből Marrákesbe tartó sivatagi túrán és Marrákesben kettőt. A túra a 6. és a 7. éjszakát fedi le: egy tábor az Erg Chebbi dűnéi között Merzougánál, majd egy éjszaka nyugat felé úton, azon a szálláshelyen, amelyet a szervező kijelöl. Merzouga és sivatagi táborai az algériai határ menti 20 km-es sávban fekszenek, ahová Kanada minden utazást ellenez; más kormányok másként ítélik meg, ezért foglalás előtt ellenőrizze saját kormánya tanácsait, az utasbiztosítását és a tábor pontos helyét. Casablancába (CMN) érkezzen, és a 10. napon Marrákesből (RAK) repüljön haza. Először a túrát foglalja le; a csoportos túra a TourRadaron fejenként körülbelül USD 274-től szerepel. A CTM távolsági busza Rabatból Chefchaouenbe MAD 135-től indul, a Jardin Majorelle pedig csak online árul jegyet (normál belépő MAD 170). Két fő esetén, közös szobában az utazás repülőjegyek nélkül körülbelül MAD 22 400, fejenként körülbelül MAD 11 200, középkategóriás szobákkal, a csoportos túrával, a távolsági busszal és a marrákesi repülőtérre vivő taxival, a belépőkkel, minden napi étkezéssel, fejenként egy SIM-kártyával és 10% tartalékkal; ehhez adja hozzá a repülőtéri vonat jegyárát az oncf-voyages.ma oldalról, valamint a Chefchaouen–Fez szakaszt az Ön dátumára.",
  "duration": "10 nap / 9 éjszaka: Rabat 1, Chefchaouen 2, Fez 2, sivatagi túra 2 (merzougai tábor, majd egy éjszaka úton), Marrákes 2",
  "base": "Rabat: 1. éjszaka; Chefchaouen: 2–3. éjszaka; Fez: 4–5. éjszaka; sivatagi túra: 6–7. éjszaka (egy tábor Merzougánál, majd egy éjszaka úton, azon a szálláshelyen, amelyet a szervező kijelöl); Marrákes: 8–9. éjszaka.",
  "season": "A tavasz és az ősz az egész útvonalra alkalmas: a nemzeti turisztikai hivatal, a Visit Morocco Rabathoz és Chefchaouenhez áprilistól júniusig, valamint szeptembertől októberig, Marrákeshez pedig márciustól májusig, valamint szeptembertől novemberig ajánlja az utazást. Nyáron Marrákesben és a sivatagban nagyon meleg van, télen pedig északon esős lehet az idő.",
@@ -360,7 +360,7 @@
   },
   {
    "label": "Kanada kormánya (travel.gc.ca): utazási tanácsok – Marokkó",
-   "supports": "Kanada minden utazást ellenez az algériai határ 20 km-es körzetében."
+   "supports": "Kerüljön minden utazást az algériai határ 20 km-es körzetében (katonai jelenlét, instabil biztonsági helyzet, a határ pontos vonala nehezen azonosítható); a határ zárva van."
   }
  ],
  "airport": {
@@ -395,8 +395,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

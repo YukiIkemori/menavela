@@ -1,7 +1,7 @@
 {
  "lang": "de",
  "source": "dubai-stopover",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Ratgeber für den Stopover in Dubai",
  "province": "Dubai",
  "title": "Stopover in Dubai: was in ein paar Stunden, eine Nacht oder zwei passt",
@@ -28,7 +28,7 @@
    "paragraphs": [
     "Wenn Sie nur umsteigen und im Transitbereich bleiben, gehen Sie nicht durch die Passkontrolle und brauchen kein Visum. Großbritannien weist darauf hin, dass Ihr Reisepass dann nach dem Datum des Transits noch mindestens drei Monate gültig sein muss.",
     "Um in die Stadt zu fahren, müssen Sie in die VAE einreisen. Dubai Airports listet die Pässe auf, die ein kostenloses Visum bei Ankunft erhalten: unter anderem die von Großbritannien, Irland, den Vereinigten Staaten, Kanada, Australien, Neuseeland, Japan, Südkorea, Singapur, Malaysia, China, Hongkong, Russland, der Schweiz, Norwegen, Island und den EU-Ländern. Vor dem Flug füllen Sie nichts aus. Inhaber dieser Pässe, die einen biometrischen Reisepass haben, können die Smart Gates an der Passkontrolle benutzen, und der Pass muss ab dem Tag Ihrer Ankunft noch mindestens sechs Monate gültig sein. Der Aufenthalt beträgt je nach Staatsangehörigkeit 30 oder 90 Tage, weit mehr, als ein Stopover braucht; unser [Ratgeber zur Einreise](uae/entry-uae) nennt die Regel für jeden Pass und die Zollgrenzen.",
-    "Reisende mit anderen Pässen brauchen ein Visum, bevor sie landen. Für einen Stopover haben die VAE zwei Transitvisa, eines für 48 Stunden, das kostenlos ist, und eines für 96 Stunden, das AED 50 kostet. Nur Fluggesellschaften mit Sitz in den VAE können sie besorgen, und sie müssen das vor Ihrer Reise tun; fragen Sie also bei der Buchung Emirates, flydubai oder Etihad. Sie brauchen einen Reisepass, der für das 48-Stunden-Visum drei Monate oder für das 96-Stunden-Visum sechs Monate gültig ist, und ein Weiterreiseticket in ein drittes Land. Keines der beiden Visa kann verlängert werden.",
+    "Reisende mit anderen Pässen brauchen ein Visum, bevor sie landen. Für einen Stopover haben die VAE zwei Transitvisa, eines für 48 Stunden und eines für 96 Stunden. Für das 48-Stunden-Visum fällt keine staatliche Gebühr an, für das 96-Stunden-Visum sind es AED 50; die Fluggesellschaft schlägt aber ihre eigene Gebühr auf. Emirates zum Beispiel verlangt US$10 und US$49, und das nur für Passagiere, die mit Emirates weiterfliegen. Nur Fluggesellschaften mit Sitz in den VAE können diese Visa besorgen, und sie müssen das vor Ihrer Reise tun; fragen Sie also bei der Buchung Emirates, flydubai oder Etihad. Emirates bittet Sie, mindestens vier Arbeitstage vor der Landung zu beantragen. Rechnen Sie mit einem Reisepass, der sechs Monate gültig ist. Emirates verlangt sechs Monate für beide Visa und die Einwanderungsbehörde von Dubai für das 96-Stunden-Visum, während das Regierungsportal für das 48-Stunden-Visum drei Monate angibt. Außerdem brauchen Sie ein Weiterreiseticket in ein drittes Land. Keines der beiden Visa kann verlängert werden.",
     "Seit dem regionalen Konflikt, der Anfang 2026 begann, rät Deutschland von nicht notwendigen Reisen in die VAE ab. Großbritannien tut das nicht, warnt aber vor kurzfristigen Flugausfällen und Luftraumsperrungen, was für einen Passagier, der einen Anschluss erreichen muss, am meisten zählt. Lesen Sie unseren [Ratgeber zu Gesundheit und Sicherheit](uae/health-and-safety-uae), bevor Sie Zeit in der Stadt planen, und behalten Sie die App Ihrer Fluggesellschaft auf dem Handy, um Änderungen am Weiterflug zu sehen."
    ]
   },
@@ -263,6 +263,14 @@
   {
    "label": "Diyanet (Türkei): religiöse Tage 2027",
    "supports": "Berechneter Kalender: Ramadan 1448 beginnt am 8. Februar 2027; Eid al-Fitr am 9. März 2027; Eid al-Adha am 16. Mai 2027."
+  },
+  {
+   "label": "Emirates: Visuminformationen für die VAE (Transitvisa)",
+   "supports": "Transitvisum US$10 für 48 Stunden und US$49 für 96 Stunden einschließlich Mehrwertsteuer, gültig für Reisen mit Emirates-Tickets ab Dubai, nicht verlängerbar; Reisepass mindestens sechs Monate gültig; Online-Anträge mindestens vier internationale Arbeitstage vor der Ankunft; Gebühren nicht erstattungsfähig."
+  },
+  {
+   "label": "GDRFA Dubai: Ausstellung eines Transitvisums für 96 Stunden",
+   "supports": "AED 50 zuzüglich der Servicegebühr der Fluggesellschaft (als Vermittler); Reisepass oder Reisedokument mindestens sechs Monate gültig; keine Einschränkung für die Einreise ins Land."
   }
  ],
  "airport": {
@@ -289,8 +297,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

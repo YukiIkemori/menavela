@@ -1,7 +1,7 @@
 {
  "lang": "pt",
  "source": "northern-morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Norte de Marrocos em 7 dias",
  "province": "Tânger-Tetuão-Al Hoceima, Fez-Meknès e Rabat-Salé-Kenitra",
  "title": "Norte de Marrocos em 7 dias: Tânger, Chefchaouen, Fez, Volubilis e Rabat",
@@ -33,7 +33,7 @@
   {
    "title": "Dia 1: Tânger, o Grand Socco e a Kasbah",
    "paragraphs": [
-    "**Dia 1 — chegada a Tânger.** Do aeroporto Ibn Battouta, apanhe um táxi para a cidade e combine o preço antes de partir. Do porto de ferries de Tanger Med, fora da cidade, há táxis, autocarros e comboios para Tânger. Deixe as malas, vá a pé até ao **Grand Socco**, a grande praça ao pé das muralhas da Kasbah, e suba pelas ruelas caiadas da medina até à **Kasbah**, a fortaleza que a domina.",
+    "**Dia 1 — chegada a Tânger.** Do aeroporto Ibn Battouta, apanhe um táxi para a cidade e combine o preço antes de partir. Do porto de ferries de Tanger Med, fora da cidade, há táxis e autocarros urbanos da ALSA para Tânger a partir da estação marítima. O porto também tem uma estação ferroviária, mas confirme na ONCF se há comboio na sua data antes de contar com ele. Deixe as malas, vá a pé até ao **Grand Socco**, a grande praça ao pé das muralhas da Kasbah, e suba pelas ruelas caiadas da medina até à **Kasbah**, a fortaleza que a domina.",
     "O **Museu da Kasbah das Culturas Mediterrânicas** ocupa o antigo Dar el-Makhzen, o palácio do sultão no lado leste da Kasbah, construído em 1737–1738 em torno de um pátio com um grande jardim. As suas coleções arqueológicas e etnográficas contam a história de Tânger e do Mediterrâneo. Abre todos os dias das 10:00 às 18:00, exceto à terça-feira, e os adultos com mais de 18 anos pagam MAD 30. Termine o dia com um chá de hortelã no **Café Hafa**, onde Sean Connery e os Rolling Stones beberam o seu. Durma em Tânger, noite 1.",
     "Se aterrar cedo, apanhe um táxi até ao **Cabo Espartel** e às **Grutas de Hércules**, escavadas no granito do cabo, no ponto onde este encontra o Atlântico."
    ]
@@ -199,7 +199,7 @@
   },
   {
    "label": "Autoridade Portuária de Tanger Med: passageiros",
-   "supports": "Serviços de táxi, autocarro e comboio de e para Tânger; estação ferroviária e estação rodoviária no terminal de ferries."
+   "supports": "Serviços de táxi, autocarro e comboio indicados para os passageiros a pé de e para Tânger; estação ferroviária e estação rodoviária no terminal de ferries (nenhuma partida de comboio atual verificada)."
   },
   {
    "label": "CTM: Tânger–Chefchaouen de autocarro",
@@ -352,6 +352,10 @@
   {
    "label": "Dar El Kebira, Rabat: restaurante",
    "supports": "Restaurante na Rue des Consuls, 1 Impasse Belghazi, medina de Rabat; refeição completa (entrada, prato principal, sobremesa) 300 dh; tajine de vitela ou de frango com ameixas secas e amêndoas."
+  },
+  {
+   "label": "Tanger Med Passagers: chegar a Tanger Med",
+   "supports": "Os peões apanham o autocarro de ligação até à estação marítima para a alfândega; daí seguem de táxi ou de autocarro urbano da ALSA a partir da estação marítima."
   }
  ],
  "airport": {
@@ -382,8 +386,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

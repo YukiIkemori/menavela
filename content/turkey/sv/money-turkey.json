@@ -90,7 +90,7 @@
   {
    "title": "Hur mycket kontanter du får ta med in och ut",
    "paragraphs": [
-    "Det finns ingen gräns för hur mycket kontanter du tar med in i Turkiet. På vägen ut deklarerar du dem för tulltjänstemannen om du har med dig mer än TRY 25 000 i lira eller mer än €10 000 eller motsvarande i utländska kontanter; under de beloppen behövs ingen deklaration. De två gränserna kan inte läggas ihop: tullen räknar dina lira och utländska kontanter tillsammans mot gränsen och anger ingen separat siffra för en blandning, så om du har med dig både lira och utländska kontanter är det säkra att deklarera allt på vägen ut. Vår [inreseguide för Turkiet](turkey/entry-turkey) har resten av reglerna vid ankomst."
+    "Det finns ingen gräns för hur mycket kontanter du tar med in i Turkiet för din resa, men kontanter som ska användas för att betala tillbaka en privat skuld, eller som förs in som gåva, donation, hemgift eller arv, får bara föras in via en bank. På vägen ut deklarerar du dem för tulltjänstemannen om du har med dig mer än TRY 185 000 i lira eller mer än €10 000 eller motsvarande i utländska kontanter. Gränsen för lira höjdes från TRY 25 000 i mars 2025, men vissa av tullens sidor visar fortfarande den gamla siffran; en deklaration kostar ingenting. De två gränserna kan inte läggas ihop: tullen räknar dina lira och utländska kontanter tillsammans mot gränsen och anger ingen separat siffra för en blandning, så om du har med dig både lira och utländska kontanter är det säkra att deklarera allt på vägen ut. Vår [inreseguide för Turkiet](turkey/entry-turkey) har resten av reglerna vid ankomst."
    ]
   }
  ],
@@ -121,7 +121,7 @@
   },
   {
    "q": "Hur mycket kontanter får jag ta med mig ut ur Turkiet?",
-   "a": "Upp till TRY 25 000 i lira eller €10 000 eller motsvarande i utländska kontanter utan deklaration. Över något av beloppen deklarerar du dem för tullen när du reser ut. De två gränserna kan inte läggas ihop: tullen räknar lira och utländska kontanter tillsammans, så om du har med dig båda är det säkra att deklarera."
+   "a": "Upp till TRY 185 000 i lira eller €10 000 eller motsvarande i utländska kontanter utan deklaration. Vissa av tullens sidor visar fortfarande den gamla gränsen för lira, TRY 25 000. Över något av beloppen deklarerar du dem för tullen när du reser ut. De två gränserna kan inte läggas ihop: tullen räknar lira och utländska kontanter tillsammans, så om du har med dig båda är det säkra att deklarera."
   }
  ],
  "food": [],
@@ -182,7 +182,7 @@
   },
   {
    "label": "Handelsministeriet, tullkontroll: vanliga frågor (på turkiska)",
-   "supports": "Resenärer som tar med sig ut mer än TRY 25 000 i turkiska pengar eller mer än EUR 10 000 eller motsvarande i utländska kontanter måste deklarera det för tulltjänstemannen, mindre belopp behöver inte deklareras, och de två beloppen kan inte tas ut tillsammans."
+   "supports": "Anger fortfarande TRY 25 000 (ersatt genom beslut 9595) och EUR 10 000 eller motsvarande i utländska kontanter som gränser för deklaration vid utresa; de två beloppen kan inte tas ut tillsammans; ingen avgift för deklarerade kontanter; kontanter för privata skulder, gåvor, donationer, hemgift, arv och liknande ändamål får bara föras in via banker."
   },
   {
    "label": "Brittiska utrikesministeriet (GOV.UK): inresekrav för Turkiet",
@@ -247,6 +247,10 @@
   {
    "label": "Kultur- och turismministeriet: biljettaxan för 2027 (lista I, via TÜRSAB)",
    "supports": "Priser för utländska besökare i biljettaxan för 2027 (beslut 208 av den 27 augusti 2026 och 210 av den 4 september 2026, ministeriets skrivelse E-21871808-166.06.99-8860139): #183 Efes Örenyeri (Dijital Müze ile birlikte) €45 från 1.04.2027; #291 Göreme Örenyeri €22 från 1.04.2027; #156 Ayasofya Tarih ve Deneyim Müzesi €30 från 1.01.2027."
+  },
+  {
+   "label": "Finans- och skatteministeriet: beslut nr 32 om skydd av den turkiska valutans värde, konsoliderad text (på turkiska, PDF)",
+   "supports": "Art. 3(d): turkiska pengar över TRY 185 000 som tas ut ur landet omfattas av ministeriets regler; fotnot: presidentbeslut 9595 av den 14 mars 2025 (Officiella tidningen den 15 mars 2025) ersatte ”TRY 25 000” med ”TRY 185 000”."
   }
  ],
  "airport": {
@@ -274,7 +278,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

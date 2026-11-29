@@ -68,9 +68,9 @@
     },
     {
       "title": "Getting there: hire car, app ride, driver or tour",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "paragraphs": [
-        "JETT, the coach company that serves Petra and Aqaba, has no route to Jerash or Madaba and sells no Dead Sea departures through April 2027. That leaves four ways to make these trips: drive yourself, take an app ride, hire a driver, or book a day tour.",
+        "JETT, the coach company that serves Petra and Aqaba, has no route to Jerash or Madaba and had no Dead Sea departures on sale for December 2026. That leaves four ways to make these trips: drive yourself, take an app ride, hire a driver, or book a day tour.",
         "**Hire car.** International rental companies operate at Queen Alia airport, and KAYAK's typical price there is about USD 19 a day for a small car. Octane 90 petrol cost JOD 1.080 a litre at the capped price for November 2026. A car you collect for a week of touring covers these days too.",
         "**App ride or driver.** Careem is licensed in Amman, Madaba and Salt, and the tourism board lists Uber too. The UK advises using Uber or Careem rather than yellow taxis, and asking your hotel to recommend a reliable driver for longer trips. No fares are published for an app ride or a driver for the day, so agree the driver's price, waiting time included, when you book.",
         "**Day tour.** A booked tour is the simplest way to see Jerash with Ajloun, or Madaba, Nebo and the Dead Sea in one day, without driving: the tours offered on this page start and end in Amman.",
@@ -203,7 +203,7 @@
     31.954
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "sources": [
     {
       "label": "Jordan Tourism Board: Jerash",
@@ -376,7 +376,7 @@
     {
       "label": "Auswärtiges Amt: Jordanien, Reise- und Sicherheitshinweise (German)",
       "url": "https://www.auswaertiges-amt.de/de/service/laender/jordanien-node/jordaniensicherheit/218008",
-      "supports": "Stand 28.11.2026: strongly advises against travel to the immediate Syrian-Jordanian border area, the north-east of the country and the Iraqi border region, and against non-essential travel to the other parts of Jordan; advises against overland journeys after dark.",
+      "supports": "as of 28 November 2026: strongly advises against travel to the immediate Syrian-Jordanian border area, the north-east of the country and the Iraqi border region, and against non-essential travel to the other parts of Jordan; advises against overland journeys after dark.",
       "checkedOn": "2026-11-28"
     },
     {
@@ -396,11 +396,17 @@
       "url": "https://travel.gc.ca/destinations/jordan",
       "supports": "Last updated 28 October 2026: avoid all travel within 5 km of the borders with Iraq and Syria and east of Ruwaished; avoid non-essential travel to Zarqa governorate and Mafraq governorate west of and including Ruwaished; demonstrations occur regularly, often on Friday afternoons; other cities where large demonstrations may occur include Irbid, Karak, Ma'an, Madaba, Mafraq, Salt and Zarqa.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "JETT: public route list (live-schedule data)",
+      "url": "https://www.jett.com.jo/api/v2/live-schedule",
+      "supports": "No Jerash or Madaba route; Amman Daily Tours–Dead Sea listed at JOD 10; listed routes do not confirm departures.",
+      "checkedOn": "2026-11-29"
     }
   ],
   "review": {
     "status": "published",
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28",
     "notes": [
@@ -418,7 +424,8 @@
       "Fixes: unsourced descriptions replaced with the JTB wording (Ajloun 'green hills', not 'pine forests of the Ajloun Highlands'; the Madaba map shows Jerusalem 'as the navel of the earth', not 'walled ... near its centre'; Artemis 'tall columns', Cardo 'runs north' and 'Above the plaza' dropped); Ajloun 'an hour's visit' and the Nebo dress sentence removed (no source); Jerash summer-hours hedge cut; Salt UNESCO sentence and Jordan Pass museum names as published (As-Salt Museum, As-Salt Historical Museum; fee-list names kept apart); hire-car 'desks in the arrivals hall' changed to 'operate at Queen Alia' (JTB); Uber now 'the tourism board lists Uber too'; the JETT no-coach line cut from the Jerash and Dead Sea sections and the Dead Sea FAQ, 'before dark' cut from the table, the FAQ and the cta.",
       "Advisory decisions (reviewer, safe side): Umm Qais stays out. JTB: 'Visitors to the site can view the Syrian Golan Heights'; on Natural Earth 1:10m the site is about 4 km from the Golan line and about 12 km from the Syria polygon, so it is not clearly outside Canada's 5 km ('Avoid all travel to within 5 km of the borders with Iraq and Syria') or the UK's 3 km ('FCDO advises against all travel to within 3km of the border with Syria') if the Golan line counts; Germany ('unmittelbare syrisch-jordanische Grenzgebiet') and France ('Frontière entre la Jordanie et la Syrie' formally; 'la bande de territoire aux abords de la zone rouge' except for an imperative reason) give no width. Desert castles stay out: France PDF 'fortement déconseillé ... régions des villes d’Azraq et de Mafraq' and 'le nord-est du pays' (except for an imperative reason), Germany 'Nordosten des Landes' (dringend abgeraten), Canada 'Avoid non-essential travel to to the Zarqa governorate'; no official page places Kharana or Amra outside these areas (JTB places Kharana 'on the international road on the way to Azraq'). General-knowledge sentences removed (Umm Qais in Irbid governorate by the Yarmouk; Zarqa governorate takes in Azraq; Baptism Site on the West Bank border); MOI Irbid dropped from sources; JTB Umm Qais, JTB desert castles and baptismsite.com added. Baptism Site stays out (France, Palestinian-territories border zone, no width).",
       "Viator offers checked by search results only (viator.com blocks scripts; never opened): d5503-133160P51 'PRIVATE ROUND TRIP TO AJLOUN and JERASH' (Viator partner URL), d5503-22721P21 'Madaba, Mount Nebo, and Dead Sea from Amman with Lunch' (AAA listing with the code), d5503-91200P2 'Dead Sea Daily Trip ... Amman - Viator' (viator.com result title). Photos: the 1995 Ajloun scan (day-trips-from-amman-2) replaced by 'Ajlun Castle in 2009.jpg' (High Contrast, CC BY 3.0 de, category Ajlun Castle view from outside) as day-trips-from-amman-5; all four files' licences, categories and templates read through the Commons API (no FoP, personality or deletion template), none reused in any photos.json (753 photos: same file, SHA-1 or dhash within 10); -800 files viewed.",
-      "Editor read against briefs/editor.md by the reviewer (no separate worker could be started; the reviewer did not write the guide): 7.5/10 before the fixes (repeated JETT and before-dark cautions, a summer-hours hedge, unsourced descriptive details, general-knowledge advisory geography), 8.5/10 after them, closed by checklist. Open polish: no lunch suggestions or local dishes (planning guide, no food box by rule); Dead Sea beach and St George's prices are not published anywhere official; the swimming caution is general knowledge, as in dead-sea."
+      "Editor read against briefs/editor.md by the reviewer (no separate worker could be started; the reviewer did not write the guide): 7.5/10 before the fixes (repeated JETT and before-dark cautions, a summer-hours hedge, unsourced descriptive details, general-knowledge advisory geography), 8.5/10 after them, closed by checklist. Open polish: no lunch suggestions or local dishes (planning guide, no food box by rule); Dead Sea beach and St George's prices are not published anywhere official; the swimming caution is general knowledge, as in dead-sea.",
+      "Re-audit fix (Claude, 2026-11-29): JETT Dead Sea conclusion limited to December 2026 (inside its one-month sale window)."
     ]
   },
   "photos": [

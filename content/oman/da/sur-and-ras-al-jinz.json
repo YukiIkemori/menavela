@@ -8,12 +8,12 @@
  "description": "Planlæg en nat for skildpadderne ved Ras al Jinz: billetter og tider, reservatet eller et hotel i Sur, dhow-værftet, Fath Al Khair og Wadi Shab på vejen.",
  "searchIntent": "Planlæg en nat i Sur og ved Ras al Jinz: billetter og tider til skildpaddereservatets ture, overnatning i reservatet eller i Sur, dhow-værftet, Fath Al Khair, Wadi Shab, Bibi Maryam og Bimmah Sinkhole",
  "intro": "Sur er den gamle skibsbyggerby for enden af Omans kystvej mod øst, hvor et dhow-værft stadig er i drift, og et gammelt fyrtårn står over gyderne i Al Ayjah. Omkring 35 km længere ude er Ras al Hadd det første sted på Den Arabiske Halvø, der ser solopgangen, og på stranden ved Ras al Jinz lige efter kommer grønne havskildpadder i land efter mørkets frembrud for at grave deres reder. Én nat dækker begge dele: en eftermiddag i Sur, skildpaddeturen efter kl. 21:00, turen ved daggry, hvis du sover i reservatet, og kystvejen tilbage til Muscat med en svømmetur i Wadi Shab på vejen.",
- "answer": "Book én nat. Sov enten i reservatets egne værelser ved Ras al Jinz, hvor morgenmad, skildpaddeturene om aftenen og ved daggry og besøgscentret er inkluderet, eller inde i Sur. Fra Sur kører du ud forbi Ras al Hadd, omkring 35 km fra Surs centrum, til aftenturen. Uden et værelse i reservatet koster skildpaddeturen OMR 12 for voksne turister (12 år og derover) og OMR 6 pr. barn (6 til 12 år ifølge reservatets prisliste); vær ved reservatet senest kl. 20:30 til turen kl. 21:00. Fath Al Khair, Surs søfartsmuseum, koster OMR 3 for ikke-omanske besøgende på 12 år og derover. Book værelset eller turen først gennem reservatets reservationskontor, fordi aftenen er grunden til natten.",
+ "answer": "Book én nat. Sov i reservatets egne værelser ved Ras al Jinz, hvis du kan: morgenmad, skildpaddeturene om aftenen og ved daggry og besøgscentret er inkluderet, og du skal ikke køre efter mørkets frembrud. Byen Sur er reserveløsningen; derfra betyder aftenturen omkring 35 km kørsel hver vej forbi Ras al Hadd, tilbage i mørke. Uden et værelse i reservatet koster skildpaddeturen OMR 12 for voksne turister (12 år og derover) og OMR 6 pr. barn (6 til 12 år ifølge reservatets prisliste); vær ved reservatet senest kl. 20:30 til turen kl. 21:00. Fath Al Khair, Surs søfartsmuseum, koster OMR 3 for ikke-omanske besøgende på 12 år og derover. Book værelset eller turen først gennem reservatets reservationskontor, fordi aftenen er grunden til natten.",
  "duration": "1 nat: en eftermiddag i Sur, skildpadderne efter mørkets frembrud og ved daggry",
  "base": "Ras al Jinz Turtle Reserves egne værelser eller selve Sur og en køretur ud forbi Ras al Hadd",
  "season": "Reservatet har guidede skildpaddeture hver nat. Dets guidechef angiver juni til oktober som æglægningssæsonen, mens færre skildpadder går i land i løbet af vinteren. Reservatet nævner maj til september som den bedste tid til at se skildpaddeunger og kalder vejret ved Ras al Hadd behageligt hele året med et gennemsnit på 25 °C til 36 °C om sommeren.",
  "cta": "Book et værelse på Ras al Jinz Turtle Reserve eller aftenturen med et værelse i Sur, og planlæg så eftermiddagen i Sur og kystvejen tilbage omkring det.",
- "stayText": "Sammenlign værelser i {places}. Sov ved Ras al Jinz for at få begge skildpaddeture, eller i Sur for byen og aftenturen.",
+ "stayText": "Sammenlign værelser i {places}. Sov ved Ras al Jinz for at få begge skildpaddeture uden kørsel efter mørkets frembrud, eller i Sur for byens skyld.",
  "keywords": [
   "Ras al Jinz skildpaddereservat",
   "Ras al Jinz billetter",
@@ -36,7 +36,7 @@
    "title": "Overnatning i reservatet eller i Sur",
    "paragraphs": [
     "**Sov i reservatet**, hvis skildpadderne er grunden til rejsen. Ras al Jinz Turtle Reserve har 17 tosengs- eller dobbeltværelser med aircondition og to værelser med køjesenge og desuden 15 øko-telte med aircondition på en lille bakke tæt ved, alle med eget badeværelse. Priserne omfatter morgenbuffet, begge skildpaddeture og besøgscentret, og de skifter med sæsonen og ugedagen. Turen ved daggry er så kun en kort gåtur fra dit værelse.",
-    "**Sov i Sur**, hvis du vil have byen og dens restauranter, eller hvis reservatet er fuldt. Fra Sur kører du ud forbi Ras al Hadd, omkring 35 km fra bycentret, til turen kl. 21:00 og tilbage bagefter, i mørke, så kør langsomt; de færreste vil have lyst til at gentage køreturen til turen kl. 05:00 også.",
+    "**Sov kun i Sur**, hvis reservatet er fuldt, eller hvis du vil have byen og dens restauranter. Fra Sur kører du ud forbi Ras al Hadd til reservatet, omkring 35 km fra bycentret, til turen kl. 21:00 og tilbage bagefter, i mørke. Tyskland fraråder kørsel uden for Muscat i mørke, og kameler og geder går ud på disse veje, så kør meget langsomt, eller spring turen over; de færreste vil have lyst til at gentage køreturen til turen kl. 05:00 også.",
     "Vores [guide til, hvor du skal bo](oman/where-to-stay-oman), nævner hoteller i Sur med deres priser, og [ruten på syv dage](oman/oman-7-days) lægger denne nat mellem Wahiba Sands og kystvejen tilbage til Muscat."
    ]
   },
@@ -96,7 +96,7 @@
   },
   {
    "q": "Skal jeg bo i reservatet eller i Sur?",
-   "a": "I reservatet, hvis skildpadderne er grunden til, at du kommer: morgenmad og begge ture er inkluderet, og turen ved daggry starter lige uden for døren. Bo i Sur for restauranterne og byens skyld, og kør ud forbi Ras al Hadd til aftenturen."
+   "a": "I reservatet, hvis skildpadderne er grunden til, at du kommer: morgenmad og begge ture er inkluderet, og turen ved daggry starter lige uden for døren. Bo i Sur for restauranterne og byens skyld, men så slutter aftenturen med en køretur tilbage i mørke, hvilket Tyskland fraråder uden for Muscat."
   },
   {
    "q": "Må jeg fotografere skildpadderne?",
@@ -144,7 +144,7 @@
   },
   {
    "name": "Selve Sur",
-   "note": "Dhow-byen, for restauranternes skyld, med en køretur ud forbi Ras al Hadd til aftenturen."
+   "note": "Dhow-byen, for restauranternes skyld; aftenturen slutter så med 35 km kørsel tilbage i mørke."
   }
  ],
  "offers": [
@@ -262,6 +262,10 @@
   {
    "label": "Experience Oman (ministeriet for kulturarv og turisme): turpakke til Sur og Wadi Shab",
    "supports": "De besøgende krydser lagunen i en fiskerbåd og går derefter omkring 45 minutter fra hovedvejen til bassinet i Wadi Shab."
+  },
+  {
+   "label": "Tysklands udenrigsministerium: rejse- og sikkerhedsråd for Oman (på tysk)",
+   "supports": "Højere ulykkesrisiko uden for Stor-Muscat, især i mørke, delvis på grund af frit omstrejfende kameler; råd om at undgå kørsel uden for Muscat i mørke (status 29. november 2026)"
   }
  ],
  "airport": {
@@ -296,9 +300,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

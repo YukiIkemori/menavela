@@ -1,16 +1,16 @@
 {
  "lang": "fi",
  "source": "first-trip-oman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Ensimmäinen matka Omaniin",
  "province": "Muscat, Ad Dakhiliyah, Pohjois-Sharqiyah ja Etelä-Sharqiyah",
  "title": "Ensimmäinen matka Omaniin: seitsemän tai kymmenen päivää autolla Muscatista",
  "description": "Valitse seitsemän tai kymmenen päivää Muscatiin, Nizwaan, vuorille, Wahiba Sandsiin ja Suriin: yöt, vuokra-auto, matkakausi, maahantulo ja kokonaisbudjetti.",
  "searchIntent": "suunnittele ensimmäinen matka Omaniin: 7 tai 10 päivää, kierros Muscatista Nizwaan, Jebel Akhdar tai Jebel Shams, Wahiba Sands ja Sur, vuokra-auto, parhaat kuukaudet, maahantulo ja kokonaisbudjetti",
  "intro": "Ensimmäinen matka Omaniin on automatka. Muscatista tie nousee sisämaahan Nizwan linnoituskaupunkiin ja Hajar-vuorten ylätasangoille, kulkee Wahiba Sandsin oranssien dyynien leiriin, laskeutuu Surin dhow-satamaan ja Ras al Jinzin kilpikonnarannalle ja palaa rannikkoa pitkin wadien uimapaikkojen ohi. Päätettäviä asioita ovat se, montako päivää matkalle annat, onko yö Jebel Akhdarilla nelivetoauton arvoinen ja mitkä kuukaudet ovat tarpeeksi viileitä, jotta matkasta voi nauttia.",
- "answer": "Varaa seitsemän päivää ja kuusi yötä (Muscat 2, Nizwa 2, aavikkoleiri Wahiba Sandsissa 1, Sur 1) tai kymmenen päivää ja yhdeksän yötä (Muscat 2, Jebel Akhdar 1, Nizwa 2, Wahiba Sands 1, Sur 1, Muscat 2) kierroksena Muscatin kansainväliseltä lentoasemalta ja vuokra-auto koko matkan ajaksi. Varaa ensin aavikkoleiri, Ras al Jinzin kilpikonnakäynti ja auto. Jokainen ajo Jebel Akhdarille vaatii nelivetoisen tai sähköauton; tavallinen auto riittää Jebel Shamsille ja kierroksen muihin osiin. Ulkomaiset kävijät maksavat Sultan Qaboosin suuressa moskeijassa OMR 8 ja illan kilpikonnien katselusta OMR 12. Kun kaksi henkeä jakaa keskitason huoneet, kumpikin käyttää viikon aikana perillä noin OMR 275, tai noin OMR 567 kumpikin polttoaineen ja Lontoon-menopaluulennon kanssa. Tule marraskuun ja maaliskuun alun välillä, kun Muscatin keskilämpötila on noin 26 °C.",
- "duration": "7 päivää / 6 yötä (Muscat 2, Nizwa 2, Wahiba Sands 1, Sur 1) tai 10 päivää / 9 yötä (Muscat 2, Jebel Akhdar 1, Nizwa 2, Wahiba Sands 1, Sur 1, Muscat 2)",
- "base": "Muscat, Nizwa, leiri Wahiba Sandsissa ja Sur; kymmenen päivän matkalla lisäksi yö Jebel Akhdarilla ja kaksi yötä lisää Muscatissa",
+ "answer": "Varaa seitsemän päivää ja kuusi yötä (Muscat 2, Nizwa 2, aavikkoleiri Wahiba Sandsissa 1, Ras al Jinz 1 Surissa vietetyn päivän jälkeen) tai kymmenen päivää ja yhdeksän yötä (Muscat 2, Jebel Akhdar 1, Nizwa 2, Wahiba Sands 1, Ras al Jinz 1, Muscat 2) kierroksena Muscatin kansainväliseltä lentoasemalta ja vuokra-auto koko matkan ajaksi. Varaa ensin aavikkoleiri, huone Ras al Jinzin kilpikonnasuojelualueelta ja auto. Jokainen ajo Jebel Akhdarille vaatii nelivetoisen tai sähköauton; tavallinen auto riittää kierroksen muihin osiin, vaikka Jebel Shams Resort suosittelee Jebel Shamsin jyrkälle viimeiselle solalle nelivetoautoa tai maavaraltaan korkeaa autoa. Ulkomaiset kävijät maksavat Sultan Qaboosin suuressa moskeijassa OMR 8 ja illan kilpikonnien katselusta OMR 12. Kun kaksi henkeä jakaa keskitason huoneet, kumpikin käyttää viikon aikana perillä noin OMR 275, tai noin OMR 567 kumpikin polttoaineen ja Lontoon-menopaluulennon kanssa. Tule marraskuun ja maaliskuun alun välillä, kun Muscatin keskilämpötila on noin 26 °C.",
+ "duration": "7 päivää / 6 yötä (Muscat 2, Nizwa 2, Wahiba Sands 1, Ras al Jinz 1) tai 10 päivää / 9 yötä (Muscat 2, Jebel Akhdar 1, Nizwa 2, Wahiba Sands 1, Ras al Jinz 1, Muscat 2)",
+ "base": "Muscat, Nizwa, leiri Wahiba Sandsissa ja Ras al Jinzin kilpikonnasuojelualue Surin takana; kymmenen päivän matkalla lisäksi yö Jebel Akhdarilla ja kaksi yötä lisää Muscatissa",
  "season": "Marraskuusta maaliskuun alkuun on viileä kausi; kesäkuusta elokuuhun alavilla mailla lämpötila nousee 35–45 °C:seen. Ras al Jinzissa järjestetään kilpikonnakävelyjä joka yö; useimmat kilpikonnat pesivät kesäkuusta lokakuuhun, talvella niitä on vähemmän, ja poikaset näkee parhaiten toukokuusta syyskuuhun.",
  "cta": "Valitse seitsemän tai kymmenen päivää, varaa päivämäärillesi aavikkoleiri ja Ras al Jinzin kilpikonnakäynti ja sitten vuokra-auto koko kierrokselle.",
  "keywords": [
@@ -28,8 +28,8 @@
     "Molemmat pituudet ovat sama kierros Muscatin kansainväliseltä lentoasemalta (MCT), ajettuna vastapäivään niin, että rannikkotie osuu paluumatkalle lentoasemalle. Seitsemässä päivässä jokainen paikka saa välttämättömän yönsä; kymmenen päivää lisää yön Jebel Akhdarin ylätasangolla ja lopuksi kaksi rauhallisempaa päivää Muscatissa, ja niihin kuuluu venepäivä Daymaniyatin saarille, joille maihinnousu on kielletty toukokuusta lokakuuhun; veneet kulkevat silti."
    ],
    "bullets": [
-    "**Seitsemän päivää, kuusi yötä:** Muscat 2, Nizwa 2 (Jebel Shams päiväretkenä tavallisella autolla tai Jebel Akhdar nelivetoisella tai sähköautolla), aavikkoleiri Wahiba Sandsissa 1 (Wadi Bani Khalid matkan varrella), Sur 1 (Ras al Jinzin kilpikonnat illalla). Päivänä 7 palataan Muscatiin rannikkotietä Wadi Shabin ja Bimmahin vajoaman kautta, ja lennät pois MCT:ltä. Päivä päivältä [seitsemän päivän matkasuunnitelmassamme](oman/oman-7-days).",
-    "**Kymmenen päivää, yhdeksän yötä:** Muscat 2, Jebel Akhdar 1, Nizwa 2 (päiväretki Jebel Shamsille sekä Bahla ja Jabrin), Wahiba Sands 1, Sur 1, Muscat 2 (Wadi Shab paluumatkalla ja venepäivä Daymaniyatin saarille). Päivä päivältä [kymmenen päivän matkasuunnitelmassamme](oman/oman-10-days).",
+    "**Seitsemän päivää, kuusi yötä:** Muscat 2, Nizwa 2 (Jebel Shams päiväretkenä, mieluiten maavaraltaan korkealla autolla tai nelivetoautolla, tai Jebel Akhdar nelivetoisella tai sähköautolla), aavikkoleiri Wahiba Sandsissa 1 (Wadi Bani Khalid matkan varrella), Ras al Jinz 1 (päivä Surissa ja sitten yö kilpikonnasuojelualueella iltakävelyä varten). Päivänä 7 palataan Muscatiin rannikkotietä Wadi Shabin ja Bimmahin vajoaman kautta, ja lennät pois MCT:ltä. Päivä päivältä [seitsemän päivän matkasuunnitelmassamme](oman/oman-7-days).",
+    "**Kymmenen päivää, yhdeksän yötä:** Muscat 2, Jebel Akhdar 1, Nizwa 2 (päiväretki Jebel Shamsille sekä Bahla ja Jabrin), Wahiba Sands 1, Ras al Jinz 1, Muscat 2 (Wadi Shab paluumatkalla ja venepäivä Daymaniyatin saarille). Päivä päivältä [kymmenen päivän matkasuunnitelmassamme](oman/oman-10-days).",
     "**Alle seitsemän päivää:** lyhennä kierrosta äläkä kiirehdi sitä. Viidessä päivässä ehtii Muscatin, Nizwan ja yhden vuoren, ajettuna samaa tietä edestakaisin."
    ]
   },
@@ -39,13 +39,13 @@
     "**Muscat** on pitkä, matala kaupunki paljaiden vuorten ja meren välissä. Vietä yksi aamupäivä vuonna 2001 avatussa Sultan Qaboosin suuressa moskeijassa, jonka päärukoussaliin mahtuu kupolin alle noin 6 500 rukoilijaa, ja yksi ilta Mutrahin rantakadulla, jossa vanha souq avautuu sataman puolelta. Vanha Muscat, muurien ympäröimä poukama, jossa ovat linnoitukset ja sulttaanin seremoniapalatsi, on lyhyen ajomatkan päässä rannikkoa pitkin. [Muscat-oppaamme](oman/muscat) kertoo kaupungista ja rannoista.",
     "**Nizwa**, 1,5 tunnin ajomatkan päässä Muscatista sisämaassa, on sisämaan linnoituskaupunki. Sen linnoitus rakennettiin imaami Sultan bin Saif al-Ya'rubin aikana 1600-luvun puolivälissä, ja se oli myös imaamin asuinpaikka. Se on pyöreä torni, 34 metriä korkea ja halkaisijaltaan 45 metriä, ja sen vieressä oleva perinteinen souq on kuuluisa käsitöistään. Perjantaiaamuisin maanviljelijät taluttavat vuohia ja nautoja pyöreällä karjatorilla, joten ole paikalla aikaisin. Nizwasta pääset Bahlan linnoitukselle, joka seisoo kukkulalla palmukeitaan keskellä ja oli ensimmäinen Unescon maailmanperintöluetteloon merkitty kohde Omanissa (1987). Nizwasta voit myös ajaa ylös vuorille. Jebel Shams on Omanin korkein vuori, 3 009 metriä, ja Balcony Walk -reitti kulkee sen kanjonin reunaa pitkin. [Jebel Akhdarilla](oman/jebel-akhdar) tie nousee Birkat Al Mouzin tarkastuspisteeltä, ja kevät on ruusujen aikaa, jolloin ruusuvettä tislataan maaliskuusta toukokuuhun.",
     "Ibran jälkeen Itä-Hajarin vuoristossa **Wadi Bani Khalid** on yksi Omanin hedelmällisimmistä laaksoista, ja siellä on rehevää kasvillisuutta ja vesiputouksia, jotka muodostavat luonnonaltaita. Sen takana **Wahiba Sands** (jota kutsutaan myös Sharqiyah Sandsiksi) levittäytyy noin 10 000 neliökilometrin alalle dyynejä, jotka muuttuvat päivän mittaan vaaleankeltaisesta punaiseksi ja oranssiksi. Yö leirissä on koko käynnin tarkoitus: auringonlasku dyyniltä, illallinen ja tähtitaivas.",
-    "**Sur** oli pitkään yksi Arabian suurista laivanrakennussatamista, ja sen merimuseossa on Omanin viimeinen perinteinen ghanjah-alus. Al Ayjahin vartiotornista näet venesataman ja dhow-telakan, jonka galleria esittelee veneenrakentajien taitoa. Illalla ajat edelleen Ras Al Jinz Turtle Reserveen, jossa opastetut ryhmät menevät rannalle joka yö ja uudelleen aamunkoitteessa katsomaan viherkilpikonnien pesintää; useimmat kilpikonnat pesivät kesäkuusta lokakuuhun, talvella niitä on vähemmän. Varaa kävely suojelualueen varaustoimistosta tai huone suojelualueelta, jonka hintaan sisältyvät illan ja aamunkoiton kävelyt. Rannikkotie takaisin Muscatiin kulkee **Wadi Shabin** ohi noin 170 km:n päässä Muscatin kansainväliseltä lentoasemalta; siellä lyhyt venematka vie joen yli heti wadin sisäänkäynnillä. Polku johtaa luonnonaltaiden ohi, ja uimalla kapean luolan läpi pääsee sisällä olevalle vesiputoukselle; tarvitset perustason uimataidon. Lähellä on **Bimmahin vajoama**, sinivihreä allas kalkkikivikuopassa."
+    "**Sur** oli pitkään yksi Arabian suurista laivanrakennussatamista, ja sen merimuseossa on Omanin viimeinen perinteinen ghanjah-alus. Al Ayjahin vartiotornista näet venesataman ja dhow-telakan, jonka galleria esittelee veneenrakentajien taitoa. Iltapäivällä ajat edelleen Ras al Jinzin kilpikonnasuojelualueelle, jossa opastetut ryhmät menevät rannalle joka yö ja uudelleen aamunkoitteessa katsomaan viherkilpikonnien pesintää; useimmat kilpikonnat pesivät kesäkuusta lokakuuhun, talvella niitä on vähemmän. Yövy suojelualueella: sen huonehintaan sisältyvät illan ja aamunkoiton kävelyt, eikä sinun tarvitse ajaa takaisin pimeässä, mitä Saksa kehottaa välttämään Muscatin ulkopuolella. Varaa huone suojelualueen varaustoimistosta. Rannikkotie takaisin Muscatiin kulkee **Wadi Shabin** ohi noin 170 km:n päässä Muscatin kansainväliseltä lentoasemalta; siellä lyhyt venematka vie joen yli heti wadin sisäänkäynnillä. Polku johtaa luonnonaltaiden ohi, ja uimalla kapean luolan läpi pääsee sisällä olevalle vesiputoukselle; tarvitset perustason uimataidon. Lähellä on **Bimmahin vajoama**, sinivihreä allas kalkkikivikuopassa."
    ]
   },
   {
    "title": "Vuokra-auto ja Jebel Akhdarin nelivetosääntö",
    "paragraphs": [
-    "Vuokraa auto Muscatin lentoasemalta koko matkan ajaksi: bussit kulkevat Muscatin ja Nizwan välillä, mutta eivät leireihin, ylätasangoille tai wadeille. Nizwaan on Muscatista 1,5 tunnin ajomatka. Jebel Akhdarin Anantara ilmoittaa sijainnikseen 172 km ja noin 2 tuntia 15 minuuttia Muscatista; kanjonin reunan lähellä oleva Jebel Shams Resort ilmoittaa 237 km Muscatin lentoasemalta, mikä on pääkaupungista hyvin pitkä päivä, joten aja ylös Nizwasta. Tavallinen auto riittää kaupunkeihin, valtateille ja Jebel Shamsin tielle. Birkat Al Mouzin tarkastuspiste päästää Jebel Akhdarille vain nelivetoiset ja sähköautot, joten päivä tai yö siellä vaatii jommankumman. Varaa leirin kuljetus valtatieltä samalla kun varaat yön, koska viimeinen osuus kulkee hiekalla; Britannia suosittelee aavikkoajoon nelivetoautoa. [Wahiba Sands -oppaamme](oman/wahiba-sands) kertoo leireistä. [Liikenneoppaassamme](oman/transport-oman) ovat ajoajat, ajokorttisäännöt ja kustannukset.",
+    "Vuokraa auto Muscatin lentoasemalta koko matkan ajaksi: bussit kulkevat Muscatin ja Nizwan välillä, mutta eivät leireihin, ylätasangoille tai wadeille. Nizwaan on Muscatista 1,5 tunnin ajomatka. Jebel Akhdarin Anantara ilmoittaa sijainnikseen 172 km ja noin 2 tuntia 15 minuuttia Muscatista; kanjonin reunan lähellä oleva Jebel Shams Resort ilmoittaa 237 km Muscatin lentoasemalta, mikä on pääkaupungista hyvin pitkä päivä, joten aja ylös Nizwasta. Tavallinen auto riittää kaupunkeihin ja valtateille. Jebel Shamsin tie päättyy jyrkkään solaan, ja Jebel Shams Resort suosittelee sille nelivetoautoa tai maavaraltaan korkeaa autoa, kuten katumaasturia, tai lomakeskuksen järjestämää kuljetusta. Birkat Al Mouzin tarkastuspiste päästää Jebel Akhdarille vain nelivetoiset ja sähköautot, joten päivä tai yö siellä vaatii jommankumman. Varaa leirin kuljetus valtatieltä samalla kun varaat yön, koska viimeinen osuus kulkee hiekalla; Britannia suosittelee aavikkoajoon nelivetoautoa. [Wahiba Sands -oppaamme](oman/wahiba-sands) kertoo leireistä. [Liikenneoppaassamme](oman/transport-oman) ovat ajoajat, ajokorttisäännöt ja kustannukset.",
     "Omanissa on helppo ajaa pääteillä, mutta Muscatin ulkopuolella kamelit ja vuohet vaeltavat teille, ja mikä tahansa määrä alkoholia veressä katsotaan rattijuopumukseksi. Suunnittele saapuvasi jokaiseen yöpymispaikkaan ennen pimeää, erityisesti aavikkoleiriin."
    ]
   },
@@ -69,7 +69,7 @@
     "**Noin OMR 275 hengeltä, OMR 550 kahdelta**, viikko keskitasolla: seitsemän päivää ja kuusi yötä klassisella kierroksella. Summa kattaa kaikki huoneet, kolme ateriaa päivässä, vuokratun katumaasturin, tärkeimmät pääsymaksut ja 10 %:n puskurin, kun kaksi aikuista jakaa parivuoteellisen huoneen keskitason hotelleissa. Kierroksen polttoaine lisää noin OMR 12 kultakin ja Lontoon-menopaluulento noin OMR 280 kultakin, joten keskitason viikko maksaa molempien kanssa noin OMR 567 hengeltä, OMR 1 134 kahdelta.",
     "| Seitsemän päivää, kaksi jakaa huoneen | Hengeltä | Kahdelta |\n| --- | ---: | ---: |\n| Edullinen | noin OMR 215 | noin OMR 430 |\n| **Keskitaso** | **noin OMR 275** | noin OMR 550 |\n| Mukavuus | noin OMR 480 | noin OMR 960 |",
     "Huoneet maksavat kuudelta yöltä noin OMR 170 niillä alimmilla maksut sisältävillä hinnoilla, jotka KAYAK ilmoitti Crowne Plaza Muscatille, Golden Tulip Nizwalle, Arabian Oryx Campille ja Best Western Surille; leiriyö maksaa yli kaksi kertaa niin paljon kuin kaupunkihotelli. Ruoka maksaa kahdelta noin OMR 170, noin OMR 12 päivässä kultakin kahvila-aamiaisesta, paikallisesta riisi- ja grillilihalounaasta ja pöytään tarjoillusta illallisesta. Auto maksaa noin OMR 95: keskikokoinen katumaasturi, kuten Peugeot 3008, kuudeksi päiväksi noin USD 42 päivässä, kuten Discover Cars sen Muscatin lentoasemalla ilmoitti. Pääsymaksut ovat kahdelta noin OMR 65, OMR 33 kultakin: suuri moskeija (OMR 8), kansallismuseo (OMR 5), Bait Al Zubair (OMR 3), Nizwan linnoitus (OMR 5 ulkomaisille aikuisille) ja Ras al Jinzin illan kilpikonnien katselu (OMR 12 aikuisille turisteille). 10 %:n puskuri, noin OMR 50, kattaa välipalat, tipit, Wadi Shabin veneen ja SIM-kortin. Polttoaine maksaa noin OMR 24 autolta: kierroksen ajopäivät ovat Experience Omanin etäisyyksillä yhteensä noin 1 040 km, M91-bensiini maksaa OMR 0,229 litralta, ja arviomme mukaan katumaasturi kuluttaa noin 10 litraa / 100 km. Menopaluulento Lontoosta noin GBP 550:n hintaan hengeltä, joka on KAYAKin keskihinta viimeisten 12 kuukauden ajalta, lisää noin OMR 280 kultakin.",
-    "[Omanin matkakustannusopas](oman/oman-trip-cost) hinnoittelee saman viikon myös edullisella ja mukavuustasolla hotelli hotellilta. Kymmenen päivää Jebel Akhdarin yön ja Daymaniyatin venepäivän kanssa maksaa [kymmenen päivän matkasuunnitelmassamme](oman/oman-10-days) keskitasolla alkaen noin OMR 428 hengeltä, OMR 855 kahdelta, ennen polttoainetta, lentoja ja Jabrinin linnan omaa maksua. Jebel Akhdarin nousua varten varaa auto, joka on ilmoitettu nelivetoiseksi (4x4), tai sähköauto: keskikokoinen katumaasturi ei aina ole nelivetoinen, ja 4x4 voi maksaa enemmän."
+    "[Omanin matkakustannusopas](oman/oman-trip-cost) hinnoittelee saman viikon myös edullisella ja mukavuustasolla hotelli hotellilta. Kymmenen päivää Jebel Akhdarin yön ja Daymaniyatin venepäivän kanssa maksaa [kymmenen päivän matkasuunnitelmassamme](oman/oman-10-days) keskitasolla alkaen noin OMR 420 hengeltä, OMR 839 kahdelta, ennen polttoainetta, lentoja ja Jabrinin linnan omaa maksua. Jebel Akhdarin nousua varten varaa auto, joka on ilmoitettu nelivetoiseksi (4x4), tai sähköauto: keskikokoinen katumaasturi ei aina ole nelivetoinen, ja 4x4 voi maksaa enemmän."
    ]
   },
   {
@@ -96,7 +96,7 @@
  "faqs": [
   {
    "q": "Riittääkö seitsemän päivää Omaniin?",
-   "a": "Pohjois-Omaniin kyllä: seitsemässä päivässä ja kuudessa yössä ehtii Muscatin, Nizwan vuoristopäivineen, yön Wahiba Sandsissa ja Surin kilpikonnineen, ajettuna yhtenä kierroksena Muscatista. Kymmenen päivää lisää yön Jebel Akhdarilla ja kaksi päivää lisää Muscatissa."
+   "a": "Pohjois-Omaniin kyllä: seitsemässä päivässä ja kuudessa yössä ehtii Muscatin, Nizwan vuoristopäivineen, yön Wahiba Sandsissa sekä Surin ja yön kilpikonnasuojelualueella, ajettuna yhtenä kierroksena Muscatista. Kymmenen päivää lisää yön Jebel Akhdarilla ja kaksi päivää lisää Muscatissa."
   },
   {
    "q": "Tarvitsenko auton Omanissa?",
@@ -104,7 +104,7 @@
   },
   {
    "q": "Tarvitsenko Omanissa nelivetoauton (4x4)?",
-   "a": "Vain Jebel Akhdarille, ja myös sähköauto kelpaa. Birkat Al Mouzin tarkastuspiste päästää Jebel Akhdarille vain nelivetoiset ja sähköautot. Tavallinen auto riittää kierroksen muissa osissa kaupunkeihin, valtateille ja Jebel Shamsille."
+   "a": "Vain Jebel Akhdarille, ja myös sähköauto kelpaa. Birkat Al Mouzin tarkastuspiste päästää Jebel Akhdarille vain nelivetoiset ja sähköautot. Tavallinen auto riittää kaupunkeihin ja valtateille; Jebel Shamsin jyrkälle viimeiselle solalle Jebel Shams Resort suosittelee nelivetoautoa tai maavaraltaan korkeaa autoa."
   },
   {
    "q": "Paljonko viikko Omanissa maksaa?",
@@ -282,6 +282,14 @@
   {
    "label": "Jebel Shams Resort: kotisivu",
    "supports": "Lomakeskus Jebel Shamsin huipun lähellä, 237 km Muscatin lentoasemalta."
+  },
+  {
+   "label": "Jebel Shams Resort: näin pääset Jebel Shamsille",
+   "supports": "Noin 237 km Muscatin kansainväliseltä lentoasemalta Nizwan ja Al Hamran kautta; viimeinen osuus nousee jyrkkää vuoristosolaa, joten nelivetoista tai maavaraltaan korkeaa ajoneuvoa suositellaan; lomakeskus voi järjestää kuljetuksen lentoasemalta ja lentoasemalle"
+  },
+  {
+   "label": "Saksan ulkoministeriö (Auswärtiges Amt): Omanin matkustus- ja turvallisuustiedote (saksaksi)",
+   "supports": "Suurempi onnettomuusriski Suur-Muscatin ulkopuolella, etenkin pimeällä, osin vapaasti liikkuvien kamelien vuoksi; kehotus välttää ajamista Muscatin ulkopuolella pimeällä (Stand 29.11.2026)"
   }
  ],
  "airport": {
@@ -312,9 +320,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

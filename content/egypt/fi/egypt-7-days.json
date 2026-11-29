@@ -64,7 +64,7 @@
    "paragraphs": [
     "Aloita **Philaesta**, jonne pääsee vain retkeä varten vuokratuilla veneillä: sovi veneenkuljettajan kanssa yksi hinta edestakaisesta matkasta ja odotusajasta ennen kuin nouset kyytiin, tai varaa Luxor and Aswan Travelin yksityinen kuuden tunnin päivä Philaessa, suurpadolla ja Keskeneräisellä obeliskilla hintaan USD 125 aikuiselta, kun kaksi varaa yhdessä, opas, kuljetus ja pääsymaksut mukaan lukien. Ptolemaios II:n aloittama Isiksen temppeli oli yksi viimeisistä muinaisista temppeleistä, jotka pysyivät käytössä. Viimeinen päivätty hieroglyfikirjoitus kaiverrettiin sinne vuonna 394 jaa. Koko temppelialue siirrettiin Agilkian saarelle Unescon Nubian pelastuskampanjan aikana 1960-luvulla. Philae on avoinna klo 07.00–16.00, ja ulkomaiset aikuiset maksavat EGP 550.",
     "Iltapäivällä mene veneellä **Elefantiinin saarelle**, Egyptin muinaiselle eteläiselle portille. Sen kaivetussa kaupungissa ovat vuotuisen Niilin tulvan jumalan Khnumin temppeli, tulvaa mitannut nilometri ja pieni museo saksalaisen kaivausryhmän löydöistä. Alue on avoinna klo 08.00–16.00, ja ulkomaiset aikuiset maksavat EGP 200. Jatka sitten veneellä länsirannalle **Gharb Soheilin** nubialaiseen kylään, jonka talot on maalattu kirkkain värein, ja juo hibiskusteetä, jota on tarjottu Nubiassa muinaisista ajoista asti. Luxor and Aswan Travelin neljän tunnin venematka nubialaiseen kylään, johon kuuluvat tee nubialaisessa kodissa ja hotellikuljetukset, maksaa USD 85 aikuiselta, kun kaksi varaa yhdessä. Yö Assuanissa, yö 6.",
-    "Jos haluat mieluummin nähdä **Abu Simbelin**, anna sille tämä päivä ja siirrä Philae päivän 5 iltapäivään. Ramses II:n suuri temppeli neljine istuvine jättiläispatsaineen ja kuningatar Nefertarin pieni temppeli sijaitsevat lähellä Egyptin etelärajaa. Molemmat siirrettiin vuonna 1968 suurpadon rakentamisen jälkeen. Temppelit ovat avoinna klo 06.00–17.00. Ulkomaiset aikuiset maksavat EGP 750 tai 22. helmikuuta ja 22. lokakuuta EGP 1 200, jolloin aurinko ulottuu sisimpään pyhäkköön. Maanteitse tehtävät päiväretket lähtevät Assuanista ennen aamunkoittoa, ja Britannian ja Ranskan hallitukset kehottavat välttämään maantiematkoja kaupunkien ulkopuolella öisin, joten valitse lento, jos haluat välttää pimeässä alkavan matkan. [Abu Simbelin opas](egypt/abu-simbel) käsittelee tien ja lennot Assuanista."
+    "Jos haluat mieluummin nähdä **Abu Simbelin**, anna sille tämä päivä ja siirrä Philae päivän 5 iltapäivään. Ramses II:n suuri temppeli neljine istuvine jättiläispatsaineen ja kuningatar Nefertarin pieni temppeli sijaitsevat lähellä Egyptin etelärajaa. Molemmat siirrettiin vuonna 1968 suurpadon rakentamisen jälkeen. Temppelit ovat avoinna klo 06.00–17.00. Ulkomaiset aikuiset maksavat ministeriön hinnaston mukaan EGP 750 (virallisella varaussivustolla EGP 822) tai 22. helmikuuta ja 22. lokakuuta EGP 1 200 (EGP 1 272), jolloin aurinko ulottuu sisimpään pyhäkköön. Maanteitse tehtävät päiväretket lähtevät Assuanista ennen aamunkoittoa, ja Britannian ja Ranskan hallitukset kehottavat välttämään maantiematkoja kaupunkien ulkopuolella öisin, joten valitse lento, jos haluat välttää pimeässä alkavan matkan. [Abu Simbelin opas](egypt/abu-simbel) käsittelee tien ja lennot Assuanista."
    ]
   },
   {
@@ -116,7 +116,7 @@
   },
   {
    "q": "Voinko lisätä Abu Simbelin?",
-   "a": "Kyllä, Assuanin päivän 6 tilalle, jolloin Philae siirretään päivän 5 iltapäivään. Lippu maksaa ulkomaiselle aikuiselle EGP 750; [Abu Simbelin opas](egypt/abu-simbel) käsittelee tien ja lennot."
+   "a": "Kyllä, Assuanin päivän 6 tilalle, jolloin Philae siirretään päivän 5 iltapäivään. Lippu maksaa ulkomaiselle aikuiselle EGP 750 tai virallisella varaussivustolla EGP 822; [Abu Simbelin opas](egypt/abu-simbel) käsittelee tien ja lennot."
   },
   {
    "q": "Kannattaako minun valita Niilin risteily junan sijaan?",
@@ -391,6 +391,10 @@
   {
    "label": "Egymonuments (virallinen lippusivusto): Gizan pyramidit",
    "supports": "Muiden kansalaisuuksien aikuiset EGP 700, opiskelijat EGP 350; kesä- ja talviaukioloajat kello 07:00 alkaen, viimeinen sisäänpääsy kello 16:00 (ramadanin aikana kello 08:00 alkaen, viimeinen sisäänpääsy kello 15:30)."
+  },
+  {
+   "label": "EgyMonuments (virallinen lippualusta): Abu Simbel",
+   "supports": "Verkkohinnat EGP 822 ulkomaalaiselta aikuiselta ja EGP 445,50 ulkomaalaiselta opiskelijalta; EGP 1 272 ja EGP 670,50 22. helmikuuta ja 22. lokakuuta (myös varaussivulla egymonuments.com/book-date/9); avautuu kello 06:00, viimeinen sisäänpääsy kello 16:00 kesällä, talvella ja ramadanin aikana."
   }
  ],
  "airport": {
@@ -418,7 +422,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

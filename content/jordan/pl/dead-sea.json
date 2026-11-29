@@ -1,7 +1,7 @@
 {
  "lang": "pl",
  "source": "dead-sea",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Morze Martwe",
  "province": "Al-Balka i Madaba",
  "title": "Morze Martwe: unoszenie się na wodzie, Wadi Mujib i gorące źródła Ma'in",
@@ -57,7 +57,7 @@
   {
    "title": "Dojazd nad Morze Martwe i dalej do Petry",
    "paragraphs": [
-    "Nad Morze Martwe nie kursuje żaden codzienny autokar: trasa JETT z Abdali i 7. Ronda, za JOD 10 za osobę dorosłą, nie miała w sprzedaży żadnych odjazdów od grudnia 2026 roku do kwietnia 2027 roku. Przyjedź wynajętym samochodem, taksówką lub przejazdem z aplikacji, z jednodniową wycieczką z Ammanu albo transferem zorganizowanym przez hotel. Hotele leżą około 65 km drogą od lotniska Queen Alia; taką odległość podaje Kempinski Hotel Ishtar dla własnego dojazdu. Nie opublikowano oficjalnego czasu jazdy z Ammanu ani z lotniska: przed wyjazdem sprawdź trasę w aplikacji z mapami i wyjedź tak, by dotrzeć na miejsce najpóźniej wczesnym popołudniem, za dnia. Nasz [przewodnik po transporcie](jordan/transport-jordan) opisuje wynajem samochodów i przepisy drogowe.",
+    "Nad Morze Martwe nie kursuje żaden codzienny autokar: trasa JETT z Abdali i 7. Ronda, za JOD 10 za osobę dorosłą, nie miała w sprzedaży żadnych odjazdów na grudzień 2026 roku. JETT sprzedaje miejsca tylko mniej więcej miesiąc wcześniej, więc sprawdź swoje daty na jett.com.jo. Przyjedź wynajętym samochodem, taksówką lub przejazdem z aplikacji, z jednodniową wycieczką z Ammanu albo transferem zorganizowanym przez hotel. Hotele leżą około 65 km drogą od lotniska Queen Alia; taką odległość podaje Kempinski Hotel Ishtar dla własnego dojazdu. Nie opublikowano oficjalnego czasu jazdy z Ammanu ani z lotniska: przed wyjazdem sprawdź trasę w aplikacji z mapami i wyjedź tak, by dotrzeć na miejsce najpóźniej wczesnym popołudniem, za dnia. Nasz [przewodnik po transporcie](jordan/transport-jordan) opisuje wynajem samochodów i przepisy drogowe.",
     "Znad Morza Martwego do [Petry](jordan/petra) jest około 188 km i około trzech godzin: na południe Drogą Morza Martwego obok Wadi Mujib, a potem w górę do Autostrady Pustynnej. Wyjedź po śniadaniu, aby cała jazda odbyła się za dnia. Francja odradza jazdę nocą, chyba że z ważnego, nieodzownego powodu, zwłaszcza drogą nad Morzem Martwym. [Madaba i góra Nebo](jordan/madaba-and-mount-nebo) leżą na podjeździe z powrotem na płaskowyż i naturalnie wypełniają pół dnia w drodze tam lub z powrotem."
    ]
   },
@@ -235,6 +235,10 @@
   {
    "label": "Agencja Prasowa Petra: ceny paliwa na listopad 2026 roku",
    "supports": "Cena maksymalna benzyny o liczbie oktanowej 90 na listopad 2026 roku: JOD 1,080 za litr."
+  },
+  {
+   "label": "JETT: publiczna lista tras (dane rozkładu na żywo)",
+   "supports": "Trasy Amman Daily Tours–Dead Sea i Dead Sea–Abdali podane za JOD 10; wymienione trasy nie potwierdzają odjazdów."
   }
  ],
  "airport": {
@@ -263,15 +267,15 @@
    "caption": "Parasole na plaży nad Morzem Martwym na jordańskim brzegu"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "W lutym 2018 roku pojechałem nad Morze Martwe taksówką z Ammanu rano w dniu przylotu, bo na następny dzień zapowiadano deszcz. Skorzystałem z publicznej plaży Amman Tourist Beach, na której były basen, szafki i prysznice. Woda była chłodna, ale dało się wejść, a moje ciało po prostu unosiło się na powierzchni, nawet z rękami i nogami w powietrzu. Zapłaciłem za to, żeby wysmarowano mnie błotem, a zmywanie go w morzu trwało długo. Jedna kropla tej wody na języku była o wiele bardziej słona, niż się spodziewałem. Upuściłem też w morzu kluczyk do szafki i znalazłem go na dnie dopiero po długich poszukiwaniach, więc korzystaj z zamykanej kieszeni.",
   "alt": "Yuki Ikemori unoszący się na wodzie Morza Martwego, z rękami i stopami uniesionymi nad wodę"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

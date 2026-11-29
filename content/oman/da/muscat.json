@@ -1,14 +1,14 @@
 {
  "lang": "da",
  "source": "muscat",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Muscat",
  "province": "Muscat",
  "title": "Muscat på to dage: storemoskeen, Mutrah og Gamle Muscat",
  "description": "Planlæg to nætter i Muscat: storemoskeens besøgstid om formiddagen, Mutrahs souk og corniche, Gamle Muscats forter og museum, Qurum, og hvor du skal bo.",
  "searchIntent": "Planlæg to nætter i Muscat med åbningstider og entré for Sultan Qaboos Grand Mosque, Mutrah Souq og corniche'en, Gamle Muscat, Nationalmuseet, Qurum og Daymaniyat-øerne",
  "intro": "Muscat er en perlerække af bugter mellem nøgne brune bjerge og Omanbugten, og byens seværdigheder ligger i tre af dem. Sultan Qaboos Grand Mosque ligger inde i landet ved hovedvejen ind til hovedstaden, bygget af indisk sandsten under en kuppel på 50 meter. Mutrah er den gamle havn, en buet strandpromenade, corniche'en, med en souk bag sig og et fort ovenover. Gamle Muscat, en kort køretur længere mod øst, er en lille, ommuret vig med Al Alam-paladset, to forter fra portugisertiden og Nationalmuseet. To nætter giver tid til dem alle og efterlader aftenerne til corniche'en, før du kører ind i landet til Nizwa eller ned langs kysten til Sur.",
- "answer": "Book to nætter i **Mutrah**, så du kan gå til souken og corniche'en, eller i **Qurum**, for stranden og operahuset. Hold én formiddag fri til storemoskeen: ikke-muslimske besøgende får adgang fra lørdag til torsdag fra 08:30 til 11:00, og entréen koster **OMR 8**. Brug den anden dag i Mutrah og Gamle Muscat, hvor Nationalmuseet åbner dagligt kl. 10:00 og opkræver **OMR 5** af turister. Brug taxa i byen, og hent lejebilen til resten af Oman, når du rejser videre. Fra november til april kan du tilføje en tredje nat til en bådtur til Daymaniyat-øerne.",
+ "answer": "Book to nætter i **Mutrah**, så du kan gå til souken og corniche'en, eller i **Qurum**, for stranden og operahuset. Hold én formiddag fri til storemoskeen: ikke-muslimske besøgende får adgang fra lørdag til torsdag fra 08:30 til 11:00, og entréen koster **OMR 8**. Brug den anden dag i Mutrah og Gamle Muscat, hvor Nationalmuseet åbner kl. 10:00 (fra kl. 14:00 om fredagen ifølge museets egne ofte stillede spørgsmål) og opkræver **OMR 5** af turister. Brug taxa i byen, og hent lejebilen til resten af Oman, når du rejser videre. Fra november til april kan du tilføje en tredje nat til en bådtur til Daymaniyat-øerne.",
  "duration": "2 nætter i Muscat",
  "base": "Mutrah ved corniche'en og souken eller Qurum ved stranden og Royal Opera House",
  "season": "November til begyndelsen af marts er den milde sæson, hvor Muscat i gennemsnit har omkring 26 °C, og den bedste tid til at gå langs corniche'en og i den gamle by; fra juni til august når temperaturerne i lavlandet som regel 35–45 °C, så hold sightseeingen til den tidlige morgen og aftenen.",
@@ -48,7 +48,7 @@
    "title": "Gamle Muscat: paladset, forterne og Nationalmuseet",
    "paragraphs": [
     "Gamle Muscat ligger rundt om en lille havn. **Al Alam-paladset**, ceremonipaladset med den blå og gyldne facade, vender ud mod en bred, brolagt plads. **Al Mirani Fort** står på klipperne over havnen. Det begyndte som et tårn, som portugiserne i 1588 byggede om til en fæstning med kanonplatforme. I dag rummer fortet et våbenmuseum, et friluftsteater og kikkerter, der er rettet mod skibene, der er hugget ind i klipperne. Det har åbent dagligt fra 08:00 til midnat; billetter sælges i receptionen, og der er ikke offentliggjort nogen pris, så hav et par rial med. Al Jalali Fort, det andet fort fra portugisertiden, vogter også vigen; det ses bedst fra vandet, og solnedgangsturene i dhow sejler forbi begge forter og paladset.",
-    "**Nationalmuseet** over for paladset fortæller Omans historie fra de tidligste bosættelser og frem i 14 sale med mere end 7.000 genstande, fra navigationsinstrumenter til tidlige islamiske håndskrifter. Museet har åbent hver dag fra 10:00 til 18:00, og billetsalget lukker kl. 17:30. Museet er lukket på første og anden dag af Eid al-Fitr og Eid al-Adha. Turister betaler OMR 5 og kun med Visa eller Mastercard (ingen kontanter), og de skal have legitimation med.",
+    "**Nationalmuseet** over for paladset fortæller Omans historie fra de tidligste bosættelser og frem i 14 sale med mere end 7.000 genstande, fra navigationsinstrumenter til tidlige islamiske håndskrifter. Museet har åbent hver dag fra 10:00 til 18:00, og billetsalget lukker kl. 17:30. Museets egne ofte stillede spørgsmål angiver åbningstiden om fredagen til 14:00 til 18:00, så planlæg ikke et besøg fredag formiddag. Museet er lukket på første og anden dag af Eid al-Fitr og Eid al-Adha. Turister betaler OMR 5 og kun med Visa eller Mastercard (ingen kontanter), og de skal have legitimation med.",
     "**Bait Al Zubair**, et familiemuseum, der åbnede i 1998, fylder flere traditionelle huse med omanske våben, smykker, tøj og husholdningsgenstande. Det har åbent fra lørdag til torsdag fra 09:30 til 18:00, og udenlandske besøgende betaler OMR 3. Tilsammen fylder Nationalmuseet, paladspladsen, Al Mirani og Bait Al Zubair en eftermiddag. Gamle Muscat ligger omkring 4 km fra Mutrah; tag en taxa mellem de to."
    ]
   },
@@ -164,7 +164,7 @@
   },
   {
    "label": "Nationalmuseet: ofte stillede spørgsmål",
-   "supports": "Beliggenhed over for Al Alam-paladset, omkring 35 km fra Muscat International Airport; Mattrah Suq 4 km fra museet; Mwasalat-bus 1B og derefter 4 fra lufthavnen; lufthavnstaxa; betaling kun med Visa og Mastercard; lukket på første og anden dag af Eid al-Fitr og Eid al-Adha."
+   "supports": "Fredag kl. 14 til 18 (billetsalget lukker kl. 17:30); åbent hele året undtagen første og anden dag af Eid al-Fitr og Eid al-Adha"
   },
   {
    "label": "Experience Oman: Nationalmuseet",
@@ -311,9 +311,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

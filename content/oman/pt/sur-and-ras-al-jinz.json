@@ -8,12 +8,12 @@
  "description": "Planeie uma noite para as tartarugas em Ras al Jinz: bilhetes e horários das visitas, a reserva ou um hotel em Sur, o estaleiro de dhows, o Fath Al Khair e o Wadi Shab.",
  "searchIntent": "Planear uma noite em Sur e em Ras al Jinz: bilhetes da reserva de tartarugas e horários das visitas, dormir na reserva ou em Sur, o estaleiro de dhows, o Fath Al Khair, o Wadi Shab, Bibi Maryam e o sumidouro de Bimmah",
  "intro": "Sur é a antiga cidade de construção naval no extremo oriental da estrada costeira de Omã, onde uma fábrica de dhows ainda funciona e um velho farol se ergue sobre as ruelas de Al Ayjah. Cerca de 35 km mais adiante, Ras al Hadd é o primeiro lugar da Península Arábica a ver o nascer do sol, e na praia de Ras al Jinz, logo a seguir, as tartarugas-verdes saem do mar depois de escurecer para escavar os ninhos. Uma noite chega para as duas coisas: uma tarde em Sur, a visita às tartarugas depois das 21:00, a visita de madrugada se dormir na reserva, e a estrada costeira de regresso a Muscat com um mergulho no Wadi Shab pelo caminho.",
- "answer": "Reserve uma noite. Durma nos quartos da própria reserva em Ras al Jinz, onde o pequeno-almoço, as visitas noturna e de madrugada às tartarugas e o centro de visitantes estão incluídos, ou então na cidade de Sur. A partir de Sur, siga de carro para lá de Ras al Hadd, a cerca de 35 km do centro de Sur, para a visita noturna. Sem quarto na reserva, a visita às tartarugas custa OMR 12 para adultos turistas (a partir dos 12 anos) e OMR 6 por criança (dos 6 aos 12 anos, segundo a tabela de preços da reserva); chegue à reserva até às 20:30, o mais tardar, para a visita das 21:00. O Fath Al Khair, o museu marítimo de Sur, custa OMR 3 para visitantes não omanenses a partir dos 12 anos. Reserve primeiro o quarto ou a visita, através do serviço de reservas da reserva, porque a noite é a razão de ser da estadia.",
+ "answer": "Reserve uma noite. Se puder, durma nos quartos da própria reserva em Ras al Jinz: o pequeno-almoço, as visitas noturna e de madrugada às tartarugas e o centro de visitantes estão incluídos, e não conduz depois de escurecer. A cidade de Sur é a alternativa; a partir de lá, a visita noturna obriga a conduzir cerca de 35 km em cada sentido, para lá de Ras al Hadd, com o regresso às escuras. Sem quarto na reserva, a visita às tartarugas custa OMR 12 para adultos turistas (a partir dos 12 anos) e OMR 6 por criança (dos 6 aos 12 anos, segundo a tabela de preços da reserva); chegue à reserva até às 20:30, o mais tardar, para a visita das 21:00. O Fath Al Khair, o museu marítimo de Sur, custa OMR 3 para visitantes não omanenses a partir dos 12 anos. Reserve primeiro o quarto ou a visita, através do serviço de reservas da reserva, porque a noite é a razão de ser da estadia.",
  "duration": "1 noite: uma tarde em Sur, as tartarugas depois de escurecer e de madrugada",
  "base": "Os quartos da própria Reserva de Tartarugas de Ras al Jinz, ou a cidade de Sur e um trajeto de carro para lá de Ras al Hadd",
  "season": "A reserva organiza visitas guiadas às tartarugas todas as noites. O seu chefe de guias indica junho a outubro como a época de nidificação, com menos tartarugas a sair do mar ao longo do inverno. A reserva aponta maio a setembro como a melhor altura para ver as crias e considera o clima em Ras al Hadd agradável durante todo o ano, com médias de 25 °C a 36 °C no verão.",
  "cta": "Reserve um quarto na Reserva de Tartarugas de Ras al Jinz, ou a visita noturna com um quarto em Sur, e depois planeie à volta disso a tarde em Sur e a estrada costeira de regresso.",
- "stayText": "Compare quartos em {places}. Durma em Ras al Jinz para fazer as duas visitas às tartarugas, ou em Sur para a cidade e a visita noturna.",
+ "stayText": "Compare quartos em {places}. Durma em Ras al Jinz para fazer as duas visitas às tartarugas sem conduzir depois de escurecer, ou em Sur pela cidade.",
  "keywords": [
   "reserva de tartarugas Ras al Jinz",
   "bilhetes Ras al Jinz",
@@ -36,7 +36,7 @@
    "title": "Dormir na reserva ou em Sur",
    "paragraphs": [
     "**Durma na reserva** se as tartarugas forem a razão da viagem. A Reserva de Tartarugas de Ras al Jinz tem 17 quartos próprios com ar condicionado, duplos ou com duas camas, e dois quartos com beliches, e ainda 15 eco-tendas com ar condicionado numa pequena colina próxima, todos com casa de banho privativa. As tarifas incluem o pequeno-almoço em bufete, as duas visitas às tartarugas e o centro de visitantes, e variam consoante a época e o dia da semana. A visita de madrugada fica então a uma curta caminhada do seu quarto.",
-    "**Durma em Sur** se quiser a cidade e os seus restaurantes, ou se a reserva estiver cheia. A partir de Sur, vai de carro para lá de Ras al Hadd, a cerca de 35 km do centro da cidade, para a visita das 21:00, e regressa depois dela, às escuras, por isso conduza devagar; poucos leitores quererão repetir o trajeto também para a visita das 05:00.",
+    "**Durma em Sur** só se a reserva estiver cheia ou se quiser a cidade e os seus restaurantes. A partir de Sur, vai de carro, para lá de Ras al Hadd, até à reserva, a cerca de 35 km do centro da cidade, para a visita das 21:00, e regressa depois dela, às escuras. A Alemanha desaconselha conduzir fora de Muscat às escuras, e camelos e cabras entram nestas estradas, por isso conduza muito devagar ou deixe a visita de fora; poucos leitores quererão repetir o trajeto também para a visita das 05:00.",
     "O nosso [guia de onde ficar](oman/where-to-stay-oman) indica hotéis em Sur com as respetivas tarifas, e o [percurso de sete dias](oman/oman-7-days) coloca esta noite entre as Wahiba Sands e a estrada costeira de regresso a Muscat."
    ]
   },
@@ -96,7 +96,7 @@
   },
   {
    "q": "Devo ficar na reserva ou em Sur?",
-   "a": "Na reserva, se as tartarugas forem a razão da sua vinda: o pequeno-almoço e as duas visitas estão incluídos e a visita de madrugada é mesmo à sua porta. Fique em Sur pelos restaurantes e pela cidade, e vá de carro para lá de Ras al Hadd para a visita noturna."
+   "a": "Na reserva, se as tartarugas forem a razão da sua vinda: o pequeno-almoço e as duas visitas estão incluídos e a visita de madrugada é mesmo à sua porta. Fique em Sur pelos restaurantes e pela cidade, mas nesse caso a visita noturna termina com um regresso de carro às escuras, o que a Alemanha desaconselha fora de Muscat."
   },
   {
    "q": "Posso tirar fotografias às tartarugas?",
@@ -144,7 +144,7 @@
   },
   {
    "name": "Cidade de Sur",
-   "note": "A cidade dos dhows, pelos restaurantes, com um trajeto de carro para lá de Ras al Hadd para a visita noturna."
+   "note": "A cidade dos dhows, pelos restaurantes; nesse caso, a visita noturna termina com 35 km de regresso de carro às escuras."
   }
  ],
  "offers": [
@@ -262,6 +262,10 @@
   {
    "label": "Experience Oman (Ministério do Património e Turismo): Sur and Wadi Shab tour package",
    "supports": "Os visitantes atravessam o braço de água num barco de pescadores e depois caminham cerca de 45 minutos desde a estrada principal até à piscina do Wadi Shab."
+  },
+  {
+   "label": "Ministério Federal dos Negócios Estrangeiros da Alemanha: conselhos de viagem e segurança para Omã (em alemão)",
+   "supports": "Maior risco de acidentes fora da Grande Muscat, sobretudo às escuras, em parte por causa dos camelos à solta; conselho para evitar conduzir fora de Muscat às escuras (Stand 29.11.2026)"
   }
  ],
  "airport": {
@@ -296,9 +300,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

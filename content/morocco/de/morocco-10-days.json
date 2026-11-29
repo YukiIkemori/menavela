@@ -8,7 +8,7 @@
  "description": "Zehn Tage und neun Nächte von Rabat über Chefchaouen und Fès zu den Dünen von Merzouga, nach Ait Ben Haddou und Marrakesch, mit konkreten Unterkünften und Wüstentagen.",
  "searchIntent": "Zehn Tage und neun Nächte in Marokko planen, von Rabat über Chefchaouen und Fès in die Sahara und nach Marrakesch",
  "intro": "In zehn Tagen durchqueren Sie Marokko einmal, von der Hauptstadt am Atlantik bis in die Sahara und weiter nach Marrakesch, ohne eine Strecke doppelt zu fahren. Sie fliegen nach Casablanca und ab Marrakesch zurück. Die Route sieht eine Nacht in Rabat vor, zwei in der blauen Stadt Chefchaouen und zwei in Fès, dann zwei auf einer dreitägigen Wüstentour ab Fès, die erste davon in einem Camp in den Dünen von Merzouga, und zwei in Marrakesch. Die Tage 6 bis 8 sind die lange Fahrt über den Atlas, als Wüstentour ab Fès, mit Fahrer oder im Mietwagen.",
- "answer": "Buchen Sie neun Nächte: eine in Rabat, zwei in Chefchaouen, zwei in Fès, zwei auf einer dreitägigen Wüstentour von Fès nach Marrakesch und zwei in Marrakesch. Die Tour umfasst die Nächte 6 und 7: ein Camp in den Dünen des Erg Chebbi bei Merzouga, dann eine Nacht unterwegs nach Westen an dem Halt, den der Veranstalter festlegt. Fliegen Sie nach Casablanca (CMN) und am Tag 10 ab Marrakesch (RAK) nach Hause. Buchen Sie zuerst die Tour; eine Gruppentour wird auf TourRadar ab etwa USD 274 pro Person angeboten. Der CTM-Bus von Rabat nach Chefchaouen kostet ab MAD 135, und der Jardin Majorelle verkauft seine Eintrittskarten nur online (regulärer Eintritt MAD 170). Für zwei Personen im Doppelzimmer kostet die Reise ohne Flüge etwa MAD 22.400, also etwa MAD 11.200 pro Person, mit Zimmern der Mittelklasse, der Gruppentour, dem Bus und dem Taxi zum Flughafen Marrakesch, Eintrittskarten, Mahlzeiten an jedem Tag, einer SIM-Karte pro Person und 10 % Reserve; rechnen Sie den Fahrpreis des Flughafenzugs laut oncf-voyages.ma und die Strecke Chefchaouen–Fès für Ihr Datum hinzu.",
+ "answer": "Buchen Sie neun Nächte: eine in Rabat, zwei in Chefchaouen, zwei in Fès, zwei auf einer dreitägigen Wüstentour von Fès nach Marrakesch und zwei in Marrakesch. Die Tour umfasst die Nächte 6 und 7: ein Camp in den Dünen des Erg Chebbi bei Merzouga, dann eine Nacht unterwegs nach Westen an dem Halt, den der Veranstalter festlegt. Merzouga und seine Wüstencamps liegen innerhalb des 20 km breiten Streifens entlang der algerischen Grenze, für den Kanada von allen Reisen abrät; andere Regierungen sehen das unterschiedlich, prüfen Sie daher vor der Buchung die Hinweise Ihrer eigenen Regierung, Ihre Reiseversicherung und die genaue Lage des Camps. Fliegen Sie nach Casablanca (CMN) und am Tag 10 ab Marrakesch (RAK) nach Hause. Buchen Sie zuerst die Tour; eine Gruppentour wird auf TourRadar ab etwa USD 274 pro Person angeboten. Der CTM-Bus von Rabat nach Chefchaouen kostet ab MAD 135, und der Jardin Majorelle verkauft seine Eintrittskarten nur online (regulärer Eintritt MAD 170). Für zwei Personen im Doppelzimmer kostet die Reise ohne Flüge etwa MAD 22.400, also etwa MAD 11.200 pro Person, mit Zimmern der Mittelklasse, der Gruppentour, dem Bus und dem Taxi zum Flughafen Marrakesch, Eintrittskarten, Mahlzeiten an jedem Tag, einer SIM-Karte pro Person und 10 % Reserve; rechnen Sie den Fahrpreis des Flughafenzugs laut oncf-voyages.ma und die Strecke Chefchaouen–Fès für Ihr Datum hinzu.",
  "duration": "10 Tage / 9 Nächte: Rabat 1, Chefchaouen 2, Fès 2, Wüstentour 2 (Camp in Merzouga, dann eine Nacht unterwegs), Marrakesch 2",
  "base": "Rabat Nacht 1; Chefchaouen Nächte 2–3; Fès Nächte 4–5; Wüstentour Nächte 6–7 (ein Camp in Merzouga, dann eine Nacht unterwegs an dem Halt, den der Veranstalter festlegt); Marrakesch Nächte 8–9.",
  "season": "Frühling und Herbst eignen sich für die ganze Route: Visit Morocco, das nationale Fremdenverkehrsamt, nennt für Rabat und Chefchaouen April bis Juni und September bis Oktober, für Marrakesch März bis Mai und September bis November. Die Sommer in Marrakesch und in der Wüste sind sehr heiß, und im Winter kann es im Norden regnerisch sein.",
@@ -360,7 +360,7 @@
   },
   {
    "label": "Regierung von Kanada (travel.gc.ca): Reisehinweise für Marokko",
-   "supports": "Kanada rät von allen Reisen in einen Streifen von 20 km entlang der algerischen Grenze ab."
+   "supports": "Alle Reisen im Umkreis von 20 km um die Grenze zu Algerien vermeiden (Militärpräsenz, instabile Sicherheitslage, der genaue Grenzverlauf ist schwer auszumachen); die Grenze ist geschlossen."
   }
  ],
  "airport": {
@@ -395,8 +395,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

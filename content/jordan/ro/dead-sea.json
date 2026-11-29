@@ -1,7 +1,7 @@
 {
  "lang": "ro",
  "source": "dead-sea",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Marea Moartă",
  "province": "Balqa și Madaba",
  "title": "Marea Moartă: plutirea, Wadi Mujib și izvoarele termale Ma'in",
@@ -57,7 +57,7 @@
   {
    "title": "Cum ajungeți la Marea Moartă și mai departe la Petra",
    "paragraphs": [
-    "Spre Marea Moartă nu circulă niciun autocar zilnic: ruta JETT de la Abdali și 7th Circle, la JOD 10 de adult, nu avea plecări în vânzare din decembrie 2026 până în aprilie 2027. Veniți cu mașina închiriată, cu taxiul sau cu o cursă prin aplicație, cu un tur de o zi din Amman sau cu un transfer organizat de hotel. Hotelurile se află la aproximativ 65 km pe drum de aeroportul Queen Alia, distanța pe care Kempinski Hotel Ishtar o indică pentru propriul drum. Nu se publică o durată oficială a drumului din Amman sau de la aeroport: verificați traseul într-o aplicație de hărți înainte de plecare și porniți astfel încât să ajungeți cel târziu la începutul după-amiezii, pe lumină. [Ghidul nostru despre transport](jordan/transport-jordan) acoperă închirierea mașinilor și regulile de circulație.",
+    "Spre Marea Moartă nu circulă niciun autocar zilnic: ruta JETT de la Abdali și 7th Circle, la JOD 10 de adult, nu avea plecări în vânzare pentru decembrie 2026. JETT vinde locuri doar cu aproximativ o lună înainte, așa că verificați jett.com.jo pentru datele dumneavoastră. Veniți cu mașina închiriată, cu taxiul sau cu o cursă prin aplicație, cu un tur de o zi din Amman sau cu un transfer organizat de hotel. Hotelurile se află la aproximativ 65 km pe drum de aeroportul Queen Alia, distanța pe care Kempinski Hotel Ishtar o indică pentru propriul drum. Nu se publică o durată oficială a drumului din Amman sau de la aeroport: verificați traseul într-o aplicație de hărți înainte de plecare și porniți astfel încât să ajungeți cel târziu la începutul după-amiezii, pe lumină. [Ghidul nostru despre transport](jordan/transport-jordan) acoperă închirierea mașinilor și regulile de circulație.",
     "De la Marea Moartă la [Petra](jordan/petra) sunt aproximativ 188 km și cam trei ore: spre sud pe Dead Sea Highway, pe lângă Wadi Mujib, apoi în sus spre Autostrada Deșertului. Plecați după micul dejun, ca tot drumul să fie pe lumină. Franța recomandă evitarea condusului noaptea, cu excepția unui motiv imperativ, mai ales pe drumul Mării Moarte. [Madaba și Muntele Nebo](jordan/madaba-and-mount-nebo) se află pe urcarea înapoi spre platou și sunt o jumătate de zi firească la venire sau la plecare."
    ]
   },
@@ -235,6 +235,10 @@
   {
    "label": "Agenția de presă Petra: prețurile carburanților pentru noiembrie 2026",
    "supports": "Benzina cu octan 90 plafonată la JOD 1,080 litrul pentru noiembrie 2026."
+  },
+  {
+   "label": "JETT: lista publică a rutelor (date din orarul în timp real)",
+   "supports": "Amman Daily Tours–Dead Sea și Dead Sea–Abdali listate la JOD 10; rutele listate nu confirmă plecări."
   }
  ],
  "airport": {
@@ -263,15 +267,15 @@
    "caption": "Umbrele pe o plajă de la Marea Moartă, pe țărmul iordanian"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "În februarie 2018 am mers la Marea Moartă cu taxiul din Amman chiar în dimineața în care am aterizat, pentru că pentru a doua zi era anunțată ploaie. Am folosit plaja publică Amman Tourist Beach, care avea piscină, dulapuri cu cheie și dușuri. Apa era răcoroasă, dar am putut intra, iar corpul meu pur și simplu plutea, chiar și cu brațele și picioarele în aer. Am plătit ca să fiu acoperit cu nămol, iar spălatul lui în mare a durat mult. O singură picătură din apa aceea pe limbă a fost mult mai sărată decât mă așteptam. Am scăpat și cheia de la dulap în mare și am găsit-o pe fund abia după o căutare lungă, așa că folosiți un buzunar care se închide.",
   "alt": "Yuki Ikemori plutind în Marea Moartă, cu brațele și picioarele ridicate din apă"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

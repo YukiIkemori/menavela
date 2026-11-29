@@ -69,7 +69,7 @@
     "**Dzień 5 — lot na południe:** Rozkład EgyptAir pokazuje codzienne loty między Kairem a Asuanem, a lot trwa od 1 h 20 do 1 h 25. Strona trasy w serwisie KAYAK podaje typowe ceny w jedną stronę od USD 82 do 158. Wybierz poranny wylot, żeby dotrzeć do Asuanu najpóźniej w porze lunchu.",
     "Asuan to najłagodniejszy przystanek na trasie: granitowe głazy w rzece, zieleń Wyspy Elefantyny i pustynne wzgórza na zachodnim brzegu. Późne popołudnie spędź na feluce, jednej z łodzi o białych żaglach, które czekają wzdłuż bulwaru Corniche. Felukę wynajmuje się w całości na przystani albo rezerwuje z wyprzedzeniem: dwugodzinna wycieczka feluką z Luxor and Aswan Travel, z odbiorem z hotelu i około godziną na wodzie, kosztuje USD 60 za osobę dorosłą, gdy rezerwują dwie osoby razem. Połóż się wcześnie spać. Nocleg w Asuanie: noc 5. Nasz [przewodnik po Asuanie](egypt/aswan) opisuje wyspy i wioski nubijskie.",
     "**Dzień 6 — Abu Simbel:** Leć tam i z powrotem. Rozkład EgyptAir pokazuje trzy loty dziennie z Asuanu, od poniedziałku do soboty, o 06:55, 09:40 i 12:15, a lot trwa 45 minut. Dzień z przelotem w Luxor and Aswan Travel trwa około sześciu godzin i kosztuje USD 625 za dorosłego, gdy rezerwują dwie osoby razem, z lotami, prywatnym busem między lotniskiem a świątyniami i biletem do świątyń.",
-    "**Wielką Świątynię** wykuto w litej skale dla Ramzesa II około 1264 roku p.n.e. Jej fasadę wypełniają cztery siedzące kolosy króla, a w środku stojące posągi Ramzesa ciągną się wzdłuż sali prowadzącej do sanktuarium. Kawałek na północ **Mała Świątynia** czci Hathor i królową Nefertari, której posągi są tak wysokie jak posągi króla. Obie przeniesiono wyżej w 1968 roku, gdy Wysoka Tama groziła ich zatopieniem. Stanowisko jest otwarte od 06:00 do 17:00, a sam bilet kosztuje dorosłego obcokrajowca EGP 750 albo EGP 1 200 w dniach 22 lutego i 22 października, czyli w dwa dni święta słońca.",
+    "**Wielką Świątynię** wykuto w litej skale dla Ramzesa II około 1264 roku p.n.e. Jej fasadę wypełniają cztery siedzące kolosy króla, a w środku stojące posągi Ramzesa ciągną się wzdłuż sali prowadzącej do sanktuarium. Kawałek na północ **Mała Świątynia** czci Hathor i królową Nefertari, której posągi są tak wysokie jak posągi króla. Obie przeniesiono wyżej w 1968 roku, gdy Wielka Tama groziła ich zatopieniem. Stanowisko jest otwarte od 06:00 do 17:00, a sam bilet kosztuje dorosłego obcokrajowca EGP 750 (EGP 822 na oficjalnej stronie rezerwacji) albo EGP 1 200 (EGP 1 272) w dniach 22 lutego i 22 października, czyli w dwa dni święta słońca.",
     "Droga jest tańszym sposobem. Biegnie około 280 km na południe od Asuanu przez pustynię, a jazda trwa trzy godziny w każdą stronę. Prywatna wycieczka drogowa Luxor and Aswan Travel kosztuje USD 200 za dorosłego, gdy rezerwują dwie osoby razem, z biletem do świątyń, ale wyjeżdża z Asuanu o 04:30 i pierwszą część trasy pokonuje po ciemku. Rządy Wielkiej Brytanii, Francji i Niemiec odradzają podróże drogowe poza miastami nocą, a Francja mówi tak nawet o autobusie zarezerwowanym przez renomowane biuro. Jeśli jedziesz drogą, wynajmij przez hotel w Asuanie prywatny samochód z kierowcą, wyjedź o świcie i ruszaj z powrotem najpóźniej wczesnym popołudniem, żeby oba przejazdy odbyły się za dnia. Świątynie są otwarte do 17:00. Przy wypłynięciu w poniedziałek 6. dzień to niedziela, kiedy EgyptAir nie lata na tej trasie, i wtedy właśnie ta jazda za dnia jest właściwym sposobem.",
     "Odpocznij po lunchu, a potem zobacz **Muzeum Nubijskie**, które opowiada historię ziemi zalanej przez Wysoką Tamę: trzy piętra zabytków z historii Egiptu i Nubii oraz ogród z odbudowanym nubijskim domem. Jest otwarte od 09:00 do 17:00, kasa zamyka się o 16:00, a dorosły obcokrajowiec płaci EGP 400. Nocleg w Asuanie: noc 6. Nasz [przewodnik po Abu Simbel](egypt/abu-simbel) porównuje drogę, lot i nocleg obok świątyń."
    ]
@@ -515,6 +515,10 @@
   {
    "label": "Egymonuments (oficjalna strona biletowa): piramidy w Gizie",
    "supports": "Dorosły obywatel innego państwa EGP 700, student EGP 350; w sezonie letnim i zimowym otwarte od 07:00, ostatnie wejście o 16:00 (w ramadanie od 08:00, ostatnie wejście o 15:30)."
+  },
+  {
+   "label": "EgyMonuments (oficjalna platforma biletowa): Abu Simbel",
+   "supports": "Ceny online: EGP 822 dla dorosłego obcokrajowca i EGP 445,50 dla zagranicznego studenta; EGP 1 272 i EGP 670,50 w dniach 22 lutego i 22 października (także na stronie rezerwacji egymonuments.com/book-date/9); otwarcie o 06:00, ostatnie wejście o 16:00 latem, zimą i w ramadanie."
   }
  ],
  "airport": {
@@ -546,7 +550,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

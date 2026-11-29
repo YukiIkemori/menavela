@@ -33,7 +33,7 @@
    "title": "Wymiana pieniędzy",
    "paragraphs": [
     "Najłatwiej wymienić dolary amerykańskie i euro. Pieniądze wymieniają duże banki, kantory i większość hoteli, a kantory są też na lotniskach i na granicach lądowych. Unikaj ulicznych cinkciarzy. Po przyjeździe zgłoś gotówkę i kosztowności o wartości powyżej JOD 10 000 na formularzu deklaracji transgranicznej Jordańskiego Urzędu Celnego.",
-    "Jednokrotna wiza kosztuje JOD 40, które płaci się w dinarach jordańskich, i pozwala na pobyt przez jeden miesiąc. Na lotniskach są kantory i bankomaty, a według Niemiec zwykle można też zapłacić kartą. Jeśli nie korzystasz z Jordan Pass, wypłać lub wymień JOD 40, zanim staniesz w kolejce. [Przewodnik po wjeździe](jordan/entry-jordan) wyjaśnia, kiedy Jordan Pass zastępuje opłatę wizową."
+    "Jednokrotna wiza kosztuje JOD 40, które płaci się w dinarach jordańskich. Odwiedzający dostają teraz pobyt na trzy miesiące, wbijany na granicy. Na lotniskach są kantory i bankomaty, a według Niemiec zwykle można też zapłacić kartą. Jeśli nie korzystasz z Jordan Pass, wypłać lub wymień JOD 40, zanim staniesz w kolejce. [Przewodnik po wjeździe](jordan/entry-jordan) wyjaśnia, kiedy Jordan Pass zastępuje opłatę wizową."
    ]
   },
   {
@@ -54,7 +54,7 @@
    "title": "Za co płacisz gotówką",
    "paragraphs": [
     "**Podatek wyjazdowy:** JOD 10 w gotówce na każdej granicy lądowej przy wyjeździe; na lotniskach go nie ma.",
-    "**Taksówki:** żółte taksówki mają taksometry, które po 23:00 nie zawsze są włączane; białe taksówki zbiorowe (service taxi) są współdzielone i zwykle jeżdżą stałymi trasami. Na lotnisku Queen Alia ceny taksówek ustala Komisja Regulacji Transportu Lądowego i są one wywieszone na postojach; Jordańska Rada Turystyki szacuje kurs do centrum Ammanu na około JOD 15 i od 30 do 45 minut. Jordańska Rada Turystyki podaje cenę autobusu Sariyah Airport Express JOD 3, więc miej drobne banknoty w dinarach na pierwszy przejazd. [Przewodnik po transporcie](jordan/transport-jordan) opisuje autobusy i taksówki między miastami.",
+    "**Taksówki:** żółte taksówki mają taksometry, które po 23:00 nie zawsze są włączane; białe taksówki zbiorowe (service taxi) są współdzielone i zwykle jeżdżą stałymi trasami. Na lotnisku Queen Alia ceny taksówek ustala Komisja Regulacji Transportu Lądowego i są one wywieszone na postojach; opublikowana tabela regulatora podaje JOD 21,50 do centrum Ammanu, Dżabal Amman i Dżabal al-Husajn, ale obowiązuje cena na postoju. Autobus Sariyah Airport Express kosztuje JOD 3,40 i przyjmuje karty Visa; miej też drobne banknoty w dinarach. [Przewodnik po transporcie](jordan/transport-jordan) opisuje autobusy i taksówki między miastami.",
     "**Suki, jedzenie uliczne i małe sklepy:** gotówka w dinarach, najlepiej drobne banknoty.",
     "**Mandaty:** Wielka Brytania podaje, że policja wystawia na miejscu mandaty od JOD 15 do 150 za wykroczenia drogowe."
    ]
@@ -134,7 +134,7 @@
   },
   {
    "label": "Brytyjskie MSZ (FCDO): wymogi wjazdowe do Jordanii",
-   "supports": "Podatek wyjazdowy JOD 10 w gotówce na wszystkich granicach lądowych; na granicy zwykle są bankomaty."
+   "supports": "Podatek wyjazdowy JOD 10 w gotówce na wszystkich granicach lądowych; na granicy zwykle są bankomaty. Jednokrotna wiza turystyczna JOD 40, ważna 3 miesiące; można ją przedłużyć online do 6 miesięcy; test na HIV przy pobytach ponad 30 dni."
   },
   {
    "label": "Rząd Kanady: zalecenia dla podróżujących do Jordanii",
@@ -167,6 +167,18 @@
   {
    "label": "Jordańska Rada Turystyki: lotniska",
    "supports": "Międzynarodowy Port Lotniczy Queen Alia 35 km na południe od Ammanu; taksówka do centrum Ammanu od około 30 do 45 minut i około JOD 15; autobusy co pół godziny. Bilet na autobus Sariyah JOD 3."
+  },
+  {
+   "label": "Ministerstwo Spraw Wewnętrznych Jordanii: trzymiesięczny pobyt przyznawany na granicy (wiadomość, po arabsku)",
+   "supports": "Cudzoziemcy wjeżdżający przez przejścia graniczne otrzymują tymczasowy pobyt na trzy miesiące zamiast jednego miesiąca, wpisywany do paszportu na granicy, z wyjątkiem osób wjeżdżających na wizie pracowniczej; wcześniej był to jeden miesiąc plus przedłużenie o dwa miesiące na posterunku policji."
+  },
+  {
+   "label": "Sariyah Express: Airport Express",
+   "supports": "Bilet JOD 3,4 dla pasażerów, możliwa płatność kartą Visa; rozkład na stronie; w piątki co godzinę."
+  },
+  {
+   "label": "Komisja Regulacji Transportu Lądowego: ceny taksówek lotniskowych (PDF po arabsku)",
+   "supports": "Stała cena taksówki z lotniska JOD 21,5 do Wielkiego Ammanu (centrum, Dżabal Amman, Dżabal al-Husajn i inne dzielnice), JOD 19 do Sahab, Khirbet, Naour, Yadouda i Marj al-Hamam; PDF z lutego 2018."
   }
  ],
  "airport": {
@@ -198,7 +210,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

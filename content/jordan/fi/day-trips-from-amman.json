@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "day-trips-from-amman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Päiväretket Ammanista",
  "province": "Amman, Jerash, Ajloun, Madaba ja Balqa",
  "title": "Päiväretket Ammanista: Jerash ja Ajloun, Madaba ja Kuollutmeri, Salt",
@@ -70,7 +70,7 @@
   {
    "title": "Perille pääseminen: vuokra-auto, sovelluskyyti, kuljettaja tai retki",
    "paragraphs": [
-    "JETTillä, Petraan ja Akabaan liikennöivällä bussiyhtiöllä, ei ole reittiä Jerashiin tai Madabaan, eikä se myy lähtöjä Kuolleellemerelle huhtikuun 2027 loppuun asti. Näille retkille jää siis neljä tapaa: aja itse, ota sovelluskyyti, palkkaa kuljettaja tai varaa päiväretki.",
+    "JETTillä, Petraan ja Akabaan liikennöivällä bussiyhtiöllä, ei ole reittiä Jerashiin tai Madabaan, eikä sillä ollut myynnissä lähtöjä Kuolleellemerelle joulukuulle 2026. Näille retkille jää siis neljä tapaa: aja itse, ota sovelluskyyti, palkkaa kuljettaja tai varaa päiväretki.",
     "**Vuokra-auto.** Kansainväliset autonvuokraamot toimivat Queen Alian lentoasemalla, ja KAYAKin tyypillinen hinta siellä on noin USD 19 päivältä pienestä autosta. Oktaani 90 -bensiini maksoi marraskuun 2026 hintakaton mukaan JOD 1,080 litralta. Auto, jonka noudat viikon kiertomatkaa varten, kattaa myös nämä päivät.",
     "**Sovelluskyyti tai kuljettaja.** Careemilla on toimilupa Ammanissa, Madabassa ja Saltissa, ja matkailuneuvosto mainitsee myös Uberin. Iso-Britannia neuvoo käyttämään Uberia tai Careemia keltaisten taksien sijaan ja pyytämään hotellia suosittelemaan luotettavaa kuljettajaa pidemmille matkoille. Sovelluskyydin tai koko päivän kuljettajan hintoja ei ole julkaistu, joten sovi kuljettajan hinta odotusaikoineen, kun varaat.",
     "**Päiväretki.** Varattu retki on yksinkertaisin tapa nähdä Jerash ja Ajloun tai Madaba, Nebo ja Kuollutmeri yhdessä päivässä ilman omaa ajamista: tällä sivulla tarjotut retket alkavat ja päättyvät Ammanissa.",
@@ -276,6 +276,10 @@
   {
    "label": "Kanadan hallitus (travel.gc.ca): Jordanian matkustustiedote",
    "supports": "Päivitetty viimeksi 28. lokakuuta 2026: vältä kaikkea matkustamista 5 km:n säteellä Irakin ja Syyrian rajoista sekä Ruwaishedin itäpuolella; vältä muuta kuin välttämätöntä matkustamista Zarqan maakuntaan ja Mafraqin maakuntaan Ruwaishedin länsipuolella Ruwaished mukaan lukien; mielenosoituksia on säännöllisesti, usein perjantai-iltapäivisin; muita kaupunkeja, joissa voi olla suuria mielenosoituksia, ovat muun muassa Irbid, Karak, Ma'an, Madaba, Mafraq, Salt ja Zarqa."
+  },
+  {
+   "label": "JETT: julkinen reittiluettelo (reaaliaikaiset aikataulutiedot)",
+   "supports": "Ei reittiä Jerashiin tai Madabaan; Amman Daily Tours–Dead Sea listattu hintaan JOD 10; listatut reitit eivät vahvista lähtöjä."
   }
  ],
  "airport": {
@@ -302,8 +306,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

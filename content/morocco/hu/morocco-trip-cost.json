@@ -8,7 +8,7 @@
  "description": "Tíz nap Rabattól Chefchaouenen és Fezen át a Szaharáig és Marrákesig: fejenként kb. MAD 9600 olcsón, 11 200 középkategóriában, 18 400 kényelmesen.",
  "searchIntent": "mennyibe kerül egy marokkói utazás, Marokkó 10 nap költségkeret, Marokkó napi költség, sivatagi túra Fez Marrákes ár, riad ár Marrákes Fez, Marokkó költségkeret két főre, műemlékek belépőjegyárai Marokkó, CTM busz viteldíj Rabat Chefchaouen",
  "intro": "A klasszikus első marokkói utazás egyszer szeli át az országot: egy éjszaka Rabatban, kettő a kék városban, Chefchaouenben, kettő Fezben, egy háromnapos sivatagi túra Fezből a Szaharán át Marrákesbe, és két éjszaka Marrákesben a hazautazás előtt. Két dolog dönti el a végösszeget: a sivatagi túra, amely minden szinten a legnagyobb egyedi tétel, és a riadok, amelyeket Fezben és Marrákesben választ. Ez az útmutató a meghirdetett szoba-, túra- és étlapárak alapján három szinten árazza be ezt az útvonalat, minden napra számolt étkezéssel, és megnevezi azt a két viteldíjat, amelyet a saját időpontjára kell megnéznie.",
- "answer": "Tíz nap és kilenc éjszaka Marokkóban nagyjából **fejenként MAD 9600 olcsón**, **MAD 11 200 középkategóriában** vagy **MAD 18 400 kényelmesen** kerül (kb. EUR 870, 1020 vagy 1670), két főre, egy szobában, repülőjegy nélkül. Ez fedezi a hét éjszakát riadokban Rabatban, Chefchaouenben, Fezben és Marrákesben, a háromnapos sivatagi túrát Fezből Marrákesbe a két éjszakájával, a buszt Chefchaouenbe, a taxit a marrákesi repülőtérre, a fő műemlékek belépőit és a Majorelle-kertet, minden napra az étkezést, egy helyi SIM-kártyát és 10% tartalékot. A két kulcsár a közös, háromnapos sivatagi túra Fezből Marrákesbe, amelyet a TourRadar 2026. november 28-án fejenként kb. USD 274-tól hirdetett, és a CTM busza Rabatból Chefchaouenbe, MAD 135-től. Először a sivatagi túrát foglalja le, utána a fezi és a marrákesi szobát. A London–Casablanca retúr repülőjegy fejenként kb. MAD 2000 és 4900 közötti összeggel növeli a költséget, és két viteldíj az időponttól függ: a repülőtéri vonat Rabatba és a Chefchaouen–Fez szakasz.",
+ "answer": "Tíz nap és kilenc éjszaka Marokkóban nagyjából **fejenként MAD 9600 olcsón**, **MAD 11 200 középkategóriában** vagy **MAD 18 400 kényelmesen** kerül (kb. EUR 870, 1020 vagy 1670), két főre, egy szobában, repülőjegy nélkül. Ez fedezi a hét éjszakát riadokban Rabatban, Chefchaouenben, Fezben és Marrákesben, a háromnapos sivatagi túrát Fezből Marrákesbe a két éjszakájával, a buszt Chefchaouenbe, a taxit a marrákesi repülőtérre, a fő műemlékek belépőit és a Majorelle-kertet, minden napra az étkezést, egy helyi SIM-kártyát és 10% tartalékot. Merzouga és sivatagi táborai az algériai határ menti 20 km-es sávban fekszenek, ahová Kanada minden utazást ellenez; más kormányok másként ítélik meg, ezért foglalás előtt ellenőrizze saját kormánya tanácsait, az utasbiztosítását és a tábor pontos helyét. A két kulcsár a közös, háromnapos sivatagi túra Fezből Marrákesbe, amelyet a TourRadar 2026. november 28-án fejenként kb. USD 274-tól hirdetett, és a CTM busza Rabatból Chefchaouenbe, MAD 135-től. Először a sivatagi túrát foglalja le, utána a fezi és a marrákesi szobát. A London–Casablanca retúr repülőjegy fejenként kb. MAD 2000 és 4900 közötti összeggel növeli a költséget, és két viteldíj az időponttól függ: a repülőtéri vonat Rabatba és a Chefchaouen–Fez szakasz.",
  "duration": "10 nap, 9 éjszaka: Rabat 1, Chefchaouen 2, Fez 2, sivatagi túra 2 éjszakával, Marrákes 2",
  "base": "Rabat, Chefchaouen, Fez és Marrákes; a merzougai tábort és a túra második éjszakáját a sivatagi túra tartalmazza",
  "season": "A szoba-, túra- és étlapárakat 2026. november 28-án néztük meg",
@@ -307,7 +307,7 @@
   },
   {
    "label": "Kanada kormánya (travel.gc.ca): utazási tanácsok – Marokkó",
-   "supports": "Kanada minden utazást ellenez az algériai határ 20 km-es körzetében."
+   "supports": "Kerüljön minden utazást az algériai határ 20 km-es körzetében (katonai jelenlét, instabil biztonsági helyzet, a határ pontos vonala nehezen azonosítható); a határ zárva van."
   }
  ],
  "airport": {
@@ -338,8 +338,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

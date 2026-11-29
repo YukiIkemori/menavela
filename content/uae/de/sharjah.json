@@ -1,7 +1,7 @@
 {
  "lang": "de",
  "source": "sharjah",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Sharjah",
  "province": "Sharjah",
  "title": "Sharjah ab Dubai: die alte Festung, die Museen und die Souks",
@@ -41,7 +41,7 @@
   {
    "title": "Moscheen, der Blue Souk und die Lagune in der Abenddämmerung",
    "paragraphs": [
-    "Das neuere Gesicht Sharjahs zeigt sich rund um die Khalid-Lagune. Die **Al-Noor-Moschee** an der Buhaira Corniche hat stufenförmig angeordnete Kuppeln und zwei Minarette im osmanischen Stil, und Kalligrafien mit Koranversen schmücken ihr Inneres. Nichtmuslime können sie bei einer Führung von innen besichtigen, und am Eingang wird traditionelle emiratische Kleidung angeboten. Es wird kein Führungsplan veröffentlicht, planen Sie bei einem Tagesausflug also, die Moschee von der Corniche aus zu sehen. Nach Einbruch der Dunkelheit wird die Moschee beleuchtet und ist dadurch einer der beliebten Abendhalte der Stadt.",
+    "Das neuere Gesicht Sharjahs zeigt sich rund um die Khalid-Lagune. Die **Al-Noor-Moschee** an der Buhaira Corniche hat stufenförmig angeordnete Kuppeln und zwei Minarette im osmanischen Stil, und Kalligrafien mit Koranversen schmücken ihr Inneres. Nichtmuslime können sie bei einer Führung von innen besichtigen, und am Eingang wird traditionelle emiratische Kleidung angeboten. Laut der Tourismusbehörde von Sharjah bietet das Sharjah Centre for Cultural Communication montags um 10:00 Uhr Führungen an, die etwa eine Stunde dauern. Prüfen Sie das vor dem Besuch; an anderen Tagen sehen Sie die Moschee von der Corniche aus. Nach Einbruch der Dunkelheit wird die Moschee beleuchtet und ist dadurch einer der beliebten Abendhalte der Stadt.",
     "Der **Central Souk**, auch Blue Souk genannt, liegt zwischen der King Faisal Road und der Khalid-Lagune. Das blau geflieste Gebäude ist auf dem 5-Dirham-Schein (AED 5) abgebildet und beherbergt auf zwei Ebenen mehr als 600 Läden, die von Uhren und Kleidung bis zu Souvenirs alles verkaufen: Teppiche, Kelims und Kunsthandwerk auf der oberen Ebene und auf der Lagunenseite eine Reihe mit Beduinenschmuck und Gold. Er ist täglich bis 22:00 Uhr geöffnet.",
     "**Al Qasba** ist ein einen Kilometer langer Kanal zwischen der Khalid-Lagune und der Al-Khan-Lagune, gesäumt von Cafés und Restaurants, mit dem Maraya Art Centre und Abra-Fahrten auf dem Wasser. **Al Noor Island** gegenüber der Moschee auf der anderen Seite der Lagune hat ein Schmetterlingshaus mit mehr als 500 Arten, Gärten und abends Lichtinstallationen.",
     "Die **Sharjah-Moschee**, die größte des Emirats, wurde 2019 eröffnet und fasst mehr als 25.000 Gläubige. Sie hat Bereiche für nichtmuslimische Besucher, eine Bibliothek und einen Fußweg rund um das Gebäude. Die Moschee liegt etwa 20 Autominuten von der Stadt entfernt und passt daher besser zu einem Tag mit dem Taxi als zu einem Tag mit dem Bus."
@@ -109,7 +109,7 @@
   },
   {
    "q": "Können Nichtmuslime die Al-Noor-Moschee besuchen?",
-   "a": "Ja, bei einer Führung; es wird kein Führungsplan veröffentlicht, fragen Sie also an der Moschee nach. Am Eingang wird traditionelle emiratische Kleidung angeboten, und die Moschee steht an der Buhaira Corniche an der Khalid-Lagune."
+   "a": "Ja, bei einer Führung, die die Tourismusbehörde von Sharjah montags um 10:00 Uhr für etwa eine Stunde angibt; prüfen Sie das vor dem Besuch. Am Eingang wird traditionelle emiratische Kleidung angeboten, und die Moschee steht an der Buhaira Corniche an der Khalid-Lagune."
   }
  ],
  "food": [
@@ -233,6 +233,10 @@
   {
    "label": "Visit Sharjah: ein kulinarischer Führer durch Sharjah",
    "supports": "Al Arsa Cafe im Souq Al Arsah, dem ältesten Souk Sharjahs: Biryanis, Dal und Chana aus großen Töpfen, bei einheimischen Arbeitern beliebt für einen Tee; Filiale von Al Fanar in Al Majaz mit Blick auf die Khalid-Lagune, mit Machboos, Saloona und Harees."
+  },
+  {
+   "label": "Visit Sharjah (Sharjah Commerce and Tourism Development Authority): häufig gestellte Fragen",
+   "supports": "Das Sharjah Centre for Cultural Communication (SCCC) veranstaltet montags um 10:00 Uhr Führungen durch die Al-Noor-Moschee an der Buhaira Corniche; die Führung dauert etwa eine Stunde."
   }
  ],
  "airport": {
@@ -263,9 +267,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

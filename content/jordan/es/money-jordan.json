@@ -33,7 +33,7 @@
    "title": "Cambiar dinero",
    "paragraphs": [
     "Los dólares estadounidenses y los euros son las monedas más fáciles de cambiar. Los grandes bancos, las casas de cambio y la mayoría de los hoteles cambian dinero, y hay oficinas de cambio en los aeropuertos y en las fronteras terrestres. Evita a los cambistas callejeros. Declara el efectivo y los objetos de valor por un valor superior a JOD 10 000 en el formulario de declaración transfronteriza de la Aduana de Jordania al llegar.",
-    "El visado de una sola entrada cuesta JOD 40, se paga en dinares jordanos y permite una estancia de un mes. Los aeropuertos tienen oficinas de cambio y cajeros automáticos, y según Alemania normalmente también se acepta tarjeta. Si no usas un Jordan Pass, saca o cambia los JOD 40 antes de ponerte en la cola. La [guía de entrada](jordan/entry-jordan) explica cuándo el Jordan Pass sustituye a la tasa del visado."
+    "El visado de una sola entrada cuesta JOD 40, y se paga en dinares jordanos. Los visitantes reciben ahora una estancia de tres meses, sellada en la frontera. Los aeropuertos tienen oficinas de cambio y cajeros automáticos, y según Alemania normalmente también se acepta tarjeta. Si no usas un Jordan Pass, saca o cambia los JOD 40 antes de ponerte en la cola. La [guía de entrada](jordan/entry-jordan) explica cuándo el Jordan Pass sustituye a la tasa del visado."
    ]
   },
   {
@@ -54,7 +54,7 @@
    "title": "Lo que se paga en efectivo",
    "paragraphs": [
     "**Tasa de salida:** JOD 10 en efectivo en todas las fronteras terrestres al salir; en los aeropuertos no hay.",
-    "**Taxis:** los taxis amarillos tienen taxímetro, que no siempre se usa después de las 23:00; los taxis de servicio blancos son compartidos y suelen seguir rutas fijas. En el aeropuerto Reina Alia, las tarifas de taxi las fija la Comisión Reguladora del Transporte Terrestre y están expuestas en las paradas; el Jordan Tourism Board calcula el trayecto al centro de Amán en unos JOD 15 y de 30 a 45 minutos. El Jordan Tourism Board indica el autobús Sariyah Airport Express a JOD 3, así que lleva billetes pequeños de dinar para el primer trayecto. La [guía de transporte](jordan/transport-jordan) trata los autobuses y taxis entre ciudades.",
+    "**Taxis:** los taxis amarillos tienen taxímetro, que no siempre se usa después de las 23:00; los taxis de servicio blancos son compartidos y suelen seguir rutas fijas. En el aeropuerto Reina Alia, las tarifas de taxi las fija la Comisión Reguladora del Transporte Terrestre y están expuestas en las paradas; la tabla publicada por el organismo regulador indica JOD 21,50 hasta el centro de Amán, Jabal Amman y Jabal al-Hussein, pero la que cuenta es la tarifa de la parada. El autobús Sariyah Airport Express cuesta JOD 3,40 y acepta tarjetas Visa; lleva también billetes pequeños de dinar. La [guía de transporte](jordan/transport-jordan) trata los autobuses y taxis entre ciudades.",
     "**Zocos, comida callejera y tiendas pequeñas:** efectivo en dinares, a ser posible en billetes pequeños.",
     "**Multas:** el Reino Unido dice que la policía pone multas en el acto de JOD 15 a 150 por infracciones de tráfico."
    ]
@@ -134,7 +134,7 @@
   },
   {
    "label": "FCDO británico: requisitos de entrada en Jordania",
-   "supports": "Tasa de salida de JOD 10 en efectivo en todas las fronteras terrestres; normalmente hay cajeros en la frontera."
+   "supports": "Tasa de salida de JOD 10 en efectivo en todas las fronteras terrestres; normalmente hay cajeros en la frontera. Visado de visita de una entrada de JOD 40, válido 3 meses; puede prorrogarse en línea hasta 6 meses; prueba del VIH para estancias de más de 30 días."
   },
   {
    "label": "Gobierno de Canadá: recomendaciones de viaje para Jordania",
@@ -167,6 +167,18 @@
   {
    "label": "Jordan Tourism Board: aeropuertos",
    "supports": "Aeropuerto internacional Reina Alia a 35 km al sur de Amán; taxi al centro de Amán de unos 30-45 minutos y unos JOD 15; lanzaderas cada media hora. Billete del autobús Sariyah JOD 3."
+  },
+  {
+   "label": "Ministerio del Interior de Jordania: estancia de tres meses concedida en la frontera (noticia, en árabe)",
+   "supports": "A los extranjeros que entran por los puestos fronterizos se les concede una estancia temporal de tres meses en lugar de un mes, anotada en el pasaporte en la frontera, salvo a quienes entran con visado de trabajo; antes era un mes más una prórroga de dos meses en una comisaría."
+  },
+  {
+   "label": "Sariyah Express: Airport Express",
+   "supports": "Billete de JOD 3,4 por pasajero, con pago con Visa disponible; horario en la página; cada hora los viernes."
+  },
+  {
+   "label": "Comisión Reguladora del Transporte Terrestre: tarifas de taxi del aeropuerto (PDF en árabe)",
+   "supports": "Tarifa fija de taxi del aeropuerto de JOD 21,5 hasta el Gran Amán (centro, Jabal Amman, Jabal al-Hussein y otros distritos), JOD 19 hasta Sahab, Khirbet, Naour, Yadouda y Marj al-Hamam; PDF con fecha de febrero de 2018."
   }
  ],
  "airport": {
@@ -198,7 +210,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

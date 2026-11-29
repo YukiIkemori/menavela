@@ -8,7 +8,7 @@
  "description": "Dziesięć dni i dziewięć nocy z Rabatu przez Szafszawan i Fez na wydmy Merzougi, do Ait Ben Haddou i Marrakeszu, z konkretnymi hotelami i dniami na pustyni.",
  "searchIntent": "Zaplanuj dziesięć dni i dziewięć nocy w Maroku z Rabatu przez Szafszawan i Fez na Saharę i do Marrakeszu",
  "intro": "Dziesięć dni pozwala przejechać Maroko raz, od atlantyckiej stolicy na Saharę i z powrotem do Marrakeszu, bez wracania tą samą drogą. Przylatujesz do Casablanki, a wylatujesz z Marrakeszu. Trasa obejmuje jedną noc w Rabacie, dwie w niebieskim miasteczku Szafszawan i dwie w Fezie, potem dwie noce podczas trzydniowej wycieczki na pustynię z Fezu, pierwszą w obozie na wydmach Merzougi, i dwie w Marrakeszu. Dni od 6 do 8 to długi przejazd przez Atlas: z wycieczką pustynną z Fezu, z kierowcą albo wynajętym samochodem.",
- "answer": "Zarezerwuj dziewięć nocy: jedną w Rabacie, dwie w Szafszawanie, dwie w Fezie, dwie podczas trzydniowej wycieczki na pustynię z Fezu do Marrakeszu i dwie w Marrakeszu. Wycieczka obejmuje noce 6 i 7: obóz na wydmach Erg Chebbi w Merzoudze, a potem noc w drodze na zachód, w miejscu, które wyznacza organizator. Przylatujesz do Casablanki (CMN), a do domu wracasz z Marrakeszu (RAK) w dniu 10. Najpierw zarezerwuj wycieczkę; wspólna wycieczka grupowa jest wystawiona na TourRadar od około USD 274 za osobę. Autokar CTM z Rabatu do Szafszawanu kosztuje od MAD 135, a Jardin Majorelle sprzedaje bilety wyłącznie online (bilet standardowy MAD 170). Dla dwóch osób dzielących pokój podróż kosztuje około MAD 22 400 bez lotów, czyli około MAD 11 200 na osobę, z pokojami średniej klasy, wspólną wycieczką, autokarem i taksówką na lotnisko w Marrakeszu, biletami wstępu, posiłkami każdego dnia, kartą SIM dla każdego i 10% rezerwy; doliczasz jeszcze cenę pociągu z lotniska ze strony oncf-voyages.ma i odcinek Szafszawan–Fez na swoją datę.",
+ "answer": "Zarezerwuj dziewięć nocy: jedną w Rabacie, dwie w Szafszawanie, dwie w Fezie, dwie podczas trzydniowej wycieczki na pustynię z Fezu do Marrakeszu i dwie w Marrakeszu. Wycieczka obejmuje noce 6 i 7: obóz na wydmach Erg Chebbi w Merzoudze, a potem noc w drodze na zachód, w miejscu, które wyznacza organizator. Merzouga i jej pustynne obozy leżą w pasie 20 km wzdłuż granicy z Algierią, w którym Kanada odradza wszelkie podróże; inne rządy mają odmienne zalecenia, więc przed rezerwacją sprawdź zalecenia własnego rządu, swoje ubezpieczenie podróżne i dokładne położenie obozu. Przylatujesz do Casablanki (CMN), a do domu wracasz z Marrakeszu (RAK) w dniu 10. Najpierw zarezerwuj wycieczkę; wspólna wycieczka grupowa jest wystawiona na TourRadar od około USD 274 za osobę. Autokar CTM z Rabatu do Szafszawanu kosztuje od MAD 135, a Jardin Majorelle sprzedaje bilety wyłącznie online (bilet standardowy MAD 170). Dla dwóch osób dzielących pokój podróż kosztuje około MAD 22 400 bez lotów, czyli około MAD 11 200 na osobę, z pokojami średniej klasy, wspólną wycieczką, autokarem i taksówką na lotnisko w Marrakeszu, biletami wstępu, posiłkami każdego dnia, kartą SIM dla każdego i 10% rezerwy; doliczasz jeszcze cenę pociągu z lotniska ze strony oncf-voyages.ma i odcinek Szafszawan–Fez na swoją datę.",
  "duration": "10 dni / 9 nocy: Rabat 1, Szafszawan 2, Fez 2, wycieczka na pustynię 2 (obóz w Merzoudze, potem noc w drodze), Marrakesz 2",
  "base": "Rabat – noc 1; Szafszawan – noce 2–3; Fez – noce 4–5; wycieczka na pustynię – noce 6–7 (obóz w Merzoudze, potem noc w drodze, w miejscu, które wyznacza organizator); Marrakesz – noce 8–9.",
  "season": "Wiosna i jesień pasują do całej trasy: Visit Morocco, narodowy urząd turystyki, podaje dla Rabatu i Szafszawanu okres od kwietnia do czerwca oraz od września do października, a dla Marrakeszu od marca do maja i od września do listopada. Lato w Marrakeszu i na pustyni jest bardzo gorące, a zimą na północy bywa deszczowo.",
@@ -360,7 +360,7 @@
   },
   {
    "label": "Rząd Kanady (travel.gc.ca): ostrzeżenia dla podróżujących do Maroka",
-   "supports": "Kanada odradza wszelkie podróże w pasie 20 km od granicy z Algierią."
+   "supports": "Unikaj wszelkich podróży w pasie 20 km od granicy z Algierią (obecność wojska, niestabilna sytuacja bezpieczeństwa, dokładny przebieg granicy trudno ustalić); granica jest zamknięta."
   }
  ],
  "airport": {
@@ -395,8 +395,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

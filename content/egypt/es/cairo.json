@@ -1,7 +1,7 @@
 {
  "lang": "es",
  "source": "cairo",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "El Cairo",
  "province": "El Cairo",
  "title": "El Cairo: El Cairo islámico, El Cairo copto y los museos en tres noches",
@@ -49,7 +49,7 @@
    "paragraphs": [
     "El Viejo Cairo creció a partir de **Fustat**, la primera capital islámica de Egipto, fundada por ‘Amr ibn al-‘As tras la conquista de 640–641. El metro te lleva hasta allí: la estación de Mar Girgis, en la línea 1, está junto a la Iglesia Colgante y la iglesia de San Jorge. La **Iglesia Colgante** debe su nombre a su posición, ya que se construyó sobre las ruinas del fuerte romano del Viejo Cairo. En su interior, tres hileras de columnas de mármol, un techo de madera con forma de arca de Noé y un púlpito de mármol del siglo XI sobre diez columnas enmarcan paredes cubiertas de iconos, los más antiguos del siglo XV. Abre todos los días de 09:00 a 16:00.",
     "Cerca de la iglesia, el **Museo Copto**, inaugurado en 1910, alberga la mayor colección de arte copto del mundo: madera tallada, iconos, manuscritos iluminados y frescos procedentes de monasterios e iglesias. La entrada cuesta EGP 280 para un adulto extranjero y EGP 140 para un estudiante. El museo abre todos los días de 09:00 a 17:00. También en el Viejo Cairo, la **sinagoga de Ben Ezra**, la más antigua de Egipto, tiene un hejal con incrustaciones de nácar. Su almacén, la Guenizá de El Cairo, guardaba documentos de 850 años que hoy están en bibliotecas de todo el mundo. La sinagoga abre todos los días de 09:00 a 16:00. La **mezquita de ‘Amr ibn al-‘As**, el primer edificio de Fustat, se conserva como una reconstrucción del siglo XX.",
-    "El **Museo Nacional de la Civilización Egipcia (NMEC)**, también en Fustat, cuenta la historia de Egipto desde la prehistoria hasta hoy. Su **Sala de las Momias Reales** muestra las 22 momias reales que se trasladaron allí desde el Museo Egipcio en un desfile televisado en 2021. La entrada cuesta EGP 550 para un adulto extranjero y EGP 300 para un estudiante. El museo abre todos los días de 09:00 a 17:00, y de nuevo por la tarde-noche de 18:00 a 21:00, con venta de las últimas entradas a las 20:00."
+    "El **Museo Nacional de la Civilización Egipcia (NMEC)**, también en Fustat, cuenta la historia de Egipto desde la prehistoria hasta hoy. Su **Sala de las Momias Reales** muestra las 22 momias reales que se trasladaron allí desde el Museo Egipcio en un desfile televisado en 2021. La entrada cuesta EGP 550 para un adulto extranjero y EGP 300 para un estudiante. El museo abre todos los días de 09:00 a 17:00, con venta de las últimas entradas a las 16:00. Solo los viernes vuelve a abrir por la tarde-noche de 18:00 a 21:00, con venta de las últimas entradas a las 20:00."
    ]
   },
   {
@@ -346,6 +346,10 @@
   {
    "label": "Experience Egypt (Autoridad Egipcia de Turismo): información útil",
    "supports": "Los taxis están obligados por ley a tener un taxímetro que funcione; asegúrate de que el taxímetro está encendido en cuanto empiece el trayecto."
+  },
+  {
+   "label": "NMEC: planifica tu visita (horario de apertura)",
+   "supports": "De sábado a jueves de 09:00 a 17:00, última entrada a las 16:00; viernes de 09:00 a 17:00 (última entrada a las 16:00) y de 18:00 a 21:00 (última entrada a las 20:00)."
   }
  ],
  "airport": {
@@ -386,15 +390,15 @@
    "caption": "La mezquita de Muhammad Ali en la Ciudadela"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "En febrero de 2010 dejé mi viaje organizado durante un día y recorrí a pie el Viejo Cairo. Las iglesias están en el lado este de la estación. Le pregunté a un policía por las calles del lado oeste, y me dijo que estaban sucias pero que eran seguras. Eran pobres y estaban llenas de moscas, con pescado que se vendía en barreños en pleno calor, y la gente fue amable conmigo en todas partes. Más tarde, en un taxi con taxímetro que tomé para cruzar la ciudad, el conductor paró el taxímetro y no dejó de pedir propinas y el trayecto duró una hora y media. El taxi que pidió un hotel para la vuelta tardó 40 minutos y costó más o menos la tercera parte.",
   "alt": "Una calle del Viejo Cairo con tiendas cerradas pintadas de azul y hombres sentados delante de un café"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

@@ -33,7 +33,7 @@
    "title": "Trocar dinheiro",
    "paragraphs": [
     "Os dólares americanos e os euros são as moedas mais fáceis de trocar. Os grandes bancos, as casas de câmbio e a maioria dos hotéis trocam dinheiro, e há balcões de câmbio nos aeroportos e nas fronteiras terrestres. Evite os cambistas de rua. Declare o numerário e os objetos de valor acima de JOD 10 000 no formulário de declaração transfronteiriça da alfândega jordana quando chegar.",
-    "O visto de entrada única custa JOD 40, pagos em dinares jordanos, e permite uma estadia de um mês. Os aeroportos têm balcões de câmbio e multibancos, e a Alemanha diz que normalmente também se aceita cartão. Se não usar o Jordan Pass, levante ou troque os JOD 40 antes de entrar na fila. O [guia de entrada](jordan/entry-jordan) explica quando o Jordan Pass substitui a taxa de visto."
+    "O visto de entrada única custa JOD 40, pagos em dinares jordanos. Os visitantes recebem agora uma estadia de três meses, carimbada na fronteira. Os aeroportos têm balcões de câmbio e multibancos, e a Alemanha diz que normalmente também se aceita cartão. Se não usar o Jordan Pass, levante ou troque os JOD 40 antes de entrar na fila. O [guia de entrada](jordan/entry-jordan) explica quando o Jordan Pass substitui a taxa de visto."
    ]
   },
   {
@@ -54,7 +54,7 @@
    "title": "O que se paga em numerário",
    "paragraphs": [
     "**Taxa de saída:** JOD 10 em numerário em todas as fronteiras terrestres à saída; nos aeroportos não há.",
-    "**Táxis:** os táxis amarelos têm taxímetro, que nem sempre é usado depois das 23:00; os táxis coletivos brancos (service taxis) são partilhados e costumam fazer percursos fixos. No aeroporto Rainha Alia, os preços dos táxis são fixados pela Land Transport Regulatory Commission e afixados nas praças; o Jordan Tourism Board indica para a viagem até à Baixa de Amã cerca de JOD 15 e 30 a 45 minutos. O Jordan Tourism Board indica o autocarro Sariyah Airport Express a JOD 3, por isso guarde notas pequenas de dinares para a primeira viagem. O [guia de transportes](jordan/transport-jordan) trata dos autocarros e táxis entre cidades.",
+    "**Táxis:** os táxis amarelos têm taxímetro, que nem sempre é usado depois das 23:00; os táxis coletivos brancos (service taxis) são partilhados e costumam fazer percursos fixos. No aeroporto Rainha Alia, os preços dos táxis são fixados pela Land Transport Regulatory Commission e afixados nas praças; a tabela publicada pela entidade reguladora indica JOD 21,50 até à Baixa de Amã, ao Jabal Amman e ao Jabal al-Hussein, mas o preço que conta é o afixado na praça. O autocarro Sariyah Airport Express custa JOD 3,40 e aceita cartões Visa; guarde também notas pequenas de dinares. O [guia de transportes](jordan/transport-jordan) trata dos autocarros e táxis entre cidades.",
     "**Souks, comida de rua e pequenas lojas:** numerário em dinares, de preferência em notas pequenas.",
     "**Multas:** o Reino Unido diz que a polícia aplica multas no local de JOD 15 a 150 por infrações de trânsito."
    ]
@@ -134,7 +134,7 @@
   },
   {
    "label": "FCDO britânico: requisitos de entrada na Jordânia",
-   "supports": "Taxa de saída de JOD 10 em numerário em todas as fronteiras terrestres; normalmente há multibancos na fronteira."
+   "supports": "Taxa de saída de JOD 10 em numerário em todas as fronteiras terrestres; normalmente há multibancos na fronteira. Visto de visita de entrada única JOD 40, válido por 3 meses; pode ser prolongado online até 6 meses; teste de VIH para estadias de mais de 30 dias."
   },
   {
    "label": "Governo do Canadá: conselhos de viagem para a Jordânia",
@@ -167,6 +167,18 @@
   {
    "label": "Jordan Tourism Board: aeroportos",
    "supports": "Aeroporto Internacional Rainha Alia 35 km a sul de Amã; táxi até à Baixa de Amã em cerca de 30-45 minutos e por cerca de JOD 15; autocarros shuttle de meia em meia hora. Bilhete do autocarro Sariyah JOD 3."
+  },
+  {
+   "label": "Ministério do Interior da Jordânia: estadia de três meses concedida na fronteira (notícia, em árabe)",
+   "supports": "Os estrangeiros que entram pelos postos fronteiriços recebem uma estadia temporária de três meses em vez de um mês, registada no passaporte na fronteira, exceto os que entram com visto de trabalho; antes, era um mês mais um prolongamento de dois meses numa esquadra de polícia."
+  },
+  {
+   "label": "Sariyah Express: Airport Express",
+   "supports": "Bilhete de JOD 3,4 para passageiros, pagamento com Visa disponível; horário na página; de hora a hora às sextas-feiras."
+  },
+  {
+   "label": "Land Transport Regulatory Commission: tarifas dos táxis do aeroporto (PDF em árabe)",
+   "supports": "Tarifa fixa do táxi do aeroporto de JOD 21,5 até à Grande Amã (Baixa, Jabal Amman, Jabal al-Hussein e outros bairros), JOD 19 até Sahab, Khirbet, Naour, Yadouda e Marj al-Hamam; PDF datado de fevereiro de 2018."
   }
  ],
  "airport": {
@@ -198,7 +210,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

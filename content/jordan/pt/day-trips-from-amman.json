@@ -1,7 +1,7 @@
 {
  "lang": "pt",
  "source": "day-trips-from-amman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Excursões de um dia a partir de Amã",
  "province": "Amã, Jerash, Ajloun, Madaba e Balqa",
  "title": "Excursões a partir de Amã: Jerash e Ajloun, Madaba e o mar Morto, Salt",
@@ -70,7 +70,7 @@
   {
    "title": "Como chegar: carro de aluguer, viagem por aplicação, motorista ou excursão",
    "paragraphs": [
-    "A JETT, a empresa de autocarros que serve Petra e Aqaba, não tem nenhuma linha para Jerash ou Madaba e não vende partidas para o mar Morto até abril de 2027. Restam quatro formas de fazer estas excursões: conduzir, usar uma viagem por aplicação, contratar um motorista ou reservar uma excursão de um dia.",
+    "A JETT, a empresa de autocarros que serve Petra e Aqaba, não tem nenhuma linha para Jerash ou Madaba e não tinha partidas para o mar Morto à venda para dezembro de 2026. Restam quatro formas de fazer estas excursões: conduzir, usar uma viagem por aplicação, contratar um motorista ou reservar uma excursão de um dia.",
     "**Carro de aluguer.** Há empresas internacionais de aluguer no aeroporto Rainha Alia, e o preço típico do KAYAK lá é de cerca de USD 19 por dia por um carro pequeno. A gasolina de 90 octanas custava JOD 1,080 o litro ao preço máximo fixado para novembro de 2026. Um carro que levante para uma semana de viagem cobre também estes dias.",
     "**Viagem por aplicação ou motorista.** A Careem está licenciada em Amã, Madaba e Salt, e o organismo de turismo indica também a Uber. O Reino Unido aconselha a usar a Uber ou a Careem em vez dos táxis amarelos e a pedir ao hotel que recomende um motorista de confiança para viagens mais longas. Não há tarifas publicadas para uma viagem por aplicação nem para um motorista por um dia inteiro, por isso combine o preço do motorista, incluindo o tempo de espera, ao reservar.",
     "**Excursão de um dia.** Uma excursão reservada é a forma mais simples de ver Jerash com Ajloun, ou Madaba, o Nebo e o mar Morto, num só dia, sem conduzir: as excursões propostas nesta página começam e terminam em Amã.",
@@ -276,6 +276,10 @@
   {
    "label": "Governo do Canadá (travel.gc.ca): conselhos de viagem para a Jordânia",
    "supports": "Última atualização a 28 de outubro de 2026: evitar todas as viagens a menos de 5 km das fronteiras com o Iraque e a Síria e a leste de Ruwaished; evitar as viagens não essenciais à província de Zarqa e à província de Mafraq a oeste de Ruwaished, incluindo esta localidade; há manifestações com regularidade, muitas vezes às sextas-feiras à tarde; outras cidades onde podem ocorrer grandes manifestações incluem Irbid, Karak, Ma'an, Madaba, Mafraq, Salt e Zarqa."
+  },
+  {
+   "label": "JETT: lista pública de linhas (dados de horários em tempo real)",
+   "supports": "Sem linha para Jerash ou Madaba; Amman Daily Tours–Mar Morto indicada a JOD 10; as linhas indicadas não confirmam partidas."
   }
  ],
  "airport": {
@@ -302,8 +306,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

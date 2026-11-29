@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "source": "dubai-stopover",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Útmutató a dubaji átszálláshoz",
  "province": "Dubaj",
  "title": "Átszállás Dubajban: mi fér bele néhány órába, egy vagy két éjszakába",
@@ -28,7 +28,7 @@
    "paragraphs": [
     "Ha csak gépet vált, és a tranzitterületen marad, nem megy át a határellenőrzésen, és nincs szüksége vízumra. Az Egyesült Királyság megjegyzi, hogy ilyenkor az útlevelének a tranzit napja után még legalább három hónapig érvényesnek kell lennie.",
     "Ahhoz, hogy bemenjen a városba, be kell lépnie az EAE-be. A Dubai Airports felsorolja azokat az útleveleket, amelyekhez érkezéskor ingyenes vízum jár: többek között az Egyesült Királyság, Írország, az Egyesült Államok, Kanada, Ausztrália, Új-Zéland, Japán, Dél-Korea, Szingapúr, Malajzia, Kína, Hongkong, Oroszország, Svájc, Norvégia, Izland és az uniós országok útleveleit. Repülés előtt semmit sem kell kitöltenie. Ezeknek az útleveleknek a birtokosai, ha biometrikus útlevelük van, az útlevél-ellenőrzésnél használhatják a Smart Gates kapukat, az útlevélnek pedig az érkezés napjától számítva legalább hat hónapig érvényesnek kell lennie. A tartózkodás állampolgárságtól függően 30 vagy 90 nap, jóval több, mint amennyi egy átszálláshoz kell; [beutazási útmutatónk](uae/entry-uae) megadja az egyes útlevelekre vonatkozó szabályt és a vámhatárokat.",
-    "A más útlevéllel utazóknak leszállás előtt vízumra van szükségük. Átszálláshoz az EAE-nek két tranzitvízuma van: egy 48 órás, amely ingyenes, és egy 96 órás, amely AED 50-be kerül. Csak az EAE-ben székelő légitársaságok intézhetik el őket, és ezt az utazása előtt kell megtenniük, ezért foglaláskor kérdezze meg az Emiratest, a flydubait vagy az Etihadot. A 48 órás vízumhoz három hónapig, a 96 óráshoz hat hónapig érvényes útlevélre, valamint egy harmadik országba szóló továbbutazási jegyre van szüksége. Egyik vízum sem hosszabbítható meg.",
+    "A más útlevéllel utazóknak leszállás előtt vízumra van szükségük. Átszálláshoz az EAE-nek két tranzitvízuma van, egy 48 órás és egy 96 órás. A 48 órás vízumért nem kell hatósági díjat fizetni, a 96 órásért AED 50 a díj, de a légitársaság hozzáteszi a saját díját. Az Emirates például USD 10-et, illetve USD 49-et számít fel, és csak az Emirates-szel továbbutazó utasoknak intézi. Ezeket a vízumokat csak az EAE-ben székelő légitársaságok intézhetik el, és ezt az utazása előtt kell megtenniük, ezért foglaláskor kérdezze meg az Emiratest, a flydubait vagy az Etihadot. Az Emirates azt kéri, hogy legalább négy munkanappal a leszállás előtt nyújtsa be a kérelmet. Hat hónapig érvényes útlevéllel számoljon: az Emirates mindkét vízumhoz hat hónapot kér, Dubaj bevándorlási hivatala a 96 órásnál, a kormányzati portál viszont a 48 órás vízumhoz három hónapot ad meg. Egy harmadik országba szóló továbbutazási jegyre is szüksége van. Egyik vízum sem hosszabbítható meg.",
     "A 2026 elején kezdődött regionális konfliktus óta Németország a nem feltétlenül szükséges utazások mellőzését javasolja az EAE-be. Az Egyesült Királyság nem ezt teszi, de figyelmeztet a rövid időn belül bejelentett járattörlésekre és légtérzárakra, ami annak az utasnak számít a legtöbbet, akinek el kell érnie egy csatlakozást. Olvassa el [egészségügyi és biztonsági útmutatónkat](uae/health-and-safety-uae), mielőtt időt tervez a városban, és tartsa a telefonján a légitársasága alkalmazását a továbbinduló járat változásai miatt."
    ]
   },
@@ -263,6 +263,14 @@
   {
    "label": "Diyanet (Törökország): a 2027-es vallási ünnepnapok",
    "supports": "Számított naptár: az 1448-as ramadán 2027. február 8-án kezdődik; kis ramadán ünnep (Eid al-Fitr) 2027. március 9.; áldozati ünnep (Eid al-Adha) 2027. május 16."
+  },
+  {
+   "label": "Emirates: tájékoztató az EAE vízumairól (tranzitvízumok)",
+   "supports": "48 órás tranzitvízum USD 10, 96 órás USD 49, áfával együtt, Dubajból kiinduló Emirates-jegyekkel történő utazásra érvényes, nem hosszabbítható; az útlevél legalább hat hónapig legyen érvényes; online kérelem legalább négy nemzetközi munkanappal az érkezés előtt; a díjak nem téríthetők vissza."
+  },
+  {
+   "label": "GDRFA Dubai: 96 órás tranzitvízum kiállítása",
+   "supports": "AED 50 plusz a légitársaság (közvetítő) szolgáltatási díja; az útlevél vagy úti okmány legalább hat hónapig legyen érvényes; az országba való belépésre nincs korlátozás."
   }
  ],
  "airport": {
@@ -289,8 +297,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

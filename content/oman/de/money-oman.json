@@ -1,7 +1,7 @@
 {
  "lang": "de",
  "source": "money-oman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Geld und Bezahlen im Oman",
  "province": "Oman",
  "title": "Bar oder mit Karte im Oman? Rial, Baisa, Geldautomaten und Mehrwertsteuer",
@@ -64,7 +64,7 @@
    "title": "Vor dem Heimflug: Bußgelder, Rechnungen und Zoll",
    "paragraphs": [
     "Begleichen Sie alles, bevor Sie abreisen. Ausländische Besucher müssen vor der Ausreise alle Schulden und Verkehrsbußgelder bezahlen. Die Bußgelder eines Mietwagens können Sie über die App der Royal Oman Police oder ihren Online-Dienst zur Bezahlung von Verkehrsverstößen prüfen. Unbezahlte Hotel- oder Mietwagenrechnungen können zu einer Geldstrafe, einer Haftstrafe oder einem Ausreiseverbot führen. Mit Arztrechnungen ist es genauso: Privatkliniken verlangen vor der Behandlung meist eine erhebliche Anzahlung oder eine Garantie, und ein Besucher, der nicht zahlen kann, kann an der Ausreise gehindert werden, bis die Rechnung beglichen ist. Haben Sie die Notrufnummer Ihrer Versicherung dabei und eine Karte mit ausreichendem Kreditrahmen.",
-    "Bargeld, Edelmetalle oder Edelsteine im Wert von mehr als OMR 6.000 müssen beim Zoll angemeldet werden, sowohl bei der Einreise als auch bei der Ausreise. Geben Sie übrige Baisa-Münzen und kleine Scheine vor dem Abflug am Flughafen aus oder tauschen Sie sie um."
+    "Bargeld, Edelmetalle oder Edelsteine im Wert von OMR 6.000 oder mehr oder der gleiche Wert in anderen Währungen müssen beim Zoll angemeldet werden, sowohl bei der Einreise als auch bei der Ausreise. Geben Sie übrige Baisa-Münzen und kleine Scheine vor dem Abflug am Flughafen aus oder tauschen Sie sie um."
    ]
   }
  ],
@@ -172,7 +172,7 @@
   },
   {
    "label": "Royal Oman Police, Generaldirektion Zoll: Dienste für Reisende",
-   "supports": "Anmeldung von Währungen, Edelmetallen oder Edelsteinen über 6.000 Rial bei der Einreise und der Ausreise"
+   "supports": "Reisende melden Währungen, Inhaberpapiere, Edelmetalle oder Edelsteine über 6.000 Rial an, und das Anmeldeformular muss ausfüllen, wer 6.000 omanische Rial oder mehr oder den Gegenwert bei sich hat; der grüne oder rote Ausgang gilt als Erklärung; Geschenke bis zu 300 Rial; 2 Liter Wein und 48 Dosen Bier für Nichtmuslime"
   },
   {
    "label": "Oman Observer: Benzinpreise im Oman bleiben auf dem Stand von Oktober 2021 (1. Januar 2024)",
@@ -197,6 +197,10 @@
   {
    "label": "Ooredoo Oman: Touristenpaket",
    "supports": "Tourist 5: 8 GB Daten, 50 Inlandsminuten, 10 Tage gültig, 5 + 5 % Mehrwertsteuer; Tourist 10: 18 GB, 15 Tage, 10 + 5 % Mehrwertsteuer."
+  },
+  {
+   "label": "Gov.om (Royal Oman Police): Antrag auf Zollanmeldung stellen",
+   "supports": "Beträge im Wert von OMR 6.000 oder mehr oder der Gegenwert in anderen Währungen, Schmuck oder Edelsteinen werden bei Ausfuhr, Einfuhr oder Transit angegeben"
   }
  ],
  "airport": {
@@ -223,9 +227,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

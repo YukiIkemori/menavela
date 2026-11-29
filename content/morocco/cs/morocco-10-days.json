@@ -8,7 +8,7 @@
  "description": "Deset dní a devět nocí z Rabatu přes Šafšáwan a Fès k dunám u Merzougy, do Ait Ben Haddou a Marrákeše, s konkrétním ubytováním a dny v poušti.",
  "searchIntent": "Naplánovat deset dní a devět nocí v Maroku z Rabatu přes Šafšáwan a Fès na Saharu a do Marrákeše",
  "intro": "Za deset dní projedete Marokem jednou, od atlantického hlavního města přes Saharu zpět do Marrákeše, aniž byste se vraceli stejnou cestou. Přiletíte do Casablanky a odletíte z Marrákeše. Trasa počítá s jednou nocí v Rabatu, dvěma v modrém městě Šafšáwan a dvěma ve Fèsu, pak se dvěma nocemi na třídenním pouštním zájezdu z Fèsu, z nichž první strávíte v kempu u dun v Merzouze, a se dvěma v Marrákeši. Dny 6 až 8 jsou dlouhou cestou přes Atlas, buď pouštním zájezdem z Fèsu, s řidičem, nebo v pronajatém autě.",
- "answer": "Rezervujte devět nocí: Rabat jednu, Šafšáwan dvě, Fès dvě, dvě na třídenním pouštním zájezdu z Fèsu do Marrákeše a Marrákeš dvě. Zájezd pokrývá noci 6 a 7: kemp v dunách Erg Chebbi u Merzougy a potom noc na cestě na západ v místě, které určí pořadatel. Přiletíte do Casablanky (CMN) a domů odletíte z Marrákeše (RAK) 10. den. Zájezd rezervujte jako první; skupinový je na TourRadaru nabízen zhruba od USD 274 za osobu. Autobus CTM z Rabatu do Šafšáwanu stojí od MAD 135 a Jardin Majorelle prodává vstupenky pouze online (základní vstupné MAD 170). Pro dvě osoby ve sdíleném pokoji vyjde cesta bez letenek přibližně na MAD 22 400, tedy asi MAD 11 200 na osobu, a to s pokoji střední třídy, skupinovým zájezdem, autobusem a taxi na letiště v Marrákeši, vstupenkami, jídlem na každý den, SIM kartou pro každého a 10% rezervou; připočtěte jízdné vlakem z letiště podle oncf-voyages.ma a úsek Šafšáwan–Fès pro váš termín.",
+ "answer": "Rezervujte devět nocí: Rabat jednu, Šafšáwan dvě, Fès dvě, dvě na třídenním pouštním zájezdu z Fèsu do Marrákeše a Marrákeš dvě. Zájezd pokrývá noci 6 a 7: kemp v dunách Erg Chebbi u Merzougy a potom noc na cestě na západ v místě, které určí pořadatel. Merzouga a její pouštní kempy leží v pásmu 20 km podél alžírské hranice, kde Kanada nedoporučuje jakékoli cesty; jiné vlády uvádějí jiná doporučení, proto si před rezervací ověřte doporučení své vlastní vlády, své cestovní pojištění a přesnou polohu kempu. Přiletíte do Casablanky (CMN) a domů odletíte z Marrákeše (RAK) 10. den. Zájezd rezervujte jako první; skupinový je na TourRadaru nabízen zhruba od USD 274 za osobu. Autobus CTM z Rabatu do Šafšáwanu stojí od MAD 135 a Jardin Majorelle prodává vstupenky pouze online (základní vstupné MAD 170). Pro dvě osoby ve sdíleném pokoji vyjde cesta bez letenek přibližně na MAD 22 400, tedy asi MAD 11 200 na osobu, a to s pokoji střední třídy, skupinovým zájezdem, autobusem a taxi na letiště v Marrákeši, vstupenkami, jídlem na každý den, SIM kartou pro každého a 10% rezervou; připočtěte jízdné vlakem z letiště podle oncf-voyages.ma a úsek Šafšáwan–Fès pro váš termín.",
  "duration": "10 dní / 9 nocí: Rabat 1, Šafšáwan 2, Fès 2, pouštní zájezd 2 (kemp v Merzouze, pak noc na cestě), Marrákeš 2",
  "base": "Rabat 1. noc; Šafšáwan 2.–3. noc; Fès 4.–5. noc; pouštní zájezd 6.–7. noc (kemp v Merzouze, pak noc na cestě v místě, které určí pořadatel); Marrákeš 8.–9. noc.",
  "season": "Pro celou trasu se hodí jaro a podzim: Visit Morocco, národní turistická centrála, uvádí pro Rabat a Šafšáwan období od dubna do června a od září do října a pro Marrákeš od března do května a od září do listopadu. Léta v Marrákeši a v poušti jsou velmi horká a v zimě může být na severu deštivo.",
@@ -360,7 +360,7 @@
   },
   {
    "label": "Vláda Kanady (travel.gc.ca): cestovní doporučení pro Maroko",
-   "supports": "Kanada nedoporučuje jakékoli cesty do pásma 20 km od alžírské hranice."
+   "supports": "Vyhněte se jakýmkoli cestám do pásma 20 km od hranice s Alžírskem (vojenská přítomnost, nestabilní bezpečnostní situace, přesný průběh hranice je těžké určit); hranice je uzavřená."
   }
  ],
  "airport": {
@@ -395,8 +395,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

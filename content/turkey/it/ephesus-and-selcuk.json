@@ -60,7 +60,7 @@
   {
    "title": "Biglietti e orari di apertura",
    "paragraphs": [
-    "Tutti i siti qui sotto sono gestiti dal Ministero della Cultura e del Turismo, aprono tutti i giorni e vendono ai visitatori stranieri biglietti in euro; il Museum Pass Türkiye e il pass regionale dell'Egeo coprono questi siti tranne le Case a terrazza, dove chi ha il pass paga una tariffa ridotta di TRY 200, e la nostra [guida al primo viaggio](turkey/first-trip-turkey) spiega se un pass conviene per il vostro itinerario.",
+    "Tutti i siti qui sotto sono gestiti dal Ministero della Cultura e del Turismo, aprono tutti i giorni e fissano in euro i prezzi dei biglietti per i visitatori stranieri, che si pagano in lire al tasso di vendita effettivo della Banca centrale del giorno lavorativo precedente; il Museum Pass Türkiye e il pass regionale dell'Egeo coprono questi siti tranne le Case a terrazza, dove chi ha il pass paga una tariffa ridotta di TRY 200, e la nostra [guida al primo viaggio](turkey/first-trip-turkey) spiega se un pass conviene per il vostro itinerario.",
     "| Sito | Visitatori stranieri | Orari | Chiusura biglietteria |\n| --- | ---: | --- | --- |\n| Efeso (con l'Ephesus Experience Museum) | EUR 40 (EUR 45 dal 1° aprile 2027) | 08:30–17:00 in inverno, altrimenti 08:00–18:00; verificate su muze.gov.tr | 16:30 in inverno, altrimenti 17:30 |\n| Case a terrazza (all'interno di Efeso) | EUR 15 (EUR 16 dal 1° aprile 2027) | 09:00–17:00 | 16:30 |\n| Museo di Efeso, Selçuk | EUR 10 (EUR 11 dal 1° aprile 2027) | 08:30–17:30 | 17:00 |\n| Basilica di San Giovanni e castello di Ayasuluk | EUR 6 (EUR 7 dal 1° aprile 2027) | 08:00–18:00 | 17:30 |",
     "Le pagine del ministero riportano orari diversi: considerate dalle 08:30 alle 17:00 in inverno (ultimi biglietti alle 16:30) e dalle 08:00 alle 18:00 il resto dell'anno, e verificate l'orario del giorno su muze.gov.tr prima di andare. Le Case a terrazza hanno un orario più breve, quindi organizzate la passeggiata in modo da arrivarci prima che la loro biglietteria chiuda alle 16:30. I quattro biglietti arrivano a EUR 71 a persona, o a EUR 79 dal 1° aprile 2027."
    ]
@@ -265,8 +265,8 @@
    "supports": "EUR 1 = TRY 55,5058, cambio forex in acquisto."
   },
   {
-   "label": "Ministero della Cultura e del Turismo: direttiva sui biglietti di musei e siti (in inglese, PDF)",
-   "supports": "Case a terrazza di Efeso €15, con un biglietto da 200 TL per chi ha il Museum Pass."
+   "label": "Ministero della Cultura e del Turismo: direttiva sull'ingresso a musei e siti archeologici (in inglese, PDF)",
+   "supports": "Art. 6(4): i prezzi fissati in valuta estera sono convertiti e pagati solo in lire turche, al tasso di vendita effettivo della Banca centrale del giorno lavorativo precedente. Allegato 4 n. 10: i bambini stranieri fino a 8 anni compresi entrano gratis con passaporto o carta d'identità; il testo turco aggiunge che nelle parti con prezzo separato (Case a terrazza di Efeso, Chiesa Oscura di Göreme e altre) entrano gratis solo i bambini sotto gli 8 anni."
   },
   {
    "label": "GoTürkiye: i vini di frutta di Şirince",
@@ -314,7 +314,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

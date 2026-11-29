@@ -8,7 +8,7 @@
  "description": "Vilka pass som reser in i Turkiet utan visum i 90 dagar av 180, vem som behöver e-visum från evisa.gov.tr, regeln om 150 dagars giltighet, tull och ankomst i Istanbul.",
  "searchIntent": "inresekrav Turkiet för innehavare av brittiska, EU-, amerikanska, kanadensiska och australiska pass: visumfritt 90 dagar av 180, e-visum på evisa.gov.tr, passets giltighet, tull och kontanter, och att ta sig från Istanbuls flygplats och Sabiha Gökçen in till staden",
  "intro": "Inresan till Turkiet hänger på tre frågor: om ditt pass står på listan över visumfria länder, om det är giltigt tillräckligt länge och om din resa ryms inom 90 dagar under en period av 180. Den här guiden besvarar dem i den ordningen och tar sedan upp tullen, reglerna som gäller när du väl är i landet och den första resan från Istanbuls flygplats eller Sabiha Gökçen in till staden.",
- "answer": "Den som har pass från Storbritannien, Irland, USA, Kanada, Australien, Nya Zeeland eller EU (utom Cypern) behöver inget visum för en turistvistelse på upp till 90 dagar; för de flesta av dessa pass räknas de 90 dagarna inom en period av 180 dagar. De flesta andra resenärer ansöker på evisa.gov.tr, utrikesministeriets egen webbplats för e-visum, och betalar avgiften för sin nationalitet på nätet. Innehavare av vanliga pass från Indien, Pakistan och Bangladesh som har ett giltigt Schengen-, USA-, Storbritannien- eller Irlandvisum eller uppehållstillstånd kan få ett e-visum för en månad och en inresa, förutsatt att de uppfyller vissa villkor. Ditt pass måste vara giltigt i 150 dagar från ankomsten för en vistelse på 90 dagar, om inte ditt land står på ministeriets lista över länder vars medborgare får resa in med nationellt id-kort, och ministeriet rekommenderar sex månader. Från Istanbuls flygplats kostar Havaist-bussen till Sultanahmet €8; från Sabiha Gökçen går metrolinjen M4 till Kadıköy för ett fullpris med Istanbulkart på TRY 46,20.",
+ "answer": "Den som har pass från Storbritannien, Irland, USA, Kanada, Australien, Nya Zeeland eller EU (utom Cypern) behöver inget visum för en turistvistelse på upp till 90 dagar; ministeriet räknar alla vistelser, för alla pass, inom varje period av 180 dagar. Många andra resenärer ansöker på evisa.gov.tr, utrikesministeriets egen webbplats för e-visum, och betalar avgiften för sin nationalitet på nätet; vissa pass kan bara få visum från en turkisk ambassad eller ett turkiskt konsulat. Innehavare av vanliga pass från Indien, Pakistan och Bangladesh som har ett giltigt Schengen-, USA-, Storbritannien- eller Irlandvisum eller uppehållstillstånd kan få ett e-visum för en månad och en inresa, förutsatt att de uppfyller vissa villkor. Ditt pass måste vara giltigt i 150 dagar från ankomsten för en vistelse på 90 dagar, om inte ditt land står på ministeriets lista över länder vars medborgare får resa in med nationellt id-kort, och ministeriet rekommenderar sex månader. Från Istanbuls flygplats kostar Havaist-bussen till Sultanahmet €8; från Sabiha Gökçen går metrolinjen M4 till Kadıköy för ett fullpris med Istanbulkart på TRY 46,20.",
  "duration": "Planera inresan innan du bokar; välj resans längd i guiden för en första resa",
  "base": "Ankomst till Istanbuls flygplats (IST) eller Sabiha Gökçen (SAW); båda har förbindelse med staden via metro och flygbuss",
  "season": "Reglerna gäller året runt; räkna dina dagar mot gränsen på 90 av 180 innan du väljer datum",
@@ -25,15 +25,15 @@
   {
    "title": "Vem som kan resa in utan visum",
    "paragraphs": [
-    "Vanliga pass från de här länderna behöver inget visum för en vistelse på upp till 90 dagar: Storbritannien, Irland, USA, Kanada, Australien, Nya Zeeland, alla EU-länder utom Cypern, Norge, Schweiz, Island, Japan, Sydkorea, Singapore, Malaysia, Argentina, Brasilien och Chile. För Storbritannien, Irland, USA, Kanada, Australien och de flesta EU-länder räknar ministeriet de 90 dagarna inom en period av 180 dagar; för Tyskland, Frankrike, Italien, Grekland, Tjeckien, Danmark och Luxemburg anger dess lista ingen period. Vanliga australiska pass har varit visumfria för turism och transit sedan den 17 april 2026, och vanliga kinesiska pass sedan den 2 januari 2026.",
+    "Vanliga pass från de här länderna behöver inget visum för en vistelse på upp till 90 dagar: Storbritannien, Irland, USA, Kanada, Australien, Nya Zeeland, alla EU-länder utom Cypern, Norge, Schweiz, Island, Japan, Sydkorea, Singapore, Malaysia, Argentina, Brasilien och Chile. Ministeriets allmänna regel gäller alla besökare: vistelser på visum eller visumbefrielse får inte bli mer än 90 dagar sammanlagt under varje period av 180 dagar, även där landslistan bara anger 90 dagar. Vanliga australiska pass har varit visumfria för turism och transit sedan den 17 april 2026, och vanliga kinesiska pass sedan den 2 januari 2026.",
     "Undantaget gäller turism; Storbritannien uppger att brittiska medborgare också kan resa in i affärssyfte. Arbete och studier kräver ett visum från en turkisk ambassad eller ett turkiskt konsulat innan du reser, och en vistelse längre än 90 dagar kräver uppehållstillstånd.",
-    "Tre undantag överraskar många. Cypriotiska pass (Republiken Cypern) behöver visum, från evisa.gov.tr eller en turkisk beskickning. Andra brittiska pass än det fullständiga passet för brittiska medborgare, som British National Overseas, behöver visum från en beskickning. Och indonesiska och thailändska pass ger 30 dagar per besök, ryska pass 60."
+    "Tre undantag överraskar många. Cypriotiska pass (Republiken Cypern) behöver visum, från evisa.gov.tr eller en turkisk beskickning. Andra brittiska pass än det fullständiga passet för brittiska medborgare, som British National Overseas, behöver visum från en beskickning. Och indonesiska och thailändska pass ger 30 dagar per besök, ryska pass 60, alltid inom 90 dagar under en period av 180."
    ]
   },
   {
    "title": "E-visum: vem som behöver ett och hur du ansöker",
    "paragraphs": [
-    "Om ditt pass inte är visumfritt ansöker du om e-visum på **evisa.gov.tr**, utrikesministeriets eget system. Du anger din identitet, ditt pass och dina resdatum och betalar avgiften för din nationalitet på nätet. E-visumet utfärdas på nätet på cirka tre minuter. Det gäller bara turism och affärsresor; för arbete eller studier ansöker du på en ambassad.",
+    "Om ditt pass inte är visumfritt letar du först upp din nationalitet på ministeriets lista. Många pass kan ansöka om e-visum på **evisa.gov.tr**, utrikesministeriets eget system. Du anger din identitet, ditt pass och dina resdatum och betalar avgiften för din nationalitet på nätet. E-visumet utfärdas på nätet på cirka tre minuter. Det gäller bara turism och affärsresor; för arbete eller studier ansöker du på en ambassad. Vissa pass kan bara få visum från en turkisk ambassad eller ett turkiskt konsulat, med en tid som bokas via ministeriets förhandsansökningssystem på visa.gov.tr: vanliga pass från Nauru får till exempel ett visum för 15 dagar på det sättet. Ministeriet råder dig att ansöka minst en månad i förväg.",
     "Flera stora grupper kvalificerar sig bara med ett styrkande dokument. Innehavare av vanliga pass från Indien, Pakistan och Bangladesh kan få ett e-visum för en månad och en inresa om de har ett giltigt Schengen-, USA-, Storbritannien- eller Irlandvisum eller uppehållstillstånd, förutsatt att de uppfyller vissa villkor; annars ansöker de på en turkisk beskickning. Egyptiska passinnehavare under 15 eller över 45 år kan få e-visum utan det villkoret, medan de som är 15 till 45 år behöver samma visum eller tillstånd och ett flyg med Turkish Airlines, AJet, Pegasus, EgyptAir eller Air Cairo. Innehavare av vanliga mexikanska och vietnamesiska pass kan få ett e-visum för 30 dagar och en inresa utan styrkande dokument.",
     "Innehavare av vanliga sydafrikanska pass är det enda undantag som ministeriet nämner. De får ett e-visum för 30 dagar och flera inresor via dtvgroup.com.tr, eller ett visum för 90 dagar och flera inresor från en turkisk beskickning. Ansök bara på den officiella webbplats som ministeriet anger för din nationalitet."
    ]
@@ -43,13 +43,13 @@
    "paragraphs": [
     "Ditt pass måste vara giltigt i minst 60 dagar efter slutet av den vistelse som ditt visum eller undantag tillåter: 150 dagar från ankomstdagen för en visumfri vistelse på 90 dagar, och 90 dagar för ett e-visum på 30 dagar. Ministeriet rekommenderar också sex månader från ankomsten, och Storbritannien kräver minst en tom sida, så förnya ett pass som inte räcker till innan du bokar.",
     "Medborgare i länder som får resa in med nationellt id-kort enligt Europarådets överenskommelse är undantagna från regeln om 60 dagar. Ministeriets lista över de länderna har 21 namn, bland dem Tyskland, Frankrike, Italien, Spanien, Nederländerna, Belgien, Schweiz, Portugal, Grekland, Polen, Ungern, Bulgarien och Rumänien; Storbritannien och Irland står inte på den.",
-    "Där ministeriets lista anger 90 dagar under en period av 180 räknas dagarna över den perioden och nollställs inte vid varje ny inresa. Kanada påpekar att du efter 90 dagar i landet måste vara utanför landet i 90 dagar innan du kan resa in visumfritt igen. Se till att tjänstemannen stämplar ditt pass vid ankomsten."
+    "Ministeriet tillämpar 90 dagar under en period av 180 på alla besökare, oavsett vad dess landslista säger. Dagarna räknas över den perioden och nollställs inte vid varje ny inresa, och två pass ger inte två kvoter. Kanada påpekar att du efter 90 dagar i landet måste vara utanför landet i 90 dagar innan du kan resa in visumfritt igen. Se till att tjänstemannen stämplar ditt pass vid ankomsten."
    ]
   },
   {
    "title": "Tull: kontanter, läkemedel och antikviteter",
    "paragraphs": [
-    "Ta med så mycket kontanter du vill in i landet. På vägen ut deklarerar du dem för tulltjänstemannen om du har med dig mer än TRY 25 000 i lira eller mer än €10 000 eller motsvarande i utländska kontanter; under de beloppen behövs ingen deklaration. De två gränserna kan inte läggas ihop: tullen räknar dina lira och utländska kontanter tillsammans mot gränsen och anger ingen separat siffra för en blandning, så om du har med dig både lira och utländska kontanter är det säkra att deklarera allt på vägen ut. Kontanter över gränsen som du inte deklarerar ger böter.",
+    "Du får ta med så mycket kontanter in i landet för resan som du vill. Kontanter som ska användas för att betala tillbaka en privat skuld, eller som förs in som gåva, donation, hemgift eller arv, får bara föras in via en bank, och tullen kan fråga var dina kontanter kommer ifrån. På vägen ut deklarerar du dem för tulltjänstemannen om du har med dig mer än TRY 185 000 i lira eller mer än €10 000 eller motsvarande i utländska kontanter. Gränsen för lira höjdes från TRY 25 000 i mars 2025, men vissa av tullens sidor visar fortfarande den gamla siffran; en deklaration kostar ingenting. De två gränserna kan inte läggas ihop: tullen räknar dina lira och utländska kontanter tillsammans mot gränsen och anger ingen separat siffra för en blandning, så om du har med dig både lira och utländska kontanter är det säkra att deklarera allt på vägen ut. Kontanter över gränsen som du inte deklarerar ger böter.",
     "Ta med läkemedel för din egen behandling i rimliga mängder, med receptet eller ett läkarintyg, som du måste visa för tullen. Gåvor och varor som köpts utomlands är tullfria upp till €430 per passagerare, €150 för barn under 15 år.",
     "Låt antikviteter vara. Att köpa eller föra ut dem är olagligt, vissa föremål som säljs lagligt i butiker får inte föras ut ur landet, och straffet kan vara fängelse i 5 till 12 år. Spara kvittot och butikens papper för varje matta eller gammalt utseende föremål som du köper."
    ]
@@ -67,7 +67,7 @@
    "paragraphs": [
     "De flesta långdistansflyg landar på Istanbuls flygplats (IST), nordväst om staden nära Svarta havet. Tre vägar leder in till stan: Havaist-bussen, metrolinjen M11 och en taxi med taxameter. Bussen och taxin har ingen fast restid, eftersom båda beror på trafiken.",
     "Flygbussen **Havaist** är enklast med bagage. Den avgår från transportvåningen, plan −2, på 11 linjer; Sultanahmetlinjen kostar €8, som betalas med kort ombord, och går via Şişhane och Eminönü-bryggan till Çatladıkapı i utkanten av Sultanahmet. Andra linjer går till Taksim, Beşiktaş och Kadıköy.",
-    "**Metrolinjen M11** avgår under terminalen. Köp ett Istanbulkart (TRY 165 för kortet) och ladda det. Åk M11 österut till Gayrettepe och byt där till resten av metronätet; sedan den 20 juni 2026 går linjen också västerut från flygplatsen till Halkalı. M11 tar betalt efter antal stationer, från TRY 37,40 till TRY 73,19: spärren drar det högsta priset och betalar tillbaka mellanskillnaden när du går ut. I resten av nätet är fullpris TRY 46,20.",
+    "**Metrolinjen M11** avgår under terminalen. Köp ett Istanbulkart (TRY 165 för kortet) och ladda det. Åk M11 österut till Gayrettepe och byt där till resten av metronätet; sedan den 20 juni 2026 går linjen också västerut från flygplatsen till Halkalı. M11 tar betalt efter antal stationer, från TRY 37,40 till TRY 73,19: spärren drar det högsta priset när du går in. Staden betalar tillbaka mellanskillnaden bara på ett personligt Istanbulkart, så räkna med det högsta priset på ett kort som du köper på flygplatsen. I resten av nätet är fullpris TRY 46,20.",
     "**Taxibilar** väntar utanför ankomsthallen och kör efter taxameter: enligt kommunfullmäktiges taxa som gäller sedan den 20 juli 2026 startar en vanlig taxi på TRY 71,94 och lägger till TRY 47,92 per kilometer, med ett minimipris på TRY 230. [Transportguiden](turkey/transport-turkey) tar upp inrikesflygen vidare."
    ]
   },
@@ -91,11 +91,11 @@
  "faqs": [
   {
    "q": "Behöver jag visum till Turkiet som brittisk, amerikansk eller EU-medborgare?",
-   "a": "Nej, inte för en turistvistelse på upp till 90 dagar. För brittiska, amerikanska och de flesta EU-pass räknar ministeriet de 90 dagarna inom en period av 180 dagar. Storbritannien, USA, Kanada, Irland, Australien och alla EU-länder utom Cypern står på det turkiska utrikesministeriets lista över visumfria länder."
+   "a": "Nej, inte för en turistvistelse på upp till 90 dagar. För alla pass räknar ministeriet de 90 dagarna inom varje period av 180 dagar. Storbritannien, USA, Kanada, Irland, Australien och alla EU-länder utom Cypern står på det turkiska utrikesministeriets lista över visumfria länder."
   },
   {
    "q": "Var ansöker jag om ett turkiskt e-visum?",
-   "a": "På evisa.gov.tr, det turkiska utrikesministeriets eget system. Du fyller i formuläret och betalar avgiften för din nationalitet på nätet; e-visumet utfärdas på cirka tre minuter. Innehavare av sydafrikanska pass använder dtvgroup.com.tr, den webbplats som ministeriet anger för dem."
+   "a": "På evisa.gov.tr, det turkiska utrikesministeriets eget system. Du fyller i formuläret och betalar avgiften för din nationalitet på nätet; e-visumet utfärdas på cirka tre minuter. Innehavare av sydafrikanska pass använder dtvgroup.com.tr, den webbplats som ministeriet anger för dem. Vissa pass kan inte använda e-visum och behöver visum från en turkisk beskickning, så kontrollera först vad ministeriets lista säger om ditt."
   },
   {
    "q": "Hur länge måste mitt pass vara giltigt för Turkiet?",
@@ -111,7 +111,7 @@
   },
   {
    "q": "Hur mycket kontanter får jag ta med mig ut ur Turkiet?",
-   "a": "Upp till TRY 25 000 i lira eller €10 000 eller motsvarande i utländska kontanter utan deklaration. Över något av beloppen deklarerar du dem för tullen när du reser ut. De två gränserna kan inte läggas ihop: tullen räknar lira och utländska kontanter tillsammans, så om du har med dig båda är det säkra att deklarera."
+   "a": "Upp till TRY 185 000 i lira eller €10 000 eller motsvarande i utländska kontanter utan deklaration. Vissa av tullens sidor visar fortfarande den gamla gränsen för lira, TRY 25 000. Över något av beloppen deklarerar du dem för tullen när du reser ut. De två gränserna kan inte läggas ihop: tullen räknar lira och utländska kontanter tillsammans, så om du har med dig båda är det säkra att deklarera."
   },
   {
    "q": "Hur tar jag mig från Istanbuls flygplats till Sultanahmet?",
@@ -124,7 +124,7 @@
  "sources": [
   {
    "label": "Republiken Türkiyes utrikesministerium: visuminformation för utlänningar",
-   "supports": "E-visumsystemet på evisa.gov.tr (lanserat 17 april 2013, cirka tre minuter, betalning på nätet, endast turism eller handel, avgifter som publiceras av ministeriet); rådet att ha ett pass som är giltigt sex månader från ankomsten; lag 6458 art. 7.1b som kräver giltighet 60 dagar efter vistelsens längd, med exemplen 150 dagar och 90 dagar och undantaget för länder med nationellt id-kort; visumregeln per nationalitet, bland annat 90 dagar under en period av 180 för vanliga pass från Storbritannien (turism), Irland, USA, Kanada, Australien (turism och transit), Österrike, Belgien, Nederländerna, Spanien, Portugal, Polen, Norge, Kroatien, och 90 inom 180 för Sverige, Finland och Ungern; upp till 90 dagar för Tyskland, Frankrike, Italien, Grekland, Tjeckien, Danmark, Schweiz, Nya Zeeland, Japan, Sydkorea, Singapore, Malaysia, Argentina och Brasilien; Kina visumfritt 90 av 180 från 2 januari 2026; Indonesien och Thailand 30 dagar, Ryssland 60 dagar; pass av typen BNO, British Subject och British Protected Person kräver visum från en beskickning; e-visum för en månad och en inresa för Indien, Pakistan och Bangladesh med giltigt Schengen-, USA-, Storbritannien- eller Irlandvisum eller uppehållstillstånd; Egyptens villkor om ålder och flygbolag; e-visum för 30 dagar och en inresa för Mexiko och Vietnam; Sydafrikas e-visum via dtvgroup.com.tr eller visum för 90 dagar och flera inresor från beskickningar; visum för arbete och studier från beskickningar. Cypriotiska pass (den grekcypriotiska administrationen) kräver visum från evisa.gov.tr eller en beskickning; Chile, Island, Liechtenstein och Luxemburg visumfria i upp till 90 dagar. Id-kort nämns för bulgariska och rumänska medborgare och för norrmän som reser från Norge i turistsyfte; inget uppehållstillstånd behövs i upp till 90 dagar med giltigt visum."
+   "supports": "E-visumsystemet på evisa.gov.tr (lanserat 17 april 2013, cirka tre minuter, betalning på nätet, endast turism eller handel, avgifter som publiceras av ministeriet); rådet att ha ett pass som är giltigt sex månader från ankomsten; lag 6458 art. 7.1b som kräver giltighet 60 dagar efter vistelsens längd, med exemplen 150 dagar och 90 dagar och undantaget för länder med nationellt id-kort; visumregeln per nationalitet, bland annat 90 dagar under en period av 180 för vanliga pass från Storbritannien (turism), Irland, USA, Kanada, Australien (turism och transit), Österrike, Belgien, Nederländerna, Spanien, Portugal, Polen, Norge, Kroatien, och 90 inom 180 för Sverige, Finland och Ungern; upp till 90 dagar för Tyskland, Frankrike, Italien, Grekland, Tjeckien, Danmark, Schweiz, Nya Zeeland, Japan, Sydkorea, Singapore, Malaysia, Argentina och Brasilien; Kina visumfritt 90 av 180 från 2 januari 2026; Indonesien och Thailand 30 dagar, Ryssland 60 dagar; pass av typen BNO, British Subject och British Protected Person kräver visum från en beskickning; e-visum för en månad och en inresa för Indien, Pakistan och Bangladesh med giltigt Schengen-, USA-, Storbritannien- eller Irlandvisum eller uppehållstillstånd; Egyptens villkor om ålder och flygbolag; e-visum för 30 dagar och en inresa för Mexiko och Vietnam; Sydafrikas e-visum via dtvgroup.com.tr eller visum för 90 dagar och flera inresor från beskickningar; visum för arbete och studier från beskickningar. Cypriotiska pass (den grekcypriotiska administrationen) kräver visum från evisa.gov.tr eller en beskickning; Chile, Island, Liechtenstein och Luxemburg visumfria i upp till 90 dagar. Id-kort nämns för bulgariska och rumänska medborgare och för norrmän som reser från Norge i turistsyfte; inget uppehållstillstånd behövs i upp till 90 dagar med giltigt visum. Nauru: innehavare av vanliga pass får visum för 15 dagar från turkiska diplomatiska beskickningar utomlands."
   },
   {
    "label": "Brittiska utrikesministeriet (FCDO): inresekrav för Turkiet",
@@ -168,7 +168,7 @@
   },
   {
    "label": "Handelsministeriet, tullkontroll: vanliga frågor (på turkiska)",
-   "supports": "Resenärer som tar med sig ut mer än TRY 25 000 i turkiska pengar eller mer än EUR 10 000 eller motsvarande i utländska kontanter måste deklarera det för tulltjänstemannen, mindre belopp behöver inte deklareras, och de två beloppen kan inte tas ut tillsammans; läkemedel för personlig behandling i rimliga mängder med intyg eller recept; gåvor upp till EUR 430 tullfritt (EUR 150 under 15 år); röd och grön fil."
+   "supports": "Anger fortfarande TRY 25 000 i turkiska pengar (ersatt genom beslut 9595) och EUR 10 000 eller motsvarande i utländska kontanter som gränser för deklaration vid utresa; de två beloppen kan inte tas ut tillsammans; ingen avgift eller skatt på deklarerade kontanter; odeklarerade kontanter ger böter; kontanter för privata skulder, gåvor, donationer, hemgift, arv, migranters tillgångar och utländska lån får bara föras in via banker; tjänstemännen kan fråga om kontanternas belopp och ursprung; läkemedel för personlig behandling i rimliga mängder med intyg eller recept."
   },
   {
    "label": "İstanbulkart: avgifter och gränser (på turkiska)",
@@ -201,6 +201,14 @@
   {
    "label": "Republiken Türkiyes utrikesministerium: länder vars medborgare får resa in i Türkiye med nationellt id-kort",
    "supports": "De 21 länderna: Tyskland, Belgien, Frankrike, Georgien, Nederländerna, Spanien, Schweiz, Italien, Turkiska republiken Nordcypern, Liechtenstein, Luxemburg, Malta, Portugal, Ukraina, Grekland, Polen, Bulgarien, Ungern, Moldavien, Azerbajdzjan och Rumänien."
+  },
+  {
+   "label": "Republiken Turkiets utrikesministerium: allmän information om turkiska visum",
+   "supports": "Vistelsens längd på visum eller visumbefrielse får inte överstiga 90 dagar inom varje period av 180 dagar, vilket är bindande för alla utlänningar; två pass ger inte två vistelser på 90 dagar; besökare som inte är undantagna skaffar visum eller bokar en tid på ett konsulat via visa.gov.tr; ansök minst en månad i förväg."
+  },
+  {
+   "label": "Finans- och skatteministeriet: beslut nr 32 om skydd av den turkiska valutans värde, konsoliderad text (på turkiska, PDF)",
+   "supports": "Art. 3(d): turkiska pengar över TRY 185 000 som tas ut ur landet omfattas av ministeriets regler; fotnot: presidentbeslut 9595 av den 14 mars 2025 (Officiella tidningen den 15 mars 2025) ersatte ”TRY 25 000” med ”TRY 185 000”. Art. 4(a): det är fritt att föra in och ta ut utländsk valuta."
   }
  ],
  "airport": {
@@ -208,17 +216,17 @@
   "onward": "Havaists flygbussar kör 11 linjer in till staden från plan −2, bland dem Sultanahmetlinjen för €8, och metrolinjen M11 går till Gayrettepe, där du byter till stadens metro. Sabiha Gökçen (SAW), på den asiatiska sidan, har en egen station på metrolinjen M4 till Kadıköy."
  },
  "photos": {
-  "entry-turkey-1": {
-   "alt": "Den ljusa avgångshallen för utrikesflyg med högt i tak på Istanbuls flygplats, med incheckningsöar och passagerare",
-   "caption": "Avgångshallen för utrikesflyg på Istanbuls flygplats (IST)"
-  },
   "entry-turkey-4": {
    "alt": "Det böjda baldakintaket och glasfasaden på terminalen på Istanbuls flygplats sedd från vägen utanför",
    "caption": "Terminalen på Istanbuls flygplats (IST), där de flesta långdistansflyg landar"
   },
-  "entry-turkey-2": {
-   "alt": "Det välvda taket i terminalhallen på Sabiha Gökçen-flygplatsen, med destinationsbanderoller som hänger över hallen",
-   "caption": "Inne i terminalen på Sabiha Gökçen (SAW), Istanbuls flygplats på den asiatiska sidan"
+  "entry-turkey-5": {
+   "alt": "Bilar och en gul taxi på tillfartsvägen till Istanbuls flygplats, under blå skyltar för avgångar och ankomster",
+   "caption": "Vägen in till Istanbuls flygplats (IST), med skyltarna för avgångar och ankomster"
+  },
+  "entry-turkey-6": {
+   "alt": "Rulltrappor ner till den öppna entrén till metrostationen vid Sabiha Gökçens flygplats, med terminalen bakom",
+   "caption": "Den öppna entrén till metrostationen för M4 vid Sabiha Gökçens flygplats (SAW)"
   },
   "entry-turkey-3": {
    "alt": "Passkontrollbås på Antalyas flygplats",
@@ -227,9 +235,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

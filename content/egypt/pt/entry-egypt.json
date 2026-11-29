@@ -73,7 +73,7 @@
    "title": "Alfândega: dinheiro, câmaras, drones e medicamentos",
    "paragraphs": [
     "Pode levar até EGP 5000 em libras egípcias para dentro ou para fora do país. Não há limite para moeda estrangeira, mas tem de declarar à chegada mais de USD 10 000, ou o equivalente; os montantes acima desse valor só podem voltar a sair se tiverem sido declarados. O [guia do dinheiro](egypt/money-egypt) trata dos cartões, dos multibancos e de quanto dinheiro levar.",
-    "Declare à chegada os aparelhos eletrónicos de valor elevado e o equipamento de gravação. Não se podem trazer drones sem autorização prévia da autoridade da aviação civil do Egito: a alfândega confisca-os, e os donos podem ser detidos e processados. Sem autorização do ministério das telecomunicações, é provável que os telefones por satélite, o equipamento de rádio e os walkie-talkies sejam apreendidos. O mesmo se aplica aos drones subaquáticos, aos telescópios e a alguns aparelhos de GPS.",
+    "Declare à chegada os aparelhos eletrónicos de valor elevado e o equipamento de gravação. Não se podem trazer drones sem autorização prévia do Ministério da Defesa do Egito. Desde uma circular aduaneira de janeiro de 2026, a alfândega não entrega um drone a ninguém sem essa autorização, nem mesmo a viajantes particulares. Os drones sem autorização são confiscados, e os donos podem ser detidos e processados. Para o pôr a voar é preciso uma licença à parte do ministério da aviação civil, que só pode pedir depois de o Ministério da Defesa o ter autorizado. Sem autorização do ministério das telecomunicações, é provável que os telefones por satélite, o equipamento de rádio e os walkie-talkies sejam apreendidos. O mesmo se aplica aos drones subaquáticos, aos telescópios e a alguns aparelhos de GPS.",
     "Leve os medicamentos receitados na embalagem original com a receita original, e no máximo o suficiente para três meses. As autoridades egípcias apreendem medicamentos estupefacientes e psicotrópicos mesmo com receita, por isso pergunte ao seu médico por alternativas antes de viajar.",
     "Ao sair do Egito, não pode exportar antiguidades, coral, conchas nem madeira petrificada, mesmo que uma loja lhos tenha vendido abertamente."
    ]
@@ -82,7 +82,7 @@
    "title": "Regras sanitárias na fronteira",
    "paragraphs": [
     "O Egito pede um certificado de vacinação contra a febre-amarela aos viajantes com nove meses ou mais que cheguem de um país com risco de febre-amarela ou da Eritreia, do Ruanda, da Somália, da Tanzânia ou da Zâmbia, ou que tenham passado mais de 12 horas em trânsito num desses países; sem ele pode ficar em quarentena até seis dias. Se chegar diretamente da Europa, não precisa de certificado.",
-    "Os viajantes que cheguem da República Democrática do Congo, do Quénia, do Níger ou da Síria têm de mostrar uma vacinação contra a poliomielite feita entre 12 meses e quatro semanas antes da entrada, registada no certificado internacional de vacinação.",
+    "Os conselhos de viagem da Alemanha dizem que os viajantes que cheguem da República Democrática do Congo, do Quénia, do Níger ou da Síria têm de mostrar uma vacinação contra a poliomielite feita entre 12 meses e quatro semanas antes da entrada, registada no certificado internacional de vacinação. A lista muda com os surtos de poliomielite, e as fontes divergem: um aviso da EgyptAir de 2024 indicava também o Afeganistão, o Paquistão, o Malawi, Moçambique e Madagáscar, para residentes e para visitantes que lá tenham estado mais de quatro semanas. Se tiver passado algum tempo num país com casos de poliomielite, confirme a regra em vigor com a sua companhia aérea ou numa embaixada do Egito antes de voar.",
     "Para as vacinas recomendadas, o calor, a água e o seguro de viagem, consulte o [guia de saúde e segurança](egypt/health-and-safety-egypt)."
    ]
   },
@@ -180,6 +180,18 @@
   {
    "label": "Adventure Travel Trade Association (notícia da imprensa do setor): alteração da taxa de visto do Egito a partir de janeiro de 2027",
    "supports": "Notícia de imprensa (24 de setembro de 2026, que cita um site de notícias sobre vistos e uma circular das agências de viagens egípcias) sobre uma alteração das taxas do visto de entrada no Egito a partir de 1 de janeiro de 2027; os preços oficiais do visto eletrónico não tinham sido atualizados. Citada apenas pela existência da notícia, não por qualquer valor."
+  },
+  {
+   "label": "Autoridade Aduaneira do Egito: circular de controlo das importações n.º 2 de 2026 (em árabe)",
+   "supports": "Datada de 10 de janeiro de 2026: a alfândega não pode entregar drones a nenhum ministério, autoridade, empresa ou pessoa privada ou singular, exceto após autorização do Ministério da Defesa; inspeção mais rigorosa contra a importação ilegal."
+  },
+  {
+   "label": "Ministério da Aviação Civil: perguntas frequentes (em árabe)",
+   "supports": "Para trazer do estrangeiro um drone para uso pessoal, faça o pedido ao Ministério da Defesa (mod.gov.eg); depois da sua autorização, peça no centro de atendimento ao cliente do ministério da aviação civil uma licença de voo para o drone."
+  },
+  {
+   "label": "EgyptAir: requisitos sanitários para passageiros (aviso de 2024)",
+   "supports": "Aviso datado de 3 de outubro de 2024: países com risco de poliovírus Afeganistão, Malawi, Moçambique, Paquistão, Madagáscar, RD do Congo; os residentes e os visitantes de mais de 4 semanas precisam de uma dose de bOPV ou IPV entre 4 semanas e 12 meses antes de viajarem para o Egito, registada num certificado internacional."
   }
  ],
  "airport": {
@@ -211,7 +223,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

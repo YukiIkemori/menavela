@@ -1,7 +1,7 @@
 {
  "lang": "no",
  "source": "health-and-safety-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Helse og sikkerhet i Tyrkia",
  "province": "Tyrkia",
  "title": "Er Tyrkia trygt? Grenseråd, jordskjelv, svindel, sykehus og lovene",
@@ -25,7 +25,7 @@
   {
    "title": "Hvilke områder myndighetene fraråder",
    "paragraphs": [
-    "Britiske, tyske og kanadiske myndigheter fraråder bare reiser til deler av det fjerne sørøst, ikke til Tyrkia som helhet. Storbritannia fraråder alle reiser innenfor 10 km fra grensen mot Syria, og Tyskland fraråder reiser som ikke er strengt nødvendige, til grenseområdene mot Syria og Irak. Langs grensen mot Syria nevner Tyskland provinsene Şanlıurfa og Mardin. Canada fraråder alle reiser innenfor 10 km fra grensene mot Syria og Irak, og reiser som ikke er strengt nødvendige, til provinsene Hakkari og Şırnak.",
+    "Britiske, tyske og kanadiske myndigheter fraråder bare reiser til deler av det fjerne sørøst, ikke til Tyrkia som helhet. Storbritannia fraråder alle reiser innenfor 10 km fra grensen mot Syria, og Tyskland fraråder reiser som ikke er strengt nødvendige, til grenseområdene mot Syria og Irak. Langs grensen mot Syria nevner Tyskland de tyrkiske provinsene Şanlıurfa og Mardin. Canada fraråder alle reiser innenfor 10 km fra grensene mot Syria og Irak, og reiser som ikke er strengt nødvendige, til provinsene Hakkari og Şırnak.",
     "For resten av landet ber Canada om «a high degree of caution» (stor grad av forsiktighet) på grunn av terrorisme og muligheten for store demonstrasjoner. Ingen av stedene i Tyrkia-guidene våre ligger i områdene ovenfor. Provinsen Hatay grenser til Syria og ble rammet av jordskjelvene i februar 2023. Storbritannia advarer om at veier i Hatay som fører mot grensen, kan bli stengt på kort varsel.",
     "Konflikten i regionen begynte tidlig i 2026. Siden da har Storbritannia rapportert om angrep og gjengjeldelsesangrep fra Iran og andre over hele Midtøsten, og Canada advarer om at raketter, droner og andre prosjektiler kan treffe mål i regionen. Storbritannia advarer om at flyplasser og luftrom kan stenge på kort varsel, og Tyskland om at nye kamper kan føre til at fly innstilles uten forvarsel, også transittfly. Bestill fly du kan endre, ha flyselskapets app på telefonen og meld deg på myndighetenes reisevarsler. Et britisk forsikringsselskap dekker deg kanskje ikke hvis du reiser i strid med rådene fra FCDO, så les forsikringsvilkårene før du drar i nærheten av grenseområdene."
    ]
@@ -81,7 +81,7 @@
   {
    "title": "Vaksiner, rabies, gatehunder og flått",
    "paragraphs": [
-    "Det kreves ikke noe vaksinasjonssertifikat for innreise til Tyrkia. Hepatitt A anbefales for de fleste reisende, rutinevaksinene bør være oppdatert (særlig meslinger, siden risikoen er høyere enn i Storbritannia), og hepatitt B, rabies og tyfoidfeber gjelder noen reisende, avhengig av reisen. Minst åtte uker før du drar bør du sjekke vaksinerådene med helsepersonell innen reisemedisin. Malariarisikoen er svært lav, og ingen tabletter anbefales.",
+    "TravelHealthPro oppgir ikke noe krav om vaksinasjonssertifikat for Tyrkia, men det amerikanske utenriksdepartementet sier at reisende som kommer fra et land med gulfeber, må vise bevis på vaksinasjon, så ha med sertifikatet ditt hvis du kommer fra et slikt land. Hepatitt A anbefales for de fleste reisende, rutinevaksinene bør være oppdatert (særlig meslinger, siden risikoen er høyere enn i Storbritannia), og hepatitt B, rabies og tyfoidfeber gjelder noen reisende, avhengig av reisen. Minst åtte uker før du drar bør du sjekke vaksinerådene med helsepersonell innen reisemedisin. Malariarisikoen er svært lav, og ingen tabletter anbefales.",
     "De fleste byer har gatehunder, og flokker i parker og på tomter kan være aggressive. Rabies finnes i Tyrkia, så ikke ta på eller fôr gatedyr, heller ikke katter. Etter ethvert bitt eller risp må du rense såret grundig og søke medisinsk hjelp med en gang, selv om det ser ubetydelig ut.",
     "Insekter og flått sprer sykdommer som krim-kongo-blødningsfeber, leishmaniasis og vestnilfeber i deler av Vest-Asia. På turer på landet bør du gå med lange bukser, bruke insektmiddel og sjekke deg selv for flått på slutten av dagen."
    ]
@@ -114,7 +114,7 @@
   },
   {
    "q": "Hvilke deler av Tyrkia bør jeg unngå?",
-   "a": "Storbritannia fraråder alle reiser innenfor 10 km fra grensen mot Syria, og Tyskland fraråder reiser som ikke er strengt nødvendige, til grenseområdene mot Syria og Irak. Langs grensen mot Syria nevner Tyskland provinsene Şanlıurfa og Mardin. Canada fraråder alle reiser innenfor 10 km fra grensene mot Syria og Irak, og reiser som ikke er strengt nødvendige, til provinsene Hakkari og Şırnak."
+   "a": "Storbritannia fraråder alle reiser innenfor 10 km fra grensen mot Syria, og Tyskland fraråder reiser som ikke er strengt nødvendige, til grenseområdene mot Syria og Irak. Langs grensen mot Syria nevner Tyskland de tyrkiske provinsene Şanlıurfa og Mardin. Canada fraråder alle reiser innenfor 10 km fra grensene mot Syria og Irak, og reiser som ikke er strengt nødvendige, til provinsene Hakkari og Şırnak."
   },
   {
    "q": "Hva er nødnummeret i Tyrkia?",
@@ -240,6 +240,10 @@
   {
    "label": "Fethiye statssykehus (helsedepartementet)",
    "supports": "Statssykehus i Fethiye med akuttmottak (Acil Servis)."
+  },
+  {
+   "label": "Det amerikanske utenriksdepartementet: reiseråd for Tyrkia",
+   "supports": "Nivå 2, utstedt 9. juni 2026; nivå 4 innenfor 10 km fra grensene mot Syria og Irak; vaksinasjon er vanligvis ikke påkrevd, men reisende som kommer fra et land der gulfeber er endemisk, må vise bevis på vaksinasjon (lest med et verktøy som gjengir siden; curl blir avvist)."
   }
  ],
  "airport": {
@@ -266,9 +270,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

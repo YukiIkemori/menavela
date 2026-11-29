@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "source": "dead-sea",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "A Holt-tenger",
  "province": "Balqa és Madaba",
  "title": "A Holt-tenger: lebegés, Wadi Mujib és a Ma'in-i hőforrások",
@@ -57,7 +57,7 @@
   {
    "title": "Odajutás a Holt-tengerhez, és tovább Petrába",
    "paragraphs": [
-    "A Holt-tengerhez nem jár napi távolsági busz: a JETT Abdaliból és a 7. körforgalomtól induló, felnőttenként JOD 10-es járatára 2026 decemberétől 2027 áprilisáig nem árusítottak indulást. Érkezzen bérautóval, taxival vagy alkalmazáson rendelt autóval, ammani egynapos túrával, vagy a szállodája által szervezett transzferrel. A szállodák közúton mintegy 65 km-re vannak az Alia Királyné repülőtértől; ezt a távolságot a Kempinski Hotel Ishtar adja meg a saját útjára. Ammanból vagy a repülőtérről hivatalos menetidőt nem tesznek közzé: indulás előtt ellenőrizze az útvonalat egy térképalkalmazásban, és úgy induljon, hogy legkésőbb kora délután, még nappal megérkezzen. [Közlekedési útmutatónk](jordan/transport-jordan) az autóbérlést és a közlekedési szabályokat ismerteti.",
+    "A Holt-tengerhez nem jár napi távolsági busz: a JETT Abdaliból és a 7. körforgalomtól induló, felnőttenként JOD 10-es járatára 2026 decemberére nem árusítottak indulást. A JETT csak körülbelül egy hónappal előre árul jegyet, ezért az Ön dátumaira nézze meg a jett.com.jo oldalt. Érkezzen bérautóval, taxival vagy alkalmazáson rendelt autóval, ammani egynapos túrával, vagy a szállodája által szervezett transzferrel. A szállodák közúton mintegy 65 km-re vannak az Alia Királyné repülőtértől; ezt a távolságot a Kempinski Hotel Ishtar adja meg a saját útjára. Ammanból vagy a repülőtérről hivatalos menetidőt nem tesznek közzé: indulás előtt ellenőrizze az útvonalat egy térképalkalmazásban, és úgy induljon, hogy legkésőbb kora délután, még nappal megérkezzen. [Közlekedési útmutatónk](jordan/transport-jordan) az autóbérlést és a közlekedési szabályokat ismerteti.",
     "A Holt-tengertől [Petráig](jordan/petra) mintegy 188 km és nagyjából három óra az út: délre a holt-tengeri úton Wadi Mujib mellett, majd fel a Sivatagi országútra. Reggeli után induljon, hogy az egész utat nappal tegye meg. Franciaország nyomós ok hiányában nem javasolja az éjszakai vezetést, különösen a holt-tengeri úton. [Madaba és a Nebó-hegy](jordan/madaba-and-mount-nebo) a fennsíkra visszavezető emelkedőn fekszik, és természetes félnapos megálló oda- vagy visszafelé."
    ]
   },
@@ -235,6 +235,10 @@
   {
    "label": "Petra hírügynökség: 2026. novemberi üzemanyagárak",
    "supports": "A 90-es oktánszámú benzin maximált ára 2026 novemberére literenként JOD 1,080."
+  },
+  {
+   "label": "JETT: nyilvános járatlista (élő menetrendi adatok)",
+   "supports": "Az Amman Daily Tours–Holt-tenger és a Holt-tenger–Abdali járat JOD 10-zel szerepel; a listán szereplő járatok nem igazolják az indulásokat."
   }
  ],
  "airport": {
@@ -263,15 +267,15 @@
    "caption": "Napernyők egy holt-tengeri strandon a jordániai parton"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "2018 februárjában a megérkezésem reggelén taxival mentem Ammanból a Holt-tengerhez, mert másnapra esőt jósoltak. A nyilvános Amman Tourist Beach strandot használtam, ahol volt medence, öltözőszekrények és zuhanyok. A víz hűvös volt, de be tudtam menni, és a testem egyszerűen lebegett, még úgy is, hogy a karom és a lábam a levegőben volt. Fizettem azért, hogy bekenjenek iszappal, és sokáig tartott lemosni a tengerben. A vízből egyetlen csepp a nyelvemen sokkal sósabb volt, mint vártam. A szekrénykulcsomat is beleejtettem a tengerbe, és csak hosszas keresés után találtam meg a fenéken, ezért használjon zárható zsebet.",
   "alt": "Yuki Ikemori a Holt-tengeren lebeg, karját és lábfejét kiemelve a vízből"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

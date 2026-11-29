@@ -1,7 +1,7 @@
 {
  "lang": "fr",
  "source": "money-oman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Argent et paiements à Oman",
  "province": "Oman",
  "title": "Espèces ou carte à Oman ? Rials, baisa, distributeurs et TVA",
@@ -64,7 +64,7 @@
    "title": "Avant de rentrer : amendes, factures et douane",
    "paragraphs": [
     "Réglez tout avant de partir. Les visiteurs étrangers doivent payer toutes leurs dettes et amendes de circulation avant leur départ. Vous pouvez vérifier les amendes d'une voiture de location dans l'application de la Royal Oman Police ou sur son service en ligne de paiement des infractions routières. Des factures d'hôtel ou de location de voiture impayées peuvent entraîner une amende, une peine de prison ou une interdiction de quitter le pays. Il en va de même pour les frais médicaux : les cliniques privées demandent généralement un acompte important ou une garantie avant tout traitement, et un visiteur qui ne peut pas payer peut être empêché de quitter le pays jusqu'au règlement de la facture. Gardez sur vous le numéro d'urgence de votre assureur et une carte disposant d'un plafond suffisant.",
-    "Les espèces, métaux précieux ou pierres précieuses d'une valeur supérieure à OMR 6 000 doivent être déclarés à la douane, à l'arrivée comme au départ. Dépensez ou changez les pièces de baisa et les petits billets qui vous restent à l'aéroport avant de partir."
+    "Les espèces, métaux précieux ou pierres précieuses d'une valeur de OMR 6 000 ou plus, ou de la même valeur dans d'autres devises, doivent être déclarés à la douane, à l'arrivée comme au départ. Dépensez ou changez les pièces de baisa et les petits billets qui vous restent à l'aéroport avant de partir."
    ]
   }
  ],
@@ -172,7 +172,7 @@
   },
   {
    "label": "Royal Oman Police, Direction générale des douanes : services aux voyageurs",
-   "supports": "Déclaration des devises, métaux précieux ou pierres précieuses au-delà de 6 000 rials à l'arrivée et au départ"
+   "supports": "Les voyageurs déclarent les devises, titres au porteur, métaux précieux ou pierres précieuses au-delà de 6 000 rials, et le formulaire de déclaration doit être rempli par quiconque transporte 6 000 rials omanais ou plus ou leur équivalent ; le couloir vert ou rouge vaut déclaration ; cadeaux jusqu'à 300 rials ; 2 litres de vin et 48 canettes de bière pour les non-musulmans"
   },
   {
    "label": "Oman Observer : Fuel prices in Oman set to continue at October 2021 rates (1er janvier 2024)",
@@ -197,6 +197,10 @@
   {
    "label": "Ooredoo Oman : forfait touriste",
    "supports": "Tourist 5 : 8 Go de données, 50 minutes locales, validité 10 jours, 5 + 5 % de TVA ; Tourist 10 : 18 Go, 15 jours, 10 + 5 % de TVA."
+  },
+  {
+   "label": "Gov.om (police royale d'Oman) : soumettre une demande de déclaration en douane",
+   "supports": "Les montants d'une valeur de 6 000 OMR ou plus, ou leur équivalent en autres devises, bijoux ou pierres précieuses, sont déclarés à l'exportation, à l'importation ou en transit"
   }
  ],
  "airport": {
@@ -223,9 +227,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

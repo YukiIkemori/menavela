@@ -8,7 +8,7 @@
  "description": "Ki léphet be vízum nélkül 90 napra, útlevél-érvényesség, a MAD 2000-es készpénzhatár, mit kell bejelenteni, drónok, oltások, érkezés repülővel vagy komppal.",
  "searchIntent": "Nézze meg, kell-e vízum Marokkóba, mennyi ideig érvényes legyen az útlevél, milyen készpénz- és vámhatárok vannak, mik a drónszabályok, milyen oltások kellenek, és hogyan érkezhet repülővel vagy komppal",
  "intro": "A legtöbb nyugati útlevéllel egyszerű a beutazás Marokkóba: legfeljebb 90 napos turistautazáshoz nem kell vízum, csak egy bélyegző a határon. Az utazókat apróbb dolgok lepik meg: egy lejárathoz túl közeli útlevél, egy sérült útlevél, egy hiányzó belépési bélyegző, egy drón a csomagban, vagy a marokkói készpénz be- és kivitelére vonatkozó MAD 2000-es határ. Ez az útmutató abban a sorrendben veszi sorra őket, ahogy találkozik velük, a foglalástól a határig.",
- "answer": "Az egyesült királyságbeli, amerikai, kanadai, ausztrál és uniós útlevéllel rendelkezők vízum nélkül látogathatnak Marokkóba turisztikai céllal, legfeljebb 90 napra. Olyan útlevéllel utazzon, amely a Marokkóból való távozása napja után még legalább hat hónapig érvényes: ez megfelel az egyesült királyságbeli, az amerikai, a német és a kanadai szabályoknak. Németország szerint a csak személyi igazolvánnyal érkező utazókat visszafordítják, ezért útlevéllel utazzon. Legfeljebb MAD 2000 értékű dirhambankjegyet vihet be Marokkóba vagy ki onnan. A MAD 100 000 vagy annál nagyobb értékű külföldi valutát érkezéskor jelentse be a vámnál, ha bármennyit is ki akar vinni belőle, és a nyomtatványt őrizze meg a távozásig. A drónt hagyja otthon. Ha az útlevele nem szerepel Marokkó vízummentességi listáján, mielőtt bármi mást lefoglalna, nézze meg az e-vízum portált.",
+ "answer": "Az egyesült királyságbeli, amerikai, kanadai, ausztrál és uniós útlevéllel rendelkezők vízum nélkül látogathatnak Marokkóba turisztikai céllal, legfeljebb 90 napra. Olyan útlevéllel utazzon, amely a Marokkóból való távozása napja után még legalább hat hónapig érvényes: ez megfelel az egyesült királyságbeli, az amerikai, a német és a kanadai szabályoknak. Németország szerint a csak személyi igazolvánnyal érkező utazókat visszafordítják, ezért útlevéllel utazzon. Legfeljebb MAD 2000 értékű dirhambankjegyet vihet be Marokkóba vagy ki onnan. A MAD 100 000 vagy annál nagyobb értékű külföldi valutát érkezéskor jelentse be a vámnál, függetlenül attól, mit tervez vele, és a nyomtatványt őrizze meg a távozásig. A drónt hagyja otthon. Ha az útlevele nem szerepel Marokkó vízummentességi listáján, mielőtt bármi mást lefoglalna, nézze meg az e-vízum portált.",
  "duration": "A beutazást a foglalás előtt tervezze meg; a tartózkodás hosszát az első marokkói útról szóló útmutatóban válassza ki",
  "base": "Érkezés repülővel Marrákesbe, Casablancába, Fezbe vagy Tangerbe, vagy komppal Spanyolországból Tangerbe",
  "season": "A szabályok egész évben érvényesek. A ramadán várhatóan 2027. február 8-án vagy annak környékén kezdődik; a turisztikai központokon kívül egyes éttermek napközben zárva tartanak.",
@@ -42,7 +42,7 @@
    "title": "Készpénz, a zárt dirham és a bejelentés",
    "paragraphs": [
     "A marokkói dirham (MAD) zárt valuta, ezért külföldön nem könnyű megvenni, és otthon sem könnyű visszaváltani. Hozzon eurót, fontot vagy dollárt, vagy érkezés után használja a kártyáját egy ATM-nél. Legfeljebb MAD 2000 értékű dirhambankjegyet vihet be Marokkóba vagy ki onnan. Az utolsó dirhamjait távozás előtt költse el vagy váltsa vissza. Őrizze meg a váltási bizonylatait, mert a bank elkéri őket, amikor a megmaradt dirhamot visszaváltja.",
-    "A MAD 100 000 (kb. GBP 8000) vagy annál nagyobb értékű külföldi valutát érkezéskor be kell jelenteni a vámnál, ha egy részét vagy egészét újra ki akarja vinni. Őrizze meg ezt a nyilatkozatot: távozáskor ez mutatja meg a vámnak, honnan származik a pénz. MAD 100 000 alatt semmit sem kell bejelentenie. A turisztikai területeken széles körben elfogadják a kártyát, de a kis szállodák, üzletek és távoli helyek gyakran csak készpénzt fogadnak el. Az ATM-eket, a pénzváltókat és a borravalót [pénzügyi útmutatónk](morocco/money-morocco) tárgyalja."
+    "A MAD 100 000 (kb. GBP 8000) vagy annál nagyobb értékű külföldi valutát érkezéskor be kell jelenteni a vámnál. Ez akkor is érvényes, ha az egészet Marokkóban tervezi elkölteni. Őrizze meg ezt a nyilatkozatot: távozáskor ez mutatja meg a vámnak, honnan származik a pénz. MAD 100 000 alatt a bejelentés nem kötelező, de segít, ha nagyobb összeget szeretne újra kivinni. A turisztikai területeken széles körben elfogadják a kártyát, de a kis szállodák, üzletek és távoli helyek gyakran csak készpénzt fogadnak el. Az ATM-eket, a pénzváltókat és a borravalót [pénzügyi útmutatónk](morocco/money-morocco) tárgyalja."
    ]
   },
   {
@@ -69,7 +69,7 @@
   {
    "title": "Érkezés komppal Spanyolországból",
    "paragraphs": [
-    "Kompok kelnek át a Gibraltári-szoroson Spanyolországból Marokkóba. Tarifából Tanger Ville-be, Tanger város kikötőjébe hajóznak. A DFDS 2025. május 4-én megszüntette Tarifa–Tanger Ville járatát, ezért a tarifai átkelésre a jegyet a tarifai kikötő utasterminálján lévő jegyirodákban vegye meg. Algecirasból Tanger Medbe hajóznak, amely egy külön kikötő a városon kívül, saját vasútállomással, buszpályaudvarral és Tangerbe tartó taxikkal, valamint Ceutába, egy afrikai parton fekvő spanyol városba, ahol a szárazföldi határon lép be Marokkóba. Tengeren érkezve ugyanúgy bemutatja az útlevelét és átmegy a vámon, mint egy repülőtéren, ugyanazokkal a készpénzhatárokkal. A Tanger Medbe tartó átkeléseken a rendőrség a hajón, az átkelés közben bélyegzi le az útleveleket.",
+    "Kompok kelnek át a Gibraltári-szoroson Spanyolországból Marokkóba. Tarifából Tanger Ville-be, Tanger város kikötőjébe hajóznak. A DFDS 2025. május 4-én megszüntette Tarifa–Tanger Ville járatát. Ma a Baleària üzemelteti az átkelést: utazás előtt a weboldalán foglalhat, vagy a jegyet a tarifai kikötő utasterminálján lévő jegyirodákban veheti meg. Algecirasból Tanger Medbe hajóznak, amely egy külön kikötő a városon kívül, saját vasútállomással, buszpályaudvarral és Tangerbe tartó taxikkal, valamint Ceutába, egy afrikai parton fekvő spanyol városba, ahol a szárazföldi határon lép be Marokkóba. Tengeren érkezve ugyanúgy bemutatja az útlevelét és átmegy a vámon, mint egy repülőtéren, ugyanazokkal a készpénzhatárokkal. A Tanger Medbe tartó átkeléseken a rendőrség a hajón, az átkelés közben bélyegzi le az útleveleket.",
     "A DFDS Algeciras és Tanger Med között kb. 1 óra 30 perc alatt, naponta legalább 11 átkeléssel közlekedik, Algeciras és Ceuta között pedig kb. 1 óra alatt. A DFDS ajánlása szerint legalább 90 perccel indulás előtt érjen a kikötőbe. Ha saját autóval érkezik, legyen Önnél a biztosítója által kiadott zöldkártya. A Tanger Med-i átkelésen a vám a hajón rögzíti az autó ideiglenes behozatalát, és ugyanazzal az autóval kell elhagynia Marokkót, mert a hatóságok belépéskor rögzítik a rendszámát. Akárhogyan hozza be az autót, tengeren vagy a ceutai szárazföldi határon át, Németország figyelmeztet, hogy az autónak Önnel együtt kell elhagynia Marokkót: ellenkező esetben megtagadják a kiléptetését, és súlyos vámbírságra számíthat."
    ]
   },
@@ -96,7 +96,7 @@
   },
   {
    "q": "Mennyi készpénzt hozhatok be?",
-   "a": "Legfeljebb MAD 2000 értékű dirhambankjegyet, be- vagy kifelé. A külföldi valuta korlátlan, de be kell jelentenie, ha értéke MAD 100 000 vagy annál több."
+   "a": "Legfeljebb MAD 2000 értékű dirhambankjegyet, be- vagy kifelé. A külföldi valuta korlátlan, de érkezéskor be kell jelentenie, ha értéke MAD 100 000 vagy annál több."
   },
   {
    "q": "Vihetek drónt Marokkóba?",
@@ -190,6 +190,14 @@
   {
    "label": "Diyanet (Törökország): a 2027-es vallási ünnepnapok",
    "supports": "Számított dátumok: 1448. ramadán 1. napja 2027. február 8., ramadán 29. napja 2027. március 8., íd al-fitr 2027. március 9., íd al-adha 2027. május 16., hidzsra szerinti újév 2027. június 6., 1449. rabí al-avval 1. napja 2027. augusztus 3. és rabí al-avval 11. napja (Mevlid Kandili) 2027. augusztus 13., így rabí al-avval 12. napja nagyjából 2027. augusztus 14.; nem marokkói bejelentés."
+  },
+  {
+   "label": "Office des Changes: Instruction générale des opérations de change 2026 (a külföldi valuta bejelentése)",
+   "supports": "A MAD 100 000 vagy annál nagyobb értékű külföldi bankjegyeket és bemutatóra szóló értékpapírokat belépéskor be kell jelenteni a vámnál (kötelező, a tervektől függetlenül); MAD 100 000 alatt a bejelentés nem kötelező, és a nem rezidenseknél hat hónapig érvényes; a nem rezidensek a belépési nyilatkozattal igazolva újra kivihetik a behozott külföldi valutát; kilépéskor MAD 100 000-től kell bejelenteni; a dirhambankjegyek be- és kivitele MAD 2000-ig engedélyezett."
+  },
+  {
+   "label": "Baleària: Tarifa–Tanger Ville komp",
+   "supports": "A Baleària üzemelteti a Tarifa–Tanger Ville járatot, és a saját weboldalán árulja (az útvonaloldalt webes kereséssel találtuk meg; az oldal 403-as választ ad a szkripteknek, nem nyitottuk meg)."
   }
  ],
  "airport": {
@@ -220,9 +228,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

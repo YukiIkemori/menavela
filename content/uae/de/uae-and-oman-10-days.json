@@ -65,7 +65,7 @@
    "paragraphs": [
     "**Tag 4 — der Bus nach Abu Dhabi.** Fahren Sie mit der Metro nach Ibn Battuta und steigen Sie am Busbahnhof Ibn Battuta in die Linie **E101** zur Abu Dhabi Main Bus Station; die Fahrt kostet **AED 25** pro Strecke und dauert etwa 1 Stunde 45 Minuten. Auch die Züge von Etihad Rail verbinden die beiden Städte in 57 Minuten, ab AED 39, aber beide Bahnhöfe liegen weit von den Hotels dieses Plans entfernt; der [Verkehrsratgeber für die VAE](uae/transport-uae) vergleicht beide. Vom Busbahnhof bringt Sie ein Taxi zum Hotel an der Corniche.",
     "Nach dem Einchecken besichtigen Sie **Qasr Al Hosn**, das Fort, aus dem Abu Dhabi gewachsen ist: einen Wachturm von 1790, der 1795 zum Inneren Fort wurde. Die Anlage ist von Samstag bis Donnerstag von 09:00 bis 20:00 Uhr und freitags ab 14:00 Uhr geöffnet; das Ticket für das Fort kostet für Erwachsene AED 31,5, unter 18-Jährige haben freien Eintritt. Nehmen Sie dann mit Ihrem Online-Zugangspass ein Taxi zur **Sheikh-Zayed-Moschee**, sodass Sie gegen 16:00 Uhr dort sind, und bleiben Sie bis nach Sonnenuntergang, wenn der weiße Marmor und seine 82 Kuppeln erst golden und dann blau werden. Besucher von außerhalb der VAE zahlen AED 10. Die Besuchszeiten sind von Samstag bis Donnerstag von 09:00 bis 20:30 Uhr und freitags von 09:00 bis 11:30 Uhr und von 14:30 bis 20:30 Uhr; im Ramadan gelten eigene Zeiten. Männer und Frauen tragen lange, weite Kleidung bis zum Knöchel, und Frauen bedecken ihr Haar. Übernachtung in Abu Dhabi, Nacht 4.",
-    "**Tag 5 — der Louvre und Qasr Al Watan.** Nehmen Sie ein Taxi nach Saadiyat Island zum **Louvre Abu Dhabi**, wenn er um 10:00 Uhr öffnet. Jean Nouvel setzte seine Säle unter eine silberne, 180 Meter breite Kuppel aus 7.850 Sternen in acht Schichten, die wandernde Muster aus Sonnenlicht auf die Räume darunter fallen lässt. Unter 18-Jährige haben freien Eintritt, und Tickets für Erwachsene werden auf der eigenen Website des Museums verkauft. Montags ist er geschlossen. Nehmen Sie nach dem Mittagessen ein Taxi zu **Qasr Al Watan**, dem Präsidentenpalast, der noch in Betrieb ist, für die Große Halle, die Staatsgeschenke an den Präsidenten und die Bibliothek. Tickets kosten für Erwachsene AED 65 und schließen die Lichtshow Palace in Motion ein, die jeden Abend ab 20:00 Uhr etwa 15 Minuten lang läuft. Knie und Schultern müssen bedeckt sein. Übernachtung in Abu Dhabi, Nacht 5."
+    "**Tag 5 — der Louvre und Qasr Al Watan.** Nehmen Sie ein Taxi nach Saadiyat Island zum **Louvre Abu Dhabi**, wenn er um 10:00 Uhr öffnet. Jean Nouvel setzte seine Säle unter eine silberne, 180 Meter breite Kuppel aus 7.850 Sternen in acht Schichten, die wandernde Muster aus Sonnenlicht auf die Räume darunter fallen lässt. Unter 18-Jährige haben freien Eintritt, und Tickets für Erwachsene werden auf der eigenen Website des Museums verkauft. Montags ist er geschlossen. Nehmen Sie nach dem Mittagessen ein Taxi zu **Qasr Al Watan**, dem Präsidentenpalast, der noch in Betrieb ist, für die Große Halle, die Staatsgeschenke an den Präsidenten und die Bibliothek. Tickets kosten für Erwachsene AED 65 und schließen die Lichtshow Palace in Motion ein, die in der Regel ab 20:00 Uhr etwa 15 Minuten lang läuft; im Ramadan und an islamischen Feiertagen gibt es keine Show. Knie und Schultern müssen bedeckt sein. Übernachtung in Abu Dhabi, Nacht 5."
    ]
   },
   {
@@ -116,7 +116,7 @@
     "**Tag 2 — Altes Dubai:** Al Fahidi, eine Abra über den Creek und die Souks von Deira. Nacht: Dubai.",
     "**Tag 3 — Downtown und die Wüste:** der Burj Khalifa, dann ein Abend in den Dünen. Nacht: Dubai.",
     "**Tag 4 — E101 nach Abu Dhabi:** Qasr Al Hosn, dann die Sheikh-Zayed-Moschee bis nach Sonnenuntergang. Nacht: Abu Dhabi.",
-    "**Tag 5 — Abu Dhabi:** der Louvre Abu Dhabi, dann Qasr Al Watan und seine Lichtshow um 20:00 Uhr. Nacht: Abu Dhabi.",
+    "**Tag 5 — Abu Dhabi:** der Louvre Abu Dhabi, dann Qasr Al Watan und seine Lichtshow um 20:00 Uhr, sofern sie an diesem Tag stattfindet. Nacht: Abu Dhabi.",
     "**Tag 6 — Flug nach Muscat:** das Auto abholen, dann die Corniche und der Souq von Mutrah. Nacht: Muscat.",
     "**Tag 7 — Muscat:** die Große Sultan-Qaboos-Moschee vor 11:00 Uhr, dann Alt-Muscat und das Nationalmuseum. Nacht: Muscat.",
     "**Tag 8 — Fahrt nach Nizwa:** das runde Fort und der Souq. Nacht: Nizwa.",
@@ -550,6 +550,10 @@
   {
    "label": "Emirates Drug Establishment: Genehmigung zur Einfuhr von Medikamenten für den Eigenbedarf",
    "supports": "Vorherige elektronische Genehmigung für die Mitnahme von Betäubungsmitteln und kontrollierten Medikamenten für Besucher freiwillig, die sie für einen Bedarf von bis zu drei Monaten mitführen dürfen; Rezept in den letzten drei Monaten und ärztlicher Bericht im letzten Jahr ausgestellt, beide von der behandelnden Einrichtung abgestempelt, mit Angabe von Patient, Medikament, Dosis, Darreichungsform und Dauer; mitzuführende Unterlagen für Betäubungsmittel oder psychotrope Medikamente; Medikamente, die keine Betäubungsmittel oder psychotropen Mittel sind, müssen nicht vorab eingereicht werden; Anmeldung mit UAE PASS; kostenlos; 1 Arbeitstag; im Transit ohne Verlassen des Flughafens keine Genehmigung nötig"
+  },
+  {
+   "label": "Qasr Al Watan: Ticketbedingungen",
+   "supports": "Das Ticket umfasst die Show Palace in Motion nur, wenn sie am Besuchstag stattfindet; keine Show im Ramadan und an islamischen Feiertagen (Daten abhängig von der Mondsichtung); die Show kann gelegentlich aus anderen Gründen ausfallen; Einlass je nach Kapazität."
   }
  ],
  "airport": {

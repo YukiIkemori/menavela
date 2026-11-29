@@ -1,7 +1,7 @@
 {
  "lang": "pt",
  "source": "solo-female-travel-morocco",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Viajar sozinha em Marrocos como mulher",
  "province": "Marrocos",
  "title": "Mulheres a viajar sozinhas em Marrocos: atenção, roupa, táxis, riads e ajuda",
@@ -73,7 +73,7 @@
     "As viajantes alemãs podem registar-se na lista de crise Elefand do Ministério Federal dos Negócios Estrangeiros, e as francesas no Fil d'Ariane, para receberem alertas. Guarde estes números antes de chegar:",
     "| Quem | Número |\n| --- | --- |\n| Polícia | 190 |\n| Ambulância e bombeiros | 150 |\n| Gendarmaria (Gendarmaria Real) | 177 |\n| Embaixada Britânica em Rabat, para cidadãos britânicos (24 horas) | +212 537 633333 |\n| Embaixada de França em Rabat | +212 5 37 68 97 00 |\n| Embaixada da Alemanha em Rabat, secção jurídica e consular | +212 537 63 54 00 |",
     "Se for agredida, pode denunciá-lo à polícia pelo 190 ou na esquadra mais próxima. Pode pedir à polícia que informe a Embaixada Britânica, que pode enviar um funcionário consular quando o momento e o local o permitirem. Se preferir, pode falar com uma funcionária consular. Apresente queixa o mais depressa possível, para que as provas forenses possam ser preservadas: lavar-se ou lavar a roupa pode dificultar isso, e se mudar de roupa, leve à polícia a que tinha vestida. Diga à polícia se pensa que foi drogada. Pode pedir para falar com uma agente da polícia, embora nem sempre haja uma disponível. Os autos da polícia são normalmente redigidos em árabe. Não tem de entregar o passaporte, embora a polícia possa fazer uma cópia.",
-    "Consulte um médico mesmo que não denuncie a agressão. As vítimas são normalmente atendidas por ginecologistas, e pode pedir que esteja presente um membro do pessoal do sexo feminino. A medicação pós-exposição ao VIH e a contraceção de emergência têm de ser iniciadas no prazo de 72 horas para fazerem efeito. A pílula contracetiva de emergência é vendida ao balcão, sem receita médica, em quase todas as farmácias. Os hospitais podem pedir o pagamento integral antes de lhe darem alta, e os hospitais públicos e alguns privados podem não aceitar cartões, por isso leve numerário. Ligue também para a linha de emergência do seu seguro; [o nosso guia de saúde e segurança](morocco/health-and-safety-morocco) explica o que a apólice deve cobrir."
+    "Consulte um médico mesmo que não denuncie a agressão. As vítimas são normalmente atendidas por ginecologistas, e pode pedir que esteja presente um membro do pessoal do sexo feminino. Vá o mais depressa possível. A medicação pós-exposição ao VIH tem de ser iniciada no prazo de 72 horas para fazer efeito. A contraceção de emergência funciona melhor quanto mais cedo for tomada, mas a OMS diz que ainda pode ser usada até cinco dias depois, por isso consulte um médico mesmo que já tenham passado mais de três dias. O governo do Reino Unido diz que a pílula contracetiva de emergência é vendida ao balcão, sem receita médica, em quase todas as farmácias. Os hospitais podem pedir o pagamento integral antes de lhe darem alta, e os hospitais públicos e alguns privados podem não aceitar cartões, por isso leve numerário. Ligue também para a linha de emergência do seu seguro; [o nosso guia de saúde e segurança](morocco/health-and-safety-morocco) explica o que a apólice deve cobrir."
    ]
   }
  ],
@@ -113,7 +113,7 @@
   },
   {
    "label": "Foreign Office do Reino Unido (GOV.UK): Marrocos, informação para vítimas de violação e agressão sexual",
-   "supports": "Número de emergência da polícia 190; Embaixada Britânica +212 537 633333; funcionário consular quando o momento e o local o permitirem; denunciar o mais depressa possível, evitar lavar-se; informar a polícia sobre a possibilidade de ter sido drogada; pode pedir-se uma agente, o que nem sempre é possível; autos da polícia normalmente em árabe; não é preciso entregar o passaporte, pode ser copiado; as vítimas são normalmente atendidas por ginecologistas, pode estar presente pessoal feminino; PPE e contraceção de emergência no prazo de 72 horas; pílula contracetiva de emergência ao balcão em quase todas as farmácias, sem receita; os hospitais públicos e alguns privados podem não aceitar cartões"
+   "supports": "Número de emergência da polícia 190; Embaixada Britânica +212 537 633333; funcionário consular quando o momento e o local o permitirem; denunciar o mais depressa possível, evitar lavar-se; informar a polícia sobre a possibilidade de ter sido drogada; pode pedir-se uma agente, o que nem sempre é possível; autos da polícia normalmente em árabe; não é preciso entregar o passaporte, pode ser copiado; as vítimas são normalmente atendidas por ginecologistas, pode estar presente pessoal feminino; PPE para o VIH no prazo de 72 horas (a página indica as mesmas 72 horas para a contraceção de emergência, que a OMS alarga para 120 horas); pílula contracetiva de emergência ao balcão em quase todas as farmácias, sem receita; os hospitais públicos e alguns privados podem não aceitar cartões"
   },
   {
    "label": "Foreign Office do Reino Unido (GOV.UK): Marrocos, obter ajuda",
@@ -182,6 +182,10 @@
   {
    "label": "Governo do Canadá (travel.gc.ca): conselhos de viagem para Marrocos",
    "supports": "O Canadá desaconselha todas as viagens a menos de 20 km da fronteira com a Argélia."
+  },
+  {
+   "label": "Organização Mundial da Saúde: ficha informativa sobre a contraceção de emergência",
+   "supports": "Contraceção de emergência recomendada no prazo de 5 dias (120 horas) após a relação sexual, mais eficaz quanto mais cedo for usada; as pílulas de ulipristal são mais eficazes do que as outras pílulas entre as 72 e as 120 horas; o DIU de cobre no prazo de 5 dias é o método mais eficaz."
   }
  ],
  "airport": {
@@ -208,8 +212,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

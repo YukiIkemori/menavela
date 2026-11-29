@@ -33,7 +33,7 @@
    "title": "Pénzváltás",
    "paragraphs": [
     "Az amerikai dollárt és az eurót a legkönnyebb váltani. A nagy bankok, a pénzváltók és a legtöbb szálloda vált pénzt, és a repülőtereken és a szárazföldi határokon pénzváltó pultok vannak. Kerülje az utcai pénzváltókat. A JOD 10 000-nél nagyobb értékű készpénzt és értéktárgyakat érkezéskor jelentse be a Jordániai Vámhivatal határon átnyúló nyilatkozati űrlapján.",
-    "Az egyszeri belépésre jogosító vízum JOD 40-be kerül, jordániai dinárban kell fizetni, és egy hónapos tartózkodást enged. A repülőtereken vannak pénzváltó pultok és bankautomaták, és Németország szerint általában kártyát is elfogadnak. Ha nem Jordan Passt használ, a sorba állás előtt vegye fel vagy váltsa be a JOD 40-et. A [beutazási útmutató](jordan/entry-jordan) elmagyarázza, mikor engedi el a Jordan Pass a vízumdíjat."
+    "Az egyszeri belépésre jogosító vízum JOD 40-be kerül, jordániai dinárban kell fizetni. A látogatók ma háromhónapos tartózkodást kapnak, amelyet a határon bélyegeznek be. A repülőtereken vannak pénzváltó pultok és bankautomaták, és Németország szerint általában kártyát is elfogadnak. Ha nem Jordan Passt használ, a sorba állás előtt vegye fel vagy váltsa be a JOD 40-et. A [beutazási útmutató](jordan/entry-jordan) elmagyarázza, mikor engedi el a Jordan Pass a vízumdíjat."
    ]
   },
   {
@@ -54,7 +54,7 @@
    "title": "Mit fizet készpénzben",
    "paragraphs": [
     "**Kiutazási illeték:** JOD 10 készpénzben minden szárazföldi határon távozáskor; a repülőtereken nincs.",
-    "**Taxik:** a sárga taxiknak van taxiórájuk, de 23:00 után nem mindig használják; a fehér „service” taxik közösek, és általában rögzített útvonalon járnak. Az Alia Királyné repülőtéren a taxik viteldíját a Szárazföldi Közlekedési Szabályozó Bizottság rögzíti, és a taxiállomásokon kifüggesztik; a Jordániai Turisztikai Hivatal szerint az út Amman belvárosába nagyjából JOD 15 és 30–45 perc. A Jordániai Turisztikai Hivatal a Sariyah Airport Express buszjegyét JOD 3-ra teszi, ezért tartson kis címletű dinárbankjegyeket az első útra. A [közlekedési útmutató](jordan/transport-jordan) a városok közötti buszokat és taxikat ismerteti.",
+    "**Taxik:** a sárga taxiknak van taxiórájuk, de 23:00 után nem mindig használják; a fehér „service” taxik közösek, és általában rögzített útvonalon járnak. Az Alia Királyné repülőtéren a taxik viteldíját a Szárazföldi Közlekedést Szabályozó Bizottság rögzíti, és a taxiállomásokon kifüggesztik; a hatóság közzétett táblázata Amman belvárosáig, Dzsabal Ammanig és Dzsabal al-Husszeinig JOD 21,50-et ad meg, de a standnál kifüggesztett viteldíj a mérvadó. A Sariyah Airport Express busz JOD 3,40-be kerül, és Visa kártyát is elfogad; azért tartson kis címletű dinárbankjegyeket is. A [közlekedési útmutató](jordan/transport-jordan) a városok közötti buszokat és taxikat ismerteti.",
     "**Szúkok, utcai ételek és kis boltok:** készpénz dinárban, lehetőleg kis címletekben.",
     "**Bírságok:** az Egyesült Királyság szerint a rendőrség közlekedési szabálysértésekért JOD 15 és 150 közötti helyszíni bírságot szab ki."
    ]
@@ -134,7 +134,7 @@
   },
   {
    "label": "Brit FCDO: Jordánia beutazási feltételei",
-   "supports": "JOD 10 kiutazási illeték készpénzben minden szárazföldi határon; a határon általában vannak bankautomaták."
+   "supports": "JOD 10 kiutazási illeték készpénzben minden szárazföldi határon; a határon általában vannak bankautomaták. Egyszeri belépésre jogosító turistavízum JOD 40, érvényessége 3 hónap; online legfeljebb 6 hónapra meghosszabbítható; HIV-teszt 30 napnál hosszabb tartózkodásnál."
   },
   {
    "label": "Kanada kormánya: jordániai utazási tanácsok",
@@ -167,6 +167,18 @@
   {
    "label": "Jordániai Turisztikai Hivatal: repülőterek",
    "supports": "Az Alia Királyné nemzetközi repülőtér Ammantól 35 km-re délre; taxi Amman belvárosába nagyjából 30-45 perc és nagyjából JOD 15; transzferbuszok félóránként. A Sariyah buszjegy JOD 3."
+  },
+  {
+   "label": "Jordániai Belügyminisztérium: háromhónapos tartózkodás a határon (hír, arabul)",
+   "supports": "A határátkelőkön belépő külföldiek egy hónap helyett három hónapos ideiglenes tartózkodást kapnak, amelyet a határon az útlevélbe jegyeznek be, kivéve a munkavízummal belépőket; korábban egy hónap járt, plusz kéthónapos hosszabbítás egy rendőrőrsön."
+  },
+  {
+   "label": "Sariyah Express: Airport Express",
+   "supports": "Utasjegy JOD 3,4, Visa kártyás fizetés lehetséges; menetrend az oldalon; pénteken óránként."
+  },
+  {
+   "label": "Szárazföldi Közlekedést Szabályozó Bizottság: repülőtéri taxi-viteldíjak (arab nyelvű PDF)",
+   "supports": "Rögzített repülőtéri taxi-viteldíj JOD 21,5 Nagy-Ammanba (belváros, Dzsabal Amman, Dzsabal al-Husszein és más városrészek), JOD 19 Szahabba, Hirbetbe, Naourba, Jadúdába és Mardzs al-Hamamba; a PDF 2018. februári keltezésű."
   }
  ],
  "airport": {
@@ -198,7 +210,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

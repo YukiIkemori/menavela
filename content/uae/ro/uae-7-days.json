@@ -1,7 +1,7 @@
 {
  "lang": "ro",
  "source": "uae-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "EAU în șapte zile",
  "province": "Dubai, Sharjah și Abu Dhabi",
  "title": "EAU în 7 zile: Dubai, Sharjah și Abu Dhabi",
@@ -58,8 +58,8 @@
   {
    "title": "Ziua 6: Luvrul și Qasr Al Watan",
    "paragraphs": [
-    "Luați un taxi până pe insula Saadiyat pentru **Louvre Abu Dhabi** la deschidere, la 10:00. Jean Nouvel a așezat galeriile sub o cupolă argintie lată de 180 de metri, formată din 7.850 de stele în opt straturi, care lasă să cadă pe sălile de dedesubt modele mișcătoare de lumină solară. Colecția proprie a muzeului este expusă alături de împrumuturi de la Musée du Louvre, Musée d'Orsay și Centre Pompidou. **Cei sub 18 ani intră gratuit**, iar biletele pentru adulți se vând pe site-ul propriu al muzeului. Muzeul se închide la 20:00 sâmbăta, duminica, marțea și miercurea și la 22:00 joia și vinerea, iar lunea este închis, așa că nu planificați ziua 6 într-o zi de luni.",
-    "După prânzul din Saadiyat, luați un taxi până la **Qasr Al Watan**, palatul prezidențial în funcțiune, deschis vizitatorilor: Marea Sală, darurile prezidențiale și biblioteca. Biletele costă **AED 65** pentru adulți și AED 30 pentru copii și includ spectacolul de lumini Palace in Motion, care are loc în fiecare seară de la 20:00 și durează aproximativ 15 minute. Genunchii și umerii trebuie să fie acoperiți. Dormiți în Abu Dhabi, noaptea 6."
+    "Luați un taxi până pe insula Saadiyat pentru **Louvre Abu Dhabi** la deschidere, la 10:00. Jean Nouvel a așezat galeriile sub o cupolă argintie lată de 180 de metri, formată din 7.850 de stele în opt straturi, care lasă să cadă pe sălile de dedesubt modele mișcătoare de lumină solară. Colecția proprie a muzeului este expusă alături de împrumuturi de la Musée du Louvre, Musée d'Orsay și Centre Pompidou. **Cei sub 18 ani intră gratuit**, iar biletele pentru adulți se vând pe site-ul propriu al muzeului. Muzeul indică ora de închidere a galeriilor la 18:30 de marți până joi și la 20:30 de vineri până duminică, iar lunea este închis, așa că nu planificați ziua 6 într-o zi de luni și verificați ora pentru data dumneavoastră pe site-ul său.",
+    "După prânzul din Saadiyat, luați un taxi până la **Qasr Al Watan**, palatul prezidențial în funcțiune, deschis vizitatorilor: Marea Sală, darurile prezidențiale și biblioteca. Biletele costă **AED 65** pentru adulți și AED 30 pentru copii și includ spectacolul de lumini Palace in Motion, care are loc de obicei de la 20:00 și durează aproximativ 15 minute. Nu există spectacol în Ramadan sau în sărbătorile islamice, așa că verificați data. Genunchii și umerii trebuie să fie acoperiți. Dormiți în Abu Dhabi, noaptea 6."
    ]
   },
   {
@@ -86,7 +86,7 @@
     "**Ziua 3 — Downtown și deșertul:** Burj Khalifa, apoi un safari de seară. Noaptea: Dubai.",
     "**Ziua 4 — Excursie de o zi la Sharjah:** Muzeul Civilizației Islamice și Heart of Sharjah. Noaptea: Dubai.",
     "**Ziua 5 — E101 până la Abu Dhabi:** Qasr Al Hosn, apoi Marea Moschee Sheikh Zayed până după apus. Noaptea: Abu Dhabi.",
-    "**Ziua 6 — Abu Dhabi:** Louvre Abu Dhabi, apoi Qasr Al Watan și spectacolul Palace in Motion de la 20:00. Noaptea: Abu Dhabi.",
+    "**Ziua 6 — Abu Dhabi:** Louvre Abu Dhabi, apoi Qasr Al Watan și spectacolul Palace in Motion de la 20:00, dacă are loc în ziua respectivă. Noaptea: Abu Dhabi.",
     "**Ziua 7 — Plecarea** din AUH sau cu autobuzul spre Dubai pentru DXB."
    ]
   }
@@ -326,6 +326,14 @@
   {
    "label": "Experience Abu Dhabi (DCT Abu Dhabi): Bait Al Gahwa la Qasr Al Hosn",
    "supports": "Intrare generală AED 31,5 pentru adulți (18+), gratuită pentru cei sub 18 ani; un singur bilet acoperă Qasr Al Hosn, House of Artisans și Bait Al Gahwa."
+  },
+  {
+   "label": "Louvre Abu Dhabi: vizitați-ne",
+   "supports": "Deschis de la 10:00 până la miezul nopții; galeriile și expozițiile se închid la 18:30 în zilele lucrătoare și la 20:30 de vineri până duminică; cupola rămâne deschisă până la miezul nopții, ultima intrare la 23:00; închis lunea; cei sub 18 ani gratuit. (Instrumentul nostru de descărcare a primit 403; pagina a fost citită printr-un instrument de rezumare și în lectura reverificării. Lista DCT de pe abudhabiculture.ae încă indică 20:00 și 22:00.)"
+  },
+  {
+   "label": "Qasr Al Watan: condițiile biletelor",
+   "supports": "Biletul include spectacolul Palace in Motion numai dacă acesta are loc în data vizitei; nu există spectacol în Ramadan și în sărbătorile islamice (date în funcție de observarea lunii); spectacolul poate fi anulat ocazional și din alte motive; intrarea depinde de capacitate."
   }
  ],
  "airport": {
@@ -356,9 +364,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

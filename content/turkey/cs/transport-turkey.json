@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "transport-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Doprava v Turecku",
  "province": "Istanbul, Nevşehir, Kayseri, Izmir, Denizli a Muğla",
  "title": "Doprava v Turecku: vnitrostátní lety, autobusy, vlaky a transfery z letišť",
@@ -36,7 +36,7 @@
    "title": "Přílet na IST nebo SAW: cesta do města",
    "paragraphs": [
     "| Odkud | Do starého města (Sultanahmet) | Jízdné |\n| --- | --- | --- |\n| Letiště Istanbul (IST) | autobus Havaist, linka Sultanahmet, do Çatladıkapı (Sultanahmet) | 8 € |\n| Letiště Istanbul (IST) | metro M11 na východ do Gayrettepe, pak městské metro a tramvaj | M11: podle počtu stanic, TRY 37,40 až TRY 73,19. Městské metro a tramvaj: TRY 46,20 za jízdu |\n| Sabiha Gökçen (SAW) | metro M4 do Kadıköy, pak trajekt do Eminönü | TRY 46,20 za metro, TRY 65,21 za trajekt |",
-    "**Letiště Istanbul (IST)** leží severně od města. Autobusy **Havaist** odjíždějí z podlaží −2 na 11 linkách. Linka Sultanahmet stojí 8 € a jede přes Şişhane a přístaviště Eminönü do Çatladıkapı v Sultanahmetu; v autobusech se dá platit kreditní kartou. Metro **M11** jede z letiště na východ do Gayrettepe, kde se napojuje na městskou síť metra; od 20. června 2026 jezdí i na západ do Halkalı. Účtuje podle počtu stanic, od TRY 37,40 do TRY 73,19: turniket strhne nejvyšší jízdné a rozdíl vrátí, když vystupujete.",
+    "**Letiště Istanbul (IST)** leží severně od města. Autobusy **Havaist** odjíždějí z podlaží −2 na 11 linkách. Linka Sultanahmet stojí 8 € a jede přes Şişhane a přístaviště Eminönü do Çatladıkapı v Sultanahmetu; v autobusech se dá platit kreditní kartou. Metro **M11** jede z letiště na východ do Gayrettepe, kde se napojuje na městskou síť metra; od 20. června 2026 jezdí i na západ do Halkalı. Účtuje podle počtu stanic, od TRY 37,40 do TRY 73,19: turniket při vstupu strhne nejvyšší jízdné. Město rozdíl vrací jen na personalizovanou kartu Istanbulkart, takže na kartě koupené na letišti počítejte s nejvyšším jízdným.",
     "**Sabiha Gökçen (SAW)** leží v Pendiku na asijské straně, 40 km od Kadıköy a 50 km od Taksimu. Metro **M4** jede z vlastní stanice letiště do Kadıköy, odkud městské trajekty přeplouvají do Eminönü; autobusy Havabus jezdí do Kadıköy za TRY 300 a na Taksim za TRY 485.",
     "Obě metra, tramvaje, městské autobusy i trajekty přijímají kartu **Istanbulkart**. Karta stojí TRY 165 a plné jízdné činí podle tarifu městské rady platného od 20. července 2026 TRY 46,20. Pokud zůstáváte jen několik dní, jízdenka ONgeç vám dá deset jízd za TRY 530. Trajekt Kadıköy–Eminönü stojí podle stejného tarifu TRY 65,21. Trajekt je nejpříjemnější způsob, jak se dostat přes Bospor.",
     "Taxi vám aplikace **BiTaksi** přivolá až ke dveřím a přijímá hotovost, kartu nebo Istanbulkart. Pozdě v noci nebo s těžkými zavazadly je taxi pohodlnější než metro. Ve které čtvrti spát, najdete v našem [průvodci ubytováním](turkey/where-to-stay-turkey)."
@@ -341,9 +341,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

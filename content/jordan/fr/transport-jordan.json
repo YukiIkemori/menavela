@@ -1,14 +1,14 @@
 {
  "lang": "fr",
  "source": "transport-jordan",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Les transports en Jordanie",
  "province": "Amman, Ma'an, Aqaba et Balqa",
  "title": "Transports en Jordanie : bus JETT, location de voiture, routes et aéroport",
  "description": "Se déplacer en Jordanie : bus JETT pour Pétra, routes en voiture de location, bus et taxis de l'aéroport, applications, et les lieux qu'aucun bus ne dessert.",
  "searchIntent": "comment se déplacer en Jordanie : bus JETT Amman Pétra horaires et tarifs, location de voiture et code de la route, autoroute du Désert ou route des Rois, aéroport Queen Alia vers Amman, taxis et Careem ou Uber",
  "intro": "La Jordanie se traverse d'un bout à l'autre en une journée de route environ, et une seule route, l'autoroute du Désert, supporte l'essentiel du trafic d'Amman vers Pétra au sud. Aucun train de voyageurs ne circule ; le choix se fait donc entre une voiture de location et les autocars de JETT, avec des taxis et des transferts pour combler les lacunes. Ce guide donne les horaires et les tarifs de JETT, les trois routes vers le sud avec leurs distances, le code de la route, et la façon de rejoindre les lieux que JETT ne dessert pas : le Wadi Rum, la mer Morte, Jerash et Madaba.",
- "answer": "Pour une semaine qui comprend Pétra, le Wadi Rum et la mer Morte, louez une voiture à l'aéroport international Queen Alia et ne conduisez que de jour. Le centre d'accueil des visiteurs de Pétra se trouve à environ 209 km de l'aéroport, soit environ deux heures et demie par l'autoroute du Désert, et l'essence coûte JOD 1,080 le litre (indice d'octane 90) au prix plafonné de novembre 2026. KAYAK y affichait des voitures de catégorie moyenne de USD 12 à 22 par jour. Sans voiture, prenez l'autocar JETT de 06:30 depuis le terminal d'Abdali à Amman : il arrive à Pétra à 10:30 et coûte JOD 10 la place, soit JOD 11 par adulte au total en réservant en ligne sur jett.com.jo, et le retour part de Pétra à 17:00. JETT n'assure aucune liaison vers le Wadi Rum ; une navette privée (le Rum Bus) et des taxis relient Wadi Musa et le Wadi Rum. JETT n'assure pas d'autocar quotidien vers la mer Morte ; prenez donc une voiture ou une excursion à la journée pour y aller.",
+ "answer": "Pour une semaine qui comprend Pétra, le Wadi Rum et la mer Morte, louez une voiture à l'aéroport international Queen Alia et ne conduisez que de jour. Le centre d'accueil des visiteurs de Pétra se trouve à environ 209 km de l'aéroport, soit environ deux heures et demie par l'autoroute du Désert, et l'essence coûte JOD 1,080 le litre (indice d'octane 90) au prix plafonné de novembre 2026. KAYAK y affichait des voitures de catégorie moyenne de USD 12 à 22 par jour. Sans voiture, prenez l'autocar JETT de 06:30 depuis le terminal d'Abdali à Amman : il arrive à Pétra à 10:30 et coûte JOD 10 la place, soit JOD 11 par adulte au total en réservant en ligne sur jett.com.jo, et le retour part de Pétra à 17:00. JETT n'a aucun autocar entre Pétra et le Wadi Rum ; une navette privée (le Rum Bus) et des taxis relient Wadi Musa et le Wadi Rum. JETT n'assure pas d'autocar quotidien vers la mer Morte ; prenez donc une voiture ou une excursion à la journée pour y aller.",
  "duration": "Bus, voitures de location, taxis et transferts pour un voyage de 7 à 10 jours au départ d'Amman",
  "base": "Amman pour l'arrivée et les terminaux JETT ; Wadi Musa (Pétra), le Wadi Rum et les hôtels de la mer Morte le long de l'itinéraire",
  "season": "Les crues soudaines sont un risque dans les wadis de novembre à mars, et la neige peut fermer les routes de montagne autour de Pétra en hiver.",
@@ -50,8 +50,8 @@
   {
    "title": "De l'aéroport Queen Alia à Amman",
    "paragraphs": [
-    "L'aéroport international Queen Alia se trouve à environ 35 km au sud d'Amman. Le bus Sariyah Airport Express part du trottoir devant le hall des arrivées et circule selon un horaire régulier par les Seventh, Sixth, Fifth et Fourth Circles et le Housing Bank Complex jusqu'à la gare routière du nord d'Amman. L'office du tourisme de Jordanie indique que des navettes quittent l'aéroport pour la gare routière du centre-ville toutes les demi-heures. Pour le tarif et l'horaire complet, l'aéroport renvoie au site web de Sariyah. Pour les passagers de Royal Jordanian, la compagnie assure sa propre City Terminal Shuttle toutes les 30 minutes jusqu'à son terminal près du 7th Circle, pour JOD 4 par passager.",
-    "Les taxis de l'aéroport attendent au trottoir devant les arrivées (porte 2), avec un comptoir à la sortie de la douane. Leurs tarifs sont fixés par la Land Transport Regulatory Commission et affichés aux stations de taxis. L'office du tourisme de Jordanie estime la course jusqu'au centre-ville d'Amman à environ JOD 15 et 30 à 45 minutes ; lisez le panneau avant de monter. Les applications de VTC se réservent sur votre téléphone ou à un guichet à la porte 3 des arrivées.",
+    "L'aéroport international Queen Alia se trouve à environ 35 km au sud d'Amman. Le bus Sariyah Airport Express part du trottoir devant le hall des arrivées et circule selon un horaire régulier par les Seventh, Sixth, Fifth et Fourth Circles et le Housing Bank Complex jusqu'à la gare routière du nord d'Amman. Le site de Sariyah lui-même indique le tarif, JOD 3,40, payable par carte Visa, et les horaires : les bus circulent environ toutes les demi-heures dans la journée et toutes les heures le vendredi. Pour les passagers de Royal Jordanian, la compagnie assure sa propre City Terminal Shuttle toutes les 30 minutes jusqu'à son terminal près du 7th Circle, pour JOD 4 par passager.",
+    "Les taxis de l'aéroport attendent au trottoir devant les arrivées (porte 2), avec un comptoir à la sortie de la douane. Leurs tarifs sont fixés par la Land Transport Regulatory Commission et affichés aux stations de taxis. Le tableau publié par l'autorité de régulation indique JOD 21,50 jusqu'au centre-ville d'Amman, Jabal Amman et Jabal al-Hussein ; ce tableau est ancien : lisez donc le panneau de la station avant de monter. Les applications de VTC se réservent sur votre téléphone ou à un guichet à la porte 3 des arrivées.",
     "L'aéroport se trouve sur la grande route entre Amman et Aqaba ; une voiture de location prise là vous met donc directement sur l'autoroute du Désert vers le sud, sans devoir d'abord traverser la ville."
    ]
   },
@@ -76,8 +76,8 @@
   {
    "title": "Le Wadi Rum, la mer Morte, Jerash et Madaba sans voiture",
    "paragraphs": [
-    "**[Wadi Rum](jordan/wadi-rum).** JETT n'assure aucune liaison vers le Wadi Rum ; une navette privée (le Rum Bus) et des taxis relient Wadi Musa et le Wadi Rum. Le Rum Bus passe prendre les voyageurs à leur hôtel de Wadi Musa entre 06:00 et 06:30 et arrive au village de Rum vers 09:00, pour JOD 10 par personne ; un taxi coûte JOD 40 par voiture et met environ 2 heures. Les camps organisent aussi des transferts privés pour les 107 km, à un prix convenu au moment où vous réservez la nuit. Arrêtez-vous au centre d'accueil des visiteurs du Wadi Rum, sur la route d'accès, pour payer l'entrée de JOD 5, ou présentez votre Jordan Pass. Les voitures ordinaires s'arrêtent au village de Rum, et la plupart des camps de l'aire protégée viennent vous y chercher en 4x4.",
-    "**La [mer Morte](jordan/dead-sea).** JETT affiche une excursion à la mer Morte parmi ses circuits quotidiens au départ d'Amman, à JOD 10 l'aller simple, mais ne vend aucun départ jusqu'en avril 2027. Sans voiture, prenez un taxi ou une course par application, réservez une excursion à la journée depuis Amman, ou laissez votre hôtel de la mer Morte organiser le transfert. Le site du Baptême se trouve à environ 50 minutes de route d'Amman et à 20 minutes des hôtels de la mer Morte.",
+    "**[Wadi Rum](jordan/wadi-rum).** JETT n'a aucun autocar entre Pétra et le Wadi Rum. Il affiche une ligne Aqaba–Wadi Rum à JOD 5, mais n'y avait aucune place en vente pour décembre 2026 : vérifiez donc sur jett.com.jo pour vos dates. Une navette privée (le Rum Bus) et des taxis relient Wadi Musa et le Wadi Rum. Le Rum Bus passe prendre les voyageurs à leur hôtel de Wadi Musa entre 06:00 et 06:30 et arrive au village de Rum vers 09:00, pour JOD 10 par personne ; un taxi coûte JOD 40 par voiture et met environ 2 heures. Les camps organisent aussi des transferts privés pour les 107 km, à un prix convenu au moment où vous réservez la nuit. Arrêtez-vous au centre d'accueil des visiteurs du Wadi Rum, sur la route d'accès, pour payer l'entrée de JOD 5, ou présentez votre Jordan Pass. Les voitures ordinaires s'arrêtent au village de Rum, et la plupart des camps de l'aire protégée viennent vous y chercher en 4x4.",
+    "**La [mer Morte](jordan/dead-sea).** JETT affiche une excursion à la mer Morte parmi ses circuits quotidiens au départ d'Amman, à JOD 10 l'aller simple, mais n'y avait aucun départ en vente pour décembre 2026. Vérifiez sur jett.com.jo pour vos dates. Sans voiture, prenez un taxi ou une course par application, réservez une excursion à la journée depuis Amman, ou laissez votre hôtel de la mer Morte organiser le transfert. Le site du Baptême se trouve à environ 50 minutes de route d'Amman et à 20 minutes des hôtels de la mer Morte.",
     "**Jerash et Madaba.** [Jerash](jordan/jerash) se trouve à environ 45 km au nord d'Amman et Madaba à environ 35 km au sud, mais aucune des deux n'a de ligne JETT. Une course Careem ou Uber, ou un chauffeur réservé par votre hôtel, est le moyen simple de rejoindre l'une comme l'autre.",
     "**Les wadis pendant la saison des pluies.** De novembre à mars, des crues soudaines peuvent remplir les wadis et fermer des routes, en particulier dans la vallée du Jourdain et le long de la mer Morte. Consultez la météo et les alertes aux crues des autorités avant de vous engager en voiture dans un canyon ou d'y randonner."
    ]
@@ -103,7 +103,7 @@
   },
   {
    "q": "Faut-il louer une voiture en Jordanie ?",
-   "a": "Oui, si votre itinéraire comprend le Wadi Rum, la mer Morte ou la route des Rois, que JETT ne dessert pas. KAYAK affichait à Queen Alia des voitures de catégorie moyenne de USD 12 à 22 par jour."
+   "a": "Oui, si votre itinéraire comprend le Wadi Rum, la mer Morte ou la route des Rois, où JETT n'a aucun autocar sur lequel compter. KAYAK affichait à Queen Alia des voitures de catégorie moyenne de USD 12 à 22 par jour."
   },
   {
    "q": "Combien de temps faut-il pour aller d'Amman à Pétra en voiture ?",
@@ -111,11 +111,11 @@
   },
   {
    "q": "Comment aller de l'aéroport Queen Alia à Amman ?",
-   "a": "Prenez le Sariyah Airport Express jusqu'à la gare routière du nord d'Amman, la City Terminal Shuttle de Royal Jordanian jusqu'au 7th Circle pour JOD 4 si vous avez voyagé avec Royal Jordanian, un taxi de l'aéroport au tarif affiché à la station (environ JOD 15 jusqu'au centre-ville d'Amman, selon l'office du tourisme de Jordanie), ou une voiture par application réservée sur votre téléphone ou au guichet de la porte 3."
+   "a": "Prenez le Sariyah Airport Express jusqu'à la gare routière du nord d'Amman, la City Terminal Shuttle de Royal Jordanian jusqu'au 7th Circle pour JOD 4 si vous avez voyagé avec Royal Jordanian, un taxi de l'aéroport au tarif affiché à la station (JOD 21,50 jusqu'au centre-ville d'Amman selon le tableau de l'autorité de régulation), ou une voiture par application réservée sur votre téléphone ou au guichet de la porte 3."
   },
   {
    "q": "Y a-t-il un bus de Pétra au Wadi Rum ?",
-   "a": "JETT n'assure aucune liaison vers le Wadi Rum ; une navette privée (le Rum Bus) et des taxis relient Wadi Musa et le Wadi Rum. Le Rum Bus passe prendre les voyageurs à leur hôtel de Wadi Musa entre 06:00 et 06:30 et arrive au village de Rum vers 09:00, pour JOD 10 par personne ; un taxi coûte JOD 40 par voiture et met environ 2 heures. Les camps organisent aussi des transferts privés."
+   "a": "JETT n'a aucun autocar entre Pétra et le Wadi Rum ; une navette privée (le Rum Bus) et des taxis relient Wadi Musa et le Wadi Rum. Le Rum Bus passe prendre les voyageurs à leur hôtel de Wadi Musa entre 06:00 et 06:30 et arrive au village de Rum vers 09:00, pour JOD 10 par personne ; un taxi coûte JOD 40 par voiture et met environ 2 heures. Les camps organisent aussi des transferts privés."
   },
   {
    "q": "Peut-on utiliser Uber ou Careem en Jordanie ?",
@@ -240,6 +240,18 @@
   {
    "label": "Wadi Rum Nomads : comment se rendre au Wadi Rum",
    "supports": "Le Rum Bus (Pétra-Wadi Rum) passe prendre les voyageurs à leur hébergement de Wadi Musa entre 06:00 et 06:30 et arrive au bureau du village de Wadi Rum vers 09:00, JOD 10 par personne ; taxi Wadi Musa-Wadi Rum 2 heures, JOD 40 par voiture."
+  },
+  {
+   "label": "Sariyah Express : Airport Express",
+   "supports": "Billet à JOD 3,4 pour les passagers, paiement par Visa possible ; horaires sur la page ; toutes les heures le vendredi."
+  },
+  {
+   "label": "Land Transport Regulatory Commission : tarifs des taxis de l'aéroport (PDF en arabe)",
+   "supports": "Tarif fixe du taxi de l'aéroport : JOD 21,5 jusqu'au centre-ville, Jabal Amman et Jabal al-Hussein ; PDF daté de février 2018."
+  },
+  {
+   "label": "JETT : liste publique des lignes (données des horaires en direct)",
+   "supports": "Lignes Aqaba–Wadi Rum et Wadi Rum–Aqaba (JOD 5), Amman Daily Tours–Dead Sea et Dead Sea–Abdali (JOD 10) ; aucune ligne Pétra–Wadi Rum. Les lignes répertoriées ne confirment pas de départs."
   }
  ],
  "airport": {
@@ -268,14 +280,14 @@
    "caption": "Un taxi jaune à Amman"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "En février 2018, j'ai pris le bus JETT de 06:30 d'Amman à Pétra. C'était un autocar ordinaire et confortable, il a fait un seul arrêt toilettes et il est arrivé au bout d'environ trois heures, assez tôt pour une journée complète sur le site. Deux jours plus tard, j'ai pris le bus de 16:00 pour le retour et j'ai atteint Amman à 19:30. Le premier matin, je suis descendu du bus de l'aéroport et j'ai décidé de faire à pied les quinze minutes jusqu'à mon hôtel. Je n'ai pas réussi à traverser les grands axes et je me suis perdu, et finalement un taxi m'y a conduit pour 2 dinars. Je prendrais le taxi dès l'arrêt de bus."
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

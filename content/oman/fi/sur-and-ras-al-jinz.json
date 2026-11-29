@@ -8,12 +8,12 @@
  "description": "Suunnittele yö Ras al Jinzin kilpikonnille: kävelyjen liput ja ajat, yö suojelualueella tai Surissa, dhow-veistämö, Fath Al Khair ja matkalla Wadi Shab.",
  "searchIntent": "Suunnittele yö Surissa ja Ras al Jinzissä: kilpikonnasuojelualueen liput ja kävelyjen ajat, yöpyminen suojelualueella tai Surissa, dhow-veistämö, Fath Al Khair, Wadi Shab, Bibi Maryam ja Bimmahin vajoama",
  "intro": "Sur on vanha laivanrakennuskaupunki Omanin rannikkotien itäpäässä. Siellä toimii yhä dhow-veistämö, ja vanha majakka kohoaa Al Ayjahin kujien yllä. Noin 35 km sen takana Ras al Hadd on ensimmäinen paikka Arabian niemimaalla, jossa auringonnousun näkee, ja heti sen takana olevalle Ras al Jinzin rannalle viherkilpikonnat nousevat pimeän tultua kaivamaan pesiään. Yksi yö kattaa molemmat: iltapäivä Surissa, kilpikonnakävely klo 21:00 jälkeen, aamunkoiton kävely, jos yövyt suojelualueella, ja rannikkotie takaisin Muscatiin uintipysähdyksellä Wadi Shabissa.",
- "answer": "Varaa yksi yö. Yövy joko suojelualueen omissa huoneissa Ras al Jinzissä, jolloin aamiainen, ilta- ja aamunkoiton kilpikonnakävelyt ja vierailukeskus sisältyvät hintaan, tai Surin kaupungissa. Surista aja iltakävelylle Ras al Haddin ohi, joka on noin 35 km:n päässä Surin keskustasta. Ilman suojelualueen huonetta kilpikonnakävely maksaa turistiaikuisilta (12-vuotiaat ja vanhemmat) OMR 12 ja lapselta OMR 6 (suojelualueen hinnaston mukaan 6–12-vuotiaat); ole suojelualueella viimeistään klo 20:30, kun kävely alkaa klo 21:00. Surin merimuseo Fath Al Khair maksaa OMR 3 vähintään 12-vuotiailta ei-omanilaisilta kävijöiltä. Varaa huone tai kävely ensin suojelualueen varaustoimistosta, koska ilta on koko yön syy.",
+ "answer": "Varaa yksi yö. Yövy mahdollisuuksien mukaan suojelualueen omissa huoneissa Ras al Jinzissä: aamiainen, ilta- ja aamunkoiton kilpikonnakävelyt ja vierailukeskus sisältyvät hintaan, eikä sinun tarvitse ajaa pimeän jälkeen. Surin kaupunki on varavaihtoehto; sieltä iltakävely tarkoittaa noin 35 km:n ajoa suuntaansa Ras al Haddin ohi ja paluuta pimeässä. Ilman suojelualueen huonetta kilpikonnakävely maksaa turistiaikuisilta (12-vuotiaat ja vanhemmat) OMR 12 ja lapselta OMR 6 (suojelualueen hinnaston mukaan 6–12-vuotiaat); ole suojelualueella viimeistään klo 20:30, kun kävely alkaa klo 21:00. Surin merimuseo Fath Al Khair maksaa OMR 3 vähintään 12-vuotiailta ei-omanilaisilta kävijöiltä. Varaa huone tai kävely ensin suojelualueen varaustoimistosta, koska ilta on koko yön syy.",
  "duration": "1 yö: iltapäivä Surissa, kilpikonnat pimeän tultua ja aamunkoitteessa",
  "base": "Ras al Jinzin kilpikonnasuojelualueen omat huoneet tai Surin kaupunki ja ajo Ras al Haddin ohi",
  "season": "Suojelualue järjestää opastettuja kilpikonnakävelyjä joka yö. Sen opastoiminnan johtajan mukaan pesimäkausi kestää kesäkuusta lokakuuhun, ja talven mittaan rannalle nousee vähemmän kilpikonnia. Suojelualue nimeää toukokuusta syyskuuhun parhaaksi ajaksi nähdä poikaset ja kertoo Ras al Haddin sään olevan miellyttävä ympäri vuoden: kesällä keskimäärin 25–36 °C.",
  "cta": "Varaa huone Ras al Jinzin kilpikonnasuojelualueelta tai iltakävely ja huone Surista, ja suunnittele sitten Surin iltapäivä ja paluu rannikkotietä niiden mukaan.",
- "stayText": "Vertaa huoneita kohteissa {places}. Yövy Ras al Jinzissä, jos haluat molemmat kilpikonnakävelyt, tai Surissa, jos haluat kaupungin ja iltakävelyn.",
+ "stayText": "Vertaa huoneita kohteissa {places}. Yövy Ras al Jinzissä, jos haluat molemmat kilpikonnakävelyt etkä halua ajaa pimeässä, tai Surissa, jos haluat kaupungin.",
  "keywords": [
   "Ras al Jinz kilpikonnasuojelualue",
   "Ras al Jinz liput",
@@ -36,7 +36,7 @@
    "title": "Yöpyminen suojelualueella tai Surissa",
    "paragraphs": [
     "**Yövy suojelualueella**, jos kilpikonnat ovat matkan syy. Ras al Jinzin kilpikonnasuojelualueella on 17 omaa ilmastoitua kahden hengen huonetta erillisillä vuoteilla tai parivuoteella ja kaksi kerrossänkyhuonetta sekä 15 ilmastoitua ekotelttaa läheisellä pienellä kukkulalla, kaikissa oma kylpyhuone. Niiden hintoihin sisältyvät aamiaisbuffet, molemmat kilpikonnakävelyt ja vierailukeskus, ja hinnat vaihtelevat sesongin ja viikonpäivän mukaan. Aamunkoiton kävelylle on silloin vain lyhyt matka huoneeltasi.",
-    "**Yövy Surissa**, jos haluat kaupungin ja sen ravintolat tai jos suojelualue on täynnä. Surista ajat klo 21:00 alkavalle kävelylle Ras al Haddin ohi, joka on noin 35 km:n päässä kaupungin keskustasta, ja sen jälkeen takaisin pimeässä, joten aja hitaasti; harva lukija haluaa toistaa ajomatkan vielä klo 05:00 alkavaa kävelyä varten.",
+    "**Yövy Surissa** vain, jos suojelualue on täynnä tai haluat kaupungin ja sen ravintolat. Surista ajat klo 21:00 alkavalle kävelylle Ras al Haddin ohi noin 35 km:n päähän kaupungin keskustasta ja sen jälkeen takaisin pimeässä. Saksa kehottaa välttämään ajamista Muscatin ulkopuolella pimeällä, ja kamelit ja vuohet vaeltavat näille teille, joten aja hyvin hitaasti tai jätä kävely väliin; harva lukija haluaa toistaa ajomatkan vielä klo 05:00 alkavaa kävelyä varten.",
     "[Majoitusoppaamme](oman/where-to-stay-oman) nimeää Surin hotellit hintoineen, ja [seitsemän päivän reitti](oman/oman-7-days) sijoittaa tämän yön Wahiba Sandsin ja Muscatiin palaavan rannikkotien väliin."
    ]
   },
@@ -96,7 +96,7 @@
   },
   {
    "q": "Kannattaako yöpyä suojelualueella vai Surissa?",
-   "a": "Suojelualueella, jos kilpikonnat ovat tulosi syy: aamiainen ja molemmat kävelyt sisältyvät hintaan, ja aamunkoiton kävely alkaa aivan ovesi edestä. Yövy Surissa sen ravintoloiden ja kaupungin vuoksi, ja aja iltakävelylle Ras al Haddin ohi."
+   "a": "Suojelualueella, jos kilpikonnat ovat tulosi syy: aamiainen ja molemmat kävelyt sisältyvät hintaan, ja aamunkoiton kävely alkaa aivan ovesi edestä. Yövy Surissa sen ravintoloiden ja kaupungin vuoksi, mutta silloin iltakävely päättyy paluumatkaan pimeässä, mitä Saksa kehottaa välttämään Muscatin ulkopuolella."
   },
   {
    "q": "Saako kilpikonnia valokuvata?",
@@ -144,7 +144,7 @@
   },
   {
    "name": "Surin kaupunki",
-   "note": "Dhow-kaupunki ravintoloineen; iltakävelylle ajetaan Ras al Haddin ohi."
+   "note": "Dhow-kaupunki ravintoloineen; iltakävely päättyy silloin 35 km:n paluumatkaan pimeässä."
   }
  ],
  "offers": [
@@ -262,6 +262,10 @@
   {
    "label": "Experience Oman (kulttuuriperintö- ja matkailuministeriö): Sur and Wadi Shab tour package",
    "supports": "Kävijät ylittävät suvantoveden kalastajaveneellä ja vaeltavat sitten noin 45 minuuttia päätieltä Wadi Shabin altaalle."
+  },
+  {
+   "label": "Saksan ulkoministeriö (Auswärtiges Amt): Omanin matkustus- ja turvallisuustiedote (saksaksi)",
+   "supports": "Suurempi onnettomuusriski Suur-Muscatin ulkopuolella, etenkin pimeällä, osin vapaasti liikkuvien kamelien vuoksi; kehotus välttää ajamista Muscatin ulkopuolella pimeällä (Stand 29.11.2026)"
   }
  ],
  "airport": {
@@ -296,9 +300,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

@@ -39,11 +39,11 @@
     },
     {
       "title": "Coptic Cairo and the royal mummies at NMEC",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "paragraphs": [
         "Old Cairo grew from **Fustat**, the first Islamic capital of Egypt, founded by ‘Amr ibn al-‘As after the conquest of 640–641. The metro takes you there: Mar Girgis station on line 1 is by the Hanging Church and the church of Saint George. The **Hanging Church** owes its name to its position, built over the ruins of Old Cairo's Roman fort. Inside, three rows of marble columns, a wooden roof shaped like Noah's Ark and an eleventh-century marble pulpit on ten columns frame walls of icons, the oldest from the fifteenth century. It is open daily from 09:00 to 16:00.",
         "Near the church, the **Coptic Museum**, opened in 1910, holds the largest collection of Coptic art in the world: carved wood, icons, illuminated manuscripts and frescoes taken from monasteries and churches. Tickets are EGP 280 for a foreign adult and EGP 140 for a student. The museum is open daily from 09:00 to 17:00. Also in Old Cairo, the **Ben Ezra Synagogue**, the oldest in Egypt, has a hekhal inlaid with mother-of-pearl. Its storeroom, the Cairo Geniza, held documents from 850 years that are now in libraries around the world. The synagogue is open daily from 09:00 to 16:00. The **Mosque of ‘Amr ibn al-‘As**, the first building of Fustat, survives as a twentieth-century reconstruction.",
-        "The **National Museum of Egyptian Civilization (NMEC)**, also in Fustat, tells Egypt's story from prehistory to today. Its **Royal Mummies Gallery** shows the 22 royal mummies moved there from the Egyptian Museum in a televised procession in 2021. Tickets are EGP 550 for a foreign adult and EGP 300 for a student. The museum is open daily from 09:00 to 17:00, and again in the evening from 18:00 to 21:00, with last tickets at 20:00."
+        "The **National Museum of Egyptian Civilization (NMEC)**, also in Fustat, tells Egypt's story from prehistory to today. Its **Royal Mummies Gallery** shows the 22 royal mummies moved there from the Egyptian Museum in a televised procession in 2021. Tickets are EGP 550 for a foreign adult and EGP 300 for a student. The museum is open daily from 09:00 to 17:00, with last tickets at 16:00. On Fridays only, it opens again in the evening from 18:00 to 21:00, with last tickets at 20:00."
       ]
     },
     {
@@ -236,7 +236,7 @@
   "stayProfile": "city",
   "stayText": "Compare stays in {places}. Keep one room for all three nights; the metro and taxis reach the old quarters.",
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "review": {
     "status": "published",
     "notes": [
@@ -251,9 +251,10 @@
       "[Superseded by the 2026-11-28 consistency sweep: its restored rooms were removed again in round 3 (note 9)] Prechecked by Claude (Opus) on 2026-11-28: 95 claims (ok 81, fixed 14, softened 4, removed 3, unverifiable 2, general 12; round 2 rewrote 13 strings); voice rewritten (9 strings split for translation); rooms restored: the four KAYAK rates re-read 28 Nov 2026 (Pension Roma USD 31, Steigenberger El Tahrir USD 76, Kempinski Nile deluxe king USD 147, Longchamps USD 71; CBE USD 1 = EGP 54.9097 of 26 Nov 2026), all-in model = rooms + street breakfasts + metro + Citadel taxi car ticket EGP 25 + sights + 10% (budget 11,893 / mid 20,047 / comfort 32,912 for two); street addresses of Pension Roma, Kempinski and Longchamps dropped from reader copy (KAYAK only; hotel sites unreadable), hotelBases address fields kept for Stay22; open: the locations 'Pension Roma in Downtown' and 'Longchamps in Zamalek' rest on KAYAK only, lunches, dinners and taxi fares stay outside the total (no readable Cairo menu or taxi tariff), Wikalat al-Ghuri dervish show has no schedule, felucca has no operator or price, NMEC evening hours listed without days.",
       "Scope fix 28 November 2026 (precheck round 3): rooms removed under the rule 'Named hotels and whole-trip budgets only where they belong' (english-edition-rules.md, section 15 and section 9). The where-to-sleep paragraph, the budget section, the answer box and the FAQ no longer carry hotel names, KAYAK rates or room subtotals; they link to where-to-stay-egypt. The budget is now the plan's own costs for two foreign adults: sights 5,580 + street breakfasts 60 + metro 40 + Citadel car ticket 25 = EGP 5,705 (about 5,700; 2,852.5 each, shown about 2,850), no buffer. hotelBases are the areas Downtown, Garden City and Zamalek. KAYAK, CBE, H Rewards and Kempinski sources dropped.",
       "Consistency sweep 2026-11-28: confirmed no hotel names or rates in the text; hotelBases are areas; metro fare start date (press-only) removed, the four bands as on cairometro.gov.eg.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes (licences checked on each Commons file page), checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/egypt.md. Blocked, never got around: whc.unesco.org (403), viator.com (403), onda-style bot walls; Sinai, Siwa/Western Desert and Marsa Alam are outside this edition by decision."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes (licences checked on each Commons file page), checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/egypt.md. Blocked, never got around: whc.unesco.org (403), viator.com (403), onda-style bot walls; Sinai, Siwa/Western Desert and Marsa Alam are outside this edition by decision.",
+      "Re-audit fix (Claude, 2026-11-29): EG-05: NMEC evening opening (18:00-21:00) is Friday only and daytime last tickets are at 16:00, per nmec.gov.eg/opening-hours."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   },
@@ -501,6 +502,12 @@
       "url": "https://www.experienceegypt.eg/en/UsefulInfo",
       "supports": "Taxis are required by law to have a working meter; make sure the meter is turned on once you start the ride.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "NMEC: plan your visit (opening hours)",
+      "url": "https://nmec.gov.eg/opening-hours/",
+      "supports": "Saturday to Thursday 09:00-17:00, last ticket 16:00; Friday 09:00-17:00 (last ticket 16:00) and 18:00-21:00 (last ticket 20:00).",
+      "checkedOn": "2026-11-29"
     }
   ],
   "experience": {

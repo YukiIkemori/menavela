@@ -33,7 +33,7 @@
   {
    "title": "Resan som den här budgeten gäller",
    "paragraphs": [
-    "Två vuxna delar ett dubbelrum eller ett rum med två enkelsängar i 7 dagar och 6 nätter, enligt vår rutt [Oman på 7 dagar](oman/oman-7-days). Resan börjar med två nätter i Muscat. Sedan går den inåt landet till Nizwa för två nätter, med en dag uppe på Jebel Shams. Därefter går den österut genom Wadi Bani Khalid till ett läger i Wahiba Sands för en natt, och vidare till Sur för en natt med kvällens sköldpaddsvandring vid Ras al Jinz. Dag 7 passerar kustvägen Wadi Shab och Bimmah Sinkhole på vägen tillbaka till flygplatsen för ett kvällsflyg.",
+    "Två vuxna delar ett dubbelrum eller ett rum med två enkelsängar i 7 dagar och 6 nätter, enligt vår rutt [Oman på 7 dagar](oman/oman-7-days). Resan börjar med två nätter i Muscat. Sedan går den inåt landet till Nizwa för två nätter, med en dag uppe på Jebel Shams. Därefter går den österut genom Wadi Bani Khalid till ett läger i Wahiba Sands för en natt, och vidare till Sur för en natt med kvällens sköldpaddsvandring vid Ras al Jinz. Dag 7 passerar kustvägen Wadi Shab och Bimmah Sinkhole på vägen tillbaka till flygplatsen för ett kvällsflyg. I budget- och mellanklassen sover du i Sur, så vandringen slutar med 35 km bilfärd tillbaka i mörkret, vilket Tyskland avråder från utanför Muscat. Reservatets eget rum, prissatt i komfortklassen, undviker det, och vår rutt på sju dagar övernattar där.",
     "Rumspriserna är de lägsta priserna per natt, inklusive avgifter, för två gäster i ett rum som KAYAK angav för varje hotell den 28 november 2026; priserna för dina datum kommer att skilja sig. Bilen är en SUV, till de lägsta dagspriser som Discover Cars angav för flygplatsen i Muscat samma dag. Samma sida anger det genomsnittliga dagspriset för alla bilar där till USD 42 i januari och USD 50 i december, mot USD 37 över året, så i december och januari kan samma bilar kosta mer. De här SUV:arna behöver inte vara fyrhjulsdrivna. Om du lägger till Jebel Akhdar, boka en fyrhjulsdriven bil eller en elbil, eftersom kontrollstationen i Birkat Al Mouz bara släpper in sådana. För ökenlägret, boka lägrets transfer från landsvägen samtidigt som du bokar natten, eftersom den sista sträckan går på sand; Storbritannien rekommenderar fyrhjulsdrift för körning i öknen. Bensin M91 kostar OMR 0,229 (229 baisa) per liter. [Transportguiden för Oman](oman/transport-oman) går igenom bilen och körningen.",
     "Kanada avråder från icke nödvändiga resor till hela Oman, och andra regeringar avråder från mindre områden. Läs [hälsa och säkerhet](oman/health-and-safety-oman) och din egen regerings råd innan du bokar."
    ]
@@ -54,7 +54,7 @@
   {
    "title": "Mellanklass: ungefär OMR 550 för två",
    "paragraphs": [
-    "Den här prisklassen använder hotellen i vår rutt på sju dagar: kedjehotell i Muscat och Nizwa, ett läger i mellanklass nära Al Wasil och ett stadshotell i Sur, med måltider på restaurang."
+    "Den här prisklassen använder kedjehotell i Muscat och Nizwa, ett läger i mellanklass nära Al Wasil och ett stadshotell i Sur, med måltider på restaurang. Vår [rutt på sju dagar](oman/oman-7-days) övernattar på Ras al Jinz Turtle Reserve i stället för i Sur (från USD 84, med båda vandringarna i priset), vilket blir ungefär OMR 15 mindre för två."
    ],
    "bullets": [
     "**Rum, ungefär OMR 170.** Crowne Plaza Muscat (från USD 58 per natt), Golden Tulip Nizwa (från USD 61), Arabian Oryx Camp nära Al Wasil (från USD 144) och Best Western Sur (från USD 61). Sex nätter blir ungefär USD 443.",
@@ -138,7 +138,7 @@
   },
   {
    "name": "Sur",
-   "note": "1 natt på den här budgetens rutt, för kvällens sköldpaddsvandring: i Sur, eller på Ras Al Jinz Turtle Reserve i komfortklassen."
+   "note": "1 natt på den här budgetens rutt, för kvällens sköldpaddsvandring: i Sur, eller på Ras Al Jinz Turtle Reserve i komfortklassen, vilket sparar bilfärden tillbaka i mörkret."
   }
  ],
  "offers": [],
@@ -233,7 +233,7 @@
   },
   {
    "label": "KAYAK: Ras Al Jinz Turtle Reserve",
-   "supports": "Erbjudanden från USD 84 per natt, per natt inklusive avgifter, 2 gäster, 1 rum."
+   "supports": "Erbjudanden från USD 84 per natt, per natt inklusive avgifter, 2 gäster, 1 rum på Ras Al Jinz Turtle Reserve (uppgifterna lästa 28 november 2026)"
   },
   {
    "label": "Auswärtiges Amt: Oman, rese- och säkerhetsinformation (på tyska)",
@@ -278,6 +278,10 @@
   {
    "label": "Oman Observer: Turistområdet Wadi Shab, vad besökare kan vänta sig nu (25 oktober 2023)",
    "supports": "Beroende på vattennivån tar besökare en båt från parkeringen över vattnet till andra sidan för en symbolisk avgift som inkluderar returen."
+  },
+  {
+   "label": "Tysklands utrikesdepartement: reseråd och säkerhetsråd för Oman (på tyska)",
+   "supports": "Högre olycksrisk utanför Stor-Muscat, särskilt i mörker, delvis på grund av kameler som går fritt; rådet att undvika att köra utanför Muscat i mörker (läget den 29 november 2026)"
   }
  ],
  "airport": {
@@ -304,9 +308,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

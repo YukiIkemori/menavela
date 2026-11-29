@@ -6,7 +6,7 @@
   "title": "Muscat in two days: the Grand Mosque, Mutrah and Old Muscat",
   "description": "Plan two nights in Muscat: the Grand Mosque's morning visiting hours, Mutrah's souq and corniche, Old Muscat's forts and museum, Qurum, and where to stay.",
   "intro": "Muscat is a string of bays between bare brown mountains and the Sea of Oman, and the city's sights sit in three of them. The Sultan Qaboos Grand Mosque stands inland beside the main road into the capital, built of Indian sandstone under a 50-metre dome. Mutrah is the old port, a curving corniche with a souq behind it and a fort above. Old Muscat, a short drive further east, is a small walled cove with the Al Alam Palace, two Portuguese-era forts and the National Museum. Two nights give each of them time and leave the evenings for the corniche, before you head inland to Nizwa or down the coast to Sur.",
-  "answer": "Book two nights in **Mutrah**, for the souq and the corniche on foot, or in **Qurum**, for the beach and the Opera House. Keep one morning for the Grand Mosque: non-Muslim visitors are admitted Saturday to Thursday from 08:30 to 11:00, and entry costs **OMR 8**. Spend the other day in Mutrah and Old Muscat, where the National Museum opens daily from 10:00 and charges tourists **OMR 5**. Use taxis in the city and pick up the hire car for the rest of Oman when you leave. From November to April, add a third night for a boat day to the Daymaniyat Islands.",
+  "answer": "Book two nights in **Mutrah**, for the souq and the corniche on foot, or in **Qurum**, for the beach and the Opera House. Keep one morning for the Grand Mosque: non-Muslim visitors are admitted Saturday to Thursday from 08:30 to 11:00, and entry costs **OMR 8**. Spend the other day in Mutrah and Old Muscat, where the National Museum opens from 10:00 (from 14:00 on Fridays, by its own FAQ) and charges tourists **OMR 5**. Use taxis in the city and pick up the hire car for the rest of Oman when you leave. From November to April, add a third night for a boat day to the Daymaniyat Islands.",
   "duration": "2 nights in Muscat",
   "base": "Mutrah, by the corniche and the souq, or Qurum, by the beach and the Royal Opera House",
   "season": "November to early March is the mild season, with Muscat averaging around 26°C, and the best time to walk the corniche and the old town; from June to August lowland temperatures generally reach 35–45°C, so keep sightseeing to the early morning and the evening.",
@@ -37,7 +37,7 @@
       "title": "Old Muscat: the palace, the forts and the National Museum",
       "paragraphs": [
         "Old Muscat sits around a small harbour. The **Al Alam Palace**, the ceremonial palace with its blue and gold front, faces a broad paved square. **Al Mirani Fort** stands on the rocks above the harbour. It began as a tower, which the Portuguese rebuilt in 1588 into a fortress with gun platforms. Today the fort holds a weapons museum, an open-air theatre and telescopes trained on the ships carved into the rocks. It opens daily from 08:00 to midnight; tickets are sold at the reception desk, and no fee is published, so carry a few rials. Al Jalali Fort, the second Portuguese-era fort, also guards the cove; it is best seen from the water, and the sunset dhow cruises sail past both forts and the palace.",
-        "The **National Museum**, opposite the palace, tells Oman's story from the earliest settlements onwards in 14 galleries with more than 7,000 objects, from maritime instruments to early Islamic manuscripts. The museum opens every day from 10:00 to 18:00, and the ticket desk closes at 17:30. The museum is closed on the first and second days of Eid al-Fitr and Eid al-Adha. Tourists pay OMR 5 by Visa or Mastercard only (no cash), and need ID.",
+        "The **National Museum**, opposite the palace, tells Oman's story from the earliest settlements onwards in 14 galleries with more than 7,000 objects, from maritime instruments to early Islamic manuscripts. The museum opens every day from 10:00 to 18:00, and the ticket desk closes at 17:30. Its own FAQ gives Friday hours of 14:00 to 18:00, so do not plan a Friday morning visit. The museum is closed on the first and second days of Eid al-Fitr and Eid al-Adha. Tourists pay OMR 5 by Visa or Mastercard only (no cash), and need ID.",
         "**Bait Al Zubair**, a family museum opened in 1998, fills several traditional houses with Omani weapons, jewellery, clothing and household objects. It opens Saturday to Thursday from 09:30 to 18:00, and foreign visitors pay OMR 3. Together, the National Museum, the palace square, Al Mirani and Bait Al Zubair fill an afternoon. Old Muscat is about 4 km from Mutrah; take a taxi between the two."
       ]
     },
@@ -182,7 +182,7 @@
   "stayProfile": "city",
   "stayText": "Compare stays in {places}. Keep one base for both nights.",
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "review": {
     "status": "published",
     "notes": [
@@ -193,11 +193,12 @@
       "Daymaniyat: May-October visit ban from the Oman Observer (Environment Authority statement reported) and Ministerial Decision 62/2019 as reported by the Observer; the Environment Authority's own page was not read. Viator offers found through search (viator.com blocks scripts), not checked for meeting point or season.",
       "Airport to city: Mwasalat 1B then 4 is from the National Museum FAQ; fares are left to transport-oman. Mutrah Souq flood of March 2026 from the Observer (29 March 2026).",
       "Food box: mishkak 'such as the Qurum seafront' rests on the Observer's 'beaches and parks' wording, not on a named stall.",
-      "Prechecked by Claude (Opus) on 2026-11-28: 74 claims (ok 47, fixed 15, softened 9, removed 0, unverifiable 0; general 3); voice rewritten; scope rule applied (named hotels removed, hotelBases now areas Mutrah and Qurum); Germany advisory added (auswaertiges-amt.de, Stand 28.11.2026); open: Grand Mosque start time 08:00 (Ministry) vs 08:30 (Diwan site), National Museum hours conflict (nm.gov.om working-hours vs FAQ/Experience Oman), Opera House souq/restaurants from Experience Oman only, link to unwritten where-to-stay-oman.",
+      "Prechecked by Claude (Opus) on 2026-11-28: 74 claims (ok 47, fixed 15, softened 9, removed 0, unverifiable 0; general 3); voice rewritten; scope rule applied (named hotels removed, hotelBases now areas Mutrah and Qurum); Germany advisory added (auswaertiges-amt.de, as of 28 November 2026); open: Grand Mosque start time 08:00 (Ministry) vs 08:30 (Diwan site), National Museum hours conflict (nm.gov.om working-hours vs FAQ/Experience Oman), Opera House souq/restaurants from Experience Oman only, link to unwritten where-to-stay-oman.",
       "Consistency sweep 2026-11-28 (Claude): Grand Mosque now 08:30–11:00 (the mosque’s own site; fee OMR 8 Experience Oman), in the answer and section 1; taxi apps now the shared sentence (Oman Taxi and Otaxi, Experience Oman ways-to-reach, source added); Bait Al Luban on Al Mina Street, Mutrah Corniche (its own site), no Al Bahri Road. FAQ 2 hours also 08:30.",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/oman.md. Unreachable from here, never got around: mwasalat.om (connection reset), nfc.om (proxy 502), rohmuscat.org.om (TLS), visitdubai/Cloudflare-walled pages."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/oman.md. Unreachable from here, never got around: mwasalat.om (connection reset), nfc.om (proxy 502), rohmuscat.org.om (TLS), visitdubai/Cloudflare-walled pages.",
+      "Re-audit fix (Claude, 2026-11-29): National Museum: the museum's working-hours page says daily 10:00-18:00 but its FAQ says Fridays 14:00-18:00; the answer and the Old Muscat paragraph now warn against a Friday morning visit."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   },
@@ -231,8 +232,8 @@
     {
       "label": "The National Museum: FAQ",
       "url": "https://www.nm.gov.om/en/faq",
-      "supports": "Location opposite Al Alam Palace, about 35 km from Muscat International Airport; Mattrah Suq 4 km from the museum; Mwasalat bus 1B then 4 from the airport; airport taxi; payment by Visa and Mastercard only; closed on the first and second days of Eid al-Fitr and Eid al-Adha.",
-      "checkedOn": "2026-11-28"
+      "supports": "Fridays 2pm to 6pm (ticket desk closes at 5:30pm); open all year except the first and second days of Eid al-Fitr and Eid al-Adha",
+      "checkedOn": "2026-11-29"
     },
     {
       "label": "Experience Oman: National Museum",
@@ -333,7 +334,7 @@
     {
       "label": "Auswärtiges Amt: Oman, Reise- und Sicherheitshinweise",
       "url": "https://www.auswaertiges-amt.de/de/service/laender/oman-node/omansicherheit-204160",
-      "supports": "Germany advises against travel to the Musandam exclave on the Strait of Hormuz and the immediate border region with Yemen (Stand 28.11.2026).",
+      "supports": "Germany advises against travel to the Musandam exclave on the Strait of Hormuz and the immediate border region with Yemen (as of 28 November 2026).",
       "checkedOn": "2026-11-28"
     },
     {

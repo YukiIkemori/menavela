@@ -73,7 +73,7 @@
    "title": "Douane : espèces, appareils photo, drones et médicaments",
    "paragraphs": [
     "Vous pouvez faire entrer ou sortir du pays jusqu'à EGP 5 000 en livres égyptiennes. Il n'y a pas de limite pour les devises étrangères, mais vous devez déclarer à l'arrivée tout montant supérieur à USD 10 000 ou à son équivalent ; les sommes dépassant ce montant ne peuvent ressortir que si elles ont été déclarées. Le [guide de l'argent](egypt/money-egypt) traite des cartes, des distributeurs et de la quantité d'espèces à emporter.",
-    "Déclarez à l'arrivée les appareils électroniques de grande valeur et le matériel d'enregistrement. Les drones ne peuvent pas être importés sans autorisation préalable de l'autorité égyptienne de l'aviation civile : la douane les confisque, et leurs propriétaires peuvent être arrêtés et poursuivis. Sans autorisation du ministère des Télécommunications, les téléphones satellites, le matériel radio et les talkies-walkies risquent d'être saisis. Il en va de même pour les drones sous-marins, les télescopes et certains appareils GPS.",
+    "Déclarez à l'arrivée les appareils électroniques de grande valeur et le matériel d'enregistrement. Les drones ne peuvent pas être importés sans autorisation préalable du ministère égyptien de la Défense. Depuis une circulaire douanière de janvier 2026, la douane ne remet un drone à personne sans cette autorisation, voyageurs privés compris. Les drones sans autorisation sont confisqués, et leurs propriétaires peuvent être arrêtés et poursuivis. Pour en faire voler un, il faut en outre un permis distinct du ministère de l'Aviation civile, que vous ne pouvez demander qu'après l'autorisation du ministère de la Défense. Sans autorisation du ministère des Télécommunications, les téléphones satellites, le matériel radio et les talkies-walkies risquent d'être saisis. Il en va de même pour les drones sous-marins, les télescopes et certains appareils GPS.",
     "Transportez les médicaments sur ordonnance dans leur emballage d'origine avec l'ordonnance originale, et pas plus de trois mois de traitement. Les autorités égyptiennes saisissent les médicaments stupéfiants et psychotropes même avec une ordonnance : demandez donc à votre médecin s'il existe des alternatives avant de partir.",
     "En quittant l'Égypte, vous ne pouvez pas exporter d'antiquités, de corail, de coquillages ni de bois pétrifié, même si une boutique vous les a vendus ouvertement."
    ]
@@ -82,7 +82,7 @@
    "title": "Règles sanitaires à la frontière",
    "paragraphs": [
     "L'Égypte exige un certificat de vaccination contre la fièvre jaune des voyageurs âgés de neuf mois ou plus qui arrivent d'un pays à risque de fièvre jaune ou d'Érythrée, du Rwanda, de Somalie, de Tanzanie ou de Zambie, ou qui y ont passé plus de 12 heures en transit ; sans ce certificat, vous pouvez être placé en quarantaine jusqu'à six jours. Si vous arrivez directement d'Europe, aucun certificat n'est nécessaire.",
-    "Les voyageurs arrivant de la République démocratique du Congo, du Kenya, du Niger ou de Syrie doivent présenter une vaccination contre la poliomyélite administrée entre 12 mois et quatre semaines avant l'entrée, inscrite dans le certificat international de vaccination.",
+    "Selon les conseils aux voyageurs de l'Allemagne, les voyageurs arrivant de République démocratique du Congo, du Kenya, du Niger ou de Syrie doivent présenter une vaccination contre la poliomyélite administrée entre 12 mois et quatre semaines avant l'entrée, inscrite dans le certificat international de vaccination. La liste change au gré des épidémies de poliomyélite, et les sources divergent : un avis d'EgyptAir de 2024 citait aussi l'Afghanistan, le Pakistan, le Malawi, le Mozambique et Madagascar, pour les résidents et pour les visiteurs qui y avaient séjourné plus de quatre semaines. Si vous avez séjourné dans un pays où des cas de poliomyélite sont signalés, vérifiez la règle en vigueur auprès de votre compagnie aérienne ou d'une ambassade d'Égypte avant de partir.",
     "Pour les vaccinations recommandées, la chaleur, l'eau et l'assurance voyage, consultez le [guide santé et sécurité](egypt/health-and-safety-egypt)."
    ]
   },
@@ -180,6 +180,18 @@
   {
    "label": "Adventure Travel Trade Association (article de la presse professionnelle) : modification des frais de visa de l'Égypte à partir de janvier 2027",
    "supports": "Article de presse (24 septembre 2026, citant un site d'actualité sur les visas et une circulaire d'agents de voyages égyptiens) faisant état d'une modification des frais de visa d'entrée en Égypte à partir du 1er janvier 2027 ; les tarifs officiels du visa électronique n'avaient pas été mis à jour. Cité uniquement pour l'existence de l'article, et non pour un quelconque montant."
+  },
+  {
+   "label": "Autorité égyptienne des douanes : circulaire de contrôle des importations n° 2 de 2026 (en arabe)",
+   "supports": "Datée du 10 janvier 2026 : la douane ne peut remettre de drones à aucun ministère, organisme, entreprise ou personne privée ou physique, sauf après autorisation du ministère de la Défense ; contrôles renforcés contre l'importation illégale."
+  },
+  {
+   "label": "Ministère de l'Aviation civile : FAQ (en arabe)",
+   "supports": "Pour apporter de l'étranger un drone à usage personnel, faites une demande auprès du ministère de la Défense (mod.gov.eg) ; après son autorisation, demandez un permis de vol de drone au centre de service clientèle du ministère de l'Aviation civile."
+  },
+  {
+   "label": "EgyptAir : exigences sanitaires pour les passagers (avis de 2024)",
+   "supports": "Avis daté du 3 octobre 2024 : pays présentant un risque de poliovirus Afghanistan, Malawi, Mozambique, Pakistan, Madagascar, RD Congo ; les résidents et les visiteurs ayant séjourné plus de 4 semaines doivent recevoir une dose de VPOb ou de VPI entre 4 semaines et 12 mois avant le voyage en Égypte, inscrite sur un certificat international."
   }
  ],
  "airport": {
@@ -211,7 +223,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

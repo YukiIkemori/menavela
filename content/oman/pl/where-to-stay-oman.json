@@ -1,7 +1,7 @@
 {
  "lang": "pl",
  "source": "where-to-stay-oman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Gdzie spać w Omanie",
  "province": "Muscat, Ad-Dachilijja i Asz-Szarkijja",
  "title": "Gdzie spać w Omanie: Muscat, Nizwa, góry, pustynia i Sur",
@@ -69,7 +69,7 @@
   {
    "title": "Sur i Ras al Jinz: miasto dau albo plaża żółwi",
    "paragraphs": [
-    "Sur to dawne miasto stoczniowe wschodniego wybrzeża: stocznia dau z galerią poświęconą temu rzemiosłu oraz uliczki i latarnia morska Al Ayjah. Noc tutaj spędza się dla żółwi zielonych, które składają jaja w Ras al Jinz, za Ras al Hadd, które według Experience Oman leży około 35 km od centrum Suru, więc wybierz między pokojem w mieście a pokojem w samym rezerwacie.",
+    "Sur to dawne miasto stoczniowe wschodniego wybrzeża: stocznia dau z galerią poświęconą temu rzemiosłu oraz uliczki i latarnia morska Al Ayjah. Noc tutaj spędza się dla żółwi zielonych, które składają jaja w Ras al Jinz, za Ras al Hadd; według Experience Oman Ras al Jinz leży około 35 km od centrum Suru, więc wybierz między pokojem w mieście a pokojem w samym rezerwacie. Pokój w rezerwacie oszczędza też jazdy z powrotem do Suru po ciemku po wyjściu o 21:00; Niemcy odradzają jazdę po zmroku poza Muscatem.",
     "W mieście **Sur Hotel** to tani wybór, a **Best Western Sur** (dawny Sur Plaza Hotel) to wybór średniej klasy. **Ras Al Jinz Turtle Reserve** ma własne pokoje w rezerwacie, więc po wieczornej wycieczce wracasz pieszo do łóżka, zamiast jechać po ciemku z powrotem do Suru. Jego cena obejmuje śniadanie w formie bufetu, wyjścia do żółwi wieczorem i o świcie oraz centrum dla zwiedzających, więc pokój w rezerwacie od USD 84 za noc dla dwóch osób wypada korzystnie w porównaniu z pokojem w Surze plus wyjście do żółwi za OMR 12 od dorosłego turysty. [Przewodnik po Surze i Ras al Jinz](oman/sur-and-ras-al-jinz) opisuje oglądanie żółwi, bilety i godziny.",
     "7. dnia nadmorska droga prowadzi cię z Suru z powrotem do Muscatu obok Wadi Shab i zapadliska Bimmah, więc nie potrzebujesz noclegu między nimi."
    ]
@@ -101,7 +101,7 @@
   },
   {
    "q": "Spać w Surze czy w Ras al Jinz?",
-   "a": "W Ras al Jinz, jeśli po wieczornym oglądaniu żółwi chcesz wrócić pieszo do pokoju; w Surze, jeśli chcesz miasta, stoczni dau i tańszego pokoju, za cenę jazdy w każdą stronę za Ras al Hadd, około 35 km od centrum Suru."
+   "a": "W Ras al Jinz, jeśli po wieczornym oglądaniu żółwi chcesz wrócić pieszo do pokoju; w Surze, jeśli chcesz miasta, stoczni dau i tańszego pokoju, za cenę jazdy w każdą stronę za Ras al Hadd do rezerwatu, około 35 km od centrum Suru."
   },
   {
    "q": "Czy Salalah i Musandam są na pętli dla pierwszej podróży?",
@@ -372,6 +372,10 @@
   {
    "label": "KAYAK: Al Bustan Palace, A Ritz-Carlton Hotel",
    "supports": "Oferty od USD 237 za noc, cena za noc z opłatami, 2 gości, 1 pokój; 5 gwiazdek; u stóp gór Al Hajar, z widokiem na Morze Omańskie, na ponad pół mili plaży; 250 pokoi i apartamentów; w pobliżu m.in. Muzeum Narodowe i Bait Al Zubair."
+  },
+  {
+   "label": "Niemieckie Federalne Ministerstwo Spraw Zagranicznych: zalecenia dotyczące podróży i bezpieczeństwa w Omanie (po niemiecku)",
+   "supports": "Wyższe ryzyko wypadków poza aglomeracją Muscatu, zwłaszcza po ciemku, częściowo z powodu swobodnie wędrujących wielbłądów; zalecenie, by poza Muscatem nie jeździć po zmroku (stan na 29 listopada 2026)"
   }
  ],
  "airport": {
@@ -398,9 +402,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

@@ -1,7 +1,7 @@
 {
  "lang": "sv",
  "source": "dubai-stopover",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Guide till en stopover i Dubai",
  "province": "Dubai",
  "title": "Stopover i Dubai: vad som ryms på några timmar, en natt eller två",
@@ -28,7 +28,7 @@
    "paragraphs": [
     "Om du bara byter flyg och stannar i transitområdet passerar du inte passkontrollen och behöver inget visum. Storbritannien påpekar att ditt pass då måste vara giltigt i minst tre månader efter transitdatumet.",
     "För att åka in till stan måste du resa in i Förenade Arabemiraten. Dubai Airports räknar upp de pass som får ett kostnadsfritt visum vid ankomst: bland andra pass från Storbritannien, Irland, USA, Kanada, Australien, Nya Zeeland, Japan, Sydkorea, Singapore, Malaysia, Kina, Hongkong, Ryssland, Schweiz, Norge, Island och EU-länderna. Du fyller inte i något innan du flyger. Den som har ett av de här passen och ett biometriskt pass kan använda Smart Gates i passkontrollen, och passet måste vara giltigt i minst sex månader från den dag du anländer. Vistelsen är 30 eller 90 dagar beroende på nationalitet, långt mer än en stopover kräver; vår [guide till inresa](uae/entry-uae) ger regeln för varje pass och tullgränserna.",
-    "Resenärer med andra pass behöver ett visum innan de landar. För en stopover har Förenade Arabemiraten två transitvisum, ett för 48 timmar, som är gratis, och ett för 96 timmar, som kostar AED 50. Bara flygbolag med säte i Förenade Arabemiraten kan ordna dem, och de måste göra det före din resa, så fråga Emirates, flydubai eller Etihad när du bokar. Du behöver ett pass som är giltigt i tre månader för 48-timmarsvisumet eller sex månader för 96-timmarsvisumet, och en biljett för vidareresa till ett tredje land. Inget av visumen kan förlängas.",
+    "Resenärer med andra pass behöver ett visum innan de landar. För en stopover har Förenade Arabemiraten två transitvisum, ett för 48 timmar och ett för 96 timmar. 48-timmarsvisumet har ingen statlig avgift och 96-timmarsvisumet en statlig avgift på AED 50, men flygbolaget lägger till en egen avgift. Emirates tar till exempel US$10 och US$49, och bara för passagerare som flyger vidare med Emirates. Bara flygbolag med säte i Förenade Arabemiraten kan ordna de här visumen, och de måste göra det före din resa, så fråga Emirates, flydubai eller Etihad när du bokar. Emirates ber dig ansöka minst fyra arbetsdagar innan du landar. Räkna med ett pass som är giltigt i sex månader. Emirates kräver sex månader för båda visumen, och Dubais immigrationsmyndighet för 96-timmarsvisumet, även om regeringsportalen anger tre månader för 48-timmarsvisumet. Du behöver också en biljett för vidareresa till ett tredje land. Inget av visumen kan förlängas.",
     "Sedan den regionala konflikten som började i början av 2026 avråder Tyskland från icke nödvändiga resor till Förenade Arabemiraten. Storbritannien gör inte det, men varnar för inställda flyg och stängt luftrum med kort varsel, vilket betyder mest för en passagerare som har en anslutning att hinna med. Läs vår [guide till hälsa och säkerhet](uae/health-and-safety-uae) innan du planerar tid i stan, och ha ditt flygbolags app i telefonen för ändringar av flyget vidare."
    ]
   },
@@ -263,6 +263,14 @@
   {
    "label": "Diyanet (Turkiet): religiösa dagar 2027",
    "supports": "Beräknad kalender: ramadan 1448 börjar 8 februari 2027; eid al-fitr 9 mars 2027; eid al-adha 16 maj 2027."
+  },
+  {
+   "label": "Emirates: visuminformation för Förenade Arabemiraten (transitvisum)",
+   "supports": "Transitvisum för 48 timmar US$10 och för 96 timmar US$49 inklusive moms, gäller för resor med Emirates-biljetter vidare från Dubai, kan inte förlängas; passet giltigt i minst sex månader; ansökan online minst fyra internationella arbetsdagar före ankomsten; avgifterna återbetalas inte."
+  },
+  {
+   "label": "GDRFA Dubai: utfärdande av transitvisum för 96 timmar",
+   "supports": "AED 50 plus flygbolagets (förmedlarens) serviceavgift; pass eller resedokument giltigt i minst sex månader; inga hinder för att resa in i landet."
   }
  ],
  "airport": {
@@ -289,8 +297,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

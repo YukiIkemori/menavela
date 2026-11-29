@@ -1,7 +1,7 @@
 {
  "lang": "no",
  "source": "solo-female-travel-uae",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Alene som kvinne i Emiratene",
  "province": "De forente arabiske emirater",
  "title": "Alene som kvinne i Emiratene: drosjer, metro, klær, utesteder og hjelp",
@@ -69,7 +69,7 @@
    "title": "Hvis noe skjer: loven og numrene du bør lagre",
    "paragraphs": [
     "Hvis du blir overfalt, er dette de juridiske fakta du bør kjenne før du anmelder det. En mann som blir dømt for voldtekt, risikerer livsvarig fengsel, men loven i Emiratene legger en tung bevisbyrde på offeret for å vise at sexen ikke var frivillig, særlig hvis hun hadde drukket eller kjente gjerningspersonen. Hvis sexen anses som frivillig, kan begge likevel bli straffeforfulgt for sex utenfor ekteskapet. Canada advarer om at lokale myndigheter kanskje ikke reagerer tilstrekkelig på anmeldelser av seksuell vold og trakassering, og at myndighetene i Emiratene har pågrepet kvinner som har anmeldt seksuelle overgrep. Kontakt ambassaden eller konsulatet ditt i tillegg til politiet; FCDO har lister over engelsktalende advokater, oversettere og tolker i Emiratene.",
-    "Sykehus kan nekte behandling uten reiseforsikring eller midler til å betale, så sjekk forsikringen din før du flyr; guiden vår om helse og sikkerhet dekker forsikring. Lagre disse numrene før du lander."
+    "I en nødsituasjon må sykehusenes akuttmottak behandle deg uansett forsikring. Annen behandling kan bli nektet uten forsikring eller midler til å betale, så sjekk forsikringen din før du flyr; guiden vår om helse og sikkerhet dekker forsikring. Lagre disse numrene før du lander."
    ],
    "bullets": [
     "**999:** politi, i hele Emiratene.",
@@ -180,6 +180,14 @@
   {
    "label": "RTA: Dubai Bus",
    "supports": "Bussene har en egen kvinneavdeling, en avdeling beregnet på kvinner, barn og familier; gå på gjennom fremre dør og av gjennom bakre, kvinner og barn kan gå av gjennom fremre dør."
+  },
+  {
+   "label": "Dubai Health Authority: standarder for legevakt og akuttmottak (2022)",
+   "supports": "Avsnitt 5.13: pasienter skal få øyeblikkelig akuttbehandling uavhengig av helseforsikringsselskapenes nettverk av institusjoner; 5.14.1(b): pasienter på nivå 1 og nivå 2 skal stabiliseres umiddelbart før betalingen avklares."
+  },
+  {
+   "label": "Helsedepartementet i Abu Dhabi: alle pasienter skal få akuttbehandling uansett forsikringsstatus (11. desember 2019)",
+   "supports": "Institusjonene må behandle akutte tilfeller uansett pasientenes forsikringsstatus eller forsikringens gyldighet, og det er strengt forbudt å nekte akuttbehandling på grunn av forsikringens gyldighet eller manglende helseforsikring."
   }
  ],
  "airport": {
@@ -206,9 +214,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

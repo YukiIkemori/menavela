@@ -1,14 +1,14 @@
 {
  "lang": "da",
  "source": "morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Marokko på 7 dage",
  "province": "Marrakech-Safi, Drâa-Tafilalet og Fès-Meknès",
  "title": "Marokko på 7 dage: Marrakech, Sahara ved Merzouga og Fès",
  "description": "Syv dage og seks nætter fra Marrakech over Det Høje Atlas til en ørkenlejr ved Merzouga og videre til Fès: nætterne, ørkenturen og riaderne.",
  "searchIntent": "Planlæg syv dage i Marokko fra Marrakech til Fès med en nat i Sahara ved Merzouga: nætter, ørkentur, hoteller og hvad du skal se hver dag",
  "intro": "Syv dage er nok til Marokkos to store medinaer og en nat i Sahara, hvis du rejser i én retning. Du lander i Marrakech, krydser Det Høje Atlas ad Tizi n'Tichka-passet til kasbaherne i syd, sover en nat undervejs på det stop, som arrangøren fastlægger, og derefter i en lejr mellem klitterne i Erg Chebbi ved [Merzouga](morocco/merzouga-and-the-sahara), og slutter i [Fès](morocco/fes), hvorfra du flyver hjem. De tre dage på vejen er rejsens kerne, og de er nemmest at booke som én tur.",
- "answer": "Book seks nætter: to i Marrakech, to på en tredages ørkentur fra Marrakech til Fès og to i Fès, og flyv så hjem fra Fès på dag 7. Turen dækker nat 3 og 4: en nat undervejs på det stop, som arrangøren fastlægger, og en nat i en ørkenlejr ved Merzouga. Book først en flybillet ind til Marrakech (RAK) og hjem fra Fès (FEZ) og derefter turen; en fælles tredages tur fra Marrakech til Fès er opført fra cirka USD 312 pr. person på TourRadar. I Marrakech koster almindelig entré til Jardin Majorelle MAD 170, og haven sælger kun billetter online. For to personer, der deler værelse, koster de syv dage cirka MAD 20.900 på stedet, cirka MAD 10.500 pr. person: turen, fire nætter i riad, lufthavnstaxaen i Marrakech, entréerne i Marrakech, måltider alle dage, et SIM-kort hver og en buffer på 10%. Fly og transporten til lufthavnen i Fès kommer oveni.",
+ "answer": "Book seks nætter: to i Marrakech, to på en tredages ørkentur fra Marrakech til Fès og to i Fès, og flyv så hjem fra Fès på dag 7. Turen dækker nat 3 og 4: en nat undervejs på det stop, som arrangøren fastlægger, og en nat i en ørkenlejr ved Merzouga. Merzouga og dens ørkenlejre ligger inden for det 20 km brede bælte langs den algeriske grænse, hvor Canada fraråder alle rejser; andre regeringer vurderer det anderledes, så tjek dit eget lands rejsevejledning, din rejseforsikring og lejrens nøjagtige placering, før du booker. Book først en flybillet ind til Marrakech (RAK) og hjem fra Fès (FEZ) og derefter turen; en fælles tredages tur fra Marrakech til Fès er opført fra cirka USD 312 pr. person på TourRadar. I Marrakech koster almindelig entré til Jardin Majorelle MAD 170, og haven sælger kun billetter online. For to personer, der deler værelse, koster de syv dage cirka MAD 20.900 på stedet, cirka MAD 10.500 pr. person: turen, fire nætter i riad, lufthavnstaxaen i Marrakech, entréerne i Marrakech, måltider alle dage, et SIM-kort hver og en buffer på 10%. Fly og transporten til lufthavnen i Fès kommer oveni.",
  "duration": "7 dage / 6 nætter: Marrakech 2, ørkentur 2 (en nat undervejs, derefter en ørkenlejr ved Merzouga), Fès 2",
  "base": "Nat 1–2 i medinaen i Marrakech; nat 3 undervejs på det stop, som arrangøren fastlægger, og nat 4 i en lejr i Erg Chebbi-klitterne, begge på turen; nat 5–6 i medinaen i Fès",
  "season": "Bedst fra marts til maj og fra september til november. Om sommeren er dagene meget varme i ørkenen, og om vinteren er nætterne i lejren kolde, og der kan falde sne på Tizi n'Tichka.",
@@ -303,7 +303,7 @@
   },
   {
    "label": "Canadas regering (travel.gc.ca): rejsevejledning for Marokko",
-   "supports": "Canada fraråder alle rejser inden for 20 km fra den algeriske grænse."
+   "supports": "Undgå alle rejser inden for 20 km fra grænsen til Algeriet (militær tilstedeværelse, ustabil sikkerhed, den nøjagtige grænse er svær at finde); grænsen er lukket."
   }
  ],
  "airport": {
@@ -334,8 +334,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

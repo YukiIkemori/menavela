@@ -1,7 +1,7 @@
 {
  "lang": "no",
  "source": "northern-morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Nord-Marokko på 7 dager",
  "province": "Tanger-Tétouan-Al Hoceïma, Fès-Meknès og Rabat-Salé-Kénitra",
  "title": "Nord-Marokko på 7 dager: Tanger, Chefchaouen, Fès, Volubilis og Rabat",
@@ -33,7 +33,7 @@
   {
    "title": "Dag 1: Tanger, Grand Socco og Kasbahen",
    "paragraphs": [
-    "**Dag 1 – ankomst til Tanger.** Ta drosje fra Ibn Battouta lufthavn inn til byen, og avtal prisen før du kjører. Fra ferjehavnen Tanger Med, utenfor byen, går det drosjer, busser og tog inn til Tanger. Sett fra deg bagasjen, gå til **Grand Socco**, den store plassen ved foten av Kasbah-murene, og gå opp gjennom de kalkede smugene i medinaen til **Kasbahen**, festningen som rager over den.",
+    "**Dag 1 – ankomst til Tanger.** Ta drosje fra Ibn Battouta lufthavn inn til byen, og avtal prisen før du kjører. Fra ferjehavnen Tanger Med, utenfor byen, går det drosjer og ALSA-busser inn til Tanger fra sjøterminalen. Havnen har også en jernbanestasjon, men sjekk hos ONCF om det går tog på din dato før du regner med det. Sett fra deg bagasjen, gå til **Grand Socco**, den store plassen ved foten av Kasbah-murene, og gå opp gjennom de kalkede smugene i medinaen til **Kasbahen**, festningen som rager over den.",
     "**Kasbah-museet for middelhavskulturer** holder til i det gamle Dar el-Makhzen, sultanens palass på østsiden av Kasbahen, bygd i 1737–1738 rundt et gårdsrom med en stor hage. De arkeologiske og etnografiske samlingene forteller historien om Tanger og Middelhavet. Museet er åpent hver dag fra 10:00 til 18:00 unntatt tirsdag, og voksne over 18 år betaler MAD 30. Avslutt dagen med en myntete på **Café Hafa**, der Sean Connery og Rolling Stones en gang drakk sin. Overnatting i Tanger, natt 1.",
     "Hvis du lander tidlig, kan du ta drosje ut til **Kapp Spartel** og **Herkules-grottene**, som er hogd inn i granitten på odden der den møter Atlanterhavet."
    ]
@@ -199,7 +199,7 @@
   },
   {
    "label": "Havnemyndigheten i Tanger Med: passasjerer",
-   "supports": "Drosje-, buss- og togforbindelser til og fra Tanger; jernbanestasjon og busstasjon ved ferjeterminalen."
+   "supports": "Drosje-, buss- og togforbindelser oppført for fotpassasjerer til og fra Tanger; jernbanestasjon og busstasjon ved ferjeterminalen (ingen aktuell togavgang bekreftet)."
   },
   {
    "label": "CTM: Tanger–Chefchaouen med buss",
@@ -352,6 +352,10 @@
   {
    "label": "Dar El Kebira, Rabat: restaurant",
    "supports": "Restaurant i Rue des Consuls, 1 Impasse Belghazi, medinaen i Rabat; fullt måltid (forrett, hovedrett, dessert) 300 dh; tajine med kalv eller kylling med svisker og mandler."
+  },
+  {
+   "label": "Tanger Med Passagers: ankomst til Tanger Med",
+   "supports": "Fotpassasjerer tar skyttelbussen til sjøterminalen for tollkontroll; videre med drosje eller med ALSA-bybuss fra sjøterminalen."
   }
  ],
  "airport": {
@@ -382,8 +386,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

@@ -1,7 +1,7 @@
 {
  "lang": "it",
  "source": "cairo",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Il Cairo",
  "province": "Il Cairo",
  "title": "Il Cairo: Cairo islamica, Cairo copta e i musei in tre notti",
@@ -49,7 +49,7 @@
    "paragraphs": [
     "La Vecchia Cairo nacque da **Fustat**, la prima capitale islamica d'Egitto, fondata da ‘Amr ibn al-‘As dopo la conquista del 640–641. Ci si arriva in metropolitana: la stazione Mar Girgis della linea 1 si trova vicino alla Chiesa Sospesa e alla chiesa di San Giorgio. La **Chiesa Sospesa** deve il suo nome alla sua posizione, perché fu costruita sopra le rovine del forte romano della Vecchia Cairo. All'interno, tre file di colonne di marmo, un soffitto di legno a forma di arca di Noè e un pulpito di marmo dell'XI secolo su dieci colonne fanno da cornice a pareti di icone, le più antiche del XV secolo. È aperta tutti i giorni dalle 09:00 alle 16:00.",
     "Vicino alla chiesa, il **Museo Copto**, inaugurato nel 1910, custodisce la più grande collezione di arte copta del mondo: legni intagliati, icone, manoscritti miniati e affreschi provenienti da monasteri e chiese. I biglietti costano EGP 280 per un adulto straniero e EGP 140 per uno studente. Il museo è aperto tutti i giorni dalle 09:00 alle 17:00. Sempre nella Vecchia Cairo, la **Sinagoga di Ben Ezra**, la più antica d'Egitto, ha un hekhal intarsiato di madreperla. Il suo deposito, la Genizah del Cairo, conservava documenti di 850 anni che oggi si trovano in biblioteche di tutto il mondo. La sinagoga è aperta tutti i giorni dalle 09:00 alle 16:00. La **Moschea di ‘Amr ibn al-‘As**, il primo edificio di Fustat, sopravvive come ricostruzione del XX secolo.",
-    "Il **Museo Nazionale della Civiltà Egizia (NMEC)**, anch'esso a Fustat, racconta la storia dell'Egitto dalla preistoria a oggi. La sua **Galleria delle Mummie Reali** espone le 22 mummie reali trasferite qui dal Museo Egizio con una processione trasmessa in televisione nel 2021. I biglietti costano EGP 550 per un adulto straniero e EGP 300 per uno studente. Il museo è aperto tutti i giorni dalle 09:00 alle 17:00 e di nuovo la sera dalle 18:00 alle 21:00, con gli ultimi biglietti alle 20:00."
+    "Il **Museo Nazionale della Civiltà Egizia (NMEC)**, anch'esso a Fustat, racconta la storia dell'Egitto dalla preistoria a oggi. La sua **Galleria delle Mummie Reali** espone le 22 mummie reali trasferite qui dal Museo Egizio con una processione trasmessa in televisione nel 2021. I biglietti costano EGP 550 per un adulto straniero e EGP 300 per uno studente. Il museo è aperto tutti i giorni dalle 09:00 alle 17:00, con gli ultimi biglietti alle 16:00. Solo il venerdì riapre la sera dalle 18:00 alle 21:00, con gli ultimi biglietti alle 20:00."
    ]
   },
   {
@@ -346,6 +346,10 @@
   {
    "label": "Experience Egypt (Ente egiziano per il turismo): informazioni utili",
    "supports": "Per legge i taxi devono avere un tassametro funzionante; assicuratevi che il tassametro venga acceso quando inizia la corsa."
+  },
+  {
+   "label": "NMEC: pianificate la vostra visita (orari di apertura)",
+   "supports": "Dal sabato al giovedì 09:00-17:00, ultimo biglietto alle 16:00; venerdì 09:00-17:00 (ultimo biglietto alle 16:00) e 18:00-21:00 (ultimo biglietto alle 20:00)."
   }
  ],
  "airport": {
@@ -386,15 +390,15 @@
    "caption": "La Moschea di Muhammad Ali sulla Cittadella"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "Nel febbraio 2010 ho lasciato il mio tour per un giorno e ho girato a piedi per la Vecchia Cairo. Le chiese sono sul lato est della stazione. Ho chiesto a un poliziotto delle strade sul lato ovest, e mi ha risposto che erano sporche ma sicure. Erano povere e piene di mosche, con il pesce venduto nelle bacinelle in pieno caldo, e ovunque la gente è stata cordiale con me. Più tardi, su un taxi con tassametro preso per attraversare la città, il tassametro è stato fermato, l'autista ha continuato a chiedere mance e la corsa è durata un'ora e mezza. Il taxi che un albergo ha chiamato per il ritorno ha impiegato 40 minuti ed è costato circa un terzo.",
   "alt": "Una strada della Vecchia Cairo con negozi chiusi dipinti di blu e uomini seduti davanti a un caffè"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

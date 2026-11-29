@@ -1,14 +1,14 @@
 {
  "lang": "fr",
  "source": "morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Le Maroc en 7 jours",
  "province": "Marrakech-Safi, Drâa-Tafilalet et Fès-Meknès",
  "title": "Le Maroc en 7 jours : Marrakech, le Sahara à Merzouga et Fès",
  "description": "Sept jours et six nuits de Marrakech à Fès par le Haut Atlas et un camp dans le désert à Merzouga : les nuits, le circuit dans le désert et les riads.",
  "searchIntent": "Préparer sept jours au Maroc de Marrakech à Fès avec une nuit dans le Sahara à Merzouga : nuits, circuit dans le désert, hôtels et visites de chaque jour",
  "intro": "Sept jours suffisent pour les deux grandes médinas du Maroc et une nuit dans le Sahara, à condition de voyager dans un seul sens. Vous atterrissez à Marrakech, franchissez le Haut Atlas par le col du Tizi n'Tichka jusqu'aux kasbahs du sud, dormez une nuit sur la route, à l'étape que fixe l'organisateur, puis dans un camp au milieu des dunes de l'Erg Chebbi à [Merzouga](morocco/merzouga-and-the-sahara), et terminez à [Fès](morocco/fes), d'où vous rentrez en avion. Les trois jours sur la route sont le cœur du voyage, et le plus simple est de les réserver en un seul circuit.",
- "answer": "Réservez six nuits : deux à Marrakech, deux pendant un circuit de trois jours dans le désert de Marrakech à Fès, et deux à Fès, puis rentrez en avion depuis Fès le jour 7. Le circuit couvre les nuits 3 et 4 : une nuit sur la route à l'étape que fixe l'organisateur et une nuit dans un camp du désert à Merzouga. Réservez d'abord un vol multidestination avec arrivée à Marrakech (RAK) et départ de Fès (FEZ), puis le circuit ; un circuit partagé de trois jours de Marrakech à Fès est proposé à partir d'environ USD 312 par personne sur TourRadar. À Marrakech, l'entrée standard du jardin Majorelle coûte MAD 170, et les billets sont vendus uniquement en ligne. Pour deux personnes partageant une chambre, les sept jours coûtent environ MAD 20 900 sur place, soit environ MAD 10 500 par personne : le circuit, quatre nuits en riad, le taxi de l'aéroport à Marrakech, les billets d'entrée à Marrakech, les repas de chaque jour, une carte SIM chacun et une marge de 10 %. Les vols et le transfert jusqu'à l'aéroport de Fès sont en sus.",
+ "answer": "Réservez six nuits : deux à Marrakech, deux pendant un circuit de trois jours dans le désert de Marrakech à Fès, et deux à Fès, puis rentrez en avion depuis Fès le jour 7. Le circuit couvre les nuits 3 et 4 : une nuit sur la route à l'étape que fixe l'organisateur et une nuit dans un camp du désert à Merzouga. Merzouga et ses campements du désert se trouvent dans la bande de 20 km le long de la frontière algérienne où le Canada déconseille tout voyage ; les autres gouvernements ont des avis différents : vérifiez donc les conseils de votre propre gouvernement, votre assurance voyage et l'emplacement exact du campement avant de réserver. Réservez d'abord un vol multidestination avec arrivée à Marrakech (RAK) et départ de Fès (FEZ), puis le circuit ; un circuit partagé de trois jours de Marrakech à Fès est proposé à partir d'environ USD 312 par personne sur TourRadar. À Marrakech, l'entrée standard du jardin Majorelle coûte MAD 170, et les billets sont vendus uniquement en ligne. Pour deux personnes partageant une chambre, les sept jours coûtent environ MAD 20 900 sur place, soit environ MAD 10 500 par personne : le circuit, quatre nuits en riad, le taxi de l'aéroport à Marrakech, les billets d'entrée à Marrakech, les repas de chaque jour, une carte SIM chacun et une marge de 10 %. Les vols et le transfert jusqu'à l'aéroport de Fès sont en sus.",
  "duration": "7 jours / 6 nuits : Marrakech 2, circuit dans le désert 2 (une nuit sur la route, puis un camp du désert à Merzouga), Fès 2",
  "base": "Nuits 1 et 2 dans la médina de Marrakech ; nuit 3 sur la route à l'étape que fixe l'organisateur et nuit 4 dans un camp dans les dunes de l'Erg Chebbi, toutes deux pendant le circuit ; nuits 5 et 6 dans la médina de Fès",
  "season": "Idéal de mars à mai et de septembre à novembre. En été, les journées sont très chaudes dans le désert, et en hiver les nuits au camp sont froides, avec de la neige possible sur le Tizi n'Tichka.",
@@ -303,7 +303,7 @@
   },
   {
    "label": "Gouvernement du Canada (voyage.gc.ca) : conseils aux voyageurs pour le Maroc",
-   "supports": "Le Canada déconseille tout voyage à moins de 20 km de la frontière algérienne."
+   "supports": "Éviter tout voyage à moins de 20 km de la frontière avec l'Algérie (présence militaire, situation sécuritaire instable, tracé exact de la frontière difficile à repérer) ; la frontière est fermée."
   }
  ],
  "airport": {
@@ -334,8 +334,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

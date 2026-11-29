@@ -6,7 +6,7 @@
  "title": "Morocco in 14 days: imperial cities, the Sahara and Essaouira",
  "description": "Fourteen days and thirteen nights: Rabat, Chefchaouen, Fes with Meknes and Volubilis, the Merzouga dunes, Marrakech and two nights by the sea in Essaouira.",
  "intro": "Two weeks is enough to cross Morocco once without rushing its best parts. This route keeps the line of our ten-day trip, from the Atlantic capital through the blue town of Chefchaouen and Fes to the Sahara and Marrakech, and spends the four extra days where they change the trip most: a third night in Fes for the Roman city of Volubilis and imperial Meknes, two nights on the Atlantic in Essaouira, and a last night in Marrakech before the flight. Fly in to Casablanca and out of Marrakech. Days 7 to 9 are the long drive across the Atlas, by desert tour from Fes, with a driver or in a hire car.",
- "answer": "Book thirteen nights: Rabat one, Chefchaouen two, Fes three, two on a three-day desert tour from Fes to Marrakech, Marrakech two, Essaouira two and Marrakech one more before the flight. The tour covers nights 7 and 8: a camp in the Erg Chebbi dunes at Merzouga, then a night on the road west at the stop the operator sets. Fly in to Casablanca (CMN) and home from Marrakech (RAK) on day 14. Book the tour first; a shared one is listed from about USD 274 per person on TourRadar. The CTM coach from Marrakech to Essaouira starts at MAD 205 one way. For two people sharing, the trip costs about MAD 30,000 before flights, about MAD 15,000 per person, with mid-range rooms, the shared tour, the coaches, tickets, meals, a SIM card each and a 10% buffer. The car or tour for the Volubilis day, the meals in Essaouira, the airport train to Rabat and the Chefchaouen–Fes leg are extra.",
+ "answer": "Book thirteen nights: Rabat one, Chefchaouen two, Fes three, two on a three-day desert tour from Fes to Marrakech, Marrakech two, Essaouira two and Marrakech one more before the flight. The tour covers nights 7 and 8: a camp in the Erg Chebbi dunes at Merzouga, then a night on the road west at the stop the operator sets. Merzouga and its desert camps lie inside the 20 km band along the Algerian border where Canada advises against all travel; other governments differ, so check your own government's advice, your travel insurance and the camp's exact location before you book. Fly in to Casablanca (CMN) and home from Marrakech (RAK) on day 14. Book the tour first; a shared one is listed from about USD 274 per person on TourRadar. The CTM coach from Marrakech to Essaouira starts at MAD 205 one way. For two people sharing, the trip costs about MAD 30,000 before flights, about MAD 15,000 per person, with mid-range rooms, the shared tour, the coaches, tickets, meals, a SIM card each and a 10% buffer. The car or tour for the Volubilis day, the meals in Essaouira, the airport train to Rabat and the Chefchaouen–Fes leg are extra.",
  "duration": "14 days / 13 nights: Rabat 1, Chefchaouen 2, Fes 3, desert tour 2 (Merzouga camp, then a night on the road), Marrakech 2, Essaouira 2, Marrakech 1",
  "base": "Rabat night 1; Chefchaouen nights 2–3; Fes nights 4–6; desert tour nights 7–8 (a camp at Merzouga, then a night on the road at the stop the operator sets); Marrakech nights 9–10; Essaouira nights 11–12; Marrakech night 13.",
  "season": "Spring and autumn suit the whole route: Visit Morocco, the national tourist office, gives April to June and September to October for Rabat and Chefchaouen, and March to May and September to November for Marrakech. Summers in Marrakech and the desert are very hot, and winter can be rainy in the north. Essaouira can be visited all year, with a mild, sunny climate.",
@@ -165,7 +165,7 @@
   {
    "name": "Riad of The Light",
    "address": "31 Derb Assebane, Quartier Larrousse, Marrakech 40000, Morocco",
-   "note": "Nights 9–10, and again for night 13: a riad with a terrace in the medina, near the Marrakech Museum and the Ben Youssef Mosque, about USD 70 a night for two on booking sites.",
+   "note": "Nights 9–10: a riad with a terrace in the medina, near the Marrakech Museum and the Ben Youssef Mosque, about USD 70 a night for two on booking sites. This button searches those two nights only. Night 13 is a separate one-night booking: search this riad again, or another one, for that night.",
    "hotel": true,
    "nights": 2
   },
@@ -264,7 +264,7 @@
   "morocco-14-days-6"
  ],
  "publishedAt": "2026-11-28",
- "modifiedAt": "2026-11-28",
+ "modifiedAt": "2026-11-29",
  "food": [
   {
    "name": "Chicken pastilla",
@@ -619,8 +619,8 @@
   {
    "label": "Government of Canada (travel.gc.ca): Morocco travel advice",
    "url": "https://travel.gc.ca/destinations/morocco",
-   "supports": "Avoid all travel within 20 km of the border with Algeria; avoid non-essential travel to Western Sahara.",
-   "checkedOn": "2026-11-28"
+   "supports": "Avoid all travel within 20 km of the border with Algeria (military presence, unstable security, the exact border is hard to locate); the border is closed; avoid non-essential travel to Western Sahara, and all travel to its border regions.",
+   "checkedOn": "2026-11-29"
   },
   {
    "label": "Riad Baladin, Essaouira: home page",
@@ -660,9 +660,11 @@
    "Marrakech appears twice on the route (nights 9–10 and 13) with one hotelBases entry (nights 2) whose note names night 13; the route map shows Marrakech with 3 nights and Essaouira as an out-and-back road leg.",
    "Viator offers are the products already reviewed in morocco-10-days, fes and essaouira (search results only; viator.com not opened). Route-map coordinates for Essaouira, Volubilis and Meknes are approximate town-centre values from the writer, not OSM nodes; the others are copied from the ten-day map.",
    "Independent verification 2026-11-28 (a checker that did not write the guide; skills menavela-precheck-english and menavela-review-english applied to this guide only): 122 claims in the ledger (ok 63, general 59; 34 of them are sentences identical to ones verified today in morocco-10-days, essaouira and fes and carry that evidence). Fixed: the TourRadar price for the Volubilis day (a tour seller's page, read under a Black Friday banner) is removed from the text and the budget; Les Matins Bleus (KAYAK only) is replaced by Riad Baladin, whose own site gives the address 9 Rue Sidi Magdoul, ten rooms and double rooms from EUR 78; budget recalculated (rooms USD 715 x 10.031 + EUR 156 x 10.9949 = MAD 8,887; tour 5,497; getting around 1,200; tickets 1,400; food 10,320; subtotal 27,304; with 10% 30,034, shown as about MAD 30,000); 'the coach is slower than a car' dropped (CTM's route page gives an implausible 8 hours; no coach time is printed); advisory paragraph rewritten from the four governments' pages read today (UK: parts of Western Sahara only; Canada: 20 km from the Algerian border; Germany: Western Sahara and the immediate Algerian border region; France: extra vigilance); Imlil walk reworded to what Kasbah du Toubkal's page states. Earlier notes about Les Matins Bleus and TourRadar t/284661 are superseded.",
-   "Still open: the budget leaves out four costs and says so (the car or tour for the Volubilis day, meals in Essaouira, the airport train, the Chefchaouen-Fes leg); the shared desert tour price (USD 274) is TourRadar's regular listed price, the same figure the reviewed morocco-10-days, morocco-trip-cost and merzouga guides use (on 2026-11-28 the page showed USD 243 as a sale price beside it); meals in Chefchaouen and Fes are priced from a Marrakech menu, as in morocco-10-days; Riad Baladin's rate page does not say whether tax and breakfast are included. Viator offers are the products reviewed in morocco-10-days, fes and essaouira (search snippets only; viator.com not opened). Route map: Essaouira, Volubilis and Meknes now use OpenStreetMap coordinates (relation/2821038, way/175612028, node/1544541381 Bab Mansour); map rendered and viewed in en, pl and de. Photos: six, each opened; Commons pages checked for warning templates; caption 1 no longer says 'at sunset'. Editorial score by the checker against briefs/editor.md: 8.5 (no fresh worker was available for a blind score)."
+   "Still open: the budget leaves out four costs and says so (the car or tour for the Volubilis day, meals in Essaouira, the airport train, the Chefchaouen-Fes leg); the shared desert tour price (USD 274) is TourRadar's regular listed price, the same figure the reviewed morocco-10-days, morocco-trip-cost and merzouga guides use (on 2026-11-28 the page showed USD 243 as a sale price beside it); meals in Chefchaouen and Fes are priced from a Marrakech menu, as in morocco-10-days; Riad Baladin's rate page does not say whether tax and breakfast are included. Viator offers are the products reviewed in morocco-10-days, fes and essaouira (search snippets only; viator.com not opened). Route map: Essaouira, Volubilis and Meknes now use OpenStreetMap coordinates (relation/2821038, way/175612028, node/1544541381 Bab Mansour); map rendered and viewed in en, pl and de. Photos: six, each opened; Commons pages checked for warning templates; caption 1 no longer says 'at sunset'. Editorial score by the checker against briefs/editor.md: 8.5 (no fresh worker was available for a blind score).",
+   "Re-audit fix (Claude, 2026-11-29): Canada's 20 km Algerian-border warning (Merzouga and its camps) added to the short answer, so it comes before the first desert booking button; readers told to check the camp's exact location.",
+   "Re-audit fix (Claude, 2026-11-29): hotelBases[3].note now says its button covers nights 9-10 only and night 13 needs its own one-night booking (a sixth base row would break the 14 overlays; proposed for the next translation round)."
   ],
-  "factCheckedOn": "2026-11-28",
+  "factCheckedOn": "2026-11-29",
   "photosApprovedOn": "2026-11-28",
   "offersCheckedOn": "2026-11-28"
  }

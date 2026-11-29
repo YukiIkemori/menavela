@@ -478,3 +478,49 @@ site blocks scripts): no change since 2026-11-28. Live checks: see the publish P
   Authority's Jordan River page (checked 2026-11-29): Sunday to Thursday 08:30-18:00, last admission 16:30; Friday
   08:30-16:00, last admission 14:30; Saturday closed. The Jordan Tourism Board's longer hours are named as outdated.
   Overlays refreshed in 14 languages, prechecked independently, marked reviewed and published again.
+
+## 2026-11-29 Codex independent re-audit fixes
+
+Claude verified Codex's re-audit (pinned 5bdb8c9e) against primary sources on 2026-11-29 and fixed the English only;
+the 14 overlays of the changed strings still need refreshing (translate -> precheck -> review). Shared-file proposals:
+`.work/reaudit/jordan-shared.md`.
+
+- JO-1 (fixed): entry-jordan Allenby hours now the Israel Airports Authority's (Sun-Thu 08:00-18:30, Fri 08:00-15:30,
+  Saturday closed, arrive 3 h before closing); Wadi Araba now IAA times (06:30-20:00, Fri-Sat 08:00-20:00, Israel
+  time, arrive 30 min before closing); one line on the winter one-hour clock difference; FAQ 3 and `season` say both
+  northern crossings close Saturday. No other Jordan guide repeats crossing hours.
+- JO-2 (fixed): stay on arrival is three months, stamped at the border (MoI news, UK, Canada), in entry-jordan
+  (answer, s0, s2, FAQ 0), money-jordan s1 and first-trip-jordan s5; the old JOD 40 two-month police extension is gone.
+  Entry tables (site/entry-table.json, site/entry-americas.json) proposed, not edited.
+- JO-3 (fixed): wadi-rum answer and s3 now plan from the camp's start time (Wadi Rum Nomads 09:30 check-in, 10:00
+  departure, leave Wadi Musa by about 07:00, late-cancel/no-show terms).
+- JO-4 (fixed): Turkish and Lebanese passports visa-free (RJ); e-visa issued on payment, JOD 40 / 60 two-entry /
+  120 six-month multiple (MoI e-visa page); the Israel/West Bank return now points to the two-entry visa.
+- JO-5 (fixed): "JETT runs no Wadi Rum service" -> no Petra-Wadi Rum coach (transport, first-trip, 7- and 10-day);
+  transport notes JETT's listed Aqaba-Wadi Rum route; Dead Sea "through April 2027" limited to December 2026 in
+  transport, dead-sea and day-trips (JETT sells about a month ahead).
+- JO-6 (fixed): wadi-rum offers[1] title/fit: the camp night and dinner are an upgrade on Viator 173531P1 (audit
+  evidence; viator.com not opened).
+- JO-7 (fixed): airport taxi JOD 21.50 to downtown (LTRC fixed-fare table, PDF of 2018, board at the stand is the
+  check) and Sariyah JOD 3.40 with Visa (operator) in amman, transport, money, first-trip; Amman budget JOD 134 for two.
+- JO-8 (fixed): jordan-10-days day 9 states RSCN's minimum age of 18 for the wet trails, with the Dead Sea day as the
+  alternative.
+- JO-9 (fixed as a stated conflict): petra s3 gives PDTRA's JOD 10 (activity page) vs JOD 15 (fee list) for the
+  Treasury viewpoints and a check at the Visitor Centre.
+- Advisories (Yuki's rule): health-and-safety's four-government table re-read against UK, Germany (unchanged since
+  29.10.2026) and Canada (Zarqa/Mafraq non-essential): still accurate; no change.
+- Open: Wadi Rum entry fee is JOD 5 on MoTA's fee list and JOD 7 on Wadi Rum Nomads' page; jordan-7-days uses JOD 7,
+  the other guides JOD 5. RJ's entry rules still show the old one-month stay for UK passports.
+
+### Re-audit translation (2026-11-29)
+
+- Changed strings translated into all 14 languages from the re-audit English (`translation_batch.py --since`), then a
+  full independent review per language (every changed record read against the English) and cross-language sweeps for
+  31 patterns (`.work/translations/BRIEF-rv.md`): Oman "they must arrive" = visitors, the 35 km belongs to Ras al Jinz,
+  "asks" ≠ "requires", "lists no" ≠ "does not require", the third night covers all three Turkish coast items, the beach
+  signs "on the day" = the day of your visit, sentence order of inserted warnings.
+- Late English edits (Istanbul age 9, JETT, Palace in Motion, first-trip-oman OMR 420/839, Wadi Rum Nomads 09:30)
+  in a second round, read by a second agent.
+- Source notes: German "Stand dd.mm.yyyy" in English notes is now "as of <date>"; the internal "Re-audit 2026-11-29:"
+  label was removed from notes in all 15 languages.
+- translation_check passes with no errors; overlays marked reviewed, then published.

@@ -1,7 +1,7 @@
 {
  "lang": "sv",
  "source": "solo-female-travel-uae",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Resa ensam som kvinna i Förenade Arabemiraten",
  "province": "Förenade Arabemiraten",
  "title": "Ensam kvinna i Förenade Arabemiraten: taxi, tunnelbana, klädsel, nattliv, hjälp",
@@ -69,7 +69,7 @@
    "title": "Om något händer: lagen och numren att spara",
    "paragraphs": [
     "Om du utsätts för ett övergrepp är detta de juridiska fakta du bör känna till innan du anmäler det. En man som döms för våldtäkt riskerar livstids fängelse, men lagen i Förenade Arabemiraten lägger en tung bevisbörda på offret att visa att sexet inte var frivilligt, särskilt om hon hade druckit eller kände förövaren. Om sexet bedöms vara frivilligt kan båda personerna ändå åtalas för sex utanför äktenskapet. Kanada varnar för att de lokala myndigheterna kanske inte agerar tillräckligt vid anmälningar om sexuellt våld och trakasserier, och att emiratiska myndigheter har frihetsberövat kvinnor som anmält sexuella övergrepp. Kontakta din ambassad eller ditt konsulat liksom polisen; FCDO listar engelsktalande advokater, översättare och tolkar i Förenade Arabemiraten.",
-    "Sjukhus kan neka vård utan reseförsäkring eller möjlighet att betala, så kontrollera ditt försäkringsskydd innan du flyger; vår guide om hälsa och säkerhet tar upp försäkring. Spara de här numren innan du landar."
+    "Vid en nödsituation måste sjukhusens akutmottagningar behandla dig oavsett din försäkring. Annan vård kan nekas utan försäkring eller möjlighet att betala, så kontrollera ditt försäkringsskydd innan du flyger; vår guide om hälsa och säkerhet tar upp försäkring. Spara de här numren innan du landar."
    ],
    "bullets": [
     "**999:** polis, i hela Förenade Arabemiraten.",
@@ -180,6 +180,14 @@
   {
    "label": "RTA: Dubai Bus",
    "supports": "Bussarna har en separat avdelning för kvinnor, en särskild del för kvinnor, barn och familjer; stig på genom framdörren och av genom bakdörren, kvinnor och barn får gå av genom framdörren."
+  },
+  {
+   "label": "Dubai Health Authority: standarder för akutvård och akutmottagningar (2022)",
+   "supports": "Avsnitt 5.13: patienter måste få akut vård omedelbart oavsett försäkringsbolagens vårdnätverk; 5.14.1(b): patienter på nivå 1 och nivå 2 måste stabiliseras omedelbart innan betalningsfrågan reds ut."
+  },
+  {
+   "label": "Department of Health Abu Dhabi: alla patienter ska få akut vård oavsett försäkringsstatus (11 december 2019)",
+   "supports": "Vårdinrättningarna måste behandla akuta fall oavsett patientens försäkringsstatus eller försäkringens giltighet och har strängt förbud mot att neka akut vård på grund av sjukförsäkringens giltighet eller avsaknad av sjukförsäkring."
   }
  ],
  "airport": {
@@ -206,9 +214,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

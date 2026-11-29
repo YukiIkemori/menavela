@@ -1,7 +1,7 @@
 {
  "lang": "pl",
  "source": "solo-female-travel-uae",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Samotna podróż kobiety po ZEA",
  "province": "Zjednoczone Emiraty Arabskie",
  "title": "Samotna podróż kobiety po ZEA: taksówki, metro, strój, wieczorne wyjścia i pomoc",
@@ -69,7 +69,7 @@
    "title": "Jeśli coś się stanie: prawo i numery do zapisania",
    "paragraphs": [
     "Jeśli zostaniesz napadnięta, oto fakty prawne, które warto znać, zanim to zgłosisz. Mężczyźnie skazanemu za gwałt grozi dożywocie, ale prawo ZEA nakłada na ofiarę wysoki ciężar dowodu, że stosunek nie był dobrowolny, zwłaszcza jeśli piła alkohol lub znała sprawcę. Jeśli stosunek zostanie uznany za dobrowolny, każda z osób nadal może zostać oskarżona o seks poza małżeństwem. Kanada ostrzega, że lokalne władze mogą nie reagować właściwie na zgłoszenia przemocy seksualnej i nękania oraz że władze emirackie zatrzymywały kobiety, które zgłosiły napaść seksualną. Skontaktuj się nie tylko z policją, ale też ze swoją ambasadą lub konsulatem; FCDO prowadzi listę anglojęzycznych prawników, tłumaczy pisemnych i ustnych w ZEA.",
-    "Szpitale mogą odmówić leczenia bez ubezpieczenia podróżnego lub możliwości zapłaty, więc przed lotem sprawdź swoje ubezpieczenie; nasz poradnik o zdrowiu i bezpieczeństwie opisuje ubezpieczenie. Zapisz te numery, zanim wylądujesz."
+    "W nagłym wypadku szpitalne oddziały ratunkowe muszą cię przyjąć niezależnie od twojego ubezpieczenia. Innego leczenia mogą ci odmówić, jeśli nie masz ubezpieczenia ani możliwości zapłaty, więc przed lotem sprawdź swoje ubezpieczenie; nasz poradnik o zdrowiu i bezpieczeństwie opisuje ubezpieczenie. Zapisz te numery, zanim wylądujesz."
    ],
    "bullets": [
     "**999:** policja, w całych ZEA.",
@@ -180,6 +180,14 @@
   {
    "label": "RTA: autobusy w Dubaju",
    "supports": "Autobusy mają osobny przedział dla kobiet, wydzieloną część dla kobiet, dzieci i rodzin; wsiada się przednimi drzwiami, a wysiada tylnymi, kobiety i dzieci mogą wysiadać przednimi drzwiami."
+  },
+  {
+   "label": "Urząd Zdrowia Dubaju (DHA): standardy usług pomocy doraźnej i oddziałów ratunkowych (2022)",
+   "supports": "Punkt 5.13: pacjenci muszą otrzymać natychmiastową pomoc w nagłych wypadkach niezależnie od sieci placówek ubezpieczycieli zdrowotnych; 5.14.1(b): pacjenci poziomu 1 i poziomu 2 muszą zostać natychmiast ustabilizowani, zanim zostanie wyjaśniona kwestia płatności."
+  },
+  {
+   "label": "Departament Zdrowia Abu Zabi: wszyscy pacjenci otrzymają pomoc w nagłych wypadkach niezależnie od ubezpieczenia (11 grudnia 2019)",
+   "supports": "Placówki muszą leczyć przypadki nagłe niezależnie od statusu lub ważności ubezpieczenia pacjenta i mają surowy zakaz odmawiania pomocy w nagłych wypadkach z powodu ważności lub braku ubezpieczenia zdrowotnego."
   }
  ],
  "airport": {
@@ -206,9 +214,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

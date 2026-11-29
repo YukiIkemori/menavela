@@ -33,7 +33,7 @@
    "title": "Veksle penger",
    "paragraphs": [
     "Amerikanske dollar og euro er de letteste valutaene å veksle. Store banker, vekslingskontorer og de fleste hoteller veksler penger, og det finnes vekslingsskranker på flyplassene og ved landegrensene. Unngå vekslere på gaten. Deklarer kontanter og verdisaker til en verdi av mer enn JOD 10 000 på tollvesenets skjema for grenseoverskridende deklarasjon når du kommer.",
-    "Visumet for én innreise koster JOD 40, betalt i jordanske dinarer, og gir et opphold på én måned. Flyplassene har vekslingsskranker og minibanker, og ifølge Tyskland godtas vanligvis også kort. Bruker du ikke Jordan Pass, bør du ta ut eller veksle de JOD 40 før du stiller deg i køen. [Innreiseguiden](jordan/entry-jordan) forklarer når Jordan Pass erstatter visumgebyret."
+    "Visumet for én innreise koster JOD 40, betalt i jordanske dinarer. Besøkende får nå et opphold på tre måneder, stemplet ved grensen. Flyplassene har vekslingsskranker og minibanker, og ifølge Tyskland godtas vanligvis også kort. Bruker du ikke Jordan Pass, bør du ta ut eller veksle de JOD 40 før du stiller deg i køen. [Innreiseguiden](jordan/entry-jordan) forklarer når Jordan Pass erstatter visumgebyret."
    ]
   },
   {
@@ -54,7 +54,7 @@
    "title": "Hva du betaler kontant",
    "paragraphs": [
     "**Utreiseavgift:** JOD 10 i kontanter ved alle landegrenser når du reiser ut; det er ingen avgift på flyplassene.",
-    "**Taxi:** gule taxier har taksameter, som ikke alltid brukes etter kl. 23:00; hvite servicetaxier deles med andre og kjører vanligvis faste ruter. På Queen Alia-flyplassen er taxitakstene fastsatt av Land Transport Regulatory Commission og slått opp ved holdeplassene; Jordan Tourism Board oppgir turen til sentrum av Amman til omtrent JOD 15 og 30 til 45 minutter. Jordan Tourism Board oppgir prisen for Sariyah Airport Express-bussen til JOD 3, så ha små dinarsedler til den første turen. [Transportguiden](jordan/transport-jordan) tar for seg bussene og taxiene mellom byene.",
+    "**Taxi:** gule taxier har taksameter, som ikke alltid brukes etter kl. 23:00; hvite servicetaxier deles med andre og kjører vanligvis faste ruter. På Queen Alia-flyplassen er taxitakstene fastsatt av Land Transport Regulatory Commission og slått opp ved holdeplassene; tabellen myndigheten har publisert, oppgir JOD 21,50 til sentrum av Amman, Jabal Amman og Jabal al-Hussein, men det er taksten ved holdeplassen som gjelder. Sariyah Airport Express-bussen koster JOD 3,40 og tar Visa-kort; ha likevel små dinarsedler. [Transportguiden](jordan/transport-jordan) tar for seg bussene og taxiene mellom byene.",
     "**Suker, gatemat og små butikker:** kontanter i dinarer, helst små sedler.",
     "**Bøter:** ifølge Storbritannia gir politiet forelegg på stedet på JOD 15 til 150 for trafikkforseelser."
    ]
@@ -134,7 +134,7 @@
   },
   {
    "label": "Storbritannias utenriksdepartement (FCDO): innreiseregler for Jordan",
-   "supports": "Utreiseavgift på JOD 10 i kontanter ved alle landegrenser; vanligvis minibanker ved grensen."
+   "supports": "Utreiseavgift på JOD 10 i kontanter ved alle landegrenser; vanligvis minibanker ved grensen. Besøksvisum for én innreise JOD 40, gyldig i 3 måneder; kan forlenges på nettet med opptil 6 måneder; HIV-test for opphold over 30 dager."
   },
   {
    "label": "Canadas myndigheter: reiseråd for Jordan",
@@ -167,6 +167,18 @@
   {
    "label": "Jordan Tourism Board: flyplasser",
    "supports": "Queen Alia internasjonale lufthavn 35 km sør for Amman; taxi til sentrum av Amman omtrent 30-45 minutter og omtrent JOD 15; skyttelbusser hver halvtime. Billett med Sariyah-bussen JOD 3."
+  },
+  {
+   "label": "Jordans innenriksdepartement: opphold på tre måneder gis ved grensen (nyhet, arabisk)",
+   "supports": "Utlendinger som reiser inn ved grensestasjonene, får et midlertidig opphold på tre måneder i stedet for én måned, registrert i passet ved grensen, unntatt dem som reiser inn på arbeidsvisum; tidligere én måned pluss en forlengelse på to måneder på en politistasjon."
+  },
+  {
+   "label": "Sariyah Express: Airport Express",
+   "supports": "Billett JOD 3,4 for passasjerer, betaling med Visa mulig; rutetabell på siden; hver time på fredager."
+  },
+  {
+   "label": "Land Transport Regulatory Commission: drosjepriser fra flyplassen (arabisk PDF)",
+   "supports": "Fast drosjepris fra flyplassen JOD 21,5 til Stor-Amman (sentrum, Jabal Amman, Jabal al-Hussein og andre bydeler), JOD 19 til Sahab, Khirbet, Naour, Yadouda og Marj al-Hamam; PDF datert februar 2018."
   }
  ],
  "airport": {
@@ -198,7 +210,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

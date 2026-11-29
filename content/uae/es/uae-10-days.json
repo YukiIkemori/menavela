@@ -1,7 +1,7 @@
 {
  "lang": "es",
  "source": "uae-10-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Los EAU en diez días",
  "province": "Dubái, Sharjah, Ras Al Khaimah y Abu Dabi",
  "title": "Los EAU en 10 días: Dubái, Ras Al Khaimah, Abu Dabi y Al Ain",
@@ -54,13 +54,13 @@
    "title": "Día 7: el autobús directo a Abu Dabi",
    "paragraphs": [
     "RAKTA tiene un autobús directo de Al Dhait a Abu Dabi a las **09:00, las 13:00 y las 17:00** por **AED 50**. Visit Ras Al Khaimah calcula unas 2,5 a 3 horas de viaje, que recorre toda la costa pasando por Dubái, así que con el de las 09:00 estarás en Abu Dabi como muy tarde a primera hora de la tarde. En Abu Dabi, toma un taxi hasta la Corniche.",
-    "Pasea por el paseo marítimo de la Corniche a última hora de la tarde y visita **Qasr Al Hosn**, el fuerte a partir del cual creció Abu Dabi, abierto hasta las 20:00 (desde las 14:00 los viernes); la entrada al fuerte cuesta AED 31,5 para adultos, y los menores de 18 años entran gratis. Por la noche, toma un taxi hasta Qasr Al Watan, el palacio presidencial, para el espectáculo de luces Palace in Motion a las 20:00, de unos 15 minutos; el espectáculo solo cuesta desde AED 25 para adultos. La [guía de Abu Dabi](uae/abu-dhabi) trata Saadiyat, la isla de Yas y una visita completa a Qasr Al Watan. Duerme en Abu Dabi, noche 7."
+    "Pasea por el paseo marítimo de la Corniche a última hora de la tarde y visita **Qasr Al Hosn**, el fuerte a partir del cual creció Abu Dabi, abierto hasta las 20:00 (desde las 14:00 los viernes); la entrada al fuerte cuesta AED 31,5 para adultos, y los menores de 18 años entran gratis. Por la noche, toma un taxi hasta Qasr Al Watan, el palacio presidencial, para el espectáculo de luces Palace in Motion, que suele empezar a las 20:00 y dura unos 15 minutos; el espectáculo solo cuesta desde AED 25 para adultos. No hay espectáculo durante el Ramadán ni en las fiestas islámicas, así que comprueba la fecha. La [guía de Abu Dabi](uae/abu-dhabi) trata Saadiyat, la isla de Yas y una visita completa a Qasr Al Watan. Duerme en Abu Dabi, noche 7."
    ]
   },
   {
    "title": "Día 8: el Louvre y la Gran Mezquita",
    "paragraphs": [
-    "Toma un taxi a la isla de Saadiyat para el **Louvre Abu Dhabi** cuando abre, a las 10:00, y procura que el día 8 no caiga en lunes, cuando el museo está cerrado. **Los menores de 18 años entran gratis** y las entradas de adulto se venden en la propia web del museo. Las salas están bajo la cúpula plateada de Jean Nouvel, de 180 metros de ancho y formada por 7.850 estrellas en ocho capas, que deja caer sobre las salas de abajo dibujos de luz solar en movimiento. Cierra a las 20:00 los sábados, domingos, martes y miércoles, y a las 22:00 los jueves y viernes.",
+    "Toma un taxi a la isla de Saadiyat para el **Louvre Abu Dhabi** cuando abre, a las 10:00, y procura que el día 8 no caiga en lunes, cuando el museo está cerrado. **Los menores de 18 años entran gratis** y las entradas de adulto se venden en la propia web del museo. Las salas están bajo la cúpula plateada de Jean Nouvel, de 180 metros de ancho y formada por 7.850 estrellas en ocho capas, que deja caer sobre las salas de abajo dibujos de luz solar en movimiento. El museo indica que las galerías cierran a las 18:30 de martes a jueves y a las 20:30 de viernes a domingo; consulta el horario de tu fecha en su web.",
     "Después de comer, ve a la **Gran Mezquita Sheikh Zayed** hacia las 16:00 con tu pase de acceso en línea, y quédate hasta después de la puesta de sol. Los visitantes de fuera de los EAU pagan **AED 10**, y todos los días hay visitas guiadas gratuitas sin reserva. De sábado a jueves la mezquita abre de 09:00 a 20:30. Los viernes abre de 09:00 a 11:30 y de 14:30 a 20:30. El Ramadán tiene su propio horario. Lleva ropa larga y holgada hasta los tobillos; las mujeres se cubren el pelo. Duerme en Abu Dabi, noche 8."
    ]
   },
@@ -432,6 +432,10 @@
   {
    "label": "Experience Abu Dhabi (DCT Abu Dhabi): Bait Al Gahwa en Qasr Al Hosn",
    "supports": "Entrada general AED 31,5 para adultos (18 años o más), gratuita para menores de 18 años; una sola entrada cubre Qasr Al Hosn, la House of Artisans y Bait Al Gahwa."
+  },
+  {
+   "label": "Louvre Abu Dhabi: visítanos",
+   "supports": "Abierto de 10:00 a medianoche; las galerías y exposiciones cierran a las 18:30 entre semana y a las 20:30 de viernes a domingo; la cúpula sigue abierta hasta medianoche, última entrada a las 23:00; cerrado los lunes; menores de 18 años gratis. (Nuestro programa de descarga recibió un 403; se leyó a través de un servicio de resumen y de la lectura de la nueva auditoría. El listado del DCT en abudhabiculture.ae todavía indica 20:00 y 22:00.)"
   }
  ],
  "airport": {
@@ -462,9 +466,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

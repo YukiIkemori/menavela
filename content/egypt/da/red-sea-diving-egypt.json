@@ -1,7 +1,7 @@
 {
  "lang": "da",
  "source": "red-sea-diving-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Dykning i Det Røde Hav i Egypten",
  "province": "Det Røde Hav",
  "title": "Dykning i Det Røde Hav i Egypten: Hurghada, Safaga, Marsa Alam og safaribåde",
@@ -102,7 +102,7 @@
    "paragraphs": [
     "Et dekret fra 2025 hæver afgifterne til USD 10 for Giftun-øerne og USD 15 for Dolphin House, men ikrafttrædelsen er udskudt til midten af december 2026, så spørg bådfirmaet, hvilken afgift der gælder på din dato, og om den er med i prisen. En safaribåd kan opkræve afgifterne til havparker og havn om bord, sådan som Master Liveaboards gør.",
     "Køb en dykkerforsikring ud over en rejseforsikring med sygedækning og hjemtransport, og dyk ikke dybere end dybdegrænsen i din police: går du dybere, bortfalder dækningen. Trykkamre betjener fastlandskysten i Hurghada (to), El Gouna, Safaga og Marsa Alam. Hajangreb er sjældne, men de er sket i Det Røde Hav, så følg dykkercentrets anvisninger. Tag snitsår fra koraller alvorligt, da de let bliver betændte, og bræk eller tag aldrig koraller: Egypten beskytter dem og straffer skader. Vores [guide om sundhed og sikkerhed](egypt/health-and-safety-egypt) dækker hospitaler, forsikring og alarmnumrene.",
-    "Planlæg flyet hjem efter dit sidste dyk. Divers Alert Network anbefaler mindst 12 timer mellem et enkelt dyk uden dekompressionsstop og et fly og mindst 18 timer efter flere dages gentagne dyk, så en uges dykning slutter med en tør dag ved poolen eller en snorkeltur."
+    "Planlæg flyet hjem efter dit sidste dyk. For dykkere uden symptomer anbefaler Divers Alert Network mindst 12 timer mellem et enkelt dyk uden dekompressionsstop og et fly. Efter mere end ét dyk på en dag eller flere dages dykning anbefaler organisationen mindst 18 timer, og efter dyk, der krævede dekompressionsstop, mindst 24 timer. En almindelig bådtur har to dyk, så regn med 18 timer. Den enkleste plan er en tør sidste dag ved poolen eller en snorkeltur."
    ]
   },
   {
@@ -148,7 +148,7 @@
   },
   {
    "q": "Hvor længe skal jeg vente med at flyve efter dykning?",
-   "a": "Divers Alert Network anbefaler mindst 12 timer efter et enkelt dyk uden dekompressionsstop og mindst 18 timer efter flere dages dykning, så hold den sidste dag før dit fly fri for dyk."
+   "a": "Hvis du ikke har symptomer, anbefaler Divers Alert Network mindst 12 timer efter et enkelt dyk uden dekompressionsstop, mindst 18 timer efter to eller flere dyk på en dag eller flere dages dykning og mindst 24 timer efter dyk med dekompressionsstop. En bådtur med to dyk kræver 18 timer, så hold den sidste dag før dit fly fri for dyk."
   }
  ],
  "food": [],
@@ -208,7 +208,7 @@
   },
   {
    "label": "Divers Alert Network: retningslinjer for at flyve efter dykning",
-   "supports": "Et overfladeinterval på mindst 12 timer anbefales efter et enkelt dyk uden dekompressionsstop og på 18 timer efter flere dages gentagne dyk; betydeligt længere efter dyk med obligatorisk dekompression."
+   "supports": "For dykkere uden symptomer: mindst 12 timer efter et enkelt dyk uden dekompressionsstop; mindst 18 timer efter flere dyk pr. dag eller flere dages dykning; mindst 24 timer efter dyk, der kræver dekompressionsstop."
   },
   {
    "label": "Master Liveaboards: Brothers, Daedalus og Elphinstone",
@@ -277,6 +277,10 @@
   {
    "label": "France Diplomatie: Jordanie, sécurité",
    "supports": "Opdateret 30. oktober 2026: rejser til byen Aqaba og omegn frarådes, medmindre der er en tvingende grund."
+  },
+  {
+   "label": "Divers Alert Network: medicinsk guide for rejsende, snorkling og dykning",
+   "supports": "Dykkere uden symptomer på trykfaldssyge (DCI): overfladeinterval før flyvning på mindst 12 timer efter et enkelt dyk uden dekompressionsstop, mindst 18 timer efter flere dyk pr. dag eller flere dages dykning, mindst 24 timer efter dyk, der kræver dekompressionsstop."
   }
  ],
  "airport": {
@@ -307,8 +311,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "red-sea-diving-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Potápění v Rudém moři v Egyptě",
  "province": "Rudé moře",
  "title": "Potápění v Rudém moři v Egyptě: Hurghada, Safága, Marsa Alam a safari lodě",
@@ -102,7 +102,7 @@
    "paragraphs": [
     "Vyhláška z roku 2025 zvyšuje poplatky na 10 USD za ostrovy Giftun a 15 USD za Dolphin House, ale její účinnost byla odložena na polovinu prosince 2026, takže se lodní společnosti zeptejte, který poplatek platí ve váš den a zda je v její ceně zahrnutý. Potápěčská safari loď může vybírat poplatky parku a přístavu na palubě, jak to dělá Master Liveaboards.",
     "Kromě cestovního pojištění s léčebnými výlohami a repatriací si kupte i potápěčské pojištění a nepotápějte se pod hloubkový limit své pojistky: hlubší ponor ruší krytí. Dekompresní komory slouží pevninskému pobřeží v Hurghadě (dvě), El Gouně, Safáze a Marsa Alamu. Útoky žraloků jsou vzácné, ale v Rudém moři k nim došlo, takže se řiďte pokyny potápěčského centra. Pořezání o korály berte vážně, protože se snadno zanítí, a korály nikdy nelámejte ani neberte: Egypt je chrání a jejich poškození trestá. Náš [průvodce zdravím a bezpečností](egypt/health-and-safety-egypt) se věnuje nemocnicím, pojištění a tísňovým číslům.",
-    "Let domů naplánujte podle posledního ponoru. Divers Alert Network doporučuje nejméně 12 hodin mezi jedním bezdekompresním ponorem a letem a nejméně 18 hodin po několika dnech opakovaného potápění, takže potápěčský týden končí dnem bez potápění u bazénu nebo se šnorchlem."
+    "Let domů naplánujte podle posledního ponoru. Potápěčům bez příznaků doporučuje Divers Alert Network nejméně 12 hodin mezi jedním bezdekompresním ponorem a letem. Po více než jednom ponoru za den nebo po několika dnech potápění doporučuje nejméně 18 hodin a po ponorech, které vyžadovaly dekompresní zastávky, nejméně 24 hodin. Běžný den na lodi zahrnuje dva ponory, takže počítejte s 18 hodinami. Nejjednodušší je strávit poslední den bez potápění u bazénu nebo se šnorchlem."
    ]
   },
   {
@@ -148,7 +148,7 @@
   },
   {
    "q": "Jak dlouho mám po potápění čekat s letem?",
-   "a": "Divers Alert Network doporučuje nejméně 12 hodin po jednom bezdekompresním ponoru a nejméně 18 hodin po několika dnech potápění, takže poslední den před odletem se nepotápějte."
+   "a": "Pokud nemáte žádné příznaky, Divers Alert Network doporučuje nejméně 12 hodin po jednom bezdekompresním ponoru, nejméně 18 hodin po dvou či více ponorech za den nebo po několika dnech potápění a nejméně 24 hodin po ponorech s dekompresními zastávkami. Den na lodi se dvěma ponory vyžaduje 18 hodin, takže poslední den před odletem se nepotápějte."
   }
  ],
  "food": [],
@@ -208,7 +208,7 @@
   },
   {
    "label": "Divers Alert Network: zásady pro létání po potápění",
-   "supports": "Doporučený minimální povrchový interval 12 hodin po jednom bezdekompresním ponoru a 18 hodin po vícedenním opakovaném potápění; podstatně déle po ponorech s povinnou dekompresí."
+   "supports": "Pro potápěče bez příznaků: nejméně 12 hodin po jednom bezdekompresním ponoru; nejméně 18 hodin po více ponorech za den nebo po několika dnech potápění; nejméně 24 hodin po ponorech vyžadujících dekompresní zastávky."
   },
   {
    "label": "Master Liveaboards: Brothers, Daedalus a Elphinstone",
@@ -277,6 +277,10 @@
   {
    "label": "France Diplomatie: Jordanie, sécurité",
    "supports": "Aktualizováno 30. října 2026: město Akaba a jeho okolí nedoporučeno kromě naléhavého důvodu."
+  },
+  {
+   "label": "Divers Alert Network: zdravotní průvodce pro cestovatele, šnorchlování a potápění s přístrojem",
+   "supports": "Potápěči bez příznaků DCI: povrchový interval před letem nejméně 12 hodin po jednom ponoru bez dekompresních zastávek, nejméně 18 hodin po více ponorech za den nebo po několika dnech potápění, nejméně 24 hodin po ponorech vyžadujících dekompresní zastávky."
   }
  ],
  "airport": {
@@ -307,8 +311,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

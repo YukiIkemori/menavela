@@ -64,7 +64,7 @@
    "paragraphs": [
     "Empieza por **Filé**, a la que solo se llega en barcas alquiladas para el trayecto: acuerda con el barquero un único precio para la ida y la vuelta y el tiempo de espera antes de subir, o reserva el día privado de seis horas de Luxor and Aswan Travel a Filé, la Presa Alta y el Obelisco Inacabado por USD 125 por adulto si reservan dos personas juntas, con guía, transporte y entradas. El templo de Isis, iniciado por Ptolomeo II, fue uno de los últimos templos antiguos que siguieron en uso. La última inscripción jeroglífica fechada se grabó allí en el año 394 d. C. Todo el conjunto se trasladó a la isla de Agilkia durante la campaña de la UNESCO en Nubia de los años 1960. Filé abre de 07:00 a 16:00, y los adultos extranjeros pagan EGP 550.",
     "Por la tarde cruza en barca a la **isla Elefantina**, la antigua puerta meridional de Egipto. Su ciudad excavada conserva el templo de Jnum, dios de la crecida anual del Nilo, el nilómetro que medía la crecida y un pequeño museo con los hallazgos de la misión alemana. El yacimiento abre de 08:00 a 16:00, y los adultos extranjeros pagan EGP 200. Luego sigue en barca hasta el pueblo nubio de **Gharb Soheil**, en la orilla oeste, con sus casas pintadas de colores vivos, y toma té de hibisco, que se sirve en Nubia desde la Antigüedad. La excursión en barca de cuatro horas de Luxor and Aswan Travel a un pueblo nubio, con té en una casa nubia y traslados desde el hotel, cuesta USD 85 por adulto si reservan dos personas juntas. Duermes en Asuán, noche 6.",
-    "Si prefieres ver **Abu Simbel**, dedícale este día y pasa Filé a la tarde del día 5. El Gran Templo de Ramsés II, con sus cuatro colosos sedentes, y el Templo Pequeño de la reina Nefertari se alzan cerca de la frontera sur de Egipto. Ambos se trasladaron en 1968, después de construirse la Presa Alta. Los templos abren de 06:00 a 17:00. Los adultos extranjeros pagan EGP 750, o EGP 1.200 el 22 de febrero y el 22 de octubre, cuando el sol llega al santuario interior. Las excursiones de un día por carretera salen de Asuán antes del amanecer, y los gobiernos británico y francés desaconsejan viajar por carretera fuera de las ciudades de noche, así que toma el avión si quieres evitar salir a oscuras. La [guía de Abu Simbel](egypt/abu-simbel) trata la carretera y los vuelos desde Asuán."
+    "Si prefieres ver **Abu Simbel**, dedícale este día y pasa Filé a la tarde del día 5. El Gran Templo de Ramsés II, con sus cuatro colosos sedentes, y el Templo Pequeño de la reina Nefertari se alzan cerca de la frontera sur de Egipto. Ambos se trasladaron en 1968, después de construirse la Presa Alta. Los templos abren de 06:00 a 17:00. Los adultos extranjeros pagan EGP 750 según la lista del ministerio (EGP 822 en la web oficial de reservas), o EGP 1.200 (EGP 1.272) el 22 de febrero y el 22 de octubre, cuando el sol llega al santuario interior. Las excursiones de un día por carretera salen de Asuán antes del amanecer, y los gobiernos británico y francés desaconsejan viajar por carretera fuera de las ciudades de noche, así que toma el avión si quieres evitar salir a oscuras. La [guía de Abu Simbel](egypt/abu-simbel) trata la carretera y los vuelos desde Asuán."
    ]
   },
   {
@@ -116,7 +116,7 @@
   },
   {
    "q": "¿Puedo añadir Abu Simbel?",
-   "a": "Sí, en lugar del día 6 en Asuán, pasando Filé a la tarde del día 5. La entrada cuesta EGP 750 para un adulto extranjero; la [guía de Abu Simbel](egypt/abu-simbel) trata la carretera y los vuelos."
+   "a": "Sí, en lugar del día 6 en Asuán, pasando Filé a la tarde del día 5. La entrada cuesta EGP 750 para un adulto extranjero, o EGP 822 en la web oficial de reservas; la [guía de Abu Simbel](egypt/abu-simbel) trata la carretera y los vuelos."
   },
   {
    "q": "¿Debería hacer un crucero por el Nilo en lugar de tomar el tren?",
@@ -391,6 +391,10 @@
   {
    "label": "Egymonuments (web oficial de venta de entradas): pirámides de Guiza",
    "supports": "Adulto de otras nacionalidades EGP 700, estudiante EGP 350; horario de verano e invierno desde las 07:00, última entrada a las 16:00 (en Ramadán desde las 08:00, última entrada a las 15:30)."
+  },
+  {
+   "label": "EgyMonuments (plataforma oficial de venta de entradas): Abu Simbel",
+   "supports": "Precios en línea: EGP 822 adulto extranjero y EGP 445,50 estudiante extranjero; EGP 1.272 y EGP 670,50 el 22 de febrero y el 22 de octubre (también en la página de reservas egymonuments.com/book-date/9); abre a las 06:00, última entrada a las 16:00 en verano, en invierno y en Ramadán."
   }
  ],
  "airport": {
@@ -418,7 +422,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

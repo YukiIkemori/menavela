@@ -1,7 +1,7 @@
 {
  "lang": "pt",
  "source": "red-sea-diving-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Mergulho no Mar Vermelho, no Egito",
  "province": "Mar Vermelho",
  "title": "Mergulho no Mar Vermelho egípcio: Hurghada, Safaga, Marsa Alam e cruzeiros",
@@ -102,7 +102,7 @@
    "paragraphs": [
     "Um decreto de 2025 sobe as taxas para USD 10 nas ilhas Giftun e USD 15 na Dolphin House, mas a sua entrada em vigor foi adiada para meados de dezembro de 2026, por isso pergunte à empresa de barcos que taxa se aplica na sua data e se o preço dela a inclui. Um cruzeiro de mergulho pode cobrar as taxas do parque e do porto a bordo, como faz a Master Liveaboards.",
     "Compre um seguro de mergulho, além de um seguro de viagem com cobertura médica e repatriamento, e não mergulhe abaixo do limite de profundidade da sua apólice: ir mais fundo anula a cobertura. Há câmaras de descompressão ao serviço da costa continental em Hurghada (duas), El Gouna, Safaga e Marsa Alam. Os ataques de tubarão são raros, mas já aconteceram no Mar Vermelho, por isso siga as instruções do centro de mergulho. Leve a sério os cortes de coral, porque infetam facilmente, e nunca parta nem leve coral: o Egito protege-o e pune os danos. O nosso [guia de saúde e segurança](egypt/health-and-safety-egypt) trata dos hospitais, do seguro e dos números de emergência.",
-    "Planeie o voo de regresso em função do último mergulho. A Divers Alert Network recomenda pelo menos 12 horas entre um único mergulho sem descompressão e um voo, e pelo menos 18 horas depois de vários dias de mergulhos repetidos, por isso uma semana de mergulho termina com um dia sem mergulhos junto à piscina ou a fazer snorkel."
+    "Planeie o voo de regresso em função do último mergulho. Para mergulhadores sem sintomas, a Divers Alert Network recomenda pelo menos 12 horas entre um único mergulho sem descompressão e um voo. Depois de mais de um mergulho num dia, ou de vários dias de mergulho, recomenda pelo menos 18 horas, e depois de mergulhos que exigiram paragens de descompressão, pelo menos 24 horas. Um dia normal de barco tem dois mergulhos, por isso conte 18 horas. O plano mais simples é um último dia sem mergulhos, junto à piscina ou a fazer snorkel."
    ]
   },
   {
@@ -148,7 +148,7 @@
   },
   {
    "q": "Quanto tempo devo esperar para voar depois de mergulhar?",
-   "a": "A Divers Alert Network recomenda pelo menos 12 horas depois de um único mergulho sem descompressão e pelo menos 18 horas depois de vários dias de mergulho, por isso deixe o último dia antes do voo livre de mergulhos."
+   "a": "Se não tiver sintomas, a Divers Alert Network recomenda pelo menos 12 horas depois de um único mergulho sem descompressão, pelo menos 18 horas depois de dois ou mais mergulhos num dia ou de vários dias de mergulho, e pelo menos 24 horas depois de mergulhos com paragens de descompressão. Um dia de barco com dois mergulhos exige 18 horas, por isso deixe o último dia antes do voo livre de mergulhos."
   }
  ],
  "food": [],
@@ -208,7 +208,7 @@
   },
   {
    "label": "Divers Alert Network: orientações para voar depois de mergulhar",
-   "supports": "Recomenda-se um intervalo mínimo à superfície de 12 horas depois de um único mergulho sem descompressão e de 18 horas depois de vários dias de mergulhos repetidos; bastante mais tempo depois de mergulhos com descompressão obrigatória."
+   "supports": "Para mergulhadores sem sintomas: pelo menos 12 horas depois de um único mergulho sem descompressão; pelo menos 18 horas depois de vários mergulhos por dia ou de vários dias de mergulho; pelo menos 24 horas depois de mergulhos que exigem paragens de descompressão."
   },
   {
    "label": "Master Liveaboards: Brothers, Daedalus e Elphinstone",
@@ -277,6 +277,10 @@
   {
    "label": "France Diplomatie: Jordanie, sécurité",
    "supports": "Atualizado a 30 de outubro de 2026: a cidade de Aqaba e os seus arredores desaconselhados exceto por motivo imperioso."
+  },
+  {
+   "label": "Divers Alert Network: guia médico do viajante, snorkel e mergulho com garrafa",
+   "supports": "Mergulhadores sem sintomas de DCI: intervalo à superfície antes do voo de pelo menos 12 horas depois de um único mergulho sem paragens de descompressão, pelo menos 18 horas depois de vários mergulhos por dia ou de vários dias de mergulho, pelo menos 24 horas depois de mergulhos que exigem paragens de descompressão."
   }
  ],
  "airport": {
@@ -307,8 +311,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

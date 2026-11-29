@@ -8,7 +8,7 @@
  "description": "Dix jours et neuf nuits de Rabat à Chefchaouen et Fès, jusqu'aux dunes de Merzouga, Aït Ben Haddou et Marrakech, avec hébergements nommés et jours dans le désert.",
  "searchIntent": "Préparer dix jours et neuf nuits au Maroc, de Rabat à Chefchaouen et Fès, puis jusqu'au Sahara et à Marrakech",
  "intro": "Dix jours vous permettent de traverser le Maroc une seule fois, de la capitale atlantique jusqu'au Sahara puis à Marrakech, sans revenir sur vos pas. Arrivez par avion à Casablanca et repartez de Marrakech. L'itinéraire compte une nuit à Rabat, deux dans la ville bleue de Chefchaouen et deux à Fès, puis deux nuits pendant un circuit de trois jours dans le désert au départ de Fès, la première dans un camp au pied des dunes de Merzouga, et enfin deux nuits à Marrakech. Les jours 6 à 8 correspondent au long trajet à travers l'Atlas, en circuit dans le désert depuis Fès, avec un chauffeur ou en voiture de location.",
- "answer": "Réservez neuf nuits : une à Rabat, deux à Chefchaouen, deux à Fès, deux pendant un circuit de trois jours dans le désert de Fès à Marrakech, et deux à Marrakech. Le circuit couvre les nuits 6 et 7 : un camp dans les dunes de l'Erg Chebbi à Merzouga, puis une nuit sur la route vers l'ouest, à l'étape que fixe l'organisateur. Arrivez par avion à Casablanca (CMN) et rentrez depuis Marrakech (RAK) le jour 10. Réservez d'abord le circuit ; une formule partagée est proposée à partir d'environ USD 274 par personne sur TourRadar. Le car CTM de Rabat à Chefchaouen coûte à partir de MAD 135, et le jardin Majorelle vend ses billets uniquement en ligne (entrée standard MAD 170). Pour deux personnes partageant une chambre, le voyage revient à environ MAD 22 400 hors vols, soit environ MAD 11 200 par personne, avec des chambres de milieu de gamme, le circuit partagé, le car et le taxi jusqu'à l'aéroport de Marrakech, les billets d'entrée, les repas de chaque jour, une carte SIM chacun et une marge de 10 % ; ajoutez le prix du train de l'aéroport, à consulter sur oncf-voyages.ma, et celui du trajet Chefchaouen–Fès pour votre date.",
+ "answer": "Réservez neuf nuits : une à Rabat, deux à Chefchaouen, deux à Fès, deux pendant un circuit de trois jours dans le désert de Fès à Marrakech, et deux à Marrakech. Le circuit couvre les nuits 6 et 7 : un camp dans les dunes de l'Erg Chebbi à Merzouga, puis une nuit sur la route vers l'ouest, à l'étape que fixe l'organisateur. Merzouga et ses campements du désert se trouvent dans la bande de 20 km le long de la frontière algérienne où le Canada déconseille tout voyage ; les autres gouvernements ont des avis différents : vérifiez donc les conseils de votre propre gouvernement, votre assurance voyage et l'emplacement exact du campement avant de réserver. Arrivez par avion à Casablanca (CMN) et rentrez depuis Marrakech (RAK) le jour 10. Réservez d'abord le circuit ; une formule partagée est proposée à partir d'environ USD 274 par personne sur TourRadar. Le car CTM de Rabat à Chefchaouen coûte à partir de MAD 135, et le jardin Majorelle vend ses billets uniquement en ligne (entrée standard MAD 170). Pour deux personnes partageant une chambre, le voyage revient à environ MAD 22 400 hors vols, soit environ MAD 11 200 par personne, avec des chambres de milieu de gamme, le circuit partagé, le car et le taxi jusqu'à l'aéroport de Marrakech, les billets d'entrée, les repas de chaque jour, une carte SIM chacun et une marge de 10 % ; ajoutez le prix du train de l'aéroport, à consulter sur oncf-voyages.ma, et celui du trajet Chefchaouen–Fès pour votre date.",
  "duration": "10 jours / 9 nuits : Rabat 1, Chefchaouen 2, Fès 2, circuit dans le désert 2 (camp à Merzouga, puis une nuit sur la route), Marrakech 2",
  "base": "Rabat la nuit 1 ; Chefchaouen les nuits 2 et 3 ; Fès les nuits 4 et 5 ; circuit dans le désert les nuits 6 et 7 (un camp à Merzouga, puis une nuit sur la route à l'étape que fixe l'organisateur) ; Marrakech les nuits 8 et 9.",
  "season": "Le printemps et l'automne conviennent à tout l'itinéraire : Visit Morocco, l'office national du tourisme, indique d'avril à juin et de septembre à octobre pour Rabat et Chefchaouen, et de mars à mai et de septembre à novembre pour Marrakech. Les étés à Marrakech et dans le désert sont très chauds, et l'hiver peut être pluvieux dans le nord.",
@@ -360,7 +360,7 @@
   },
   {
    "label": "Gouvernement du Canada (voyage.gc.ca) : conseils aux voyageurs pour le Maroc",
-   "supports": "Le Canada déconseille tout voyage à moins de 20 km de la frontière algérienne."
+   "supports": "Éviter tout voyage à moins de 20 km de la frontière avec l'Algérie (présence militaire, situation sécuritaire instable, tracé exact de la frontière difficile à repérer) ; la frontière est fermée."
   }
  ],
  "airport": {
@@ -395,8 +395,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

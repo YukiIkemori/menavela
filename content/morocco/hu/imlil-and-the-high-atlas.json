@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "source": "imlil-and-the-high-atlas",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Imlil és a Magas-Atlasz",
  "province": "Marrákes-Szafi",
  "title": "Imlil és a Toubkal: egynapos út a Magas-Atlaszba, egy éjszaka vagy a csúcs",
@@ -34,7 +34,7 @@
    "title": "Hol aludjon Imlilben és a hegyen",
    "paragraphs": [
     "**Imlil** faluban vagy a közvetlenül fölötte lévő lejtőkön aludjon, hogy a túrák és a **Toubkal**-mászás az ajtaja előtt kezdődjenek.",
-    "A hegyen két menedékház áll a csúcs alatt: a **Refuge Les Mouflons**, egy 3207 m-en álló magán-menedékház hálótermekkel, egyágyas és családi szobákkal és meleg zuhanyokkal, valamint a 3106 m-en álló Neltner-menedékház. A menedékházi éjszakát az idegenvezetőjével foglalja le.",
+    "A hegyen két menedékház áll a csúcs alatt: a **Refuge Les Mouflons**, egy 3207 m-en álló magán-menedékház hálótermekkel, egyágyas és családi szobákkal és meleg zuhanyokkal, valamint a szintén 3207 m-en álló Neltner-menedékház. A menedékházi éjszakát az idegenvezetőjével foglalja le.",
     "A Kasbah du Toubkal, amely az ebben a kalauzban árazott transzfereket és vezetett csúcsmászásokat szervezi, minden számlán 5% hozzájárulást számít fel az imlili falusi egyesület és az Education For All javára. A [marokkói szálláskalauzunk](morocco/where-to-stay-morocco) bemutatja a szobákat a kirándulás előtti és utáni marrákesi éjszakákra."
    ]
   },
@@ -190,6 +190,10 @@
   {
    "label": "Kasbah du Toubkal: séták és egynapos túrák",
    "supports": "Jól kiépített, kiváló állapotban tartott öszvérutak a völgyek körül; séta Targa Imoulába árnyas gyümölcsösökön és diófaligeteken át, 45 perc gyaloglás; túra a Sidi Chamharouch szentélyhez a Reraya folyó mentén, Aremd (Aroumd) falu mellett, oda-vissza 4 óra gyaloglás; séták teraszok mellett és diófaligeteken át az Imane-völgyben."
+  },
+  {
+   "label": "Refuge du Toubkal Louis Neltner (CAF Casablanca)",
+   "supports": "A Toubkal- (Louis Neltner-) menedékház 3207 m-en áll, 1938-ban épült a déli Ighibi útvonal lábánál, a CAF casablancai szekciója üzemelteti; a Toubkal 4167 m."
   }
  ],
  "airport": {
@@ -224,9 +228,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

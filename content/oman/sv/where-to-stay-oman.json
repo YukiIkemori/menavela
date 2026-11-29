@@ -1,7 +1,7 @@
 {
  "lang": "sv",
  "source": "where-to-stay-oman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Var du ska bo i Oman",
  "province": "Muscat, Ad Dakhiliyah och Ash Sharqiyah",
  "title": "Var du ska bo i Oman: Muscat, Nizwa, bergen, öknen och Sur",
@@ -69,7 +69,7 @@
   {
    "title": "Sur och Ras al Jinz: dhowstaden eller sköldpaddsstranden",
    "paragraphs": [
-    "Sur är östkustens gamla skeppsbyggarstad: dhowvarvet med sitt galleri över hantverket, och gränderna och fyren i Al Ayjah. Natten här handlar om de gröna havssköldpaddor som lägger ägg vid Ras al Jinz, bortom Ras al Hadd, som enligt Experience Oman ligger ungefär 35 km från Surs centrum, så välj mellan ett rum i staden och ett rum i själva reservatet.",
+    "Sur är östkustens gamla skeppsbyggarstad: dhowvarvet med sitt galleri över hantverket, och gränderna och fyren i Al Ayjah. Natten här handlar om de gröna havssköldpaddor som lägger ägg vid Ras al Jinz, som enligt Experience Oman ligger ungefär 35 km från Surs centrum, bortom Ras al Hadd, så välj mellan ett rum i staden och ett rum i själva reservatet. Ett rum på reservatet sparar dig också bilfärden tillbaka till Sur i mörkret efter vandringen klockan 21:00; Tyskland avråder från bilkörning utanför Muscat i mörker.",
     "I staden är **Sur Hotel** budgetvalet och **Best Western Sur** (tidigare Sur Plaza Hotel) mellanklassvalet. **Ras Al Jinz Turtle Reserve** har egna rum i reservatet, så efter kvällsturen går du tillbaka till sängen i stället för att köra tillbaka till Sur i mörkret. Priset inkluderar frukostbuffé, sköldpaddsvandringarna på kvällen och i gryningen och besökscentret, så ett rum i reservatet från USD 84 per natt för två står sig väl mot ett rum i Sur plus vandringen för OMR 12 per vuxen turist. [Guiden till Sur och Ras al Jinz](oman/sur-and-ras-al-jinz) har sköldpaddsbesöket, biljetterna och tiderna.",
     "Dag 7 tar kustvägen dig från Sur tillbaka till Muscat förbi Wadi Shab och Bimmah Sinkhole, så ingen natt behövs mellan dem."
    ]
@@ -372,6 +372,10 @@
   {
    "label": "KAYAK: Al Bustan Palace, A Ritz-Carlton Hotel",
    "supports": "Erbjudanden från USD 237 per natt, pris per natt inklusive avgifter, 2 gäster, 1 rum; 5 stjärnor; mot Al Hajar-bergen med utsikt över Omanviken, på mer än en halv mile strand; 250 rum och sviter; i närheten finns bland annat Nationalmuseet och Bait Al Zubair."
+  },
+  {
+   "label": "Tysklands utrikesdepartement: reseråd och säkerhetsråd för Oman (på tyska)",
+   "supports": "Högre olycksrisk utanför Stor-Muscat, särskilt i mörker, delvis på grund av kameler som går fritt; rådet att undvika att köra utanför Muscat i mörker (läget den 29 november 2026)"
   }
  ],
  "airport": {
@@ -398,9 +402,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

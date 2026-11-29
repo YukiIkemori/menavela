@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "money-oman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Raha ja maksaminen Omanissa",
  "province": "Oman",
  "title": "Käteistä vai korttia Omanissa? Rialit, baisat, automaatit ja ALV",
@@ -64,7 +64,7 @@
    "title": "Ennen kotilentoa: sakot, laskut ja tulli",
    "paragraphs": [
     "Hoida kaikki maksut ennen lähtöä. Ulkomaisten matkailijoiden on maksettava kaikki velkansa ja liikennesakkonsa ennen maasta lähtöä. Vuokra-auton sakot voit tarkistaa Omanin kuninkaallisen poliisin sovelluksella tai sen verkossa toimivalla liikennerikkomusten maksupalvelulla. Maksamattomat hotelli- tai autonvuokralaskut voivat johtaa sakkoon, vankeuteen tai maastapoistumiskieltoon. Hoitolaskut toimivat samoin: yksityisklinikat pyytävät yleensä huomattavan ennakkomaksun tai takuun ennen hoitoa, ja matkailija, joka ei pysty maksamaan, voidaan estää lähtemästä maasta, kunnes lasku on maksettu. Pidä mukana vakuutusyhtiösi hätänumero ja kortti, jolla on riittävästi luottoa.",
-    "Käteinen, jalometallit tai jalokivet, joiden arvo ylittää OMR 6 000, on ilmoitettava tullissa sekä saapuessa että lähtiessä. Käytä tai vaihda jäljelle jääneet baisakolikot ja pienet setelit lentoasemalla ennen lähtöä."
+    "Käteinen, jalometallit tai jalokivet, joiden arvo on OMR 6 000 tai enemmän tai sama arvo muissa valuutoissa, on ilmoitettava tullissa sekä saapuessa että lähtiessä. Käytä tai vaihda jäljelle jääneet baisakolikot ja pienet setelit lentoasemalla ennen lähtöä."
    ]
   }
  ],
@@ -172,7 +172,7 @@
   },
   {
    "label": "Omanin kuninkaallinen poliisi, tullin pääosasto: matkustajapalvelut",
-   "supports": "Yli 6 000 rialin arvoisten valuuttojen, jalometallien tai jalokivien ilmoittaminen saapuessa ja lähtiessä"
+   "supports": "Matkailijat ilmoittavat yli 6 000 rialin arvoiset valuutat, haltijalle asetetut arvopaperit, jalometallit tai jalokivet, ja ilmoituslomake on täytettävä aina, kun mukana on 6 000 Omanin rialia tai enemmän tai vastaava summa; vihreä tai punainen linja katsotaan ilmoitukseksi; lahjat enintään 300 rialin arvosta; muille kuin muslimeille 2 litraa viiniä ja 48 tölkkiä olutta"
   },
   {
    "label": "Oman Observer: Fuel prices in Oman set to continue at October 2021 rates (1. tammikuuta 2024)",
@@ -197,6 +197,10 @@
   {
    "label": "Ooredoo Oman: Tourist Pack",
    "supports": "Tourist 5: 8 Gt dataa, 50 paikallista minuuttia, voimassa 10 päivää, 5 + 5 % ALV; Tourist 10: 18 Gt, 15 päivää, 10 + 5 % ALV."
+  },
+  {
+   "label": "Gov.om (Omanin kuninkaallinen poliisi): tulli-ilmoituspyynnön jättäminen",
+   "supports": "Vähintään 6 000 OMR:n arvoiset summat tai vastaava määrä muina valuuttoina, koruina tai jalokivinä ilmoitetaan viennin, tuonnin tai kauttakulun yhteydessä"
   }
  ],
  "airport": {
@@ -223,9 +227,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "source": "uae-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Az EAE hét nap alatt",
  "province": "Dubaj, Sardzsa és Abu-Dzabi",
  "title": "Az EAE 7 nap alatt: Dubaj, Sardzsa és Abu-Dzabi",
@@ -58,8 +58,8 @@
   {
    "title": "6. nap: a Louvre és a Qasr Al Watan",
    "paragraphs": [
-    "Menjen taxival a Saadiyat-szigetre a **Louvre Abu Dhabihoz**, amikor 10:00-kor kinyit. Jean Nouvel a termeket egy 180 méter széles, nyolc rétegben 7850 csillagból álló ezüstös kupola alá helyezte, amelyen át a napfény mozgó mintázatai hullanak az alatta lévő termekre. A múzeum saját gyűjteménye a Musée du Louvre, a Musée d'Orsay és a Centre Pompidou kölcsönzött művei mellett látható. **A 18 év alattiak ingyen lépnek be**, a felnőttjegyeket pedig a múzeum saját oldalán árulják. Szombaton, vasárnap, kedden és szerdán 20:00-kor, csütörtökön és pénteken 22:00-kor zár, hétfőn pedig zárva van, ezért a 6. nap ne essen hétfőre.",
-    "Saadiyaton elfogyasztott ebéd után menjen taxival a **Qasr Al Watanhoz**, a működő elnöki palotához, amely látogatható: a Nagyterem, az elnöki ajándékok és a könyvtár. A jegyek felnőtteknek **AED 65**-be, gyerekeknek AED 30-ba kerülnek, és tartalmazzák a Palace in Motion fényshow-t, amely minden este 20:00-tól nagyjából 15 percig tart. A térdnek és a vállnak fedettnek kell lennie. Abu-Dzabiban alszik, 6. éjszaka."
+    "Menjen taxival a Saadiyat-szigetre a **Louvre Abu Dhabihoz**, amikor 10:00-kor kinyit. Jean Nouvel a termeket egy 180 méter széles, nyolc rétegben 7850 csillagból álló ezüstös kupola alá helyezte, amelyen át a napfény mozgó mintázatai hullanak az alatta lévő termekre. A múzeum saját gyűjteménye a Musée du Louvre, a Musée d'Orsay és a Centre Pompidou kölcsönzött művei mellett látható. **A 18 év alattiak ingyen lépnek be**, a felnőttjegyeket pedig a múzeum saját oldalán árulják. A múzeum szerint a kiállítótermek keddtől csütörtökig 18:30-kor, péntektől vasárnapig 20:30-kor zárnak, hétfőn pedig zárva van, ezért a 6. nap ne essen hétfőre, és az Ön dátumára a múzeum oldalán ellenőrizze az időpontot.",
+    "Saadiyaton elfogyasztott ebéd után menjen taxival a **Qasr Al Watanhoz**, a működő elnöki palotához, amely látogatható: a Nagyterem, az elnöki ajándékok és a könyvtár. A jegyek felnőtteknek **AED 65**-be, gyerekeknek AED 30-ba kerülnek, és tartalmazzák a Palace in Motion fényshow-t, amely általában 20:00-tól nagyjából 15 percig tart. Ramadánkor és az iszlám ünnepeken nincs show, ezért ellenőrizze a dátumot. A térdnek és a vállnak fedettnek kell lennie. Abu-Dzabiban alszik, 6. éjszaka."
    ]
   },
   {
@@ -86,7 +86,7 @@
     "**3. nap — Downtown és a sivatag:** a Burdzs Kalifa, aztán egy esti szafari. Éjszaka: Dubaj.",
     "**4. nap — egynapos kirándulás Sardzsába:** a Museum of Islamic Civilization és a Heart of Sharjah. Éjszaka: Dubaj.",
     "**5. nap — az E101-essel Abu-Dzabiba:** Qasr Al Hosn, aztán a Sejk Zájed Nagymecset napnyugta utánig. Éjszaka: Abu-Dzabi.",
-    "**6. nap — Abu-Dzabi:** a Louvre Abu Dhabi, aztán a Qasr Al Watan és a Palace in Motion show 20:00-kor. Éjszaka: Abu-Dzabi.",
+    "**6. nap — Abu-Dzabi:** a Louvre Abu Dhabi, aztán a Qasr Al Watan és a Palace in Motion show 20:00-kor, ha aznap megtartják. Éjszaka: Abu-Dzabi.",
     "**7. nap — indulás** az AUH-ról, vagy busszal Dubajba a DXB-hez."
    ]
   }
@@ -326,6 +326,14 @@
   {
    "label": "Experience Abu Dhabi (DCT Abu Dhabi): Bait Al Gahwa a Qasr Al Hosnban",
    "supports": "Általános belépő felnőtteknek (18 éves kortól) AED 31,5, a 18 év alattiaknak ingyenes; egy jegy érvényes a Qasr Al Hosnra, a House of Artisansra és a Bait Al Gahwára."
+  },
+  {
+   "label": "Louvre Abu Dhabi: látogatás",
+   "supports": "Nyitva 10:00-tól éjfélig; a kiállítótermek és a kiállítások hétköznap 18:30-kor, péntektől vasárnapig 20:30-kor zárnak; a kupola éjfélig nyitva marad, utolsó belépés 23:00-kor; hétfőn zárva; 18 év alatt ingyenes. (A letöltőnk 403-as választ kapott; egy összefoglaló letöltővel és az ismételt ellenőrzés olvasata alapján. A DCT abudhabiculture.ae oldalán lévő adatlap még 20:00-t és 22:00-t ad meg.)"
+  },
+  {
+   "label": "Qasr Al Watan: jegyfeltételek",
+   "supports": "A jegy csak akkor tartalmazza a Palace in Motion show-t, ha a látogatás napján megtartják; ramadánkor és az iszlám ünnepeken nincs show (a dátumok a holdsarló megfigyelésétől függnek); a show alkalmanként más okból is elmaradhat; a belépés a befogadóképesség függvénye."
   }
  ],
  "airport": {
@@ -356,9 +364,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

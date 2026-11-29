@@ -1,7 +1,7 @@
 {
  "lang": "nl",
  "source": "solo-female-travel-uae",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Als vrouw alleen reizen in de VAE",
  "province": "Verenigde Arabische Emiraten",
  "title": "Als vrouw alleen in de VAE: taxi's, metro, kleding, uitgaan en hulp",
@@ -69,7 +69,7 @@
    "title": "Als er iets gebeurt: de wet en de nummers om op te slaan",
    "paragraphs": [
     "Als je wordt aangerand, zijn dit de juridische feiten die je moet kennen voordat je aangifte doet. Een man die voor verkrachting wordt veroordeeld, riskeert levenslange gevangenisstraf, maar de wet in de VAE legt een zware bewijslast bij het slachtoffer om aan te tonen dat de seks niet met instemming plaatsvond, vooral als ze had gedronken of de dader kende. Als wordt geoordeeld dat de seks met instemming was, kunnen beide personen alsnog worden vervolgd voor seks buiten het huwelijk. Canada waarschuwt dat de lokale autoriteiten mogelijk niet adequaat reageren op meldingen van seksueel geweld en intimidatie, en dat Emiraatse autoriteiten vrouwen hebben vastgezet die aangifte deden van aanranding. Neem naast de politie ook contact op met je ambassade of consulaat; het FCDO heeft een lijst van Engelstalige advocaten, vertalers en tolken in de VAE.",
-    "Ziekenhuizen kunnen behandeling weigeren als je geen reisverzekering hebt of niet kunt betalen, dus controleer je dekking voordat je vliegt; onze gids over gezondheid en veiligheid behandelt verzekeringen. Sla deze nummers op voordat je landt."
+    "In een noodgeval moeten spoedeisende hulpafdelingen van ziekenhuizen je behandelen, hoe je ook verzekerd bent. Andere zorg kan worden geweigerd als je geen verzekering of de middelen om te betalen hebt, dus controleer je dekking voordat je vliegt; onze gids over gezondheid en veiligheid behandelt verzekeringen. Sla deze nummers op voordat je landt."
    ],
    "bullets": [
     "**999:** politie, in de hele VAE.",
@@ -180,6 +180,14 @@
   {
    "label": "RTA: Dubai Bus",
    "supports": "Bussen hebben een apart vrouwengedeelte, een gedeelte voor vrouwen, kinderen en gezinnen; instappen via de voordeur en uitstappen via de achterdeur, vrouwen en kinderen mogen via de voordeur uitstappen."
+  },
+  {
+   "label": "Dubai Health Authority: Standards for Urgent Care and Emergency Department Services (2022)",
+   "supports": "Artikel 5.13: patiënten moeten direct spoedeisende zorg krijgen, ongeacht het netwerk van zorginstellingen van de zorgverzekeraars; 5.14.1(b): patiënten van niveau 1 en niveau 2 moeten direct worden gestabiliseerd voordat de betaling wordt geregeld."
+  },
+  {
+   "label": "Department of Health Abu Dhabi: alle patiënten krijgen spoedeisende zorg, ongeacht hun verzekeringsstatus (11 december 2019)",
+   "supports": "Instellingen moeten spoedgevallen behandelen, ongeacht de verzekeringsstatus of de geldigheid van de verzekering van de patiënt, en het is hun strikt verboden spoedeisende zorg te weigeren op grond van de geldigheid of het ontbreken van een zorgverzekering."
   }
  ],
  "airport": {
@@ -206,9 +214,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

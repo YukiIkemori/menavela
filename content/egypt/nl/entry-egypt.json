@@ -73,7 +73,7 @@
    "title": "Douane: contant geld, camera's, drones en medicijnen",
    "paragraphs": [
     "Je mag maximaal EGP 5.000 in Egyptische ponden het land in- of uitvoeren. Voor buitenlandse valuta geldt geen limiet, maar meer dan USD 10.000, of de tegenwaarde daarvan, moet je bij aankomst aangeven; bedragen daarboven mag je alleen weer uitvoeren als ze zijn aangegeven. De [gids over geld](egypt/money-egypt) behandelt kaarten, geldautomaten en hoeveel contant geld je meeneemt.",
-    "Geef dure elektronica en opnameapparatuur bij aankomst aan. Drones mogen zonder voorafgaande toestemming van de Egyptische burgerluchtvaartautoriteit niet worden ingevoerd: de douane neemt ze in beslag, en eigenaren kunnen worden gearresteerd en vervolgd. Zonder goedkeuring van het ministerie van Telecommunicatie worden satelliettelefoons, radioapparatuur en walkietalkies waarschijnlijk in beslag genomen. Hetzelfde geldt voor onderwaterdrones, telescopen en sommige gps-apparaten.",
+    "Geef dure elektronica en opnameapparatuur bij aankomst aan. Drones mogen niet worden ingevoerd zonder voorafgaande toestemming van het Egyptische ministerie van Defensie. Sinds een douanecirculaire van januari 2026 geeft de douane zonder die toestemming aan niemand een drone vrij, ook niet aan particuliere reizigers. Drones zonder toestemming worden in beslag genomen, en eigenaren kunnen worden gearresteerd en vervolgd. Om er een te vliegen heb je een aparte vergunning van het ministerie van Burgerluchtvaart nodig, die je pas kunt aanvragen nadat het ministerie van Defensie toestemming heeft gegeven. Zonder goedkeuring van het ministerie van Telecommunicatie worden satelliettelefoons, radioapparatuur en walkietalkies waarschijnlijk in beslag genomen. Hetzelfde geldt voor onderwaterdrones, telescopen en sommige gps-apparaten.",
     "Neem receptgeneesmiddelen mee in hun oorspronkelijke verpakking met het originele recept, en niet meer dan een voorraad voor drie maanden. De Egyptische autoriteiten nemen verdovende en psychotrope geneesmiddelen in beslag, zelfs met een recept, dus vraag je arts vóór je reis naar alternatieven.",
     "Bij vertrek uit Egypte mag je geen oudheden, koraal, schelpen of versteend hout uitvoeren, ook niet als een winkel ze je openlijk heeft verkocht."
    ]
@@ -82,7 +82,7 @@
    "title": "Gezondheidsregels aan de grens",
    "paragraphs": [
     "Egypte vraagt een vaccinatiebewijs tegen gele koorts van reizigers van negen maanden of ouder die aankomen uit een land met risico op gele koorts of uit Eritrea, Rwanda, Somalië, Tanzania of Zambia, of die daar meer dan 12 uur in transit waren; zonder dat bewijs kun je maximaal zes dagen in quarantaine worden gehouden. Als je rechtstreeks uit Europa komt, heb je geen bewijs nodig.",
-    "Reizigers die aankomen uit de Democratische Republiek Congo, Kenia, Niger of Syrië moeten een poliovaccinatie kunnen aantonen die tussen 12 maanden en vier weken vóór binnenkomst is gegeven en die in het internationale vaccinatiebewijs staat.",
+    "Volgens het Duitse reisadvies moeten reizigers die aankomen uit de Democratische Republiek Congo, Kenia, Niger of Syrië een poliovaccinatie kunnen aantonen die tussen 12 maanden en vier weken vóór binnenkomst is gegeven en die in het internationale vaccinatiebewijs staat. De lijst verandert met polio-uitbraken, en de bronnen verschillen: een bericht van EgyptAir uit 2024 noemde ook Afghanistan, Pakistan, Malawi, Mozambique en Madagaskar, voor inwoners en voor bezoekers die er langer dan vier weken verbleven. Heb je tijd doorgebracht in een land met poliogevallen, controleer dan vóór je vlucht de actuele regel bij je luchtvaartmaatschappij of een Egyptische ambassade.",
     "Voor aanbevolen vaccinaties, hitte, water en reisverzekering, zie de [gids over gezondheid en veiligheid](egypt/health-and-safety-egypt)."
    ]
   },
@@ -180,6 +180,18 @@
   {
    "label": "Adventure Travel Trade Association (bericht in de vakpers): wijziging van de Egyptische visumtarieven vanaf januari 2027",
    "supports": "Persbericht (24 september 2026, met een beroep op een nieuwssite over visa en een circulaire van Egyptische reisagenten) over een wijziging van de Egyptische tarieven voor inreisvisa vanaf 1 januari 2027; de officiële prijzen van het e-visum waren niet bijgewerkt. Alleen aangehaald voor het bestaan van het bericht, niet voor enig bedrag."
+  },
+  {
+   "label": "Egyptische douaneautoriteit: circulaire importcontrole nr. 2 van 2026 (Arabisch)",
+   "supports": "Gedateerd 10 januari 2026: de douane mag drones aan geen enkel ministerie, geen enkele autoriteit, geen enkel bedrijf en geen enkele particuliere of natuurlijke persoon vrijgeven, behalve na toestemming van het ministerie van Defensie; strengere controle tegen onrechtmatige invoer."
+  },
+  {
+   "label": "Ministerie van Burgerluchtvaart: veelgestelde vragen (Arabisch)",
+   "supports": "Wie een drone uit het buitenland meeneemt voor eigen gebruik, vraagt toestemming aan bij het ministerie van Defensie (mod.gov.eg); na die toestemming vraag je bij het klantenservicecentrum van het ministerie van Burgerluchtvaart een vliegvergunning voor de drone aan."
+  },
+  {
+   "label": "EgyptAir: gezondheidseisen voor passagiers (bericht uit 2024)",
+   "supports": "Bericht van 3 oktober 2024: landen met een risico op het poliovirus Afghanistan, Malawi, Mozambique, Pakistan, Madagaskar, DR Congo; inwoners en bezoekers die er langer dan 4 weken verbleven, hebben 4 weken tot 12 maanden vóór de reis naar Egypte een dosis bOPV of IPV nodig, vastgelegd in een internationaal bewijs."
   }
  ],
  "airport": {
@@ -211,7 +223,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

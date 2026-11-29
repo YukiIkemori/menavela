@@ -1,7 +1,7 @@
 {
  "lang": "no",
  "source": "dead-sea",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Dødehavet",
  "province": "Balqa og Madaba",
  "title": "Dødehavet: flyte, Wadi Mujib og de varme kildene i Ma'in",
@@ -57,7 +57,7 @@
   {
    "title": "Slik kommer du til Dødehavet og videre til Petra",
    "paragraphs": [
-    "Det går ingen daglig buss til Dødehavet: JETTs rute fra Abdali og 7th Circle, til JOD 10 per voksen, hadde ingen avganger i salg fra desember 2026 til april 2027. Kom med leiebil, taxi eller bil via app, på en dagstur fra Amman eller med transfer som hotellet ordner. Hotellene ligger omtrent 65 km langs veien fra Queen Alia-flyplassen, avstanden Kempinski Hotel Ishtar oppgir for sin egen kjøretur. Det er ikke publisert noen offisiell kjøretid fra Amman eller flyplassen: sjekk ruten i en kartapp før du drar, og reis slik at du er framme senest tidlig på ettermiddagen, i dagslys. [Transportguiden](jordan/transport-jordan) vår tar for seg leiebil og trafikkreglene.",
+    "Det går ingen daglig buss til Dødehavet: JETTs rute fra Abdali og 7th Circle, til JOD 10 per voksen, hadde ingen avganger i salg for desember 2026. JETT selger plasser bare omtrent en måned i forveien, så sjekk jett.com.jo for dine datoer. Kom med leiebil, taxi eller bil via app, på en dagstur fra Amman eller med transfer som hotellet ordner. Hotellene ligger omtrent 65 km langs veien fra Queen Alia-flyplassen, avstanden Kempinski Hotel Ishtar oppgir for sin egen kjøretur. Det er ikke publisert noen offisiell kjøretid fra Amman eller flyplassen: sjekk ruten i en kartapp før du drar, og reis slik at du er framme senest tidlig på ettermiddagen, i dagslys. [Transportguiden](jordan/transport-jordan) vår tar for seg leiebil og trafikkreglene.",
     "Fra Dødehavet til [Petra](jordan/petra) er det omtrent 188 km og omtrent tre timer: sørover langs Dødehavsveien forbi Wadi Mujib, deretter opp til Ørkenmotorveien. Kjør etter frokost, slik at hele turen går i dagslys. Frankrike fraråder kjøring om natten med mindre det er tvingende grunner, særlig på Dødehavsveien. [Madaba og Nebofjellet](jordan/madaba-and-mount-nebo) ligger på stigningen opp igjen til platået og er en naturlig halv dag på vei inn eller ut."
    ]
   },
@@ -235,6 +235,10 @@
   {
    "label": "Petra News Agency: drivstoffpriser for november 2026",
    "supports": "Makspris for 90-oktan bensin i november 2026: JOD 1,080 per liter."
+  },
+  {
+   "label": "JETT: offentlig ruteliste (data fra sanntidsruteplanen)",
+   "supports": "Amman Daily Tours–Dødehavet og Dødehavet–Abdali oppført til JOD 10; oppførte ruter bekrefter ikke avganger."
   }
  ],
  "airport": {
@@ -263,15 +267,15 @@
    "caption": "Parasoller på en strand ved Dødehavet på den jordanske siden"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "I februar 2018 dro jeg til Dødehavet med taxi fra Amman samme morgen som jeg landet, fordi det var meldt regn dagen etter. Jeg brukte den offentlige stranden Amman Tourist Beach, som hadde basseng, skap og dusjer. Vannet var kjølig, men jeg klarte å gå uti, og kroppen min bare fløt, selv med armer og bein i været. Jeg betalte for å bli smurt inn med gjørme, og det tok lang tid å vaske den av i sjøen. Én dråpe av vannet på tungen var langt saltere enn jeg hadde ventet. Jeg mistet også skapnøkkelen i sjøen og fant den på bunnen først etter lang tids leting, så bruk en lomme som kan lukkes.",
   "alt": "Yuki Ikemori flyter i Dødehavet med armer og føtter løftet opp av vannet"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

@@ -8,7 +8,7 @@
  "description": "Ti dage fra Rabat via Chefchaouen og Fès til Sahara og Marrakech: cirka MAD 9.600 pr. person på budget, 11.200 i mellemklassen eller 18.400 med komfort.",
  "searchIntent": "hvad koster en rejse til Marokko, Marokko 10 dage budget, Marokko pris pr. dag, ørkentur Fès Marrakech pris, riad pris Marrakech Fès, Marokko budget for to, entrépriser monumenter Marokko, CTM bus pris Rabat Chefchaouen",
  "intro": "Den klassiske første rejse til Marokko krydser landet én gang: en nat i Rabat, to i den blå by Chefchaouen, to i Fès, en tredages ørkentur fra Fès over Sahara til Marrakech og to nætter i Marrakech før flyet hjem. To ting afgør regningen: ørkenturen, som er den største enkeltudgift på alle niveauer, og de riader, du vælger i Fès og Marrakech. Denne guide prissætter den rute på tre niveauer ud fra opgivne priser på værelser, ture og menukort, med måltider alle dage, og nævner de to billetpriser, du selv skal slå op for din dato.",
- "answer": "Ti dage og ni nætter i Marokko koster cirka **MAD 9.600 pr. person på budget**, **MAD 11.200 i mellemklassen** eller **MAD 18.400 med komfort** (cirka EUR 870, 1.020 eller 1.670) for to personer, der deler værelse, før fly. Det dækker syv nætter i riader i Rabat, Chefchaouen, Fès og Marrakech, en tredages ørkentur fra Fès til Marrakech med dens to nætter, bussen til Chefchaouen, taxaen til Marrakechs lufthavn, entréen til de vigtigste monumenter og Jardin Majorelle, måltider alle dage, et lokalt SIM-kort og en buffer på 10 %. De to vigtigste priser er den delte tredages ørkentur fra Fès til Marrakech, opgivet fra cirka USD 274 pr. person på TourRadar den 28. november 2026, og CTM-bussen fra Rabat til Chefchaouen, fra MAD 135. Bestil ørkenturen først, derefter værelserne i Fès og Marrakech. Tur-retur-flybilletter fra London til Casablanca lægger cirka MAD 2.000 til 4.900 pr. person oven i, og to billetpriser afhænger af din dato: lufthavnstoget til Rabat og strækningen Chefchaouen–Fès.",
+ "answer": "Ti dage og ni nætter i Marokko koster cirka **MAD 9.600 pr. person på budget**, **MAD 11.200 i mellemklassen** eller **MAD 18.400 med komfort** (cirka EUR 870, 1.020 eller 1.670) for to personer, der deler værelse, før fly. Det dækker syv nætter i riader i Rabat, Chefchaouen, Fès og Marrakech, en tredages ørkentur fra Fès til Marrakech med dens to nætter, bussen til Chefchaouen, taxaen til Marrakechs lufthavn, entréen til de vigtigste monumenter og Jardin Majorelle, måltider alle dage, et lokalt SIM-kort og en buffer på 10 %. Merzouga og dens ørkenlejre ligger inden for det 20 km brede bælte langs den algeriske grænse, hvor Canada fraråder alle rejser; andre regeringer vurderer det anderledes, så tjek dit eget lands rejsevejledning, din rejseforsikring og lejrens nøjagtige placering, før du booker. De to vigtigste priser er den delte tredages ørkentur fra Fès til Marrakech, opgivet fra cirka USD 274 pr. person på TourRadar den 28. november 2026, og CTM-bussen fra Rabat til Chefchaouen, fra MAD 135. Bestil ørkenturen først, derefter værelserne i Fès og Marrakech. Tur-retur-flybilletter fra London til Casablanca lægger cirka MAD 2.000 til 4.900 pr. person oven i, og to billetpriser afhænger af din dato: lufthavnstoget til Rabat og strækningen Chefchaouen–Fès.",
  "duration": "10 dage, 9 nætter: Rabat 1, Chefchaouen 2, Fès 2, en ørkentur med 2 nætter, Marrakech 2",
  "base": "Rabat, Chefchaouen, Fès og Marrakech, med lejren i Merzouga og turens anden nat inkluderet i ørkenturen",
  "season": "Priser på værelser, ture og menukort aflæst den 28. november 2026",
@@ -307,7 +307,7 @@
   },
   {
    "label": "Canadas regering (travel.gc.ca): rejsevejledning for Marokko",
-   "supports": "Canada fraråder alle rejser inden for 20 km fra den algeriske grænse."
+   "supports": "Undgå alle rejser inden for 20 km fra grænsen til Algeriet (militær tilstedeværelse, ustabil sikkerhed, den nøjagtige grænse er svær at finde); grænsen er lukket."
   }
  ],
  "airport": {
@@ -338,8 +338,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

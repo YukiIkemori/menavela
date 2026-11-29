@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "solo-female-travel-uae",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Yksin matkustava nainen Arabiemiirikunnissa",
  "province": "Arabiemiirikunnat",
  "title": "Naisena yksin Arabiemiirikuntiin: taksit, metro, pukeutuminen, illat ja apu",
@@ -69,7 +69,7 @@
    "title": "Jos jotain sattuu: laki ja tallennettavat numerot",
    "paragraphs": [
     "Jos joudut väkivallan kohteeksi, nämä ovat oikeudelliset tosiasiat, jotka on hyvä tietää ennen ilmoituksen tekemistä. Raiskauksesta tuomittua miestä uhkaa elinkautinen vankeus, mutta Arabiemiirikuntien laki asettaa uhrille raskaan todistustaakan sen osoittamisesta, että seksi ei ollut suostumuksellista, varsinkin jos hän oli juonut alkoholia tai tunsi tekijän. Jos seksi katsotaan suostumukselliseksi, kumpaakin osapuolta voidaan silti syyttää avioliiton ulkopuolisesta seksistä. Kanada varoittaa, että paikalliset viranomaiset eivät välttämättä reagoi asianmukaisesti ilmoituksiin seksuaalisesta väkivallasta ja häirinnästä ja että emiraattien viranomaiset ovat pidättäneet naisia, jotka ovat ilmoittaneet seksuaalisesta väkivallasta. Ota yhteyttä suurlähetystöösi tai konsulaattiisi sekä poliisiin; FCDO listaa englantia puhuvia lakimiehiä, kääntäjiä ja tulkkeja Arabiemiirikunnissa.",
-    "Sairaalat voivat kieltäytyä hoitamasta, jos sinulla ei ole matkavakuutusta tai varoja maksaa, joten tarkista vakuutusturvasi ennen lentoa; terveys- ja turvallisuusoppaamme kertoo vakuutuksista. Tallenna nämä numerot ennen laskeutumista."
+    "Hätätilanteessa sairaaloiden päivystysten on hoidettava sinut vakuutuksestasi riippumatta. Muu hoito voidaan evätä, jos sinulla ei ole vakuutusta tai varoja maksaa, joten tarkista vakuutusturvasi ennen lentoa; terveys- ja turvallisuusoppaamme kertoo vakuutuksista. Tallenna nämä numerot ennen laskeutumista."
    ],
    "bullets": [
     "**999:** poliisi koko Arabiemiirikunnissa.",
@@ -180,6 +180,14 @@
   {
    "label": "RTA: Dubain bussit",
    "supports": "Busseissa on erillinen naisten osasto, oma osa naisille, lapsille ja perheille; nousu etuovesta ja poistuminen takaovesta, naiset ja lapset voivat poistua etuovesta."
+  },
+  {
+   "label": "Dubai Health Authority: kiireellisen hoidon ja päivystyspalvelujen standardit (2022)",
+   "supports": "Kohta 5.13: potilaille on annettava välitön päivystyshoito riippumatta sairausvakuutusyhtiöiden hoitolaitosverkostosta; 5.14.1(b): tason 1 ja tason 2 potilaat on vakautettava välittömästi ennen maksutilanteen selvittämistä."
+  },
+  {
+   "label": "Abu Dhabin terveysministeriö (Department of Health): kaikki potilaat saavat päivystyshoitoa vakuutustilanteesta riippumatta (11. joulukuuta 2019)",
+   "supports": "Hoitolaitosten on hoidettava päivystystapaukset riippumatta potilaiden vakuutustilanteesta tai vakuutuksen voimassaolosta, ja niitä on ehdottomasti kielletty epäämästä päivystyshoitoa sairausvakuutuksen voimassaolon tai puuttumisen perusteella."
   }
  ],
  "airport": {
@@ -206,9 +214,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

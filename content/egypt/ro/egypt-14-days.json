@@ -69,7 +69,7 @@
     "**Ziua 5 — zborul spre sud:** Orarul EgyptAir arată zboruri zilnice între Cairo și Assuan, iar zborul durează de la 1 h 20 la 1 h 25. Pagina rutei pe KAYAK indică tarife obișnuite dus între USD 82 și 158. Alegeți o plecare de dimineață ca să ajungeți la Assuan până la prânz.",
     "Assuan este cea mai liniștită oprire de pe traseu: bolovani de granit în fluviu, verdele Insulei Elefantina și dealurile deșertului de pe malul de vest. Petreceți sfârșitul după-amiezii pe o felucă, una dintre bărcile cu pânze albe care așteaptă de-a lungul Cornișei. O felucă se închiriază ca barcă întreagă la debarcader sau se rezervă dinainte: plimbarea de două ore cu feluca a companiei Luxor and Aswan Travel, cu preluare de la hotel și aproximativ o oră pe apă, costă USD 60 de adult când rezervă două persoane împreună. Culcați-vă devreme. Dormiți la Assuan: noaptea 5. [Ghidul nostru despre Assuan](egypt/aswan) acoperă insulele și satele nubiene.",
     "**Ziua 6 — Abu Simbel:** Mergeți și întoarceți-vă cu avionul. Orarul EgyptAir arată trei zboruri pe zi din Assuan, de luni până sâmbătă, la 06:55, 09:40 și 12:15, iar zborul durează 45 de minute. Ziua cu avionul a companiei Luxor and Aswan Travel durează aproximativ șase ore și costă USD 625 de adult când rezervă două persoane împreună, cu zborurile, un microbuz privat între aeroport și temple și biletul la templu.",
-    "**Marele Templu** a fost săpat în stânca vie pentru Ramses al II-lea în jurul anului 1264 î.Hr. Patru coloși șezând ai regelui îi umplu fațada, iar în interior statui în picioare ale lui Ramses mărginesc sala care duce la sanctuar. La o scurtă plimbare spre nord, **Templul Mic** le cinstește pe Hathor și pe regina Nefertari, ale cărei statui sunt la fel de înalte ca ale regelui. Ambele au fost mutate pe un teren mai înalt în 1968, când Barajul Înalt amenința să le inunde. Situl este deschis de la 06:00 la 17:00, iar numai biletul costă EGP 750 pentru un adult străin sau EGP 1.200 pe 22 februarie și 22 octombrie, cele două zile ale festivalului soarelui.",
+    "**Marele Templu** a fost săpat în stânca vie pentru Ramses al II-lea în jurul anului 1264 î.Hr. Patru coloși șezând ai regelui îi umplu fațada, iar în interior statui în picioare ale lui Ramses mărginesc sala care duce la sanctuar. La o scurtă plimbare spre nord, **Templul Mic** le cinstește pe Hathor și pe regina Nefertari, ale cărei statui sunt la fel de înalte ca ale regelui. Ambele au fost mutate pe un teren mai înalt în 1968, când Barajul Înalt amenința să le inunde. Situl este deschis de la 06:00 la 17:00, iar numai biletul costă EGP 750 pentru un adult străin (EGP 822 pe site-ul oficial de rezervări) sau EGP 1.200 (EGP 1.272) pe 22 februarie și 22 octombrie, cele două zile ale festivalului soarelui.",
     "Șoseaua este varianta mai ieftină. Ea merge aproximativ 280 km spre sud de la Assuan prin deșert, un drum de trei ore pe sens. Excursia privată pe șosea a companiei Luxor and Aswan Travel costă USD 200 de adult când rezervă două persoane împreună, cu biletul la templu, dar pleacă din Assuan la 04:30 și parcurge prima parte pe întuneric. Guvernele britanic, francez și german recomandă evitarea călătoriilor rutiere de noapte în afara orașelor, iar Franța spune acest lucru chiar și pentru un autobuz rezervat printr-o agenție de încredere. Dacă mergeți pe șosea, închiriați o mașină privată cu șofer prin hotelul dumneavoastră din Assuan, plecați la prima lumină și porniți înapoi cel târziu la începutul după-amiezii, astfel încât ambele drumuri să fie pe lumină. Templele rămân deschise până la 17:00. Cu o plecare de luni a croazierei, ziua 6 este o duminică, când EgyptAir nu operează ruta, iar acest drum de zi cu mașina este calea de urmat.",
     "Odihniți-vă după prânz, apoi vizitați **Muzeul Nubiei**, care spune povestea ținutului inundat de Barajul Înalt: trei etaje cu obiecte din istoria egipteană și nubiană și o grădină cu o casă nubiană reconstruită. Este deschis de la 09:00 la 17:00, casa de bilete se închide la 16:00, iar un adult străin plătește EGP 400. Dormiți la Assuan: noaptea 6. [Ghidul nostru despre Abu Simbel](egypt/abu-simbel) compară șoseaua, zborul și o noapte lângă temple."
    ]
@@ -515,6 +515,10 @@
   {
    "label": "Egymonuments (site oficial de bilete): Piramidele din Giza",
    "supports": "Adult de altă cetățenie EGP 700, student EGP 350; program de vară și de iarnă de la 07:00, ultima intrare la 16:00 (în Ramadan de la 08:00, ultima intrare la 15:30)."
+  },
+  {
+   "label": "EgyMonuments (platforma oficială de bilete): Abu Simbel",
+   "supports": "Prețuri online: EGP 822 pentru un adult străin și EGP 445,50 pentru un student străin; EGP 1.272 și EGP 670,50 pe 22 februarie și 22 octombrie (și pe pagina de rezervare egymonuments.com/book-date/9); deschidere la 06:00, ultima intrare la 16:00 vara, iarna și în Ramadan."
   }
  ],
  "airport": {
@@ -546,7 +550,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

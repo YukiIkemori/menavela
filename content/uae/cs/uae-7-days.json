@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "uae-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "SAE za sedm dní",
  "province": "Dubaj, Šardžá a Abú Dhabí",
  "title": "SAE za 7 dní: Dubaj, Šardžá a Abú Dhabí",
@@ -58,8 +58,8 @@
   {
    "title": "6. den: Louvre a Qasr Al Watan",
    "paragraphs": [
-    "Jeďte taxíkem na ostrov Saadiyat do **Louvre Abu Dhabi** na otevření v 10:00. Jean Nouvel umístil jeho galerie pod stříbrnou kupoli širokou 180 metrů, složenou ze 7 850 hvězd v osmi vrstvách, díky nimž na sály pod ní dopadají pohyblivé obrazce slunečního světla. Vlastní sbírka muzea visí vedle zápůjček z Musée du Louvre, Musée d'Orsay a Centre Pompidou. **Mladší 18 let mají vstup zdarma** a vstupenky pro dospělé se prodávají na vlastním webu muzea. V sobotu, v neděli, v úterý a ve středu zavírá ve 20:00, ve čtvrtek a v pátek ve 22:00 a v pondělí je zavřeno, takže nenaplánujte 6. den na pondělí.",
-    "Po obědě na Saadiyatu jeďte taxíkem do **Qasr Al Watan**, fungujícího prezidentského paláce, který je otevřený návštěvníkům: Velký sál, prezidentské dary a knihovna. Vstupenky stojí **AED 65** pro dospělé a AED 30 pro děti a zahrnují světelnou show Palace in Motion, která běží každý večer od 20:00 asi 15 minut. Kolena a ramena musí být zakrytá. Spíte v Abú Dhabí, 6. noc."
+    "Jeďte taxíkem na ostrov Saadiyat do **Louvre Abu Dhabi** na otevření v 10:00. Jean Nouvel umístil jeho galerie pod stříbrnou kupoli širokou 180 metrů, složenou ze 7 850 hvězd v osmi vrstvách, díky nimž na sály pod ní dopadají pohyblivé obrazce slunečního světla. Vlastní sbírka muzea visí vedle zápůjček z Musée du Louvre, Musée d'Orsay a Centre Pompidou. **Mladší 18 let mají vstup zdarma** a vstupenky pro dospělé se prodávají na vlastním webu muzea. Muzeum uvádí, že galerie zavírají od úterý do čtvrtka v 18:30 a od pátku do neděle ve 20:30, a v pondělí je zavřeno, takže nenaplánujte 6. den na pondělí a čas pro své datum si ověřte na jeho webu.",
+    "Po obědě na Saadiyatu jeďte taxíkem do **Qasr Al Watan**, fungujícího prezidentského paláce, který je otevřený návštěvníkům: Velký sál, prezidentské dary a knihovna. Vstupenky stojí **AED 65** pro dospělé a AED 30 pro děti a zahrnují světelnou show Palace in Motion, která obvykle běží od 20:00 asi 15 minut. Během ramadánu a o islámských svátcích se show nekoná, proto si datum ověřte. Kolena a ramena musí být zakrytá. Spíte v Abú Dhabí, 6. noc."
    ]
   },
   {
@@ -86,7 +86,7 @@
     "**3. den — Downtown a poušť:** Burj Khalifa, pak večerní safari. Noc: Dubaj.",
     "**4. den — výlet do Šardžá:** Muzeum islámské civilizace a Heart of Sharjah. Noc: Dubaj.",
     "**5. den — linkou E101 do Abú Dhabí:** Qasr Al Hosn, pak Velká mešita šejcha Zájida až do doby po západu slunce. Noc: Abú Dhabí.",
-    "**6. den — Abú Dhabí:** Louvre Abu Dhabi, pak Qasr Al Watan a show Palace in Motion ve 20:00. Noc: Abú Dhabí.",
+    "**6. den — Abú Dhabí:** Louvre Abu Dhabi, pak Qasr Al Watan a show Palace in Motion ve 20:00, pokud se ten den koná. Noc: Abú Dhabí.",
     "**7. den — odjezd** z AUH, nebo autobusem do Dubaje na DXB."
    ]
   }
@@ -326,6 +326,14 @@
   {
    "label": "Experience Abu Dhabi (DCT Abu Dhabi): Bait Al Gahwa v Qasr Al Hosn",
    "supports": "Základní vstupné AED 31,5 pro dospělé (18+), mladší 18 let zdarma; jedna vstupenka platí pro Qasr Al Hosn, House of Artisans a Bait Al Gahwa."
+  },
+  {
+   "label": "Louvre Abu Dhabi: návštěva",
+   "supports": "Otevřeno od 10:00 do půlnoci; galerie a výstavy zavírají ve všední dny v 18:30 a od pátku do neděle ve 20:30; kupole zůstává otevřená do půlnoci, poslední vstup ve 23:00; v pondělí zavřeno; mladší 18 let zdarma. (Náš stahovací nástroj dostal chybu 403; čteno přes shrnující nástroj a podle čtení při nové kontrole. Přehled DCT na abudhabiculture.ae stále uvádí 20:00 a 22:00.)"
+  },
+  {
+   "label": "Qasr Al Watan: podmínky vstupenek",
+   "supports": "Vstupenka zahrnuje show Palace in Motion jen tehdy, pokud se v den návštěvy koná; během ramadánu a islámských svátků se show nekoná (data závisí na pozorování měsíce); show může být občas zrušena i z jiných důvodů; vstup podle kapacity."
   }
  ],
  "airport": {
@@ -356,9 +364,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

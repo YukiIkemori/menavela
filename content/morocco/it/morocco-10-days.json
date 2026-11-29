@@ -8,7 +8,7 @@
  "description": "Dieci giorni e nove notti da Rabat a Chefchaouen e Fès, fino alle dune di Merzouga, Ait Ben Haddou e Marrakech, con alloggi indicati e giornate nel deserto.",
  "searchIntent": "Pianificare dieci giorni e nove notti in Marocco da Rabat attraverso Chefchaouen e Fès fino al Sahara e a Marrakech",
  "intro": "Con dieci giorni potete attraversare il Marocco una sola volta, dalla capitale sull'Atlantico al Sahara e poi fino a Marrakech, senza tornare sui vostri passi. Arrivate in aereo a Casablanca e ripartite da Marrakech. L'itinerario prevede una notte a Rabat, due nella città blu di Chefchaouen e due a Fès, poi due notti durante un tour di tre giorni nel deserto in partenza da Fès, la prima in un campo tra le dune di Merzouga, e infine due a Marrakech. I giorni dal 6 all'8 sono il lungo viaggio attraverso l'Atlante, con un tour nel deserto da Fès, con un autista oppure con un'auto a noleggio.",
- "answer": "Prenotate nove notti: una a Rabat, due a Chefchaouen, due a Fès, due durante un tour di tre giorni nel deserto da Fès a Marrakech e due a Marrakech. Il tour copre le notti 6 e 7: un campo tra le dune dell'Erg Chebbi a Merzouga, poi una notte lungo la strada verso ovest, nella tappa decisa dall'operatore. Arrivate in aereo a Casablanca (CMN) e ripartite da Marrakech (RAK) il giorno 10. Prenotate per primo il tour; su TourRadar un tour condiviso è proposto a partire da circa USD 274 a persona. Il pullman CTM da Rabat a Chefchaouen parte da MAD 135, e il Jardin Majorelle vende i biglietti solo online (ingresso standard MAD 170). Per due persone che condividono la camera, il viaggio costa circa MAD 22.400 voli esclusi, cioè circa MAD 11.200 a persona, con camere di fascia media, il tour condiviso, il pullman e il taxi per l'aeroporto di Marrakech, i biglietti d'ingresso, i pasti di tutti i giorni, una SIM a testa e un margine del 10%; aggiungete la tariffa del treno dell'aeroporto indicata su oncf-voyages.ma e la tratta Chefchaouen–Fès per la vostra data.",
+ "answer": "Prenotate nove notti: una a Rabat, due a Chefchaouen, due a Fès, due durante un tour di tre giorni nel deserto da Fès a Marrakech e due a Marrakech. Il tour copre le notti 6 e 7: un campo tra le dune dell'Erg Chebbi a Merzouga, poi una notte lungo la strada verso ovest, nella tappa decisa dall'operatore. Merzouga e i suoi campi nel deserto si trovano all'interno della fascia di 20 km lungo il confine algerino in cui il Canada sconsiglia qualsiasi viaggio; altri governi la pensano diversamente, quindi prima di prenotare verificate le indicazioni del vostro governo, la vostra assicurazione di viaggio e la posizione esatta del campo. Arrivate in aereo a Casablanca (CMN) e ripartite da Marrakech (RAK) il giorno 10. Prenotate per primo il tour; su TourRadar un tour condiviso è proposto a partire da circa USD 274 a persona. Il pullman CTM da Rabat a Chefchaouen parte da MAD 135, e il Jardin Majorelle vende i biglietti solo online (ingresso standard MAD 170). Per due persone che condividono la camera, il viaggio costa circa MAD 22.400 voli esclusi, cioè circa MAD 11.200 a persona, con camere di fascia media, il tour condiviso, il pullman e il taxi per l'aeroporto di Marrakech, i biglietti d'ingresso, i pasti di tutti i giorni, una SIM a testa e un margine del 10%; aggiungete la tariffa del treno dell'aeroporto indicata su oncf-voyages.ma e la tratta Chefchaouen–Fès per la vostra data.",
  "duration": "10 giorni / 9 notti: Rabat 1, Chefchaouen 2, Fès 2, tour nel deserto 2 (campo a Merzouga, poi una notte lungo la strada), Marrakech 2",
  "base": "Rabat notte 1; Chefchaouen notti 2–3; Fès notti 4–5; tour nel deserto notti 6–7 (un campo a Merzouga, poi una notte lungo la strada nella tappa decisa dall'operatore); Marrakech notti 8–9.",
  "season": "La primavera e l'autunno sono adatti a tutto l'itinerario: Visit Morocco, l'ente nazionale del turismo, indica i mesi da aprile a giugno e da settembre a ottobre per Rabat e Chefchaouen, e da marzo a maggio e da settembre a novembre per Marrakech. Le estati a Marrakech e nel deserto sono molto calde, e l'inverno nel nord può essere piovoso.",
@@ -360,7 +360,7 @@
   },
   {
    "label": "Governo del Canada (travel.gc.ca): consigli di viaggio per il Marocco",
-   "supports": "Il Canada sconsiglia tutti i viaggi entro 20 km dal confine algerino."
+   "supports": "Evitare qualsiasi viaggio entro 20 km dal confine con l'Algeria (presenza militare, sicurezza instabile, il confine esatto è difficile da individuare); il confine è chiuso."
   }
  ],
  "airport": {
@@ -395,8 +395,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

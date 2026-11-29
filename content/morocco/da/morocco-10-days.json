@@ -8,7 +8,7 @@
  "description": "Ti dage og ni nætter fra Rabat via Chefchaouen og Fès til klitterne ved Merzouga, Ait Ben Haddou og Marrakech, med konkrete overnatningssteder og ørkendagene.",
  "searchIntent": "Planlæg ti dage og ni nætter i Marokko fra Rabat via Chefchaouen og Fès til Sahara og Marrakech",
  "intro": "På ti dage kan du krydse Marokko én gang, fra hovedstaden ved Atlanterhavet til Sahara og videre til Marrakech, uden at køre den samme vej tilbage. Du flyver ind til Casablanca og hjem fra Marrakech. Ruten giver én nat i Rabat, to i den blå by Chefchaouen og to i Fès, derefter to på en tredages ørkentur fra Fès, den første i en lejr ved klitterne i Merzouga, og til sidst to i Marrakech. Dag 6 til 8 er den lange tur over Atlasbjergene, enten på en ørkentur fra Fès, med chauffør eller i lejet bil.",
- "answer": "Book ni nætter: én i Rabat, to i Chefchaouen, to i Fès, to på en tredages ørkentur fra Fès til Marrakech og to i Marrakech. Turen dækker nat 6 og 7: en lejr i Erg Chebbi-klitterne ved Merzouga og derefter en nat undervejs mod vest på det stop, som arrangøren fastlægger. Flyv ind til Casablanca (CMN) og hjem fra Marrakech (RAK) på dag 10. Book turen først; en fællestur er opført fra cirka USD 274 pr. person på TourRadar. CTM-bussen fra Rabat til Chefchaouen koster fra MAD 135, og Jardin Majorelle sælger kun billetter online (almindelig entré MAD 170). For to personer, der deler værelse, koster rejsen cirka MAD 22.400 uden fly, altså cirka MAD 11.200 pr. person, med værelser i mellemklassen, fællesturen, bussen og taxaen til lufthavnen i Marrakech, entréer, måltider alle dage, et SIM-kort hver og en buffer på 10%; læg dertil prisen for lufthavnstoget fra oncf-voyages.ma og strækningen Chefchaouen–Fès på din dato.",
+ "answer": "Book ni nætter: én i Rabat, to i Chefchaouen, to i Fès, to på en tredages ørkentur fra Fès til Marrakech og to i Marrakech. Turen dækker nat 6 og 7: en lejr i Erg Chebbi-klitterne ved Merzouga og derefter en nat undervejs mod vest på det stop, som arrangøren fastlægger. Merzouga og dens ørkenlejre ligger inden for det 20 km brede bælte langs den algeriske grænse, hvor Canada fraråder alle rejser; andre regeringer vurderer det anderledes, så tjek dit eget lands rejsevejledning, din rejseforsikring og lejrens nøjagtige placering, før du booker. Flyv ind til Casablanca (CMN) og hjem fra Marrakech (RAK) på dag 10. Book turen først; en fællestur er opført fra cirka USD 274 pr. person på TourRadar. CTM-bussen fra Rabat til Chefchaouen koster fra MAD 135, og Jardin Majorelle sælger kun billetter online (almindelig entré MAD 170). For to personer, der deler værelse, koster rejsen cirka MAD 22.400 uden fly, altså cirka MAD 11.200 pr. person, med værelser i mellemklassen, fællesturen, bussen og taxaen til lufthavnen i Marrakech, entréer, måltider alle dage, et SIM-kort hver og en buffer på 10%; læg dertil prisen for lufthavnstoget fra oncf-voyages.ma og strækningen Chefchaouen–Fès på din dato.",
  "duration": "10 dage / 9 nætter: Rabat 1, Chefchaouen 2, Fès 2, ørkentur 2 (lejr ved Merzouga, derefter en nat undervejs), Marrakech 2",
  "base": "Rabat nat 1; Chefchaouen nat 2–3; Fès nat 4–5; ørkentur nat 6–7 (en lejr ved Merzouga, derefter en nat undervejs på det stop, som arrangøren fastlægger); Marrakech nat 8–9.",
  "season": "Forår og efterår passer til hele ruten: Visit Morocco, det nationale turistkontor, angiver april til juni og september til oktober for Rabat og Chefchaouen og marts til maj og september til november for Marrakech. Somrene i Marrakech og i ørkenen er meget varme, og vinteren kan være regnfuld i nord.",
@@ -360,7 +360,7 @@
   },
   {
    "label": "Canadas regering (travel.gc.ca): rejsevejledning for Marokko",
-   "supports": "Canada fraråder alle rejser inden for 20 km fra den algeriske grænse."
+   "supports": "Undgå alle rejser inden for 20 km fra grænsen til Algeriet (militær tilstedeværelse, ustabil sikkerhed, den nøjagtige grænse er svær at finde); grænsen er lukket."
   }
  ],
  "airport": {
@@ -395,8 +395,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

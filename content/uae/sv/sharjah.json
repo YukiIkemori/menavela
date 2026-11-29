@@ -1,7 +1,7 @@
 {
  "lang": "sv",
  "source": "sharjah",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Sharjah",
  "province": "Sharjah",
  "title": "Sharjah från Dubai: det gamla fortet, museerna och soukerna",
@@ -41,7 +41,7 @@
   {
    "title": "Moskéer, Blue Souk och lagunen i skymningen",
    "paragraphs": [
-    "Sharjahs nyare ansikte finns kring Khalid Lagoon. **Al Noor-moskén**, vid Buhaira Corniche, har kaskader av kupoler och två minareter i osmansk stil, och kalligrafi med verser ur Koranen pryder interiören. Icke-muslimer kan gå in på en guidad visning, och traditionell emiratisk klädsel erbjuds vid ingången. Inget schema för visningarna publiceras, så på en dagsutflykt bör du räkna med att se moskén från Corniche. Efter mörkrets inbrott är moskén upplyst, vilket gör den till ett av stadens populära stopp på kvällen.",
+    "Sharjahs nyare ansikte finns kring Khalid Lagoon. **Al Noor-moskén**, vid Buhaira Corniche, har kaskader av kupoler och två minareter i osmansk stil, och kalligrafi med verser ur Koranen pryder interiören. Icke-muslimer kan gå in på en guidad visning, och traditionell emiratisk klädsel erbjuds vid ingången. Sharjahs turistmyndighet säger att Sharjah Centre for Cultural Communication leder visningar på måndagar klockan 10:00, som tar ungefär en timme. Kontrollera innan du åker; andra dagar får du se moskén från Corniche. Efter mörkrets inbrott är moskén upplyst, vilket gör den till ett av stadens populära stopp på kvällen.",
     "**Central Souk**, även kallad Blue Souk, ligger mellan King Faisal Road och Khalid Lagoon. Den blåkaklade byggnaden finns på sedeln på AED 5 och rymmer mer än 600 butiker på två plan, som säljer allt från klockor och kläder till souvenirer: mattor, kelimer och hantverk på övre planet och en rad med beduinsmycken och guld på lagunsidan. Den är öppen till 22:00 varje dag.",
     "**Al Qasba** är en kilometerlång kanal mellan Khalid Lagoon och Al Khan Lagoon, kantad av kaféer och restauranger, med konstcentret Maraya Art Centre och turer med abra på vattnet. **Al Noor Island**, på andra sidan lagunen från moskén, har ett fjärilshus med mer än 500 arter, trädgårdar och ljusinstallationer på kvällen.",
     "**Sharjah-moskén**, emiratets största, öppnade 2019 och rymmer mer än 25 000 bedjande. Den har utrymmen för icke-muslimska besökare, ett bibliotek och en promenadslinga runt byggnaden. Moskén ligger ungefär 20 minuters bilresa från staden, så den passar bättre en dag med taxi än en dag med buss."
@@ -109,7 +109,7 @@
   },
   {
    "q": "Kan icke-muslimer besöka Al Noor-moskén?",
-   "a": "Ja, på en guidad visning; inget schema för visningarna publiceras, så fråga på moskén. Traditionell emiratisk klädsel erbjuds vid ingången, och moskén ligger vid Buhaira Corniche intill Khalid Lagoon."
+   "a": "Ja, på en guidad visning, som Sharjahs turistmyndighet anger till måndagar klockan 10:00 i ungefär en timme; kontrollera innan du åker. Traditionell emiratisk klädsel erbjuds vid ingången, och moskén ligger vid Buhaira Corniche intill Khalid Lagoon."
   }
  ],
  "food": [
@@ -233,6 +233,10 @@
   {
    "label": "Visit Sharjah: en matälskares guide till Sharjah",
    "supports": "Al Arsa Cafe i Souq Al Arsah, Sharjahs äldsta souk: biryani, dal och chana lagade i stora grytor, populärt bland lokala arbetare för en kopp te; Al Fanars restaurang i Sharjah vid Al Majaz med utsikt över Khalid Lagoon, som serverar machboos, saloona och harees."
+  },
+  {
+   "label": "Visit Sharjah (Sharjah Commerce and Tourism Development Authority): vanliga frågor",
+   "supports": "Sharjah Centre for Cultural Communication (SCCC) ordnar guidade visningar av Al Noor-moskén vid Buhaira Corniche på måndagar klockan 10:00; visningen tar ungefär en timme."
   }
  ],
  "airport": {
@@ -263,9 +267,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

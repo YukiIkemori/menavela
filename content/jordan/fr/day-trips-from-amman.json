@@ -1,7 +1,7 @@
 {
  "lang": "fr",
  "source": "day-trips-from-amman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Excursions depuis Amman",
  "province": "Amman, Jerash, Ajloun, Madaba et Balqa",
  "title": "Excursions depuis Amman : Jerash et Ajloun, Madaba et la mer Morte, Salt",
@@ -70,7 +70,7 @@
   {
    "title": "Comment y aller : voiture de location, VTC, chauffeur ou excursion",
    "paragraphs": [
-    "JETT, la compagnie d'autocars qui dessert Pétra et Aqaba, n'a aucune ligne vers Jerash ou Madaba et ne vend aucun départ pour la mer Morte jusqu'en avril 2027 inclus. Il reste donc quatre façons de faire ces excursions : conduire vous-même, prendre un VTC par application, engager un chauffeur ou réserver une excursion.",
+    "JETT, la compagnie d'autocars qui dessert Pétra et Aqaba, n'a aucune ligne vers Jerash ou Madaba et n'avait aucun départ en vente pour la mer Morte en décembre 2026. Il reste donc quatre façons de faire ces excursions : conduire vous-même, prendre un VTC par application, engager un chauffeur ou réserver une excursion.",
     "**Voiture de location.** Des loueurs internationaux sont présents à l'aéroport Queen Alia, et le prix habituel relevé par KAYAK y est d'environ USD 19 par jour pour une petite voiture. Le sans-plomb 90 coûtait JOD 1,080 le litre au prix plafonné de novembre 2026. Une voiture prise pour une semaine de circuit couvre aussi ces journées.",
     "**VTC par application ou chauffeur.** Careem est autorisé à Amman, Madaba et Salt, et l'office du tourisme mentionne aussi Uber. Le Royaume-Uni conseille d'utiliser Uber ou Careem plutôt que les taxis jaunes, et de demander à votre hôtel de recommander un chauffeur fiable pour les trajets plus longs. Aucun tarif n'est publié pour un VTC ou un chauffeur à la journée : convenez donc du prix du chauffeur, temps d'attente compris, au moment de réserver.",
     "**Excursion.** Une excursion réservée est le moyen le plus simple de voir en une journée Jerash avec Ajloun, ou Madaba, le Nébo et la mer Morte, sans conduire : les excursions proposées sur cette page partent d'Amman et y reviennent.",
@@ -276,6 +276,10 @@
   {
    "label": "Gouvernement du Canada (voyage.gc.ca) : conseils aux voyageurs pour la Jordanie",
    "supports": "Dernière mise à jour le 28 octobre 2026 : éviter tout voyage à moins de 5 km des frontières avec l'Irak et la Syrie et à l'est de Ruwaished ; éviter les voyages non essentiels dans le gouvernorat de Zarqa et dans le gouvernorat de Mafraq à l'ouest de Ruwaished, Ruwaished compris ; des manifestations ont lieu régulièrement, souvent le vendredi après-midi ; parmi les autres villes où de grandes manifestations peuvent avoir lieu figurent Irbid, Karak, Ma'an, Madaba, Mafraq, Salt et Zarqa."
+  },
+  {
+   "label": "JETT : liste publique des lignes (données des horaires en direct)",
+   "supports": "Aucune ligne pour Jerash ou Madaba ; Amman Daily Tours–Dead Sea indiquée à JOD 10 ; les lignes répertoriées ne confirment pas de départs."
   }
  ],
  "airport": {
@@ -302,8 +306,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

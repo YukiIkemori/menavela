@@ -73,7 +73,7 @@
    "title": "Told: kontanter, kameraer, droner og medicin",
    "paragraphs": [
     "Du må have op til EGP 5.000 i egyptiske pund med ind i eller ud af landet. Der er ingen grænse for udenlandsk valuta, men du skal deklarere mere end USD 10.000 eller det tilsvarende beløb ved ankomsten; beløb over det kan kun tages ud igen, hvis de blev deklareret. [Pengeguiden](egypt/money-egypt) handler om kort, hæveautomater og hvor mange kontanter du skal have med.",
-    "Deklarer elektronik og optageudstyr af høj værdi ved ankomsten. Droner må ikke medbringes uden forudgående tilladelse fra Egyptens luftfartsmyndighed: tolden konfiskerer dem, og ejerne kan blive anholdt og retsforfulgt. Uden godkendelse fra telekommunikationsministeriet bliver satellittelefoner, radioudstyr og walkie-talkies sandsynligvis beslaglagt. Det samme gælder undervandsdroner, teleskoper og nogle GPS-enheder.",
+    "Deklarer elektronik og optageudstyr af høj værdi ved ankomsten. Droner må ikke medbringes uden forudgående godkendelse fra Egyptens forsvarsministerium. Siden et cirkulære fra tolden i januar 2026 udleverer tolden ikke en drone til nogen uden denne godkendelse, heller ikke til private rejsende. Droner uden godkendelse konfiskeres, og ejerne kan blive anholdt og retsforfulgt. At flyve med en drone kræver en særskilt tilladelse fra luftfartsministeriet, som du først kan søge om, når forsvarsministeriet har godkendt den. Uden godkendelse fra telekommunikationsministeriet bliver satellittelefoner, radioudstyr og walkie-talkies sandsynligvis beslaglagt. Det samme gælder undervandsdroner, teleskoper og nogle GPS-enheder.",
     "Medbring receptpligtig medicin i den originale emballage med den originale recept og højst tre måneders forbrug. Egyptiske myndigheder beslaglægger narkotiske og psykotrope lægemidler, selv med recept, så spørg din læge om alternativer, før du rejser.",
     "Når du forlader Egypten, må du ikke udføre oldsager, koraller, muslingeskaller eller forstenet træ, heller ikke hvis en butik har solgt dem til dig åbenlyst."
    ]
@@ -82,7 +82,7 @@
    "title": "Sundhedsregler ved grænsen",
    "paragraphs": [
     "Egypten kræver et vaccinationsbevis mod gul feber af rejsende på ni måneder eller derover, der kommer fra et land med risiko for gul feber eller fra Eritrea, Rwanda, Somalia, Tanzania eller Zambia, eller som har været mere end 12 timer i transit der; uden det kan du blive holdt i karantæne i op til seks dage. Kommer du direkte fra Europa, skal du ikke have noget bevis.",
-    "Rejsende, der kommer fra Den Demokratiske Republik Congo, Kenya, Niger eller Syrien, skal vise en poliovaccination, givet mellem 12 måneder og fire uger før indrejsen og registreret i det internationale vaccinationsbevis.",
+    "Tysklands rejsevejledning siger, at rejsende, der kommer fra Den Demokratiske Republik Congo, Kenya, Niger eller Syrien, skal vise en poliovaccination, givet mellem 12 måneder og fire uger før indrejsen og registreret i det internationale vaccinationsbevis. Listen ændrer sig med polioudbrud, og kilderne er uenige: en meddelelse fra EgyptAir fra 2024 nævnte også Afghanistan, Pakistan, Malawi, Mozambique og Madagaskar, for fastboende og for besøgende, der havde opholdt sig der i mere end fire uger. Hvis du har opholdt dig i et land med poliotilfælde, så tjek den gældende regel med dit flyselskab eller en egyptisk ambassade, før du flyver.",
     "Om anbefalede vaccinationer, varme, vand og rejseforsikring kan du læse i [guiden til sundhed og sikkerhed](egypt/health-and-safety-egypt)."
    ]
   },
@@ -180,6 +180,18 @@
   {
    "label": "Adventure Travel Trade Association (omtale i fagpressen): ændrede visumgebyrer for Egypten fra januar 2027",
    "supports": "Presseomtale (24. september 2026, med henvisning til et nyhedssite om visum og et cirkulære fra egyptiske rejsebureauer) af en ændring af Egyptens gebyrer for indrejsevisum fra 1. januar 2027; de officielle priser for e-visum var ikke blevet opdateret. Citeres kun for, at omtalen findes, ikke for noget tal."
+  },
+  {
+   "label": "Egyptens toldmyndighed: cirkulære nr. 2 af 2026 om importkontrol (på arabisk)",
+   "supports": "Dateret 10. januar 2026: tolden må ikke udlevere droner til noget ministerium, nogen myndighed, nogen virksomhed eller nogen privat eller fysisk person, undtagen efter godkendelse fra forsvarsministeriet; skærpet kontrol mod ulovlig import."
+  },
+  {
+   "label": "Luftfartsministeriet: ofte stillede spørgsmål (på arabisk)",
+   "supports": "For at medbringe en drone fra udlandet til personlig brug skal du søge hos forsvarsministeriet (mod.gov.eg); efter dets godkendelse søger du ved luftfartsministeriets kundeservicecenter om en tilladelse til at flyve med dronen."
+  },
+  {
+   "label": "EgyptAir: sundhedskrav til passagerer (meddelelse fra 2024)",
+   "supports": "Meddelelse dateret 3. oktober 2024: lande med risiko for poliovirus Afghanistan, Malawi, Mozambique, Pakistan, Madagaskar, DR Congo; fastboende og besøgende med ophold på mere end 4 uger skal have en dosis bOPV eller IPV 4 uger til 12 måneder før rejsen til Egypten, registreret i et internationalt vaccinationsbevis."
   }
  ],
  "airport": {
@@ -211,7 +223,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

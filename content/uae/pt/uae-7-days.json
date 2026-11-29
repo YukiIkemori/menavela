@@ -1,7 +1,7 @@
 {
  "lang": "pt",
  "source": "uae-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Os EAU em sete dias",
  "province": "Dubai, Sharjah e Abu Dhabi",
  "title": "EAU em 7 dias: Dubai, Sharjah e Abu Dhabi",
@@ -58,8 +58,8 @@
   {
    "title": "Dia 6: o Louvre e o Qasr Al Watan",
    "paragraphs": [
-    "Apanhe um táxi até à Ilha de Saadiyat para chegar ao **Louvre Abu Dhabi** quando abre, às 10:00. Jean Nouvel colocou as galerias sob uma cúpula prateada com 180 metros de largura, feita de 7850 estrelas em oito camadas, que deixa cair padrões móveis de luz solar sobre as salas por baixo. A coleção do próprio museu está exposta ao lado de empréstimos do Musée du Louvre, do Musée d'Orsay e do Centre Pompidou. **Os menores de 18 anos entram gratuitamente**, e os bilhetes de adulto vendem-se no site do próprio museu. Fecha às 20:00 ao sábado, domingo, terça-feira e quarta-feira, e às 22:00 à quinta-feira e à sexta-feira, e está fechado às segundas-feiras, por isso evite que o dia 6 calhe a uma segunda-feira.",
-    "Depois do almoço em Saadiyat, apanhe um táxi até ao **Qasr Al Watan**, o palácio presidencial em funções, que está aberto a visitantes: o Grande Salão, os presentes presidenciais e a biblioteca. Os bilhetes custam **AED 65** para adultos e AED 30 para crianças, e incluem o espetáculo de luz Palace in Motion, que decorre todas as noites a partir das 20:00, durante cerca de 15 minutos. Os joelhos e os ombros têm de estar cobertos. Durma em Abu Dhabi, noite 6."
+    "Apanhe um táxi até à Ilha de Saadiyat para chegar ao **Louvre Abu Dhabi** quando abre, às 10:00. Jean Nouvel colocou as galerias sob uma cúpula prateada com 180 metros de largura, feita de 7850 estrelas em oito camadas, que deixa cair padrões móveis de luz solar sobre as salas por baixo. A coleção do próprio museu está exposta ao lado de empréstimos do Musée du Louvre, do Musée d'Orsay e do Centre Pompidou. **Os menores de 18 anos entram gratuitamente**, e os bilhetes de adulto vendem-se no site do próprio museu. O museu indica que as galerias fecham às 18:30 de terça a quinta-feira e às 20:30 de sexta-feira a domingo, e está fechado às segundas-feiras, por isso evite que o dia 6 calhe a uma segunda-feira e confirme o horário para a sua data no site do museu.",
+    "Depois do almoço em Saadiyat, apanhe um táxi até ao **Qasr Al Watan**, o palácio presidencial em funções, que está aberto a visitantes: o Grande Salão, os presentes presidenciais e a biblioteca. Os bilhetes custam **AED 65** para adultos e AED 30 para crianças, e incluem o espetáculo de luz Palace in Motion, que normalmente decorre a partir das 20:00, durante cerca de 15 minutos. Não há espetáculo durante o Ramadão nem nos feriados islâmicos, por isso confirme a data. Os joelhos e os ombros têm de estar cobertos. Durma em Abu Dhabi, noite 6."
    ]
   },
   {
@@ -86,7 +86,7 @@
     "**Dia 3 — Downtown e o deserto:** o Burj Khalifa e depois um safari ao fim do dia. Noite: Dubai.",
     "**Dia 4 — Excursão de um dia a Sharjah:** o Museum of Islamic Civilization e o Heart of Sharjah. Noite: Dubai.",
     "**Dia 5 — E101 para Abu Dhabi:** o Qasr Al Hosn e depois a Grande Mesquita Sheikh Zayed até depois do pôr do sol. Noite: Abu Dhabi.",
-    "**Dia 6 — Abu Dhabi:** o Louvre Abu Dhabi e depois o Qasr Al Watan e o espetáculo Palace in Motion às 20:00. Noite: Abu Dhabi.",
+    "**Dia 6 — Abu Dhabi:** o Louvre Abu Dhabi e depois o Qasr Al Watan e o espetáculo Palace in Motion às 20:00, se houver nesse dia. Noite: Abu Dhabi.",
     "**Dia 7 — Partida** de AUH, ou de autocarro para o Dubai para apanhar o voo em DXB."
    ]
   }
@@ -326,6 +326,14 @@
   {
    "label": "Experience Abu Dhabi (DCT Abu Dhabi): Bait Al Gahwa no Qasr Al Hosn",
    "supports": "Entrada geral a AED 31,5 para adultos (18 anos ou mais), gratuita para menores de 18 anos; um só bilhete dá acesso ao Qasr Al Hosn, à House of Artisans e à Bait Al Gahwa."
+  },
+  {
+   "label": "Louvre Abu Dhabi: visite-nos",
+   "supports": "Aberto das 10:00 à meia-noite; as galerias e as exposições fecham às 18:30 nos dias úteis e às 20:30 de sexta-feira a domingo; a cúpula fica aberta até à meia-noite, última entrada às 23:00; fechado à segunda-feira; menores de 18 anos gratuitamente. (O nosso programa de recolha recebeu um 403; lido através de um programa de recolha com resumo e da leitura da nova verificação. A listagem do DCT em abudhabiculture.ae ainda indica 20:00 e 22:00.)"
+  },
+  {
+   "label": "Qasr Al Watan: condições dos bilhetes",
+   "supports": "O bilhete só inclui o espetáculo Palace in Motion se este se realizar na data da visita; não há espetáculo durante o Ramadão e os feriados islâmicos (datas sujeitas à observação da lua); o espetáculo pode ocasionalmente ser cancelado por outros motivos; entrada sujeita à lotação."
   }
  ],
  "airport": {
@@ -356,9 +364,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

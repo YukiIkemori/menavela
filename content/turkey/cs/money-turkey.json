@@ -90,7 +90,7 @@
   {
    "title": "Kolik hotovosti smíte dovézt a vyvézt",
    "paragraphs": [
-    "Hotovost, kterou do Turecka přivezete, není nijak omezena. Při odjezdu ji přihlaste celníkovi, pokud vezete více než TRY 25 000 v lirách nebo více než 10 000 € či jejich protihodnotu v zahraniční hotovosti; pod těmito částkami se nic nepřihlašuje. Oba limity se nesčítají: celníci počítají vaše liry a zahraniční hotovost dohromady vůči limitu a pro kombinaci neuvádějí žádnou samostatnou částku, takže pokud vezete liry i zahraniční hotovost, bezpečné je při odjezdu přihlásit všechno. Zbytek pravidel pro příjezd uvádí náš [průvodce vstupem do Turecka](turkey/entry-turkey)."
+    "Hotovost, kterou do Turecka přivezete na cestu, není nijak omezena, ale hotovost určená ke splacení osobního dluhu nebo dovážená jako dar, příspěvek, věno či dědictví smí být dovezena jen přes banku. Při odjezdu ji přihlaste celníkovi, pokud vezete více než TRY 185 000 v lirách nebo více než 10 000 € či jejich protihodnotu v zahraniční hotovosti. Limit pro liry byl v březnu 2025 zvýšen z TRY 25 000, ale některé celní stránky stále uvádějí starou částku; přihlášení nic nestojí. Oba limity se nesčítají: celníci počítají vaše liry a zahraniční hotovost dohromady vůči limitu a pro kombinaci neuvádějí žádnou samostatnou částku, takže pokud vezete liry i zahraniční hotovost, bezpečné je při odjezdu přihlásit všechno. Zbytek pravidel pro příjezd uvádí náš [průvodce vstupem do Turecka](turkey/entry-turkey)."
    ]
   }
  ],
@@ -121,7 +121,7 @@
   },
   {
    "q": "Kolik hotovosti mohu vyvézt z Turecka?",
-   "a": "Bez přihlášení až TRY 25 000 v lirách nebo 10 000 € či jejich protihodnotu v zahraniční hotovosti. Pokud kteroukoli z těchto částek překročíte, přihlaste hotovost při odjezdu celníkům. Oba limity se nesčítají: celníci počítají liry a zahraniční hotovost dohromady, takže pokud vezete obojí, bezpečné je přihlásit všechno."
+   "a": "Bez přihlášení až TRY 185 000 v lirách nebo 10 000 € či jejich protihodnotu v zahraniční hotovosti. Některé celní stránky stále uvádějí starý limit pro liry TRY 25 000. Pokud kteroukoli z těchto částek překročíte, přihlaste hotovost při odjezdu celníkům. Oba limity se nesčítají: celníci počítají liry a zahraniční hotovost dohromady, takže pokud vezete obojí, bezpečné je přihlásit všechno."
   }
  ],
  "food": [],
@@ -182,7 +182,7 @@
   },
   {
    "label": "Ministerstvo obchodu, celní dohled: časté otázky (turecky)",
-   "supports": "Cestující, kteří vyvážejí více než TRY 25 000 v turecké měně nebo více než 10 000 EUR či jejich protihodnotu v zahraniční hotovosti, je musí přihlásit celníkovi, menší částky přihlašovat netřeba a obě částky nelze vyvézt společně."
+   "supports": "Stále uvádí TRY 25 000 (nahrazeno rozhodnutím 9595) a 10 000 EUR či jejich protihodnotu v zahraniční hotovosti jako hranice pro přihlášení při výjezdu; obě částky nelze vyvézt společně; z přihlášené hotovosti se neplatí žádný poplatek; hotovost na osobní dluhy, dary, příspěvky, věno, dědictví a podobné účely smí být dovezena jen přes banky."
   },
   {
    "label": "Britské ministerstvo zahraničí (GOV.UK): podmínky vstupu do Turecka",
@@ -247,6 +247,10 @@
   {
    "label": "Ministerstvo kultury a cestovního ruchu: ceník vstupného na rok 2027 (seznam I, prostřednictvím TÜRSAB)",
    "supports": "Ceny pro zahraniční návštěvníky v ceníku na rok 2027 (rozhodnutí č. 208 z 27. srpna 2026 a č. 210 ze 4. září 2026, dopis ministerstva E-21871808-166.06.99-8860139): #183 Efes Örenyeri (Dijital Müze ile birlikte) 45 € od 1. 4. 2027; #291 Göreme Örenyeri 22 € od 1. 4. 2027; #156 Ayasofya Tarih ve Deneyim Müzesi 30 € od 1. 1. 2027."
+  },
+  {
+   "label": "Ministerstvo financí a pokladu: rozhodnutí č. 32 o ochraně hodnoty turecké měny, konsolidované znění (turecky, PDF)",
+   "supports": "Čl. 3 písm. d): na tureckou měnu nad TRY 185 000 vyváženou do zahraničí se vztahují pravidla ministerstva; poznámka pod čarou: prezidentské rozhodnutí 9595 ze 14. března 2025 (Úřední věstník z 15. března 2025) nahradilo „TRY 25 000“ částkou „TRY 185 000“."
   }
  ],
  "airport": {
@@ -274,7 +278,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

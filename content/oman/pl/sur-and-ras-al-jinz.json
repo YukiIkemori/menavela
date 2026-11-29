@@ -8,12 +8,12 @@
  "description": "Zaplanuj noc dla żółwi w Ras al Jinz: bilety i godziny wyjść, rezerwat albo hotel w Surze, stocznia dau i Fath Al Khair oraz Wadi Shab po drodze.",
  "searchIntent": "Zaplanuj noc w Surze i w Ras al Jinz: bilety do rezerwatu żółwi i godziny wyjść, nocleg w rezerwacie albo w Surze, stocznia dau, Fath Al Khair, Wadi Shab, Bibi Maryam i zapadlisko Bimmah",
  "intro": "Sur to dawne miasto stoczniowe na wschodnim końcu nadmorskiej drogi Omanu, gdzie wciąż pracuje stocznia dau, a nad uliczkami Al Ayjah stoi stara latarnia morska. Około 35 km dalej leży Ras al Hadd, pierwsze miejsce na Półwyspie Arabskim, które widzi wschód słońca, a na plaży Ras al Jinz tuż za nim po zmroku wychodzą na brzeg żółwie zielone, żeby wykopać gniazda. Jedna noc wystarcza na jedno i drugie: popołudnie w Surze, wyjście do żółwi po 21:00, wyjście o świcie, jeśli śpisz w rezerwacie, i nadmorska droga z powrotem do Muscatu z kąpielą w Wadi Shab po drodze.",
- "answer": "Zarezerwuj jedną noc. Śpij albo we własnych pokojach rezerwatu w Ras al Jinz, gdzie w cenie są śniadanie, wyjścia do żółwi wieczorem i o świcie oraz centrum dla zwiedzających, albo w mieście Sur. Z Suru jedziesz na wieczorne wyjście za Ras al Hadd, około 35 km od centrum Suru. Bez pokoju w rezerwacie wyjście do żółwi kosztuje OMR 12 od dorosłego turysty (od 12 lat) i OMR 6 od dziecka (od 6 do 12 lat według cennika rezerwatu); bądź w rezerwacie najpóźniej o 20:30 na wyjście o 21:00. Fath Al Khair, muzeum morskie Suru, kosztuje OMR 3 dla zwiedzających spoza Omanu w wieku od 12 lat. Najpierw zarezerwuj pokój albo wyjście przez dział rezerwacji rezerwatu, ponieważ to wieczór jest powodem tej nocy.",
+ "answer": "Zarezerwuj jedną noc. Jeśli możesz, śpij we własnych pokojach rezerwatu w Ras al Jinz: w cenie są śniadanie, wyjścia do żółwi wieczorem i o świcie oraz centrum dla zwiedzających, a ty nie jedziesz po zmroku. Miasto Sur to rozwiązanie zapasowe; stamtąd wieczorne wyjście oznacza jazdę około 35 km w każdą stronę za Ras al Hadd, z powrotem po ciemku. Bez pokoju w rezerwacie wyjście do żółwi kosztuje OMR 12 od dorosłego turysty (od 12 lat) i OMR 6 od dziecka (od 6 do 12 lat według cennika rezerwatu); bądź w rezerwacie najpóźniej o 20:30 na wyjście o 21:00. Fath Al Khair, muzeum morskie Suru, kosztuje OMR 3 dla zwiedzających spoza Omanu w wieku od 12 lat. Najpierw zarezerwuj pokój albo wyjście przez dział rezerwacji rezerwatu, ponieważ to wieczór jest powodem tej nocy.",
  "duration": "1 noc: popołudnie w Surze, żółwie po zmroku i o świcie",
  "base": "Własne pokoje rezerwatu żółwi Ras al Jinz albo miasto Sur i dojazd za Ras al Hadd",
  "season": "Rezerwat organizuje wyjścia do żółwi z przewodnikiem każdej nocy. Jego kierownik przewodników podaje, że sezon gniazdowania trwa od czerwca do października, a zimą na brzeg wychodzi mniej żółwi. Rezerwat wskazuje okres od maja do września jako najlepszy na oglądanie wykluwających się młodych i nazywa pogodę w Ras al Hadd przyjemną przez cały rok, ze średnią od 25 °C do 36 °C latem.",
  "cta": "Zarezerwuj pokój w rezerwacie żółwi Ras al Jinz albo wieczorne wyjście z pokojem w Surze, a potem zaplanuj wokół tego popołudnie w Surze i nadmorską drogę powrotną.",
- "stayText": "Porównaj pokoje: {places}. Śpij w Ras al Jinz, żeby mieć oba wyjścia do żółwi, albo w Surze, żeby mieć miasto i wieczorne wyjście.",
+ "stayText": "Porównaj pokoje: {places}. Śpij w Ras al Jinz, żeby mieć oba wyjścia do żółwi i nie jechać po zmroku, albo w Surze, żeby mieć miasto.",
  "keywords": [
   "rezerwat żółwi Ras al Jinz",
   "Ras al Jinz bilety",
@@ -36,7 +36,7 @@
    "title": "Nocleg w rezerwacie albo w Surze",
    "paragraphs": [
     "**Śpij w rezerwacie**, jeśli żółwie są powodem podróży. Rezerwat żółwi Ras al Jinz ma 17 własnych klimatyzowanych pokoi z dwoma pojedynczymi łóżkami lub z łóżkiem małżeńskim, dwa pokoje z łóżkami piętrowymi oraz 15 klimatyzowanych ekonamiotów na pobliskim niewielkim wzgórzu, wszystkie z własną łazienką. Ich ceny obejmują śniadanie w formie bufetu, oba wyjścia do żółwi i centrum dla zwiedzających, a zmieniają się w zależności od sezonu i dnia tygodnia. Na wyjście o świcie masz wtedy tylko krótki spacer z pokoju.",
-    "**Śpij w Surze**, jeśli chcesz miasta i jego restauracji albo jeśli rezerwat jest pełny. Z Suru jedziesz za Ras al Hadd, około 35 km od centrum miasta, na wyjście o 21:00, a po nim wracasz, po ciemku, więc jedź powoli; niewielu czytelników zechce powtarzać tę jazdę jeszcze na wyjście o 05:00.",
+    "**Śpij w Surze** tylko wtedy, gdy rezerwat jest pełny albo chcesz miasta i jego restauracji. Z Suru jedziesz za Ras al Hadd do rezerwatu, około 35 km od centrum miasta, na wyjście o 21:00, a po nim wracasz po ciemku. Niemcy odradzają jazdę po zmroku poza Muscatem, a na te drogi wychodzą wielbłądy i kozy, więc jedź bardzo powoli albo zrezygnuj z wyjścia; niewielu czytelników zechce powtarzać tę jazdę jeszcze na wyjście o 05:00.",
     "Nasz [przewodnik po noclegach](oman/where-to-stay-oman) podaje hotele w Surze z cenami, a [trasa siedmiodniowa](oman/oman-7-days) umieszcza tę noc między Wahiba Sands a nadmorską drogą powrotną do Muscatu."
    ]
   },
@@ -96,7 +96,7 @@
   },
   {
    "q": "Nocować w rezerwacie czy w Surze?",
-   "a": "W rezerwacie, jeśli żółwie są powodem przyjazdu: śniadanie i oba wyjścia są w cenie, a wyjście o świcie masz tuż za drzwiami. W Surze nocuj dla jego restauracji i miasta, a na wieczorne wyjście jedź za Ras al Hadd."
+   "a": "W rezerwacie, jeśli żółwie są powodem przyjazdu: śniadanie i oba wyjścia są w cenie, a wyjście o świcie masz tuż za drzwiami. W Surze nocuj dla jego restauracji i miasta, ale wtedy po wieczornym wyjściu czeka cię jazda z powrotem po ciemku, czego Niemcy odradzają poza Muscatem."
   },
   {
    "q": "Czy mogę fotografować żółwie?",
@@ -144,7 +144,7 @@
   },
   {
    "name": "Miasto Sur",
-   "note": "Miasto dau, dla restauracji, z dojazdem za Ras al Hadd na wieczorne wyjście."
+   "note": "Miasto dau, dla restauracji; wtedy po wieczornym wyjściu czeka cię 35 km jazdy z powrotem po ciemku."
   }
  ],
  "offers": [
@@ -262,6 +262,10 @@
   {
    "label": "Experience Oman (Ministerstwo Dziedzictwa i Turystyki): pakiet wycieczkowy Sur i Wadi Shab",
    "supports": "Zwiedzający przeprawiają się przez rozlewisko łodzią rybacką, a potem idą około 45 minut od głównej drogi do rozlewiska Wadi Shab."
+  },
+  {
+   "label": "Niemieckie Federalne Ministerstwo Spraw Zagranicznych: zalecenia dotyczące podróży i bezpieczeństwa w Omanie (po niemiecku)",
+   "supports": "Wyższe ryzyko wypadków poza aglomeracją Muscatu, zwłaszcza po ciemku, częściowo z powodu swobodnie wędrujących wielbłądów; zalecenie, by poza Muscatem nie jeździć po zmroku (stan na 29 listopada 2026)"
   }
  ],
  "airport": {
@@ -296,9 +300,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

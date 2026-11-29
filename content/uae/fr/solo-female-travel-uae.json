@@ -1,7 +1,7 @@
 {
  "lang": "fr",
  "source": "solo-female-travel-uae",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Voyager seule aux EAU en tant que femme",
  "province": "Émirats arabes unis",
  "title": "Voyager seule aux EAU en tant que femme : taxis, métro, tenue, sorties, aide",
@@ -69,7 +69,7 @@
    "title": "En cas de problème : la loi et les numéros à enregistrer",
    "paragraphs": [
     "Si vous êtes agressée, voici les faits juridiques à connaître avant de porter plainte. Un homme reconnu coupable de viol encourt la réclusion à perpétuité, mais la loi des EAU impose à la victime une lourde charge de la preuve pour montrer que la relation sexuelle n'était pas consentie, surtout si elle avait bu ou connaissait l'agresseur. Si la relation est jugée consentie, chacune des deux personnes peut quand même être poursuivie pour relations sexuelles hors mariage. Le Canada avertit que les autorités locales peuvent ne pas réagir de manière adéquate aux signalements de violences et de harcèlement sexuels, et que les autorités émiriennes ont placé en détention des femmes qui avaient signalé une agression sexuelle. Contactez votre ambassade ou votre consulat en plus de la police ; le FCDO publie une liste d'avocats, de traducteurs et d'interprètes anglophones aux EAU.",
-    "Les hôpitaux peuvent refuser de vous soigner sans assurance voyage ni moyens de payer : vérifiez donc votre couverture avant de partir ; notre guide santé et sécurité traite de l'assurance. Enregistrez ces numéros avant d'arriver."
+    "En cas d'urgence, les services d'urgence des hôpitaux doivent vous soigner, quelle que soit votre assurance. Les autres soins peuvent vous être refusés sans assurance ni moyens de payer : vérifiez donc votre couverture avant de partir ; notre guide santé et sécurité traite de l'assurance. Enregistrez ces numéros avant d'arriver."
    ],
    "bullets": [
     "**999 :** police, dans tous les EAU.",
@@ -180,6 +180,14 @@
   {
    "label": "RTA : les bus de Dubaï",
    "supports": "Les bus ont un compartiment séparé pour les femmes, une section réservée aux femmes, aux enfants et aux familles ; on monte par la porte avant et on descend par l'arrière, les femmes et les enfants peuvent descendre par la porte avant."
+  },
+  {
+   "label": "Dubai Health Authority : normes des services de soins urgents et des services d'urgence (2022)",
+   "supports": "Section 5.13 : les patients doivent recevoir immédiatement des soins d'urgence, quel que soit le réseau d'établissements des assureurs santé ; 5.14.1(b) : les patients de niveau 1 et de niveau 2 doivent être stabilisés immédiatement, avant le règlement de la question du paiement."
+  },
+  {
+   "label": "Department of Health d'Abou Dhabi : tous les patients doivent recevoir des soins d'urgence, quelle que soit leur situation d'assurance (11 décembre 2019)",
+   "supports": "Les établissements doivent traiter les urgences quelle que soit la situation ou la validité de l'assurance des patients, et il leur est strictement interdit de refuser des soins d'urgence en raison de la validité ou de l'absence d'une couverture d'assurance maladie."
   }
  ],
  "airport": {
@@ -206,9 +214,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

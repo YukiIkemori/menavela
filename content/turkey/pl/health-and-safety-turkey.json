@@ -1,7 +1,7 @@
 {
  "lang": "pl",
  "source": "health-and-safety-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Zdrowie i bezpieczeństwo w Turcji",
  "province": "Turcja",
  "title": "Czy Turcja jest bezpieczna? Granice, trzęsienia ziemi, oszustwa, szpitale, prawo",
@@ -81,7 +81,7 @@
   {
    "title": "Szczepienia, wścieklizna, bezpańskie psy i kleszcze",
    "paragraphs": [
-    "Do wjazdu do Turcji nie jest wymagane żadne świadectwo szczepienia. Szczepienie przeciw WZW A jest zalecane większości podróżnych, szczepienia rutynowe powinny być aktualne (zwłaszcza przeciw odrze, bo ryzyko jest wyższe niż w Wielkiej Brytanii), a szczepienia przeciw WZW B, wściekliźnie i durowi brzusznemu są dla części podróżnych, zależnie od wyjazdu. Co najmniej osiem tygodni przed wyjazdem skonsultuj zalecenia dotyczące szczepień ze specjalistą medycyny podróży. Ryzyko malarii jest bardzo niskie i nie zaleca się żadnych tabletek.",
+    "TravelHealthPro nie podaje dla Turcji wymogu posiadania świadectwa szczepienia, ale Departament Stanu USA informuje, że podróżni przylatujący z kraju, w którym występuje żółta febra, muszą okazać dowód szczepienia, więc jeśli przyjeżdżasz z takiego kraju, miej przy sobie swoje świadectwo. Szczepienie przeciw WZW A jest zalecane większości podróżnych, szczepienia rutynowe powinny być aktualne (zwłaszcza przeciw odrze, bo ryzyko jest wyższe niż w Wielkiej Brytanii), a szczepienia przeciw WZW B, wściekliźnie i durowi brzusznemu są dla części podróżnych, zależnie od wyjazdu. Co najmniej osiem tygodni przed wyjazdem skonsultuj zalecenia dotyczące szczepień ze specjalistą medycyny podróży. Ryzyko malarii jest bardzo niskie i nie zaleca się żadnych tabletek.",
     "W większości miast są bezpańskie psy, a stada w parkach i na nieużytkach mogą być agresywne. W Turcji występuje wścieklizna, więc nie dotykaj ani nie karm zwierząt ulicznych, także kotów. Po każdym ugryzieniu lub zadrapaniu dokładnie oczyść ranę i natychmiast szukaj pomocy medycznej, nawet jeśli wygląda na błahą.",
     "Owady i kleszcze przenoszą w części Azji Zachodniej choroby takie jak krymsko-kongijska gorączka krwotoczna, leiszmanioza i gorączka Zachodniego Nilu. Na wędrówki poza miastem zakładaj długie spodnie, używaj środka odstraszającego i pod koniec dnia sprawdzaj, czy nie masz kleszczy."
    ]
@@ -240,6 +240,10 @@
   {
    "label": "Szpital państwowy w Fethiye (Ministerstwo Zdrowia)",
    "supports": "Szpital państwowy w Fethiye z oddziałem ratunkowym (Acil Servis)."
+  },
+  {
+   "label": "Departament Stanu USA: ostrzeżenie dla podróżnych do Turcji",
+   "supports": "Poziom 2, wydany 9 czerwca 2026; poziom 4 w pasie 10 km od granic z Syrią i Irakiem; szczepienie zasadniczo nie jest wymagane, ale podróżni przylatujący z kraju endemicznego występowania żółtej febry muszą okazać dowód szczepienia (odczytane za pomocą narzędzia renderującego strony; curl jest odrzucany)."
   }
  ],
  "airport": {
@@ -266,9 +270,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

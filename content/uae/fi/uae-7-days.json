@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "uae-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Arabiemiirikunnat seitsemässä päivässä",
  "province": "Dubai, Sharjah ja Abu Dhabi",
  "title": "Arabiemiirikunnat 7 päivässä: Dubai, Sharjah ja Abu Dhabi",
@@ -58,8 +58,8 @@
   {
    "title": "Päivä 6: Louvre ja Qasr Al Watan",
    "paragraphs": [
-    "Mene taksilla Saadiyatin saarelle **Louvre Abu Dhabiin** sen avautuessa kello 10:00. Jean Nouvel sijoitti sen galleriat 180 metriä leveän hopeisen kupolin alle; kupoli koostuu 7 850 tähdestä kahdeksassa kerroksessa, jotka päästävät alla oleviin saleihin liikkuvia auringonvalon kuvioita. Museon oma kokoelma on esillä Musée du Louvren, Musée d'Orsayn ja Centre Pompidoun lainojen rinnalla. **Alle 18-vuotiaat pääsevät ilmaiseksi**, ja aikuisten liput myydään museon omalla sivustolla. Museo sulkeutuu kello 20:00 lauantaisin, sunnuntaisin, tiistaisin ja keskiviikkoisin ja kello 22:00 torstaisin ja perjantaisin, ja se on suljettu maanantaisin, joten älä sijoita päivää 6 maanantaille.",
-    "Lounaan jälkeen Saadiyatilla mene taksilla **Qasr Al Wataniin**, toimivaan presidentinpalatsiin, joka on avoinna vierailijoille: Great Hall, presidentin lahjat ja kirjasto. Liput maksavat **AED 65** aikuisilta ja AED 30 lapsilta, ja niihin sisältyy Palace in Motion -valoshow, joka esitetään joka ilta kello 20:00 alkaen ja kestää noin 15 minuuttia. Polvien ja olkapäiden on oltava peitettyinä. Yö 6 Abu Dhabissa."
+    "Mene taksilla Saadiyatin saarelle **Louvre Abu Dhabiin** sen avautuessa kello 10:00. Jean Nouvel sijoitti sen galleriat 180 metriä leveän hopeisen kupolin alle; kupoli koostuu 7 850 tähdestä kahdeksassa kerroksessa, jotka päästävät alla oleviin saleihin liikkuvia auringonvalon kuvioita. Museon oma kokoelma on esillä Musée du Louvren, Musée d'Orsayn ja Centre Pompidoun lainojen rinnalla. **Alle 18-vuotiaat pääsevät ilmaiseksi**, ja aikuisten liput myydään museon omalla sivustolla. Museon mukaan galleriat sulkeutuvat tiistaista torstaihin kello 18:30 ja perjantaista sunnuntaihin kello 20:30, ja museo on suljettu maanantaisin, joten älä sijoita päivää 6 maanantaille ja tarkista käyntipäiväsi aukioloaika museon sivustolta.",
+    "Lounaan jälkeen Saadiyatilla mene taksilla **Qasr Al Wataniin**, toimivaan presidentinpalatsiin, joka on avoinna vierailijoille: Suuri sali, presidentin lahjat ja kirjasto. Liput maksavat **AED 65** aikuisilta ja AED 30 lapsilta, ja niihin sisältyy Palace in Motion -valoshow, joka alkaa yleensä kello 20:00 ja kestää noin 15 minuuttia. Showta ei esitetä ramadanin aikana eikä islamilaisina juhlapäivinä, joten tarkista päivä. Polvien ja olkapäiden on oltava peitettyinä. Yö 6 Abu Dhabissa."
    ]
   },
   {
@@ -86,7 +86,7 @@
     "**Päivä 3 — Downtown ja aavikko:** Burj Khalifa ja sitten iltasafari. Yö: Dubai.",
     "**Päivä 4 — päiväretki Sharjahiin:** Museum of Islamic Civilization ja Heart of Sharjah. Yö: Dubai.",
     "**Päivä 5 — E101:llä Abu Dhabiin:** Qasr Al Hosn ja sitten Sheikh Zayedin suurmoskeija, jossa viivyt, kunnes aurinko on laskenut. Yö: Abu Dhabi.",
-    "**Päivä 6 — Abu Dhabi:** Louvre Abu Dhabi, sitten Qasr Al Watan ja Palace in Motion -show kello 20:00. Yö: Abu Dhabi.",
+    "**Päivä 6 — Abu Dhabi:** Louvre Abu Dhabi, sitten Qasr Al Watan ja Palace in Motion -show kello 20:00, jos se esitetään sinä päivänä. Yö: Abu Dhabi.",
     "**Päivä 7 — lähtö** AUH:lta tai bussilla Dubaihin DXB:lle."
    ]
   }
@@ -326,6 +326,14 @@
   {
    "label": "Experience Abu Dhabi (DCT Abu Dhabi): Bait Al Gahwa Qasr Al Hosnissa",
    "supports": "Yleinen sisäänpääsy AED 31,5 aikuisilta (18+), ilmainen alle 18-vuotiaille; yksi lippu kattaa Qasr Al Hosnin, House of Artisansin ja Bait Al Gahwan."
+  },
+  {
+   "label": "Louvre Abu Dhabi: vierailu",
+   "supports": "Avoinna klo 10:00–24:00; galleriat ja näyttelyt sulkeutuvat arkisin klo 18:30 ja perjantaista sunnuntaihin klo 20:30; kupoli on avoinna keskiyöhön asti, viimeinen sisäänpääsy klo 23:00; suljettu maanantaisin; alle 18-vuotiaat ilmaiseksi. (Hakutyökalumme sai vastauksen 403; luettu tiivistävän hakutyökalun ja uusintatarkastuksen lukeman kautta. DCT:n listaus osoitteessa abudhabiculture.ae ilmoittaa yhä 20:00 ja 22:00.)"
+  },
+  {
+   "label": "Qasr Al Watan: lippuehdot",
+   "supports": "Lippuun sisältyy Palace in Motion -show vain, jos se esitetään käyntipäivänä; ei showta ramadanin aikana eikä islamilaisina juhlapäivinä (päivämäärät riippuvat kuun havaitsemisesta); show voidaan toisinaan perua muista syistä; sisäänpääsy kapasiteetin mukaan."
   }
  ],
  "airport": {
@@ -356,9 +364,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

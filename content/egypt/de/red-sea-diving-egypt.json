@@ -1,7 +1,7 @@
 {
  "lang": "de",
  "source": "red-sea-diving-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Tauchen am Roten Meer in Ägypten",
  "province": "Rotes Meer",
  "title": "Tauchen am Roten Meer: Hurghada, Safaga, Marsa Alam und Tauchsafaris",
@@ -102,7 +102,7 @@
    "paragraphs": [
     "Ein Erlass von 2025 erhöht die Gebühren auf USD 10 für die Giftun-Inseln und USD 15 für Dolphin House, doch sein Inkrafttreten wurde auf Mitte Dezember 2026 verschoben; fragen Sie daher die Bootsgesellschaft, welche Gebühr an Ihrem Datum gilt und ob ihr Preis sie enthält. Eine Tauchsafari kann die Park- und Hafengebühren an Bord kassieren, wie es Master Liveaboards tut.",
     "Schließen Sie eine Tauchversicherung ab, zusätzlich zu einer Reiseversicherung mit Krankenversicherungsschutz und Rücktransport, und tauchen Sie nicht tiefer als die Tiefengrenze Ihrer Police: Wer tiefer geht, verliert den Versicherungsschutz. Dekompressionskammern versorgen die Festlandküste in Hurghada (zwei), El Gouna, Safaga und Marsa Alam. Haiangriffe sind selten, kamen im Roten Meer aber vor; befolgen Sie daher die Anweisungen der Tauchbasis. Nehmen Sie Korallenschnitte ernst, da sie sich leicht entzünden, und brechen oder nehmen Sie niemals Korallen: Ägypten stellt sie unter Schutz und bestraft Schäden. Unser [Ratgeber zu Gesundheit und Sicherheit](egypt/health-and-safety-egypt) behandelt Krankenhäuser, Versicherung und die Notrufnummern.",
-    "Planen Sie den Rückflug um Ihren letzten Tauchgang herum. Das Divers Alert Network empfiehlt mindestens 12 Stunden zwischen einem einzelnen Nullzeittauchgang und einem Flug und mindestens 18 Stunden nach mehreren Tagen mit wiederholten Tauchgängen; eine Tauchwoche endet daher mit einem tauchfreien Tag am Pool oder beim Schnorcheln."
+    "Planen Sie den Rückflug um Ihren letzten Tauchgang herum. Für Taucher ohne Symptome empfiehlt das Divers Alert Network mindestens 12 Stunden zwischen einem einzelnen Nullzeittauchgang und einem Flug. Nach mehr als einem Tauchgang an einem Tag oder mehreren Tauchtagen empfiehlt es mindestens 18 Stunden und nach Tauchgängen mit Dekompressionsstopps mindestens 24 Stunden. Ein normaler Bootstag hat zwei Tauchgänge, rechnen Sie also mit 18 Stunden. Am einfachsten ist ein tauchfreier letzter Tag am Pool oder beim Schnorcheln."
    ]
   },
   {
@@ -148,7 +148,7 @@
   },
   {
    "q": "Wie lange sollte ich nach dem Tauchen mit dem Fliegen warten?",
-   "a": "Das Divers Alert Network empfiehlt mindestens 12 Stunden nach einem einzelnen Nullzeittauchgang und mindestens 18 Stunden nach mehreren Tauchtagen; halten Sie daher den letzten Tag vor Ihrem Flug frei von Tauchgängen."
+   "a": "Wenn Sie keine Symptome haben, empfiehlt das Divers Alert Network mindestens 12 Stunden nach einem einzelnen Nullzeittauchgang, mindestens 18 Stunden nach zwei oder mehr Tauchgängen an einem Tag oder mehreren Tauchtagen und mindestens 24 Stunden nach Tauchgängen mit Dekompressionsstopps. Ein Bootstag mit zwei Tauchgängen braucht 18 Stunden, halten Sie also den letzten Tag vor Ihrem Flug frei von Tauchgängen."
   }
  ],
  "food": [],
@@ -208,7 +208,7 @@
   },
   {
    "label": "Divers Alert Network: Richtlinien zum Fliegen nach dem Tauchen",
-   "supports": "Eine Oberflächenpause von mindestens 12 Stunden empfohlen nach einem einzelnen Nullzeittauchgang und von 18 Stunden nach mehrtägigen Wiederholungstauchgängen; deutlich länger nach Tauchgängen mit Pflicht-Dekompressionsstopps."
+   "supports": "Für Taucher ohne Symptome: mindestens 12 Stunden nach einem einzelnen Nullzeittauchgang; mindestens 18 Stunden nach mehreren Tauchgängen pro Tag oder mehreren Tauchtagen; mindestens 24 Stunden nach Tauchgängen mit Dekompressionsstopps."
   },
   {
    "label": "Master Liveaboards: Brothers, Daedalus und Elphinstone",
@@ -277,6 +277,10 @@
   {
    "label": "France Diplomatie: Jordanie, sécurité (Jordanien, Sicherheit)",
    "supports": "Aktualisiert am 30. Oktober 2026: Von der Stadt Aqaba und ihrer Umgebung wird abgeraten, sofern kein zwingender Grund vorliegt."
+  },
+  {
+   "label": "Divers Alert Network: medizinischer Reiseratgeber, Schnorcheln und Gerätetauchen",
+   "supports": "Taucher ohne DCI-Symptome: Oberflächenpause vor dem Flug von mindestens 12 Stunden nach einem einzelnen Tauchgang ohne Dekompressionsstopp, mindestens 18 Stunden nach mehreren Tauchgängen pro Tag oder mehreren Tauchtagen, mindestens 24 Stunden nach Tauchgängen mit Dekompressionsstopps."
   }
  ],
  "airport": {
@@ -307,8 +311,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

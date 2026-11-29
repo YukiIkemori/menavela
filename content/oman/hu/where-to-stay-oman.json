@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "source": "where-to-stay-oman",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Hol szálljon meg Ománban",
  "province": "Muscat, Ad-Dakhiliyah és Ash-Sharqiyah",
  "title": "Hol szálljon meg Ománban: Muscat, Nizwa, a hegyek, a sivatag és Sur",
@@ -69,7 +69,7 @@
   {
    "title": "Sur és Ras al Jinz: a dauk városa vagy a teknősök strandja",
    "paragraphs": [
-    "Sur a keleti part régi hajóépítő városa: itt működik a dauépítő műhely a mesterséget bemutató galériájával, és itt vannak Al Ayjah sikátorai és világítótornya. Az itteni éjszaka a Ras al Jinzben fészkelő levesteknősökről szól. Ras al Jinz Ras al Haddon túl fekszik, Ras al Hadd pedig az Experience Oman szerint körülbelül 35 km-re van Sur központjától, ezért válasszon a városi szoba és a rezervátumban lévő szoba között.",
+    "Sur a keleti part régi hajóépítő városa: itt működik a dauépítő műhely a mesterséget bemutató galériájával, és itt vannak Al Ayjah sikátorai és világítótornya. Az itteni éjszaka a Ras al Jinzben fészkelő levesteknősökről szól. Ras al Jinz Ras al Haddon túl, az Experience Oman szerint körülbelül 35 km-re fekszik Sur központjától, ezért válasszon a városi szoba és a rezervátumban lévő szoba között. A rezervátumbeli szobával azt is megspórolja, hogy a 21:00-s séta után sötétben kelljen visszavezetnie Surba; Németország nem javasolja a sötétben vezetést Muscaton kívül.",
     "A városban a **Sur Hotel** az olcsó, a **Best Western Sur** (a korábbi Sur Plaza Hotel) a középkategóriás választás. A **Ras Al Jinz Turtle Reserve** saját szobákat kínál magában a rezervátumban, így az esti túra után gyalog megy vissza az ágyához, ahelyett hogy sötétben vezetne vissza Surba. Az ár tartalmazza a büféreggelit, az esti és a hajnali teknősnéző sétát, valamint a látogatóközpontot, így egy éjszakánként két főre USD 84-tól kapható rezervátumbeli szoba jól megállja a helyét egy suri szoba és a felnőtt turistánként OMR 12-be kerülő séta együttes árával szemben. A [Surról és Ras al Jinzről szóló útmutató](oman/sur-and-ras-al-jinz) a teknősnézést, a jegyeket és az időpontokat ismerteti.",
     "A 7. napon a tengerparti út Surból vissza Muscatba visz a Wadi Shab és a Bimmah-víznyelő mellett, így a kettő között nincs szükség éjszakázásra."
    ]
@@ -372,6 +372,10 @@
   {
    "label": "KAYAK: Al Bustan Palace, A Ritz-Carlton Hotel",
    "supports": "Ajánlatok éjszakánként USD 237-től, éjszakai ár díjakkal, 2 vendég, 1 szoba; 5 csillagos; az Al Hajar-hegység előterében, kilátással az Ománi-tengerre, több mint fél mérföldnyi tengerparton; 250 szoba és lakosztály; a közeli helyek között van a Nemzeti Múzeum és a Bait Al Zubair."
+  },
+  {
+   "label": "Német Szövetségi Külügyminisztérium: utazási és biztonsági tanácsok Ománra (németül)",
+   "supports": "Nagy-Muscaton kívül nagyobb a balesetveszély, különösen sötétben, részben a szabadon kóborló tevék miatt; azt tanácsolja, hogy Muscaton kívül sötétben ne vezessenek (állapot: 2026. november 29.)"
   }
  ],
  "airport": {
@@ -398,9 +402,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

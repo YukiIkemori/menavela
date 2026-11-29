@@ -1,7 +1,7 @@
 {
  "lang": "hu",
  "source": "red-sea-diving-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Búvárkodás a Vörös-tengeren, Egyiptomban",
  "province": "Vörös-tenger",
  "title": "Búvárkodás Egyiptom Vörös-tengerén: Hurghada, Szafaga, Marsa Alam, szafarihajók",
@@ -102,7 +102,7 @@
    "paragraphs": [
     "Egy 2025-ös rendelet a díjakat a Giftun-szigeteken USD 10-re, a Dolphin House-nál USD 15-re emeli, de a hatálybalépését 2026. december közepére halasztották, ezért kérdezze meg a hajós cégtől, melyik díj vonatkozik az Ön dátumára, és benne van-e az árukban. Egy búvárszafari-hajó a parki és kikötői díjakat a fedélzeten is beszedheti, ahogy a Master Liveaboards teszi.",
     "Az orvosi költségeket és a hazaszállítást fedező utasbiztosítás mellett kössön búvárbiztosítást is, és ne merüljön a kötvényében szereplő mélységi határ alá: a mélyebb merülés érvényteleníti a fedezetet. Dekompressziós kamrák a szárazföldi partvidéket Hurghadában (kettő), El Gounában, Szafagában és Marsa Alamban szolgálják ki. A cápatámadások ritkák, de a Vörös-tengeren már előfordultak, ezért kövesse a búvárközpont utasításait. Vegye komolyan a korallok okozta vágásokat, mert könnyen elfertőződnek, és soha ne törjön le és ne vigyen el korallt: Egyiptom védi, és a károkozást bünteti. [Egészségügyi és biztonsági útmutatónk](egypt/health-and-safety-egypt) a kórházakat, a biztosítást és a segélyhívó számokat ismerteti.",
-    "A hazautat az utolsó merüléséhez igazítsa. A Divers Alert Network legalább 12 órát javasol egyetlen dekompresszió nélküli merülés és a repülés között, és legalább 18 órát több napig tartó ismételt merülés után, így egy búvárhét egy merülés nélküli nappal zárul a medence mellett vagy sznorkelezéssel."
+    "A hazautat az utolsó merüléséhez igazítsa. A tünetmentes búvároknak a Divers Alert Network legalább 12 órát javasol egyetlen dekompresszió nélküli merülés és a repülés között. Egy napon belüli több merülés vagy több napig tartó merülés után legalább 18 órát, dekompressziós megállót igénylő merülések után pedig legalább 24 órát javasol. Egy szokásos hajós napon két merülés van, ezért 18 órával számoljon. A legegyszerűbb terv egy merülés nélküli utolsó nap a medence mellett vagy sznorkelezéssel."
    ]
   },
   {
@@ -148,7 +148,7 @@
   },
   {
    "q": "Mennyit kell várni a repüléssel merülés után?",
-   "a": "A Divers Alert Network legalább 12 órát javasol egyetlen dekompresszió nélküli merülés után, és legalább 18 órát több napig tartó merülés után, ezért a repülés előtti utolsó napon ne merüljön."
+   "a": "Ha nincsenek tünetei, a Divers Alert Network legalább 12 órát javasol egyetlen dekompresszió nélküli merülés után, legalább 18 órát egy napon belüli két vagy több merülés, illetve több napig tartó merülés után, és legalább 24 órát dekompressziós megállós merülések után. Egy kétmerüléses hajós nap után 18 óra kell, ezért a repülés előtti utolsó napon ne merüljön."
   }
  ],
  "food": [],
@@ -208,7 +208,7 @@
   },
   {
    "label": "Divers Alert Network: irányelvek a merülés utáni repüléshez",
-   "supports": "Egyetlen dekompresszió nélküli merülés után legalább 12 órás, több napig tartó ismételt merülés után legalább 18 órás felszíni időköz ajánlott; kötelező dekompressziós merülések után jóval hosszabb."
+   "supports": "Tünetmentes búvároknak: egyetlen dekompresszió nélküli merülés után legalább 12 óra; napi több merülés vagy több napig tartó merülés után legalább 18 óra; dekompressziós megállót igénylő merülések után legalább 24 óra."
   },
   {
    "label": "Master Liveaboards: Brothers, Daedalus és Elphinstone",
@@ -277,6 +277,10 @@
   {
    "label": "France Diplomatie: Jordanie, sécurité",
    "supports": "Frissítve 2026. október 30-án: Akaba városa és környéke nyomós ok nélkül ellenjavallt."
+  },
+  {
+   "label": "Divers Alert Network: utazóknak szóló orvosi útmutató, sznorkelezés és búvárkodás",
+   "supports": "DCI-tünetek nélküli búvároknak: repülés előtti felszíni időköz legalább 12 óra egyetlen, dekompressziós megálló nélküli merülés után, legalább 18 óra napi több merülés vagy több napig tartó merülés után, legalább 24 óra dekompressziós megállót igénylő merülések után."
   }
  ],
  "airport": {
@@ -307,8 +311,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

@@ -8,7 +8,7 @@
  "description": "Zece zile și nouă nopți de la Rabat, prin Chefchaouen și Fes, până la dunele de la Merzouga, Ait Ben Haddou și Marrakech, cu hotelurile alese pe nume și zilele în deșert.",
  "searchIntent": "Planificați zece zile și nouă nopți în Maroc, de la Rabat, prin Chefchaouen și Fes, până în Sahara și la Marrakech",
  "intro": "Zece zile vă permit să traversați Marocul o singură dată, de la capitala de la Atlantic până în Sahara și înapoi la Marrakech, fără să vă întoarceți pe același drum. Aterizați la Casablanca și plecați din Marrakech. Traseul prevede o noapte la Rabat, două în orașul albastru Chefchaouen și două la Fes, apoi două în cadrul unui circuit de trei zile prin deșert cu plecare din Fes, prima într-o tabără în dunele de la Merzouga, și două la Marrakech. Zilele 6–8 sunt drumul lung peste Atlas, cu un circuit prin deșert din Fes, cu un șofer sau cu o mașină închiriată.",
- "answer": "Rezervați nouă nopți: Rabat una, Chefchaouen două, Fes două, două în cadrul unui circuit de trei zile prin deșert de la Fes la Marrakech și Marrakech două. Circuitul acoperă nopțile 6 și 7: o tabără în dunele Erg Chebbi de la Merzouga, apoi o noapte pe drumul spre vest, în locul de oprire stabilit de operator. Aterizați la Casablanca (CMN) și zburați acasă din Marrakech (RAK) în ziua 10. Rezervați mai întâi circuitul; unul în comun este listat pe TourRadar de la aproximativ USD 274 de persoană. Autocarul CTM de la Rabat la Chefchaouen costă de la MAD 135, iar Jardin Majorelle vinde biletele doar online (intrarea standard MAD 170). Pentru două persoane care împart camera, călătoria costă aproximativ MAD 22.400 fără zboruri, adică aproximativ MAD 11.200 de persoană, cu camere de nivel mediu, circuitul în comun, autocarul și taxiul până la aeroportul din Marrakech, bilete, mesele din fiecare zi, câte o cartelă SIM de persoană și o rezervă de 10%; adăugați tariful trenului de la aeroport, de pe oncf-voyages.ma, și tronsonul Chefchaouen–Fes pentru data dumneavoastră.",
+ "answer": "Rezervați nouă nopți: Rabat una, Chefchaouen două, Fes două, două în cadrul unui circuit de trei zile prin deșert de la Fes la Marrakech și Marrakech două. Circuitul acoperă nopțile 6 și 7: o tabără în dunele Erg Chebbi de la Merzouga, apoi o noapte pe drumul spre vest, în locul de oprire stabilit de operator. Merzouga și taberele sale din deșert se află în interiorul fâșiei de 20 km de-a lungul frontierei cu Algeria, unde Canada recomandă evitarea oricărei călătorii; alte guverne au alte recomandări, așa că verificați recomandările propriului guvern, asigurarea de călătorie și amplasarea exactă a taberei înainte de a rezerva. Aterizați la Casablanca (CMN) și zburați acasă din Marrakech (RAK) în ziua 10. Rezervați mai întâi circuitul; unul în comun este listat pe TourRadar de la aproximativ USD 274 de persoană. Autocarul CTM de la Rabat la Chefchaouen costă de la MAD 135, iar Jardin Majorelle vinde biletele doar online (intrarea standard MAD 170). Pentru două persoane care împart camera, călătoria costă aproximativ MAD 22.400 fără zboruri, adică aproximativ MAD 11.200 de persoană, cu camere de nivel mediu, circuitul în comun, autocarul și taxiul până la aeroportul din Marrakech, bilete, mesele din fiecare zi, câte o cartelă SIM de persoană și o rezervă de 10%; adăugați tariful trenului de la aeroport, de pe oncf-voyages.ma, și tronsonul Chefchaouen–Fes pentru data dumneavoastră.",
  "duration": "10 zile / 9 nopți: Rabat 1, Chefchaouen 2, Fes 2, circuitul în deșert 2 (tabăra de la Merzouga, apoi o noapte pe drum), Marrakech 2",
  "base": "Rabat noaptea 1; Chefchaouen nopțile 2–3; Fes nopțile 4–5; circuitul în deșert nopțile 6–7 (o tabără la Merzouga, apoi o noapte pe drum, în locul de oprire stabilit de operator); Marrakech nopțile 8–9.",
  "season": "Primăvara și toamna se potrivesc întregului traseu: Visit Morocco, oficiul național de turism, indică perioada din aprilie până în iunie și din septembrie până în octombrie pentru Rabat și Chefchaouen și din martie până în mai și din septembrie până în noiembrie pentru Marrakech. Verile la Marrakech și în deșert sunt foarte calde, iar iarna poate fi ploioasă în nord.",
@@ -360,7 +360,7 @@
   },
   {
    "label": "Guvernul Canadei (travel.gc.ca): recomandări de călătorie pentru Maroc",
-   "supports": "Canada recomandă evitarea oricărei călătorii pe o rază de 20 km de frontiera algeriană."
+   "supports": "Evitați orice călătorie pe o rază de 20 km de frontiera cu Algeria (prezență militară, securitate instabilă, frontiera exactă este greu de localizat); frontiera este închisă."
   }
  ],
  "airport": {
@@ -395,8 +395,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

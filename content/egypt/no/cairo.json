@@ -1,7 +1,7 @@
 {
  "lang": "no",
  "source": "cairo",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Kairo",
  "province": "Kairo",
  "title": "Kairo: islamsk Kairo, koptisk Kairo og museene på tre netter",
@@ -49,7 +49,7 @@
    "paragraphs": [
     "Gamle Kairo vokste ut av **Fustat**, Egypts første islamske hovedstad, grunnlagt av ‘Amr ibn al-‘As etter erobringen i 640–641. Metroen tar deg dit: Mar Girgis stasjon på linje 1 ligger ved Den hengende kirke og Sankt Georgs kirke. **Den hengende kirke** har navnet sitt etter plasseringen, bygget over ruinene av Gamle Kairos romerske festning. Inne rammer tre rader med marmorsøyler, et tretak formet som Noahs ark og en marmorprekestol fra 1000-tallet på ti søyler inn vegger med ikoner, de eldste fra 1400-tallet. Kirken er åpen daglig fra 09:00 til 16:00.",
     "Nær kirken har **Det koptiske museet**, åpnet i 1910, verdens største samling av koptisk kunst: treskjæringer, ikoner, illuminerte manuskripter og fresker hentet fra klostre og kirker. Billetten koster EGP 280 for en utenlandsk voksen og EGP 140 for en student. Museet er åpent daglig fra 09:00 til 17:00. Også i Gamle Kairo ligger **Ben Ezra-synagogen**, den eldste i Egypt, med en hekhal innlagt med perlemor. Lagerrommet, Kairo-genizaen, oppbevarte dokumenter fra 850 år som nå ligger i biblioteker over hele verden. Synagogen er åpen daglig fra 09:00 til 16:00. **‘Amr ibn al-‘As-moskeen**, den første bygningen i Fustat, er bevart som en rekonstruksjon fra 1900-tallet.",
-    "**Nasjonalmuseet for egyptisk sivilisasjon (NMEC)**, også i Fustat, forteller Egypts historie fra forhistorisk tid til i dag. **Galleriet for kongemumiene** viser de 22 kongelige mumiene som ble flyttet dit fra Det egyptiske museet i en TV-sendt prosesjon i 2021. Billetten koster EGP 550 for en utenlandsk voksen og EGP 300 for en student. Museet er åpent daglig fra 09:00 til 17:00, og igjen om kvelden fra 18:00 til 21:00, med siste billettsalg kl. 20:00."
+    "**Nasjonalmuseet for egyptisk sivilisasjon (NMEC)**, også i Fustat, forteller Egypts historie fra forhistorisk tid til i dag. **Galleriet for kongemumiene** viser de 22 kongelige mumiene som ble flyttet dit fra Det egyptiske museet i en TV-sendt prosesjon i 2021. Billetten koster EGP 550 for en utenlandsk voksen og EGP 300 for en student. Museet er åpent daglig fra 09:00 til 17:00, med siste billettsalg kl. 16:00. Bare på fredager åpner det igjen om kvelden fra 18:00 til 21:00, med siste billettsalg kl. 20:00."
    ]
   },
   {
@@ -346,6 +346,10 @@
   {
    "label": "Experience Egypt (Egyptian Tourism Authority): nyttig informasjon",
    "supports": "Drosjer skal etter loven ha et taksameter som virker; sørg for at taksameteret er slått på når turen begynner."
+  },
+  {
+   "label": "NMEC: planlegg besøket (åpningstider)",
+   "supports": "Lørdag til torsdag 09:00–17:00, siste billett 16:00; fredag 09:00–17:00 (siste billett 16:00) og 18:00–21:00 (siste billett 20:00)."
   }
  ],
  "airport": {
@@ -386,15 +390,15 @@
    "caption": "Muhammad Ali-moskeen på citadellet"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "I februar 2010 forlot jeg rundreisen min for en dag og gikk rundt i Gamle Kairo. Kirkene ligger på østsiden av stasjonen. Jeg spurte en politimann om gatene på vestsiden, og han sa at de var skitne, men trygge. De var fattige og fulle av fluer, det ble solgt fisk fra baljer i varmen, og folk var vennlige mot meg overalt. Senere, på en tur tvers gjennom byen i en taxi med taksameter, ble taksameteret slått av, sjåføren maste stadig om tips, og turen tok halvannen time. Taxien som et hotell ringte etter til turen tilbake, brukte 40 minutter og kostet omtrent en tredjedel av prisen.",
   "alt": "En gate i Gamle Kairo med stengte, blåmalte butikker og menn som sitter utenfor en kafé"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

@@ -1,7 +1,7 @@
 {
  "lang": "pl",
  "source": "northern-morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Północne Maroko w 7 dni",
  "province": "Tanger-Tetuan-Al-Husajma, Fez-Meknes i Rabat-Salé-Kénitra",
  "title": "Północne Maroko w 7 dni: Tanger, Szafszawan, Fez, Wolubilis i Rabat",
@@ -33,7 +33,7 @@
   {
    "title": "Dzień 1: Tanger, Grand Socco i Kasba",
    "paragraphs": [
-    "**Dzień 1 — przylot do Tangeru.** Z lotniska Ibn Battuta weź taksówkę do miasta i uzgodnij cenę przed odjazdem. Z portu promowego Tanger Med, położonego poza miastem, do Tangeru jeżdżą taksówki, autobusy i pociągi. Zostaw bagaże, przejdź na **Grand Socco**, wielki plac u stóp murów Kasby, i wespnij się bielonymi wapnem uliczkami medyny do **Kasby**, twierdzy, która góruje nad medyną.",
+    "**Dzień 1 — przyjazd do Tangeru.** Z lotniska Ibn Battuta weź taksówkę do miasta i uzgodnij cenę przed odjazdem. Z portu promowego Tanger Med, położonego poza miastem, do Tangeru jeżdżą z dworca morskiego taksówki i autobusy ALSA. W porcie jest też stacja kolejowa, ale zanim zaplanujesz przejazd koleją, sprawdź w ONCF, czy w twoim dniu kursuje pociąg. Zostaw bagaże, przejdź na **Grand Socco**, wielki plac u stóp murów Kasby, i wespnij się bielonymi wapnem uliczkami medyny do **Kasby**, twierdzy, która góruje nad medyną.",
     "**Muzeum Kultur Śródziemnomorskich w Kasbie** mieści się w dawnym Dar el-Machzen, pałacu sułtana we wschodniej części Kasby, zbudowanym w latach 1737–1738 wokół dziedzińca z dużym ogrodem. Jego zbiory archeologiczne i etnograficzne opowiadają historię Tangeru i Morza Śródziemnego. Muzeum jest otwarte codziennie oprócz wtorków od 10:00 do 18:00, a dorośli powyżej 18 lat płacą MAD 30. Zakończ dzień herbatą miętową w **Café Hafa**, gdzie kiedyś pili swoją Sean Connery i Rolling Stonesi. Nocleg w Tangerze, noc 1.",
     "Jeśli wylądujesz wcześnie, pojedź taksówką na **przylądek Spartel** i do **Grot Herkulesa**, wydrążonych w granicie przylądka tam, gdzie styka się on z Atlantykiem."
    ]
@@ -199,7 +199,7 @@
   },
   {
    "label": "Zarząd Portu Tanger Med: pasażerowie",
-   "supports": "Połączenia taksówkowe, autobusowe i kolejowe do Tangeru i z Tangeru; dworzec kolejowy i dworzec autobusowy przy terminalu promowym."
+   "supports": "Połączenia taksówkowe, autobusowe i kolejowe dla pasażerów pieszych do Tangeru i z Tangeru; dworzec kolejowy i dworzec autobusowy przy terminalu promowym (nie zweryfikowano żadnego aktualnego odjazdu pociągu)."
   },
   {
    "label": "CTM: autokarem z Tangeru do Szafszawanu",
@@ -352,6 +352,10 @@
   {
    "label": "Dar El Kebira, Rabat: restauracja",
    "supports": "Restauracja przy Rue des Consuls, 1 Impasse Belghazi, medyna Rabatu; pełny posiłek (przystawka, danie główne, deser) 300 dh; tadżin z cielęciną lub kurczakiem ze śliwkami suszonymi i migdałami."
+  },
+  {
+   "label": "Tanger Med Passagers: przyjazd do Tanger Med",
+   "supports": "Piesi jadą autobusem wahadłowym do dworca morskiego na odprawę celną; dalej taksówką lub miejskim autobusem ALSA z dworca morskiego."
   }
  ],
  "airport": {
@@ -382,8 +386,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

@@ -1,7 +1,7 @@
 {
  "lang": "es",
  "source": "sharjah",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Sharjah",
  "province": "Sharjah",
  "title": "Sharjah desde Dubái: el antiguo fuerte, los museos y los zocos",
@@ -41,7 +41,7 @@
   {
    "title": "Mezquitas, el Zoco Azul y la laguna al atardecer",
    "paragraphs": [
-    "La cara más moderna de Sharjah está en torno a la laguna de Khalid. La **mezquita Al Noor**, en la Corniche de Buhaira, tiene cúpulas escalonadas y dos minaretes de estilo otomano, y su interior está recubierto de caligrafía con versículos del Corán. Los no musulmanes pueden entrar en una visita guiada, y en la entrada se ofrece ropa tradicional emiratí. No se publica ningún horario de visitas, así que en una excursión de un día cuenta con ver la mezquita desde la Corniche. Al anochecer, la mezquita se ilumina, lo que la convierte en una de las paradas nocturnas más populares de la ciudad.",
+    "La cara más moderna de Sharjah está en torno a la laguna de Khalid. La **mezquita Al Noor**, en la Corniche de Buhaira, tiene cúpulas escalonadas y dos minaretes de estilo otomano, y su interior está recubierto de caligrafía con versículos del Corán. Los no musulmanes pueden entrar en una visita guiada, y en la entrada se ofrece ropa tradicional emiratí. La autoridad de turismo de Sharjah indica que el Sharjah Centre for Cultural Communication organiza visitas los lunes a las 10:00, de aproximadamente una hora. Compruébalo antes de ir; los demás días, contempla la mezquita desde la Corniche. Al anochecer, la mezquita se ilumina, lo que la convierte en una de las paradas nocturnas más populares de la ciudad.",
     "El **Zoco Central**, también llamado Zoco Azul, se encuentra entre King Faisal Road y la laguna de Khalid. El edificio de azulejos azules aparece en el billete de AED 5 y alberga más de 600 tiendas en dos plantas, que venden de todo, desde relojes y ropa hasta recuerdos: alfombras, kilims y artesanía en la planta superior, y una hilera de joyería beduina y oro en el lado de la laguna. Abre hasta las 22:00 todos los días.",
     "**Al Qasba** es un canal de un kilómetro de largo entre la laguna de Khalid y la laguna de Al Khan, flanqueado por cafeterías y restaurantes, con el Maraya Art Centre y paseos en abra por el agua. **Al Noor Island**, al otro lado de la laguna frente a la mezquita, tiene una Butterfly House con más de 500 especies, jardines e instalaciones de luz por la noche.",
     "La **mezquita de Sharjah**, la mayor del emirato, abrió en 2019 y tiene capacidad para más de 25.000 fieles. Cuenta con espacios para visitantes no musulmanes, una biblioteca y una pista para caminar alrededor del edificio. La mezquita está a unos 20 minutos en coche de la ciudad, así que encaja mejor en un día en taxi que en un día en autobús."
@@ -109,7 +109,7 @@
   },
   {
    "q": "¿Pueden los no musulmanes visitar la mezquita Al Noor?",
-   "a": "Sí, en una visita guiada; no se publica ningún horario de visitas, así que pregunta en la mezquita. En la entrada se ofrece ropa tradicional emiratí, y la mezquita se encuentra en la Corniche de Buhaira, junto a la laguna de Khalid."
+   "a": "Sí, en una visita guiada, que la autoridad de turismo de Sharjah indica los lunes a las 10:00, de aproximadamente una hora; compruébalo antes de ir. En la entrada se ofrece ropa tradicional emiratí, y la mezquita se encuentra en la Corniche de Buhaira, junto a la laguna de Khalid."
   }
  ],
  "food": [
@@ -233,6 +233,10 @@
   {
    "label": "Visit Sharjah: guía gastronómica de Sharjah",
    "supports": "Al Arsa Cafe en el Souq Al Arsah, el zoco más antiguo de Sharjah: biryanis, dal y chana cocinados en grandes ollas, popular entre los trabajadores de la zona para tomar té; el local de Al Fanar en Sharjah, en Al Majaz, con vistas a la laguna de Khalid, que sirve machboos, saloona y harees."
+  },
+  {
+   "label": "Visit Sharjah (Sharjah Commerce and Tourism Development Authority): preguntas frecuentes",
+   "supports": "El Sharjah Centre for Cultural Communication (SCCC) organiza visitas guiadas a la mezquita Al Noor, en la Corniche de Buhaira, los lunes a las 10:00; la visita dura aproximadamente una hora."
   }
  ],
  "airport": {
@@ -263,9 +267,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

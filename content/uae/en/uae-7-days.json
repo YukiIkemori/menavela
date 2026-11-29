@@ -55,10 +55,10 @@
     {
       "title": "Day 6: the Louvre and Qasr Al Watan",
       "paragraphs": [
-        "Take a taxi to Saadiyat Island for the **Louvre Abu Dhabi** when it opens at 10:00. Jean Nouvel set its galleries under a silver dome 180 metres wide, made of 7,850 stars in eight layers, which lets moving patterns of sunlight fall on the rooms below. The museum's own collection hangs beside loans from the Musée du Louvre, the Musée d'Orsay and the Centre Pompidou. **Under-18s enter free** and adult tickets are sold on the museum's own site. It closes at 20:00 on Saturday, Sunday, Tuesday and Wednesday and at 22:00 on Thursday and Friday, and it is closed on Mondays, so keep day 6 off a Monday.",
-        "After lunch on Saadiyat, take a taxi to **Qasr Al Watan**, the working presidential palace, which is open to visitors: the Great Hall, the presidential gifts and the library. Tickets are **AED 65** for adults and AED 30 for children, and they include the Palace in Motion light show, which runs each night from 20:00 for about 15 minutes. Knees and shoulders must be covered. Sleep in Abu Dhabi, night 6."
+        "Take a taxi to Saadiyat Island for the **Louvre Abu Dhabi** when it opens at 10:00. Jean Nouvel set its galleries under a silver dome 180 metres wide, made of 7,850 stars in eight layers, which lets moving patterns of sunlight fall on the rooms below. The museum's own collection hangs beside loans from the Musée du Louvre, the Musée d'Orsay and the Centre Pompidou. **Under-18s enter free** and adult tickets are sold on the museum's own site. The museum gives the galleries' closing time as 18:30 from Tuesday to Thursday and 20:30 from Friday to Sunday, and it is closed on Mondays, so keep day 6 off a Monday and check the time for your date on its site.",
+        "After lunch on Saadiyat, take a taxi to **Qasr Al Watan**, the working presidential palace, which is open to visitors: the Great Hall, the presidential gifts and the library. Tickets are **AED 65** for adults and AED 30 for children, and they include the Palace in Motion light show, which usually runs from 20:00 for about 15 minutes. There is no show during Ramadan or on Islamic holidays, so check the date. Knees and shoulders must be covered. Sleep in Abu Dhabi, night 6."
       ],
-      "asOf": "2026-11-28"
+      "asOf": "2026-11-29"
     },
     {
       "title": "Day 7: fly from Abu Dhabi or return to Dubai",
@@ -86,7 +86,7 @@
         "**Day 3 — Downtown and the desert:** the Burj Khalifa, then an evening safari. Night: Dubai.",
         "**Day 4 — Sharjah day trip:** the Museum of Islamic Civilization and the Heart of Sharjah. Night: Dubai.",
         "**Day 5 — E101 to Abu Dhabi:** Qasr Al Hosn, then the Sheikh Zayed Grand Mosque until after sunset. Night: Abu Dhabi.",
-        "**Day 6 — Abu Dhabi:** the Louvre Abu Dhabi, then Qasr Al Watan and the Palace in Motion show at 20:00. Night: Abu Dhabi.",
+        "**Day 6 — Abu Dhabi:** the Louvre Abu Dhabi, then Qasr Al Watan and the Palace in Motion show at 20:00 if it runs that day. Night: Abu Dhabi.",
         "**Day 7 — Depart** from AUH, or by bus to Dubai for DXB."
       ]
     }
@@ -196,7 +196,7 @@
   "stayProfile": "route",
   "stayText": "Book {places} as two stays: four nights in Dubai and two in Abu Dhabi.",
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "review": {
     "status": "published",
     "notes": [
@@ -213,9 +213,10 @@
       "Prechecked by Claude (Opus) on 2026-11-28: 95 claims (ok 40, fixed 12, softened 1, removed 0, unverifiable 4; 38 general, mostly day and night numbers); voice rewritten; open: Louvre AED 70 (louvreabudhabi.ae 403) and the Dubai-to-Abu-Dhabi E101 AED 25 (only Abu Dhabi Mobility's reverse-direction price) are unverifiable, and with them the AED 260 fixed-cost total; room line uses XVA's listed AED 495 (per night and taxes not stated) and KAYAK's 'from AED 181' for Al Ain Palace; meals not priced; food box still unsourced (note 6); hard-to-translate sentences split (Etihad Rail paragraph, Louvre hours, abra fares, desert safari, FAQ 'another').",
       "Consistency sweep (Claude, 2026-11-28): Louvre AED 70 removed per the uae Louvre decision (answer, day 6, cost section: under-18s free, adult tickets on the museum's site, outside the total); fixed costs now about AED 140 for two (E101 50 + Sharjah bus 48 + Sharjah Museum of Islamic Civilization 20 + Grand Mosque 20 = 138), with the SMIC ticket added as in uae-trip-cost; the E101 AED 25 attributed to Abu Dhabi Mobility. Room rates equal where-to-stay-uae (XVA AED 495 own site, Al Ain Palace AED 181 KAYAK). Note 10 and the Louvre/AED 260 items of note 11 are superseded.",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/uae.md. Blocked or unreadable, never got around: louvreabudhabi.ae and zayednationalmuseum.ae (403), visitdubai.com (403), salik.ae (Cloudflare), zayedinternationalairport.ae (Cloudflare), qasralwatan.ae and etihadrail.ae (JavaScript only), u.ae (connection reset; saved copies used).",
-      "Review follow-up 2026-11-28: Qasr Al Hosn AED 31.5 per adult added to day 5 and the week's total, following uae-trip-cost: mid-range 5,295 - rooms 1,344 + this plan's rooms 2,422 = 6,373, buffer 637, 7,010 for two, 3,505 = about 3,510 each (was 6,940 / 3,470); trip-cost figures quoted as 5,820 for two mid-range, 1,840 budget and 6,060 comfort each (were 5,750 / 1,800 / 6,020) (PR #6 review)."
+      "Review follow-up 2026-11-28: Qasr Al Hosn AED 31.5 per adult added to day 5 and the week's total, following uae-trip-cost: mid-range 5,295 - rooms 1,344 + this plan's rooms 2,422 = 6,373, buffer 637, 7,010 for two, 3,505 = about 3,510 each (was 6,940 / 3,470); trip-cost figures quoted as 5,820 for two mid-range, 1,840 budget and 6,060 comfort each (were 5,750 / 1,800 / 6,020) (PR #6 review).",
+      "Re-audit fix (Claude, 2026-11-29): Louvre closing times follow the museum's own page (18:30 Tue-Thu, 20:30 Fri-Sun); Palace in Motion: no show in Ramadan or on Islamic holidays."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   },
@@ -465,6 +466,18 @@
       "url": "https://visitabudhabi.ae/en/things-to-do/culture/heritage/bait-al-gahwa",
       "supports": "General admission AED 31.5 for adults (18+), free for under-18s; one ticket covers Qasr Al Hosn, the House of Artisans and Bait Al Gahwa.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Louvre Abu Dhabi: visit us",
+      "url": "https://www.louvreabudhabi.ae/en/visit-us",
+      "supports": "Open 10:00 to midnight; galleries and exhibitions close at 18:30 on weekdays and 20:30 Friday to Sunday; the dome stays open until midnight, last entry 23:00; closed on Monday; under-18s free. (Our fetcher got 403; read through a summarising fetcher and the re-audit's reading. The DCT listing at abudhabiculture.ae still gives 20:00 and 22:00.)",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Qasr Al Watan: ticket terms",
+      "url": "https://www.qasralwatan.ae/en/legal/ticket-terms",
+      "supports": "The ticket includes the Palace in Motion show only if it takes place on the date of the visit; no show during Ramadan and Islamic holidays (dates subject to moon sighting); the show may occasionally be cancelled for other reasons; entry subject to capacity.",
+      "checkedOn": "2026-11-29"
     }
   ],
   "photos": [

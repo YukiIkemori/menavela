@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "solo-female-travel-morocco",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Maroko pro ženy cestující samy",
  "province": "Maroko",
  "title": "Žena sama v Maroku: pozornost, oblékání, taxi, riady a pomoc",
@@ -73,7 +73,7 @@
     "Němečtí cestující se mohou zaregistrovat na krizový seznam Elefand spolkového ministerstva zahraničí a francouzští cestující do systému Fil d'Ariane, aby dostávali upozornění. Před příjezdem si uložte tato čísla:",
     "| Kdo | Číslo |\n| --- | --- |\n| Policie | 190 |\n| Záchranná služba a hasiči | 150 |\n| Četnictvo (Královské četnictvo) | 177 |\n| Britské velvyslanectví v Rabatu, pro britské občany (24 hodin) | +212 537 633333 |\n| Francouzské velvyslanectví v Rabatu | +212 5 37 68 97 00 |\n| Německé velvyslanectví v Rabatu, právní a konzulární oddělení | +212 537 63 54 00 |",
     "Pokud vás někdo napadne, můžete to oznámit policii na čísle 190 nebo na nejbližší policejní stanici. Můžete požádat policii, aby informovala britské velvyslanectví, které může vyslat konzulárního úředníka, pokud to čas a místo dovolí. Pokud chcete, může s vámi mluvit konzulární úřednice. Oznamte to co nejdříve, aby bylo možné zajistit forenzní stopy: umytí sebe nebo oblečení to může ztížit, a pokud se převléknete, vezměte oblečení, které jste měla na sobě, s sebou na policii. Řekněte policii, pokud si myslíte, že vám někdo podal drogu. Můžete požádat o rozhovor s policistkou, i když nemusí být vždy k dispozici. Policejní protokoly bývají v arabštině. Pas odevzdávat nemusíte, policie si ho však může okopírovat.",
-    "Navštivte lékaře, i když napadení neoznámíte. Oběti obvykle vyšetřují gynekologové a můžete požádat, aby byla přítomna zdravotnice. Postexpoziční léky proti HIV a nouzová antikoncepce musí být nasazeny do 72 hodin, aby účinkovaly. Nouzové antikoncepční pilulky se prodávají volně, bez předpisu, téměř ve všech lékárnách. Nemocnice mohou před propuštěním požadovat úhradu celé částky a veřejné nemocnice i některé soukromé nemusí přijímat karty, proto mějte u sebe hotovost. Zavolejte také na nouzovou linku své pojišťovny; [náš průvodce zdravím a bezpečností](morocco/health-and-safety-morocco) vysvětluje, co má pojistka krýt."
+    "Navštivte lékaře, i když napadení neoznámíte. Oběti obvykle vyšetřují gynekologové a můžete požádat, aby byla přítomna zdravotnice. Jděte co nejdříve. Postexpoziční léky proti HIV musí být nasazeny do 72 hodin, aby účinkovaly. Nouzová antikoncepce účinkuje tím lépe, čím dříve ji užijete, ale podle WHO ji lze použít ještě do pěti dnů, proto se lékaře zeptejte, i když uplynuly víc než tři dny. Podle britské vlády se nouzové antikoncepční pilulky prodávají volně, bez předpisu, téměř ve všech lékárnách. Nemocnice mohou před propuštěním požadovat úhradu celé částky a veřejné nemocnice i některé soukromé nemusí přijímat karty, proto mějte u sebe hotovost. Zavolejte také na nouzovou linku své pojišťovny; [náš průvodce zdravím a bezpečností](morocco/health-and-safety-morocco) vysvětluje, co má pojistka krýt."
    ]
   }
  ],
@@ -113,7 +113,7 @@
   },
   {
    "label": "Britské ministerstvo zahraničí (GOV.UK): Maroko, informace pro oběti znásilnění a sexuálního napadení",
-   "supports": "Tísňové číslo policie 190; britské velvyslanectví +212 537 633333; konzulární úředník, pokud to čas a místo dovolí; oznamte co nejdříve, nemyjte se; řekněte policii o podání drogy; o policistku lze požádat, ne vždy je to možné; policejní protokoly obvykle v arabštině; pas není nutné odevzdat, může být okopírován; oběti obvykle vyšetřují gynekologové, může být přítomna zdravotnice; PEP a nouzová antikoncepce do 72 hodin; nouzové antikoncepční pilulky volně téměř ve všech lékárnách bez předpisu; veřejné a některé soukromé nemocnice nemusí přijímat karty"
+   "supports": "Tísňové číslo policie 190; britské velvyslanectví +212 537 633333; konzulární úředník, pokud to čas a místo dovolí; oznamte co nejdříve, nemyjte se; řekněte policii o podání drogy; o policistku lze požádat, ne vždy je to možné; policejní protokoly obvykle v arabštině; pas není nutné odevzdat, může být okopírován; oběti obvykle vyšetřují gynekologové, může být přítomna zdravotnice; PEP proti HIV do 72 hodin (stránka uvádí stejných 72 hodin i pro nouzovou antikoncepci, kterou WHO prodlužuje na 120 hodin); nouzové antikoncepční pilulky volně téměř ve všech lékárnách bez předpisu; veřejné a některé soukromé nemocnice nemusí přijímat karty"
   },
   {
    "label": "Britské ministerstvo zahraničí (GOV.UK): Maroko, kde hledat pomoc",
@@ -182,6 +182,10 @@
   {
    "label": "Vláda Kanady (travel.gc.ca): cestovní doporučení pro Maroko",
    "supports": "Kanada nedoporučuje jakékoli cesty do pásma 20 km od alžírské hranice."
+  },
+  {
+   "label": "Světová zdravotnická organizace: přehled o nouzové antikoncepci",
+   "supports": "Nouzová antikoncepce doporučena do 5 dnů (120 hodin) po pohlavním styku, tím účinnější, čím dříve je použita; pilulky s ulipristalem jsou mezi 72 a 120 hodinami účinnější než jiné pilulky; měděné nitroděložní tělísko do 5 dnů je nejúčinnější metodou."
   }
  ],
  "airport": {
@@ -208,8 +212,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

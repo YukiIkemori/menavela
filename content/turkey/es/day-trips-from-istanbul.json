@@ -43,7 +43,7 @@
    "title": "Las orillas del Bósforo: Ortaköy, Rumeli Hisarı y Beylerbeyi",
    "paragraphs": [
     "El Bósforo tiene en algunos puntos solo 500 metros de ancho, y a lo largo de sus dos orillas se conservan unas 360 mansiones otomanas junto al agua, llamadas yalı. Un día aquí es una serie de paradas cortas hacia el norte desde Beşiktaş, en la orilla europea: el paseo junto al agua de **Ortaköy**, donde la Mezquita Büyük Mecidiye de 1853 se alza en la orilla con el puente del Bósforo detrás, y después la fortaleza.",
-    "**Rumeli Hisarı** fue construida por Mehmed II en 1452, el año anterior a su toma de Constantinopla, para controlar los barcos que cruzaban el estrecho. Las obras empezaron en marzo y terminaron en agosto del mismo año. Tiene tres grandes torres, la más alta de 28 metros, un jardín de pinos y árboles del amor, y tres terrazas mirador sobre el estrecho. El museo abre de 09:00 a 19:30 del 1 de abril al 2 de octubre (taquilla hasta las 18:30) y de 09:00 a 17:00 del 1 de noviembre al 1 de marzo (taquilla hasta las 16:00), y cierra los lunes. Para las semanas que quedan entre esos dos periodos, en octubre y en marzo, la página oficial no indica horario: consúltala antes de ir en esas fechas. Los visitantes extranjeros de 8 años o más pagan 6 € (7 € a partir del 1 de abril de 2027). No se permite subir a las murallas ni a las torres, por seguridad y por las obras de restauración.",
+    "**Rumeli Hisarı** fue construida por Mehmed II en 1452, el año anterior a su toma de Constantinopla, para controlar los barcos que cruzaban el estrecho. Las obras empezaron en marzo y terminaron en agosto del mismo año. Tiene tres grandes torres, la más alta de 28 metros, un jardín de pinos y árboles del amor, y tres terrazas mirador sobre el estrecho. El museo abre de 09:00 a 19:30 del 1 de abril al 2 de octubre (taquilla hasta las 18:30) y de 09:00 a 17:00 del 1 de noviembre al 1 de marzo (taquilla hasta las 16:00), y cierra los lunes. Para las semanas que quedan entre esos dos periodos, en octubre y en marzo, la página oficial no indica horario: consúltala antes de ir en esas fechas. Los visitantes extranjeros de 9 años o más pagan 6 € (7 € a partir del 1 de abril de 2027). No se permite subir a las murallas ni a las torres, por seguridad y por las obras de restauración.",
     "En la orilla asiática, el **Palacio de Beylerbeyi** fue el palacio de verano de los sultanes, construido para el sultán Abdülaziz entre 1863 y 1865 y usado para alojar a los invitados de Estado extranjeros; la emperatriz Eugenia de Francia se alojó aquí en 1869. Tiene 24 habitaciones y 6 salones, con alfombras de Hereke y lámparas de araña de Baccarat; los dos pequeños pabellones del mar que hay en el muelle se ven desde fuera. Los visitantes extranjeros pagan 800 TRY; la taquilla abre de 09:00 a 17:00, y el palacio cierra los lunes.",
     "Los autobuses urbanos recorren las dos orillas por la tarifa completa de la Istanbulkart, 46,20 TRY por trayecto. Şehir Hatları también opera líneas cortas de ferri a lo largo del estrecho y de una orilla a otra, como Aşiyan–Üsküdar (68,53 TRY) y Çengelköy–Kabataş (61,85 TRY); lee el horario en el muelle antes de contar con alguna. La manera más sencilla de ver las dos orillas desde el agua es un crucero turístico, como el que aparece abajo, dejando la fortaleza para otra mañana."
    ]
@@ -104,7 +104,7 @@
   },
   {
    "q": "¿Qué monumentos del Bósforo cierran los lunes?",
-   "a": "Tanto Rumeli Hisarı como el Palacio de Beylerbeyi. Rumeli Hisarı cuesta 6 € para los visitantes extranjeros de 8 años o más (7 € a partir del 1 de abril de 2027) y Beylerbeyi 800 TRY."
+   "a": "Tanto Rumeli Hisarı como el Palacio de Beylerbeyi. Rumeli Hisarı cuesta 6 € para los visitantes extranjeros de 9 años o más (7 € a partir del 1 de abril de 2027) y Beylerbeyi 800 TRY."
   }
  ],
  "food": [],
@@ -204,6 +204,10 @@
   {
    "label": "Ministerio de Cultura y Turismo: tarifa de entradas de 2027 (Lista I, a través de TÜRSAB)",
    "supports": "Precios para visitantes extranjeros en la tarifa de 2027 (decisiones 208 del 27 de agosto de 2026 y 210 del 4 de septiembre de 2026, oficio del ministerio E-21871808-166.06.99-8860139): #162 Rumeli Hisarı: 7 € desde el 1.04.2027."
+  },
+  {
+   "label": "Ministerio de Cultura y Turismo: directiva sobre la entrada a museos y yacimientos arqueológicos (en inglés, PDF)",
+   "supports": "Art. 6(4): los precios fijados en moneda extranjera se convierten a liras turcas y solo se pagan en esa moneda, al tipo de venta efectivo del Banco Central del día hábil anterior. Anexo 4, n.º 10: los niños extranjeros de 8 años o menos entran gratis con pasaporte o documento de identidad; el texto turco añade que en las partes con precio aparte (las Casas Adosadas de Éfeso, la Iglesia Oscura de Göreme y otras) solo entran gratis los menores de 8 años."
   }
  ],
  "airport": {
@@ -235,7 +239,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

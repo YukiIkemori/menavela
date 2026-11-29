@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "solo-female-travel-uae",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Ženy cestující samy po SAE",
  "province": "Spojené arabské emiráty",
  "title": "Sama jako žena v SAE: taxi, metro, oblečení, večery venku a pomoc",
@@ -69,7 +69,7 @@
    "title": "Když se něco stane: zákony a čísla, která si uložit",
    "paragraphs": [
     "Pokud vás někdo napadne, toto jsou právní fakta, která byste měla znát, než to oznámíte. Muži odsouzenému za znásilnění hrozí doživotní vězení, ale zákony SAE kladou na oběť vysoké důkazní břemeno, aby prokázala, že sex nebyl dobrovolný, zejména pokud pila alkohol nebo útočníka znala. Pokud je sex posouzen jako dobrovolný, může být kterákoli z obou osob přesto stíhána za sex mimo manželství. Kanada varuje, že místní úřady nemusí na oznámení sexuálního násilí a obtěžování reagovat přiměřeně a že emirátské úřady zadržely ženy, které sexuální napadení oznámily. Kontaktujte své velvyslanectví nebo konzulát i policii; FCDO uvádí seznam anglicky mluvících právníků, překladatelů a tlumočníků v SAE.",
-    "Nemocnice mohou odmítnout ošetření bez cestovního pojištění nebo prostředků k úhradě, proto si před odletem ověřte své krytí; náš průvodce zdravím a bezpečností popisuje pojištění. Tato čísla si uložte ještě před přistáním."
+    "V naléhavém případě vás nemocniční pohotovosti musí ošetřit bez ohledu na vaše pojištění. Ostatní péče vám může být bez pojištění nebo prostředků k úhradě odepřena, proto si před odletem ověřte své krytí; náš průvodce zdravím a bezpečností popisuje pojištění. Tato čísla si uložte ještě před přistáním."
    ],
    "bullets": [
     "**999:** policie, v celých SAE.",
@@ -180,6 +180,14 @@
   {
    "label": "RTA: Dubai Bus",
    "supports": "Autobusy mají oddělený prostor pro ženy, vyhrazenou část pro ženy, děti a rodiny; nastupuje se předními dveřmi a vystupuje zadními, ženy a děti smějí vystupovat předními dveřmi."
+  },
+  {
+   "label": "Dubai Health Authority: standardy pro služby urgentní péče a urgentních příjmů (2022)",
+   "supports": "Oddíl 5.13: pacientům musí být poskytnuta okamžitá neodkladná péče bez ohledu na síť zařízení zdravotních pojišťoven; 5.14.1 písm. b): pacienti úrovně 1 a 2 musí být okamžitě stabilizováni dřív, než se vyřeší otázka platby."
+  },
+  {
+   "label": "Department of Health Abu Dhabi: všichni pacienti dostanou neodkladnou péči bez ohledu na pojištění (11. prosince 2019)",
+   "supports": "Zařízení musí ošetřit akutní případy bez ohledu na pojištění pacienta nebo jeho platnost a je jim přísně zakázáno odmítnout neodkladnou péči kvůli platnosti nebo chybějícímu zdravotnímu pojištění."
   }
  ],
  "airport": {
@@ -206,9 +214,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

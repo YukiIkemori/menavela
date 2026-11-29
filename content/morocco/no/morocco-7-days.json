@@ -1,14 +1,14 @@
 {
  "lang": "no",
  "source": "morocco-7-days",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Marokko på 7 dager",
  "province": "Marrakech-Safi, Drâa-Tafilalet og Fès-Meknès",
  "title": "Marokko på 7 dager: Marrakech, Sahara ved Merzouga og Fès",
  "description": "Sju dager og seks netter fra Marrakech over Høyatlas til en ørkenleir i Merzouga og videre til Fès: nettene, ørkenturen og riadene.",
  "searchIntent": "Planlegg sju dager i Marokko fra Marrakech til Fès med en natt i Sahara ved Merzouga: netter, ørkenturen, hoteller og hva du ser hver dag",
  "intro": "Sju dager er nok til Marokkos to store medinaer og en natt i Sahara, hvis du reiser i én retning. Du lander i Marrakech, krysser Høyatlas over Tizi n'Tichka-passet til kasbahene i sør, sover én natt underveis på stedet turoperatøren bestemmer og deretter i en leir blant sanddynene i Erg Chebbi ved [Merzouga](morocco/merzouga-and-the-sahara), og avslutter i [Fès](morocco/fes), der du også flyr hjem fra. De tre dagene på veien er kjernen i reisen, og de er enklest å bestille som én tur.",
- "answer": "Bestill seks netter: to i Marrakech, to på en tredagers ørkentur fra Marrakech til Fès og to i Fès, og fly så hjem fra Fès på dag 7. Turen dekker natt 3 og 4: en natt underveis på stedet turoperatøren bestemmer og en natt i en ørkenleir i Merzouga. Bestill først en flyreise med ulik ankomst- og avreiseby (open jaw), inn til Marrakech (RAK) og ut fra Fès (FEZ), deretter turen; en delt tredagers tur fra Marrakech til Fès er oppført fra omtrent USD 312 per person på TourRadar. I Marrakech koster ordinær inngang til Jardin Majorelle MAD 170, og billetter selges bare på nett. For to personer som deler rom koster de sju dagene omtrent MAD 20 900 på selve reisen, omtrent MAD 10 500 per person: turen, fire netter på riad, taxien fra lufthavnen i Marrakech, inngangsbillettene i Marrakech, måltider hver dag, et SIM-kort hver og en buffer på 10 %. Flyreiser og transporten til lufthavnen i Fès kommer i tillegg.",
+ "answer": "Bestill seks netter: to i Marrakech, to på en tredagers ørkentur fra Marrakech til Fès og to i Fès, og fly så hjem fra Fès på dag 7. Turen dekker natt 3 og 4: en natt underveis på stedet turoperatøren bestemmer og en natt i en ørkenleir i Merzouga. Merzouga og ørkenleirene der ligger innenfor beltet på 20 km langs grensen mot Algerie, der Canada fraråder alle reiser; andre lands myndigheter vurderer det ulikt, så sjekk rådene fra ditt eget lands myndigheter, reiseforsikringen din og leirens nøyaktige beliggenhet før du bestiller. Bestill først en flyreise med ulik ankomst- og avreiseby (open jaw), inn til Marrakech (RAK) og ut fra Fès (FEZ), deretter turen; en delt tredagers tur fra Marrakech til Fès er oppført fra omtrent USD 312 per person på TourRadar. I Marrakech koster ordinær inngang til Jardin Majorelle MAD 170, og billetter selges bare på nett. For to personer som deler rom koster de sju dagene omtrent MAD 20 900 på selve reisen, omtrent MAD 10 500 per person: turen, fire netter på riad, taxien fra lufthavnen i Marrakech, inngangsbillettene i Marrakech, måltider hver dag, et SIM-kort hver og en buffer på 10 %. Flyreiser og transporten til lufthavnen i Fès kommer i tillegg.",
  "duration": "7 dager / 6 netter: Marrakech 2, ørkentur 2 (en natt underveis, deretter en ørkenleir i Merzouga), Fès 2",
  "base": "Natt 1–2 i medinaen i Marrakech; natt 3 underveis på stedet turoperatøren bestemmer og natt 4 i en leir i sanddynene i Erg Chebbi, begge på turen; natt 5–6 i medinaen i Fès",
  "season": "Best fra mars til mai og fra september til november. Sommerdagene er svært varme i ørkenen, og vinternettene i leiren er kalde, med mulighet for snø på Tizi n'Tichka.",
@@ -303,7 +303,7 @@
   },
   {
    "label": "Canadas regjering (travel.gc.ca): reiseråd for Marokko",
-   "supports": "Canada fraråder alle reiser innenfor 20 km fra grensen mot Algerie."
+   "supports": "Unngå alle reiser innenfor 20 km fra grensen mot Algerie (militær tilstedeværelse, ustabil sikkerhet, den nøyaktige grensen er vanskelig å fastslå); grensen er stengt."
   }
  ],
  "airport": {
@@ -334,8 +334,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

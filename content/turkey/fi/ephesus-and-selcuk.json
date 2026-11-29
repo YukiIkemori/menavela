@@ -60,7 +60,7 @@
   {
    "title": "Liput ja aukioloajat",
    "paragraphs": [
-    "Kaikkia alla olevia kohteita ylläpitää kulttuuri- ja matkailuministeriö, ne ovat auki joka päivä ja myyvät ulkomaisille vierailijoille lippuja euroissa; Museum Pass Türkiye ja alueellinen Museum Pass The Aegean kattavat nämä kohteet rinnetaloja lukuun ottamatta, joissa kortin haltijat maksavat alennetun 200 TRY:n hinnan, ja [ensimmäisen matkan oppaamme](turkey/first-trip-turkey) selittää, kannattaako museokortti sinun reitilläsi.",
+    "Kaikkia alla olevia kohteita ylläpitää kulttuuri- ja matkailuministeriö, ne ovat auki joka päivä, ja niiden liput hinnoitellaan ulkomaisille vierailijoille euroissa ja veloitetaan liiroina keskuspankin edellisen arkipäivän efektiivisellä myyntikurssilla; Museum Pass Türkiye ja alueellinen Museum Pass The Aegean kattavat nämä kohteet rinnetaloja lukuun ottamatta, joissa kortin haltijat maksavat alennetun 200 TRY:n hinnan, ja [ensimmäisen matkan oppaamme](turkey/first-trip-turkey) selittää, kannattaako museokortti sinun reitilläsi.",
     "| Kohde | Ulkomaiset vierailijat | Aukioloajat | Lippukassa sulkeutuu |\n| --- | ---: | --- | --- |\n| Efesos (sisältää Ephesus Experience -museon) | 40 € (1. huhtikuuta 2027 alkaen 45 €) | talvella 08:30–17:00, muulloin 08:00–18:00; tarkista muze.gov.tr | talvella 16:30, muulloin 17:30 |\n| Rinnetalot (Efesoksen alueella) | 15 € (1. huhtikuuta 2027 alkaen 16 €) | 09:00–17:00 | 16:30 |\n| Efesoksen museo, Selçuk | 10 € (1. huhtikuuta 2027 alkaen 11 €) | 08:30–17:30 | 17:00 |\n| Pyhän Johanneksen basilika ja Ayasulukin linna | 6 € (1. huhtikuuta 2027 alkaen 7 €) | 08:00–18:00 | 17:30 |",
     "Ministeriön sivuilla on eri aukioloaikoja: varaudu siihen, että alue on talvella auki kello 08:30:stä 17:00:aan (viimeiset liput 16:30) ja muuna aikana vuodesta kello 08:00:sta 18:00:aan, ja tarkista päivän aukioloajat muze.gov.tr-sivustolta ennen lähtöä. Rinnetalot ovat auki lyhyemmän ajan, joten suunnittele kävely niin, että ehdit niihin ennen kuin niiden lippukassa sulkeutuu 16:30. Neljä lippua maksavat yhteensä 71 € henkeä kohden, tai 1. huhtikuuta 2027 alkaen 79 €."
    ]
@@ -265,8 +265,8 @@
    "supports": "1 € = 55,5058 TRY (valuutan ostokurssi)."
   },
   {
-   "label": "Kulttuuri- ja matkailuministeriö: museo- ja kohdelippuja koskeva ohje (englanniksi, PDF)",
-   "supports": "Efesoksen rinnetalot 15 €, ja Museum Passin haltijoille 200 TL:n lippu."
+   "label": "Kulttuuri- ja matkailuministeriö: ohje museoihin ja arkeologisille alueille pääsystä (englanniksi, PDF)",
+   "supports": "6 artiklan 4 kohta: ulkomaan valuutassa määritetyt hinnat muunnetaan Turkin liiroiksi ja maksetaan ainoastaan liiroina keskuspankin edellisen arkipäivän efektiivisellä myyntikurssilla. Liitteen 4 kohta 10: enintään 8-vuotiaat ulkomaiset lapset pääsevät ilmaiseksi passilla tai henkilökortilla; turkinkielinen teksti lisää, että erikseen hinnoitelluissa osissa (Efesoksen rinnetalot, Göremen Pimeä kirkko ja muut) ilmaiseksi pääsevät vain alle 8-vuotiaat lapset."
   },
   {
    "label": "GoTürkiye: Şirincen hedelmäviinit",
@@ -314,7 +314,7 @@
  "review": {
   "status": "published",
   "translatedAt": "2026-11-29",
-  "translator": "Claude",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

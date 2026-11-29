@@ -1,7 +1,7 @@
 {
  "lang": "da",
  "source": "health-and-safety-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Sundhed og sikkerhed i Egypten",
  "province": "Egypten",
  "title": "Er Egypten sikkert? Rejseråd, varme, vand, svindel og forsikring",
@@ -53,7 +53,7 @@
    "title": "Vacciner, malaria og den medicin, du pakker",
    "paragraphs": [
     "Tjek dine vaccinationer mindst 8 uger før rejsen, og book en tid til rejsevaccination, helst fire til seks uger før du rejser. Børnevaccinationerne, herunder mæslinger, fåresyge og røde hunde, bør være opdateret. Hepatitis A anbefales til de fleste rejsende, og en genvaccination mod stivkrampe, hvis din seneste dosis er mere end ti år gammel. Hepatitis B, rabies og tyfus er for nogle rejsende, afhængigt af hvor længe du bliver, og hvad du skal lave, og en vaccine mod denguefeber kan drøftes med en læge med speciale i rejsemedicin.",
-    "Der er ingen malaria: WHO erklærede Egypten malariafrit i 2024. Denguefeber forekommer, især langs kysten ved Det Røde Hav omkring Hurghada og af og til i El Gouna og El Quseir, og den spredes af myg, der stikker om dagen, så brug myggebalsam på stranden og ikke kun om aftenen. Der er heller ingen gul feber i Egypten, men Egypten kræver et vaccinationsbevis mod gul feber af rejsende på ni måneder eller derover, som ankommer fra et land med risiko for gul feber eller fra Eritrea, Rwanda, Somalia, Tanzania eller Zambia, eller som har opholdt sig mere end 12 timer i transit der. Rejsende, der ankommer fra Den Demokratiske Republik Congo, Kenya, Niger eller Syrien, skal fremvise en poliovaccination givet mellem 12 måneder og fire uger før indrejsen. [Indrejseguiden](egypt/entry-egypt) dækker de øvrige regler ved grænsen.",
+    "Der er ingen malaria: WHO erklærede Egypten malariafrit i 2024. Denguefeber forekommer, især langs kysten ved Det Røde Hav omkring Hurghada og af og til i El Gouna og El Quseir, og den spredes af myg, der stikker om dagen, så brug myggebalsam på stranden og ikke kun om aftenen. Der er heller ingen gul feber i Egypten, men Egypten kræver et vaccinationsbevis mod gul feber af rejsende på ni måneder eller derover, som ankommer fra et land med risiko for gul feber eller fra Eritrea, Rwanda, Somalia, Tanzania eller Zambia, eller som har opholdt sig mere end 12 timer i transit der. Ifølge Tysklands rejsevejledning skal rejsende, der ankommer fra Den Demokratiske Republik Congo, Kenya, Niger eller Syrien, have en poliovaccination givet mellem 12 måneder og fire uger før indrejsen. Listen ændrer sig, så hvis du har opholdt dig i et land med poliotilfælde, så tjek den gældende regel med dit flyselskab. [Indrejseguiden](egypt/entry-egypt) dækker de øvrige regler ved grænsen.",
     "Rabies findes, især båret af hunde, så hold dig fra løse hunde og katte, uanset hvor venlige de ser ud. Efter et bid, en kradsning eller et slik på beskadiget hud skal du vaske såret med sæbe og vand i cirka 15 minutter og søge lægehjælp så hurtigt som muligt, også selv om du er vaccineret. I Egypten er det kun statslige hospitaler og centre, 317 i alt, der giver behandlingen efter smitte, fem indsprøjtninger over fire uger.",
     "Medicin er det, besøgende oftest kommer i vanskeligheder med. Noget receptpligtig og håndkøbsmedicin er kontrolleret i Egypten og kan kræve tilladelse fra sundhedsministeriet, før du ankommer; narkotisk og psykofarmakologisk medicin kan blive beslaglagt, selv med den originale recept. Tramadol behandles som en heroinerstatning og er helt forbudt, og CBD-produkter er også forbudt. Medbring al anden medicin i den originale emballage sammen med en erklæring fra din læge. Erklæringen nævner lidelsen og den mængde, du har med, og angiver, at medicinen er til dit personlige brug. Medicin med kortikosteroider kræver en recept på engelsk eller med en arabisk oversættelse. Er du i tvivl om et bestemt lægemiddel, så spørg Egyptens ambassade eller konsulat i dit land, før du pakker det."
    ]
@@ -119,7 +119,7 @@
   },
   {
    "q": "Hvilke vaccinationer skal jeg have til Egypten?",
-   "a": "Ingen vaccine er påkrævet, hvis du ankommer fra Europa eller Nordamerika. Hepatitis A og en opdateret stivkrampevaccination anbefales til de fleste rejsende, og hepatitis B, rabies og tyfus til nogle. Der er ingen malaria. Et bevis for vaccination mod gul feber kræves kun efter ophold i et land med risiko for gul feber eller i Eritrea, Rwanda, Somalia, Tanzania eller Zambia, og bevis for poliovaccination kun ved ankomst fra Den Demokratiske Republik Congo, Kenya, Niger eller Syrien."
+   "a": "Ingen vaccine er påkrævet, hvis du ankommer fra Europa eller Nordamerika. Hepatitis A og en opdateret stivkrampevaccination anbefales til de fleste rejsende, og hepatitis B, rabies og tyfus til nogle. Der er ingen malaria. Et bevis for vaccination mod gul feber kræves kun efter ophold i et land med risiko for gul feber eller i Eritrea, Rwanda, Somalia, Tanzania eller Zambia, og bevis for poliovaccination ved ankomst fra lande med poliotilfælde, som Tysklands rejsevejledning i øjeblikket angiver som Den Demokratiske Republik Congo, Kenya, Niger og Syrien; tjek listen med dit flyselskab."
   },
   {
    "q": "Kan jeg tage min medicin med til Egypten?",
@@ -213,6 +213,10 @@
   {
    "label": "EgyMonuments (Ministeriet for Turisme og Oldsager): ofte stillede spørgsmål",
    "supports": "Officielle bookingkanaler for billetter til monumenterne (platformen, appen Experience Egypt, skranker på stedet); Visa og Mastercard accepteres."
+  },
+  {
+   "label": "EgyptAir: sundhedskrav til passagerer (meddelelse fra 2024)",
+   "supports": "Meddelelse dateret 3. oktober 2024 nævner en anden polioliste (Afghanistan, Malawi, Mozambique, Pakistan, Madagaskar, DR Congo) for fastboende og besøgende med ophold på mere end 4 uger: listerne ændrer sig og er forskellige fra kilde til kilde."
   }
  ],
  "airport": {
@@ -243,9 +247,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

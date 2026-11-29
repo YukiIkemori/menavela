@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "cairo",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Kairo",
  "province": "Kairo",
  "title": "Kairo: islamilainen Kairo, koptilainen Kairo ja museot kolmessa yössä",
@@ -49,7 +49,7 @@
    "paragraphs": [
     "Vanha Kairo kasvoi **Fustatista**, Egyptin ensimmäisestä islamilaisesta pääkaupungista, jonka ‘Amr ibn al-‘As perusti vuosien 640–641 valloituksen jälkeen. Sinne pääsee metrolla: linjan 1 Mar Girgisin asema on Riippuvan kirkon ja Pyhän Yrjön kirkon vieressä. **Riippuva kirkko** on saanut nimensä sijainnistaan, sillä se rakennettiin Vanhan Kairon roomalaisen linnoituksen raunioiden päälle. Sisällä kolme marmoripylväsriviä, Nooan arkin muotoinen puukatto ja 1000-luvulta peräisin oleva kymmenen pylvään varassa seisova marmorisaarnatuoli kehystävät ikoniseiniä, joiden vanhimmat ikonit ovat 1400-luvulta. Kirkko on avoinna päivittäin kello 09:00–16:00.",
     "Kirkon lähellä vuonna 1910 avattu **Koptilainen museo** säilyttää maailman suurinta koptilaisen taiteen kokoelmaa: puuveistoksia, ikoneita, kuvitettuja käsikirjoituksia ja luostareista ja kirkoista irrotettuja freskoja. Liput maksavat ulkomaalaiselle aikuiselle EGP 280 ja opiskelijalle EGP 140. Museo on avoinna päivittäin kello 09:00–17:00. Myös Vanhassa Kairossa sijaitsevassa **Ben Ezran synagogassa**, Egyptin vanhimmassa, on helmiäisellä upotettu hekhal. Sen varastohuoneessa, Kairon genisassa, säilytettiin 850 vuoden ajalta asiakirjoja, jotka ovat nyt kirjastoissa ympäri maailmaa. Synagoga on avoinna päivittäin kello 09:00–16:00. **‘Amr ibn al-‘Asin moskeija**, Fustatin ensimmäinen rakennus, on säilynyt 1900-luvun jälleenrakennelmana.",
-    "Niin ikään Fustatissa sijaitseva **Egyptin sivilisaation kansallismuseo (NMEC)** kertoo Egyptin tarinan esihistoriasta nykypäivään. Sen **kuninkaallisten muumioiden galleriassa** ovat esillä ne 22 kuninkaallista muumiota, jotka siirrettiin sinne Egyptiläisestä museosta televisioidussa kulkueessa vuonna 2021. Liput maksavat ulkomaalaiselle aikuiselle EGP 550 ja opiskelijalle EGP 300. Museo on avoinna päivittäin kello 09:00–17:00 ja uudelleen illalla kello 18:00–21:00, jolloin viimeiset liput myydään kello 20:00."
+    "Niin ikään Fustatissa sijaitseva **Egyptin sivilisaation kansallismuseo (NMEC)** kertoo Egyptin tarinan esihistoriasta nykypäivään. Sen **kuninkaallisten muumioiden galleriassa** ovat esillä ne 22 kuninkaallista muumiota, jotka siirrettiin sinne Egyptiläisestä museosta televisioidussa kulkueessa vuonna 2021. Liput maksavat ulkomaalaiselle aikuiselle EGP 550 ja opiskelijalle EGP 300. Museo on avoinna päivittäin kello 09:00–17:00, ja viimeiset liput myydään kello 16:00. Vain perjantaisin se avautuu uudelleen illalla kello 18:00–21:00, jolloin viimeiset liput myydään kello 20:00."
    ]
   },
   {
@@ -346,6 +346,10 @@
   {
    "label": "Experience Egypt (Egyptin matkailuviranomainen): hyödyllistä tietoa",
    "supports": "Takseissa on lain mukaan oltava toimiva taksamittari; varmista, että mittari kytketään päälle heti matkan alussa."
+  },
+  {
+   "label": "NMEC: suunnittele vierailusi (aukioloajat)",
+   "supports": "Lauantaista torstaihin 09:00–17:00, viimeinen lippu 16:00; perjantaisin 09:00–17:00 (viimeinen lippu 16:00) ja 18:00–21:00 (viimeinen lippu 20:00)."
   }
  ],
  "airport": {
@@ -386,15 +390,15 @@
    "caption": "Muhammad Alin moskeija linnoituksella"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "Helmikuussa 2010 jätin kiertomatkani päiväksi ja kävelin ympäri Vanhaa Kairoa. Kirkot ovat aseman itäpuolella. Kysyin poliisilta länsipuolen kaduista, ja hän sanoi, että ne ovat likaisia mutta turvallisia. Ne olivat köyhiä ja täynnä kärpäsiä, kalaa myytiin saaveista helteessä, ja ihmiset olivat minulle ystävällisiä kaikkialla. Myöhemmin ajoin kaupungin poikki mittaritaksilla, jonka mittari pysäytettiin kesken matkan, kuljettaja pyysi jatkuvasti juomarahaa, ja matka kesti puolitoista tuntia. Taksi, jonka eräs hotelli tilasi paluumatkaa varten, ajoi matkan 40 minuutissa ja maksoi noin kolmasosan siitä.",
   "alt": "Katu Vanhassa Kairossa: suljettuja, siniseksi maalattuja kauppoja ja kahvilan edessä istuvia miehiä"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

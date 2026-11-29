@@ -1,7 +1,7 @@
 {
  "lang": "it",
  "source": "health-and-safety-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Salute e sicurezza in Turchia",
  "province": "Turchia",
  "title": "La Turchia è sicura? Confini, terremoti, truffe, ospedali e leggi",
@@ -81,7 +81,7 @@
   {
    "title": "Vaccini, rabbia, cani randagi e zecche",
    "paragraphs": [
-    "Per entrare in Turchia non è richiesto alcun certificato di vaccinazione. L'epatite A è raccomandata per la maggior parte dei viaggiatori, i vaccini di routine devono essere aggiornati (in particolare quello contro il morbillo, perché il rischio è più alto che nel Regno Unito), mentre epatite B, rabbia e tifo riguardano alcuni viaggiatori, a seconda del viaggio. Almeno otto settimane prima della partenza, verificate i vaccini consigliati con un professionista della medicina dei viaggi. Il rischio di malaria è molto basso e non si raccomanda alcuna profilassi.",
+    "TravelHealthPro non indica alcun obbligo di certificato di vaccinazione per la Turchia, ma il Dipartimento di Stato statunitense afferma che i viaggiatori in arrivo da un paese con febbre gialla devono dimostrare di essere vaccinati, quindi se arrivate da uno di questi paesi portate con voi il certificato. L'epatite A è raccomandata per la maggior parte dei viaggiatori, i vaccini di routine devono essere aggiornati (in particolare quello contro il morbillo, perché il rischio è più alto che nel Regno Unito), mentre epatite B, rabbia e tifo riguardano alcuni viaggiatori, a seconda del viaggio. Almeno otto settimane prima della partenza, verificate i vaccini consigliati con un professionista della medicina dei viaggi. Il rischio di malaria è molto basso e non si raccomanda alcuna profilassi.",
     "La maggior parte delle città ha cani randagi, e i branchi nei parchi e nei terreni incolti possono essere aggressivi. In Turchia la rabbia è presente, quindi non toccate né date da mangiare agli animali di strada, gatti compresi. Dopo qualsiasi morso o graffio, pulite a fondo la ferita e cercate subito assistenza medica, anche se sembra una cosa da poco.",
     "In alcune parti dell'Asia occidentale insetti e zecche trasmettono malattie come la febbre emorragica Crimea-Congo, la leishmaniosi e il virus del Nilo occidentale. Durante le escursioni in campagna indossate pantaloni lunghi, usate un repellente e controllate di non avere zecche alla fine della giornata."
    ]
@@ -240,6 +240,10 @@
   {
    "label": "Ospedale statale di Fethiye (Ministero della Salute)",
    "supports": "Ospedale statale a Fethiye con pronto soccorso (Acil Servis)."
+  },
+  {
+   "label": "Dipartimento di Stato statunitense: avviso di viaggio per la Türkiye",
+   "supports": "Livello 2, emesso il 9 giugno 2026; livello 4 entro 10 km dai confini con la Siria e l'Iraq; vaccinazione generalmente non richiesta, ma i viaggiatori in arrivo da un paese endemico per la febbre gialla devono dimostrare l'immunizzazione (letto tramite uno strumento di rendering delle pagine; curl viene rifiutato)."
   }
  ],
  "airport": {
@@ -266,9 +270,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

@@ -65,7 +65,7 @@
    "paragraphs": [
     "**Dzień 4 — autobusem do Abu Zabi.** Pojedź metrem do Ibn Battuta i na dworcu Ibn Battuta Bus Station wsiądź w linię **E101** do Abu Dhabi Main Bus Station; przejazd kosztuje **AED 25** w jedną stronę i trwa około 1 godziny 45 minut. Pociągi Etihad Rail też łączą oba miasta, w 57 minut, od AED 39, ale obie stacje są daleko od hoteli z tego planu; porównuje je [poradnik o transporcie w ZEA](uae/transport-uae). Z dworca autobusowego taksówka zawiezie cię do hotelu przy Corniche.",
     "Po zameldowaniu zobacz **Qasr Al Hosn**, fort, wokół którego wyrosło Abu Zabi: wieżę strażniczą z 1790 roku, która w 1795 roku stała się Fortem Wewnętrznym. Obiekt jest otwarty od 09:00 do 20:00 od soboty do czwartku, a w piątki od 14:00; bilet do fortu kosztuje AED 31,5 dla dorosłych, a osoby poniżej 18 lat wchodzą za darmo. Potem pojedź taksówką do **Wielkiego Meczetu Szejka Zayeda** na około 16:00 z internetową przepustką i zostań jeszcze po zachodzie słońca, kiedy biały marmur i 82 kopuły stają się złote, a potem niebieskie. Zwiedzający spoza ZEA płacą AED 10. Godziny zwiedzania to od 09:00 do 20:30 od soboty do czwartku, a w piątki od 09:00 do 11:30 i od 14:30 do 20:30; w czasie ramadanu obowiązują osobne godziny. Mężczyźni i kobiety noszą długie, luźne ubrania sięgające kostek, a kobiety zakrywają włosy. Śpisz w Abu Zabi, noc 4.",
-    "**Dzień 5 — Luwr i Qasr Al Watan.** Pojedź taksówką na wyspę Saadiyat do **Louvre Abu Dhabi** na otwarcie o 10:00. Jean Nouvel umieścił galerie pod srebrną kopułą o szerokości 180 metrów, złożoną z 7850 gwiazd w ośmiu warstwach, przez które na sale poniżej padają ruchome wzory światła słonecznego. Osoby poniżej 18 lat wchodzą za darmo, a bilety dla dorosłych są sprzedawane na własnej stronie muzeum. W poniedziałki jest zamknięte. Po obiedzie pojedź taksówką do **Qasr Al Watan**, czynnego pałacu prezydenckiego, żeby zobaczyć Wielką Salę, prezydenckie dary i bibliotekę. Bilety kosztują AED 65 dla dorosłych i obejmują pokaz świateł Palace in Motion, który odbywa się co wieczór od 20:00 i trwa około 15 minut. Kolana i ramiona muszą być zakryte. Śpisz w Abu Zabi, noc 5."
+    "**Dzień 5 — Luwr i Qasr Al Watan.** Pojedź taksówką na wyspę Saadiyat do **Louvre Abu Dhabi** na otwarcie o 10:00. Jean Nouvel umieścił galerie pod srebrną kopułą o szerokości 180 metrów, złożoną z 7850 gwiazd w ośmiu warstwach, przez które na sale poniżej padają ruchome wzory światła słonecznego. Osoby poniżej 18 lat wchodzą za darmo, a bilety dla dorosłych są sprzedawane na własnej stronie muzeum. W poniedziałki muzeum jest zamknięte. Po obiedzie pojedź taksówką do **Qasr Al Watan**, czynnego pałacu prezydenckiego, żeby zobaczyć Wielką Salę, prezydenckie dary i bibliotekę. Bilety kosztują AED 65 dla dorosłych i obejmują pokaz świateł Palace in Motion, który zwykle zaczyna się o 20:00 i trwa około 15 minut; w ramadanie i w święta islamskie pokazu nie ma. Kolana i ramiona muszą być zakryte. Śpisz w Abu Zabi, noc 5."
    ]
   },
   {
@@ -116,7 +116,7 @@
     "**Dzień 2 — stary Dubaj:** Al Fahidi, abra przez Creek i suki w Deirze. Nocleg: Dubaj.",
     "**Dzień 3 — Downtown i pustynia:** Burdż Chalifa, a potem wieczór na wydmach. Nocleg: Dubaj.",
     "**Dzień 4 — E101 do Abu Zabi:** Qasr Al Hosn, a potem Wielki Meczet Szejka Zayeda aż do czasu po zachodzie słońca. Nocleg: Abu Zabi.",
-    "**Dzień 5 — Abu Zabi:** Louvre Abu Dhabi, a potem Qasr Al Watan i jego pokaz świateł o 20:00. Nocleg: Abu Zabi.",
+    "**Dzień 5 — Abu Zabi:** Louvre Abu Dhabi, a potem Qasr Al Watan i jego pokaz świateł o 20:00, jeśli tego dnia się odbywa. Nocleg: Abu Zabi.",
     "**Dzień 6 — lot do Muscatu:** odbiór samochodu, potem promenada Corniche w Mutrah i suk. Nocleg: Muscat.",
     "**Dzień 7 — Muscat:** Wielki Meczet Sułtana Kabusa przed 11:00, potem Stary Muscat i Muzeum Narodowe. Nocleg: Muscat.",
     "**Dzień 8 — przejazd do Nizwy:** okrągły fort i suk. Nocleg: Nizwa.",
@@ -550,6 +550,10 @@
   {
    "label": "Emirates Drug Establishment: zezwolenie na przywóz leków do użytku osobistego",
    "supports": "Wcześniejsza elektroniczna zgoda na przywóz leków narkotycznych i kontrolowanych jest dla odwiedzających nieobowiązkowa, a mogą oni przywieźć je w ilości na maksymalnie trzy miesiące; recepta wystawiona w ciągu ostatnich trzech miesięcy i zaświadczenie lekarskie w ciągu ostatniego roku, oba opieczętowane przez placówkę prowadzącą leczenie, z danymi pacjenta, nazwą leku, dawką, postacią i czasem trwania leczenia; dokumenty, które trzeba mieć przy lekach narkotycznych lub psychotropowych; leki, które nie są narkotyczne ani psychotropowe, nie wymagają wcześniejszego zgłoszenia; logowanie przez UAE PASS; bezpłatnie; 1 dzień roboczy; w tranzycie bez opuszczania lotniska zgoda nie jest potrzebna"
+  },
+  {
+   "label": "Qasr Al Watan: warunki biletów",
+   "supports": "Bilet obejmuje pokaz Palace in Motion tylko wtedy, gdy odbywa się on w dniu wizyty; brak pokazu w ramadanie i w święta islamskie (daty zależą od obserwacji księżyca); pokaz może zostać sporadycznie odwołany z innych powodów; wstęp zależny od dostępności miejsc."
   }
  ],
  "airport": {

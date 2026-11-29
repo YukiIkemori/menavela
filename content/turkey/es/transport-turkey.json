@@ -1,7 +1,7 @@
 {
  "lang": "es",
  "source": "transport-turkey",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Transporte en Turquía",
  "province": "Estambul, Nevşehir, Kayseri, Esmirna, Denizli y Muğla",
  "title": "Turquía: vuelos nacionales, autobuses, trenes y traslados al aeropuerto",
@@ -36,7 +36,7 @@
    "title": "Llegar a IST o SAW: el trayecto a la ciudad",
    "paragraphs": [
     "| Desde | Hasta la ciudad vieja (Sultanahmet) | Precio |\n| --- | --- | --- |\n| Aeropuerto de Estambul (IST) | Autobús Havaist, línea de Sultanahmet, hasta Çatladıkapı (Sultanahmet) | 8 € |\n| Aeropuerto de Estambul (IST) | Metro M11 hacia el este hasta Gayrettepe, después metro urbano y tranvía | M11: según el número de estaciones, de 37,40 TRY a 73,19 TRY. Metro urbano y tranvía: 46,20 TRY por trayecto |\n| Sabiha Gökçen (SAW) | Metro M4 hasta Kadıköy, después el ferri a Eminönü | 46,20 TRY el metro, 65,21 TRY el ferri |",
-    "El **aeropuerto de Estambul (IST)** está al norte de la ciudad. Los autobuses **Havaist** salen de la planta −2 con 11 rutas. La línea de Sultanahmet cuesta 8 € y pasa por Şişhane y el muelle de Eminönü hasta Çatladıkapı, en Sultanahmet; los autobuses aceptan tarjetas de crédito. El metro **M11** va hacia el este desde el aeropuerto hasta Gayrettepe, donde enlaza con la red de metro de la ciudad; desde el 20 de junio de 2026 también va hacia el oeste hasta Halkalı. Cobra según el número de estaciones, de 37,40 TRY a 73,19 TRY: el torniquete cobra la tarifa máxima y devuelve la diferencia al salir.",
+    "El **aeropuerto de Estambul (IST)** está al norte de la ciudad. Los autobuses **Havaist** salen de la planta −2 con 11 rutas. La línea de Sultanahmet cuesta 8 € y pasa por Şişhane y el muelle de Eminönü hasta Çatladıkapı, en Sultanahmet; los autobuses aceptan tarjetas de crédito. El metro **M11** va hacia el este desde el aeropuerto hasta Gayrettepe, donde enlaza con la red de metro de la ciudad; desde el 20 de junio de 2026 también va hacia el oeste hasta Halkalı. Cobra según el número de estaciones, de 37,40 TRY a 73,19 TRY: el torniquete cobra la tarifa máxima al entrar. La ciudad solo devuelve la diferencia en una Istanbulkart personalizada, así que con una tarjeta comprada en el aeropuerto cuenta con la tarifa máxima.",
     "**Sabiha Gökçen (SAW)** está en Pendik, en el lado asiático, a 40 km de Kadıköy y a 50 km de Taksim. El metro **M4** va desde la estación propia del aeropuerto hasta Kadıköy, desde donde los ferris urbanos cruzan a Eminönü; los autobuses Havabus van a Kadıköy por 300 TRY y a Taksim por 485 TRY.",
     "Los dos metros, los tranvías, los autobuses urbanos y los ferris aceptan la **Istanbulkart**. La tarjeta cuesta 165 TRY, y un billete completo cuesta 46,20 TRY con la tarifa del ayuntamiento vigente desde el 20 de julio de 2026. Si te quedas solo unos días, el billete ONgeç da diez viajes por 530 TRY. El ferri Kadıköy–Eminönü cuesta 65,21 TRY con la misma tarifa. El ferri es la forma más agradable de cruzar el Bósforo.",
     "Para un taxi, la aplicación **BiTaksi** te envía un taxi a la puerta y acepta efectivo, tarjeta o Istanbulkart. A altas horas de la noche o con equipaje pesado, un taxi es más cómodo que el metro. En qué barrio dormir lo explica nuestra [guía de alojamiento](turkey/where-to-stay-turkey)."
@@ -341,9 +341,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

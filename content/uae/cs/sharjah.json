@@ -1,7 +1,7 @@
 {
  "lang": "cs",
  "source": "sharjah",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Šardžá",
  "province": "Šardžá",
  "title": "Šardžá z Dubaje: stará pevnost, muzea a súky",
@@ -41,7 +41,7 @@
   {
    "title": "Mešity, Modrý súk a laguna za soumraku",
    "paragraphs": [
-    "Novější tvář Šardžá je kolem laguny Khalid Lagoon. **Mešita Al Noor** na nábřeží Buhaira Corniche má kaskádovité kupole a dva minarety v osmanském stylu a její interiér zdobí kaligrafie koránských veršů. Nemuslimové mohou dovnitř na prohlídce s průvodcem a u vchodu se nabízí tradiční emirátský oděv. Rozpis prohlídek se nezveřejňuje, takže na jednodenním výletu počítejte s tím, že mešitu uvidíte z nábřeží Corniche. Po setmění je mešita osvětlená, a proto patří k oblíbeným večerním zastávkám ve městě.",
+    "Novější tvář Šardžá je kolem laguny Khalid Lagoon. **Mešita Al Noor** na nábřeží Buhaira Corniche má kaskádovité kupole a dva minarety v osmanském stylu a její interiér zdobí kaligrafie koránských veršů. Nemuslimové mohou dovnitř na prohlídce s průvodcem a u vchodu se nabízí tradiční emirátský oděv. Turistický úřad Šardžá uvádí, že Sharjah Centre for Cultural Communication pořádá prohlídky v pondělí v 10:00 a trvají asi hodinu. Před cestou si to ověřte; v ostatní dny si mešitu prohlédněte z nábřeží Corniche. Po setmění je mešita osvětlená, a proto patří k oblíbeným večerním zastávkám ve městě.",
     "**Central Souk**, kterému se také říká Modrý súk (Blue Souk), leží mezi King Faisal Road a lagunou Khalid Lagoon. Budova s modrými obklady je na bankovce AED 5 a ve dvou podlažích má přes 600 obchodů, které prodávají vše od hodinek a oblečení po suvenýry: v horním podlaží koberce, kilimy a řemeslné výrobky a na straně k laguně řadu obchodů s beduínskými šperky a zlatem. Otevřeno je každý den do 22:00.",
     "**Al Qasba** je kilometr dlouhý kanál mezi lagunami Khalid Lagoon a Al Khan Lagoon, lemovaný kavárnami a restauracemi, s uměleckým centrem Maraya Art Centre a projížďkami abrou po vodě. **Ostrov Al Noor** (Al Noor Island) naproti mešitě přes lagunu má motýlí dům s více než 500 druhy, zahrady a večer světelné instalace.",
     "**Mešita Šardžá** (Sharjah Mosque), největší v emirátu, byla otevřena v roce 2019 a pojme přes 25 000 věřících. Má prostory pro nemuslimské návštěvníky, knihovnu a chodník kolem budovy. Mešita leží asi 20 minut jízdy autem od města, takže se hodí spíš na den s taxíkem než na den s autobusem."
@@ -109,7 +109,7 @@
   },
   {
    "q": "Mohou nemuslimové navštívit mešitu Al Noor?",
-   "a": "Ano, na prohlídce s průvodcem; rozpis prohlídek se nezveřejňuje, proto se zeptejte přímo v mešitě. U vchodu se nabízí tradiční emirátský oděv a mešita stojí na nábřeží Buhaira Corniche u laguny Khalid Lagoon."
+   "a": "Ano, na prohlídce s průvodcem, kterou turistický úřad Šardžá uvádí v pondělí v 10:00 a která trvá asi hodinu; před cestou si to ověřte. U vchodu se nabízí tradiční emirátský oděv a mešita stojí na nábřeží Buhaira Corniche u laguny Khalid Lagoon."
   }
  ],
  "food": [
@@ -233,6 +233,10 @@
   {
    "label": "Visit Sharjah: průvodce jídlem v Šardžá",
    "supports": "Al Arsa Cafe v súku Souq Al Arsah, nejstarším súku Šardžá: biryani, dal a chana vařené ve velkých hrncích, oblíbené u místních dělníků na čaj; pobočka Al Fanar v Šardžá v Al Majaz s výhledem na lagunu Khalid Lagoon, podává machboos, saloona a harees."
+  },
+  {
+   "label": "Visit Sharjah (Sharjah Commerce and Tourism Development Authority): časté dotazy",
+   "supports": "Sharjah Centre for Cultural Communication (SCCC) pořádá prohlídky mešity Al Noor na nábřeží Buhaira Corniche s průvodcem v pondělí v 10:00; prohlídka trvá asi hodinu."
   }
  ],
  "airport": {
@@ -263,9 +267,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }
 }

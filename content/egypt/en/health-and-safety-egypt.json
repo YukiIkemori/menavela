@@ -59,11 +59,11 @@
       "title": "Vaccines, malaria and the medicines you pack",
       "paragraphs": [
         "Check your vaccines at least 8 weeks before the trip, and book a travel-health appointment, ideally four to six weeks before you leave. Routine vaccines, including measles, mumps and rubella, should be up to date. Hepatitis A is recommended for most travellers, and a tetanus booster if your last dose was more than ten years ago. Hepatitis B, rabies and typhoid are for some travellers, depending on the length of the stay and what you will do, and a dengue vaccine can be discussed with a travel-health clinician.",
-        "There is no malaria: the WHO declared Egypt malaria-free in 2024. Dengue does occur, mainly along the Red Sea coast around Hurghada and occasionally in El Gouna and El Quseir, spread by mosquitoes that bite during the day, so use repellent on the beach as well as in the evening. There is no yellow fever in Egypt either, but Egypt asks for a yellow fever vaccination certificate from travellers aged nine months or older who arrive from a country with yellow fever risk or from Eritrea, Rwanda, Somalia, Tanzania or Zambia, or who spent more than 12 hours in transit there. Travellers arriving from the Democratic Republic of the Congo, Kenya, Niger or Syria must show a polio vaccination given between 12 months and four weeks before entry. The [entry guide](egypt/entry-egypt) covers the other rules at the border.",
+        "There is no malaria: the WHO declared Egypt malaria-free in 2024. Dengue does occur, mainly along the Red Sea coast around Hurghada and occasionally in El Gouna and El Quseir, spread by mosquitoes that bite during the day, so use repellent on the beach as well as in the evening. There is no yellow fever in Egypt either, but Egypt asks for a yellow fever vaccination certificate from travellers aged nine months or older who arrive from a country with yellow fever risk or from Eritrea, Rwanda, Somalia, Tanzania or Zambia, or who spent more than 12 hours in transit there. Germany's travel advice asks travellers arriving from the Democratic Republic of the Congo, Kenya, Niger or Syria for a polio vaccination given between 12 months and four weeks before entry. The list changes, so if you have spent time in a country with polio cases, check the current rule with your airline. The [entry guide](egypt/entry-egypt) covers the other rules at the border.",
         "Rabies is present, carried mainly by dogs, so keep clear of stray dogs and cats however friendly they look. After a bite, a scratch or a lick on broken skin, wash the wound with soap and water for about 15 minutes and get medical help as soon as possible, even if you have been vaccinated. In Egypt only government hospitals and centres, 317 of them, give the post-exposure course of five injections over four weeks.",
         "Medicines are where visitors most often get into trouble. Some prescription and over-the-counter medicines are controlled in Egypt and may need permission from the Ministry of Health before you arrive; narcotic and psychotropic medicines can be seized even with the original prescription. Tramadol is treated as a heroin substitute and is banned outright, and CBD products are prohibited too. Carry every other medicine in its original packaging with a letter from your doctor. The letter names the condition and the amount you carry, and states that the medicine is for your personal use. Medicines containing corticosteroids need a prescription in English or with an Arabic translation. If in doubt about a specific medicine, ask the Egyptian embassy or consulate in your country before you pack it."
       ],
-      "asOf": "2026-11-28"
+      "asOf": "2026-11-29"
     },
     {
       "title": "Water, food, heat and the Nile",
@@ -130,7 +130,7 @@
     },
     {
       "q": "Which vaccinations do I need for Egypt?",
-      "a": "No vaccine is required if you arrive from Europe or North America. Hepatitis A and an up-to-date tetanus are recommended for most travellers, with hepatitis B, rabies and typhoid for some. There is no malaria. A yellow fever certificate is needed only after a country with yellow fever risk or Eritrea, Rwanda, Somalia, Tanzania or Zambia, and polio proof only for arrivals from the Democratic Republic of the Congo, Kenya, Niger or Syria."
+      "a": "No vaccine is required if you arrive from Europe or North America. Hepatitis A and an up-to-date tetanus are recommended for most travellers, with hepatitis B, rabies and typhoid for some. There is no malaria. A yellow fever certificate is needed only after a country with yellow fever risk or Eritrea, Rwanda, Somalia, Tanzania or Zambia, and polio proof for arrivals from countries with polio cases, which Germany's advice currently lists as the Democratic Republic of the Congo, Kenya, Niger and Syria; check the list with your airline."
     },
     {
       "q": "Can I bring my medicines to Egypt?",
@@ -280,10 +280,16 @@
       "url": "https://egymonuments.com/fAQ",
       "supports": "Official booking channels for monument tickets (the platform, the Experience Egypt app, on-site counters); Visa and Mastercard accepted.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "EgyptAir: health requirements for passengers (2024 notice)",
+      "url": "https://www.egyptair.com/en/about-egyptair/news-and-press/Pages/Yellow%20Fever%20Requirements%20for%20passengers%20.aspx",
+      "supports": "Notice dated 3 October 2024 names a different polio list (Afghanistan, Malawi, Mozambique, Pakistan, Madagascar, DR Congo) for residents and visitors of more than 4 weeks: the lists change and differ by source.",
+      "checkedOn": "2026-11-29"
     }
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "photos": [
     "health-and-safety-egypt-1",
     "health-and-safety-egypt-2",
@@ -306,9 +312,10 @@
       "[Superseded by the 2026-11-28 consistency sweep: the site build no longer stops on stub files] Build (site/generate.py) could not be run cleanly at handover: it stopped on other writers' in-progress stub files without a 'name' key (alexandria, cairo, festivals-and-events-egypt, giza-pyramids at the time); not caused by this guide.",
       "Prechecked by Claude (Opus) on 2026-11-28: 90 claims (ok 70, fixed 14, softened 0, removed 0, unverifiable 0; general 6); voice rewritten (12 strings: repeated 'at short notice' and balloon-insurance cautions cut, long sentences split for translation, FCDO desert wording aligned to 'the area west of the Nile Valley and the Nile Delta' with 'exceptions include'); round 2 fixed 'can book only some trains' (not on Germany's page) to France's higher foreigners' fare since 15 December 2022, and added France's five extra polio-certificate countries; open: German Auswärtiges Amt page returned 503 in round 2, so its quotes come from the round-1 saved text (.work/precheck/egypt/tmp-health-and-safety-egypt/de.txt); US and Australian advisories still unreadable; writer note 4 is partly stale (the 'No major Western government' and 'Violent crime against visitors is unusual' sentences are gone); Red Sea Governorate WhatsApp complaint line still left out (note 5); no offers.",
       "Consistency sweep 2026-11-28: rescue cost written USD 4,000 (house style).",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes (licences checked on each Commons file page), checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/egypt.md. Blocked, never got around: whc.unesco.org (403), viator.com (403), onda-style bot walls; Sinai, Siwa/Western Desert and Marsa Alam are outside this edition by decision."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes (licences checked on each Commons file page), checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/egypt.md. Blocked, never got around: whc.unesco.org (403), viator.com (403), onda-style bot walls; Sinai, Siwa/Western Desert and Marsa Alam are outside this edition by decision.",
+      "Re-audit fix (Claude, 2026-11-29): EG-08: polio list attributed to Germany's advice with a check-with-airline line (EgyptAir 2024 notice names other countries)."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   }

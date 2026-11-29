@@ -454,3 +454,42 @@ site blocks scripts): no change since 2026-11-28. Live checks: see the publish P
   were dropped. Guides: entry-uae, health-and-safety-uae, first-trip-uae, uae-and-oman-10-days (EDE source added).
 - Overlays: changed strings refreshed in 14 languages (extract --since the publish commit), prechecked by agents
   that did not translate, then marked reviewed and published again.
+
+## 2026-11-29 Codex independent re-audit fixes
+
+English only (content/uae/en); overlays still carry the old wording for the changed strings and need a refresh.
+- Emergency care: hospitals' emergency departments must treat whatever the insurance (DoH Abu Dhabi 2019 notice,
+  DHA emergency standards 5.13/5.14); the UK's "may be stopped without insurance" now applies to other care.
+  health-and-safety-uae, solo-female-travel-uae, first-trip-uae.
+- Drink-driving fine: AED 20,000-100,000 (Federal Decree-Law 14/2024 art. 35(1)); AED 30,000-200,000 is the
+  drugs clause. health-and-safety-uae.
+- Visas: Mexican passports get a multiple-entry visit visa of up to 180 days (dubai.ae, Emirates); Emirates lists
+  Australia at 90 days. Minors: the parent-or-guardian rule attributed to Germany, with an airline/authority check.
+  Transit visas: government fee vs Emirates' US$10/US$49 (Emirates passengers only, four working days), six months'
+  passport validity advised (Emirates, GDRFA). entry-uae, dubai-stopover.
+- Medicines (after PR #49): declare on arrival when there is no approval; ordinary prescription medicines up to
+  six months (MOHAP service card). entry-uae, health-and-safety-uae, first-trip-uae.
+- Louvre Abu Dhabi: galleries close 18:30 Tue-Thu and 20:30 Fri-Sun per the museum (DCT still lists 20:00/22:00),
+  with a check-your-date step. Palace in Motion: no show in Ramadan or on Islamic holidays. Grand Mosque: tour
+  operator price AED 8, tour 30-60 minutes. abu-dhabi, first-trip-uae, uae-7-days, uae-10-days, uae-and-oman-10-days.
+- Khor Fakkan: Sharjah reopened its beaches on 12 November 2026. health-and-safety-uae, day-trips-from-dubai,
+  fujairah-and-east-coast. Sharjah: Al Noor Mosque tours Mondays 10:00 (Visit Sharjah FAQ).
+- Viator 91421P55: canonical URL (dubai, dubai-stopover, uae-food).
+- Photos: abu-dhabi-1 (Grand Mosque), abu-dhabi-2 (Louvre interior) and dubai-6 (Museum of the Future) removed for
+  architecture-rights risk; abu-dhabi-6 (mangroves) and abu-dhabi-7 (Corniche beach) added; Abu Dhabi hero is now
+  abu-dhabi-4 (Qasr Al Hosn). Still open: abu-dhabi-3 (Qasr Al Watan entrance) and the Dubai skyline shots carry the
+  same kind of risk at lower weight.
+- Shared-file proposals: .work/reaudit/uae-shared.md (entry-americas UAE cells, entry-table, 12Go button label).
+
+### Re-audit translation (2026-11-29)
+
+- Changed strings translated into all 14 languages from the re-audit English (`translation_batch.py --since`), then a
+  full independent review per language (every changed record read against the English) and cross-language sweeps for
+  31 patterns (`.work/translations/BRIEF-rv.md`): Oman "they must arrive" = visitors, the 35 km belongs to Ras al Jinz,
+  "asks" ≠ "requires", "lists no" ≠ "does not require", the third night covers all three Turkish coast items, the beach
+  signs "on the day" = the day of your visit, sentence order of inserted warnings.
+- Late English edits (Istanbul age 9, JETT, Palace in Motion, first-trip-oman OMR 420/839, Wadi Rum Nomads 09:30)
+  in a second round, read by a second agent.
+- Source notes: German "Stand dd.mm.yyyy" in English notes is now "as of <date>"; the internal "Re-audit 2026-11-29:"
+  label was removed from notes in all 15 languages.
+- translation_check passes with no errors; overlays marked reviewed, then published.

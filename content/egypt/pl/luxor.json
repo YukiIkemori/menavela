@@ -1,14 +1,14 @@
 {
  "lang": "pl",
  "source": "luxor",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Luksor",
  "province": "Luksor",
  "title": "Luksor: Karnak, Dolina Królów i zachodni brzeg w dwa dni",
  "description": "Ile nocy potrzeba w Luksorze: Karnak i Świątynia Luksorska, Dolina Królów i bilety do grobowców specjalnych, Hatszepsut, balony o świcie i pociąg sypialny.",
  "searchIntent": "Zaplanuj dwie lub trzy noce w Luksorze: wschodni czy zachodni brzeg, Karnak i Świątynia Luksorska, bilety do Doliny Królów, grobowce Tutanchamona, Setiego I i Nefertari, balon i pociąg sypialny",
  "intro": "Luksor to starożytne Teby, które Nil dzieli na dwie części. Na wschodnim brzegu, gdzie leży miasto, w Wielkiej Sali Hypostylowej Karnaku wznoszą się 134 kolumny, a Świątynia Luksorska nad rzeką jest otwarta do 20:00. Po drugiej stronie rzeki królewskie grobowce Nowego Państwa są wykute w suchej dolinie pod szczytem w kształcie piramidy, tarasowa świątynia Hatszepsut przylega do klifów, a Medinet Habu zachowuje swoje sceny bitewne. Każdemu brzegowi poświęć cały dzień, zachodni brzeg zacznij, gdy bramy otwierają się o 06:00, a stronę miejską zostaw na wieczorne światło.",
- "answer": "Zarezerwuj dwie noce na wschodnim brzegu w pobliżu Świątyni Luksorskiej: jeden pełny dzień na zachodni brzeg, jeden na Karnak i Świątynię Luksorską, a trzecią noc, jeśli chcesz polecieć balonem o świcie albo zobaczyć Dolinę Królowych. Dolina Królów kosztuje dorosłych cudzoziemców EGP 750, a Karnak EGP 600; grobowce Tutanchamona (EGP 700), Setiego I (EGP 2000) i Nefertari (EGP 2500) wymagają dodatkowych biletów. Dwudniowy plan poniżej kosztuje EGP 2920 na osobę w biletach. Najpierw zarezerwuj pociąg sypialny Abela z Gizy, bo od niego zależy, o której rano przyjedziesz; standardowe miejsce sypialne kosztuje USD 110 w jedną stronę. Następnie zarezerwuj balon, jeśli chcesz lecieć: Luxor and Aswan Travel sprzedaje wspólny lot o wschodzie słońca za USD 175 za osobę dorosłą.",
+ "answer": "Zarezerwuj dwie noce na wschodnim brzegu w pobliżu Świątyni Luksorskiej: jeden pełny dzień na zachodni brzeg, jeden na Karnak i Świątynię Luksorską, a trzecią noc, jeśli chcesz polecieć balonem o świcie albo zobaczyć Dolinę Królowych. Dolina Królów kosztuje dorosłych cudzoziemców EGP 750, a Karnak EGP 600; grobowce Tutanchamona (EGP 700) i Setiego I (EGP 2000) wymagają dodatkowych biletów. Grobowiec Nefertari jest zamknięty od marca 2024. Dwudniowy plan poniżej kosztuje EGP 2920 na osobę w biletach. Najpierw zarezerwuj pociąg sypialny Abela z Gizy, bo od niego zależy, o której rano przyjedziesz; standardowe miejsce sypialne kosztuje USD 110 w jedną stronę. Następnie zarezerwuj balon, jeśli chcesz lecieć: Luxor and Aswan Travel sprzedaje wspólny lot o wschodzie słońca za USD 175 za osobę dorosłą.",
  "duration": "2 noce w Luksorze, 3 z lotem balonem lub Doliną Królowych",
  "base": "Wschodni brzeg w pobliżu Świątyni Luksorskiej i dworca; zachodni brzeg na spokojniejszy pobyt wśród pól",
  "season": "Od listopada do marca trwa łagodny sezon, ze średnimi temperaturami maksymalnymi od 23 do 29,5 °C. Od maja do września średnie maksima wynoszą od 39 do 41,4 °C, więc zachodni brzeg zaczynaj o 06:00, gdy otwierają się bramy, a południe spędzaj pod dachem.",
@@ -18,7 +18,7 @@
   "Luksor dwa dni",
   "Dolina Królów cena biletu",
   "Luksor wschodni czy zachodni brzeg",
-  "grobowiec Nefertari bilet",
+  "grobowiec Nefertari zamknięty",
   "Luksor lot balonem"
  ],
  "sections": [
@@ -40,18 +40,18 @@
    ]
   },
   {
-   "title": "Tutanchamon, Seti I i Nefertari: bilety do grobowców specjalnych",
+   "title": "Tutanchamon, Seti I i zamknięty grobowiec Nefertari",
    "paragraphs": [
     "Oprócz grobowca Ramzesa V i VI trzy grobowce w Dolinie Królów wymagają własnego biletu, kupowanego dodatkowo do ogólnego. Grobowiec **Tutanchamona** (KV62, EGP 700) jest mały i ozdobiona jest tylko jego komora grobowa, ale to jedyny grobowiec królewski odnaleziony niemal nienaruszony, w 1922 roku, z około 5000 przedmiotów ułożonych w środku. Grobowiec **Setiego I** (KV17, EGP 2000, studenci płacą tyle samo) jest jednym z najdłuższych, najgłębszych i najpiękniej zdobionych grobowców w dolinie, pierwszym ozdobionym w całości, z sufitem astronomicznym nad sklepioną komorą grobową. Trzeci to grobowiec **Aja** (KV23, EGP 200), następcy Tutanchamona.",
-    "**Grobowiec Nefertari** leży w osobnej **Dolinie Królowych**, której bilet ogólny kosztuje EGP 220. Na grobowiec obowiązuje osobny bilet za EGP 2500, taki sam dla dorosłych cudzoziemców i studentów i najdroższy pojedynczy bilet w Luksorze. Jeśli chcesz zaszaleć tylko raz, wybierz między Setim I a Nefertari. Seti I mieści się w pierwszym dniu w Dolinie Królów. Nefertari pasuje do trzeciego poranka razem z **Ramesseum** (EGP 220), świątynią grobową Ramzesa II. Tego samego poranka zmieścisz też Deir el-Medina (EGP 220), wioskę i grobowce rzemieślników, którzy wykuwali grobowce królewskie, oraz malowane Grobowce Dostojników, sprzedawane parami: Menny i Nachta kosztują EGP 200, Rechmire i Sennefera EGP 120.",
-    "Stanowiska na zachodnim brzegu są otwarte codziennie od 06:00 do 17:00, więc gdy zaczniesz rano, zdążysz wrócić na stronę miejską na obiad."
+    "**Grobowiec Nefertari** leży w osobnej **Dolinie Królowych**, której bilet ogólny kosztuje EGP 220. Sam grobowiec jest zamknięty od marca 2024. Ministerstwo zamknęło go, aby monitorować wilgotność, i nie ogłosiło ponownego otwarcia, więc nie planuj pod niego dnia. Jeśli chcesz zaszaleć tylko raz, wybierz Setiego I, który mieści się w pierwszym dniu w Dolinie Królów. Trzeci poranek na zachodnim brzegu może objąć **Ramesseum** (EGP 220), świątynię grobową Ramzesa II. Tego samego poranka zmieścisz też Deir el-Medina (EGP 220), wioskę i grobowce rzemieślników, którzy wykuwali grobowce królewskie, oraz malowane Grobowce Dostojników, sprzedawane parami: grobowce Menny i Nachta kosztują EGP 200, a Rechmire i Sennefera EGP 120.",
+    "Stanowiska na zachodnim brzegu są otwarte codziennie od 06:00 do 17:00. Zimą Dolina Królów wpuszcza ostatnich zwiedzających o 16:00. Poranny start jest bezpieczniejszy i daje czas na powrót na stronę miejską na obiad."
    ]
   },
   {
    "title": "Dzień drugi: Karnak, Aleja Sfinksów i Świątynia Luksorska o zmierzchu",
    "paragraphs": [
     "**Karnak** był Ipet-Sut, „najwybrańszym z miejsc”, świątynią Amona tebańskiego. Królowie rozbudowywali go od około 2100 roku p.n.e. aż po okres rzymski, a niemal każdy król Nowego Państwa zostawił w nim swój ślad. **Wielka Sala Hypostylowa** to las 134 kolumn o wysokości 15 metrów, z dwunastoma środkowymi o wysokości 21 metrów; większość sali zbudowano, a całość ozdobiono za Setiego I i Ramzesa II. W pobliżu stoi obelisk Hatszepsut, mający prawie 30 metrów wysokości i ważący ponad 300 ton. Idź dalej do świętego jeziora i do Achmenu, świątyni świątecznej Totmesa III na wschodnim krańcu. Bilet główny obejmuje Muzeum na Wolnym Powietrzu w Karnaku; okręg Mut, na południe, kosztuje osobno EGP 200.",
-    "Karnak otwiera się o 06:00 i zamyka o 17:00, więc idź tam rano. Droga procesyjna obstawiona sfinksami, **Aleja Sfinksów**, łączyła niegdyś Karnak ze Świątynią Luksorską, około 3 km na południe, na potrzeby święta Opet; twoje bilety do Karnaku i Świątyni Luksorskiej pozwalają przejść nią pieszo.",
+    "Karnak otwiera się o 06:00 i zamyka o 17:00, ale ostatnie wejście jest o 16:00, więc idź tam rano. Droga procesyjna obstawiona sfinksami, **Aleja Sfinksów**, łączyła niegdyś Karnak ze Świątynią Luksorską, około 3 km na południe, na potrzeby święta Opet; twoje bilety do Karnaku i Świątyni Luksorskiej pozwalają przejść nią pieszo.",
     "Między Karnakiem a Świątynią Luksorską zmieść **Muzeum Luksorskie** (EGP 400, audioprzewodnik EGP 50), otwarte od 09:00 do 13:00 i ponownie od 17:00 do 20:00. Małe **Muzeum Mumifikacji** (EGP 220) objaśnia balsamowanie za pomocą narzędzi, urn kanopskich, trumien i mumii zwierząt. Jest otwarte od 09:00 do 14:00 i od 17:00 do 21:00, a jego kasa zamyka się godzinę przed każdą z tych godzin zamknięcia.",
     "Zakończ w **Świątyni Luksorskiej**, Ipet-resyt, otwartej do 20:00. Amenhotep III zbudował jej rdzeń i Wielką Kolumnadę z czternastu kolumn, której reliefy ze święta Opet ukończono za Tutanchamona i Horemheba. Ramzes II dodał dziedziniec i wielki pylon z kolosalnymi posągami i jednym obeliskiem; jego bliźniak od 1836 roku stoi na placu Zgody w Paryżu. Wewnątrz Rzymianie zamienili jedną z sal w sanktuarium z malowidłami przedstawiającymi Dioklecjana i jego współcesarzy."
    ]
@@ -67,9 +67,9 @@
    "title": "Bilety i godziny otwarcia w skrócie",
    "paragraphs": [
     "Każde stanowisko sprzedaje własne bilety przy wejściu, w funtach egipskich, z osobnymi cenami dla dorosłych cudzoziemców i studentów z zagranicy. Bilety online sprzedają też platforma biletów elektronicznych ministerstwa, egymonuments.com, i jego aplikacja Experience Egypt.",
-    "| Miejsce | Dorosły cudzoziemiec | Student z zagranicy | Godziny |\n| --- | ---: | ---: | --- |\n| Dolina Królów | EGP 750 | EGP 375 | 06:00–17:00 |\n| Tutanchamon (KV62) | EGP 700 | EGP 350 | 06:00–17:00 |\n| Seti I (KV17) | EGP 2000 | EGP 2000 | 06:00–17:00 |\n| Nefertari (Dolina Królowych) | EGP 2500 | EGP 2500 | 06:00–17:00 |\n| Świątynia Hatszepsut | EGP 440 | EGP 220 | 06:00–17:00 |\n| Medinet Habu | EGP 230 | EGP 110 | 06:00–17:00 |\n| Karnak (z Muzeum na Wolnym Powietrzu) | EGP 600 | EGP 300 | 06:00–17:00 |\n| Świątynia Luksorska | EGP 500 | EGP 250 | do 20:00 |\n| Muzeum Luksorskie | EGP 400 | EGP 200 | 09:00–13:00, 17:00–20:00 |",
-    "Dwa opisane wyżej dni kosztują **EGP 2920 na osobę** w biletach: Dolina Królów, Hatszepsut i Medinet Habu na zachodnim brzegu (EGP 1420), a potem Karnak, Świątynia Luksorska i Muzeum Luksorskie (EGP 1500). Dolicz EGP 220 za Ramzesa V i VI, EGP 700 za Tutanchamona albo EGP 2000 i 2500 za Setiego I i Nefertari. W większości miejsc studenci płacą połowę.",
-    "Ministerstwo sprzedaje też pięciodniowy **Luxor Pass** w kasach Karnaku i Doliny Królów: USD 130 za wersję Standard i USD 250 za wersję Premium, która dodaje Nefertari i Setiego I. Potrzebna jest kopia paszportu i zdjęcie paszportowe. Przy dwu- lub trzydniowym pobycie pojedyncze bilety wychodzą taniej: dwudniowy plan z Setim I i Nefertari kosztuje EGP 7420 na osobę."
+    "| Miejsce | Dorosły cudzoziemiec | Student z zagranicy | Godziny |\n| --- | ---: | ---: | --- |\n| Dolina Królów | EGP 750 | EGP 375 | 06:00–17:00 (zimą ostatnie wejście o 16:00) |\n| Tutanchamon (KV62) | EGP 700 | EGP 350 | 06:00–17:00 |\n| Seti I (KV17) | EGP 2000 | EGP 2000 | 06:00–17:00 |\n| Nefertari (Dolina Królowych) | zamknięty | zamknięty | zamknięty od marca 2024 |\n| Świątynia Hatszepsut | EGP 440 | EGP 220 | 06:00–17:00 |\n| Medinet Habu | EGP 230 | EGP 110 | 06:00–17:00 |\n| Karnak (z Muzeum na Wolnym Powietrzu) | EGP 600 | EGP 300 | 06:00–17:00 (ostatnie wejście o 16:00) |\n| Świątynia Luksorska | EGP 500 | EGP 250 | do 20:00 |\n| Muzeum Luksorskie | EGP 400 | EGP 200 | 09:00–13:00, 17:00–20:00 |",
+    "Dwa opisane wyżej dni kosztują **EGP 2920 na osobę** w biletach: Dolina Królów, Hatszepsut i Medinet Habu na zachodnim brzegu (EGP 1420), a potem Karnak, Świątynia Luksorska i Muzeum Luksorskie (EGP 1500). Dolicz EGP 220 za Ramzesa V i VI, EGP 700 za Tutanchamona albo EGP 2000 za Setiego I. W większości miejsc studenci płacą połowę.",
+    "Ministerstwo sprzedaje też pięciodniowy **Luxor Pass** w kasach Karnaku i Doliny Królów: USD 130 za wersję Standard i USD 250 za wersję Premium, która dodaje Nefertari i Setiego I. Grobowiec Nefertari jest zamknięty, więc karta Premium daje mniej, niż wymienia. Potrzebna jest kopia paszportu i zdjęcie paszportowe. Przy dwu- lub trzydniowym pobycie pojedyncze bilety wychodzą taniej: dwudniowy plan z Setim I kosztuje EGP 4920 na osobę."
    ]
   },
   {
@@ -101,7 +101,7 @@
   },
   {
    "q": "O której otwierają się zabytki Luksoru?",
-   "a": "Dolina Królów, świątynie na zachodnim brzegu i Karnak są otwarte od 06:00 do 17:00. Świątynia Luksorska jest otwarta do 20:00, a Muzeum Luksorskie od 09:00 do 13:00 i od 17:00 do 20:00."
+   "a": "Dolina Królów, świątynie na zachodnim brzegu i Karnak są otwarte od 06:00 do 17:00. Ostatnie wejście do Karnaku jest o 16:00, a do Doliny Królów zimą o 16:00. Świątynia Luksorska jest otwarta do 20:00, a Muzeum Luksorskie od 09:00 do 13:00 i od 17:00 do 20:00."
   },
   {
    "q": "Czy loty balonem w Luksorze są bezpieczne?",
@@ -279,6 +279,18 @@
   {
    "label": "Abela Trains: wyszukiwarka rezerwacji online (dane o dostępności kursów)",
    "supports": "Pociągi oferowane pasażerom z zagranicy w wyszukiwarce rezerwacji online: z Gizy do Luksoru nr 82, 86, 1086 i 1088 (daty w grudniu 2026 i styczniu 2027)."
+  },
+  {
+   "label": "Ministerstwo Turystyki i Starożytności: rocznica odkrycia grobowca królowej Nefertari",
+   "supports": "Grobowiec zamknięto w marcu 2024, aby monitorować wilgotność i ocenić możliwość jego ponownego otwarcia w kontrolowanych warunkach. Na stronach ministerstwa nie ogłoszono ponownego otwarcia według stanu na 29 listopada 2026."
+  },
+  {
+   "label": "EgyMonuments (oficjalna platforma biletowa): Dolina Królów",
+   "supports": "Otwarcie o 06:00; ostatnie wejście o 17:00 latem, o 16:00 zimą i w ramadanie; EGP 750 dla dorosłego obcokrajowca, EGP 375 dla studenta."
+  },
+  {
+   "label": "EgyMonuments (oficjalna platforma biletowa): świątynia Karnak",
+   "supports": "Otwarcie o 06:00; ostatnie wejście o 16:00 latem, zimą i w ramadanie; EGP 600 dla dorosłego obcokrajowca, EGP 300 dla studenta."
   }
  ],
  "airport": {
@@ -311,15 +323,15 @@
    "caption": "Balony nad polami zachodniego brzegu wczesnym rankiem"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "W lutym 2010 roku odwiedziłem Luksor na zakończenie rejsu po Nilu. Nasz przewodnik uprzedził nas, że po wejściu do Doliny Królów przez mniej więcej trzy godziny nie będzie postoju na toaletę. Tego ranka miałem kłopoty z żołądkiem, a lekarstwo zostawiłem na statku, więc z pierwszych grobowców zobaczyłem niewiele; swoje miej przy sobie. Do grobowca Tutanchamona dotarłem w przerwie między grupami i miałem go tylko dla siebie. W środku jest mały i skromny. Karnak po południu był jednym z największych zespołów świątynnych, po jakich chodziłem, a zostaliśmy do chwili, gdy po zmroku podświetlono Świątynię Luksorską.",
   "alt": "Yuki Ikemori z rozłożonymi rękami przed kolosalną kamienną głową w Świątyni Luksorskiej"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

@@ -8,7 +8,7 @@
  "description": "Zehn Tage von Rabat über Chefchaouen und Fès in die Sahara und nach Marrakesch: etwa MAD 9.600 pro Person günstig, 11.200 mittel oder 18.400 komfortabel.",
  "searchIntent": "was kostet eine Reise nach Marokko, Marokko 10 Tage Budget, Marokko Kosten pro Tag, Wüstentour Fès Marrakesch Preis, Riad Preis Marrakesch Fès, Marokko Budget für zwei, Eintrittspreise Sehenswürdigkeiten Marokko, CTM Bus Fahrpreis Rabat Chefchaouen",
  "intro": "Die klassische erste Marokkoreise durchquert das Land einmal: eine Nacht in Rabat, zwei in der blauen Stadt Chefchaouen, zwei in Fès, eine dreitägige Wüstentour von Fès über die Sahara nach Marrakesch und zwei Nächte in Marrakesch vor dem Heimflug. Zwei Dinge bestimmen die Rechnung: die Wüstentour, die auf jedem Niveau der größte Einzelposten ist, und die Riads, die Sie in Fès und Marrakesch wählen. Dieser Ratgeber berechnet die Route auf drei Niveaus anhand ausgeschriebener Zimmer-, Tour- und Speisekartenpreise, mit Mahlzeiten an jedem Tag, und nennt die zwei Fahrpreise, die Sie für Ihr eigenes Datum nachschlagen sollten.",
- "answer": "Zehn Tage und neun Nächte in Marokko kosten etwa **MAD 9.600 pro Person günstig**, **MAD 11.200 im mittleren Bereich** oder **MAD 18.400 komfortabel** (etwa EUR 870, 1.020 oder 1.670), für zwei Personen im Doppelzimmer, ohne Flüge. Darin enthalten sind sieben Nächte in Riads in Rabat, Chefchaouen, Fès und Marrakesch, eine dreitägige Wüstentour von Fès nach Marrakesch mit ihren zwei Nächten, der Bus nach Chefchaouen, das Taxi zum Flughafen Marrakesch, die Eintrittskarten für die wichtigsten Sehenswürdigkeiten und den Jardin Majorelle, Mahlzeiten an jedem Tag, eine örtliche SIM-Karte und ein Puffer von 10 %. Die zwei entscheidenden Preise sind die dreitägige Wüstentour in der Gruppe von Fès nach Marrakesch, die am 28. November 2026 bei TourRadar ab etwa USD 274 pro Person ausgeschrieben war, und der CTM-Bus von Rabat nach Chefchaouen ab MAD 135. Buchen Sie zuerst die Wüstentour, dann die Zimmer in Fès und Marrakesch. Hin- und Rückflüge von London nach Casablanca kommen mit etwa MAD 2.000 bis 4.900 pro Person hinzu, und zwei Fahrpreise hängen von Ihrem Datum ab: der Flughafenzug nach Rabat und die Strecke Chefchaouen–Fès.",
+ "answer": "Zehn Tage und neun Nächte in Marokko kosten etwa **MAD 9.600 pro Person günstig**, **MAD 11.200 im mittleren Bereich** oder **MAD 18.400 komfortabel** (etwa EUR 870, 1.020 oder 1.670), für zwei Personen im Doppelzimmer, ohne Flüge. Darin enthalten sind sieben Nächte in Riads in Rabat, Chefchaouen, Fès und Marrakesch, eine dreitägige Wüstentour von Fès nach Marrakesch mit ihren zwei Nächten, der Bus nach Chefchaouen, das Taxi zum Flughafen Marrakesch, die Eintrittskarten für die wichtigsten Sehenswürdigkeiten und den Jardin Majorelle, Mahlzeiten an jedem Tag, eine örtliche SIM-Karte und ein Puffer von 10 %. Merzouga und seine Wüstencamps liegen innerhalb des 20 km breiten Streifens entlang der algerischen Grenze, für den Kanada von allen Reisen abrät; andere Regierungen sehen das unterschiedlich, prüfen Sie daher vor der Buchung die Hinweise Ihrer eigenen Regierung, Ihre Reiseversicherung und die genaue Lage des Camps. Die zwei entscheidenden Preise sind die dreitägige Wüstentour in der Gruppe von Fès nach Marrakesch, die am 28. November 2026 bei TourRadar ab etwa USD 274 pro Person ausgeschrieben war, und der CTM-Bus von Rabat nach Chefchaouen ab MAD 135. Buchen Sie zuerst die Wüstentour, dann die Zimmer in Fès und Marrakesch. Hin- und Rückflüge von London nach Casablanca kommen mit etwa MAD 2.000 bis 4.900 pro Person hinzu, und zwei Fahrpreise hängen von Ihrem Datum ab: der Flughafenzug nach Rabat und die Strecke Chefchaouen–Fès.",
  "duration": "10 Tage, 9 Nächte: Rabat 1, Chefchaouen 2, Fès 2, eine Wüstentour mit 2 Nächten, Marrakesch 2",
  "base": "Rabat, Chefchaouen, Fès und Marrakesch; das Camp bei Merzouga und die zweite Tournacht sind in der Wüstentour enthalten",
  "season": "Zimmer-, Tour- und Speisekartenpreise abgelesen am 28. November 2026",
@@ -307,7 +307,7 @@
   },
   {
    "label": "Regierung von Kanada (travel.gc.ca): Reisehinweise für Marokko",
-   "supports": "Kanada rät von allen Reisen in einen Streifen von 20 km entlang der algerischen Grenze ab."
+   "supports": "Alle Reisen im Umkreis von 20 km um die Grenze zu Algerien vermeiden (Militärpräsenz, instabile Sicherheitslage, der genaue Grenzverlauf ist schwer auszumachen); die Grenze ist geschlossen."
   }
  ],
  "airport": {
@@ -338,8 +338,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

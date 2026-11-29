@@ -1,7 +1,7 @@
 {
  "lang": "fi",
  "source": "red-sea-diving-egypt",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Sukellus Egyptin Punaisellamerellä",
  "province": "Punainenmeri",
  "title": "Sukellus Egyptin Punaisellamerellä: Hurghada, Safaga, Marsa Alam ja safarit",
@@ -102,7 +102,7 @@
    "paragraphs": [
     "Vuoden 2025 asetus korottaa maksut USD 10:een Giftun-saarilla ja USD 15:een Dolphin Housessa, mutta sen voimaantuloa on lykätty joulukuun 2026 puoliväliin, joten kysy veneyhtiöltä, mikä maksu on voimassa matkapäivänäsi ja sisältyykö se hintaan. Sukellussafarivene voi periä merensuojelualue- ja satamamaksut veneessä, kuten Master Liveaboards tekee.",
     "Osta sukellusvakuutus matkavakuutuksen lisäksi, jossa on sairauskulu- ja kotiinkuljetusturva, äläkä sukella vakuutuksesi syvyysrajaa syvemmälle: syvemmälle meneminen mitätöi vakuutusturvan. Painekammiot palvelevat mantereen rannikkoa Hurghadassa (kaksi), El Gounassa, Safagassa ja Marsa Alamissa. Haiden hyökkäykset ovat harvinaisia, mutta niitä on sattunut Punaisellamerellä, joten noudata sukelluskeskuksen ohjeita. Ota korallien aiheuttamat haavat vakavasti, koska ne tulehtuvat helposti, äläkä koskaan riko tai ota korallia: Egypti suojelee sitä ja rankaisee vahingoittamisesta. [Terveys- ja turvallisuusoppaamme](egypt/health-and-safety-egypt) käsittelee sairaaloita, vakuutusta ja hätänumeroita.",
-    "Suunnittele kotilento viimeisen sukelluksesi mukaan. Divers Alert Network suosittelee vähintään 12 tuntia yksittäisen dekompressiopysähdyksettömän sukelluksen ja lennon väliin ja vähintään 18 tuntia useiden päivien toistuvien sukellusten jälkeen, joten sukellusviikko päättyy kuivaan päivään uima-altaalla tai snorklaten."
+    "Suunnittele kotilento viimeisen sukelluksesi mukaan. Oireettomille sukeltajille Divers Alert Network suosittelee vähintään 12 tuntia yksittäisen dekompressiopysähdyksettömän sukelluksen ja lennon väliin. Kun päivässä on tehty useampi kuin yksi sukellus tai sukellettu useana päivänä, se suosittelee vähintään 18 tuntia, ja dekompressiopysähdyksiä vaatineiden sukellusten jälkeen vähintään 24 tuntia. Tavallisena venepäivänä tehdään kaksi sukellusta, joten laske 18 tuntia. Yksinkertaisin suunnitelma on viimeinen kuiva päivä uima-altaalla tai snorklaten."
    ]
   },
   {
@@ -148,7 +148,7 @@
   },
   {
    "q": "Kuinka kauan sukelluksen jälkeen pitää odottaa ennen lentoa?",
-   "a": "Divers Alert Network suosittelee vähintään 12 tuntia yksittäisen dekompressiopysähdyksettömän sukelluksen jälkeen ja vähintään 18 tuntia useiden sukelluspäivien jälkeen, joten jätä lentoa edeltävä viimeinen päivä vapaaksi sukelluksista."
+   "a": "Jos sinulla ei ole oireita, Divers Alert Network suosittelee vähintään 12 tuntia yksittäisen dekompressiopysähdyksettömän sukelluksen jälkeen, vähintään 18 tuntia, kun päivässä on tehty kaksi tai useampia sukelluksia tai sukellettu useana päivänä, ja vähintään 24 tuntia dekompressiopysähdyksiä vaatineiden sukellusten jälkeen. Kahden sukelluksen venepäivä vaatii 18 tuntia, joten jätä lentoa edeltävä viimeinen päivä vapaaksi sukelluksista."
   }
  ],
  "food": [],
@@ -208,7 +208,7 @@
   },
   {
    "label": "Divers Alert Network: ohjeet lentämisestä sukeltamisen jälkeen",
-   "supports": "Vähintään 12 tunnin pintaväli suositellaan yksittäisen dekompressiopysähdyksettömän sukelluksen jälkeen ja 18 tunnin pintaväli useiden päivien toistuvien sukellusten jälkeen; huomattavasti pidempi pakollista dekompressiota vaatineiden sukellusten jälkeen."
+   "supports": "Oireettomille sukeltajille: vähintään 12 tuntia yksittäisen dekompressiopysähdyksettömän sukelluksen jälkeen; vähintään 18 tuntia useiden päivittäisten sukellusten tai useiden sukelluspäivien jälkeen; vähintään 24 tuntia dekompressiopysähdyksiä vaatineiden sukellusten jälkeen."
   },
   {
    "label": "Master Liveaboards: Brothers, Daedalus ja Elphinstone",
@@ -277,6 +277,10 @@
   {
    "label": "France Diplomatie: Jordania, turvallisuus",
    "supports": "Päivitetty 30. lokakuuta 2026: kehotus välttää matkustamista Akaban kaupunkiin ja sen ympäristöön muuten kuin pakottavasta syystä."
+  },
+  {
+   "label": "Divers Alert Network: matkailijan lääketieteellinen opas, snorklaus ja laitesukellus",
+   "supports": "Sukeltajat, joilla ei ole sukeltajantaudin (DCI) oireita: pintaväli ennen lentoa vähintään 12 tuntia yksittäisen dekompressiopysähdyksettömän sukelluksen jälkeen, vähintään 18 tuntia useiden päivittäisten sukellusten tai useiden sukelluspäivien jälkeen, vähintään 24 tuntia dekompressiopysähdyksiä vaatineiden sukellusten jälkeen."
   }
  ],
  "airport": {
@@ -307,8 +311,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

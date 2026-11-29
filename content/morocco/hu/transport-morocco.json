@@ -1,14 +1,14 @@
 {
  "lang": "hu",
  "source": "transport-morocco",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Közlekedés Marokkóban",
  "province": "Marokkó",
  "title": "Közlekedés Marokkóban: Al Boraq, ONCF vonatok, CTM buszok és utak",
  "description": "Közlekedés Marokkóban: Al Boraq és ONCF vonatok, CTM buszok Chefchaouenbe és délre, grand taxik, sofőrök, autóbérlés, belföldi járatok és városi villamosok.",
  "searchIntent": "hogyan közlekedjek Marokkóban: Al Boraq nagysebességű vonat Tanger Rabat Casablanca, ONCF vonatok Marrákesbe és Fezbe, CTM busz Chefchaouenbe, grand taxi, sofőr Merzougába, autóbérlési szabályok, belföldi járatok",
  "intro": "Marokkó vonatai az egyenes vonalakon jól teljesítenek: az Al Boraq nagy sebességgel közlekedik Tangerből Casablancába, az ONCF hagyományos vonatai pedig eljutnak Marrákesbe, Fezbe és Meknészbe. Azok a helyek azonban, amelyektől egy első utazás emlékezetes lesz, a síneken kívül esnek: Chefchaouen a Rif-hegységben, Essaouira az Atlanti-óceán partján, valamint a dél kasbái és dűnéi. Ez a kalauz rendet tesz abban, melyik szakaszt érdemes vonattal, melyiket busszal megtenni, és mikor éri meg egy sofőrös autó vagy egy repülőút.",
- "answer": "A nagyvárosok között utazzon vonattal: az Al Boraq a Tanger–Casablanca szakaszt 2 óra 10 perc, a Tanger–Rabat szakaszt 1 óra 20 perc alatt teszi meg, az ONCF Al Atlas vonatai pedig továbbmennek Marrákesbe és Fezbe; a menetidőket és az árakat az Ön dátumára az oncf-voyages.ma oldalon nézze meg. Chefchaouenbe (Rabat–Chefchaouen: jegyár legalább MAD 135, 11 indulás naponta, körülbelül 6 óra) és Essaouirába (Marrákes–Essaouira, naponta körülbelül öt járat, egy irányban MAD 205-től) a CTM buszaival menjen. A Szaharába sofőrös autóval vagy túrával utazzon: a Fez és Marrákes közötti közös háromnapos túrák a TourRadaron fejenként USD 274 áron szerepelnek. Ouarzazate közúton 194,1 km-re és körülbelül 3 óra 45 percre van Marrákestől, a Royal Air Maroc pedig repül a Casablanca–Ouarzazate útvonalon, turistaosztályon a retúrjegyek MAD 840-től kaphatók.",
+ "answer": "A nagyvárosok között utazzon vonattal: az Al Boraq a Tanger–Casablanca szakaszt 2 óra 10 perc, a Tanger–Rabat szakaszt 1 óra 20 perc alatt teszi meg, az ONCF Al Atlas vonatai pedig továbbmennek Marrákesbe és Fezbe; a menetidőket és az árakat az Ön dátumára az oncf-voyages.ma oldalon nézze meg. Chefchaouenbe (Rabat–Chefchaouen: jegyár legalább MAD 135, 11 indulás naponta, körülbelül 6 óra) és Essaouirába (Marrákes–Essaouira, naponta körülbelül öt járat, egy irányban MAD 205-től) a CTM buszaival menjen. Merzouga, az Erg Chebbi dűnéinél fekvő falu az algériai határ menti 20 km-es sávban van, ahová Kanada minden utazást ellenez, ezért előbb ellenőrizze saját kormánya tanácsait és a biztosítását. A Szaharába sofőrös autóval vagy túrával utazzon: a Fez és Marrákes közötti közös háromnapos túrák a TourRadaron fejenként USD 274 áron szerepelnek. Ouarzazate közúton 194,1 km-re és körülbelül 3 óra 45 percre van Marrákestől, a Royal Air Maroc pedig repül a Casablanca–Ouarzazate útvonalon, turistaosztályon a retúrjegyek MAD 840-től kaphatók.",
  "duration": "Vonatok, buszok, taxik és sofőrök egy 7–10 napos útvonalhoz Tangerből vagy Casablancából Fezbe, Marrákesbe és a Szaharába",
  "base": "Érkezéshez Casablanca vagy Tanger; Fez és Marrákes mint a vasútvonalak végpontjai északon és délen",
  "season": "A vonatok és a buszok egész évben közlekednek; az ONCF ramadán idején és a Kenitra–Marrákes nagysebességű vonal építése alatt módosítja a menetrendjét.",
@@ -58,7 +58,7 @@
    "paragraphs": [
     "A nemzeti turisztikai hivatal, a Visit Morocco az alábbi távolságokat és menetidőket adja meg egy klasszikus útvonal helyszínei között; a két merzougai sor a Merzouga Luxury Desert Camps saját adatai a táborához vezető útra. Számoljon plusz idővel a megállók, a hegyi utak és a városi forgalom miatt.",
     "| Út | Távolság | Menetidő |\n| --- | --- | --- |\n| Casablanca–Rabat | 86,9 km | 1 óra 00 perc |\n| Rabat–Fez | 207,1 km | 2 óra 16 perc |\n| Fez–Chefchaouen | 194 km | 3 óra 24 perc |\n| Tanger–Chefchaouen | 112,4 km | 2 óra 11 perc |\n| Marrákes–Ouarzazate | 194,1 km | 3 óra 45 perc |\n| Fezből egy merzougai táborba | Körülbelül 470 km | Körülbelül 8 óra |\n| Marrákesből egy merzougai táborba | Körülbelül 565 km | Körülbelül 9 óra |",
-    "Délen egy sofőrös autó vagy egy túra spórolja meg a legtöbb időt. [Ouarzazate](morocco/ouarzazate-and-ait-ben-haddou) fél napra van Marrákestől a Magas-Atlaszon át. Merzouga Errachidián túl, az Erg Chebbi dűnéinek szélén fekszik, Fezből vagy Marrákesből egy teljes napnyi útra. A Fez és Marrákes közötti sivatagi túrák három napig tartanak, két éjszakával útközben: egy a dűnéknél lévő táborban, a másik a szervező által kijelölt szálláshelyen. A közös háromnapos túrák a TourRadaron fejenként USD 274, a magántúrák fejenként USD 531 áron szerepelnek. Magánautóra a Kasbah du Toubkal autónként, legfeljebb négy főre EUR 90 árat tesz közzé egy irányban Marrákes és a 65 km-re lévő Imlil között; a sivatagba kérjen a sofőröktől napi vagy a teljes útvonalra szóló árat, mielőtt foglal. A [Merzougáról és a Szaharáról szóló kalauzunk](morocco/merzouga-and-the-sahara) összehasonlítja a kettőt.",
+    "Délen egy sofőrös autó vagy egy túra spórolja meg a legtöbb időt. [Ouarzazate](morocco/ouarzazate-and-ait-ben-haddou) fél napra van Marrákestől a Magas-Atlaszon át. Merzouga Errachidián túl, az Erg Chebbi dűnéinek szélén fekszik, Fezből vagy Marrákesből egy teljes napnyi útra. Merzouga és sivatagi táborai az algériai határ menti 20 km-es sávban fekszenek, ahová Kanada minden utazást ellenez; más kormányok másként ítélik meg, ezért foglalás előtt ellenőrizze saját kormánya tanácsait, az utasbiztosítását és a tábor pontos helyét. Németország szerint az Erg Chebbi sivatagi túrái helyi szervezővel, lehetőleg csoportban tehetők meg. A Fez és Marrákes közötti sivatagi túrák három napig tartanak, két éjszakával útközben: egy a dűnéknél lévő táborban, a másik a szervező által kijelölt szálláshelyen. A közös háromnapos túrák a TourRadaron fejenként USD 274, a magántúrák fejenként USD 531 áron szerepelnek. Magánautóra a Kasbah du Toubkal autónként, legfeljebb négy főre EUR 90 árat tesz közzé egy irányban Marrákes és a 65 km-re lévő Imlil között; a sivatagba kérjen a sofőröktől napi vagy a teljes útvonalra szóló árat, mielőtt foglal. A [Merzougáról és a Szaharáról szóló kalauzunk](morocco/merzouga-and-the-sahara) összehasonlítja a kettőt.",
     "A grand taxik közös távolsági autók, amelyek egy város taxiállomásán várakoznak, és akkor indulnak, amikor megteltek. Azokat a réseket töltik ki a városok között, amelyeket a buszok ritkán szolgálnak ki; a beszállás előtt egyezzen meg az állomáson az ülésenkénti viteldíjban. A brit kormány megjegyzi, hogy a taxisofőrök néha gyorsan hajtanak és figyelmen kívül hagyják a közlekedési szabályokat, különösen a nagyvárosokban."
    ]
   },
@@ -84,7 +84,7 @@
     "**Érkezés Casablancába (CMN):** a repülőtéri ingavonat Casablancába, aztán az Al Boraq észak felé vagy egy Al Atlas vonat Marrákesbe vagy Fezbe.",
     "**Rabat vagy Tanger → Chefchaouen:** CTM busz, a ctm.ma oldalon foglalva.",
     "**Chefchaouen → Fez:** közúton 194 km és körülbelül 3 óra 24 perc, busszal vagy magánautóval.",
-    "**Fez → Merzouga → Marrákes:** magánsofőr vagy háromnapos sivatagi túra, egy éjszakával a dűnéknél lévő táborban.",
+    "**Fez → Merzouga → Marrákes:** magánsofőr vagy háromnapos sivatagi túra, egy éjszakával a dűnéknél lévő táborban; előbb nézze meg a fenti, algériai határra vonatkozó tanácsokat.",
     "**Marrákes → Casablanca vagy Tanger:** Al Atlas vonat, észak felé átszállással az Al Boraqra."
    ]
   }
@@ -100,7 +100,7 @@
   },
   {
    "q": "Hogyan jutok el Fezből vagy Marrákesből Merzougába?",
-   "a": "Magánsofőrrel vagy sivatagi túrával. A Merzouga Luxury Desert Camps szerint a dűnéknél lévő tábora Fezből közúton körülbelül 470 km-re és 8 órára, Marrákesből körülbelül 565 km-re és 9 órára van. Marrákesből az útvonal a Magas-Atlaszon át Ouarzazate-ba vezet (194,1 km, körülbelül 3 óra 45 perc), a túrák pedig három napig tartanak, két éjszakával útközben."
+   "a": "Magánsofőrrel vagy sivatagi túrával, miután ellenőrizte a határra vonatkozó tanácsokat: Merzouga és táborai az algériai határ menti 20 km-es sávban fekszenek, ahová Kanada minden utazást ellenez, más kormányok pedig másként ítélik meg. A Merzouga Luxury Desert Camps szerint a dűnéknél lévő tábora Fezből közúton körülbelül 470 km-re és 8 órára, Marrákesből körülbelül 565 km-re és 9 órára van. Marrákesből az útvonal a Magas-Atlaszon át Ouarzazate-ba vezet (194,1 km, körülbelül 3 óra 45 perc), a túrák pedig három napig tartanak, két éjszakával útközben."
   },
   {
    "q": "Visszatéríthető a CTM buszjegy?",
@@ -222,6 +222,14 @@
   {
    "label": "ONCF: Al Atlas utastájékoztató",
    "supports": "Az ONCF online foglalási oldala a menetidőkhöz, árakhoz és jegyekhez a www.oncf-voyages.ma (9. oldal)"
+  },
+  {
+   "label": "Kanada kormánya (travel.gc.ca): utazási tanácsok Marokkóra",
+   "supports": "Kerüljön minden utazást az algériai határ 20 km-es körzetében (katonai jelenlét, instabil biztonsági helyzet, a határ pontos vonala nehezen azonosítható); a határ zárva van."
+  },
+  {
+   "label": "Német Szövetségi Külügyminisztérium: Marokko, Reise- und Sicherheitshinweise",
+   "supports": "Kerülje az algériai határvidéket, a turistaútvonalak kivételével; a Merzougától délre fekvő Erg Chebbi sivatagi túrái helyi utazásszervezővel, lehetőleg csoportban tehetők meg; minden út előtt érdeklődjön a szervezőnél az aktuális biztonsági helyzetről."
   }
  ],
  "airport": {
@@ -250,15 +258,15 @@
    "caption": "Közös taxiállomáson várakozó grand taxik Tiznitben, Dél-Marokkóban"
   }
  },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-28",
-  "publishedAt": "2026-11-29"
- },
  "experience": {
   "text": "2010 márciusában első osztályon vonatoztam Casablancából Marrákesbe. A vonatok óránként vagy kétóránként indultak, a fülkében hat ülés volt, és kettőnké volt az egész, az út pedig körülbelül három és fél óráig tartott. Marokkót egyetlen hosszú nap alatt hagytam el: egy 05:45-ös repülőjárat Ouarzazate-ból Casablancába, egy távolsági busz 09:00-tól 15:00-ig Tangerbe, majd egy 16:00-kor induló gyorskomp, amely két óra alatt ért a spanyolországi Algecirasba. Addigra már túl késő volt egy Granadába továbbinduló vonathoz, így Algecirasban aludtam.",
   "alt": "Yuki Ikemori szendvicset eszik egy első osztályú fülkében a Casablancából Marrákesbe tartó vonaton"
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
+  "reviewedAt": "2026-11-29",
+  "publishedAt": "2026-11-29"
  }
 }

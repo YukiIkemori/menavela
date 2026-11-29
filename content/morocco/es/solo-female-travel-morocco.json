@@ -1,7 +1,7 @@
 {
  "lang": "es",
  "source": "solo-female-travel-morocco",
- "sourceModifiedAt": "2026-11-28",
+ "sourceModifiedAt": "2026-11-29",
  "name": "Viajar sola a Marruecos siendo mujer",
  "province": "Marruecos",
  "title": "Viajar sola a Marruecos: atención no deseada, ropa, taxis, riads y ayuda",
@@ -73,7 +73,7 @@
     "Las viajeras alemanas pueden registrarse en la lista de crisis Elefand del Ministerio Federal de Asuntos Exteriores, y las francesas en Fil d'Ariane, para recibir alertas. Guarda estos números antes de llegar:",
     "| Quién | Número |\n| --- | --- |\n| Policía | 190 |\n| Ambulancia y bomberos | 150 |\n| Gendarmería (Gendarmería Real) | 177 |\n| Embajada británica en Rabat, para ciudadanos británicos (24 horas) | +212 537 633333 |\n| Embajada de Francia en Rabat | +212 5 37 68 97 00 |\n| Embajada de Alemania en Rabat, sección jurídica y consular | +212 537 63 54 00 |",
     "Si sufres una agresión, puedes denunciarla a la policía en el 190 o en la comisaría más cercana. Puedes pedir a la policía que informe a la Embajada británica, que puede enviar a un funcionario consular cuando el momento y el lugar lo permitan. Si lo prefieres, puede hablar contigo una funcionaria consular. Denúncialo lo antes posible para que se puedan conservar las pruebas forenses: lavarte o lavar tu ropa puede dificultarlo, y si te cambias de ropa, lleva a la policía la que llevabas puesta. Dile a la policía si crees que te drogaron. Puedes pedir hablar con una agente de policía, aunque no siempre habrá una disponible. Las denuncias policiales suelen estar en árabe. No tienes que entregar tu pasaporte, aunque la policía puede hacer una copia.",
-    "Ve al médico aunque no denuncies la agresión. A las víctimas suelen atenderlas ginecólogos, y puedes pedir que esté presente una mujer del personal. La medicación de profilaxis posexposición al VIH y la anticoncepción de emergencia deben empezarse en un plazo de 72 horas para que funcionen. Las píldoras anticonceptivas de emergencia se venden sin receta en casi todas las farmacias. Los hospitales pueden pedir el pago completo antes de darte el alta, y los hospitales públicos y algunos privados pueden no aceptar tarjetas, así que lleva efectivo. Llama también a la línea de emergencias de tu aseguradora; [nuestra guía de salud y seguridad](morocco/health-and-safety-morocco) explica qué debe cubrir la póliza."
+    "Ve al médico aunque no denuncies la agresión. A las víctimas suelen atenderlas ginecólogos, y puedes pedir que esté presente una mujer del personal. Ve cuanto antes. La medicación de profilaxis posexposición al VIH debe empezarse en un plazo de 72 horas para que funcione. La anticoncepción de emergencia funciona mejor cuanto antes se toma, pero la OMS indica que puede usarse hasta cinco días después, así que consulta a un médico aunque hayan pasado más de tres días. El Gobierno británico indica que las píldoras anticonceptivas de emergencia se venden sin receta en casi todas las farmacias. Los hospitales pueden pedir el pago completo antes de darte el alta, y los hospitales públicos y algunos privados pueden no aceptar tarjetas, así que lleva efectivo. Llama también a la línea de emergencias de tu aseguradora; [nuestra guía de salud y seguridad](morocco/health-and-safety-morocco) explica qué debe cubrir la póliza."
    ]
   }
  ],
@@ -113,7 +113,7 @@
   },
   {
    "label": "Ministerio de Asuntos Exteriores del Reino Unido (GOV.UK): Marruecos, información para víctimas de violación y agresión sexual",
-   "supports": "Número de emergencias de la policía 190; Embajada británica +212 537 633333; funcionario consular cuando el momento y el lugar lo permitan; denunciar lo antes posible, evitar lavarse; informar a la policía de una posible intoxicación con drogas; se puede pedir una agente, no siempre es posible; las denuncias policiales suelen estar en árabe; no es necesario entregar el pasaporte, puede copiarse; a las víctimas suelen atenderlas ginecólogos, puede estar presente personal femenino; profilaxis posexposición y anticoncepción de emergencia en un plazo de 72 horas; píldoras anticonceptivas de emergencia sin receta en casi todas las farmacias; los hospitales públicos y algunos privados pueden no aceptar tarjetas"
+   "supports": "Número de emergencias de la policía 190; Embajada británica +212 537 633333; funcionario consular cuando el momento y el lugar lo permitan; denunciar lo antes posible, evitar lavarse; informar a la policía de una posible intoxicación con drogas; se puede pedir una agente, no siempre es posible; las denuncias policiales suelen estar en árabe; no es necesario entregar el pasaporte, puede copiarse; a las víctimas suelen atenderlas ginecólogos, puede estar presente personal femenino; profilaxis posexposición al VIH en un plazo de 72 horas (la página da las mismas 72 horas para la anticoncepción de emergencia, que la OMS amplía a 120 horas); píldoras anticonceptivas de emergencia sin receta en casi todas las farmacias; los hospitales públicos y algunos privados pueden no aceptar tarjetas"
   },
   {
    "label": "Ministerio de Asuntos Exteriores del Reino Unido (GOV.UK): Marruecos, cómo obtener ayuda",
@@ -182,6 +182,10 @@
   {
    "label": "Gobierno de Canadá (travel.gc.ca): recomendaciones de viaje para Marruecos",
    "supports": "Canadá desaconseja todo viaje a menos de 20 km de la frontera con Argelia."
+  },
+  {
+   "label": "Organización Mundial de la Salud: nota descriptiva sobre la anticoncepción de emergencia",
+   "supports": "Anticoncepción de emergencia recomendada en un plazo de 5 días (120 horas) tras la relación sexual, más eficaz cuanto antes se use; las píldoras de ulipristal son más eficaces que las demás píldoras entre las 72 y las 120 horas; el DIU de cobre en un plazo de 5 días es el método más eficaz."
   }
  ],
  "airport": {
@@ -208,8 +212,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

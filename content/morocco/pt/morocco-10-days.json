@@ -8,7 +8,7 @@
  "description": "Dez dias e nove noites de Rabat a Chefchaouen e Fez, até às dunas de Merzouga, Ait Ben Haddou e Marraquexe, com alojamentos indicados e os dias no deserto.",
  "searchIntent": "Planear dez dias e nove noites em Marrocos, de Rabat por Chefchaouen e Fez até ao Saara e a Marraquexe",
  "intro": "Com dez dias, consegue atravessar Marrocos uma única vez, da capital atlântica até ao Saara e de volta a Marraquexe, sem repetir caminho. Chegue de avião a Casablanca e parta de Marraquexe. O percurso passa uma noite em Rabat, duas na cidade azul de Chefchaouen e duas em Fez, depois duas num circuito de três dias pelo deserto a partir de Fez, a primeira num acampamento nas dunas de Merzouga, e duas em Marraquexe. Os dias 6 a 8 são a longa viagem através do Atlas, num circuito pelo deserto a partir de Fez, com motorista ou num carro de aluguer.",
- "answer": "Reserve nove noites: uma em Rabat, duas em Chefchaouen, duas em Fez, duas num circuito de três dias pelo deserto de Fez a Marraquexe e duas em Marraquexe. O circuito cobre as noites 6 e 7: um acampamento nas dunas de Erg Chebbi, em Merzouga, e depois uma noite na estrada para oeste, no local de pernoita que o operador define. Chegue de avião a Casablanca (CMN) e regresse a casa a partir de Marraquexe (RAK) no dia 10. Reserve primeiro o circuito; um circuito partilhado aparece no TourRadar a partir de cerca de USD 274 por pessoa. O autocarro da CTM de Rabat a Chefchaouen custa a partir de MAD 135, e o Jardin Majorelle só vende bilhetes online (entrada normal MAD 170). Para duas pessoas que partilham o quarto, a viagem custa cerca de MAD 22 400 sem os voos, cerca de MAD 11 200 por pessoa, com quartos de gama média, o circuito partilhado, o autocarro e o táxi para o aeroporto de Marraquexe, as entradas, as refeições de todos os dias, um cartão SIM para cada pessoa e uma margem de 10%; acrescente o preço do comboio do aeroporto, que encontra em oncf-voyages.ma, e o troço Chefchaouen–Fez para a sua data.",
+ "answer": "Reserve nove noites: uma em Rabat, duas em Chefchaouen, duas em Fez, duas num circuito de três dias pelo deserto de Fez a Marraquexe e duas em Marraquexe. O circuito cobre as noites 6 e 7: um acampamento nas dunas de Erg Chebbi, em Merzouga, e depois uma noite na estrada para oeste, no local de pernoita que o operador define. Merzouga e os seus acampamentos no deserto ficam dentro da faixa de 20 km ao longo da fronteira com a Argélia em que o Canadá desaconselha todas as viagens; outros governos têm posições diferentes, por isso verifique os conselhos do seu próprio governo, o seu seguro de viagem e a localização exata do acampamento antes de reservar. Chegue de avião a Casablanca (CMN) e regresse a casa a partir de Marraquexe (RAK) no dia 10. Reserve primeiro o circuito; um circuito partilhado aparece no TourRadar a partir de cerca de USD 274 por pessoa. O autocarro da CTM de Rabat a Chefchaouen custa a partir de MAD 135, e o Jardin Majorelle só vende bilhetes online (entrada normal MAD 170). Para duas pessoas que partilham o quarto, a viagem custa cerca de MAD 22 400 sem os voos, cerca de MAD 11 200 por pessoa, com quartos de gama média, o circuito partilhado, o autocarro e o táxi para o aeroporto de Marraquexe, as entradas, as refeições de todos os dias, um cartão SIM para cada pessoa e uma margem de 10%; acrescente o preço do comboio do aeroporto, que encontra em oncf-voyages.ma, e o troço Chefchaouen–Fez para a sua data.",
  "duration": "10 dias / 9 noites: Rabat 1, Chefchaouen 2, Fez 2, circuito pelo deserto 2 (acampamento em Merzouga e depois uma noite na estrada), Marraquexe 2",
  "base": "Rabat, noite 1; Chefchaouen, noites 2–3; Fez, noites 4–5; circuito pelo deserto, noites 6–7 (um acampamento em Merzouga e depois uma noite na estrada, no local de pernoita que o operador define); Marraquexe, noites 8–9.",
  "season": "A primavera e o outono são boas épocas para todo o percurso: a Visit Morocco, o organismo nacional de turismo, indica de abril a junho e de setembro a outubro para Rabat e Chefchaouen, e de março a maio e de setembro a novembro para Marraquexe. Os verões em Marraquexe e no deserto são muito quentes, e o inverno pode ser chuvoso no norte.",
@@ -360,7 +360,7 @@
   },
   {
    "label": "Governo do Canadá (travel.gc.ca): conselhos de viagem para Marrocos",
-   "supports": "O Canadá desaconselha todas as viagens a menos de 20 km da fronteira com a Argélia."
+   "supports": "Evitar qualquer viagem a menos de 20 km da fronteira com a Argélia (presença militar, segurança instável, a fronteira exata é difícil de localizar); a fronteira está fechada."
   }
  ],
  "airport": {
@@ -395,8 +395,8 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-28",
-  "translator": "Claude",
+  "translatedAt": "2026-11-29",
+  "translator": "Claude (Opus, direct translation)",
   "reviewedAt": "2026-11-29",
   "publishedAt": "2026-11-29"
  }

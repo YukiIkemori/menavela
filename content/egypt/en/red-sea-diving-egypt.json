@@ -119,9 +119,9 @@
    "paragraphs": [
     "A 2025 decree raises the fees to USD 10 for the Giftun Islands and USD 15 for Dolphin House, but its start has been postponed to mid-December 2026, so ask the boat company which fee applies on your date and whether its price includes it. A liveaboard may collect the park and port fees on board, as Master Liveaboards does.",
     "Buy diving insurance as well as travel insurance with medical cover and repatriation, and do not dive below the depth limit in your policy: going deeper invalidates the cover. Recompression chambers serve the mainland coast at Hurghada (two), El Gouna, Safaga and Marsa Alam. Shark attacks are rare but have happened in the Red Sea, so follow the dive centre's instructions. Treat coral cuts seriously, since they infect easily, and never break or take coral: Egypt protects it and punishes damage. Our [health and safety guide](egypt/health-and-safety-egypt) covers hospitals, insurance and the emergency numbers.",
-    "Plan the flight home around your last dive. The Divers Alert Network recommends at least 12 hours between a single no-decompression dive and a flight, and at least 18 hours after several days of repeated diving, so a dive week ends with a dry day by the pool or a snorkel."
+    "Plan the flight home around your last dive. For divers without symptoms, the Divers Alert Network recommends at least 12 hours between a single no-decompression dive and a flight. After more than one dive in a day, or several days of diving, it recommends at least 18 hours, and after dives that needed decompression stops at least 24 hours. A normal boat day has two dives, so count 18 hours. The simplest plan is a dry last day by the pool or a snorkel."
    ],
-   "asOf": "2026-11-28"
+   "asOf": "2026-11-29"
   },
   {
    "title": "Sharm el-Sheikh and Dahab: what the travel advice says",
@@ -168,7 +168,7 @@
   },
   {
    "q": "How long should I wait to fly after diving?",
-   "a": "The Divers Alert Network recommends at least 12 hours after a single no-decompression dive and at least 18 hours after several days of diving, so keep the last day before your flight free of dives."
+   "a": "If you have no symptoms, the Divers Alert Network recommends at least 12 hours after a single no-decompression dive, at least 18 hours after two or more dives in a day or several days of diving, and at least 24 hours after dives with decompression stops. A two-dive boat day needs 18 hours, so keep the last day before your flight free of dives."
   }
  ],
  "offers": [
@@ -208,7 +208,7 @@
   "red-sea-diving-egypt-5"
  ],
  "publishedAt": "2026-11-28",
- "modifiedAt": "2026-11-28",
+ "modifiedAt": "2026-11-29",
  "sources": [
   {
    "label": "Experience Egypt (Egyptian Tourism Authority): Hurghada",
@@ -273,8 +273,8 @@
   {
    "label": "Divers Alert Network: guidelines for flying after diving",
    "url": "https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/",
-   "supports": "A minimum surface interval of 12 hours recommended after a single no-decompression dive and of 18 hours after multi-day repetitive diving; substantially longer after dives with compulsory decompression.",
-   "checkedOn": "2026-11-28"
+   "supports": "For divers without symptoms: at least 12 hours after a single no-decompression dive; at least 18 hours after multiple dives per day or multiple days of diving; at least 24 hours after dives requiring decompression stops.",
+   "checkedOn": "2026-11-29"
   },
   {
    "label": "Master Liveaboards: Brothers, Daedalus and Elphinstone",
@@ -377,13 +377,19 @@
    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/jordanie/conseils-aux-voyageurs-securite",
    "supports": "Updated 30 October 2026: the city of Aqaba and its surroundings advised against except for an imperative reason.",
    "checkedOn": "2026-11-28"
+  },
+  {
+   "label": "Divers Alert Network: traveler's medical guide, snorkeling and scuba diving",
+   "url": "https://dan.org/health-medicine/travelers-medical-guide/travel-related-injuries/water-related-injuries-snorkeling-and-scuba-diving/",
+   "supports": "Divers without DCI symptoms: preflight surface interval of at least 12 hours after a single no-decompression-stop dive, at least 18 hours after multiple dives per day or multiple days of diving, at least 24 hours after dives requiring decompression stops.",
+   "checkedOn": "2026-11-29"
   }
  ],
  "review": {
   "status": "published",
   "notes": [
    "Writer stage 2026-11-28 (single theme guide, branch x-egypt-diving). Kind planning, region \"\": no hotel box and no food box. Must-cover list: which coast (Hurghada/El Gouna, Safaga/Soma Bay, Marsa Alam); day boats and their prices; snorkelling for non-divers; try dive and Open Water course; liveaboards and their requirements; water temperature by month; protectorate fees; safety, insurance, recompression chambers, flying after diving; Sharm el-Sheikh and Dahab with the exact advisories; getting there (HRG, Marsa Alam airport); Jordan's Red Sea at Aqaba. All covered; gaps below.",
-   "Read on 2026-11-28 with tools/readpage.py (or the Commons/EEAA files directly): FCDO main page (South Sinai line), FCDO safety-and-security (diving, rescue cost, MAIB liveaboard guidance, depth limit, sharks), Auswärtiges Amt security page (Stand 28.11.2026: South Sinai excursions and overland trips, licensed guides for dive and snorkel trips, boat accidents), France Diplomatie sécurité (updated 21 September 2026: Suez–Taba line, South Sinai coast, diving section with recompression chambers), Canada travel.gc.ca (updated 26 May 2026: South Sinai line and exclusions, Sharm el-Sheikh threat, Red Sea resorts, adventure tourism), Experience Egypt city pages for Safaga, Soma Bay, Marsa Alam, Sharm al-Sheikh and Dahab and the useful-info page (airports), Diving Around Hurghada price guide (incl. its FAQ: what the €50 includes, equipment €10, five-day package €230, PADI course about three days) and Dolphin House page, SSI Open Water page, DAN flying-after-diving guidelines, Master Liveaboards' Brothers–Daedalus–Elphinstone page, EEAA decree 204 of 2019 (scanned Arabic PDF, read page by page), Egypt Telegraph (decree 360/2025 postponement), NOAA Coral Reef Watch egypt.txt.",
+   "Read on 2026-11-28 with tools/readpage.py (or the Commons/EEAA files directly): FCDO main page (South Sinai line), FCDO safety-and-security (diving, rescue cost, MAIB liveaboard guidance, depth limit, sharks), Auswärtiges Amt security page (as of 28 November 2026: South Sinai excursions and overland trips, licensed guides for dive and snorkel trips, boat accidents), France Diplomatie sécurité (updated 21 September 2026: Suez–Taba line, South Sinai coast, diving section with recompression chambers), Canada travel.gc.ca (updated 26 May 2026: South Sinai line and exclusions, Sharm el-Sheikh threat, Red Sea resorts, adventure tourism), Experience Egypt city pages for Safaga, Soma Bay, Marsa Alam, Sharm al-Sheikh and Dahab and the useful-info page (airports), Diving Around Hurghada price guide (incl. its FAQ: what the €50 includes, equipment €10, five-day package €230, PADI course about three days) and Dolphin House page, SSI Open Water page, DAN flying-after-diving guidelines, Master Liveaboards' Brothers–Daedalus–Elphinstone page, EEAA decree 204 of 2019 (scanned Arabic PDF, read page by page), Egypt Telegraph (decree 360/2025 postponement), NOAA Coral Reef Watch egypt.txt.",
    "Reused from the reviewed Egypt guides without re-reading the page myself: Experience Egypt Hurghada and Al-Gouna pages, WMO Hurghada climate figures (from best-time-egypt), FCDO entry-requirements (Sinai entry stamp, from entry-egypt/hurghada), El Gouna destination and flights pages, Uber HRG page and Careem rides page (from hurghada/transport-egypt). Their wording and numbers are those of hurghada, best-time-egypt and health-and-safety-egypt (recompression chambers, rescue cost, depth limit, Giftun/Dolphin House fees and the 2025 decree sentence).",
    "Blocked, not worked around: padi.com (403), so no PADI course standards are given; the PADI course length and price are Diving Around Hurghada's own. eeaa.gov.eg protectorate-list PDF (connection reset by curl; read once through a fetch summary, used for nothing). travel.state.gov not tried (blocks scripts). Viator not opened: offers rest on search-result titles and URLs.",
    "Decisions taken on the safe side: (1) Sharm el-Sheikh and Dahab are described and the four governments' advice is given exactly, but the guide plans only the mainland coast, because Germany advises against unaccompanied individual excursions and overland journeys anywhere in South Sinai; readers are told to fly into Sharm el-Sheikh rather than travel overland, and no Sinai fees, dive sites or liveaboard routes through Sinai waters (Ras Mohammed, Thistlegorm, Tiran) are given. (2) Aqaba is linked as Jordan's Red Sea alternative only together with France's advice against travel there except for an imperative reason, which the Aqaba guide also opens with; it is not recommended as a plan. (3) Marsa Alam is included, although the Egypt edition left it out 'by decision': none of the four advisories names it (Canada lists it with the other Red Sea resorts under the country-wide high degree of caution). The coordinator's brief asked for it; the verifier may want Yuki to confirm.",
@@ -398,13 +404,14 @@
    "article_check reports 'published without review.factCheckedOn', as for every drafted guide; the reviewer sets factCheckedOn. edition_lint egypt: 0 errors, no warning for this guide.",
    "Independent verification 2026-11-28 by Claude (Opus), not the writer (menavela-precheck-english + review steps): 76 claims in the ledger (ok 67, general 9, unverifiable 0); every source re-read with tools/readpage.py on 2026-11-28 (WMO from its JSON; decree 204/2019 read page by page as images). Fixed: Elphinstone is no longer called 'beyond the reach of any day boat'; 'one long reef', 'yacht marina where the dive boats tie up', 'low' Giftun islands, 'Wadi El Gemal starts on this coast', 'long transfer from Hurghada', 'Prices are low by European standards', 'Hurghada has no railway' (no official page) and 'is typical' / 'usually' removed or softened; 'one-day' Discover Scuba removed (not on the page); the equipment price now says the centre gives no period; the try-dive, course length, Dolphin House inflatables and the €50 inclusions are attributed to Diving Around Hurghada; the Sinai entry stamp now says it applies when you fly into Sharm el-Sheikh; Dolphin House and Giftun are described from the official and business pages (lagoon and pinnacles, corals, morays, rays; Giftun Kebir and Saghir, dolphins racing the boats); Master Liveaboards' 2027 price (USD 1,743 a place before discounts, from Hurghada or Port Ghalib) added as its own figure; France's Jordan advice added as the source for the Aqaba sentence.",
    "Fees: decree 204/2019 re-read on the scan; item 12 reads 'في حالات استمرار الزيارات الى ما بعد غروب الشمس (التخييم ورحلات السفاري البحرية والبرية) تضاعف قيمة رسم الزيارة لجميع الفئات' (visits continuing after sunset, camping and sea and land safari trips: the visit fee is doubled for all categories) - the writer's reading is confirmed. The decree 360/2025 postponement rests, as in hurghada, on the Egypt Telegraph report of the protectorates' Facebook post (11 June 2026); about mid-December 2026, recheck before publishing. The reported July 2020 50% cut is not used (news only, likely temporary).",
-   "Marsa Alam kept (verifier's decision): UK (FCDO, updated 27 October 2026), Germany (Stand 28.11.2026), France (21 September 2026) and Canada (26 May 2026) re-read on 2026-11-28; none advises against travel to Marsa Alam or the mainland Red Sea coast. Their nearest lines are the Hala'ib Triangle and Bir Tawil (UK), the Sudan border zone (France, Germany), and Canada lists Marsa Alam among the Red Sea resorts at its country-wide 'high degree of caution'. Germany asks for special caution in the Red Sea tourist areas. The guide tells readers to fly into Marsa Alam rather than transfer by road.",
+   "Marsa Alam kept (verifier's decision): UK (FCDO, updated 27 October 2026), Germany (as of 28 November 2026), France (21 September 2026) and Canada (26 May 2026) re-read on 2026-11-28; none advises against travel to Marsa Alam or the mainland Red Sea coast. Their nearest lines are the Hala'ib Triangle and Bir Tawil (UK), the Sudan border zone (France, Germany), and Canada lists Marsa Alam among the Red Sea resorts at its country-wide 'high degree of caution'. Germany asks for special caution in the Red Sea tourist areas. The guide tells readers to fly into Marsa Alam rather than transfer by road.",
    "Sinai: kept as advice only (no dive sites, fees or liveaboard routes in Sinai waters); each government's wording re-read and matches. Aqaba: linked only with France's advice (Jordan page updated 30 October 2026).",
    "Offers checked 2026-11-28 by search only (viator.com not opened): d800-108808P14 ('Hurghada: Red Sea Diving for Certified Divers') removed - no search result ties the product code to the title; d25556-36809P115 kept, retitled 'Marsa Alam: Snorkeling at Abu Dabbab Beach' after a reseller listing of code 36809p115 under 'Marsa Alam: Snorkeling at Abu Dabab Beach' (the 'guided morning' wording was not confirmed); the Giftun offer is the reviewed hurghada product.",
    "Photos checked 2026-11-28: all five -800.webp files viewed (Middle Reef from a boat's bow, anthias on the Elphinstone wall, a dugong on seagrass, liveaboards at Small Brother, a green turtle at Abu Dabbab); licence, sha1 and templates read through the Commons API (CC BY 2.0, CC BY-SA 4.0, CC BY-SA 3.0 x3; no FoP, personality or deletion template); no reuse in any of the seven photos.json ledgers (sha1, sha256, dhash and source compared). The Elphinstone file sits in an odd Wiki Loves Earth England category; its title and description say Elphinstone Reef, Egypt.",
-   "Blind editor read (briefs/editor.md, by the verifier, no worker): 7.5/10 before fixes (Elphinstone error, unsourced transfer and railway lines, thin reef descriptions, boat safety said in two places, unattributed business claims); after the fixes, checked against that list: 8.5/10. Open polish: no Marsa Alam dive-centre price or airport transfer time; Abu Dabbab appears only in the offer and a caption; Safaga's reefs are not named."
+   "Blind editor read (briefs/editor.md, by the verifier, no worker): 7.5/10 before fixes (Elphinstone error, unsourced transfer and railway lines, thin reef descriptions, boat safety said in two places, unattributed business claims); after the fixes, checked against that list: 8.5/10. Open polish: no Marsa Alam dive-centre price or airport transfer time; Abu Dabbab appears only in the offer and a caption; Safaga's reefs are not named.",
+   "Re-audit fix (Claude, 2026-11-29): EG-04: flying-after-diving now gives all three DAN intervals (12 h single no-stop dive; 18 h multiple dives in a day or multiple days; 24 h decompression dives) and says a two-dive boat day means 18 hours."
   ],
-  "factCheckedOn": "2026-11-28",
+  "factCheckedOn": "2026-11-29",
   "photosApprovedOn": "2026-11-28",
   "offersCheckedOn": "2026-11-28"
  }

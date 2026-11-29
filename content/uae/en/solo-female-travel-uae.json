@@ -67,10 +67,10 @@
     },
     {
       "title": "If something happens: the law and the numbers to save",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "paragraphs": [
         "If you are assaulted, these are the legal facts to know before you report it. A man convicted of rape faces life imprisonment, but UAE law places a high burden of proof on the victim to show that the sex was not consensual, especially if she had been drinking or knew the attacker. If the sex is judged consensual, either person may still be prosecuted for sex outside marriage. Canada warns that the local authorities may not respond adequately to reports of sexual violence and harassment, and that Emirati authorities have detained women who reported sexual assault. Contact your embassy or consulate as well as the police; the FCDO lists English-speaking lawyers, translators and interpreters in the UAE.",
-        "Hospitals may refuse treatment without travel insurance or the means to pay, so check your cover before you fly; our health and safety guide covers insurance. Save these numbers before you land."
+        "In an emergency, hospital emergency departments must treat you whatever your insurance. Other care can be refused without insurance or the means to pay, so check your cover before you fly; our health and safety guide covers insurance. Save these numbers before you land."
       ],
       "bullets": [
         "**999:** police, across the UAE.",
@@ -140,7 +140,7 @@
     25.2048
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "sources": [
     {
       "label": "UK FCDO: United Arab Emirates travel advice, warnings and insurance (updated 18 November 2026)",
@@ -237,6 +237,18 @@
       "url": "https://www.rta.ae/wps/portal/rta/ae/public-transport/dubaibus",
       "supports": "Buses have a separate women's compartment, a dedicated section for women, children and families; board by the front door and alight from the rear, ladies and children may alight from the front door.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Dubai Health Authority: Standards for Urgent Care and Emergency Department Services (2022)",
+      "url": "https://www.dha.gov.ae/uploads/042022/Standards%20for%20Urgent%20Care%20and%20Emergency%20Department%20Services2022413782.pdf",
+      "supports": "Section 5.13: patients must be granted immediate emergency care regardless of the facilities network of health insurance providers; 5.14.1(b): Level 1 and Level 2 patients must be immediately stabilised prior to sorting out payment status.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Department of Health Abu Dhabi: all patients to receive emergency care regardless of insurance status (11 December 2019)",
+      "url": "https://www.doh.gov.ae/en/news/DoH-Abu-Dhabi-mandates-all-patients-to-receive-emergency-care-regardless-of-insurance-status",
+      "supports": "Facilities must treat emergency cases regardless of patients' insurance status or validity and are strictly prohibited from denying emergency care based on the validity or lack of health insurance cover.",
+      "checkedOn": "2026-11-29"
     }
   ],
   "photos": [
@@ -256,9 +268,10 @@
       "Editorial: 'a desert safari is easiest to join with a company' (FCDO's reputable-operator advice is the basis); 'pack a long scarf and loose trousers or a long skirt' follows the SZGMC dress code. No offers or tripNeeds (model has none); a Viator desert-safari offer could be added at review.",
       "Photos 2026-11-28: four Commons photos (The Walk at JBR CC BY 2.0 hero, a Dubai Metro station interior CC BY 2.0 - the 2011 DAMAC Properties station, captioned generically because the station has since been renamed, Al Fahidi dhow CC0, Dubai Marina CC BY 3.0). No usable pink-taxi or Sheikh Zayed Grand Mosque candidate came up. Every -800.webp opened.",
       "Prechecked by Claude (Opus) on 2026-11-28: 59 claims (ok 54, fixed 5, softened 0, removed 0, unverifiable 0; 5 general); voice rewritten (12 strings split for translation: one idea per sentence, the desert 'never ... without' double negation and the Shariah-cohabitation sentence untangled); open: 901 rests on a 2021 Dubai Media Office release (no current Dubai Police page read); Abu Dhabi purple taxis rest on Canada only (no ITC page); 'refused treatment' paraphrases FCDO 'stopped from using them'; inline links to unwritten guides; no women-specific helpline number (none readable).",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/uae.md. Blocked or unreadable, never got around: louvreabudhabi.ae and zayednationalmuseum.ae (403), visitdubai.com (403), salik.ae (Cloudflare), zayedinternationalairport.ae (Cloudflare), qasralwatan.ae and etihadrail.ae (JavaScript only), u.ae (connection reset; saved copies used)."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/uae.md. Blocked or unreadable, never got around: louvreabudhabi.ae and zayednationalmuseum.ae (403), visitdubai.com (403), salik.ae (Cloudflare), zayedinternationalairport.ae (Cloudflare), qasralwatan.ae and etihadrail.ae (JavaScript only), u.ae (connection reset; saved copies used).",
+      "Re-audit fix (Claude, 2026-11-29): emergency departments must treat whatever the cover (DoH Abu Dhabi, DHA); refusal without insurance applies to other care."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   }
