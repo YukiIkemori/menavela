@@ -75,7 +75,7 @@
    "paragraphs": [
     "O mașină închiriată este calea cea mai simplă pentru toate cele patru excursii. Aeroportul Internațional Muscat are birouri de închirieri auto în sala sosirilor, deschise 24 de ore pe zi, iar Discover Cars afișează acolo un SUV de clasă intermediară la circa USD 42 pe zi; benzina M91 costă OMR 0,229 litrul. O mașină pe care o ridicați pentru restul călătoriei în Oman acoperă și aceste zile. [Ghidul nostru despre transport](oman/transport-oman) acoperă permisele de conducere, regulile de circulație și condițiile de închiriere.",
     "**Turele de o zi** de la hotelurile din Muscat acoperă Nizwa și ziua la Wadi Shab și Bimmah fără să conduceți; turele de pe această pagină încep și se termină în Muscat. Pentru barca spre Daymaniyat, luați un taxi până la Al Mouj Marina: aplicațiile de taxi autorizate din Muscat afișează tariful înainte de cursă. Acest ghid nu acoperă autobuzele interurbane Mwasalat; niciunul nu ajunge la wadi, la dolină sau la izvor.",
-    "Conduceți pe lumină. Germania recomandă să nu conduceți în afara orașului Muscat după lăsarea întunericului, iar Regatul Unit avertizează că în afara capitalei cămilele și caprele pot ieși pe drum. Canada recomandă evitarea călătoriilor neesențiale în întregul Oman, iar Regatul Unit avertizează că tensiunile regionale pot închide spațiul aerian cu puțin timp înainte; zonele pe care Franța și Germania le recomandă evitate (regiunea Salalah, Duqm, Musandam și frontiera cu Yemenul) nu se află pe traseul acestor excursii. Citiți [ghidul nostru de sănătate și siguranță](oman/health-and-safety-oman) și recomandările propriului guvern înainte de a rezerva."
+    "Conduceți pe lumină. Germania recomandă să nu conduceți în afara orașului Muscat după lăsarea întunericului, iar Regatul Unit avertizează că în afara capitalei cămilele și caprele pot ieși pe drum. Canada recomandă evitarea călătoriilor neesențiale în întregul Oman, iar Regatul Unit avertizează că tensiunile regionale pot închide spațiul aerian cu preaviz scurt; zonele pe care Franța și Germania le recomandă evitate (regiunea Salalah, Duqm, Musandam și frontiera cu Yemenul) nu se află pe traseul acestor excursii. Citiți [ghidul nostru de sănătate și siguranță](oman/health-and-safety-oman) și recomandările propriului guvern înainte de a rezerva."
    ]
   },
   {
@@ -272,7 +272,7 @@
   },
   {
    "label": "Ministerul de Externe britanic (GOV.UK): Oman, avertismente și asigurare",
-   "supports": "Încă valabil la 28 noiembrie 2026, actualizat la 18 noiembrie 2026; risc de noi atacuri în regiune cu puțin timp înainte; posibile anulări de zboruri și închideri ale spațiului aerian."
+   "supports": "Încă valabil la 28 noiembrie 2026, actualizat la 18 noiembrie 2026; risc de noi atacuri în regiune, fără preaviz; posibile anulări de zboruri și închideri ale spațiului aerian."
   },
   {
    "label": "Ministerul de Externe britanic (GOV.UK): Oman, siguranță și securitate",
@@ -318,8 +318,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-29",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }
