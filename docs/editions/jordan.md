@@ -430,3 +430,29 @@ Re-check `afterSection` against the reviewed guide, then run
 - `first-trip-jordan`: built and staged in `docs/research/jordan-staged/areamaps/`; spec `docs/research/area-maps/regions-jordan.json`.
 - `best-time-jordan`: built and staged in `docs/research/jordan-staged/areamaps/`; spec `docs/research/area-maps/regions-jordan.json`.
 - `where-to-stay-jordan`: built and staged in `docs/research/jordan-staged/areamaps/`; spec `docs/research/area-maps/regions-jordan.json`.
+
+## Translation review: day-trips-from-amman and jordan-and-egypt-14-days (Claude, 2026-11-29)
+
+- Stage **translation-reviewed** for the two overlays that were still `translated` (`day-trips-from-amman`,
+  `jordan-and-egypt-14-days`) in all 14 languages; the 20 reviewed overlays were not touched. Branch `x-rv-jo-om`.
+  Reviewer did not translate or precheck these strings (skill `menavela-review-translation`, step 0b).
+- Residual sample: every long string of the two guides (102 rows per language, English 120+ characters, not
+  sources), seeds 52911501-52911514 (de..ro in site order), each language read by a fresh worker who had not fixed
+  it. Acceptance scaled to the pool: at most 3 real errors and 1 booking-critical. Results: de 0, fr 0, it 0, es 0,
+  sv 1, nl 0, da 1, no 1, fi 0, pl 0, pt 0, cs 1, hu 0, ro 0; **0 booking-critical; all PASS**. The reviewer also
+  read 35 rows in all 14 languages side by side (seed 52911301): no further errors.
+- Errors found: sv "många mils avstånd" for "many miles" (a Swedish mil is 10 km; also fixed in `sources[9]`);
+  da, no `answer` read "JETT runs no coach for these days" as "on these days" (JETT does not run on those days) -
+  checked in all 14, de and nl had the same reading and were fixed; cs one case ending. Uncounted wording fixes in de
+  and it.
+- Pattern sweeps: pl France "except for an imperative reason" was "z wyjątkiem ważnego powodu" (an important
+  reason, weaker); now "ważnego, nieodzownego powodu" as in the reviewed Oman pl overlays (11 strings). pl
+  "wszelkie" and no "alle" occur only where the English says "all travel" or "any road travel" (correct). fr/es
+  "inclus"/"inclusive" agree. cs "pouštní zámky" (the usual Czech term) is used throughout the day-trips guide; "Hrad
+  Adžlún" is the real castle. "at short notice" is right in all 14.
+- Strings changed: 20 (pl 11, de 2, sv 2, nl 1, da 1, no 1, it 1, cs 1). `translation_check.py jordan`
+  0 errors; `translation_numbers.py` proposes nothing; generate + validate pass with 0 indexable pages.
+- Open (reviewed overlays, outside this task): the other pl Jordan overlays still use "z wyjątkiem ważnego powodu"
+  / "chyba że z ważnego powodu" (about 45 places) for France's "imperative reason"; cs uses both "pouštní zámky"
+  (amman, first-trip) and "pouštní hrady" (jordan-10-days, health-and-safety); hu writes "Jordan Passszal" (AkH
+  would hyphenate a name: "Jordan Pass-szal").

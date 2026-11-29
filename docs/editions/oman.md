@@ -257,3 +257,29 @@ Re-check `afterSection` against the reviewed guide, then run
 - `first-trip-oman`: built and staged in `docs/research/oman-staged/areamaps/`; spec `docs/research/area-maps/regions-oman.json`.
 - `best-time-oman`: built and staged in `docs/research/oman-staged/areamaps/`; spec `docs/research/area-maps/regions-oman.json`.
 - `where-to-stay-oman`: built and staged in `docs/research/oman-staged/areamaps/`; spec `docs/research/area-maps/regions-oman.json`.
+
+## Translation review: dubai-to-muscat-overland and oman-14-days (Claude, 2026-11-29)
+
+- Stage **translation-reviewed** for the two overlays that were still `translated` (`dubai-to-muscat-overland`,
+  `oman-14-days`) in all 14 languages; the 21 reviewed overlays were not touched. Branch `x-rv-jo-om`. Reviewer did not
+  translate or precheck these strings (skill `menavela-review-translation`, step 0b).
+- Residual sample: every long string of the two guides (107 rows per language), seeds 52911601-52911614 (de..ro in
+  site order; the precheck used 4101-4104, 7301-7305, 7311, 9150), each language read by a fresh worker. Acceptance
+  scaled to the pool: at most 3 real errors and 1 booking-critical. Results: de 0, fr 1, it 1, es 1 (1
+  booking-critical), sv 0, nl 2, da 0, no 0, fi 1, pl 0, pt 1, cs 1, hu 2, ro 3 (the pt/cs/ro figures include the
+  "short notice" item below); **all PASS**.
+- Booking-critical: es `sections[4].paragraphs[0]` had "de madrugada" (small hours) for the 15:30 Sharjah bus that
+  arrives "late at night"; now "a última hora de la noche". Checked in all 14 languages: the others are right.
+- Other errors: pt, cs, ro "regional tensions can close airspace at short notice" as "without (prior) notice"
+  (3 strings each, incl. `sources[20]`), now "com pouca antecedência" / "v krátké lhůtě" / "din scurt"; ro listed
+  France among the areas in `sections[0].paragraphs[3]`; hu dropped the Sur night in `faqs[2].a` and wrote "hármat
+  kereket"; fi "uima-altaille" (built pools); fr passport-stamp grammar, it notary wording, nl two grammar slips, ro
+  description wording.
+- Advisory sweep: Canada's non-essential advice, France's "imperative reason" (pl "ważnego, nieodzownego powodu"),
+  and "all travel" read in all 14 languages; no strengthened or weakened advice left.
+- `translation_check.py oman` 0 errors; `translation_numbers.py` proposes nothing in these two guides (its 3 proposals
+  are the English headline "250,000 passengers" quoted in da/fi/hu `transport-oman` `sources[18].label`, reviewed,
+  left as quoted); generate + validate pass with 0 indexable pages.
+- Open (reviewed overlay, outside this task): hu `sur-and-ras-al-jinz` `sections[2].paragraphs[2]` has the same
+  "hármat kereket" (should be "három"); a ready patch list is `.work/qa/oman/sample-hu-52911613.extra-list.json`
+  (scratch, not committed).

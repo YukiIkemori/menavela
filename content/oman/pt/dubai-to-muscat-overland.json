@@ -101,7 +101,7 @@
    "title": "Em alternativa, o avião",
    "paragraphs": [
     "O voo demora cerca de 1 hora e 10 minutos do Aeroporto Internacional do Dubai (DXB) ao Aeroporto Internacional de Muscat (MCT). A Oman Air, a flydubai e a Emirates fazem a rota sem escalas, e a Etihad voa sem escalas a partir de Abu Dhabi (AUH). No KAYAK, as tarifas de ida e volta a partir do Dubai situavam-se normalmente entre USD 184 e USD 273, e as tarifas só de ida começavam em USD 83; as de ida e volta a partir de Abu Dhabi situavam-se normalmente entre USD 154 e USD 275.",
-    "O voo serve uma viagem que começa com um carro de aluguer no aeroporto de Muscat, como os nossos itinerários por Omã, e evita a questão de passar um carro pela fronteira. O autocarro custa menos e mostra-lhe o país entre as duas capitais. O Reino Unido avisa que as tensões regionais podem encerrar o espaço aéreo sem aviso prévio, por isso, em qualquer dos planos, reserve uma tarifa que possa alterar."
+    "O voo serve uma viagem que começa com um carro de aluguer no aeroporto de Muscat, como os nossos itinerários por Omã, e evita a questão de passar um carro pela fronteira. O autocarro custa menos e mostra-lhe o país entre as duas capitais. O Reino Unido avisa que as tensões regionais podem encerrar o espaço aéreo com pouca antecedência, por isso, em qualquer dos planos, reserve uma tarifa que possa alterar."
    ]
   },
   {
@@ -273,7 +273,7 @@
   },
   {
    "label": "FCDO do Reino Unido: avisos de viagem para Omã",
-   "supports": "Tensões regionais; aeroportos e espaço aéreo podem encerrar sem aviso prévio."
+   "supports": "Tensões regionais; aeroportos e espaço aéreo podem encerrar com pouca antecedência."
   },
   {
    "label": "RTA Wojhati: planeador de viagens (autocarros interurbanos)",
@@ -451,8 +451,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }
