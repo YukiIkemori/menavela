@@ -8,7 +8,7 @@
  "description": "Drei Tagesausflüge ab einem Hotel in Amman: Jerash und Ajloun, Madaba, Berg Nebo und Totes Meer sowie Salt, mit Anfahrt, Tickets und Zielen, die wir auslassen.",
  "searchIntent": "Tagesausflüge ab Amman auswählen: wie man nach Jerash und Ajloun, Madaba und zum Berg Nebo, ans Tote Meer und nach Salt kommt, wie lange jeder Ausflug dauert, was die Tickets kosten und ob Umm Qais, die Wüstenschlösser und Petra als Tagesausflug taugen",
  "intro": "Amman ist in Jordanien die einfachste Basis für Tagesausflüge. Die römische Stadt Jerash liegt etwa 45 km nördlich, die Mosaikstadt Madaba etwa 35 km südlich und die osmanische Hügelstadt Salt 29 km entfernt. Von der Hochebene um Madaba fällt die Straße um etwa 1.200 m zum Toten Meer ab. Jeder Ausflug passt in einen Tag und bringt Sie am Abend zurück ins selbe Hotel. Diese Seite ordnet die Ausflüge nach Rang und nennt für jeden den Weg dorthin, die Öffnungszeiten und die Preise für ausländische Besucher. Außerdem erklärt sie, warum Umm Qais, die Wüstenschlösser und Petra nicht auf der Liste stehen.",
- "answer": "Behalten Sie für alle diese Ausflüge ein einziges Hotel in Amman; keiner davon erfordert eine Übernachtung. Mit einem freien Tag fahren Sie nach Jerash, in die römische Stadt 45 km nördlich: Ausländische Besucher zahlen JOD 10, die Stätte öffnet um 08:00 Uhr, und die Burg Ajloun für JOD 3 füllt den Nachmittag. Mit einem zweiten Tag besuchen Sie am Vormittag Madaba und den Berg Nebo, je JOD 3 für das Ticket des Archäologischen Parks und für den Nebo, und lassen sich am Nachmittag im Toten Meer treiben. Salt, 29 km von Amman entfernt, füllt einen ruhigen halben Tag. JETT fährt an diesen Tagen keinen Bus, buchen Sie also vorab einen Mietwagen, einen Fahrer oder eine Tagestour, und fahren Sie vor Einbruch der Dunkelheit zurück. Umm Qais, von wo man auf die Golanhöhen blickt, und die Wüstenschlösser an der Straße nach Azraq lassen wir wegen der Reisehinweise aus; Petra und das Wadi Rum brauchen eigene Übernachtungen.",
+ "answer": "Behalten Sie für alle diese Ausflüge ein einziges Hotel in Amman; keiner davon erfordert eine Übernachtung. Mit einem freien Tag fahren Sie nach Jerash, in die römische Stadt 45 km nördlich: Ausländische Besucher zahlen JOD 10, die Stätte öffnet um 08:00 Uhr, und die Burg Ajloun für JOD 3 füllt den Nachmittag. Mit einem zweiten Tag besuchen Sie am Vormittag Madaba und den Berg Nebo, je JOD 3 für das Ticket des Archäologischen Parks und für den Nebo, und lassen sich am Nachmittag im Toten Meer treiben. Salt, 29 km von Amman entfernt, füllt einen ruhigen halben Tag. JETT fährt für diese Tagesausflüge keinen Bus, buchen Sie also vorab einen Mietwagen, einen Fahrer oder eine Tagestour, und fahren Sie vor Einbruch der Dunkelheit zurück. Umm Qais, von wo man auf die Golanhöhen blickt, und die Wüstenschlösser an der Straße nach Azraq lassen wir wegen der Reisehinweise aus; Petra und das Wadi Rum brauchen eigene Übernachtungen.",
  "duration": "Jerash und Burg Ajloun: 1 Tag; Madaba, Berg Nebo und Totes Meer: 1 Tag; Salt: ein halber Tag",
  "base": "Ein Hotel in Amman für jeden Ausflug, sodass Sie nichts neu packen müssen",
  "season": "Frühling und Herbst passen für jeden Ausflug hier. Jerash schließt von November bis April um 16:00 Uhr, beginnen Sie Wintertage dort also zur Öffnung um 08:00 Uhr. Sommernachmittage sind auf den offenen Steinen von Jerash und am Ufer des Toten Meeres heiß, lassen Sie sich also früh oder spät treiben. Von November bis März besteht in den Wadis entlang des Toten Meeres die Gefahr von Sturzfluten.",
@@ -301,8 +301,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

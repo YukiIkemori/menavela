@@ -8,7 +8,7 @@
  "description": "Tre dagsturer fra et hotell i Amman: Jerash og Ajloun, Madaba, Nebofjellet og Dødehavet, og Salt, med transport, billetter og turene vi utelater.",
  "searchIntent": "velge dagsturer fra Amman: hvordan du kommer til Jerash og Ajloun, Madaba og Nebofjellet, Dødehavet og Salt, hvor lang tid hver tur tar, billettpriser, og om Umm Qais, ørkenslottene og Petra fungerer som dagsturer",
  "intro": "Amman er den enkleste basen i Jordan for dagsturer. Romerbyen Jerash ligger omtrent 45 km mot nord, mosaikkene i Madaba omtrent 35 km mot sør, og den osmanske åsbyen Salt 29 km unna. Fra platået ved Madaba faller veien omtrent 1 200 m ned til Dødehavet. Hver tur får plass på én dag og bringer deg tilbake til det samme hotellet om kvelden. Denne siden rangerer turene og gir for hver av dem veien dit, åpningstidene og prisene for utenlandske besøkende. Den forklarer også hvorfor Umm Qais, ørkenslottene og Petra ikke står på listen.",
- "answer": "Behold ett hotell i Amman for alle disse turene; ingen av dem krever en overnatting. Har du én dag til overs, så dra til Jerash, romerbyen 45 km mot nord: utenlandske besøkende betaler JOD 10, stedet åpner kl. 08:00, og Ajloun-borgen, JOD 3, fyller ettermiddagen. Med en dag til ser du Madaba og Nebofjellet om formiddagen, JOD 3 hver for billetten til Den arkeologiske parken og for Nebo, og flyter i Dødehavet om ettermiddagen. Salt, 29 km fra Amman, fyller en rolig halv dag. JETT kjører ingen buss på disse dagene, så bestill først en leiebil, en sjåfør eller en dagstur, og kjør tilbake før det blir mørkt. Umm Qais, som har utsikt over Golanhøydene, og ørkenslottene ved veien mot Azraq er utelatt på grunn av reiserådene; Petra og Wadi Rum trenger egne overnattinger.",
+ "answer": "Behold ett hotell i Amman for alle disse turene; ingen av dem krever en overnatting. Har du én dag til overs, så dra til Jerash, romerbyen 45 km mot nord: utenlandske besøkende betaler JOD 10, stedet åpner kl. 08:00, og Ajloun-borgen, JOD 3, fyller ettermiddagen. Med en dag til ser du Madaba og Nebofjellet om formiddagen, JOD 3 hver for billetten til Den arkeologiske parken og for Nebo, og flyter i Dødehavet om ettermiddagen. Salt, 29 km fra Amman, fyller en rolig halv dag. JETT har ingen buss til disse dagsturene, så bestill først en leiebil, en sjåfør eller en dagstur, og kjør tilbake før det blir mørkt. Umm Qais, som har utsikt over Golanhøydene, og ørkenslottene ved veien mot Azraq er utelatt på grunn av reiserådene; Petra og Wadi Rum trenger egne overnattinger.",
  "duration": "Jerash og Ajloun-borgen: 1 dag; Madaba, Nebofjellet og Dødehavet: 1 dag; Salt: en halv dag",
  "base": "Ett hotell i Amman for hver tur, så du aldri trenger å pakke om",
  "season": "Vår og høst passer for alle turene her. Jerash stenger kl. 16:00 fra november til april, så begynn vinterdagene der når stedet åpner kl. 08:00. Sommerettermiddager er varme på de åpne steinene i Jerash og på stranden ved Dødehavet, så flyt tidlig eller sent. Fra november til mars er det fare for plutselige flommer i wadiene langs Dødehavet.",
@@ -301,8 +301,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude (Opus)"
+  "translator": "Claude (Opus)",
+  "reviewedAt": "2026-11-29"
  }
 }
