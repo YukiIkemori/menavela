@@ -386,3 +386,18 @@ Independent checkers who translated none of the strings; statuses stay `translat
 ### City area maps (2026-11-29)
 
 - `abu-dhabi`: built and staged in `docs/research/uae-staged/areamaps/`; spec `docs/research/area-maps/abu-dhabi.json`.
+
+## Translation review: batch-2 guides, de cs pl (Claude, 2026-11-29)
+
+Skill menavela-review-translation, step 0b (prechecked). This reviewer did not translate or precheck these strings. Scope: the overlays still `translated` (`uae-and-oman-10-days`, `dubai-stopover`, `day-trips-from-dubai`). Residual sample with `translation_sample.py uae LANG 150 SEED --skip <all other slugs>` (150 of the 151 long strings in the three guides, so close to a full read), with seeds the prechecker did not use (prechecker: 911281xx).
+
+| Lang | Seed | Real errors / booking-critical | Result |
+|---|---|---|---|
+| de | 5290101 | 1 / 0 | PASS |
+| cs | 5290112 | 0 / 0 | PASS |
+| pl | 5290110 | 1 / 0 | PASS |
+
+- Fixes: de `dubai-stopover` offers[0].fit "der Stopp am Creek von oben" ("the creek stop above" read as "from above") -> "der oben beschriebene Stopp am Creek"; pl `uae-and-oman-10-days` sections[0].paragraphs[3] "Kanada odradza wszelkie podróże" -> "odradza podróże" (advisory made stronger than the English). Swept the same sentence in no: "Canada fraråder alle reiser" -> "fraråder reiser" (no overlay stays `translated` until its own sample).
+- Cross-language: "the creek stop above" read in all 14 (others fine); known patterns swept in the three guides: pl "wszelkie", no "alle" (fixed as above; "fraråder alle reiser dit" for Germany's "at all" is correct), fr/es "inclus", cs "hrad/zámek" (Jabrin "hrad" = castle, correct), hu "panorámateraszszal" (not present).
+- Marked `reviewed`: de, cs, pl, three overlays each. `translation_check.py uae` 0 ERROR (de cs pl no); `translation_numbers.py` 0 strings.
+- Open: fr it es sv nl da no fi pt hu ro sampled with seeds 5290102-5290114 (packets in `.work/qa/uae/`), handed to separate workers. The same three `wszelkie`/`alle` Canada sentences are in reviewed overlays of egypt, jordan, oman and middle-east (pl, no); not touched here (outside scope). English `dubai-stopover` still says Ramadan "around 7 February 2027" (the 2026-11-29 correction set 8 February in other guides); translations match the English; English not changed by this stage.
