@@ -140,7 +140,8 @@
       "Consistency sweep (Claude, 2026-11-28): the travel-advice paragraph (sections[5].paragraphs[0]) now reuses the canonical advisory paragraph of health-and-safety-uae word for word (Germany, Canada, France, UK); Australia's 'reconsider your need to travel' (WebFetch only, unverifiable) was dropped from the answer, that paragraph and FAQ 7, so note 7's 'German and Australian advice' is superseded; Australia's visa-on-arrival line stays (unverifiable, WebFetch). FAQ 4 cash rule worded 'per traveller aged 18 or over' as in money-uae.",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/uae.md. Blocked or unreadable, never got around: louvreabudhabi.ae and zayednationalmuseum.ae (403), visitdubai.com (403), salik.ae (Cloudflare), zayedinternationalairport.ae (Cloudflare), qasralwatan.ae and etihadrail.ae (JavaScript only), u.ae (connection reset; saved copies used).",
       "Codex audit fix (Claude, 2026-11-29): medicine rules follow the Emirates Drug Establishment's own service page, which makes advance approval optional for visitors carrying up to three months' supply with a stamped prescription and medical report (1 working day, free, UAE PASS); GOV.UK still says approval is required, so the guide tells readers to apply anyway. The one-month limit and the five working days (GOV.UK) are dropped.",
-      "Re-audit fix (Claude, 2026-11-29): Mexican passports: multiple-entry visit visa up to 180 days (dubai.ae, Emirates); Emirates lists Australia at 90 days. Minors: the parent-or-guardian rule is now attributed to Germany, with a step to check with the airline and UAE authorities. Medicines: declare on arrival without approval; ordinary prescription medicines up to six months (MOHAP service card)."
+      "Re-audit fix (Claude, 2026-11-29): Mexican passports: multiple-entry visit visa up to 180 days (dubai.ae, Emirates); Emirates lists Australia at 90 days. Minors: the parent-or-guardian rule is now attributed to Germany, with a step to check with the airline and UAE authorities. Medicines: declare on arrival without approval; ordinary prescription medicines up to six months (MOHAP service card).",
+      "2026-11-29: photos replaced because the UAE has no freedom of panorama and their main subject was a modern copyrighted building or skyline: entry-uae-1 (DXB Terminal 3 facade); entry-uae-2 (DXB Terminal 3 hall); entry-uae-3 (Zayed International Terminal A hall). New: entry-uae-5 (Dubai International Airport - 2024-10-24 - Andy Mabbett - 56.jpg), entry-uae-6 (Fly Dubai Boeing 737.jpg), entry-uae-7 (A6-AFA Airbus A330 Etihad in Visit Abu Dhabi C-s (7921680314).jpg)."
     ],
     "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
@@ -275,9 +276,9 @@
     }
   ],
   "photos": [
-    "entry-uae-2",
-    "entry-uae-1",
-    "entry-uae-3",
+    "entry-uae-5",
+    "entry-uae-6",
+    "entry-uae-7",
     "entry-uae-4"
   ]
 }

@@ -119,7 +119,7 @@
     "best-time-uae"
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "review": {
     "status": "published",
     "notes": [
@@ -129,7 +129,8 @@
       "Figures to align in other guides: AED 3.6725 per USD; Tourism Dirham AED 7-20 per room per night up to 30 nights; RAK AED 15; Abu Dhabi restaurants ~10% service + 6% tourism levy; tourist VAT refund minimum AED 250 excl. VAT, deduction 13% of VAT plus AED 3.60 per transaction, validate within 90 days, depart within 6 hours, cash max AED 35,000, card refunds within 9 calendar days; AED 60,000 cash declaration (entry-uae).",
       "Lint warning left as is: 'UnionPay' in the FTA source line is the card scheme's official name.",
       "Prechecked by Claude (Opus) on 2026-11-28: 69 claims (ok 48, fixed 12, softened 1, removed 0, unverifiable 0, general 8); voice rewritten (15 strings; long VAT-refund and Tourism Dirham sentences split for translation, ambiguous 'it' removed, cash rule worded as in entry-uae); 'VAT included in shop prices' replaced by the MoF standard-rate wording (new source mof.gov.ae). Open: the Tourism Dirham range and RAK AED 15 rest on u.ae 'Taxes in tourist facilities', read once via WebFetch because readpage.py gets nothing from u.ae (quote saved in .work/precheck/uae/pages/u-ae-taxes-in-tourist-facilities.txt; Dubai range also in the DLP resolutions); Abu Dhabi hotel fees remain a gap; nol section unchanged (RTA fare figures do not render); no per-day budget here by design (uae-trip-cost).",
-      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/uae.md. Blocked or unreadable, never got around: louvreabudhabi.ae and zayednationalmuseum.ae (403), visitdubai.com (403), salik.ae (Cloudflare), zayedinternationalairport.ae (Cloudflare), qasralwatan.ae and etihadrail.ae (JavaScript only), u.ae (connection reset; saved copies used)."
+      "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/uae.md. Blocked or unreadable, never got around: louvreabudhabi.ae and zayednationalmuseum.ae (403), visitdubai.com (403), salik.ae (Cloudflare), zayedinternationalairport.ae (Cloudflare), qasralwatan.ae and etihadrail.ae (JavaScript only), u.ae (connection reset; saved copies used).",
+      "2026-11-29: photos replaced because the UAE has no freedom of panorama and their main subject was a modern copyrighted building or skyline: money-uae-1 (Dubai Mall interior); money-uae-5 (Sharjah Central Souk building (1978) at night). New: money-uae-7 (Deira Old Souq.jpg), money-uae-8 (One of the shops on the Textile Souk in Bur Dubai.jpg)."
     ],
     "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
@@ -264,10 +265,10 @@
     }
   ],
   "photos": [
-    "money-uae-1",
+    "money-uae-7",
     "money-uae-6",
     "money-uae-3",
     "money-uae-4",
-    "money-uae-5"
+    "money-uae-8"
   ]
 }

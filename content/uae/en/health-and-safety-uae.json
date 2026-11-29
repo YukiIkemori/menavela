@@ -262,7 +262,8 @@
       "Consistency sweep (Claude, 2026-11-28): sections[0].paragraphs[1] is the edition's canonical advisory paragraph, reused word for word in entry-uae and first-trip-uae (first-trip adds the UK's 18 November 2026 flight advice); the shorter advisory lines in solo-female-travel-uae, festivals-and-events-uae and dubai agree with it. Note 3 (HIV medication, entry guide) removed: entry-uae now carries Canada's line.",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/uae.md. Blocked or unreadable, never got around: louvreabudhabi.ae and zayednationalmuseum.ae (403), visitdubai.com (403), salik.ae (Cloudflare), zayedinternationalairport.ae (Cloudflare), qasralwatan.ae and etihadrail.ae (JavaScript only), u.ae (connection reset; saved copies used).",
       "Codex audit fix (Claude, 2026-11-29): medicine rules follow the Emirates Drug Establishment's own service page, which makes advance approval optional for visitors carrying up to three months' supply with a stamped prescription and medical report (1 working day, free, UAE PASS); GOV.UK still says approval is required, so the guide tells readers to apply anyway. The one-month limit and the five working days (GOV.UK) are dropped.",
-      "Re-audit fix (Claude, 2026-11-29): emergency care: 998 and emergency departments must treat whatever the cover (DoH Abu Dhabi, DHA standards); the UK's \"may be stopped\" now applies to other care. Drink-driving fine corrected to AED 20,000-100,000 (Federal Decree-Law 14/2024 art. 35(1)); AED 30,000-200,000 is the drugs clause. Sharjah (Khor Fakkan) beaches reopened 12 November 2026. Medicines: declare on arrival without approval; other prescription medicines up to six months (MOHAP service card)."
+      "Re-audit fix (Claude, 2026-11-29): emergency care: 998 and emergency departments must treat whatever the cover (DoH Abu Dhabi, DHA standards); the UK's \"may be stopped\" now applies to other care. Drink-driving fine corrected to AED 20,000-100,000 (Federal Decree-Law 14/2024 art. 35(1)); AED 30,000-200,000 is the drugs clause. Sharjah (Khor Fakkan) beaches reopened 12 November 2026. Medicines: declare on arrival without approval; other prescription medicines up to six months (MOHAP service card).",
+      "2026-11-29: photos replaced because the UAE has no freedom of panorama and their main subject was a modern copyrighted building or skyline: health-and-safety-uae-2 (beach with the Downtown towers behind); health-and-safety-uae-5 (Dubai skyline and Burj Khalifa in fog). New: health-and-safety-uae-7 (Volleyball courts on Jumeirah Beach, Dubai, UAE.jpg), health-and-safety-uae-8 (Sand Sea and Mist.jpg)."
     ],
     "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
@@ -270,9 +271,9 @@
   },
   "photos": [
     "health-and-safety-uae-1",
-    "health-and-safety-uae-2",
+    "health-and-safety-uae-7",
     "health-and-safety-uae-3",
     "health-and-safety-uae-6",
-    "health-and-safety-uae-5"
+    "health-and-safety-uae-8"
   ]
 }
