@@ -41,12 +41,12 @@
     },
     {
       "title": "What to book before you fly",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "paragraphs": [
         "Book these in order, as soon as your dates are fixed."
       ],
       "bullets": [
-        "**The visa.** The e-visa costs USD 30 for a single entry or USD 65 for multiple entries, paid by Visa or Mastercard on visa2egypt.gov.eg, and the application must be made at least 7 days before you leave. The [entry guide](egypt/entry-egypt) explains the visa on arrival instead.",
+        "**The visa.** The e-visa costs USD 30 for a single entry or USD 65 for multiple entries, paid by Visa or Mastercard on visa2egypt.gov.eg, and the application must be made at least 7 days before you leave. Press reports describe a change to Egypt's visa fees from January 2027 that no official Egyptian page has confirmed, so check the fee on visa2egypt.gov.eg before you pay. The [entry guide](egypt/entry-egypt) explains the visa on arrival instead.",
         "**The cruise, for ten days.** The sailing day sets the rest of the route, so fix it before the flights.",
         "**The domestic flights.** The seven-day route flies Cairo–Luxor and Aswan–Cairo, the ten-day route Cairo–Aswan. One-way fares on these routes typically ran about USD 80–160 on KAYAK's route pages, and change by date.",
         "**The Grand Egyptian Museum.** Entry is by timed ticket for a set date and time, booked in advance on tickets.gem.eg, the museum's only official ticket site. A foreign adult pays EGP 1,830 and a foreign student or child EGP 920. Tickets cannot be refunded or exchanged.",
@@ -70,9 +70,9 @@
     },
     {
       "title": "Visa, passport and cash at the border",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "paragraphs": [
-        "Most visitors need a visa: the e-visa, USD 30 for a single entry by card at least 7 days before you fly, or a visa on arrival for USD 30 in cash, or USD 36 at Cairo airport, by card at the machines or in cash at the bank counters. Your passport must be valid for at least six months beyond the day you leave Egypt and have a blank page; the [entry guide](egypt/entry-egypt) covers who can buy which visa and the free Sinai-only stamp.",
+        "Most visitors need a visa: the e-visa, USD 30 for a single entry by card at least 7 days before you fly, or a visa on arrival for USD 30 in cash; at Cairo airport you can also buy a digital visa for USD 36 by card at the machines. Your passport must be valid for at least six months beyond the day you leave Egypt and have a blank page; the [entry guide](egypt/entry-egypt) covers who can buy which visa and the free Sinai-only stamp.",
         "You can bring in or take out up to EGP 5,000 in Egyptian pounds, and must declare foreign currency worth more than USD 10,000 on arrival. Police check ID regularly and will ask to see your passport, so carry it. They may detain you if you cannot show your ID and your visa, or a digital or paper copy."
       ]
     },
@@ -109,7 +109,7 @@
     },
     {
       "q": "Do I need a visa for Egypt?",
-      "a": "Most visitors do; British passport holders, for example, normally need one. The e-visa costs USD 30 for a single entry, and you must apply at least 7 days before you leave. British, EU, US and some other travellers can instead buy a visa on arrival: USD 30 in cash, or USD 36 at Cairo International Airport, by card at the machines or in cash at the bank counters. The [entry guide](egypt/entry-egypt) has the details."
+      "a": "Most visitors do; British passport holders, for example, normally need one. The e-visa costs USD 30 for a single entry, and you must apply at least 7 days before you leave. British, EU, US and some other travellers can instead buy a visa on arrival: USD 30 in cash, or at Cairo International Airport a digital visa for USD 36, by card at the machines. The [entry guide](egypt/entry-egypt) has the details."
     },
     {
       "q": "Do I need to book the Grand Egyptian Museum in advance?",
@@ -167,7 +167,7 @@
     "first-trip-egypt-6"
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-29",
   "sources": [
     {
       "label": "Egypt e-Visa Portal (Ministry of Interior): FAQ",
@@ -185,7 +185,7 @@
       "label": "UK FCDO: Egypt entry requirements",
       "url": "https://www.gov.uk/foreign-travel-advice/egypt/entry-requirements",
       "supports": "Passport valid 6 months after arrival with one blank page; British passport holders normally need a visa; visa on arrival USD 30 cash at kiosks at approved airports, valid up to 30 days; a digital visa on arrival at Cairo International Airport by card at self-service machines or the Visa on Arrival portal, USD 36 including a USD 6 digital service fee; no need for agents; up to EGP 5,000 in or out; declare foreign currency over USD 10,000.",
-      "checkedOn": "2026-11-28"
+      "checkedOn": "2026-11-29"
     },
     {
       "label": "German Foreign Office: Egypt travel and safety advice (Reise- und Sicherheitshinweise)",
@@ -408,6 +408,18 @@
       "url": "https://www.airalo.com/egypt-esim",
       "supports": "Egypt eSIM packages with unlimited data: 7 days USD 32, 10 days USD 35.",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "label": "Egypt e-Visa Portal (Ministry of Interior): FAQ",
+      "url": "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+      "supports": "Tourist e-visa fees: single entry USD 30, multiple entries USD 65; the page announces no fee change for 2027.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Adventure Travel Trade Association (trade press report): Egypt visa fee change from January 2027",
+      "url": "https://atta.travel/resource/egypt-to-raise-single-entry-visa-fee-to-33-from-january-2027.html",
+      "supports": "Press report (24 September 2026, citing a visa news site and an Egyptian travel agents' circular) of a change to Egypt's entry visa fees from 1 January 2027; the official e-visa prices had not been updated. Cited only for the existence of the report, not for any figure.",
+      "checkedOn": "2026-11-29"
     }
   ],
   "review": {
@@ -428,7 +440,7 @@
       "Consistency sweep 2026-11-28: section 5 now says the per-day range is the ten-day cruise route and gives egypt-7-days' own total (EGP 39,900 per person) as a separate basis; FCDO wording \"the Nile Valley and the Nile Delta\".",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes (licences checked on each Commons file page), checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/egypt.md. Blocked, never got around: whc.unesco.org (403), viator.com (403), onda-style bot walls; Sinai, Siwa/Western Desert and Marsa Alam are outside this edition by decision."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-29",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   }
