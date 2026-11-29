@@ -5,7 +5,7 @@
  "name": "EAU și Oman în zece zile",
  "province": "Dubai și Abu Dhabi; Muscat și Ad Dakhiliyah, în Oman",
  "title": "EAU și Oman în 10 zile: Dubai, Abu Dhabi, Muscat și Nizwa",
- "description": "Zece zile în două țări: Dubai, Abu Dhabi, un zbor de o oră la Muscat, apoi Nizwa și Jebel Shams cu mașina închiriată, cu regulile de intrare și un buget.",
+ "description": "Zece zile în două țări: Dubai, Abu Dhabi, un zbor de o oră la Muscat, apoi Nizwa și Jebel Shams cu mașina închiriată, cu regulile de intrare ale ambelor țări și un buget.",
  "searchIntent": "itinerar EAU și Oman 10 zile, Dubai Abu Dhabi Muscat Nizwa, cum ajungeți din Dubai sau Abu Dhabi la Muscat cu avionul sau cu autobuzul, mașină închiriată peste granița EAU–Oman, vize pentru ambele țări, buget",
  "intro": "Emiratele și Omanul au o graniță și o coastă comune și cu greu ar putea părea mai diferite. Dubai și Abu Dhabi înseamnă turnuri, muzee și o moschee de marmură albă; Omanul, la o oră cu avionul, înseamnă o capitală albă și joasă între munți golași, un fort rotund deasupra unei oaze de palmieri și un canion adânc de un kilometru. Zece zile ajung pentru amândouă dacă faceți cu avionul porțiunea din mijloc și vă întoarceți acasă din Muscat. Petreceți trei nopți în Dubai și două în [Abu Dhabi](uae/abu-dhabi), cu metroul și autobuzul, apoi două în [Muscat](oman/muscat) și două în Nizwa, cu o mașină închiriată.",
  "answer": "Rezervați nouă nopți: trei în Dubai, două în Abu Dhabi, două în Muscat și două în Nizwa, cu un bilet open-jaw, cu sosire la Dubai (DXB) și întoarcere acasă din Muscat (MCT). Treceți în ziua 6 cu zborul direct de la Abu Dhabi la Muscat, aproximativ 1 oră și 10 minute; cel mai mic tarif pentru un sens găsit de KAYAK a fost de aproximativ USD 136. Închiriați o mașină numai la aeroportul din Muscat; mașinile închiriate nu trec de obicei granița. Rezervați permisul pentru Marea Moschee din Abu Dhabi (AED 10) pentru ziua 4 și aveți grijă ca ziua 7 să nu cadă vinerea, când Marea Moschee din Muscat (OMR 8) este închisă pentru vizitatori. Majoritatea pașapoartelor europene, nord-americane, australiene și neozeelandeze nu au nevoie de viză pentru niciuna dintre cele două țări pe acest traseu. Cu totul, două persoane cheltuiesc aproximativ AED 7.290 în Emirate și OMR 365 în Oman, aproximativ USD 3.210 cu zborul dintre ele.",
@@ -575,8 +575,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

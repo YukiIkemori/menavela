@@ -5,7 +5,7 @@
  "name": "Escală la Istanbul",
  "province": "Istanbul",
  "title": "Escală la Istanbul: ce încape în 6 ore, într-o noapte sau în două",
- "description": "Ieșiți sau nu din aeroport la o escală la Istanbul: intrare, tur și hotel gratuite Turkish Airlines, păstrarea bagajelor și planuri pentru 6 ore, o noapte sau două.",
+ "description": "Ieșiți din aeroport la o escală la Istanbul? Reguli de intrare, tur și hotel gratuite Turkish Airlines, bagaje și planuri de 6 ore, o noapte sau două.",
  "searchIntent": "escală la Istanbul, pot ieși din Aeroportul Istanbul, tur gratuit Touristanbul, hotel de escală Turkish Airlines, păstrarea bagajelor la IST și SAW, cum ajung în Sultanahmet, ce se poate face în 6, 12, 24 sau 48 de ore",
  "intro": "Istanbul este unul dintre marile aeroporturi de legătură ale lumii, iar orașul vechi este destul de aproape ca să ispitească pe oricine are o așteptare lungă. Dacă merită să mergeți depinde de trei lucruri: dacă pașaportul vă permite să intrați în Turcia, câte ore sunt între zborurile dumneavoastră și pe care dintre cele două aeroporturi aterizați. Acest ghid pune în ordine o oprire de câteva ore, de o noapte și de două nopți și spune limpede când este mai bine să vă petreceți timpul rămânând în terminal.",
  "answer": "Cu mai puțin de 6 ore între zboruri, rămâneți în terminal. Cu 6 până la 24 de ore pe o singură rezervare Turkish Airlines prin Aeroportul Istanbul (IST), luați turul gratuit Touristanbul al companiei: cel mai scurt are loc între 08:00 și 11:30. Pe cont propriu, socotiți cel puțin 8 ore, aceasta fiind estimarea noastră, și mergeți cu autobuzul Havaist spre Sultanahmet (€8 pe sens) până la Hagia Sofia și Moscheea Albastră. La o oprire de 20 de ore sau mai mult, programul Stopover al Turkish Airlines oferă pasagerilor eligibili de la clasa economică o noapte gratuită la hotel, dacă depuneți cererea cu cel puțin 72 de ore înainte de zbor. A ieși din aeroport înseamnă a intra în Turcia, așa că verificați mai întâi regula de viză pentru pașaportul dumneavoastră. Păstrarea bagajelor la IST costă TRY 550 pentru o valiză mare, pentru 24 de ore.",
@@ -272,8 +272,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

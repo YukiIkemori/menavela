@@ -5,11 +5,11 @@
  "name": "Útmutató a dubaji átszálláshoz",
  "province": "Dubaj",
  "title": "Átszállás Dubajban: mi fér bele néhány órába, egy vagy két éjszakába",
- "description": "Dubaji átszállás hossz szerint: ki hagyhatja el a DXB-t, metró és taxi a városba, csomagmegőrző AED 35-től, és tervek néhány órára, egy vagy két éjszakára.",
+ "description": "Mit csináljon dubaji átszálláskor, hossz szerint: ki hagyhatja el a DXB-t, metró és taxi a városba, csomagmegőrző AED 35-től, tervek néhány órára, egy vagy két éjszakára.",
  "searchIntent": "dubaji átszállás vagy stopover: elhagyhatom-e a dubaji repülőteret, érkezéskori vízum és tranzitvízum, a DXB-ről a városba metróval vagy taxival, csomagmegőrző a dubaji repülőtéren, mit csináljak Dubajban 8 óra, 1 éjszaka vagy 2 éjszaka alatt",
  "intro": "A Dubaji nemzetközi repülőtér (DXB) a világ egyik nagy átszálló repülőtere, és a város rögtön a kerítésénél kezdődik. A metró Red Line vonala a három terminál közül kettőről indul, és a régi Creek a fahajóival és a fűszeres sikátoraival a város egyik legközelebbi része. Hogy érdemes-e elhagynia a repülőteret, három dolgon múlik: az útlevelén, a terminálján és a járatai közötti órák számán. Ez az útmutató ebben a sorrendben veszi végig őket, majd tervet ad egy rövid megállásra, egy éjszakára és kettőre, mindegyikhez az árakkal.",
  "answer": "Ha a járatai között kevesebb mint körülbelül hat óra van, maradjon a repülőtéren belül: a 3-as terminálon ingyenes zuhanyzók vannak az A és a B kapuknál, valamint egy tranzitszálloda, amely órára ad ki szobákat. Hat-tíz órával hagyja a csomagjait a csomagmegőrzőben (darabonként AED 35 és AED 50 között, legfeljebb 12 órára), és válasszon egyetlen városrészt. Downtownban ott a Burdzs Kalifa és a szökőkútja, a kilátóteraszokra AED 199-től kaphatók jegyek. A régi Creeken ott vannak a fahajók, amelyeken egy átkelés AED 1-be kerül. Három órával a járata előtt legyen újra a repülőtéren. Egy éjszakával tegye meg mindkettőt; kettővel adjon hozzá egy estét a sivatagban. Az EAE érkezéskori vízumra jogosító listáján szereplő útlevelek birtokosai, köztük a brit, az uniós, az amerikai, a kanadai és az ausztrál útlevéllel utazók, semmit sem fizetnek a belépésért.",
- "duration": "Egy megállás a DXB-n: körülbelül 6 óra alatt a repülőtéren belül, 6–10 óra alatt a város egy része, 1 éjszakával mindkét városrész, 2 éjszakával a sivatag is",
+ "duration": "Egy megállás a DXB-n: körülbelül 6 óránál rövidebb megállásnál a repülőtéren belül, 6–10 óra alatt a város egy része, 1 éjszakával mindkét városrész, 2 éjszakával a sivatag is",
  "base": "A repülőtér tranzitterülete a rövid megállásokhoz; Downtown vagy a Creek egy napközbeni megálláshoz; egy szálloda a régi Dubajban vagy Downtownban egy vagy két éjszakára",
  "season": "Novembertől márciusig kellemes gyalog bejárni a Creeket és a szukokat, ekkor Dubajban az átlagos napi maximum 24 °C és 30,5 °C között van. Májustól szeptemberig a maximumok 36,8 °C és 40,6 °C között alakulnak, ezért ezekben a hónapokban a nyári megállást a Dubai Mall és a Burdzs Kalifa köré tervezze, a Creeket pedig hagyja estére.",
  "cta": "Először rögzítse a járatait, azután foglalja le a Burdzs Kalifa időpontját vagy a sivatagi estét azokra az órákra, amelyek szabadon maradnak, a közöttük lévő utcákhoz pedig olvassa el [Dubaj-útmutatónkat](uae/dubai).",
@@ -44,7 +44,7 @@
    "bullets": [
     "**A terminálja.** A 3-as terminált, az A, a B és a C kapukkal, főként az Emirates és a flydubai használja, valamint a United és az Air Canada. Sok más nemzetközi légitársaság az 1-es terminál D kapuit használja, a 2-es terminálon pedig, az F kapukkal, regionális és nemzetközi járatok vannak. A metró csak az 1-es és a 3-as terminált szolgálja ki.",
     "**Az óra.** A metró nem jár egész éjjel, vasárnap pedig 08:00-kor indul. A taxik éjjel-nappal járnak.",
-    "**A nap.** Pénteken a szökőkút délutáni műsorai egy órával később vannak, a ramadán idején pedig, amely várhatóan 2027. február 7. körül kezdődik, a nappali nyitvatartások az egész városban megváltoznak."
+    "**A nap.** Pénteken a szökőkút délutáni műsorai egy órával később vannak, a ramadán idején pedig, amely várhatóan 2027. február 8. körül kezdődik, a nappali nyitvatartások az egész városban megváltoznak."
    ]
   },
   {
@@ -288,8 +288,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

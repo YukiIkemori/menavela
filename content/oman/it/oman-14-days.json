@@ -207,11 +207,11 @@
  "hotelBases": [
   {
    "name": "Crowne Plaza Muscat",
-   "note": "Notti 1 e 2; la base a Muscat per la Grande Moschea, Mutrah e la Vecchia Muscat. KAYAK lo indicava da USD 58 a notte, tasse e supplementi inclusi."
+   "note": "Notti 1 e 2; la base a Muscat per la Grande Moschea, Mutrah e la Vecchia Muscat. KAYAK lo indicava da USD 58 a notte, supplementi inclusi."
   },
   {
    "name": "Jabal Akhdar Hotel",
-   "note": "Notti 3 e 4; sull'altopiano vicino a Saiq, sopra il posto di controllo. KAYAK lo indicava da USD 55 a notte, tasse e supplementi inclusi."
+   "note": "Notti 3 e 4; sull'altopiano vicino a Saiq, sopra il posto di controllo. KAYAK lo indicava da USD 55 a notte, supplementi inclusi."
   },
   {
    "name": "Jebel Shams Resort",
@@ -219,23 +219,23 @@
   },
   {
    "name": "Golden Tulip Nizwa",
-   "note": "Notti 6 e 7; a Nizwa, con piscina e parcheggio, a breve distanza in auto dal forte e dal mercato del venerdì. KAYAK lo indicava da USD 61 a notte, tasse e supplementi inclusi."
+   "note": "Notti 6 e 7; a Nizwa, con piscina e parcheggio, a breve distanza in auto dal forte e dal mercato del venerdì. KAYAK lo indicava da USD 61 a notte, supplementi inclusi."
   },
   {
    "name": "Arabian Oryx Camp",
-   "note": "Notte 8; un campo vicino ad Al Wasil, ai margini delle dune. KAYAK lo indicava da USD 144 a notte, tasse e supplementi inclusi."
+   "note": "Notte 8; un campo vicino ad Al Wasil, ai margini delle dune. KAYAK lo indicava da USD 144 a notte, supplementi inclusi."
   },
   {
    "name": "Best Western Sur",
-   "note": "Notte 9; in città, a portata del forte di Sunaysilah e del faro di Al Ayjah. KAYAK lo indicava da USD 61 a notte, tasse e supplementi inclusi."
+   "note": "Notte 9; in città, a portata del forte di Sunaysilah e del faro di Al Ayjah. KAYAK lo indicava da USD 61 a notte, supplementi inclusi."
   },
   {
    "name": "Ras Al Jinz Turtle Reserve",
-   "note": "Notte 10; camere sulla spiaggia delle tartarughe, con la colazione e le visite alle tartarughe della sera e dell'alba comprese nella tariffa. KAYAK la indicava da USD 84 a notte, tasse e supplementi inclusi."
+   "note": "Notte 10; camere sulla spiaggia delle tartarughe, con la colazione e le visite alle tartarughe della sera e dell'alba comprese nella tariffa. KAYAK la indicava da USD 84 a notte, supplementi inclusi."
   },
   {
    "name": "InterContinental Muscat",
-   "note": "Notti dalla 11 alla 13; a Shatti al Qurum, vicino alla spiaggia di Qurum e sul lato della città verso l'aeroporto per il giorno 14. KAYAK lo indicava da USD 90 a notte, tasse e supplementi inclusi."
+   "note": "Notti dalla 11 alla 13; a Shatti al Qurum, vicino alla spiaggia di Qurum e sul lato della città verso l'aeroporto per il giorno 14. KAYAK lo indicava da USD 90 a notte, supplementi inclusi."
   }
  ],
  "offers": [
@@ -631,8 +631,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

@@ -5,7 +5,7 @@
  "name": "Excursions d'une journée depuis Dubaï",
  "province": "Dubaï, Abou Dhabi, Sharjah, Fujairah et Ras Al Khaimah",
  "title": "Excursions depuis Dubaï : Abou Dhabi, Sharjah, Hatta, Al Ain et les côtes",
- "description": "Sept excursions depuis Dubaï en bus, en train ou en voiture : Abou Dhabi, Sharjah, Hatta, Al Ain, la côte est, le Jebel Jais et le désert, avec les tarifs.",
+ "description": "Sept excursions depuis Dubaï en bus, train ou voiture : Abou Dhabi, Sharjah, Hatta, Al Ain, la côte est, le Jebel Jais et le désert, tarifs et ce qui tient en un jour.",
  "searchIntent": "meilleures excursions d'une journée depuis Dubaï sans voiture : excursion de Dubaï à Abou Dhabi en bus ou en train, Sharjah depuis Dubaï, bus pour Hatta, Al Ain, Fujairah et Khor Fakkan, Jebel Jais, safari dans le désert, durée et coût de chaque excursion",
  "intro": "Dubaï se trouve au milieu d'un petit pays, et la plus grande partie des EAU est à moins de deux heures de la ville. Un bus à AED 12 mène aux musées de Sharjah. Pour AED 25, vous rejoignez la mosquée de marbre blanc d'Abou Dhabi ou un kayak sur un lac de montagne à Hatta. Un nouveau train traverse les monts Hajar jusqu'au golfe d'Oman en 69 minutes. Ce guide classe les excursions d'une journée que vous pouvez faire depuis un hôtel de [Dubaï](uae/dubai), explique comment rejoindre chacune sans voiture, et dit franchement quels endroits méritent plutôt une nuit sur place.",
  "answer": "Pour une seule excursion, choisissez Abou Dhabi : le bus E101 depuis Ibn Battuta coûte AED 25 l'aller simple et met environ 1 heure 45, et la journée suffit pour la Grande Mosquée Cheikh Zayed (AED 10, à réserver en ligne) et un autre site. Pour une demi-journée, prenez le bus à AED 12 jusqu'au vieux quartier et aux musées de Sharjah, n'importe quel jour sauf le vendredi matin. Pour la montagne, prenez le Hatta Express à AED 25 depuis le Dubai Mall et faites du kayak sur le lac du barrage ; allez-y entre octobre et début mai. Al Ain, la côte est et le Jebel Jais sont de longues journées, avec deux heures ou plus de trajet dans chaque sens, et gagnent à être visités avec une nuit sur place. Liwa et Oman ne se visitent pas en une journée.",
@@ -372,8 +372,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

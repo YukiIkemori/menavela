@@ -116,7 +116,7 @@
   },
   {
    "q": "¿Todavía te puedes bañar en el mar en noviembre?",
-   "a": "En Egipto, sí: el mar Rojo tiene una media de 26,5 °C, y nuestra [guía de Hurghada](egypt/hurghada) cubre los arrecifes y las bases. En la costa mediterránea de Turquía el mar se ha enfriado hasta 21,4 °C y los días en barco de nuestras guías han terminado."
+   "a": "En Egipto, sí: el mar Rojo tiene una media de 26,5 °C, y nuestra [guía de Hurghada](egypt/hurghada) cubre los arrecifes y las zonas donde alojarse. En la costa mediterránea de Turquía el mar se ha enfriado hasta 21,4 °C y los días en barco de nuestras guías han terminado."
   }
  ],
  "food": [],
@@ -323,8 +323,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

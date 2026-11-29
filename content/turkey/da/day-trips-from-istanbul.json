@@ -96,7 +96,7 @@
   },
   {
    "q": "Er Troja en dagstur fra Istanbul?",
-   "a": "Ikke en god en. Bussen til Çanakkale tager omkring 4 timer eller mere hver vej. Brug to nætter i Çanakkale, og se Troja og Gallipoli derfra."
+   "a": "Ikke en god idé. Bussen til Çanakkale tager omkring 4 timer eller mere hver vej. Brug to nætter i Çanakkale, og se Troja og Gallipoli derfra."
   },
   {
    "q": "Er Edirne en dagstur værd?",
@@ -229,8 +229,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }

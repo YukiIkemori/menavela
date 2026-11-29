@@ -257,3 +257,112 @@ Re-check `afterSection` against the reviewed guide, then run
 - `first-trip-oman`: built and staged in `docs/research/oman-staged/areamaps/`; spec `docs/research/area-maps/regions-oman.json`.
 - `best-time-oman`: built and staged in `docs/research/oman-staged/areamaps/`; spec `docs/research/area-maps/regions-oman.json`.
 - `where-to-stay-oman`: built and staged in `docs/research/oman-staged/areamaps/`; spec `docs/research/area-maps/regions-oman.json`.
+
+## Translation review: dubai-to-muscat-overland and oman-14-days (Claude, 2026-11-29)
+
+- Stage **translation-reviewed** for the two overlays that were still `translated` (`dubai-to-muscat-overland`,
+  `oman-14-days`) in all 14 languages; the 21 reviewed overlays were not touched. Branch `x-rv-jo-om`. Reviewer did not
+  translate or precheck these strings (skill `menavela-review-translation`, step 0b).
+- Residual sample: every long string of the two guides (107 rows per language), seeds 52911601-52911614 (de..ro in
+  site order; the precheck used 4101-4104, 7301-7305, 7311, 9150), each language read by a fresh worker. Acceptance
+  scaled to the pool: at most 3 real errors and 1 booking-critical. Results: de 0, fr 1, it 1, es 1 (1
+  booking-critical), sv 0, nl 2, da 0, no 0, fi 1, pl 0, pt 1, cs 1, hu 2, ro 3 (the pt/cs/ro figures include the
+  "short notice" item below); **all PASS**.
+- Booking-critical: es `sections[4].paragraphs[0]` had "de madrugada" (small hours) for the 15:30 Sharjah bus that
+  arrives "late at night"; now "a última hora de la noche". Checked in all 14 languages: the others are right.
+- Other errors: pt, cs, ro "regional tensions can close airspace at short notice" as "without (prior) notice"
+  (3 strings each, incl. `sources[20]`), now "com pouca antecedência" / "v krátké lhůtě" / "din scurt"; ro listed
+  France among the areas in `sections[0].paragraphs[3]`; hu dropped the Sur night in `faqs[2].a` and wrote "hármat
+  kereket"; fi "uima-altaille" (built pools); fr passport-stamp grammar, it notary wording, nl two grammar slips, ro
+  description wording.
+- Advisory sweep: Canada's non-essential advice, France's "imperative reason" (pl "ważnego, nieodzownego powodu"),
+  and "all travel" read in all 14 languages; no strengthened or weakened advice left.
+- `translation_check.py oman` 0 errors; `translation_numbers.py` proposes nothing in these two guides (its 3 proposals
+  are the English headline "250,000 passengers" quoted in da/fi/hu `transport-oman` `sources[18].label`, reviewed,
+  left as quoted); generate + validate pass with 0 indexable pages.
+- Open (reviewed overlay, outside this task): hu `sur-and-ras-al-jinz` `sections[2].paragraphs[2]` has the same
+  "hármat kereket" (should be "három"); a ready patch list is `.work/qa/oman/sample-hu-52911613.extra-list.json`
+  (scratch, not committed).
+
+## Post-review sweep (2026-11-29)
+
+Claude fixed translation errors that the batch-2 reviewers found in already-reviewed overlays (branch `x-sweep-reviewed`, applied with `tools/patch_strings.py list`, each checked against the English; no English and no review status changed). 69 strings (hu 1, it 37, no 11, pl 20): hu sur-and-ras-al-jinz s2p2 "három kereket"; pl: Canada "advises against non-essential travel" was "odradza wszelkie podróże ..., które nie są niezbędne" -> "wszelkie" removed (20 strings); no: the same in "fraråder alle reiser som ikke er nødvendige" -> "alle" removed (9 strings); sentences where the English says "all travel" keep it; it: KAYAK "with fees" no longer says taxes; no "turkist" -> "turkis". translation_check 0 ERROR; generate + validate pass, 0 indexable.
+
+
+## Batch 3: day-trips-from-muscat (English drafted, 2026-11-28)
+
+- Stage for this guide only: **english-drafted** (`review.status: "drafted"`, no `factCheckedOn`, registry row `planned`,
+  not translated, not built). Branch `x-batch3-write` (from `origin/main` 427710e5). Writer: Claude; the verifier must be
+  another agent.
+- `day-trips-from-muscat` (kind planning, region ""), modelled on `jordan/day-trips-from-amman` and
+  `egypt/day-trips-from-cairo`: four trips from a Muscat hotel (Nizwa with the Friday market; the Bimmah Sinkhole and
+  Wadi Shab; SeaOman's Daymaniyat snorkelling boat; Nakhal Fort and Ain Al Thowarah), a comparison table, a cost table
+  for two, and the trips that need a night (Wahiba Sands, Ras al Jinz, Jebel Akhdar, Jebel Shams) or are left out under
+  the advice (Musandam, Salalah). No hotel or food box; three Viator offers in `tripNeeds`. Five new photos.
+- Research leads from Codex (`origin/codex/research-batch2:docs/research/day-trips-from-muscat.md`) were used as leads
+  only; every page cited was opened by the writer or is reused from a reviewed Oman guide with its check date (list in
+  the guide's `review.notes`).
+
+### Open points for the verifier
+
+- **Buses not covered**: mwasalat.om (and www.) returned an empty response today, as for Codex (503); the guide says
+  it does not cover Mwasalat's intercity buses.
+- **Nakhal distance**: "about 120 km" rests on Oman Observer (2024); its 2018 and 2017 articles say 100 km and 150 km.
+  Drop the number if no official page gives one. Nakhal Fort and Ain Al Thowarah publish no fee.
+- **Nizwa Fort OMR 5** is the 2017 Oman Observer fee (edition decision); Friday hours as printed by Experience Oman.
+- **Daymaniyat wording**: EA's service page says "Entering or camping is prohibited from May to October"; the EA news,
+  SeaOman and the reviewed muscat guide say landing is prohibited and boats still snorkel. The guide follows muscat.
+- **Sea advisory**: UK (maritime attack risk in the Gulf of Oman; life jackets) and Canada (caution at sea in the Gulf
+  of Oman, including recreational trips) are stated at the boat section; no government advises against the trip.
+- **Swimwear sentence** (Wadi Shab) rests on an operator package on Experience Oman's booking site that cites a
+  ministry guideline; soften if needed.
+- Cost table: car USD 41.65/2.6, fuel 10 l/100 km, lunch OMR 8 for two (edition estimates); Wadi Shab boat, Nakhal ticket
+  and the Al Mouj taxi are named as extra.
+- Viator: d4389-446550P1 (Wadi Shab and Bimmah) found by web search as a Viator partner URL; the other two are the
+  reviewed nizwa/muscat products. viator.com not opened.
+- No blind editor score (no tool to start a fresh worker). No claims ledger entries. `related` links from muscat and
+  nizwa not added (reviewed guides untouched; add at publishing).
+- `edition_lint` warns that `sources[16].supports` has "SeaOman" (a company name; keep).
+
+### Verification of day-trips-from-muscat (2026-11-29)
+
+- Stage for this guide: **english-reviewed** (`review.status: "published"`, `factCheckedOn`, `photosApprovedOn`,
+  `offersCheckedOn` 2026-11-29, registry row `published`, as `jordan/day-trips-from-amman`). Oman stays **hidden**.
+  Branch `x-batch3-verify` from the writer's head 0fb2191c. Verifier: Claude, a session that did not write the guide
+  (skills `menavela-precheck-english` and `menavela-review-english`). Not translated; `related` links from `muscat` and
+  `nizwa` still to add at publishing.
+- All 37 sources re-read on 2026-11-29 (`checkedOn` moved). Ledger: 77 live claims (ok 65, general 12, unverifiable 0),
+  17 resolved (fixed 7, softened 10); every `ok` quote found again on its page. `claims.py check oman`: 0 problems.
+- Open points settled: Nizwa Fort OMR 5 dropped (2017 press only; Yuki's rule: no weak press figures), tickets "at the
+  desk, no published price"; Nakhal "about 120 km" and its petrol dropped (no official distance); swimwear sentence
+  softened to "dress modestly"; Daymaniyat wording kept as in `muscat`; "neither advises against a boat day" removed
+  (Canada's country-wide line); buses still not covered (mwasalat.om not reached, nothing guessed).
+- Other fixes: Nizwa market "already busy by about 06:30"; Bimmah "fenced off" removed; Wahiba 180 km attributed to Sand
+  Delight Camp; Jebel Akhdar "best at the ends of the day" removed, drive time from Experience Oman weather; Ain Al
+  Thowarah "Friday afternoons" removed. Viator: d4389-446550P1 (no search result ties it to its title) replaced by
+  d4389-129578P12 (AAA TripCanvas listing with Viator destination 4389); 13787P6 and 116646P1 kept (search evidence).
+- Photos: 5 viewed, Commons licences/SHA-1 match, no FoP or other warning template, unique site-wide.
+- Editor read (verifier; no separate worker could be started): 7.5/10 before, 8.5/10 after, closed by checklist.
+- For the next review of `nizwa` and `oman-trip-cost`: they still quote Nizwa Fort OMR 5 from the 2017 article; this
+  guide no longer does.
+
+
+## Translation precheck of the batch-3 guides (2026-11-29)
+
+Eight precheck agents, none of them a translator of these overlays, each took one or two languages of `oman/day-trips-from-muscat` and `middle-east/travel-with-kids-middle-east` (translations: x-b3-tr-a de-da, x-b3-tr-b no-ro). All 14 languages pass. Statuses stay `translated`; the independent translation review (menavela-review-translation, by a different agent, seeds other than 29120101-29120114) is still to do. Cross-language patterns found: "by 07:00" / "back by 13:00" read as "at"; the heading "Where governments draw the lines" read as national borders; the Mujib 18+ "without them" read as without the children; Norwegian "livvakt" (bodyguard) for lifeguard.
+
+- Translation precheck, de fr, day-trips-from-muscat (oman) and travel-with-kids-middle-east (middle-east), 2026-11-29, branch x-b3-pc-1 (from x-b3-tr-a), commit 0f3953b6. Full independent fidelity review of every string (91 + 81 per language, sources excluded). de: 6 real errors fixed (1 booking-critical: Nizwa market "by 07:00" had lost "by"). fr: 4 real errors fixed (1 booking-critical: the same "by 07:00"). Other fixes: "back by 13:00", the middle-east heading "Where governments draw the lines" rendered as borders or limits (de, fr) and "Linien" for the governments' positions (de), plus 2 grammar fixes. Residual samples are the whole population, 83 long strings per language (pass bar scaled to at most 2 real errors and at most 1 booking-critical). de seed 29120101: 2 real errors, 0 booking-critical, PASS. fr seed 29120102: 1 real error, 0 booking-critical, PASS. All sample errors fixed. Advisory strength, child ages and age limits, per-person and per-child prices and consent-letter and passport rules verified in both languages. translation_check 0 ERROR, translation_numbers clean, build and validate pass with 0 indexable. Statuses stay translated. Open: fr keywords[5] "autorisation de sortie du territoire" names a France-specific form; left for the reviewer.
+
+- Translation precheck, batch 3 (day-trips-from-muscat, travel-with-kids-middle-east), it and es, 2026-11-29: independent full fidelity review of every string by a prechecker who did not translate (Oman 163 strings, Middle East 189 strings per language). it: 9 real errors fixed (2 booking-critical: "by 07:00" and "back by 13:00" rendered as "at"); es: 7 real errors fixed (2 booking-critical, same two sentences). Other fixes: the ambiguous "without them" in the Mujib 18+ sentence, the Mutrah "on foot" calque, the SeaOman meeting point (es), "working seat belts" (es), the related-minors wording (it). Advisory strengths, age limits, per-person/per-child prices and the consent-letter rules were checked and correct. Residual samples (all 83 long strings of the two guides per language, other slugs skipped): it seed 29120103, 0/83 real, 0 booking-critical, PASS; es seed 29120104, 0/83 real, 0 booking-critical, PASS. translation_check 0 errors, translation_numbers 0 changes, validate pass (0 indexable). Statuses stay translated. Commit 5282effc on x-b3-pc-2.
+
+- Translation precheck, sv and nl, batch 3 (day-trips-from-muscat, travel-with-kids-middle-east), 2026-11-29, on x-b3-pc-3 (6196d354). Full independent fidelity review of every string (163 + 189 per language): sv 10 fixes (1 booking-critical: "be there by 07:00" had lost "by"; plus generic "sinkholet" → "slukhålet", "ribbströmmar" → "ripströmmar", "related children" misread, the section title "where governments draw the lines" rendered as borders, one ungrammatical table cell); nl 11 fixes (1 booking-critical: the same "by 07:00"; plus Canada "avoid approaching the Yemeni border" made stronger, "French readers should check" weakened to "kunnen", the lines/borders title, "tourist child" mistranslated, "vermijd … te rijden" grammar twice, English "Turtle Viewing" label twice, a dropped "from a hotel" in the description). Residual samples restricted to the two guides (all 83 long strings per language): sv seed 29120105, 2 real errors, 0 booking-critical, PASS; nl seed 29120106, 2 real errors, 0 booking-critical, PASS; all fixed. translation_check 0 errors, translation_numbers nothing to change, build and validate pass (0 indexable). Statuses stay translated. Open: English "Turtle Viewing" source labels remain in seven reviewed nl Oman guides.
+
+- Translation precheck, da, new guides day-trips-from-muscat (oman) and travel-with-kids-middle-east (middle-east), 2026-11-29, branch x-b3-pc-4 (commit 1949e7d): independent full fidelity review of every string against the English. Fixes: day-trips-from-muscat 10 string patches (1 booking-critical: "by 07:00" lost "senest"; 1 English source title; the bare loanword "sinkhole" replaced by "synkehullet" in 5 strings); travel-with-kids-middle-east 4 (1 booking-critical: Canada's Libya zone "50 km fra" made "inden for 50 km af"; section title "trækker grænserne" (lines read as national borders) made "Hvilke områder regeringerne fraråder"; "hedeslag" for heat exhaustion made "varmeudmattelse" twice). Residual sample seed 29120107 (all long strings: 43 + 40): 0 real / 0 booking-critical, PASS. translation_check 0 errors; build and validate pass, 0 indexable. Statuses stay `translated`.
+
+- Batch 3 translation precheck, no and fi (2026-11-29, branch x-b3-pc-5, commit b3c612c6). Independent full fidelity review of every string of `day-trips-from-muscat` and `travel-with-kids-middle-east` against the English, by an agent that did not translate them. no: 24 strings fixed (0 booking-critical). Pattern: "livvakt" (bodyguard) used for lifeguard, now "livredder"; also heatstroke vs heat exhaustion, vaccination wording, the cost-table "car line", name consistency in source labels. fi: 23 strings fixed (4 booking-critical): SeaOman's "should be booked 15 hours ahead" had become "worth booking"; the child boat price plus permit is now clearly per child; "children with a Jordanian passport" had become "travelling on a Jordanian passport" (2 strings plus the source). Also the advisory table rewritten from "X vastaan" to "kehottaa (virallisesti/painokkaasti) välttämään", and grammar in the answer and FAQs. Residual sample seeds 29120108 and 29120109: all 83 long strings per language. no 0/83, fi 0/83 real errors, 0 booking-critical: PASS. `translation_check.py` 0 errors; build and validate pass (0 indexable). Statuses stay `translated`.
+
+- Translation precheck, batch 3, pl and pt (2026-11-29, branch x-b3-pc-6, commit 04e667e). Guides: oman/day-trips-from-muscat, middle-east/travel-with-kids-middle-east. Full independent fidelity review of every string, sources included (91 + 81 strings per language). pl: 5 real errors fixed, 1 booking-critical: Mujib 18+ sentence "bez nich" was ambiguous, now "bez tych szlaków". The other fixes: Wadi Shab "170 km dalej" now "170 km od lotniska"; "otwarte stanowiska" now "miejsca pod gołym niebem" (2 strings); one grammar fix. pt: 4 real errors fixed, 0 booking-critical: description had dropped "snorkelling boat"; "uma noite" now "um fim de tarde" for the Dubai desert evening (2 strings); source "normalmente os pais" now "o pai". Residual samples restricted to these two guides (all 83 long strings per language): pl seed 29120110, 0/83 after fixes, PASS; pt seed 29120111, 1 minor grammar fixed/83, 0 booking-critical, PASS. translation_check 0 errors; translation_numbers 0; build and validate pass, 0 indexable. Statuses stay translated.
+
+- Translation precheck, batch 3 (cs, hu), 2026-11-29: `oman/day-trips-from-muscat` and `middle-east/travel-with-kids-middle-east`. Every string was read against the English (163 + 189 per language, sources included). cs: 12 fixes (1 booking-critical: Mujib 18+ "bez nich" read as "without the children", now "bez těchto tras"; Grand Egyptian Museum / Giza plateau names aligned with the Egypt edition; Canada "within 50 km" of the Libyan border). hu: 19 fixes (2 booking-critical: Jordan father's letter "kéri" → "kötelező"; the same Mujib ambiguity; Daymaniyat "kikötni" → "partra szállni"; UV "felhőben" → "felhős időben"; grammar; museum and Perge names aligned). Residual samples of every long string of the two guides: cs seed 29120112, 83 strings, 0 errors, PASS; hu seed 29120113, 83 strings, 0 errors, PASS. The full review and the sample were read by the same precheck agent, not a separate worker. Statuses stay `translated`. Commit f740b2ab on x-b3-pc-7.
+
+- Translation precheck, ro, day-trips-from-muscat (oman) and travel-with-kids-middle-east (middle-east), 2026-11-29, branch x-b3-pc-8 (a6a0edb7): an independent full fidelity review of all 352 strings (163 + 189). Fixes: day-trips 7 (including 1 booking-critical timing pair: 'by about 07:00' had become 'around 07:00' in `answer` and `faqs[0].a`; marina rendered as 'port'; plural 'walilor'; 'petrol not priced'; German 'Stand' left in); kids guide 21 (2 meaning: France's Aqaba 'line' as a table row, a calque on 'left out'; 19 consistency: 'formal nerecomandat' for France's 'formally', UK FCDO label names, 'Stand' to 'Situația la'). Advisory strength, age limits, per-child prices and consent rules were all correct. Residual sample seed 29120114 (oman 43/43 and middle-east 40/40 long strings): 0 real, 0 booking-critical after fixes, PASS. translation_check 0 errors, build and validate pass (0 indexable). Statuses stay `translated`.

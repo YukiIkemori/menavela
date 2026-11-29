@@ -8,7 +8,7 @@
  "description": "Deset dní na egejském a středomořském pobřeží Turecka, z Izmiru do Antalye: Efez, Pamukkale, Fethiye, Kaş, Kekova a Perge, devět nocí, celkové náklady.",
  "searchIntent": "Itinerář po tureckém pobřeží, 10 dní 9 nocí, z Izmiru do Antalye, Efez Pamukkale Fethiye Kaş Kekova Antalya Perge Aspendos, vlak Selçuk Denizli, autobus Fethiye Kaş, náklady pro dva",
  "intro": "Na západním pobřeží Turecka leží po jedné straně silnice velká řecká a římská města země a po druhé moře. Tato trasa začíná příletem do Izmiru a končí odletem domů z Antalye, takže se nikde nevracíte stejnou cestou: Efez a jeho mramorové ulice, bílé terasy [Pamukkale](turkey/pamukkale), ostrovy Fethiyského zálivu, přístavní městečko Kaş a potopené město u Kekovy a nakonec opevněné staré město Antalye s Perge a Aspendem, dvěma z nejlépe zachovaných římských měst v zemi, kousek autem. Istanbul a Kappadokii trasa vynechává záměrně; desetidenní a čtrnáctidenní trasy po celé zemi je zahrnují.",
- "answer": "Rezervujte si devět nocí: dvě v Selçuku, jednu v Pamukkale, dvě ve Fethiye, dvě v Kaşi a dvě v Antalyi. 1. den přiletíte do Izmiru (ADB) a 10. den odletíte domů z Antalye (AYT); mezi tím se vše jezdí vlakem, autobusem a lodí. Jeďte mezi květnem a říjnem, kdy plují lodě z Fethiye a na Kekovu, a nejdřív si rezervujte tyto dva dny na lodi a lety. Efez stojí pro zahraniční návštěvníky 40 eur a den na lodi na Kekovu 55 €. Celkem utratí dva dospělí ve sdíleném pokoji střední třídy zhruba TRY 160 800 (asi 2 900 €), tedy TRY 80 400 na osobu, při cenách pokojů v mimosezoně; navíc je jen mezinárodní let.",
+ "answer": "Rezervujte si devět nocí: dvě v Selçuku, jednu v Pamukkale, dvě ve Fethiye, dvě v Kaşi a dvě v Antalyi. 1. den přiletíte do Izmiru (ADB) a 10. den odletíte domů z Antalye (AYT); mezitím cestujete všude vlakem, autobusem a lodí. Jeďte mezi květnem a říjnem, kdy plují lodě z Fethiye a na Kekovu, a nejdřív si rezervujte tyto dva dny na lodi a lety. Efez stojí pro zahraniční návštěvníky 40 eur a den na lodi na Kekovu 55 €. Celkem utratí dva dospělí ve sdíleném pokoji střední třídy zhruba TRY 160 800 (asi 2 900 €), tedy TRY 80 400 na osobu, při cenách pokojů v mimosezoně; navíc je jen mezinárodní let.",
  "duration": "10 dní / 9 nocí: Selçuk 2, Pamukkale 1, Fethiye 2, Kaş 2, Antalya 2",
  "base": "1.–2. noc v Selçuku; 3. noc ve vesnici Pamukkale; 4.–5. noc ve Fethiye; 6.–7. noc v Kaşi; 8.–9. noc v Kaleiçi v Antalyi",
  "season": "Květen, červen, září a říjen se hodí pro každou zastávku: lodě na pobřeží plují a v Efezu a Pamukkale ještě není, nebo už není, největší horko. V červenci a srpnu si ruiny prohlédněte brzy ráno nebo pozdě odpoledne. Od listopadu do března jsou oba dny na lodi mimo sezonu a v dubnu pluje jen loď na Kekovu.",
@@ -495,8 +495,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-28",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-29"
  }
 }
