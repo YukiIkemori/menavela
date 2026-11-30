@@ -151,6 +151,10 @@ if PUBLIC_SLUGS and HOME_HERO not in IMAGES:
     raise ValueError(f'Home hero has no licensed image: {HOME_HERO!r}')
 RESIZED = {'en': 'Resized; displayed crops.', 'de': 'Verkleinert; beschnitten dargestellt.', 'fr': 'Images redimensionnées et recadrées à l’affichage.', 'it': 'Immagini ridimensionate e ritagliate nella visualizzazione.', 'es': 'Imágenes redimensionadas y recortadas al mostrarse.', 'sv': 'Storleken ändrad; beskurna vid visning.', 'nl': 'Verkleind; bij weergave bijgesneden.', 'da': 'Størrelsen ændret; beskåret ved visning.', 'no': 'Størrelsen endret; beskåret ved visning.', 'fi': 'Kokoa muutettu; rajattu näytettäessä.', 'pl': 'Zmieniono rozmiar; kadrowane podczas wyświetlania.', 'pt': 'Imagens redimensionadas e recortadas na apresentação.', 'cs': 'Změna velikosti; oříznutí při zobrazení.', 'hu': 'Átméretezve; megjelenítéskor körbevágva.', 'ro': 'Imagini redimensionate și decupate la afișare.'}
 LANGTAG = {'no': 'nb', 'pt': 'pt-PT'}
+# Sister sites (footer block). The last field lists the languages that are live (indexed) there; update it when LatamVela
+# publishes a translated language (latamvela site/country-policy.json liveLanguages).
+SISTER_SITES = (('asiavela', 'asiavela.com', 'Asia', set(LANGS)), ('menavela', 'menavela.com', 'Mena', set(LANGS)),
+                ('latamvela', 'latamvela.com', 'Latam', {'en'}))
 # hreflang: plain "pt" so Brazilian and other Portuguese searchers match too (2026-11-11 SEO audit); html lang stays pt-PT.
 HREFLANG = {**LANGTAG, 'pt': 'pt'}
 MONTHS = {
@@ -796,11 +800,15 @@ def shell(lang, path, title, desc, body, country=None, indexable=False, lastmod=
                  f'<li><button type="button" class="footer-cookie" data-consent-open>{e(u["consentSettings"])}</button></li></ul></div></nav>'
                  f'<p class="footer-note">{e(u["footerConditions"])}' + (f' {e(u["offerDisclosure"] if viator else re.split(r"(?<=[.!?])\s+", u["offerDisclosure"])[0])}' if viator or 'stay22.com/' in body or 'viator.com/' in body else '')
                  + (f' {e(re.split(r"(?<=[.!?])\s+", u["stay22Disclosure"])[0])}' if 'stay22.com/' in body else '') + '</p>')
-        # Sister site by the same operator (Yuki 11/29): a small block under the destinations, one link to the other site's
-        # front page in the same language (no per-country links: a sitewide cross-domain link list looks like a link network).
+        # Sister sites by the same operator (Yuki 11/29, three sites 11/30): one block per site under the destinations, each
+        # one link to that site's front page (no per-country links: a sitewide cross-domain link list looks like a link network).
+        # A sister site's language that is not live yet (indexed) links to its English front page instead.
+        sites = ''.join('<a class="footer-sister-site" href="https://' + host + '/' + (lang if lang in live else 'en') + '/" hreflang="'
+                        + (LANGTAG.get(lang, lang) if lang in live else 'en') + '"><strong>' + mark + '<span>Vela</span></strong><span>'
+                        + e(u['sisterSites'][key]) + '</span></a>'
+                        for key, host, mark, live in SISTER_SITES if key in u['sisterSites'])
         sister = ('<div class="footer-sister"><p class="footer-heading">' + e(u['sisterHeading']) + '</p>'
-                  '<a class="footer-sister-site" href="https://asiavela.com/' + lang + '/" hreflang="' + LANGTAG.get(lang, lang) + '">'
-                  '<strong>Asia<span>Vela</span></strong><span>' + e(u['sisterDesc']) + '</span></a></div>')
+                  '<div class="footer-sister-sites">' + sites + '</div></div>')
         extra = extra.replace('</nav><p class="footer-note">', '</nav>' + sister + '<p class="footer-note">', 1)
         # The affiliate sentences appear only on pages that carry such links (a Viator box or a Stay22 link).
         # Hidden by default; assets/site.js shows it while no choice is stored. Both buttons look the same.

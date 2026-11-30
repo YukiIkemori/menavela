@@ -22,7 +22,7 @@ POLICY = json.loads((ROOT / 'site' / 'country-policy.json').read_text())
 CAL = json.loads((ROOT / 'site' / 'calendar.json').read_text())
 ENTRY = json.loads((ROOT / 'site' / 'entry-table.json').read_text())
 THEMES = json.loads((ROOT / 'site' / 'themes.json').read_text())
-SISTER_LANGS = {lang for lang, copy in json.loads((ROOT / 'site' / 'ui.json').read_text()).items() if copy.get('sisterDesc')}
+SISTER_LANGS = {lang for lang, copy in json.loads((ROOT / 'site' / 'ui.json').read_text()).items() if copy.get('sisterSites')}
 SOURCES_ADVICE = {lang: copy['sourcesAdvice'] for lang, copy in json.loads((ROOT / 'site' / 'ui.json').read_text()).items() if copy.get('sourcesAdvice')}
 CONTRIBUTORS = {p['id'] for p in json.loads((ROOT / 'site' / 'contributors.json').read_text())['people']}
 COUNTRY_STATES = POLICY.get('countries', {})
@@ -714,11 +714,12 @@ def check_dist(origin, published, live, retired_urls, cal_langs=(), entry_langs=
         if len(p.canon) != 1 or p.canon[0] != origin + rel: err(f'{where}: canonical {p.canon}')
         if not p.lang: err(f'{where}: no html lang')
         if p.lang != tags.get(code, code): err(f'{where}: html lang {p.lang}')
-        # The one allowed AsiaVela reference is the footer's sister-site line (Yuki 11/29); any other is a copy leftover.
-        sister_free = re.sub(r'<div class="footer-sister">.*?</div>', '', html, flags=re.S)
+        # The one allowed AsiaVela reference is the footer's sister-site block (Yuki 11/29); any other is a copy leftover.
+        sister_free = re.sub(r'<div class="footer-sister">.*?</div></div>', '', html, flags=re.S)
         for bad in ('chatgpt.site', 'mononippon.com', 'asiavela.com'):
             if bad in sister_free: err(f'{where}: references {bad}')
         if code in SISTER_LANGS and f'href="https://asiavela.com/{code}/"' not in html: err(f'{where}: no sister-site link to AsiaVela')
+        if code in SISTER_LANGS and 'href="https://latamvela.com/' not in html: err(f'{where}: no sister-site link to LatamVela')
         robots_meta = p.meta.get('robots', '')
         robots_by_url[origin + rel] = robots_meta
         hidden_country = path_parts[1] if len(path_parts) > 1 and path_parts[1] in HIDDEN_COUNTRIES else None
