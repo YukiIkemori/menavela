@@ -1,4 +1,355 @@
 {
   "about": "Report items a person or model checked and chose to keep, so tools/maintenance.py stops listing them until `until`. Keys: price:<country>/<slug>:<json path>, date:<country>/<slug>:<json path>:<YYYY-MM-DD>, link:<url>. Give the reason and the day it was checked; never add an entry without a real check. See docs/runbooks/maintenance.md.",
-  "items": {}
+  "items": {
+    "date:egypt/egypt-trip-cost:sources[31].supports:2026-12-02": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:egypt/egypt-trip-cost:sources[29].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:egypt/egypt-trip-cost:sources[30].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:jordan/entry-jordan:sources[16].supports:2026-12-06": {
+      "reason": "JETT live-schedule API (api/v2/trips/departure, the page's own call) re-read on 2026-11-30: Abdali-King Hussein Bridge still 06:45-07:45 on 1-8 December 2026 except Saturday 5 December; text unchanged, note keeps the 28 Nov read.",
+      "checked": "2026-11-30",
+      "until": "2027-03-01"
+    },
+    "date:middle-east/desert-camps-middle-east:sections[4].paragraphs[2]:2026-12-11": {
+      "reason": "Liwa International Festival 2027, 11 Dec 2026-2 Jan 2027, re-read 2026-11-30 on the Abu Dhabi Media Office release (18 Oct 2026); start date, true until the festival ends.",
+      "checked": "2026-11-30",
+      "until": "2027-01-02"
+    },
+    "date:middle-east/where-to-go-in-the-middle-east-december:sources[5].supports:2026-12-04": {
+      "reason": "Dubai Shopping Festival 4 Dec 2026-17 Jan 2027 re-read 2026-11-30 on the DFRE press release (Zawya); start date, not a deadline: true until the festival ends.",
+      "checked": "2026-11-30",
+      "until": "2027-01-17"
+    },
+    "date:middle-east/where-to-go-in-the-middle-east-december:sources[4].supports:2026-12-11": {
+      "reason": "Liwa International Festival 2027, 11 Dec 2026-2 Jan 2027, re-read 2026-11-30 on the Abu Dhabi Media Office release (18 Oct 2026); start date, true until the festival ends.",
+      "checked": "2026-11-30",
+      "until": "2027-01-02"
+    },
+    "date:oman/festivals-and-events-oman:sections[4].paragraphs[1]:2026-12-12": {
+      "reason": "Muscat Eat season 9, 3-12 Dec 2026, Sultan Qaboos Sports Complex Bawshar, 16:00-24:00, re-read 2026-11-30 on experienceoman.om.",
+      "checked": "2026-11-30",
+      "until": "2027-01-31"
+    },
+    "date:oman/festivals-and-events-oman:sources[9].supports:2026-12-12": {
+      "reason": "Muscat Eat season 9, 3-12 Dec 2026, Sultan Qaboos Sports Complex Bawshar, 16:00-24:00, re-read 2026-11-30 on experienceoman.om.",
+      "checked": "2026-11-30",
+      "until": "2027-01-31"
+    },
+    "date:turkey/kas:sources[13].supports:2026-11-30": {
+      "reason": "Vigo Tours note: the €49 2026 season ended 30 Nov; the guide already quotes the 2027 price €53 (31 March-30 November 2027).",
+      "checked": "2026-11-30",
+      "until": "2027-03-31"
+    },
+    "date:turkey/transport-turkey:sources[25].supports:2026-12-10": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:turkey/turkey-10-days:sources[56].supports:2026-12-07": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:turkey/turkey-10-days:sources[42].supports:2026-12-10": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:turkey/turkey-14-days:sources[40].supports:2026-12-05": {
+      "reason": "Sheikh Zayed Festival sky shows 1-5 December for the 55th Eid Al Etihad re-read 2026-11-30 on zayedfestival.ae.",
+      "checked": "2026-11-30",
+      "until": "2027-01-31"
+    },
+    "date:turkey/turkey-14-days:sources[37].supports:2026-12-10": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:turkey/turkey-14-days:sources[76].supports:2026-12-11": {
+      "reason": "Liwa International Festival 2027, 11 Dec 2026-2 Jan 2027, re-read 2026-11-30 on the Abu Dhabi Media Office release (18 Oct 2026); start date, true until the festival ends.",
+      "checked": "2026-11-30",
+      "until": "2027-01-02"
+    },
+    "date:turkey/turkey-trip-cost:sources[34].supports:2026-12-07": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:turkey/turkey-trip-cost:sources[31].supports:2026-12-10": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:turkey/turkey-trip-cost:sources[35].supports:2026-12-10": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:turkey/turkish-coast-10-days:sources[57].supports:2026-12-06": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:turkey/turkish-coast-10-days:sources[42].supports:2026-12-11": {
+      "reason": "Liwa International Festival 2027, 11 Dec 2026-2 Jan 2027, re-read 2026-11-30 on the Abu Dhabi Media Office release (18 Oct 2026); start date, true until the festival ends.",
+      "checked": "2026-11-30",
+      "until": "2027-01-02"
+    },
+    "date:uae/best-time-uae:sources[7].supports:2026-12-04": {
+      "reason": "UAE school calendar 2026-27 in a source note: dates are the published calendar, read as history once passed.",
+      "checked": "2026-11-30",
+      "until": "2027-07-01"
+    },
+    "date:uae/festivals-and-events-uae:answer:2026-12-04": {
+      "reason": "Dubai Shopping Festival 4 Dec 2026-17 Jan 2027 re-read 2026-11-30 on the DFRE press release (Zawya); start date, not a deadline: true until the festival ends.",
+      "checked": "2026-11-30",
+      "until": "2027-01-17"
+    },
+    "date:uae/festivals-and-events-uae:faqs[3].a:2026-12-04": {
+      "reason": "Dubai Shopping Festival 4 Dec 2026-17 Jan 2027 re-read 2026-11-30 on the DFRE press release (Zawya); start date, not a deadline: true until the festival ends.",
+      "checked": "2026-11-30",
+      "until": "2027-01-17"
+    },
+    "date:uae/festivals-and-events-uae:sections[1].paragraphs[0]:2026-12-04": {
+      "reason": "Dubai Shopping Festival 4 Dec 2026-17 Jan 2027 re-read 2026-11-30 on the DFRE press release (Zawya); start date, not a deadline: true until the festival ends.",
+      "checked": "2026-11-30",
+      "until": "2027-01-17"
+    },
+    "date:uae/festivals-and-events-uae:sources[5].supports:2026-12-04": {
+      "reason": "Dubai Shopping Festival 4 Dec 2026-17 Jan 2027 re-read 2026-11-30 on the DFRE press release (Zawya); start date, not a deadline: true until the festival ends.",
+      "checked": "2026-11-30",
+      "until": "2027-01-17"
+    },
+    "date:uae/festivals-and-events-uae:sections[5].paragraphs[0]:2026-12-05": {
+      "reason": "Sheikh Zayed Festival sky shows 1-5 December for the 55th Eid Al Etihad re-read 2026-11-30 on zayedfestival.ae.",
+      "checked": "2026-11-30",
+      "until": "2027-01-31"
+    },
+    "date:uae/festivals-and-events-uae:answer:2026-12-06": {
+      "reason": "Abu Dhabi Grand Prix 4-6 Dec 2026 re-read 2026-11-30 on formula1.com/en/racing/2026 (Round 23).",
+      "checked": "2026-11-30",
+      "until": "2027-01-31"
+    },
+    "date:uae/festivals-and-events-uae:sources[27].supports:2026-12-06": {
+      "reason": "Abu Dhabi Grand Prix 4-6 Dec 2026 re-read 2026-11-30 on formula1.com/en/racing/2026 (Round 23).",
+      "checked": "2026-11-30",
+      "until": "2027-01-31"
+    },
+    "date:uae/festivals-and-events-uae:faqs[5].a:2026-12-11": {
+      "reason": "Liwa International Festival 2027, 11 Dec 2026-2 Jan 2027, re-read 2026-11-30 on the Abu Dhabi Media Office release (18 Oct 2026); start date, true until the festival ends.",
+      "checked": "2026-11-30",
+      "until": "2027-01-02"
+    },
+    "date:uae/festivals-and-events-uae:sections[5].paragraphs[2]:2026-12-11": {
+      "reason": "Liwa International Festival 2027, 11 Dec 2026-2 Jan 2027, re-read 2026-11-30 on the Abu Dhabi Media Office release (18 Oct 2026); start date, true until the festival ends.",
+      "checked": "2026-11-30",
+      "until": "2027-01-02"
+    },
+    "date:uae/festivals-and-events-uae:sources[7].supports:2026-12-11": {
+      "reason": "Liwa International Festival 2027, 11 Dec 2026-2 Jan 2027, re-read 2026-11-30 on the Abu Dhabi Media Office release (18 Oct 2026); start date, true until the festival ends.",
+      "checked": "2026-11-30",
+      "until": "2027-01-02"
+    },
+    "date:uae/liwa:faqs[5].a:2026-11-30": {
+      "reason": "Etihad Rail Liwa line re-read 2026-11-30 on the Abu Dhabi Media Office release (27 Nov 2026): Liwa and Madinat Zayed stations welcome passengers from 30 Nov 2026; eight trips daily (four each way) 9 Dec 2026-3 Jan 2027.",
+      "checked": "2026-11-30",
+      "until": "2027-01-03"
+    },
+    "date:uae/liwa:sections[1].paragraphs[3]:2026-11-30": {
+      "reason": "Etihad Rail Liwa line re-read 2026-11-30 on the Abu Dhabi Media Office release (27 Nov 2026): Liwa and Madinat Zayed stations welcome passengers from 30 Nov 2026; eight trips daily (four each way) 9 Dec 2026-3 Jan 2027.",
+      "checked": "2026-11-30",
+      "until": "2027-01-03"
+    },
+    "date:uae/liwa:sources[8].supports:2026-11-30": {
+      "reason": "Etihad Rail Liwa line re-read 2026-11-30 on the Abu Dhabi Media Office release (27 Nov 2026): Liwa and Madinat Zayed stations welcome passengers from 30 Nov 2026; eight trips daily (four each way) 9 Dec 2026-3 Jan 2027.",
+      "checked": "2026-11-30",
+      "until": "2027-01-03"
+    },
+    "date:uae/liwa:sources[16].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/liwa:sources[15].supports:2026-12-04": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/liwa:faqs[5].a:2026-12-09": {
+      "reason": "Etihad Rail Liwa line re-read 2026-11-30 on the Abu Dhabi Media Office release (27 Nov 2026): Liwa and Madinat Zayed stations welcome passengers from 30 Nov 2026; eight trips daily (four each way) 9 Dec 2026-3 Jan 2027.",
+      "checked": "2026-11-30",
+      "until": "2027-01-03"
+    },
+    "date:uae/liwa:sections[1].paragraphs[3]:2026-12-09": {
+      "reason": "Etihad Rail Liwa line re-read 2026-11-30 on the Abu Dhabi Media Office release (27 Nov 2026): Liwa and Madinat Zayed stations welcome passengers from 30 Nov 2026; eight trips daily (four each way) 9 Dec 2026-3 Jan 2027.",
+      "checked": "2026-11-30",
+      "until": "2027-01-03"
+    },
+    "date:uae/liwa:sections[3].paragraphs[1]:2026-12-10": {
+      "reason": "Al Dhafra Festival third stage, Madinat Zayed 3-10 Dec 2026, re-read 2026-11-30 on the Abu Dhabi Media Office release of 6 July 2026.",
+      "checked": "2026-11-30",
+      "until": "2027-01-31"
+    },
+    "date:uae/liwa:sources[19].supports:2026-12-10": {
+      "reason": "Al Dhafra Festival third stage, Madinat Zayed 3-10 Dec 2026, re-read 2026-11-30 on the Abu Dhabi Media Office release of 6 July 2026.",
+      "checked": "2026-11-30",
+      "until": "2027-01-31"
+    },
+    "date:uae/liwa:answer:2026-12-11": {
+      "reason": "Liwa International Festival 2027, 11 Dec 2026-2 Jan 2027, re-read 2026-11-30 on the Abu Dhabi Media Office release (18 Oct 2026); start date, true until the festival ends.",
+      "checked": "2026-11-30",
+      "until": "2027-01-02"
+    },
+    "date:uae/liwa:faqs[4].a:2026-12-11": {
+      "reason": "Liwa International Festival 2027, 11 Dec 2026-2 Jan 2027, re-read 2026-11-30 on the Abu Dhabi Media Office release (18 Oct 2026); start date, true until the festival ends.",
+      "checked": "2026-11-30",
+      "until": "2027-01-02"
+    },
+    "date:uae/liwa:sections[3].paragraphs[1]:2026-12-11": {
+      "reason": "Liwa International Festival 2027, 11 Dec 2026-2 Jan 2027, re-read 2026-11-30 on the Abu Dhabi Media Office release (18 Oct 2026); start date, true until the festival ends.",
+      "checked": "2026-11-30",
+      "until": "2027-01-02"
+    },
+    "date:uae/liwa:sources[3].supports:2026-12-11": {
+      "reason": "Liwa International Festival 2027, 11 Dec 2026-2 Jan 2027, re-read 2026-11-30 on the Abu Dhabi Media Office release (18 Oct 2026); start date, true until the festival ends.",
+      "checked": "2026-11-30",
+      "until": "2027-01-02"
+    },
+    "date:uae/ras-al-khaimah:sources[16].supports:2026-11-30": {
+      "reason": "Source note says the AED 399 offer (to 30 Nov 2026) was not used for the cost; nothing in the text depends on it.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/transport-uae:sections[0].paragraphs[2]:2026-12-09": {
+      "reason": "Etihad Rail Liwa line re-read 2026-11-30 on the Abu Dhabi Media Office release (27 Nov 2026): Liwa and Madinat Zayed stations welcome passengers from 30 Nov 2026; eight trips daily (four each way) 9 Dec 2026-3 Jan 2027.",
+      "checked": "2026-11-30",
+      "until": "2027-01-03"
+    },
+    "date:uae/uae-trip-cost:sources[1].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/uae-trip-cost:sources[2].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/uae-trip-cost:sources[3].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/uae-trip-cost:sources[4].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/uae-trip-cost:sources[5].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/uae-trip-cost:sources[6].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/where-to-stay-uae:sources[10].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/where-to-stay-uae:sources[11].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/where-to-stay-uae:sources[12].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/where-to-stay-uae:sources[13].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/where-to-stay-uae:sources[14].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/where-to-stay-uae:sources[15].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/where-to-stay-uae:sources[16].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/where-to-stay-uae:sources[17].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/where-to-stay-uae:sources[18].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/where-to-stay-uae:sources[2].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/where-to-stay-uae:sources[3].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/where-to-stay-uae:sources[4].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/where-to-stay-uae:sources[5].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/where-to-stay-uae:sources[6].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/where-to-stay-uae:sources[7].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/where-to-stay-uae:sources[8].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    },
+    "date:uae/where-to-stay-uae:sources[9].supports:2026-12-03": {
+      "reason": "Dated price snapshot in a source note (fares or room rates read for those nights on the check day); it records what was read, not a deadline. The figures in the text stay as dated examples; prices are rechecked by tools/prices.py age.",
+      "checked": "2026-11-30",
+      "until": "2027-11-30"
+    }
+  }
 }
