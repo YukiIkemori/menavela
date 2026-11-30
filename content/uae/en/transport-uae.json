@@ -30,7 +30,7 @@
       "paragraphs": [
         "Most trips here combine four modes: the metro inside Dubai, public buses or the train between the emirates, taxis for the last stretch, and a hire car only where buses do not reach. The table gives the public option for each leg of the classic route, its journey time and its one-way fare per person.",
         "| Leg | Public option | One-way fare | Tickets |\n| --- | --- | --- | --- |\n| Around Dubai | Metro Red and Green Lines, tram, buses | AED 3–7.50 on a nol card | Metro ticket offices and machines |\n| Dubai – Abu Dhabi | Bus E101 (Ibn Battuta, about 1 h 45 min) or E100 (Al Ghubaiba, about 2 h 10 min) to Abu Dhabi Main Bus Station | AED 25 on E101, AED 30 on E100 | RTA e-ticket or at the station |\n| Dubai – Abu Dhabi, Al Dhaid, Fujairah | Etihad Rail from Dubai Station (Jumeirah Golf Estates): 57 min to Abu Dhabi, 69 min to Fujairah | From AED 39 (Comfort Class) | Etihad Rail app, website, station machines |\n| Dubai – Sharjah | Bus E308 (Stadium, 23–29 min) and the other E300 routes to Al Jubail Bus Station | AED 12 on E308 | nol card |\n| Dubai – Hatta | Bus H02 (Hatta Express) from Dubai Mall, about 1.5 h | AED 25 | nol card |\n| Dubai – Fujairah | Bus E700 from the e& (Etisalat) bus station, about 2 h | AED 30 | nol card |\n| Dubai – Ras Al Khaimah | RAKTA bus from Union Bus Station, about 2–2.5 h (about 2 h towards Dubai) | AED 30 (AED 27 towards Dubai) | Sayr app |\n| Abu Dhabi – Al Ain | Capital Express CX90, hourly, about 160 km | AED 30 regular, AED 40 premium | At the bus station |",
-        "Etihad Rail's network is still growing. Liwa Station and Madinat Zayed Station open to passengers on 30 November 2026, and Abu Dhabi to Liwa takes about one hour and 20 minutes. From 9 December 2026 to 3 January 2027, four trains run each way a day on the Liwa line; for other dates, see the live schedule on Etihad Rail's website. The other Al Dhafra stations are due in early January 2027, and Sharjah Station on 30 March 2027. Until Sharjah Station opens, take the bus between Dubai and Sharjah."
+        "Etihad Rail's network is still growing. Liwa Station and Madinat Zayed Station opened to passengers on 30 November 2026, and Abu Dhabi to Liwa takes about one hour and 20 minutes. From 9 December 2026 to 3 January 2027, four trains run each way a day on the Liwa line; for other dates, see the live schedule on Etihad Rail's website. The other Al Dhafra stations are due in early January 2027, and Sharjah Station on 30 March 2027. Until Sharjah Station opens, take the bus between Dubai and Sharjah."
       ],
       "asOf": "2026-11-28"
     },
@@ -150,7 +150,7 @@
     "health-and-safety-uae"
   ],
   "publishedAt": "2026-11-28",
-  "modifiedAt": "2026-11-28",
+  "modifiedAt": "2026-11-30",
   "sources": [
     {
       "label": "Dubai Airports: metro at DXB",
@@ -336,7 +336,7 @@
       "label": "Abu Dhabi Media Office: Etihad Rail's Liwa and Madinat Zayed stations (27 November 2026)",
       "url": "https://www.mediaoffice.abudhabi/en/transport/hamdan-bin-zayed-in-the-presence-of-theyab-bin-mohamed-bin-zayed-inaugurates-etihad-rails-liwa-and-madinat-zayed-stations-in-al-dhafra-region/",
       "supports": "Liwa and Madinat Zayed stations welcome passengers from 30 November 2026; eight trips daily to and from Liwa Station (four outbound, four return) between 9 December 2026 and 3 January 2027; Abu Dhabi to Liwa approximately one hour and 20 minutes; remaining Al Dhafra stations set to open in early January 2027.",
-      "checkedOn": "2026-11-28"
+      "checkedOn": "2026-11-30"
     },
     {
       "label": "RTA: Dubai Metro project (Red and Green lines)",
@@ -401,7 +401,7 @@
       "Consistency sweep (Claude, 2026-11-28): AED 25 on E100/E101/E102/E201 now stated as Abu Dhabi Mobility's fare for the ride back to Dubai (answer, sections[4].paragraphs[0], FAQ 1, booking-order bullet), per the edition decision; Etihad Rail Abu Dhabi–Dubai 57 minutes and Dubai–Fujairah 69 minutes added (visitabudhabi.ae, as abu-dhabi and fujairah-and-east-coast); E700 AED 30 added (RTA Wojhati, as fujairah-and-east-coast). Notes 3, 6 and 7 superseded and removed or trimmed.",
       "Reviewed by Claude (Opus, menavela-review-english) on 2026-11-28: independent audit and sample, blind editor contracts, fix packets, consistency sync, offer check (Viator by search snippets only; viator.com not opened), photo check and fixes, checklist checkers and a second fix round; booking-critical items fixed or given a reader step where no official page exists. Open polish items are listed in docs/editions/uae.md. Blocked or unreadable, never got around: louvreabudhabi.ae and zayednationalmuseum.ae (403), visitdubai.com (403), salik.ae (Cloudflare), zayedinternationalairport.ae (Cloudflare), qasralwatan.ae and etihadrail.ae (JavaScript only), u.ae (connection reset; saved copies used)."
     ],
-    "factCheckedOn": "2026-11-28",
+    "factCheckedOn": "2026-11-30",
     "photosApprovedOn": "2026-11-28",
     "offersCheckedOn": "2026-11-28"
   },
