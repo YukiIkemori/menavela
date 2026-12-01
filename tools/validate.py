@@ -719,6 +719,13 @@ def check_dist(origin, published, live, retired_urls, cal_langs=(), entry_langs=
             err(f'{where}: names another sister site outside the sister block: {leftover}')
         if code in SISTER_LANGS and f'href="https://asiavela.com/{code}/"' not in html: err(f'{where}: no sister-site link to AsiaVela')
         if code in SISTER_LANGS and 'href="https://latamvela.com/' not in html: err(f'{where}: no sister-site link to LatamVela')
+        # Guide cards (external review, 2 December 2026): every cover photo has an alt, and two different guides never share
+        # one photo on a page (a stand-in country photo once showed Oaxaca on the Tulum and Bacalar cards, uncredited).
+        covers = re.findall(r'<a class="guide-card" href="([^"]+)"><div class="guide-card-cover"><img src="([^"]+)"[^>]*?\balt="([^"]*)"', html)
+        for href, src, alt in covers:
+            if not alt.strip(): err(f'{where}: guide card {href} has a photo with an empty alt')
+        for src in sorted({s for _, s, _ in covers if len({h for h, s2, _ in covers if s2 == s}) > 1}):
+            err(f'{where}: one photo on several guide cards: {src}')
         robots_meta = p.meta.get('robots', '')
         robots_by_url[origin + rel] = robots_meta
         hidden_country = path_parts[1] if len(path_parts) > 1 and path_parts[1] in HIDDEN_COUNTRIES else None

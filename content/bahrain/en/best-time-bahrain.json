@@ -27,7 +27,7 @@
     {
       "title": "Winter and the shoulder months",
       "paragraphs": [
-        "In Manama the World Meteorological Organization’s 1961–1990 averages give a daily maximum of 20°C in January, 24.7°C in March and 29.2°C in April. These historical figures describe the seasonal change rather than the forecast for an appointment. Winter rain can occasionally bring flash flooding, so check local conditions after heavy rain."
+        "At Bahrain International Airport, beside Manama, the World Meteorological Organization’s 1991–2020 climate normals give a mean daily maximum of 20.7°C in January, 25.5°C in March and 30.6°C in April. These historical figures describe the seasonal change rather than the forecast for an appointment. Winter rain can occasionally bring flash flooding, so check local conditions after heavy rain."
       ],
       "asOf": "2026-11-29"
     },
@@ -76,10 +76,10 @@
   ],
   "sources": [
     {
-      "label": "World Meteorological Organization, Bahrain/Manama climate normals",
-      "url": "https://worldweather.wmo.int/en/json/220_en.json",
-      "supports": "Monthly average daily maxima for 1961–1990 supplied by Bahrain Meteorological Services.",
-      "checkedOn": "2026-11-29"
+      "label": "World Meteorological Organization, 1991–2020 climate normals, Bahrain International Airport",
+      "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/Bahrain/CSV/BahrainInternationalAirport_41150.csv",
+      "supports": "Monthly mean daily maxima for 1991–2020 at Bahrain International Airport, submitted to the WMO by Bahrain’s meteorological service.",
+      "checkedOn": "2026-12-01"
     },
     {
       "label": "UK FCDO, Bahrain safety and security",
@@ -125,7 +125,7 @@
     }
   ],
   "publishedAt": "2026-11-29",
-  "modifiedAt": "2026-11-29",
+  "modifiedAt": "2026-12-01",
   "review": {
     "status": "drafted",
     "notes": [
