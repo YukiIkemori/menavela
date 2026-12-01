@@ -154,7 +154,7 @@ LANGTAG = {'no': 'nb', 'pt': 'pt-PT'}
 # Sister sites (footer block). The last field lists the languages that are live (indexed) there; update it when LatamVela
 # publishes a translated language (latamvela site/country-policy.json liveLanguages).
 SISTER_SITES = (('asiavela', 'asiavela.com', 'Asia', set(LANGS)), ('menavela', 'menavela.com', 'Mena', set(LANGS)),
-                ('latamvela', 'latamvela.com', 'Latam', {'en'}))
+                ('latamvela', 'latamvela.com', 'Latam', set(LANGS)))
 # hreflang: plain "pt" so Brazilian and other Portuguese searchers match too (2026-11-11 SEO audit); html lang stays pt-PT.
 HREFLANG = {**LANGTAG, 'pt': 'pt'}
 MONTHS = {
