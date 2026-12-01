@@ -133,36 +133,6 @@
     "address": "Queen Alia International Airport, Amman, Jordan",
     "onward": "The Sariyah Airport Express bus goes to the North Amman Bus Station, Royal Jordanian's City Terminal Shuttle to 7th Circle for JOD 4 (for its own passengers), and taxis and app cars leave from outside arrivals; hire cars from the arrivals hall join the Desert Highway south directly."
   },
-  "tripNeeds": [
-    {
-      "need": "transfer",
-      "text": "A private car from Queen Alia Airport to your hotel in Wadi Musa, for an arrival without a hire car.",
-      "viator": "affiliate-jordan-airport-petra"
-    },
-    {
-      "need": "transfer",
-      "text": "A private transfer from Amman to Petra, if you would rather not take the early JETT coach.",
-      "viator": "affiliate-jordan-amman-petra"
-    }
-  ],
-  "offers": [
-    {
-      "id": "affiliate-jordan-airport-petra",
-      "title": "Amman Airport to Petra Private One-Way Transfer",
-      "url": "https://www.viator.com/tours/Amman/Private-Transfer-Queen-Alia-International-Airport-To-Petra/d5503-137311P2",
-      "location": "Queen Alia International Airport",
-      "fit": "A private one-way car from Queen Alia International Airport to Petra, the drive the airport section describes, in place of a hire car on arrival day.",
-      "type": "transfer"
-    },
-    {
-      "id": "affiliate-jordan-amman-petra",
-      "title": "Private Transfer from Amman to Petra (Wadi Musa)",
-      "url": "https://www.viator.com/tours/Amman/Private-Transfer-from-Amman-to-Petra-Wadi-Musa/d5503-39670P19",
-      "location": "Amman",
-      "fit": "A private car from Amman to Wadi Musa, an alternative to the 06:30 JETT coach that leaves when you choose.",
-      "type": "transfer"
-    }
-  ],
   "cta": "Decide between a hire car and the JETT coach first, then book the Rum Bus, a taxi or a camp transfer for Wadi Rum, and the Dead Sea leg.",
   "related": [
     "first-trip-jordan",

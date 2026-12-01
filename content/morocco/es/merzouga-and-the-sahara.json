@@ -8,7 +8,7 @@
  "description": "Cómo planificar una noche en las dunas del Erg Chebbi: excursiones desde Marrakech o Fez, campamentos, paseo en camello, Khamlia, Rissani y los mejores meses.",
  "searchIntent": "Planificar una noche en un campamento en Merzouga y el Erg Chebbi: excursiones desde Marrakech o Fez, campamentos, paseos en camello, Khamlia, Rissani y la mejor temporada",
  "intro": "Merzouga es el pueblo al borde del Erg Chebbi, el gran mar de dunas del sureste de Marruecos, y el lugar clásico para pasar una noche en el Sáhara. Las dunas se alzan anaranjadas y rosadas sobre la llanura pedregosa y cambian de color según la hora. Al atardecer, una fila de camellos se adentra en ellas, y la noche en un campamento de jaimas nómadas termina con el sol saliendo sobre la arena. Llegar hasta allí es la verdadera decisión: Merzouga está a muchas horas de coche de Marrakech o de Fez, así que la noche en el desierto condiciona toda la ruta.",
- "answer": "Prevé al menos una noche en un campamento en las dunas del Erg Chebbi, al que se llega en camello o en 4x4 desde Merzouga. Calcula tres días: el viaje clásico es una excursión de 3 días entre Fez y Marrakech, en cualquiera de los dos sentidos, y las ofertas de abajo son dos de ellas. La excursión compartida de tres días de Fez a Marrakech que presupuesta nuestra guía de costes del viaje se anuncia en TourRadar a USD 274 por persona. Una noche en un campamento reservada por separado va desde USD 99 la noche por una jaima en Madu Premium Camp hasta EUR 375 la noche con cena y desayuno en el campamento principal de Merzouga Luxury Desert Camps. Reserva primero la excursión o el campamento: esa reserva fija las fechas de toda la ruta. Ve entre octubre y abril: el verano es extremadamente caluroso y las noches de invierno son frías. Merzouga y sus campamentos en el desierto están dentro de la franja de 20 km a lo largo de la frontera argelina donde Canadá desaconseja todo viaje; otros gobiernos trazan sus propias líneas, así que consulta las recomendaciones de tu propio gobierno y tu seguro de viaje antes de reservar.",
+ "answer": "Prevé al menos una noche en un campamento en las dunas del Erg Chebbi, al que se llega en camello o en 4x4 desde Merzouga. Calcula tres días: el viaje clásico es una excursión de 3 días entre Fez y Marrakech, en cualquiera de los dos sentidos. La excursión compartida de tres días de Fez a Marrakech que presupuesta nuestra guía de costes del viaje se anuncia en TourRadar a USD 274 por persona. Una noche en un campamento reservada por separado va desde USD 99 la noche por una jaima en Madu Premium Camp hasta EUR 375 la noche con cena y desayuno en el campamento principal de Merzouga Luxury Desert Camps. Reserva primero la excursión o el campamento: esa reserva fija las fechas de toda la ruta. Ve entre octubre y abril: el verano es extremadamente caluroso y las noches de invierno son frías. Merzouga y sus campamentos en el desierto están dentro de la franja de 20 km a lo largo de la frontera argelina donde Canadá desaconseja todo viaje; otros gobiernos trazan sus propias líneas, así que consulta las recomendaciones de tu propio gobierno y tu seguro de viaje antes de reservar.",
  "duration": "1–2 noches en Merzouga, al menos una de ellas en un campamento en el desierto",
  "base": "Un campamento en las dunas del Erg Chebbi, o un hotel kasbah en Merzouga o Hassilabied",
  "season": "De octubre a abril es la mejor época para el desierto; el verano es extremadamente caluroso y las noches de invierno son frías.",
@@ -51,7 +51,7 @@
   {
    "title": "Cómo llegar a Merzouga en excursión, en coche o en autobús",
    "paragraphs": [
-    "Una excursión reservada es la forma más sencilla de ir. Incluye el conductor, el paseo en camello y la noche en el campamento con cena y desayuno. La otra noche es en la parada que fije el operador: un hotel por el camino o una segunda noche en el campamento. Las excursiones compartidas van en un minibús con otros viajeros; las privadas te permiten elegir tus propias paradas. Las dos ofertas de abajo cubren las rutas clásicas, una desde Fez y otra desde Marrakech, y ambas terminan en la otra ciudad.",
+    "Una excursión reservada es la forma más sencilla de ir. Incluye el conductor, el paseo en camello y la noche en el campamento con cena y desayuno. La otra noche es en la parada que fije el operador: un hotel por el camino o una segunda noche en el campamento. Las excursiones compartidas van en un minibús con otros viajeros; las privadas te permiten elegir tus propias paradas.",
     "Con tu propio coche, ve hacia el sur desde Fez por el Medio Atlas pasando por Azrou y Midelt, y después por Errachidia y Erfoud, o hacia el este desde Ouarzazate por las gargantas del Dadès y del Todra. Los puntos de encuentro de los campamentos están en el pueblo, y sus 4x4 o sus camellos te llevan desde allí hasta las dunas. Nuestra [guía de transporte](morocco/transport-morocco) trata el alquiler de coches y la conducción en Marruecos.",
     "Los autocares de largo recorrido son la alternativa lenta a una excursión o un coche. CTM llega a Erfoud y Errachidia, al norte de las dunas; para los horarios y las tarifas de los autocares a Erfoud, Rissani o Merzouga, busca en CTM en ctm.ma y en Supratours en supratours.ma. Si llegas en autocar, un operador local del pueblo puede organizarte el paseo en camello y el campamento. Fez y Marrakech son las puertas de entrada habituales en avión, y el viaje por carretera desde cualquiera de las dos forma parte del recorrido."
    ]
@@ -126,18 +126,6 @@
   {
    "name": "Pueblo de Merzouga",
    "note": "El pueblo al borde de las dunas, donde los campamentos recogen a sus huéspedes para el trayecto en camello o en 4x4."
-  }
- ],
- "offers": [
-  {
-   "title": "Excursión de 3 días por el desierto de Fez a Marrakech con 2 noches en Merzouga",
-   "location": "Fez",
-   "fit": "Empieza en Fez y termina en Marrakech, con las dos noches en Merzouga, como dice su título, en lugar de una noche en la carretera hacia el oeste."
-  },
-  {
-   "title": "Excursión compartida de 3 días de Marrakech a Fez por el desierto de Merzouga",
-   "location": "Marrakech",
-   "fit": "Una excursión compartida en minibús que empieza en Marrakech y termina en Fez, con una noche en el desierto del Erg Chebbi."
   }
  ],
  "sources": [

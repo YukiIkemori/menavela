@@ -5,6 +5,11 @@ description: Take a reviewed MenaVela country edition live - 301 redirects for o
 
 # Publish an edition
 
+> **Stay22 only (Yuki, 1 December 2026).** Viator, GetYourGuide, Klook and 12Go were removed from the site, its
+> tools and its policy pages. Skip every step below about Viator offers, GetYourGuide or Klook searches, Klook
+> tickets or eSIMs and 12Go routes; write no `offers` or `searchQuery`, and never point the body at a tour "below".
+> `validate.py` rejects them. The only booking boxes are the generated Stay22 ones.
+
 Publishing is outward-facing: do it only when Yuki has asked for it, and only after the reviews
 (`docs/editions/<country>.md` stage `translation-reviewed`, or `english-reviewed` for an
 English-only launch that Yuki approved).

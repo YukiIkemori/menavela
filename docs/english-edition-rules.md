@@ -226,6 +226,11 @@ A guide is not finished until it answers the questions that change a booking.
 
 ## 9. Hotel box, food box, offers
 
+- **Stay22 only (Yuki, 1 December 2026).** Viator offers, GetYourGuide and Klook searches, Klook ticket and eSIM
+  boxes and 12Go route boxes were removed from every guide, tool and policy page (`site/klook.json` and
+  `site/twelvego.json` deleted, `offers` removed from every guide and overlay). Quick picks, trip needs and every
+  booking box are Stay22 only; do not write `offers`, `searchQuery` or non-stay `tripNeeds`, and do not refer in
+  the body to a tour or ticket "below". The older rules about those partners further down are kept for history only.
 - `hotelBases` are the areas the article itself discusses. Set `staySection` to the index of
   the section about where to sleep, so the box follows it.
   *Happened:* a Bangkok budget explanation was interrupted by Chiang Mai and Hua Hin hotel

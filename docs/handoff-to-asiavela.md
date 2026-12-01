@@ -91,15 +91,13 @@
 
 ## 6. アフィリエイトと計測
 
+**2026-12-01 からアフィリエイトは Stay22 のみ（ユウキ決定）。** Viator・GetYourGuide・Klook（eSIM を含む）・12Go は全ページ・ツール・規約から外した。`offers`、`site/klook.json`、`site/twelvego.json` は無い。validate.py が Stay22 以外の sponsored リンクを拒否する。以後のサイトも Stay22 のみで作る。
+
 `site/partners.json`：
 
 | 項目 | 値 | メモ |
 |---|---|---|
 | Stay22 | `mononippon`（AsiaVela と共用） | menavela.com と www を Stay22 の Domains に追加済み。ページスクリプト（letmeallez.js）は使わない |
-| Viator | pid P00322438 / mcid 42383（共用） | アカウントの Website 欄は1つだけ。そのままでよい（ユウキ） |
-| GetYourGuide | KQFKPP4（共用） | 同上、そのままでよい |
-| Klook | **145553（MenaVela 専用のサイト別 AID）** | 2026-11-29 発行。AsiaVela の AID ではない |
-| 12Go | 17390758（共用） | ユウキが自分で申請済み |
 | GA4 | G-XRPPKHWFHE（プロパティ 566099608、MenaVela 専用） | |
 | Clarity | zkz1h6m82a（MenaVela 専用） | 同意ボックスで Clarity 個別のオプトイン後にだけ読み込む（AsiaVela と同じ） |
 
@@ -145,7 +143,6 @@
 |---|---|
 | エジプト観光ビザ料金（2027-01-01〜） | 報道がばらばら（$33／新設$15／$45）、公式ページなし。記事は「未確認の報道」の一文のみ。確定したら入国・旅程・費用ガイドを書き直す（notice 追加だけでは足りない） |
 | トルコ 2027 博物館料金 | List I（多くは 2027-04-01〜）は反映済み。Museum Pass と共通券（List II/III）は未入手。記事は「その時点のパス料金と比べて」と書いてある |
-| Viator の商品 | スクリプトは 403。**商品の生存確認は未実施**。月次で数件をブラウザで抜き取り確認。弱い根拠（URL の slug だけ）の商品は外す方針 |
 | ワディラム入場料 | JOD 5（観光省）に統一済み（PR #51）。出典メモには業者サイトの JOD 7 も残している。料金改定に注意 |
 | ギザの開門時刻 | 07:00 と 08:00 で公式ページが食い違い。記事は egymonuments.com で確認するよう書いてある |
 | Jordan Pass の有効期間 | 2026-04-02 官報で入国から3か月に短縮。記事は有効期間をまだ書いていない |
@@ -170,7 +167,7 @@
 ## 12. 引き継ぐ側への提案（最初にやるとよいこと）
 
 1. このリポジトリを AsiaVela プロジェクトのリポジトリに追加する（MenaVela プロジェクトの共有フォルダやメモリは向こうから見えないので、事実はすべてこの文書とリポジトリにある前提）。
-2. AsiaVela と同じ「見守りスレッド」（毎日・毎週・毎月のタスク）に menavela を加える：週次の freshness Issue、月次の maintenance レポート、Viator の抜き取り確認。
+2. AsiaVela と同じ「見守りスレッド」（毎日・毎週・毎月のタスク）に menavela を加える：週次の freshness Issue、月次の maintenance レポート。
 3. Bing の確認が通っていれば、IndexNow の全 URL 送信を一度提案する。
 4. エジプトのビザ料金とトルコ Museum Pass は年明け前後に公式ページを確認する。
-5. 混同防止：AsiaVela と MenaVela でアフィリエイト ID は共用だが、**Klook・GA4・Clarity は別**。`partners.json` を AsiaVela からコピーし直さない。
+5. 混同防止：AsiaVela と MenaVela で Stay22 の ID は共用だが、**GA4・Clarity は別**。`partners.json` を AsiaVela からコピーし直さない。

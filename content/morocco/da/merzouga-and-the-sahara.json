@@ -8,7 +8,7 @@
  "description": "Sådan planlægger du en nat i klitterne i Erg Chebbi: ture fra Marrakech eller Fès, ørkenlejre, kamelturen, Khamlia, Rissani og de bedste måneder.",
  "searchIntent": "Planlæg en nat i en ørkenlejr i Merzouga og Erg Chebbi: ture fra Marrakech eller Fès, lejre, kamelture, Khamlia, Rissani og den bedste sæson",
  "intro": "Merzouga er landsbyen i udkanten af Erg Chebbi, det store hav af sandklitter i det sydøstlige Marokko, og det klassiske sted for en nat i Sahara. Klitterne rejser sig orange og rosa over den stenede slette og skifter farve med timerne. Ved solnedgang går en række kameler ind mellem dem, og natten i en lejr af nomadetelte slutter med, at solen står op over sandet. Det er vejen derud, der er den egentlige beslutning: Merzouga ligger en lang køretur fra Marrakech eller Fès, så natten i ørkenen former hele ruten.",
- "answer": "Planlæg mindst én nat i en lejr i klitterne i Erg Chebbi, som du når på kamel eller i 4x4 fra Merzouga. Sæt tre dage af: den klassiske rejse er en 3-dages tur mellem Fès og Marrakech i den ene eller den anden retning, og tilbuddene nedenfor er to af dem. Den delte 3-dages tur fra Fès til Marrakech, som vores guide til rejsens pris budgetterer med, er opgivet på TourRadar til USD 274 pr. person. En nat i en lejr bestilt for sig koster fra USD 99 pr. nat for et telt i Madu Premium Camp til EUR 375 pr. nat med middag og morgenmad i hovedlejren hos Merzouga Luxury Desert Camps. Bestil turen eller lejren først: den bestilling fastlægger datoerne for hele ruten. Tag af sted mellem oktober og april: sommeren er ekstremt varm, og vinternætterne er kolde. Merzouga og dens ørkenlejre ligger inden for bæltet på 20 km langs grænsen til Algeriet, hvor Canada fraråder alle rejser; andre regeringer trækker deres egne linjer, så tjek din egen regerings rejsevejledning og din rejseforsikring, før du bestiller.",
+ "answer": "Planlæg mindst én nat i en lejr i klitterne i Erg Chebbi, som du når på kamel eller i 4x4 fra Merzouga. Sæt tre dage af: den klassiske rejse er en 3-dages tur mellem Fès og Marrakech i den ene eller den anden retning. Den delte 3-dages tur fra Fès til Marrakech, som vores guide til rejsens pris budgetterer med, er opgivet på TourRadar til USD 274 pr. person. En nat i en lejr bestilt for sig koster fra USD 99 pr. nat for et telt i Madu Premium Camp til EUR 375 pr. nat med middag og morgenmad i hovedlejren hos Merzouga Luxury Desert Camps. Bestil turen eller lejren først: den bestilling fastlægger datoerne for hele ruten. Tag af sted mellem oktober og april: sommeren er ekstremt varm, og vinternætterne er kolde. Merzouga og dens ørkenlejre ligger inden for bæltet på 20 km langs grænsen til Algeriet, hvor Canada fraråder alle rejser; andre regeringer trækker deres egne linjer, så tjek din egen regerings rejsevejledning og din rejseforsikring, før du bestiller.",
  "duration": "1–2 nætter i Merzouga, mindst én af dem i en ørkenlejr",
  "base": "En lejr i klitterne i Erg Chebbi eller et kasbah-hotel i Merzouga eller Hassilabied",
  "season": "Oktober til april er den bedste tid til ørkenen; sommeren er ekstremt varm, og vinternætterne er kolde.",
@@ -51,7 +51,7 @@
   {
    "title": "Til Merzouga med tur, bil eller bus",
    "paragraphs": [
-    "En bestilt tur er den enkleste måde at komme derud på. Den omfatter chaufføren, kamelturen og natten i lejren med middag og morgenmad. Den anden nat er ved det stop, som arrangøren fastsætter: et hotel undervejs eller en anden nat i lejren. Delte ture kører i en minibus med andre rejsende; private ture lader dig selv bestemme stoppene. De to tilbud nedenfor dækker de klassiske ruter, en fra Fès og en fra Marrakech, og begge slutter i den anden by.",
+    "En bestilt tur er den enkleste måde at komme derud på. Den omfatter chaufføren, kamelturen og natten i lejren med middag og morgenmad. Den anden nat er ved det stop, som arrangøren fastsætter: et hotel undervejs eller en anden nat i lejren. Delte ture kører i en minibus med andre rejsende; private ture lader dig selv bestemme stoppene.",
     "I egen bil kører du sydpå fra Fès over Mellematlas via Azrou og Midelt og derefter gennem Errachidia og Erfoud eller østpå fra Ouarzazate via Dades- og Todra-kløfterne. Lejrenes mødesteder ligger i landsbyen, og deres 4x4-biler eller kameler tager dig videre ind i klitterne. Vores [transportguide](morocco/transport-morocco) gennemgår billeje og bilkørsel i Marokko.",
     "Fjernbusser er det langsomme alternativ til en tur eller en bil. CTM betjener Erfoud og Errachidia nord for klitterne; for bustider og priser til Erfoud, Rissani eller Merzouga skal du søge hos CTM på ctm.ma og Supratours på supratours.ma. Hvis du kommer med bus, kan en lokal arrangør i landsbyen arrangere kamelturen og lejren. Fès og Marrakech er de sædvanlige indgangsbyer med fly, og køreturen fra begge byer er en del af rejsen."
    ]
@@ -126,18 +126,6 @@
   {
    "name": "Landsbyen Merzouga",
    "note": "Landsbyen i udkanten af klitterne, hvor lejrene møder deres gæster til turen ind på kamel eller i 4x4."
-  }
- ],
- "offers": [
-  {
-   "title": "3-dages ørkentur fra Fès til Marrakech med 2 nætter i Merzouga",
-   "location": "Fès",
-   "fit": "Starter i Fès og slutter i Marrakech med begge nætter i Merzouga, som titlen siger, i stedet for en nat på vejen vestpå."
-  },
-  {
-   "title": "Delt 3-dages tur fra Marrakech til Fès via Merzouga-ørkenen",
-   "location": "Marrakech",
-   "fit": "En delt minibustur, der starter i Marrakech og slutter i Fès, med en nat i ørkenen ved Erg Chebbi."
   }
  ],
  "sources": [

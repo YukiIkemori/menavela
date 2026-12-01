@@ -48,7 +48,6 @@ def audit(country):
         if len(a.get('keywords', [])) < 3: add(s, 'keywords-few', str(len(a.get('keywords', []))))
         if len(a.get('faqs', [])) < 4: add(s, 'faqs-few', str(len(a.get('faqs', []))))
         if len(a.get('related', [])) < 3: add(s, 'related-few', str(len(a.get('related', []))))
-        if not a.get('offers'): add(s, 'offers-none', '')
     # Several articles in one country chasing the same main keyword compete with each other.
     main = collections.defaultdict(list)
     for s, a in arts.items():

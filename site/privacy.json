@@ -1,5 +1,5 @@
 {
-  "updatedOn": "2026-11-21",
+  "updatedOn": "2026-12-01",
   "companyAddress": "KS Floor, 5F, Resona Kudan Building, 1-5-6 Kudanminami, Chiyoda-ku, Tokyo 102-0074, Japan",
   "sources": [
     {
@@ -86,24 +86,6 @@
       ],
       "providerPolicy": true,
       "providerName": "Stay22"
-    },
-    {
-      "id": "viator-privacy",
-      "url": "https://www.viator.com/support/privacyPolicy",
-      "checkedOn": "2026-10-24",
-      "method": "tools/readpage.py; readable official privacy notice, no product-page bypass",
-      "effectiveDate": "2026-06-30",
-      "quotes": [
-        "Viator, Inc. owns and operates a service that enables users to research, find, and book travel experiences worldwide.",
-        "Some information we collect passively; for example, with our servers or with cookies or other similar tracking technologies."
-      ],
-      "limit": "Describes Viator services, not cookies established on MenaVela before a click.",
-      "label": "Viator privacy and cookies statement",
-      "fields": [
-        "langs.*.sections[id=partners].paragraphs[0]"
-      ],
-      "providerPolicy": true,
-      "providerName": "Viator"
     },
     {
       "id": "firebase-privacy",
@@ -215,9 +197,9 @@
         },
         {
           "id": "partners",
-          "title": "Stay22, Viator, GetYourGuide, Klook and 12Go",
+          "title": "Stay22",
           "paragraphs": [
-            "Accommodation and flight buttons open Stay22 links; experience buttons open Viator, GetYourGuide or Klook. Our pages do not load scripts from Stay22, Viator, GetYourGuide or Klook; these providers receive data when you open one of their links. Affiliate links include identifiers for the article, language and link position. These providers apply their own privacy and booking terms. We may earn a commission when you book through a marked link. Route buttons for buses, trains and ferries open 12Go, which also receives data when you open its links and applies its own terms."
+            "Accommodation and flight buttons open Stay22 links. Our pages do not load scripts from Stay22; Stay22 receives data when you open one of its links. Affiliate links include identifiers for the article, language and link position. Stay22 and the booking sites it opens apply their own privacy and booking terms. We may earn a commission when you book through a marked link."
           ]
         },
         {
@@ -293,9 +275,9 @@
         },
         {
           "id": "partners",
-          "title": "Stay22, Viator, GetYourGuide, Klook und 12Go",
+          "title": "Stay22",
           "paragraphs": [
-            "Die Schaltflächen für Unterkünfte und Flüge öffnen Stay22-Links, die Schaltflächen für Erlebnisse öffnen Viator, GetYourGuide oder Klook. Unsere Seiten laden keine Skripte von Stay22, Viator, GetYourGuide oder Klook; diese Anbieter erhalten Daten, wenn Sie einen ihrer Links öffnen. Affiliate-Links enthalten Kennungen für Artikel, Sprache und Linkposition. Diese Anbieter wenden ihre eigenen Datenschutz- und Buchungsbedingungen an. Wenn Sie über einen gekennzeichneten Link buchen, erhalten wir möglicherweise eine Provision. Schaltflächen für Bus-, Zug- und Fährstrecken öffnen 12Go; auch 12Go erhält Daten, wenn Sie einen seiner Links öffnen, und wendet eigene Bedingungen an."
+            "Die Schaltflächen für Unterkünfte und Flüge öffnen Stay22-Links. Unsere Seiten laden keine Skripte von Stay22; Stay22 erhält Daten, wenn Sie einen seiner Links öffnen. Affiliate-Links enthalten Kennungen für Artikel, Sprache und Linkposition. Stay22 und die Buchungsseiten, die es öffnet, wenden ihre eigenen Datenschutz- und Buchungsbedingungen an. Wenn Sie über einen gekennzeichneten Link buchen, erhalten wir möglicherweise eine Provision."
           ]
         },
         {
@@ -371,9 +353,9 @@
         },
         {
           "id": "partners",
-          "title": "Stay22, Viator, GetYourGuide, Klook et 12Go",
+          "title": "Stay22",
           "paragraphs": [
-            "Les boutons d’hébergement et de vol ouvrent des liens Stay22 ; les boutons d’activités ouvrent Viator, GetYourGuide ou Klook. Nos pages ne chargent aucun script de Stay22, de Viator, de GetYourGuide ni de Klook ; ces prestataires reçoivent des données lorsque vous ouvrez l’un de leurs liens. Les liens affiliés contiennent des identifiants pour l’article, la langue et la position du lien. Ces prestataires appliquent leurs propres conditions de confidentialité et de réservation. Nous pouvons percevoir une commission lorsque vous réservez via un lien signalé. Les boutons de trajets en bus, train et ferry ouvrent 12Go, qui reçoit aussi des données lorsque vous ouvrez l’un de ses liens et applique ses propres conditions."
+            "Les boutons d’hébergement et de vol ouvrent des liens Stay22. Nos pages ne chargent aucun script de Stay22 ; Stay22 reçoit des données lorsque vous ouvrez l’un de ses liens. Les liens affiliés contiennent des identifiants pour l’article, la langue et la position du lien. Stay22 et les sites de réservation qu’il ouvre appliquent leurs propres conditions de confidentialité et de réservation. Nous pouvons percevoir une commission lorsque vous réservez via un lien signalé."
           ]
         },
         {
@@ -449,9 +431,9 @@
         },
         {
           "id": "partners",
-          "title": "Stay22, Viator, GetYourGuide, Klook e 12Go",
+          "title": "Stay22",
           "paragraphs": [
-            "I pulsanti per alloggi e voli aprono link di Stay22; quelli per le esperienze aprono Viator, GetYourGuide o Klook. Le nostre pagine non caricano script di Stay22, di Viator, di GetYourGuide o di Klook; questi fornitori ricevono dati quando aprite uno dei loro link. I link di affiliazione contengono identificativi per articolo, lingua e posizione del link. Questi fornitori applicano le proprie condizioni di privacy e di prenotazione. Possiamo ricevere una commissione quando prenotate tramite un link contrassegnato. I pulsanti per tratte in autobus, treno e traghetto aprono 12Go, che riceve anch’esso dati quando aprite uno dei suoi link e applica le proprie condizioni."
+            "I pulsanti per alloggi e voli aprono link di Stay22. Le nostre pagine non caricano script di Stay22; Stay22 riceve dati quando aprite uno dei suoi link. I link di affiliazione contengono identificativi per articolo, lingua e posizione del link. Stay22 e i siti di prenotazione che apre applicano le proprie condizioni di privacy e di prenotazione. Possiamo ricevere una commissione quando prenotate tramite un link contrassegnato."
           ]
         },
         {
@@ -527,9 +509,9 @@
         },
         {
           "id": "partners",
-          "title": "Stay22, Viator, GetYourGuide, Klook y 12Go",
+          "title": "Stay22",
           "paragraphs": [
-            "Los botones de alojamiento y vuelos abren enlaces de Stay22; los de experiencias abren Viator, GetYourGuide o Klook. Nuestras páginas no cargan scripts de Stay22, de Viator, de GetYourGuide ni de Klook; estos proveedores reciben datos cuando abres uno de sus enlaces. Los enlaces de afiliado incluyen identificadores del artículo, el idioma y la posición del enlace. Estos proveedores aplican sus propias condiciones de privacidad y reserva. Podemos recibir una comisión cuando reservas a través de un enlace señalado. Los botones de rutas en autobús, tren y ferri abren 12Go, que también recibe datos cuando abres uno de sus enlaces y aplica sus propias condiciones."
+            "Los botones de alojamiento y vuelos abren enlaces de Stay22. Nuestras páginas no cargan scripts de Stay22; Stay22 recibe datos cuando abres uno de sus enlaces. Los enlaces de afiliado incluyen identificadores del artículo, el idioma y la posición del enlace. Stay22 y los sitios de reserva que abre aplican sus propias condiciones de privacidad y reserva. Podemos recibir una comisión cuando reservas a través de un enlace señalado."
           ]
         },
         {
@@ -605,9 +587,9 @@
         },
         {
           "id": "partners",
-          "title": "Stay22, Viator, GetYourGuide, Klook och 12Go",
+          "title": "Stay22",
           "paragraphs": [
-            "Knapparna för boende och flyg öppnar Stay22-länkar; knapparna för upplevelser öppnar Viator, GetYourGuide eller Klook. Våra sidor laddar inga skript från Stay22, Viator, GetYourGuide eller Klook; leverantörerna tar emot uppgifter när du öppnar någon av deras länkar. Affiliatelänkar innehåller identifierare för artikel, språk och länkens placering. Leverantörerna tillämpar sina egna villkor för integritet och bokning. Vi kan få provision när du bokar via en märkt länk. Knapparna för buss-, tåg- och färjesträckor öppnar 12Go, som också tar emot uppgifter när du öppnar någon av dess länkar och tillämpar sina egna villkor."
+            "Knapparna för boende och flyg öppnar Stay22-länkar. Våra sidor laddar inga skript från Stay22; Stay22 tar emot uppgifter när du öppnar någon av dess länkar. Affiliatelänkar innehåller identifierare för artikel, språk och länkens placering. Stay22 och de bokningssajter det öppnar tillämpar sina egna villkor för integritet och bokning. Vi kan få provision när du bokar via en märkt länk."
           ]
         },
         {
@@ -683,9 +665,9 @@
         },
         {
           "id": "partners",
-          "title": "Stay22, Viator, GetYourGuide, Klook en 12Go",
+          "title": "Stay22",
           "paragraphs": [
-            "Knoppen voor accommodatie en vluchten openen Stay22-links; knoppen voor ervaringen openen Viator, GetYourGuide of Klook. Onze pagina’s laden geen scripts van Stay22, Viator, GetYourGuide of Klook; deze aanbieders ontvangen gegevens wanneer je een van hun links opent. Affiliatelinks bevatten kenmerken voor het artikel, de taal en de positie van de link. Deze aanbieders hanteren hun eigen privacy- en boekingsvoorwaarden. We kunnen een commissie ontvangen als je via een gemarkeerde link boekt. Knoppen voor bus-, trein- en veerbootroutes openen 12Go, dat ook gegevens ontvangt wanneer je een van zijn links opent en zijn eigen voorwaarden hanteert."
+            "Knoppen voor accommodatie en vluchten openen Stay22-links. Onze pagina’s laden geen scripts van Stay22; Stay22 ontvangt gegevens wanneer je een van zijn links opent. Affiliatelinks bevatten kenmerken voor het artikel, de taal en de positie van de link. Stay22 en de boekingssites die het opent, hanteren hun eigen privacy- en boekingsvoorwaarden. We kunnen een commissie ontvangen als je via een gemarkeerde link boekt."
           ]
         },
         {
@@ -761,9 +743,9 @@
         },
         {
           "id": "partners",
-          "title": "Stay22, Viator, GetYourGuide, Klook og 12Go",
+          "title": "Stay22",
           "paragraphs": [
-            "Knapperne til overnatning og fly åbner Stay22-links; knapperne til oplevelser åbner Viator, GetYourGuide eller Klook. Vores sider indlæser ingen scripts fra Stay22, Viator, GetYourGuide eller Klook; udbyderne modtager data, når du åbner et af deres links. Affiliatelinks indeholder id’er for artikel, sprog og linkets placering. Udbyderne anvender deres egne privatlivs- og bookingvilkår. Vi kan modtage provision, når du booker via et markeret link. Knapperne til bus-, tog- og færgeruter åbner 12Go, som også modtager data, når du åbner et af dets links, og anvender sine egne vilkår."
+            "Knapperne til overnatning og fly åbner Stay22-links. Vores sider indlæser ingen scripts fra Stay22; Stay22 modtager data, når du åbner et af dets links. Affiliatelinks indeholder id’er for artikel, sprog og linkets placering. Stay22 og de bookingsider, det åbner, anvender deres egne privatlivs- og bookingvilkår. Vi kan modtage provision, når du booker via et markeret link."
           ]
         },
         {
@@ -839,9 +821,9 @@
         },
         {
           "id": "partners",
-          "title": "Stay22, Viator, GetYourGuide, Klook og 12Go",
+          "title": "Stay22",
           "paragraphs": [
-            "Knappene for overnatting og fly åpner Stay22-lenker; knappene for opplevelser åpner Viator, GetYourGuide eller Klook. Sidene våre laster ikke inn skript fra Stay22, Viator, GetYourGuide eller Klook; leverandørene mottar data når du åpner en av lenkene deres. Affiliatelenker inneholder identifikatorer for artikkel, språk og lenkens plassering. Leverandørene bruker sine egne personvern- og bestillingsvilkår. Vi kan få provisjon når du bestiller via en merket lenke. Knappene for buss-, tog- og fergeruter åpner 12Go, som også mottar data når du åpner en av lenkene, og bruker sine egne vilkår."
+            "Knappene for overnatting og fly åpner Stay22-lenker. Sidene våre laster ikke inn skript fra Stay22; Stay22 mottar data når du åpner en av lenkene. Affiliatelenker inneholder identifikatorer for artikkel, språk og lenkens plassering. Stay22 og bestillingssidene det åpner, bruker sine egne personvern- og bestillingsvilkår. Vi kan få provisjon når du bestiller via en merket lenke."
           ]
         },
         {
@@ -917,9 +899,9 @@
         },
         {
           "id": "partners",
-          "title": "Stay22, Viator, GetYourGuide, Klook ja 12Go",
+          "title": "Stay22",
           "paragraphs": [
-            "Majoitus- ja lentopainikkeet avaavat Stay22-linkkejä ja elämyspainikkeet Viatorin, GetYourGuiden tai Klookin. Sivumme eivät lataa Stay22:n, Viatorin, GetYourGuiden tai Klookin skriptejä; nämä palveluntarjoajat saavat tietoja, kun avaat jonkin niiden linkeistä. Kumppanilinkit sisältävät tunnisteet artikkelille, kielelle ja linkin sijainnille. Palveluntarjoajat noudattavat omia tietosuoja- ja varausehtojaan. Voimme saada palkkion, kun varaat merkityn linkin kautta. Bussi-, juna- ja lauttareittien painikkeet avaavat 12Gon, joka myös saa tietoja, kun avaat sen linkin, ja noudattaa omia ehtojaan."
+            "Majoitus- ja lentopainikkeet avaavat Stay22-linkkejä. Sivumme eivät lataa Stay22:n skriptejä; Stay22 saa tietoja, kun avaat jonkin sen linkeistä. Kumppanilinkit sisältävät tunnisteet artikkelille, kielelle ja linkin sijainnille. Stay22 ja sen avaamat varaussivustot noudattavat omia tietosuoja- ja varausehtojaan. Voimme saada palkkion, kun varaat merkityn linkin kautta."
           ]
         },
         {
@@ -995,9 +977,9 @@
         },
         {
           "id": "partners",
-          "title": "Stay22, Viator, GetYourGuide, Klook i 12Go",
+          "title": "Stay22",
           "paragraphs": [
-            "Przyciski noclegów i lotów otwierają linki Stay22, a przyciski atrakcji otwierają Viator, GetYourGuide lub Klook. Nasze strony nie ładują skryptów Stay22, Viator, GetYourGuide ani Klooku; ci dostawcy otrzymują dane, gdy otworzysz jeden z ich linków. Linki partnerskie zawierają identyfikatory artykułu, języka i pozycji linku. Dostawcy stosują własne zasady prywatności i warunki rezerwacji. Możemy otrzymać prowizję, gdy dokonasz rezerwacji przez oznaczony link. Przyciski tras autobusowych, kolejowych i promowych otwierają 12Go, który również otrzymuje dane, gdy otworzysz jego link, i stosuje własne warunki."
+            "Przyciski noclegów i lotów otwierają linki Stay22. Nasze strony nie ładują skryptów Stay22; Stay22 otrzymuje dane, gdy otworzysz jeden z jego linków. Linki partnerskie zawierają identyfikatory artykułu, języka i pozycji linku. Stay22 i otwierane przez niego serwisy rezerwacyjne stosują własne zasady prywatności i warunki rezerwacji. Możemy otrzymać prowizję, gdy dokonasz rezerwacji przez oznaczony link."
           ]
         },
         {
@@ -1073,9 +1055,9 @@
         },
         {
           "id": "partners",
-          "title": "Stay22, Viator, GetYourGuide, Klook e 12Go",
+          "title": "Stay22",
           "paragraphs": [
-            "Os botões de alojamento e voos abrem ligações da Stay22; os botões de experiências abrem a Viator, a GetYourGuide ou a Klook. As nossas páginas não carregam scripts da Stay22, da Viator, da GetYourGuide nem da Klook; estes fornecedores recebem dados quando abre uma das suas ligações. As ligações de afiliado incluem identificadores do artigo, do idioma e da posição da ligação. Estes fornecedores aplicam as suas próprias condições de privacidade e de reserva. Podemos receber uma comissão quando reserva através de uma ligação assinalada. Os botões de trajetos de autocarro, comboio e ferry abrem a 12Go, que também recebe dados quando abre uma das suas ligações e aplica as suas próprias condições."
+            "Os botões de alojamento e voos abrem ligações da Stay22. As nossas páginas não carregam scripts da Stay22; a Stay22 recebe dados quando abre uma das suas ligações. As ligações de afiliado incluem identificadores do artigo, do idioma e da posição da ligação. A Stay22 e os sites de reserva que abre aplicam as suas próprias condições de privacidade e de reserva. Podemos receber uma comissão quando reserva através de uma ligação assinalada."
           ]
         },
         {
@@ -1151,9 +1133,9 @@
         },
         {
           "id": "partners",
-          "title": "Stay22, Viator, GetYourGuide, Klook a 12Go",
+          "title": "Stay22",
           "paragraphs": [
-            "Tlačítka ubytování a letů otevírají odkazy Stay22, tlačítka zážitků otevírají Viator, GetYourGuide nebo Klook. Naše stránky nenačítají skripty Stay22, Viatoru, GetYourGuide ani Klooku; tito poskytovatelé získají údaje, když otevřete některý z jejich odkazů. Affiliate odkazy obsahují identifikátory článku, jazyka a pozice odkazu. Poskytovatelé uplatňují vlastní podmínky ochrany soukromí a rezervací. Za rezervaci přes označený odkaz můžeme získat provizi. Tlačítka tras autobusem, vlakem a trajektem otevírají 12Go, které také dostává údaje, když otevřete jeho odkaz, a uplatňuje vlastní podmínky."
+            "Tlačítka ubytování a letů otevírají odkazy Stay22. Naše stránky nenačítají skripty Stay22; Stay22 získá údaje, když otevřete některý z jeho odkazů. Affiliate odkazy obsahují identifikátory článku, jazyka a pozice odkazu. Stay22 a rezervační weby, které otevírá, uplatňují vlastní podmínky ochrany soukromí a rezervací. Za rezervaci přes označený odkaz můžeme získat provizi."
           ]
         },
         {
@@ -1229,9 +1211,9 @@
         },
         {
           "id": "partners",
-          "title": "Stay22, Viator, GetYourGuide, Klook és 12Go",
+          "title": "Stay22",
           "paragraphs": [
-            "A szállás- és repülőjegygombok Stay22-linkeket, az élménygombok a Viatort, a GetYourGuide-ot vagy a Klookot nyitják meg. Oldalaink nem töltenek be szkriptet a Stay22-től, a Viatortól, a GetYourGuide-tól vagy a Klooktól; ezek a szolgáltatók akkor kapnak adatot, amikor Ön megnyitja valamelyik linkjüket. A partnerlinkek a cikkre, a nyelvre és a link helyére utaló azonosítókat tartalmaznak. A szolgáltatók saját adatvédelmi és foglalási feltételeiket alkalmazzák. Ha jelölt linken keresztül foglal, jutalékot kaphatunk. A busz-, vonat- és kompútvonalak gombjai a 12Go-t nyitják meg, amely szintén adatokat kap, amikor megnyitja valamelyik linkjét, és saját feltételeit alkalmazza."
+            "A szállás- és repülőjegygombok Stay22-linkeket nyitnak meg. Oldalaink nem töltenek be szkriptet a Stay22-től; a Stay22 akkor kap adatot, amikor Ön megnyitja valamelyik linkjét. A partnerlinkek a cikkre, a nyelvre és a link helyére utaló azonosítókat tartalmaznak. A Stay22 és az általa megnyitott foglalási oldalak saját adatvédelmi és foglalási feltételeiket alkalmazzák. Ha jelölt linken keresztül foglal, jutalékot kaphatunk."
           ]
         },
         {
@@ -1307,9 +1289,9 @@
         },
         {
           "id": "partners",
-          "title": "Stay22, Viator, GetYourGuide, Klook și 12Go",
+          "title": "Stay22",
           "paragraphs": [
-            "Butoanele pentru cazare și zboruri deschid linkuri Stay22, iar cele pentru experiențe deschid Viator, GetYourGuide sau Klook. Paginile noastre nu încarcă scripturi de la Stay22, Viator, GetYourGuide sau Klook; acești furnizori primesc date atunci când deschideți unul dintre linkurile lor. Linkurile afiliate conțin identificatori pentru articol, limbă și poziția linkului. Furnizorii aplică propriile condiții de confidențialitate și de rezervare. Putem primi un comision atunci când rezervați printr-un link marcat. Butoanele pentru rute cu autobuzul, trenul și feribotul deschid 12Go, care primește și el date când deschideți unul dintre linkurile sale și aplică propriile condiții."
+            "Butoanele pentru cazare și zboruri deschid linkuri Stay22. Paginile noastre nu încarcă scripturi de la Stay22; Stay22 primește date atunci când deschideți unul dintre linkurile sale. Linkurile afiliate conțin identificatori pentru articol, limbă și poziția linkului. Stay22 și site-urile de rezervare pe care le deschide aplică propriile condiții de confidențialitate și de rezervare. Putem primi un comision atunci când rezervați printr-un link marcat."
           ]
         },
         {

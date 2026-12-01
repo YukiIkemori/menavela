@@ -147,7 +147,6 @@
     "address": "Istanbul Airport, Tayakadın, Arnavutköy, Istanbul, Türkiye",
     "onward": "Take the Havaist bus to Sultanahmet from level −2 (€8), or the M11 metro to Gayrettepe on the Istanbulkart."
   },
-  "offers": [],
   "cta": "Search the Kayseri–Izmir flight first, then book Istanbul–Kayseri and the Kayseri shuttle, and fit the overland legs around them.",
   "related": [
     "first-trip-turkey",
@@ -452,17 +451,5 @@
     "transport-turkey-3",
     "transport-turkey-4",
     "transport-turkey-5"
-  ],
-  "tripNeeds": [
-    {
-      "need": "transfer",
-      "text": "A private car from your Cappadocia hotel to Kayseri airport for your flight out, if you leave early or travel as a group.",
-      "viator": "https://www.viator.com/tours/Kayseri/Private-Transfer-Kayseri-Erkilet-Airport-to-Cappadocia-Hotels/d50298-75927P10"
-    },
-    {
-      "need": "transfer",
-      "text": "A private car between Kayseri airport and your hotel in Cappadocia.",
-      "viator": "https://www.viator.com/tours/Kayseri/Private-Cappadocia-Airport-Transfer/d50298-329618P2"
-    }
   ]
 }

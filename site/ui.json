@@ -15,17 +15,7 @@
   "mealPlan": "Fit it into your day",
   "advertising": "Advertising · affiliate links",
   "newTab": "opens in a new tab",
-  "offerTitle": "An experience to consider for this trip",
-  "offerDetails": "See dates & prices",
-  "offerBrowse": "See options",
-  "gygButton": "More activities on GetYourGuide",
-  "klookButton": "More activities on Klook",
-  "klookTickets": "{item}: tickets on Klook",
-  "gygItem": "{item}: tours on GetYourGuide",
-  "klookEsim": "{country}: eSIM on Klook",
-  "twelveGoRoute": "{from} → {to}: compare transfers on 12Go",
-  "offerCheck": "Check dates, the final price, meeting point, guide language, inclusions, accessibility and cancellation conditions on the booking site.",
-  "offerDisclosure": "MenaVela may earn a commission if you book through these links, at no additional cost to you. Bookings are handled by Viator, GetYourGuide or Klook.",
+  "offerDisclosure": "MenaVela may earn a commission if you book through these links, at no additional cost to you.",
   "hotelTitle": "Choose a stay that fits this visit",
   "hotelButton": "Hotels",
   "quickPicks": "Quick picks",
@@ -52,9 +42,6 @@
   "finalTitle": "Does this experience fit your route?",
   "finalTour": "Compare the programme, departure point and practical requirements with your travel plans.",
   "finalCollection": "Compare actual activities, departure points, programmes and guide languages before choosing an experience.",
-  "finalDetails": "Check dates and details on Viator",
-  "finalBrowse": "Browse relevant experiences on Viator",
-  "affiliateShort": "Affiliate link · Book with Viator",
   "credits": "Photo credits",
   "photo": "Photograph",
   "originalPhoto": "Original photograph and licence details",
@@ -94,8 +81,8 @@
     "A guide's reference date identifies its editorial version. It does not imply continuous monitoring. Transport, closures, prices and availability can change; use the linked sources to check your dates. Visa and entry requirements depend on your nationality and must be checked with official sources."
    ],
    [
-    "Experiences and affiliate links",
-    "Marked Viator, GetYourGuide, Klook, 12Go and Stay22 links may earn MenaVela a commission at no additional cost to you. We select experiences for their relevance to the article and its logistics, not as a claim that we personally tested the service. The provider sets availability, requirements and cancellation conditions. We do not invent reviews or ratings."
+    "Hotels and affiliate links",
+    "Marked Stay22 links may earn MenaVela a commission at no additional cost to you. We choose hotels for their location and their fit with the article; unless a guide says so, we have not stayed there ourselves. The provider sets availability, prices and cancellation conditions. We do not invent reviews or ratings."
    ],
    [
     "Regional food",
@@ -200,10 +187,7 @@
   "tripNeeds": {
    "title": "What this trip needs",
    "stay": "Stays on the trip dates",
-   "tour": "Tours",
-   "transfer": "Transfers",
-   "pass": "Passes and tickets",
-   "disclosure": "Affiliate links via Stay22 or Viator. MenaVela may earn a commission from eligible bookings."
+   "disclosure": "Affiliate links via Stay22. MenaVela may earn a commission from eligible bookings."
   },
   "tripRoute": "Route",
   "tripBudget": "All-in budget on the ground",
@@ -227,17 +211,7 @@
   "mealPlan": "So passt es in den Tag",
   "advertising": "Werbung · Affiliate-Links",
   "newTab": "öffnet in einem neuen Tab",
-  "offerTitle": "Ein Erlebnis, das zu dieser Reise passt",
-  "offerDetails": "Termine & Preise",
-  "offerBrowse": "Angebote ansehen",
-  "gygButton": "Weitere Erlebnisse bei GetYourGuide",
-  "klookButton": "Weitere Erlebnisse bei Klook",
-  "klookTickets": "{item}: Tickets bei Klook",
-  "gygItem": "{item}: Touren bei GetYourGuide",
-  "klookEsim": "{country}: eSIM bei Klook",
-  "twelveGoRoute": "{from} → {to}: Transfers bei 12Go vergleichen",
-  "offerCheck": "Prüfen Sie auf der Buchungsseite Termine, Endpreis, Treffpunkt, Sprache der Führung, Leistungen, Barrierefreiheit und Stornobedingungen.",
-  "offerDisclosure": "MenaVela erhält möglicherweise eine Provision, wenn Sie über diese Links buchen; für Sie entstehen keine Mehrkosten. Die Buchung wickelt Viator, GetYourGuide oder Klook ab.",
+  "offerDisclosure": "MenaVela erhält möglicherweise eine Provision, wenn Sie über diese Links buchen; für Sie entstehen keine Mehrkosten.",
   "hotelTitle": "Eine Unterkunft, die zu diesem Besuch passt",
   "hotelButton": "Hotels",
   "quickPicks": "Auf einen Blick",
@@ -265,9 +239,6 @@
   "finalTitle": "Passt dieses Erlebnis zu Ihrer Route?",
   "finalTour": "Vergleichen Sie Programm, Startpunkt und praktische Voraussetzungen mit Ihren Reiseplänen.",
   "finalCollection": "Vergleichen Sie vor der Wahl die tatsächlichen Aktivitäten, Startpunkte, Programme und Sprachen der Führung.",
-  "finalDetails": "Termine und Details bei Viator prüfen",
-  "finalBrowse": "Passende Erlebnisse bei Viator ansehen",
-  "affiliateShort": "Affiliate-Link · Buchung über Viator",
   "credits": "Bildnachweise",
   "photo": "Foto",
   "originalPhoto": "Originalfoto und Lizenzangaben",
@@ -307,8 +278,8 @@
     "Das Datum eines Reiseführers bezeichnet seine redaktionelle Fassung; es bedeutet keine laufende Überwachung. Verbindungen, Schließungen, Preise und Verfügbarkeit können sich ändern; prüfen Sie Ihre Reisedaten anhand der verlinkten Quellen. Visa- und Einreisebestimmungen hängen von Ihrer Staatsangehörigkeit ab und müssen bei offiziellen Stellen geprüft werden."
    ],
    [
-    "Erlebnisse und Affiliate-Links",
-    "Für gekennzeichnete Links zu Viator, GetYourGuide, Klook, 12Go und Stay22 kann MenaVela eine Provision erhalten; für Sie entstehen keine Mehrkosten. Wir wählen Erlebnisse nach ihrer Relevanz für den Artikel und seine Logistik aus und behaupten nicht, den Dienst selbst getestet zu haben. Verfügbarkeit, Voraussetzungen und Stornobedingungen legt der Anbieter fest. Wir erfinden keine Bewertungen oder Sterne."
+    "Unterkünfte und Affiliate-Links",
+    "Für gekennzeichnete Links zu Stay22 kann MenaVela eine Provision erhalten; für Sie entstehen keine Mehrkosten. Wir wählen Unterkünfte nach Lage und Passung zum Artikel aus; sofern ein Guide nichts anderes sagt, haben wir dort nicht selbst übernachtet. Verfügbarkeit, Preise und Stornobedingungen legt der Anbieter fest. Wir erfinden keine Bewertungen oder Sterne."
    ],
    [
     "Regionale Küche",
@@ -415,10 +386,7 @@
   "tripNeeds": {
    "title": "Was diese Reise braucht",
    "stay": "Unterkünfte für die Reisedaten",
-   "tour": "Touren",
-   "transfer": "Transfers",
-   "pass": "Pässe und Tickets",
-   "disclosure": "Affiliate-Links über Stay22 oder Viator. MenaVela erhält bei qualifizierten Buchungen möglicherweise eine Provision."
+   "disclosure": "Affiliate-Links über Stay22. MenaVela erhält bei qualifizierten Buchungen möglicherweise eine Provision."
   },
   "tripRoute": "Route",
   "tripBudget": "Budget vor Ort, alles inklusive",
@@ -442,17 +410,7 @@
   "mealPlan": "Dans votre journée",
   "advertising": "Publicité · liens affiliés",
   "newTab": "s’ouvre dans un nouvel onglet",
-  "offerTitle": "Une activité à envisager pour ce voyage",
-  "offerDetails": "Dates et prix",
-  "offerBrowse": "Voir les options",
-  "gygButton": "Plus d’activités sur GetYourGuide",
-  "klookButton": "Plus d’activités sur Klook",
-  "klookTickets": "{item} : billets sur Klook",
-  "gygItem": "{item} : visites sur GetYourGuide",
-  "klookEsim": "{country} : eSIM sur Klook",
-  "twelveGoRoute": "{from} → {to} : comparer les transferts sur 12Go",
-  "offerCheck": "Vérifiez sur le site de réservation les dates, le prix final, le point de rendez-vous, la langue du guide, les prestations incluses, l’accessibilité et les conditions d’annulation.",
-  "offerDisclosure": "MenaVela peut percevoir une commission si vous réservez via ces liens, sans surcoût pour vous. Les réservations sont gérées par Viator, GetYourGuide ou Klook.",
+  "offerDisclosure": "MenaVela peut percevoir une commission si vous réservez via ces liens, sans surcoût pour vous.",
   "hotelTitle": "Choisir un hébergement adapté à cette visite",
   "hotelButton": "Hôtels",
   "quickPicks": "Nos choix en bref",
@@ -480,9 +438,6 @@
   "finalTitle": "Cette activité convient-elle à votre itinéraire ?",
   "finalTour": "Comparez le programme, le point de départ et les conditions pratiques avec votre projet de voyage.",
   "finalCollection": "Comparez les activités proposées, les points de départ, les programmes et les langues des guides avant de choisir.",
-  "finalDetails": "Vérifier dates et détails sur Viator",
-  "finalBrowse": "Voir les activités proposées sur Viator",
-  "affiliateShort": "Lien affilié · Réservation avec Viator",
   "credits": "Crédits photo",
   "photo": "Photo",
   "originalPhoto": "Photo originale et licence",
@@ -522,8 +477,8 @@
     "La date de référence d’un guide identifie sa version éditoriale ; elle ne signifie pas un suivi permanent. Transports, fermetures, prix et disponibilités peuvent changer : utilisez les sources indiquées pour vérifier vos dates. Les visas et conditions d’entrée dépendent de votre nationalité et doivent être vérifiés auprès des sources officielles."
    ],
    [
-    "Activités et liens affiliés",
-    "Les liens signalés vers Viator, GetYourGuide, Klook, 12Go et Stay22 peuvent rapporter une commission à MenaVela, sans surcoût pour vous. Nous choisissons les activités pour leur pertinence par rapport à l’article et à sa logistique, sans prétendre avoir testé le service nous-mêmes. Le prestataire fixe les disponibilités, les conditions et les règles d’annulation. Nous n’inventons ni avis ni notes."
+    "Hébergements et liens affiliés",
+    "Les liens signalés vers Stay22 peuvent rapporter une commission à MenaVela, sans surcoût pour vous. Nous choisissons les hébergements pour leur emplacement et leur pertinence par rapport à l’article ; sauf mention contraire dans un guide, nous n’y avons pas séjourné nous-mêmes. Le prestataire fixe les disponibilités, les prix et les conditions d’annulation. Nous n’inventons ni avis ni notes."
    ],
    [
     "Cuisine régionale",
@@ -630,10 +585,7 @@
   "tripNeeds": {
    "title": "Ce dont ce voyage a besoin",
    "stay": "Hébergements aux dates du voyage",
-   "tour": "Visites et excursions",
-   "transfer": "Transferts",
-   "pass": "Pass et billets",
-   "disclosure": "Liens affiliés via Stay22 ou Viator. MenaVela peut percevoir une commission sur les réservations éligibles."
+   "disclosure": "Liens affiliés via Stay22. MenaVela peut percevoir une commission sur les réservations éligibles."
   },
   "tripRoute": "Itinéraire",
   "tripBudget": "Budget sur place, tout compris",
@@ -657,17 +609,7 @@
   "mealPlan": "Come inserirlo nella giornata",
   "advertising": "Pubblicità · link di affiliazione",
   "newTab": "si apre in una nuova scheda",
-  "offerTitle": "Un’esperienza da considerare per questo viaggio",
-  "offerDetails": "Date e prezzi",
-  "offerBrowse": "Vedete le opzioni",
-  "gygButton": "Altre attività su GetYourGuide",
-  "klookButton": "Altre attività su Klook",
-  "klookTickets": "{item}: biglietti su Klook",
-  "gygItem": "{item}: tour su GetYourGuide",
-  "klookEsim": "{country}: eSIM su Klook",
-  "twelveGoRoute": "{from} → {to}: confrontate i trasferimenti su 12Go",
-  "offerCheck": "Verificate sul sito di prenotazione date, prezzo finale, punto d’incontro, lingua della guida, servizi inclusi, accessibilità e condizioni di cancellazione.",
-  "offerDisclosure": "MenaVela può ricevere una commissione se prenotate tramite questi link, senza costi aggiuntivi per voi. Le prenotazioni sono gestite da Viator, GetYourGuide o Klook.",
+  "offerDisclosure": "MenaVela può ricevere una commissione se prenotate tramite questi link, senza costi aggiuntivi per voi.",
   "hotelTitle": "Scegliere un alloggio adatto a questa visita",
   "hotelButton": "Hotel",
   "quickPicks": "Scelte rapide",
@@ -695,9 +637,6 @@
   "finalTitle": "Questa esperienza si adatta al vostro itinerario?",
   "finalTour": "Confrontate programma, punto di partenza e requisiti pratici con i vostri piani di viaggio.",
   "finalCollection": "Prima di scegliere, confrontate attività, punti di partenza, programmi e lingue delle guide.",
-  "finalDetails": "Verificate date e dettagli su Viator",
-  "finalBrowse": "Vedete le esperienze su Viator",
-  "affiliateShort": "Link di affiliazione · Prenotazione con Viator",
   "credits": "Crediti fotografici",
   "photo": "Foto",
   "originalPhoto": "Foto originale e licenza",
@@ -737,8 +676,8 @@
     "La data di riferimento di una guida ne identifica la versione editoriale; non implica un monitoraggio continuo. Trasporti, chiusure, prezzi e disponibilità possono cambiare: usate le fonti indicate per verificare le vostre date. Visti e requisiti d’ingresso dipendono dalla nazionalità e vanno verificati presso le fonti ufficiali."
    ],
    [
-    "Esperienze e link di affiliazione",
-    "I link contrassegnati di Viator, GetYourGuide, Klook, 12Go e Stay22 possono far guadagnare a MenaVela una commissione, senza costi aggiuntivi per voi. Scegliamo le esperienze per la loro pertinenza con l’articolo e la sua logistica, non come prova di aver testato personalmente il servizio. Disponibilità, requisiti e condizioni di cancellazione sono stabiliti dal fornitore. Non inventiamo recensioni né valutazioni."
+    "Alloggi e link di affiliazione",
+    "I link segnalati a Stay22 possono far guadagnare ad MenaVela una commissione, senza costi aggiuntivi per voi. Scegliamo gli alloggi per la posizione e la pertinenza con l’articolo; salvo diversa indicazione nella guida, non vi abbiamo soggiornato personalmente. Disponibilità, prezzi e condizioni di cancellazione sono stabiliti dal fornitore. Non inventiamo recensioni né valutazioni."
    ],
    [
     "Cucina regionale",
@@ -845,10 +784,7 @@
   "tripNeeds": {
    "title": "Cosa serve per questo viaggio",
    "stay": "Alloggi per le date del viaggio",
-   "tour": "Tour ed escursioni",
-   "transfer": "Trasferimenti",
-   "pass": "Pass e biglietti",
-   "disclosure": "Link di affiliazione tramite Stay22 o Viator. MenaVela può ricevere una commissione sulle prenotazioni idonee."
+   "disclosure": "Link di affiliazione tramite Stay22. MenaVela può ricevere una commissione sulle prenotazioni idonee."
   },
   "tripRoute": "Percorso",
   "tripBudget": "Budget sul posto, tutto compreso",
@@ -872,17 +808,7 @@
   "mealPlan": "Cómo encajarlo en el día",
   "advertising": "Publicidad · enlaces de afiliado",
   "newTab": "se abre en una pestaña nueva",
-  "offerTitle": "Una experiencia a tener en cuenta en este viaje",
-  "offerDetails": "Fechas y precios",
-  "offerBrowse": "Ver opciones",
-  "gygButton": "Más actividades en GetYourGuide",
-  "klookButton": "Más actividades en Klook",
-  "klookTickets": "{item}: entradas en Klook",
-  "gygItem": "{item}: tours en GetYourGuide",
-  "klookEsim": "{country}: eSIM en Klook",
-  "twelveGoRoute": "{from} → {to}: compara traslados en 12Go",
-  "offerCheck": "Comprueba en la web de reserva las fechas, el precio final, el punto de encuentro, el idioma del guía, lo que incluye, la accesibilidad y las condiciones de cancelación.",
-  "offerDisclosure": "MenaVela puede recibir una comisión si reservas a través de estos enlaces, sin coste adicional para ti. Las reservas las gestiona Viator, GetYourGuide o Klook.",
+  "offerDisclosure": "MenaVela puede recibir una comisión si reservas a través de estos enlaces, sin coste adicional para ti.",
   "hotelTitle": "Elige un alojamiento que encaje con esta visita",
   "hotelButton": "Hoteles",
   "quickPicks": "Selección rápida",
@@ -910,9 +836,6 @@
   "finalTitle": "¿Encaja esta experiencia en tu ruta?",
   "finalTour": "Compara el programa, el punto de salida y los requisitos prácticos con tus planes de viaje.",
   "finalCollection": "Antes de elegir, compara las actividades, los puntos de salida, los programas y los idiomas de los guías.",
-  "finalDetails": "Consultar fechas y detalles en Viator",
-  "finalBrowse": "Ver experiencias en Viator",
-  "affiliateShort": "Enlace de afiliado · Reserva con Viator",
   "credits": "Créditos de las fotos",
   "photo": "Fotografía",
   "originalPhoto": "Foto original y licencia",
@@ -952,8 +875,8 @@
     "La fecha de referencia de una guía identifica su versión editorial; no implica un seguimiento continuo. Transportes, cierres, precios y disponibilidad pueden cambiar: usa las fuentes enlazadas para comprobar tus fechas. Los visados y requisitos de entrada dependen de tu nacionalidad y deben comprobarse en fuentes oficiales."
    ],
    [
-    "Experiencias y enlaces de afiliado",
-    "Los enlaces marcados de Viator, GetYourGuide, Klook, 12Go y Stay22 pueden generar una comisión para MenaVela sin coste adicional para ti. Elegimos las experiencias por su relación con el artículo y su logística, no como prueba de que hayamos probado el servicio. El proveedor fija la disponibilidad, los requisitos y las condiciones de cancelación. No inventamos opiniones ni valoraciones."
+    "Alojamientos y enlaces de afiliado",
+    "Los enlaces señalados a Stay22 pueden generar una comisión para MenaVela sin coste adicional para ti. Elegimos los alojamientos por su ubicación y su relación con el artículo; salvo que la guía lo indique, no nos hemos alojado en ellos. El proveedor fija la disponibilidad, los precios y las condiciones de cancelación. No inventamos opiniones ni valoraciones."
    ],
    [
     "Cocina regional",
@@ -1060,10 +983,7 @@
   "tripNeeds": {
    "title": "Lo que necesita este viaje",
    "stay": "Alojamiento para las fechas del viaje",
-   "tour": "Tours y excursiones",
-   "transfer": "Traslados",
-   "pass": "Pases y entradas",
-   "disclosure": "Enlaces de afiliado a través de Stay22 o Viator. MenaVela puede recibir una comisión por las reservas que cumplan los requisitos."
+   "disclosure": "Enlaces de afiliado a través de Stay22. MenaVela puede recibir una comisión por las reservas que cumplan los requisitos."
   },
   "tripRoute": "Ruta",
   "tripBudget": "Presupuesto en destino, todo incluido",
@@ -1087,17 +1007,7 @@
   "mealPlan": "Så passar det in i dagen",
   "advertising": "Annons · affiliatelänkar",
   "newTab": "öppnas i en ny flik",
-  "offerTitle": "En upplevelse att överväga för resan",
-  "offerDetails": "Datum och priser",
-  "offerBrowse": "Se alternativ",
-  "gygButton": "Fler aktiviteter på GetYourGuide",
-  "klookButton": "Fler aktiviteter på Klook",
-  "klookTickets": "{item}: biljetter på Klook",
-  "gygItem": "{item}: turer på GetYourGuide",
-  "klookEsim": "{country}: eSIM på Klook",
-  "twelveGoRoute": "{from} → {to}: jämför resor på 12Go",
-  "offerCheck": "Kontrollera datum, slutpris, mötesplats, guidens språk, vad som ingår, tillgänglighet och avbokningsvillkor på bokningssajten.",
-  "offerDisclosure": "MenaVela kan få provision om du bokar via de här länkarna, utan extra kostnad för dig. Bokningarna hanteras av Viator, GetYourGuide eller Klook.",
+  "offerDisclosure": "MenaVela kan få provision om du bokar via de här länkarna, utan extra kostnad för dig.",
   "hotelTitle": "Välj ett boende som passar besöket",
   "hotelButton": "Hotell",
   "quickPicks": "Snabbval",
@@ -1125,9 +1035,6 @@
   "finalTitle": "Passar upplevelsen din rutt?",
   "finalTour": "Jämför programmet, startplatsen och de praktiska kraven med dina resplaner.",
   "finalCollection": "Jämför aktiviteter, startplatser, program och guidernas språk innan du väljer en upplevelse.",
-  "finalDetails": "Kontrollera datum och detaljer på Viator",
-  "finalBrowse": "Se relevanta upplevelser på Viator",
-  "affiliateShort": "Affiliatelänk · Boka via Viator",
   "credits": "Fotografer och licenser",
   "photo": "Foto",
   "originalPhoto": "Originalfoto och licensuppgifter",
@@ -1167,8 +1074,8 @@
     "En guides referensdatum anger dess redaktionella version; det innebär inte löpande bevakning. Transporter, stängningar, priser och tillgänglighet kan ändras; använd de länkade källorna för att kontrollera dina datum. Visum och inresekrav beror på ditt medborgarskap och måste kontrolleras hos officiella källor."
    ],
    [
-    "Upplevelser och affiliatelänkar",
-    "Märkta länkar till Viator, GetYourGuide, Klook, 12Go och Stay22 kan ge MenaVela provision utan extra kostnad för dig. Vi väljer upplevelser utifrån hur relevanta de är för artikeln och dess logistik, inte som ett påstående om att vi själva har testat tjänsten. Leverantören bestämmer tillgänglighet, krav och avbokningsvillkor. Vi hittar inte på recensioner eller betyg."
+    "Boenden och affiliatelänkar",
+    "Märkta länkar till Stay22 kan ge MenaVela provision utan extra kostnad för dig. Vi väljer boenden utifrån läge och hur väl de passar artikeln; om inte guiden säger något annat har vi inte bott där själva. Leverantören bestämmer tillgänglighet, priser och avbokningsvillkor. Vi hittar inte på recensioner eller betyg."
    ],
    [
     "Regional mat",
@@ -1275,10 +1182,7 @@
   "tripNeeds": {
    "title": "Det här behöver resan",
    "stay": "Boende för resdagarna",
-   "tour": "Turer och utflykter",
-   "transfer": "Transfer",
-   "pass": "Pass och biljetter",
-   "disclosure": "Affiliatelänkar via Stay22 eller Viator. MenaVela kan få provision på kvalificerade bokningar."
+   "disclosure": "Affiliatelänkar via Stay22. MenaVela kan få provision på kvalificerade bokningar."
   },
   "tripRoute": "Rutt",
   "tripBudget": "Budget på plats, allt inräknat",
@@ -1302,17 +1206,7 @@
   "mealPlan": "Zo past het in je dag",
   "advertising": "Advertentie · affiliatelinks",
   "newTab": "opent in een nieuw tabblad",
-  "offerTitle": "Een ervaring om te overwegen voor deze reis",
-  "offerDetails": "Data en prijzen",
-  "offerBrowse": "Bekijk opties",
-  "gygButton": "Meer activiteiten op GetYourGuide",
-  "klookButton": "Meer activiteiten op Klook",
-  "klookTickets": "{item}: tickets op Klook",
-  "gygItem": "{item}: tours op GetYourGuide",
-  "klookEsim": "{country}: eSIM op Klook",
-  "twelveGoRoute": "{from} → {to}: vergelijk vervoer op 12Go",
-  "offerCheck": "Controleer op de boekingssite de data, de eindprijs, het vertrekpunt, de taal van de gids, wat inbegrepen is, de toegankelijkheid en de annuleringsvoorwaarden.",
-  "offerDisclosure": "MenaVela kan een commissie ontvangen als je via deze links boekt, zonder extra kosten voor jou. Boekingen worden afgehandeld door Viator, GetYourGuide of Klook.",
+  "offerDisclosure": "MenaVela kan een commissie ontvangen als je via deze links boekt, zonder extra kosten voor jou.",
   "hotelTitle": "Kies een verblijf dat bij dit bezoek past",
   "hotelButton": "Hotels",
   "quickPicks": "Snelle keuzes",
@@ -1340,9 +1234,6 @@
   "finalTitle": "Past deze ervaring bij je route?",
   "finalTour": "Vergelijk het programma, het vertrekpunt en de praktische eisen met je reisplannen.",
   "finalCollection": "Vergelijk de activiteiten, vertrekpunten, programma’s en talen van de gidsen voordat je een ervaring kiest.",
-  "finalDetails": "Controleer data en details op Viator",
-  "finalBrowse": "Bekijk passende ervaringen op Viator",
-  "affiliateShort": "Affiliatelink · Boeken via Viator",
   "credits": "Fotoverantwoording",
   "photo": "Foto",
   "originalPhoto": "Originele foto en licentiegegevens",
@@ -1382,8 +1273,8 @@
     "De referentiedatum van een gids geeft de redactionele versie aan; het betekent niet dat we de situatie voortdurend volgen. Vervoer, sluitingen, prijzen en beschikbaarheid kunnen veranderen; gebruik de gelinkte bronnen om je data te controleren. Visum- en inreisregels hangen af van je nationaliteit en moet je bij officiële bronnen nagaan."
    ],
    [
-    "Ervaringen en affiliatelinks",
-    "Gemarkeerde links naar Viator, GetYourGuide, Klook, 12Go en Stay22 kunnen MenaVela een commissie opleveren, zonder extra kosten voor jou. We kiezen ervaringen op relevantie voor het artikel en de logistiek, niet als bewering dat we de dienst zelf hebben getest. De aanbieder bepaalt beschikbaarheid, voorwaarden en annuleringsregels. We verzinnen geen reviews of beoordelingen."
+    "Accommodaties en affiliatelinks",
+    "Gemarkeerde links naar Stay22 kunnen MenaVela een commissie opleveren, zonder extra kosten voor jou. We kiezen accommodaties op ligging en op hoe goed ze bij het artikel passen; tenzij de gids het vermeldt, hebben we er niet zelf overnacht. De aanbieder bepaalt beschikbaarheid, prijzen en annuleringsregels. We verzinnen geen reviews of beoordelingen."
    ],
    [
     "Regionale keuken",
@@ -1490,10 +1381,7 @@
   "tripNeeds": {
    "title": "Wat deze reis nodig heeft",
    "stay": "Overnachtingen op je reisdata",
-   "tour": "Tours en excursies",
-   "transfer": "Transfers",
-   "pass": "Passen en tickets",
-   "disclosure": "Affiliatelinks via Stay22 of Viator. MenaVela kan een commissie ontvangen op geldige boekingen."
+   "disclosure": "Affiliatelinks via Stay22. MenaVela kan een commissie ontvangen op geldige boekingen."
   },
   "tripRoute": "Route",
   "tripBudget": "Budget ter plaatse, alles inbegrepen",
@@ -1517,17 +1405,7 @@
   "mealPlan": "Sådan passer det ind i dagen",
   "advertising": "Annonce · affiliatelinks",
   "newTab": "åbner i en ny fane",
-  "offerTitle": "En oplevelse, der er værd at overveje på rejsen",
-  "offerDetails": "Datoer og priser",
-  "offerBrowse": "Se muligheder",
-  "gygButton": "Flere oplevelser på GetYourGuide",
-  "klookButton": "Flere oplevelser på Klook",
-  "klookTickets": "{item}: billetter på Klook",
-  "gygItem": "{item}: ture på GetYourGuide",
-  "klookEsim": "{country}: eSIM på Klook",
-  "twelveGoRoute": "{from} → {to}: sammenlign transport på 12Go",
-  "offerCheck": "Tjek datoer, endelig pris, mødested, guidens sprog, hvad der er inkluderet, tilgængelighed og afbestillingsvilkår på bookingsiden.",
-  "offerDisclosure": "MenaVela kan få provision, hvis du booker via disse links, uden ekstra omkostninger for dig. Bookingerne håndteres af Viator, GetYourGuide eller Klook.",
+  "offerDisclosure": "MenaVela kan få provision, hvis du booker via disse links, uden ekstra omkostninger for dig.",
   "hotelTitle": "Vælg et ophold, der passer til besøget",
   "hotelButton": "Hoteller",
   "quickPicks": "Hurtige valg",
@@ -1555,9 +1433,6 @@
   "finalTitle": "Passer oplevelsen til din rute?",
   "finalTour": "Sammenlign programmet, startstedet og de praktiske krav med dine rejseplaner.",
   "finalCollection": "Sammenlign aktiviteter, startsteder, programmer og guidernes sprog, før du vælger en oplevelse.",
-  "finalDetails": "Tjek datoer og detaljer hos Viator",
-  "finalBrowse": "Se relevante oplevelser hos Viator",
-  "affiliateShort": "Affiliatelink · Book hos Viator",
   "credits": "Fotokreditering",
   "photo": "Foto",
   "originalPhoto": "Originalfoto og licensoplysninger",
@@ -1597,8 +1472,8 @@
     "En guides referencedato angiver dens redaktionelle version; den betyder ikke løbende overvågning. Transport, lukninger, priser og tilgængelighed kan ændre sig; brug de linkede kilder til at tjekke dine datoer. Visum- og indrejseregler afhænger af din nationalitet og skal tjekkes hos officielle kilder."
    ],
    [
-    "Oplevelser og affiliatelinks",
-    "Markerede links til Viator, GetYourGuide, Klook, 12Go og Stay22 kan give MenaVela provision uden ekstra omkostninger for dig. Vi vælger oplevelser efter deres relevans for artiklen og dens logistik, ikke som en påstand om, at vi selv har testet tjenesten. Udbyderen fastsætter tilgængelighed, krav og afbestillingsvilkår. Vi finder ikke på anmeldelser eller bedømmelser."
+    "Overnatning og affiliatelinks",
+    "Markerede links til Stay22 kan give MenaVela provision uden ekstra omkostninger for dig. Vi vælger overnatningssteder efter beliggenhed og efter, hvor godt de passer til artiklen; medmindre guiden siger det, har vi ikke selv boet der. Udbyderen fastsætter tilgængelighed, priser og afbestillingsvilkår. Vi finder ikke på anmeldelser eller bedømmelser."
    ],
    [
     "Regional mad",
@@ -1705,10 +1580,7 @@
   "tripNeeds": {
    "title": "Det har rejsen brug for",
    "stay": "Overnatning på rejsedatoerne",
-   "tour": "Ture og udflugter",
-   "transfer": "Transfer",
-   "pass": "Pas og billetter",
-   "disclosure": "Affiliatelinks via Stay22 eller Viator. MenaVela kan modtage provision af kvalificerede bookinger."
+   "disclosure": "Affiliatelinks via Stay22. MenaVela kan få provision af kvalificerede bookinger."
   },
   "tripRoute": "Rute",
   "tripBudget": "Budget på stedet, alt inklusive",
@@ -1732,17 +1604,7 @@
   "mealPlan": "Slik passer det inn i dagen",
   "advertising": "Annonse · affiliatelenker",
   "newTab": "åpnes i en ny fane",
-  "offerTitle": "En opplevelse verdt å vurdere på turen",
-  "offerDetails": "Datoer og priser",
-  "offerBrowse": "Se alternativer",
-  "gygButton": "Flere opplevelser på GetYourGuide",
-  "klookButton": "Flere opplevelser på Klook",
-  "klookTickets": "{item}: billetter på Klook",
-  "gygItem": "{item}: turer på GetYourGuide",
-  "klookEsim": "{country}: eSIM på Klook",
-  "twelveGoRoute": "{from} → {to}: sammenlign transport på 12Go",
-  "offerCheck": "Sjekk datoer, endelig pris, møtested, guidens språk, hva som er inkludert, tilgjengelighet og avbestillingsvilkår på bestillingssiden.",
-  "offerDisclosure": "MenaVela kan få provisjon hvis du bestiller via disse lenkene, uten ekstra kostnad for deg. Bestillingene håndteres av Viator, GetYourGuide eller Klook.",
+  "offerDisclosure": "MenaVela kan få provisjon hvis du bestiller via disse lenkene, uten ekstra kostnad for deg.",
   "hotelTitle": "Velg et overnattingssted som passer besøket",
   "hotelButton": "Hoteller",
   "quickPicks": "Raske valg",
@@ -1770,9 +1632,6 @@
   "finalTitle": "Passer opplevelsen ruten din?",
   "finalTour": "Sammenlign programmet, startstedet og de praktiske kravene med reiseplanene dine.",
   "finalCollection": "Sammenlign aktiviteter, startsteder, programmer og guidenes språk før du velger en opplevelse.",
-  "finalDetails": "Sjekk datoer og detaljer hos Viator",
-  "finalBrowse": "Se relevante opplevelser hos Viator",
-  "affiliateShort": "Affiliatelenke · Bestill hos Viator",
   "credits": "Fotokreditering",
   "photo": "Foto",
   "originalPhoto": "Originalfoto og lisensopplysninger",
@@ -1812,8 +1671,8 @@
     "En guides referansedato angir den redaksjonelle versjonen; den betyr ikke løpende overvåking. Transport, stengninger, priser og tilgjengelighet kan endre seg; bruk de lenkede kildene til å sjekke datoene dine. Visum- og innreiseregler avhenger av statsborgerskapet ditt og må sjekkes hos offisielle kilder."
    ],
    [
-    "Opplevelser og affiliatelenker",
-    "Merkede lenker til Viator, GetYourGuide, Klook, 12Go og Stay22 kan gi MenaVela provisjon uten ekstra kostnad for deg. Vi velger opplevelser etter hvor relevante de er for artikkelen og logistikken, ikke som en påstand om at vi selv har testet tjenesten. Leverandøren fastsetter tilgjengelighet, krav og avbestillingsvilkår. Vi dikter ikke opp anmeldelser eller vurderinger."
+    "Overnatting og affiliatelenker",
+    "Merkede lenker til Stay22 kan gi MenaVela provisjon uten ekstra kostnad for deg. Vi velger overnattingssteder etter beliggenhet og etter hvor godt de passer til artikkelen; med mindre guiden sier det, har vi ikke bodd der selv. Leverandøren fastsetter tilgjengelighet, priser og avbestillingsvilkår. Vi dikter ikke opp anmeldelser eller vurderinger."
    ],
    [
     "Regional mat",
@@ -1920,10 +1779,7 @@
   "tripNeeds": {
    "title": "Dette trenger reisen",
    "stay": "Overnatting på reisedatoene",
-   "tour": "Turer og utflukter",
-   "transfer": "Transfer",
-   "pass": "Pass og billetter",
-   "disclosure": "Affiliatelenker via Stay22 eller Viator. MenaVela kan få provisjon av kvalifiserte bestillinger."
+   "disclosure": "Affiliatelenker via Stay22. MenaVela kan få provisjon på kvalifiserte bestillinger."
   },
   "tripRoute": "Rute",
   "tripBudget": "Budsjett på stedet, alt inkludert",
@@ -1947,17 +1803,7 @@
   "mealPlan": "Näin se sopii päivään",
   "advertising": "Mainos · kumppanilinkit",
   "newTab": "avautuu uuteen välilehteen",
-  "offerTitle": "Elämys, jota kannattaa harkita tälle matkalle",
-  "offerDetails": "Päivät ja hinnat",
-  "offerBrowse": "Katso vaihtoehdot",
-  "gygButton": "Lisää elämyksiä GetYourGuidessa",
-  "klookButton": "Lisää elämyksiä Klookissa",
-  "klookTickets": "{item}: liput Klookista",
-  "gygItem": "{item}: retket GetYourGuidesta",
-  "klookEsim": "{country}: eSIM Klookista",
-  "twelveGoRoute": "{from} → {to}: vertaile siirtoja 12Go-palvelussa",
-  "offerCheck": "Tarkista varaussivustolta päivämäärät, lopullinen hinta, tapaamispaikka, oppaan kieli, mitä hintaan sisältyy, esteettömyys ja peruutusehdot.",
-  "offerDisclosure": "MenaVela voi saada palkkion, jos varaat näiden linkkien kautta. Sinulle se ei maksa mitään ylimääräistä. Varaukset hoitaa Viator, GetYourGuide tai Klook.",
+  "offerDisclosure": "MenaVela voi saada palkkion, jos varaat näiden linkkien kautta. Sinulle se ei maksa mitään ylimääräistä.",
   "hotelTitle": "Valitse tähän käyntiin sopiva majoitus",
   "hotelButton": "Hotellit",
   "quickPicks": "Pikavalinnat",
@@ -1985,9 +1831,6 @@
   "finalTitle": "Sopiiko tämä elämys reittiisi?",
   "finalTour": "Vertaa ohjelmaa, lähtöpaikkaa ja käytännön vaatimuksia matkasuunnitelmiisi.",
   "finalCollection": "Vertaa aktiviteetteja, lähtöpaikkoja, ohjelmia ja oppaiden kieliä ennen kuin valitset elämyksen.",
-  "finalDetails": "Tarkista päivät ja tiedot Viatorista",
-  "finalBrowse": "Katso sopivat elämykset Viatorissa",
-  "affiliateShort": "Kumppanilinkki · Varaus Viatorin kautta",
   "credits": "Kuvien tekijät",
   "photo": "Kuva",
   "originalPhoto": "Alkuperäinen kuva ja lisenssitiedot",
@@ -2027,8 +1870,8 @@
     "Oppaan viitepäivä yksilöi sen toimituksellisen version; se ei tarkoita jatkuvaa seurantaa. Liikenne, sulkemiset, hinnat ja saatavuus voivat muuttua; tarkista omat päiväsi linkitetyistä lähteistä. Viisumi- ja maahantulovaatimukset riippuvat kansalaisuudestasi, ja ne on tarkistettava virallisista lähteistä."
    ],
    [
-    "Elämykset ja kumppanilinkit",
-    "Merkityt Viator-, GetYourGuide-, Klook-, 12Go- ja Stay22-linkit voivat tuottaa MenaVelalle palkkion ilman lisäkustannuksia sinulle. Valitsemme elämykset sen mukaan, miten hyvin ne liittyvät artikkeliin ja sen logistiikkaan, emme väitä testanneemme palvelua itse. Palveluntarjoaja päättää saatavuudesta, vaatimuksista ja peruutusehdoista. Emme keksi arvosteluja tai arvosanoja."
+    "Majoitus ja kumppanilinkit",
+    "Merkityt Stay22-linkit voivat tuottaa MenaVelalle palkkion ilman lisäkustannuksia sinulle. Valitsemme majoitukset sijainnin ja artikkeliin sopivuuden perusteella; ellei opas toisin kerro, emme ole yöpyneet niissä itse. Palveluntarjoaja päättää saatavuudesta, hinnoista ja peruutusehdoista. Emme keksi arvosteluja tai arvosanoja."
    ],
    [
     "Alueellinen ruoka",
@@ -2135,10 +1978,7 @@
   "tripNeeds": {
    "title": "Mitä tämä matka vaatii",
    "stay": "Majoitus matkan päiville",
-   "tour": "Retket ja kierrokset",
-   "transfer": "Kuljetukset",
-   "pass": "Passit ja liput",
-   "disclosure": "Kumppanilinkkejä Stay22:n tai Viatorin kautta. MenaVela voi saada palkkion ehdot täyttävistä varauksista."
+   "disclosure": "Kumppanilinkit Stay22:n kautta. MenaVela voi saada palkkion ehdot täyttävistä varauksista."
   },
   "tripRoute": "Reitti",
   "tripBudget": "Kulut perillä, kaikki mukana",
@@ -2162,17 +2002,7 @@
   "mealPlan": "Jak wpleść to w dzień",
   "advertising": "Reklama · linki partnerskie",
   "newTab": "otwiera się w nowej karcie",
-  "offerTitle": "Atrakcja warta rozważenia podczas tej podróży",
-  "offerDetails": "Terminy i ceny",
-  "offerBrowse": "Zobacz opcje",
-  "gygButton": "Więcej atrakcji w GetYourGuide",
-  "klookButton": "Więcej atrakcji w Klook",
-  "klookTickets": "{item}: bilety w Klook",
-  "gygItem": "{item}: wycieczki w GetYourGuide",
-  "klookEsim": "{country}: eSIM w Klook",
-  "twelveGoRoute": "{from} → {to}: porównaj przejazdy w 12Go",
-  "offerCheck": "Sprawdź na stronie rezerwacji terminy, cenę końcową, miejsce zbiórki, język przewodnika, co jest w cenie, dostępność dla osób z niepełnosprawnościami i warunki anulowania.",
-  "offerDisclosure": "MenaVela może otrzymać prowizję, jeśli zarezerwujesz przez te linki – bez dodatkowych kosztów dla Ciebie. Rezerwacje obsługuje Viator, GetYourGuide lub Klook.",
+  "offerDisclosure": "MenaVela może otrzymać prowizję, jeśli zarezerwujesz przez te linki – bez dodatkowych kosztów dla Ciebie.",
   "hotelTitle": "Wybierz nocleg dopasowany do tej wizyty",
   "hotelButton": "Hotele",
   "quickPicks": "Szybki wybór",
@@ -2200,9 +2030,6 @@
   "finalTitle": "Czy ta atrakcja pasuje do Twojej trasy?",
   "finalTour": "Porównaj program, miejsce startu i wymagania praktyczne ze swoimi planami podróży.",
   "finalCollection": "Przed wyborem porównaj rzeczywiste aktywności, miejsca startu, programy i języki przewodników.",
-  "finalDetails": "Sprawdź terminy i szczegóły w Viator",
-  "finalBrowse": "Zobacz pasujące atrakcje w Viator",
-  "affiliateShort": "Link partnerski · Rezerwacja w Viator",
   "credits": "Autorzy zdjęć",
   "photo": "Zdjęcie",
   "originalPhoto": "Oryginalne zdjęcie i licencja",
@@ -2242,8 +2069,8 @@
     "Data przewodnika oznacza jego wersję redakcyjną; nie oznacza stałego monitorowania. Transport, zamknięcia, ceny i dostępność mogą się zmieniać – sprawdź swój termin w podlinkowanych źródłach. Wizy i warunki wjazdu zależą od obywatelstwa i trzeba je sprawdzić w oficjalnych źródłach."
    ],
    [
-    "Atrakcje i linki partnerskie",
-    "Oznaczone linki do Viator, GetYourGuide, Klook, 12Go i Stay22 mogą przynieść MenaVela prowizję bez dodatkowych kosztów dla Ciebie. Atrakcje wybieramy ze względu na ich związek z artykułem i jego logistyką, nie twierdząc przy tym, że sami przetestowaliśmy usługę. Dostępność, wymagania i warunki anulowania ustala dostawca. Nie wymyślamy opinii ani ocen."
+    "Noclegi i linki partnerskie",
+    "Oznaczone linki do Stay22 mogą przynieść MenaVela prowizję bez dodatkowych kosztów dla Ciebie. Noclegi wybieramy ze względu na położenie i związek z artykułem; jeśli przewodnik nie mówi inaczej, sami w nich nie nocowaliśmy. Dostępność, ceny i warunki anulowania ustala dostawca. Nie wymyślamy opinii ani ocen."
    ],
    [
     "Kuchnia regionalna",
@@ -2351,10 +2178,7 @@
   "tripNeeds": {
    "title": "Czego potrzebuje ta podróż",
    "stay": "Noclegi na terminy podróży",
-   "tour": "Wycieczki",
-   "transfer": "Transfery",
-   "pass": "Karnety i bilety",
-   "disclosure": "Linki partnerskie przez Stay22 lub Viator. MenaVela może otrzymać prowizję od kwalifikujących się rezerwacji."
+   "disclosure": "Linki partnerskie przez Stay22. MenaVela może otrzymać prowizję od kwalifikujących się rezerwacji."
   },
   "tripRoute": "Trasa",
   "tripBudget": "Budżet na miejscu, wszystko wliczone",
@@ -2378,17 +2202,7 @@
   "mealPlan": "Como encaixar no dia",
   "advertising": "Publicidade · ligações de afiliado",
   "newTab": "abre num novo separador",
-  "offerTitle": "Uma experiência a considerar nesta viagem",
-  "offerDetails": "Datas e preços",
-  "offerBrowse": "Ver opções",
-  "gygButton": "Mais atividades na GetYourGuide",
-  "klookButton": "Mais atividades na Klook",
-  "klookTickets": "{item}: bilhetes na Klook",
-  "gygItem": "{item}: passeios na GetYourGuide",
-  "klookEsim": "{country}: eSIM na Klook",
-  "twelveGoRoute": "{from} → {to}: compare transferes na 12Go",
-  "offerCheck": "Confirme no site de reserva as datas, o preço final, o ponto de encontro, a língua do guia, o que está incluído, a acessibilidade e as condições de cancelamento.",
-  "offerDisclosure": "A MenaVela pode receber uma comissão se reservar através destas ligações, sem custos adicionais para si. As reservas são geridas pela Viator, pela GetYourGuide ou pela Klook.",
+  "offerDisclosure": "A MenaVela pode receber uma comissão se reservar através destas ligações, sem custos adicionais para si.",
   "hotelTitle": "Escolha um alojamento adequado a esta visita",
   "hotelButton": "Hotéis",
   "quickPicks": "Escolhas rápidas",
@@ -2416,9 +2230,6 @@
   "finalTitle": "Esta experiência encaixa no seu percurso?",
   "finalTour": "Compare o programa, o ponto de partida e os requisitos práticos com os seus planos de viagem.",
   "finalCollection": "Antes de escolher, compare as atividades, os pontos de partida, os programas e as línguas dos guias.",
-  "finalDetails": "Ver datas e detalhes na Viator",
-  "finalBrowse": "Ver experiências na Viator",
-  "affiliateShort": "Ligação de afiliado · Reserva com a Viator",
   "credits": "Créditos fotográficos",
   "photo": "Fotografia",
   "originalPhoto": "Fotografia original e licença",
@@ -2458,8 +2269,8 @@
     "A data de referência de um guia identifica a sua versão editorial; não implica acompanhamento contínuo. Transportes, encerramentos, preços e disponibilidade podem mudar; use as fontes indicadas para confirmar as suas datas. Os vistos e requisitos de entrada dependem da sua nacionalidade e devem ser confirmados junto de fontes oficiais."
    ],
    [
-    "Experiências e ligações de afiliado",
-    "As ligações assinaladas para a Viator, a GetYourGuide, a Klook, a 12Go e a Stay22 podem render uma comissão à MenaVela, sem custos adicionais para si. Escolhemos as experiências pela sua relevância para o artigo e a sua logística, e não como afirmação de que testámos pessoalmente o serviço. O fornecedor define a disponibilidade, os requisitos e as condições de cancelamento. Não inventamos avaliações nem classificações."
+    "Alojamento e ligações de afiliado",
+    "As ligações assinaladas para a Stay22 podem render uma comissão à MenaVela, sem custos adicionais para si. Escolhemos os alojamentos pela localização e pela relevância para o artigo; salvo indicação em contrário no guia, não ficámos lá hospedados. O fornecedor define a disponibilidade, os preços e as condições de cancelamento. Não inventamos avaliações nem classificações."
    ],
    [
     "Cozinha regional",
@@ -2566,10 +2377,7 @@
   "tripNeeds": {
    "title": "O que esta viagem pede",
    "stay": "Alojamento para as datas da viagem",
-   "tour": "Visitas e excursões",
-   "transfer": "Transferes",
-   "pass": "Passes e bilhetes",
-   "disclosure": "Ligações de afiliado através da Stay22 ou da Viator. A MenaVela pode receber uma comissão por reservas elegíveis."
+   "disclosure": "Ligações de afiliado através da Stay22. A MenaVela pode receber uma comissão por reservas elegíveis."
   },
   "tripRoute": "Roteiro",
   "tripBudget": "Orçamento no destino, tudo incluído",
@@ -2593,17 +2401,7 @@
   "mealPlan": "Jak to zařadit do dne",
   "advertising": "Reklama · partnerské odkazy",
   "newTab": "otevře se na nové kartě",
-  "offerTitle": "Zážitek, který stojí za zvážení",
-  "offerDetails": "Termíny a ceny",
-  "offerBrowse": "Zobrazit možnosti",
-  "gygButton": "Další zážitky na GetYourGuide",
-  "klookButton": "Další zážitky na Klooku",
-  "klookTickets": "{item}: vstupenky na Klooku",
-  "gygItem": "{item}: výlety na GetYourGuide",
-  "klookEsim": "{country}: eSIM na Klooku",
-  "twelveGoRoute": "{from} → {to}: porovnejte spoje na 12Go",
-  "offerCheck": "Na rezervačním webu si ověřte termíny, konečnou cenu, místo srazu, jazyk průvodce, co je v ceně, bezbariérovost a storno podmínky.",
-  "offerDisclosure": "Pokud rezervujete přes tyto odkazy, může MenaVela získat provizi; vás to nic navíc nestojí. Rezervace vyřizuje Viator, GetYourGuide nebo Klook.",
+  "offerDisclosure": "Pokud rezervujete přes tyto odkazy, může MenaVela získat provizi; vás to nic navíc nestojí.",
   "hotelTitle": "Vyberte si ubytování, které se k návštěvě hodí",
   "hotelButton": "Hotely",
   "quickPicks": "Rychlý výběr",
@@ -2631,9 +2429,6 @@
   "finalTitle": "Hodí se tento zážitek k vaší trase?",
   "finalTour": "Porovnejte program, místo odjezdu a praktické požadavky se svými cestovními plány.",
   "finalCollection": "Před výběrem porovnejte skutečné aktivity, místa odjezdu, programy a jazyky průvodců.",
-  "finalDetails": "Ověřit termíny a detaily na Viatoru",
-  "finalBrowse": "Zobrazit vhodné zážitky na Viatoru",
-  "affiliateShort": "Partnerský odkaz · Rezervace přes Viator",
   "credits": "Autoři fotografií",
   "photo": "Fotografie",
   "originalPhoto": "Původní fotografie a licence",
@@ -2673,8 +2468,8 @@
     "Datum průvodce označuje jeho redakční verzi; neznamená průběžné sledování. Doprava, uzavírky, ceny a dostupnost se mohou měnit; svůj termín si ověřte v odkazovaných zdrojích. Víza a podmínky vstupu závisí na vašem občanství a je třeba je ověřit u oficiálních zdrojů."
    ],
    [
-    "Zážitky a partnerské odkazy",
-    "Označené odkazy na Viator, GetYourGuide, Klook, 12Go a Stay22 mohou MenaVela přinést provizi, aniž by vás to stálo něco navíc. Zážitky vybíráme podle toho, jak souvisejí s článkem a jeho logistikou, nikoli jako tvrzení, že jsme službu sami vyzkoušeli. Dostupnost, požadavky a storno podmínky určuje poskytovatel. Recenze ani hodnocení si nevymýšlíme."
+    "Ubytování a partnerské odkazy",
+    "Označené odkazy na Stay22 mohou MenaVela přinést provizi, aniž by vás to stálo něco navíc. Ubytování vybíráme podle polohy a podle toho, jak souvisí s článkem; pokud průvodce neuvádí jinak, sami jsme tam nebydleli. Dostupnost, ceny a storno podmínky určuje poskytovatel. Recenze ani hodnocení si nevymýšlíme."
    ],
    [
     "Regionální kuchyně",
@@ -2782,10 +2577,7 @@
   "tripNeeds": {
    "title": "Co tato cesta potřebuje",
    "stay": "Ubytování na termín cesty",
-   "tour": "Výlety a prohlídky",
-   "transfer": "Transfery",
-   "pass": "Jízdenky a vstupenky",
-   "disclosure": "Partnerské odkazy přes Stay22 nebo Viator. MenaVela může z platných rezervací získat provizi."
+   "disclosure": "Partnerské odkazy přes Stay22. MenaVela může z uznatelných rezervací získat provizi."
   },
   "tripRoute": "Trasa",
   "tripBudget": "Rozpočet na místě, vše v ceně",
@@ -2809,17 +2601,7 @@
   "mealPlan": "Így fér bele a napba",
   "advertising": "Hirdetés · partnerlinkek",
   "newTab": "új lapon nyílik meg",
-  "offerTitle": "Egy élmény, amelyet érdemes megfontolni ehhez az úthoz",
-  "offerDetails": "Időpontok és árak",
-  "offerBrowse": "Lehetőségek",
-  "gygButton": "További programok a GetYourGuide-on",
-  "klookButton": "További programok a Klookon",
-  "klookTickets": "{item}: jegyek a Klookon",
-  "gygItem": "{item}: túrák a GetYourGuide-on",
-  "klookEsim": "{country}: eSIM a Klookon",
-  "twelveGoRoute": "{from} → {to}: hasonlítsa össze a transzfereket a 12Go oldalán",
-  "offerCheck": "A foglalási oldalon ellenőrizze az időpontokat, a végső árat, a találkozási pontot, az idegenvezetés nyelvét, a szolgáltatásokat, az akadálymentességet és a lemondási feltételeket.",
-  "offerDisclosure": "Ha ezeken a linkeken keresztül foglal, a MenaVela jutalékot kaphat, Önnek ez nem kerül többe. A foglalásokat a Viator, a GetYourGuide vagy a Klook kezeli.",
+  "offerDisclosure": "Ha ezeken a linkeken keresztül foglal, a MenaVela jutalékot kaphat, Önnek ez nem kerül többe.",
   "hotelTitle": "Válasszon a látogatáshoz illő szállást",
   "hotelButton": "Szállások",
   "quickPicks": "Gyors választás",
@@ -2847,9 +2629,6 @@
   "finalTitle": "Illik ez az élmény az útvonalához?",
   "finalTour": "Vesse össze a programot, az indulási helyet és a gyakorlati feltételeket az úti terveivel.",
   "finalCollection": "Választás előtt hasonlítsa össze a tényleges programokat, indulási helyeket és az idegenvezetés nyelvét.",
-  "finalDetails": "Időpontok és részletek a Viatoron",
-  "finalBrowse": "Kapcsolódó élmények a Viatoron",
-  "affiliateShort": "Partnerlink · Foglalás a Viatoron",
   "credits": "Fotók forrása",
   "photo": "Fotó",
   "originalPhoto": "Eredeti fotó és licencadatok",
@@ -2889,8 +2668,8 @@
     "Az útikalauz dátuma a szerkesztői változatot jelöli; nem jelent folyamatos figyelést. A közlekedés, a lezárások, az árak és az elérhetőség változhat; a hivatkozott forrásokban ellenőrizze a saját időpontjait. A vízum- és beutazási szabályok az állampolgárságától függnek, ezeket hivatalos forrásokban kell ellenőrizni."
    ],
    [
-    "Élmények és partnerlinkek",
-    "A megjelölt Viator-, GetYourGuide-, Klook-, 12Go- és Stay22-linkek után a MenaVela jutalékot kaphat, Önnek ez nem kerül többe. Az élményeket aszerint választjuk, mennyire kapcsolódnak a cikkhez és annak logisztikájához, nem azt állítjuk, hogy magunk kipróbáltuk a szolgáltatást. Az elérhetőséget, a feltételeket és a lemondási szabályokat a szolgáltató határozza meg. Nem találunk ki értékeléseket vagy pontszámokat."
+    "Szállások és partnerlinkek",
+    "A megjelölt Stay22-linkek után az MenaVela jutalékot kaphat, Önnek ez nem kerül többe. A szállásokat elhelyezkedésük és a cikkhez való illeszkedésük alapján választjuk; ha az útmutató mást nem mond, mi magunk nem szálltunk meg bennük. Az elérhetőséget, az árakat és a lemondási szabályokat a szolgáltató határozza meg. Nem találunk ki értékeléseket vagy pontszámokat."
    ],
    [
     "Regionális konyha",
@@ -2997,10 +2776,7 @@
   "tripNeeds": {
    "title": "Mire van szükség ehhez az utazáshoz",
    "stay": "Szállás az utazás napjaira",
-   "tour": "Túrák és kirándulások",
-   "transfer": "Transzferek",
-   "pass": "Bérletek és jegyek",
-   "disclosure": "Partnerlinkek a Stay22-n vagy a Viatoron keresztül. A MenaVela jutalékot kaphat a jogosult foglalások után."
+   "disclosure": "Partnerlinkek a Stay22-n keresztül. A MenaVela a jogosult foglalások után jutalékot kaphat."
   },
   "tripRoute": "Útvonal",
   "tripBudget": "Helyi költségkeret, mindennel együtt",
@@ -3024,17 +2800,7 @@
   "mealPlan": "Cum intră în ziua dumneavoastră",
   "advertising": "Publicitate · linkuri afiliate",
   "newTab": "se deschide într-o filă nouă",
-  "offerTitle": "O experiență de luat în calcul pentru această călătorie",
-  "offerDetails": "Date și prețuri",
-  "offerBrowse": "Vedeți opțiunile",
-  "gygButton": "Mai multe activități pe GetYourGuide",
-  "klookButton": "Mai multe activități pe Klook",
-  "klookTickets": "{item}: bilete pe Klook",
-  "gygItem": "{item}: tururi pe GetYourGuide",
-  "klookEsim": "{country}: eSIM pe Klook",
-  "twelveGoRoute": "{from} → {to}: comparați transferurile pe 12Go",
-  "offerCheck": "Verificați pe site-ul de rezervare datele, prețul final, punctul de întâlnire, limba ghidului, ce este inclus, accesibilitatea și condițiile de anulare.",
-  "offerDisclosure": "MenaVela poate primi un comision dacă rezervați prin aceste linkuri, fără costuri suplimentare pentru dumneavoastră. Rezervările sunt gestionate de Viator, GetYourGuide sau Klook.",
+  "offerDisclosure": "MenaVela poate primi un comision dacă rezervați prin aceste linkuri, fără costuri suplimentare pentru dumneavoastră.",
   "hotelTitle": "Alegeți o cazare potrivită pentru această vizită",
   "hotelButton": "Hoteluri",
   "quickPicks": "Alegeri rapide",
@@ -3062,9 +2828,6 @@
   "finalTitle": "Se potrivește această experiență traseului dumneavoastră?",
   "finalTour": "Comparați programul, punctul de plecare și cerințele practice cu planurile dumneavoastră de călătorie.",
   "finalCollection": "Înainte de a alege, comparați activitățile, punctele de plecare, programele și limbile ghizilor.",
-  "finalDetails": "Verificați datele și detaliile pe Viator",
-  "finalBrowse": "Vedeți experiențele potrivite pe Viator",
-  "affiliateShort": "Link afiliat · Rezervare prin Viator",
   "credits": "Credite foto",
   "photo": "Fotografie",
   "originalPhoto": "Fotografia originală și licența",
@@ -3104,8 +2867,8 @@
     "Data de referință a unui ghid îi identifică versiunea editorială; nu înseamnă monitorizare continuă. Transportul, închiderile, prețurile și disponibilitatea se pot schimba; folosiți sursele indicate pentru a vă verifica datele. Vizele și condițiile de intrare depind de cetățenia dumneavoastră și trebuie verificate la surse oficiale."
    ],
    [
-    "Experiențe și linkuri afiliate",
-    "Linkurile marcate către Viator, GetYourGuide, Klook, 12Go și Stay22 îi pot aduce MenaVela un comision, fără costuri suplimentare pentru dumneavoastră. Alegem experiențele după relevanța lor pentru articol și logistica lui, nu ca o afirmație că am testat noi serviciul. Furnizorul stabilește disponibilitatea, cerințele și condițiile de anulare. Nu inventăm recenzii sau evaluări."
+    "Cazare și linkuri afiliate",
+    "Linkurile marcate către Stay22 îi pot aduce MenaVela un comision, fără costuri suplimentare pentru dumneavoastră. Alegem cazările după amplasare și după potrivirea cu articolul; dacă ghidul nu spune altfel, nu am stat noi acolo. Furnizorul stabilește disponibilitatea, prețurile și condițiile de anulare. Nu inventăm recenzii sau evaluări."
    ],
    [
     "Bucătăria regională",
@@ -3213,10 +2976,7 @@
   "tripNeeds": {
    "title": "De ce are nevoie această călătorie",
    "stay": "Cazare pentru datele călătoriei",
-   "tour": "Tururi și excursii",
-   "transfer": "Transferuri",
-   "pass": "Abonamente și bilete",
-   "disclosure": "Linkuri afiliate prin Stay22 sau Viator. MenaVela poate primi un comision pentru rezervările eligibile."
+   "disclosure": "Linkuri afiliate prin Stay22. MenaVela poate primi un comision pentru rezervările eligibile."
   },
   "tripRoute": "Traseu",
   "tripBudget": "Buget la destinație, totul inclus",

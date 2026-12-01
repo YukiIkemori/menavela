@@ -411,7 +411,7 @@ def pairs(en, tr):
     for i, (f, g) in enumerate(zip(en['faqs'], tr.get('faqs', []))):
         out += [(f'faqs[{i}].q', f['q'], g.get('q', '')), (f'faqs[{i}].a', f['a'], g.get('a', ''))]
     for key, fields in (('food', ('name', 'description', 'whereToLook', 'mealPlan', 'caution')), ('hotelBases', ('note',)),
-                        ('offers', ('title', 'location', 'fit')), ('sources', ('label', 'supports'))):
+                        ('sources', ('label', 'supports'))):
         for i, (f, g) in enumerate(zip(en.get(key, []), tr.get(key, []))):
             out += [(f'{key}[{i}].{k}', f[k], g.get(k, '')) for k in fields if f.get(k)]
     if en.get('airport', {}).get('onward'):
@@ -447,7 +447,6 @@ def check(country, lang, slug):
     if tr.get('sourceModifiedAt') != en['modifiedAt']: errs.append(f'sourceModifiedAt {tr.get("sourceModifiedAt")} != English {en["modifiedAt"]}')
     for k in ('title', 'description', 'keywords', 'intro', 'answer', 'duration', 'base', 'season', 'sections', 'faqs', 'food', 'hotelBases', 'sources', 'photos'):
         if not tr.get(k) and en.get(k): errs.append(f'missing {k}')
-    if en.get('offers') and len(tr.get('offers', [])) != len(en['offers']): errs.append('offers count')
     if en.get('cta') and not tr.get('cta'): errs.append('missing cta')
     for k in ('text', 'alt'):
         if en.get('experience', {}).get(k) and not tr.get('experience', {}).get(k): errs.append(f'missing experience.{k}')

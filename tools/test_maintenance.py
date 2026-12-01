@@ -31,9 +31,6 @@ class LinkTests(unittest.TestCase):
         self.assertEqual(c('https://a.org/x', 403, 'https://a.org/x')['status'], 'blocked')
         self.assertEqual(c('https://a.org/x/y', 200, 'https://a.org/')['status'], 'moved')
         self.assertEqual(c('https://a.org/', 200, 'https://a.org/')['status'], 'ok')
-        v = 'https://www.viator.com/tours/Bangkok/Walk/d343-110534P563'
-        self.assertEqual(c(v, 200, v)['status'], 'ok')
-        self.assertEqual(c(v, 200, 'https://www.viator.com/Bangkok/d343-ttd')['status'], 'broken')
 
 
 if __name__ == '__main__':

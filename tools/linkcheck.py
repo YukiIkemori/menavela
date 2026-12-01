@@ -2,12 +2,11 @@
 
   python3 tools/linkcheck.py [--out DIR] [--today YYYY-MM-DD] [--photos] [--limit N] [--host HOST]
 
-Reads content/**/*.json and site/*.json (never edits anything), collects every URL (article sources, Viator offers,
+Reads content/**/*.json and site/*.json (never edits anything), collects every URL (article sources,
 contributor links, site copy), fetches each one with HEAD, falling back to GET, and sorts the results:
 
   broken     404/410 (some firewalls answer 404 to any script: open the page in a browser before replacing it),
-             an unknown host, or a Viator product whose page no longer carries its product code
-             (Viator sends a removed product to the destination or search page)
+             an unknown host
   moved      the URL had a path but now lands on the site's home page (often a removed page)
   blocked    401/403/406/429/451/999: the site refused a script; open it in a browser before acting
   error      5xx, timeout, TLS or connection failure: often temporary, act only when it repeats
@@ -53,11 +52,10 @@ PER_HOST = 4          # polite: at most this many requests to one host at a time
 # Hosts that answer 200 with an empty JavaScript shell (2026-11-02 review: giotaugiave.dsvn.vn counted as ok while
 # its timetable could not be read). Their pages are listed under "Check by hand", never as ok.
 SCRIPT_HOSTS = {'giotaugiave.dsvn.vn', 'dsvn.vn'}
-VIATOR_CODE = re.compile(r'/(d\d+-[0-9A-Za-z]+)$')
 
 
 def collect(photos=False):
-    """{url: {'kind': 'offer'|'source'|'photo'|'other', 'used': [file:path, ...]}}."""
+    """{url: {'kind': 'source'|'photo'|'other', 'used': [file:path, ...]}}."""
     found = {}
 
     def walk(node, where, path):
@@ -77,7 +75,6 @@ def collect(photos=False):
                 if host.endswith('stay22.com'):
                     continue
                 kind = ('photo' if host in PHOTO_HOSTS or where.endswith('photos.json') or '.photos[' in f'.{path}'
-                        else 'offer' if host.endswith('viator.com')
                         else 'source' if path.startswith('sources[') else 'other')
                 if kind == 'photo' and not photos:
                     continue
@@ -180,10 +177,6 @@ def classify(url, code, final):
     if code >= 400:
         return {**res, 'status': 'error', 'detail': f'HTTP {code}'}
     a, b = urlparse(url), urlparse(final)
-    if a.netloc.lower().endswith('viator.com'):
-        m = VIATOR_CODE.search(a.path)
-        if m and m.group(1) not in b.path:
-            return {**res, 'status': 'broken', 'detail': 'Viator product page gone (redirected)'}
     if a.path.strip('/') and not b.path.strip('/') and not b.query:
         return {**res, 'status': 'moved', 'detail': 'redirects to the home page'}
     if (b.netloc or a.netloc).lower() in SCRIPT_HOSTS:

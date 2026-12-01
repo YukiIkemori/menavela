@@ -1,4 +1,6 @@
-# Region data: calendar, entry table, Americas columns, country photos, 12Go, stay boxes
+# Region data: calendar, entry table, Americas columns, country photos, stay boxes
+
+(12Go and Klook boxes were removed on 2026-12-01: Stay22 only.)
 
 Produced and checked on 2026-11-29 for the six countries (uae, oman, jordan, egypt, morocco, turkey), in English
 first and then in the 14 other site languages. The scratch files of that work (`.work/region/`) are not in the
@@ -13,9 +15,7 @@ repository; from now on the site files below are the only source and are edited 
 | `site/entry-table.json` | `rows`: one per country (`kind` free / visa / mixed, `visa`, `before`, `passport` in 15 languages, `official`, `checkedOn`, `yours`: per language `{text, checkedOn, sources}`, the line for that language's own passports, shown on the country's entry guide and in the table). `langs`: the page copy. |
 | `site/entry-americas.json` | `cells` for US, CA, MX, BR, AR, CL, CO passports (kind `k`, days `d`, notes `n`), `langs.<lang>.notes` and `checked`. Research: `docs/research/entry-americas-2026-11-29.md`. |
 | `site/image-licenses.json`, `site/photo-copy.json` | Country photo, author, licence and source; captions per language. Files: `site/assets/photos/<country>/*-480.webp`, `site/assets/og/<country>.jpg` (`tools/make_og.py`). |
-| `site/twelvego.json` | 12Go boxes: guide, section, routes. Place names must be in `TWELVEGO_PLACES` in `site/generate.py`. |
 | `site/stay-boxes.json` | Festival hotel buttons (`events`), arrival city per country, short place names. |
-| `site/klook.json` | Klook boxes (one, Dubai). |
 
 ## How the data was produced
 

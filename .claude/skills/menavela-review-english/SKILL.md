@@ -1,9 +1,14 @@
 ---
 name: menavela-review-english
-description: Independently review a country's drafted English edition of MenaVela before it is translated - mechanical lint, fact-check against official sources, Viator offer check, photo check and fixes, then mark the articles reviewed and hand over for translation. Use when another agent (or an earlier session) has delivered English guides for a country and asks for a check, review or fact-check.
+description: Independently review a country's drafted English edition of MenaVela before it is translated - mechanical lint, fact-check against official sources, photo check and fixes, then mark the articles reviewed and hand over for translation. Use when another agent (or an earlier session) has delivered English guides for a country and asks for a check, review or fact-check.
 ---
 
 # Review a drafted English edition
+
+> **Stay22 only (Yuki, 1 December 2026).** Viator, GetYourGuide, Klook and 12Go were removed from the site, its
+> tools and its policy pages. Skip every step below about Viator offers, GetYourGuide or Klook searches, Klook
+> tickets or eSIMs and 12Go routes; write no `offers` or `searchQuery`, and never point the body at a tour "below".
+> `validate.py` rejects them. The only booking boxes are the generated Stay22 ones.
 
 The reviewer must not be the agent that wrote the articles. Fix clear errors yourself; report
 judgement calls to Yuki. Never invent a fact to fill a gap: soften or remove the claim instead.

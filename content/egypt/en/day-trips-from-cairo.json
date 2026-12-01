@@ -132,52 +132,6 @@
     "address": "Cairo International Airport, Cairo, Egypt",
     "onward": "Take Uber, Careem, a white metered taxi or a hotel car to your Cairo hotel; all three day trips start from there, not from the airport."
   },
-  "offers": [
-    {
-      "id": "day-trips-from-cairo-giza-gem",
-      "title": "Giza Pyramids Grand Egyptian Museum Private Tour From Cairo",
-      "url": "https://www.viator.com/tours/Cairo/Guided-tour-to-Grand-Egyptian-Museum-Giza-pyramids-and-Great-Sphinx/d782-175595P125",
-      "location": "Cairo",
-      "fit": "The Giza day with a private guide: the plateau and the Grand Egyptian Museum from a Cairo hotel.",
-      "type": "tour",
-      "section": 1
-    },
-    {
-      "id": "day-trips-from-cairo-saqqara-dahshur",
-      "title": "Saqqara: Private Full-Day Tour to Dahshur Pyramids + Memphis",
-      "url": "https://www.viator.com/tours/Cairo/Private-Full-Day-to-Saqqara-Memphis-and-Dahshur-with-Lunch/d782-308879P8",
-      "location": "Cairo",
-      "fit": "The Saqqara and Dahshur day by private car from Cairo, with a stop at Memphis.",
-      "type": "tour",
-      "section": 2
-    },
-    {
-      "id": "day-trips-from-cairo-alexandria",
-      "title": "Private Tour: Alexandria Day Trip from Cairo",
-      "url": "https://www.viator.com/tours/Cairo/Private-Tour-Alexandria-Day-Trip-from-Cairo/d782-3124CAI14",
-      "location": "Cairo",
-      "fit": "Alexandria by private car from Cairo with a guide for the day, instead of the train.",
-      "type": "tour",
-      "section": 3
-    }
-  ],
-  "tripNeeds": [
-    {
-      "need": "tour",
-      "text": "A private guided day for the Giza plateau and the Grand Egyptian Museum, from your Cairo hotel.",
-      "viator": "day-trips-from-cairo-giza-gem"
-    },
-    {
-      "need": "tour",
-      "text": "A private car and guide for Saqqara, Dahshur and Memphis, the day that needs a car in any case.",
-      "viator": "day-trips-from-cairo-saqqara-dahshur"
-    },
-    {
-      "need": "tour",
-      "text": "A private day in Alexandria by car with a guide, if you would rather not use the train.",
-      "viator": "day-trips-from-cairo-alexandria"
-    }
-  ],
   "cta": "Book the Grand Egyptian Museum's timed ticket first, then reserve the Alexandria train at Ramses Station and ask your hotel for a car and driver for Saqqara and Dahshur.",
   "related": [
     "giza-pyramids",

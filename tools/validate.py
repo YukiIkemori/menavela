@@ -268,13 +268,8 @@ def check_articles():
                 err(f'{s}: {problem}')
             lon, lat = (a.get('coordinates') or [(x0 + x1) / 2, (y0 + y1) / 2])
             if not (x0 <= lon <= x1 and y0 <= lat <= y1): err(f'{s}: coordinates outside {suffix}')
-            for o in a.get('offers', []):
-                if 'section' in o and (type(o['section']) is not int or not 0 <= o['section'] < len(a.get('sections', []))):
-                    err(f'{s}: bad offer section {o.get("id")}: {o["section"]!r}')
-                u = urlparse(o.get('url', ''))
-                if u.scheme != 'https' or u.netloc != 'www.viator.com' or not re.search(r'/d\d+-[0-9A-Za-z_]+$', u.path) and o.get('type') == 'tour':
-                    err(f'{s}: bad Viator URL {o.get("url")}')
-                if not re.match(r'^[a-z0-9-]+$', o.get('id', '')): err(f'{s}: bad offer id')
+            if a.get('offers') or a.get('tripNeeds') and any(t.get('need') != 'stay' for t in a['tripNeeds']):   # Stay22 only since 1 December 2026
+                err(f'{s}: Viator offers or non-Stay22 trip needs (affiliates are Stay22 only)')
             photos = a.get('photos', [])
             if not migrated and len(photos) < 4: err(f'{s}: fewer than 4 photos')
             if migrated and not photos: err(f'{s}: no photos')
@@ -467,7 +462,7 @@ def check_translations(published, only=None):
             if tr['review'].get('migratedOn'):   # imported unchanged from MonoNippon: structure only
                 for k in ('title', 'description', 'intro', 'answer'):
                     if not tr.get(k): err(f'{lang}/{s}: missing {k}')
-                for k in ('sections', 'faqs', 'food', 'offers'):
+                for k in ('sections', 'faqs', 'food'):
                     if len(tr.get(k, [])) != len(en.get(k, [])): err(f'{lang}/{s}: {k} count differs from English')
             elif only is None or s in only:
                 errs, warns = cached_translation_check(country, lang, slug)
@@ -782,25 +777,11 @@ def check_dist(origin, published, live, retired_urls, cal_langs=(), entry_langs=
             target_parts = u.path.strip('/').split('/')
             if 'destination-card' in a.get('class', '').split() and len(target_parts) > 1 and target_parts[1] in NON_PUBLIC_COUNTRIES:
                 err(f'{where}: destination card links to non-public country {a["href"]}')
-            if u.netloc == 'www.viator.com' and not u.query and 'sponsored' in a.get('rel', '') and re.search(r'/d\d+-', u.path):
-                continue   # a cited product page: plain reference, no tracking, flagged sponsored
-            # Provider privacy notices are ordinary references, not commission links.
-            if u.netloc == 'www.viator.com' and u.path != '/support/privacyPolicy':
-                q = parse_qs(u.query)
-                if not id_ok(q, 'pid', PARTNERS['viator']['pid']) or not id_ok(q, 'mcid', PARTNERS['viator']['mcid']) or q.get('medium') != ['link'] or not q.get('campaign'): err(f'{where}: Viator parameters {a["href"]}')
-                if 'sponsored' not in a.get('rel', ''): err(f'{where}: Viator link without sponsored')
-            if u.netloc == '12go.asia' and (parse_qs(u.query).get('z') or 'sponsored' in a.get('rel', '')):   # a cited 12Go page stays a plain reference
-                q = parse_qs(u.query)
-                if not id_ok(q, 'z', PARTNERS['twelveGoId']) or not re.match(r'^/(en|de|fr|es|it)/travel/[a-z-]+/[a-z-]+$', u.path): err(f'{where}: 12Go parameters {a["href"]}')
-                if 'sponsored' not in a.get('rel', ''): err(f'{where}: 12Go link without sponsored')
-            if u.netloc == 'www.klook.com':
-                q = parse_qs(u.query)
-                if not id_ok(q, 'aid', PARTNERS['klookAid']) or not q.get('query'): err(f'{where}: Klook parameters {a["href"]}')
-                if 'sponsored' not in a.get('rel', ''): err(f'{where}: Klook link without sponsored')
-            if u.netloc == 'www.getyourguide.com':
-                q = parse_qs(u.query)
-                if not id_ok(q, 'partner_id', PARTNERS['getYourGuidePartnerId']) or not q.get('cmp') or not q.get('q'): err(f'{where}: GetYourGuide parameters {a["href"]}')
-                if 'sponsored' not in a.get('rel', ''): err(f'{where}: GetYourGuide link without sponsored')
+            # Stay22 is the only affiliate partner (Yuki, 1 December 2026): Viator, GetYourGuide, Klook and 12Go links were
+            # removed. A cited page on those sites stays a plain reference (no query, not sponsored).
+            if u.netloc in ('www.viator.com', 'www.klook.com', 'www.getyourguide.com', '12go.asia') and (u.query or 'sponsored' in a.get('rel', '')):
+                err(f'{where}: link to a removed affiliate partner {a["href"]}')
+            if 'sponsored' in a.get('rel', '') and u.netloc != 'www.stay22.com': err(f'{where}: sponsored link outside Stay22 {a["href"]}')
             if u.netloc == 'www.stay22.com' and u.path != '/privacy':
                 q = parse_qs(u.query)
                 if not id_ok(q, 'aid', PARTNERS['stay22Aid']) or not q.get('address') or not q.get('campaign'): err(f'{where}: Stay22 parameters {a["href"]}')
