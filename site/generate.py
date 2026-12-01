@@ -382,7 +382,7 @@ def photo_srcset(country, p):
     return ', '.join(small + [f'{photo_src(country, p["id"], 800)} 800w'] + mid + [f'{photo_src(country, p["id"])} {p["width"]}w'])
 
 
-# Card and link-preview photos use only CC 4.0, CC0 or public-domain images (2026-11-02 review, item 7):
+# Link-preview photos, and card photos where the guide has one, use only CC 4.0, CC0 or public-domain images (2026-11-02 review, item 7):
 # a breach of an older CC licence ends it at once, while 4.0 gives 30 days to fix the credit.
 MODERN_LICENCE = re.compile(r'^(CC0|Public domain|CC BY(-SA)? 4\.0)$')
 
@@ -929,14 +929,14 @@ def card_img(src800, src480, alt, height800):
 def article_card(lang, data, a, meta=None):
     country = data['slug']
     p = card_photo(data, a)
+    if not p and a.get('photos'):
+        # No CC 4.0/CC0 photo in the guide: its own first photo, with its alt and a footer credit like every card photo.
+        # The country photo used to stand in, which showed one image on several cards with an empty alt and a single credit
+        # (external review, 2 December 2026: Tulum and Bacalar showed Oaxaca's photo).
+        p = photo_text(data, a['photos'][0], a)
     if p:
         img = card_img(photo_src(country, p["id"], 800), photo_src(country, p["id"], 480), p["alt"], round(800 * p["height"] / p["width"]))
         CARD_CREDITS.append((a['name'], p, country))
-    elif country in IMAGES and MODERN_LICENCE.match(IMAGES[country]['license']):
-        # No modern-licence photo in the guide: the country photo stands in.
-        stem = IMAGES[country]['file'].rsplit('.', 1)[0]
-        img = card_img(f'/assets/{stem}-800.webp', f'/assets/{stem}-480.webp', '', 533)
-        CARD_CREDITS.append((a['name'], {**IMAGES[country], 'file': f'/assets/{stem}-800.webp'}, country))
     else:
         img = ''
     return (f'<a class="guide-card" href="/{lang}/{country}/{a["slug"]}/"><div class="guide-card-cover">{img}</div>'
