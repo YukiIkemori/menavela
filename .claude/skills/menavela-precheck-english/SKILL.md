@@ -5,6 +5,11 @@ description: Check and fix a country's drafted English MenaVela guides before th
 
 # Precheck a drafted English edition (before the independent review)
 
+> **Stay22 only (Yuki, 1 December 2026).** Viator, GetYourGuide, Klook and 12Go were removed from the site, its
+> tools and its policy pages. Skip every step below about Viator offers, GetYourGuide or Klook searches, Klook
+> tickets or eSIMs and 12Go routes; write no `offers` or `searchQuery`, and never point the body at a tour "below".
+> `validate.py` rejects them. The only booking boxes are the generated Stay22 ones.
+
 Pipeline: writer (Codex) -> **precheck (you)** -> the independent review -> translation -> translation precheck ->
 the translation review -> publish. You are the first independent reader. Your job is to hand the reviewer
 an edition with no error you could have found: every checkable sentence checked against an official

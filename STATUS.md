@@ -46,7 +46,9 @@ project's dots thread.
       in `site/partners.json`. It loads only after its own opt-in, as on AsiaVela.
 - [ ] [Yuki] decide consent: keep Clarity's separate opt-in (AsiaVela's separate button collected almost
       nothing) or merge it into one banner with GA4.
-- [x] Affiliate IDs in `site/partners.json`: AsiaVela's IDs reused for Stay22, Viator, GetYourGuide, Klook and
+- [x] Stay22 only (Yuki, 2026-12-01): Viator, GetYourGuide, Klook and 12Go were removed from every guide, box,
+      tool and policy page; `site/partners.json` keeps only the Stay22 aid, GA4 and Clarity.
+- [x] (history) Affiliate IDs in `site/partners.json`: AsiaVela's IDs reused for Stay22, Viator, GetYourGuide, Klook and
       12Go (Yuki, 2026-11-29). The per-link campaign (language, country, article) tells MenaVela sales apart.
       menavela.com is declared in Stay22 (with www) and Klook (dots, 2026-11-29); Klook issued MenaVela its own
       site AID 145553, which replaced AsiaVela's. Viator and GetYourGuide have a single website field and stay as
@@ -70,13 +72,11 @@ country is public):
 
 - [x] Festival calendar rows, `site/calendar.json`: 120 rows for 2027 (uae 23, oman 17, jordan 14, egypt 19,
       morocco 26, turkey 21): 28 confirmed, 32 provisional, 60 expected, 25 "book early". Event markup for 14
-      rows (`site/event-markup.json`), one Klook box (`site/klook.json`).
+      rows (`site/event-markup.json`).
 - [x] Entry table rows, `site/entry-table.json`: 6 rows (visa-free: uae, oman, morocco; visa: jordan, egypt;
       mixed: turkey), each with the reader's own-passport line (`yours`) per language, shown on the entry guides.
 - [x] Americas columns, `site/entry-americas.json`: 42 cells (US, CA, MX, BR, AR, CL, CO × 6 countries), 6 notes;
       research note `docs/research/entry-americas-2026-11-29.md`.
-- [x] 12Go, `site/twelvego.json`: 22 boxes on 11 routes, `TWELVEGO_PLACES` in `generate.py` (15 places). Links
-      carry no ID until `twelveGoId` is in `site/partners.json`.
 - [x] Country photos and licence table: `site/image-licenses.json` (6), captions in `site/photo-copy.json`,
       `-480.webp` thumbnails and `site/assets/og/<country>.jpg`.
 - [x] Stay boxes, `site/stay-boxes.json`: 19 festival hotel buttons on the six festivals guides, arrival
@@ -105,8 +105,7 @@ Open:
 - [ ] Translation overlays of the country guides are `reviewed`, not `published` (step of `menavela-publish`).
 - [ ] Calendar `where` texts that are not a guide (e.g. "Emirate of Abu Dhabi") have no per-language field;
       country lists sort accented names last (Ägypten, Égypte). Both cosmetic.
-- [ ] Not done: 12Go for Marrakech–Fes and Istanbul–Cappadocia (no schedule read), no 12Go box for Oman;
-      `-480` thumbnails for guide photos (`tools/make_thumbs.py`); Commons re-check of 5 of 6 country photos
+- [ ] Not done: `-480` thumbnails for guide photos (`tools/make_thumbs.py`); Commons re-check of 5 of 6 country photos
       (429 on the day); English wording notes in `docs/region-data.md`.
 
 ## D. Launch day / E. After launch

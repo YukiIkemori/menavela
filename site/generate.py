@@ -57,8 +57,6 @@ CAL = json.loads((SITE / 'calendar.json').read_text())
 ENTRY = json.loads((SITE / 'entry-table.json').read_text())
 AMERICAS = json.loads((SITE / 'entry-americas.json').read_text())
 STAY_BOXES = json.loads((SITE / 'stay-boxes.json').read_text())
-TWELVEGO = json.loads((SITE / 'twelvego.json').read_text())   # 12Go route buttons after the section that describes the journey
-KLOOK = json.loads((SITE / 'klook.json').read_text())   # Klook ticket buttons after the section that names the ticket   # generated Stay22 boxes on festival, event and arrival guides
 THEMES = json.loads((SITE / 'themes.json').read_text())   # cross-country theme hubs linked from the home page
 # Budget comparison table, itinerary trip-length filter and practical-guide fact labels (external review 2026-10-29).
 COMPARE = json.loads((SITE / 'compare.json').read_text())
@@ -184,15 +182,10 @@ DATEFMT = {'en': '{d} {m} {y}', 'de': '{d}. {m} {y}', 'fr': '{d1} {m} {y}', 'it'
 # Text fields a translation overlay replaces wholesale; list items below are merged by position.
 TR_FIELDS = ('name', 'province', 'title', 'description', 'keywords', 'searchIntent', 'intro', 'answer', 'duration', 'base', 'season', 'sections', 'faqs', 'cta', 'stayText')
 TR_ITEMS = {'food': ('name', 'description', 'whereToLook', 'mealPlan', 'caution'), 'hotelBases': ('name', 'note'),
-            'offers': ('title', 'location', 'fit'), 'sources': ('label', 'supports')}
+            'sources': ('label', 'supports')}
 STAY22_AID = PARTNERS['stay22Aid']
 # No Stay22 page script (letmeallez.js): it stored visitor IDs before consent and turned place names into
 # unlabelled Sparklinks (2026-10-24 audit, Yuki chose removal). The labelled allez links carry aid= on their own.
-VIATOR = PARTNERS['viator']
-TWELVEGO_ID = PARTNERS['twelveGoId']   # 12Go affiliate ID: the z parameter
-TWELVEGO_PLACES = {"Cairo": "cairo", "Luxor": "luxor", "Aswan": "aswan", "Alexandria": "alexandria", "Hurghada": "hurghada", "Casablanca": "casablanca", "Marrakech": "marrakesh", "Fes": "fes", "Chefchaouen": "chefchaouen", "Amman": "amman", "Petra": "petra", "Aqaba": "aqaba", "Wadi Rum": "wadi-rum", "Dubai": "dubai", "Abu Dhabi": "abu-dhabi", "Rabat": "rabat", "Tangier": "tangier", "Essaouira": "essaouira", "Ouarzazate": "ouarzazate", "Istanbul": "istanbul", "Çanakkale": "canakkale", "Pamukkale": "pamukkale", "Fethiye": "fethiye"}   # English place -> 12Go route slug (add only places 12Go really serves; site/twelvego.json)
-KLOOK_AID = PARTNERS['klookAid']   # Klook affiliate ID
-GYG_PARTNER = PARTNERS['getYourGuidePartnerId']   # GetYourGuide affiliate partner ID
 GA_ID = PARTNERS['ga4MeasurementId']   # Google Analytics 4 (empty: no GA tag)
 CONSENT_KEY = 'av-consent'   # localStorage: "granted" or "denied"; read by assets/site.js too
 # Basic consent mode: gtag.js is not requested at all until the visitor accepts in the banner (assets/site.js calls
@@ -431,44 +424,7 @@ def ai_bar(lang, key, alternates):
 
 # ---------------------------------------------------------------- links
 
-# Viator locale path per site language (e.g. 'de': 'de-DE'), filled in only once the URL form is confirmed
-# from a link generated in the Viator partner tool; a language not listed keeps the English product page.
-VIATOR_LOCALES = {}
-
-
-def viator_url(url, lang, country, article, offer_id, placement):
-    if not url.startswith('https://www.viator.com/'):
-        raise ValueError(f'Unexpected Viator URL: {url}')
-    campaign = '-'.join([lang, country, article, offer_id, placement])
-    base = url.split('?')[0]
-    if VIATOR_LOCALES.get(lang):
-        base = base.replace('https://www.viator.com/', f'https://www.viator.com/{VIATOR_LOCALES[lang]}/', 1)
-    return base + '?' + urlencode({**VIATOR, 'campaign': campaign})
-
-
-def viator_city(url):
-    """The place segment of a Viator product URL (/tours/Chiang-Mai/... -> 'Chiang Mai'), without the
-    'SAR', 'Prefecture', 'Island' and 'machi' suffixes, for a GetYourGuide/Klook search; '' if none."""
-    m = re.search(r'viator\.com/(?:[a-z]{2}(?:-[A-Z]{2})?/)?tours/([^/]+)/', url or '')
-    if not m:
-        return ''
-    place = re.sub(r'-(SAR|Prefecture|Island|machi)$', '', m.group(1))
-    return place.replace('-', ' ')
-
-
-def gyg_url(query, lang, country, article, index, placement='contextual'):
-    """A GetYourGuide search for `query` (English place name), with the partner ID and a campaign like the Stay22 one."""
-    cmp = f"{lang}_{country.replace('-', '_')}_{article.replace('-', '_')}_gyg_{index}_{placement}"
-    return 'https://www.getyourguide.com/s/?' + urlencode({'q': query, 'partner_id': GYG_PARTNER, 'utm_medium': 'online_publisher', 'cmp': cmp})
-
-
-PARTNER_LOCALES = ('de', 'fr', 'es', 'it')   # languages 12Go and Klook serve under /<lang>/; the rest open in English
-
-
-def twelvego_url(origin, destination, lang='en'):
-    """A 12Go route page (/<lang>/travel/<from>/<to>) with the affiliate ID; 12Go lists buses, trains and ferries for it."""
-    loc = lang if lang in PARTNER_LOCALES else 'en'
-    return f'https://12go.asia/{loc}/travel/{TWELVEGO_PLACES[origin]}/{TWELVEGO_PLACES[destination]}?' + urlencode({'z': TWELVEGO_ID})
+# Affiliate links are Stay22 only (Yuki, 1 December 2026): Viator, GetYourGuide, Klook and 12Go were removed.
 
 
 def search_alias(lang, a):
@@ -476,12 +432,6 @@ def search_alias(lang, a):
     if not a['slug'].startswith('where-to-stay'):
         return ''
     return f' data-pagefind-index-attrs="data-search-alias" data-search-alias="{e(UI[lang]["hotelButton"] + " " + a["name"])}"'
-
-
-def klook_url(query, lang='en'):
-    """A Klook search with the affiliate ID; Klook picks the reader's language and currency."""
-    loc = f'{lang}/' if lang in PARTNER_LOCALES else ''
-    return f'https://www.klook.com/{loc}search/result/?' + urlencode({'query': query, 'aid': KLOOK_AID})
 
 
 def stay22_url(lang, country, article, category, address, index=0, iata=None, hotelname=None, link=None,
@@ -751,7 +701,7 @@ def short_desc(desc, limit=160, over=200):
     return desc[:limit - 1].rsplit(' ', 1)[0].rstrip(' ,;:–—-') + '…'
 
 
-def shell(lang, path, title, desc, body, country=None, indexable=False, lastmod=None, og_type='website', og_image=None, jsonld=(), footer_credits='', extra_meta='', alternates=None, viator=False):
+def shell(lang, path, title, desc, body, country=None, indexable=False, lastmod=None, og_type='website', og_image=None, jsonld=(), footer_credits='', extra_meta='', alternates=None):
     """alternates: languages in which this page (same path after /<lang>/) is complete."""
     d = LANGS[lang]
     canonical = ORIGIN + path
@@ -798,7 +748,7 @@ def shell(lang, path, title, desc, body, country=None, indexable=False, lastmod=
         extra = (f'<nav class="footer-nav" aria-label="MenaVela"><div><p class="footer-heading">{e(u["footerDestinations"])}</p><ul class="footer-countries">{countries}</ul></div>'
                  f'<div><p class="footer-heading">MenaVela</p><ul class="footer-links">{pages}'
                  f'<li><button type="button" class="footer-cookie" data-consent-open>{e(u["consentSettings"])}</button></li></ul></div></nav>'
-                 f'<p class="footer-note">{e(u["footerConditions"])}' + (f' {e(u["offerDisclosure"] if viator else re.split(r"(?<=[.!?])\s+", u["offerDisclosure"])[0])}' if viator or 'stay22.com/' in body or 'viator.com/' in body else '')
+                 f'<p class="footer-note">{e(u["footerConditions"])}' + (f' {e(u["offerDisclosure"])}' if 'stay22.com/' in body else '')
                  + (f' {e(re.split(r"(?<=[.!?])\s+", u["stay22Disclosure"])[0])}' if 'stay22.com/' in body else '') + '</p>')
         # Sister sites by the same operator (Yuki 11/29, three sites 11/30): one block per site under the destinations, each
         # one link to that site's front page (no per-country links: a sitewide cross-domain link list looks like a link network).
@@ -810,7 +760,7 @@ def shell(lang, path, title, desc, body, country=None, indexable=False, lastmod=
         sister = ('<div class="footer-sister"><p class="footer-heading">' + e(u['sisterHeading']) + '</p>'
                   '<div class="footer-sister-sites">' + sites + '</div></div>')
         extra = extra.replace('</nav><p class="footer-note">', '</nav>' + sister + '<p class="footer-note">', 1)
-        # The affiliate sentences appear only on pages that carry such links (a Viator box or a Stay22 link).
+        # The affiliate sentences appear only on pages that carry such links (a Stay22 link).
         # Hidden by default; assets/site.js shows it while no choice is stored. Both buttons look the same.
         # The root language gate does not open it by itself (it covered the language links there, 2026-10-25 audit):
         # nothing loads before a choice, and the banner opens on the language page the visitor picks next.
@@ -1524,27 +1474,23 @@ def answer_booking(lang, country, a):
         return ''
     u = UI[lang]
     # "Quick picks" (Yuki, 4 November 2026): the first district's named hotels by price band, else up to three
-    # bases, plus the guide's first experience; the label above is the box's only disclosure (rules section 9).
+    # bases (Stay22 only since 1 December 2026); the label above is the box's only disclosure (rules section 9).
     commercial = [b for b in a.get('hotelBases', []) if not b.get('officialBookingUrl')]
     if commercial[0].get('hotels'):
         picks = [(h, f'{e(u["hotelBands"].get(h.get("band"), u["hotelButton"]))}{colon(lang)} {e(h["name"])} ↗') for h in commercial[0]['hotels'][:3]]
     else:
         picks = [(b, f'{e(u["hotelButton"])}{colon(lang)} {e(b["name"])} ↗') for b in commercial[:3]]
     btns = ''.join(hotel_button(lang, country, a['slug'], b, k, label, 'answer') for k, (b, label) in enumerate(picks))
-    offer = next(iter(a.get('offers', [])), None)
-    if offer:
-        btns += ext(viator_url(offer['url'], lang, country, a['slug'], offer['id'], 'answer'), f'{e(offer["title"])} ↗', 'button', True, lang)
     return (f'<aside class="answer-booking" aria-label="{e(u["advertising"])}" data-pagefind-ignore><p class="kicker">{e(u["advertising"])}</p>'
             f'<p class="answer-booking-title"><strong>{e(u["quickPicks"])}</strong></p><div class="booking-actions">{btns}</div></aside>')
 
 
-TRIP_NEEDS = ('stay', 'tour', 'transfer', 'pass')
+TRIP_NEEDS = ('stay',)   # Stay22 only (1 December 2026); tour, transfer and pass items had Viator links
 
 
 def trip_needs(lang, country, a, data):
-    """Rules section 9: a planning guide's "What this trip needs" box, built only from the two affiliate partners.
-    `stay` items carry `stay22` {address, checkin?, checkout?, hotelname?}; `tour`, `transfer` and `pass` items carry
-    `viator`: the id of one of the guide's own offers, or a normalised https://www.viator.com/tours/ product URL.
+    """Rules section 9: a planning guide's "What this trip needs" box, built only from Stay22 links.
+    `stay` items carry `stay22` {address, checkin?, checkout?, hotelname?}.
     An item without its partner link is not rendered: no other partner, no plain or internal link in the box."""
     items = a.get('tripNeeds')
     if not items or a.get('kind') != 'planning':
@@ -1557,15 +1503,6 @@ def trip_needs(lang, country, a, data):
             link = ext(stay22_url(lang, country, a['slug'], 'hotel', st['address'], k, hotelname=st.get('hotelname'),
                                   checkin=st.get('checkin'), checkout=st.get('checkout'), placement='needs'),
                        f'{e(u["hotelButton"])} ↗', 'button', True, lang)
-        elif need in ('tour', 'transfer', 'pass') and it.get('viator'):
-            ref = it['viator']
-            if ref.startswith('https://www.viator.com/tours/'):
-                url, oid = ref, f'needs{k}'
-            else:
-                o = next((o for o in a.get('offers', []) if o['id'] == ref), None)
-                url, oid = (o['url'], o['id']) if o else (None, None)
-            if url:
-                link = ext(viator_url(url, lang, country, a['slug'], oid, 'needs'), f'{e(u["offerDetails"])} ↗', 'button', True, lang)
         if link:
             rows.append(f'<li><strong>{e(t[need])}</strong> — {text(it["text"], lang)} {link}</li>')
     if not rows:
@@ -1699,9 +1636,6 @@ def article_page(lang, data, a):
     food_photo = next((p for p in rest if p.get('category') == 'food'), None) if a.get('food') else None
     inline = [p for p in rest if p is not food_photo]
     n = len(a['sections'])
-    offers_by_section = {}
-    for o in a.get('offers', []):
-        offers_by_section.setdefault(o.get('section', min(2, n - 1)), []).append(o)
     slots = {}
     for j, p in enumerate(inline):
         slots.setdefault(min(n - 1, 1 + (j * (n - 1)) // max(1, len(inline))), []).append(p)
@@ -1779,38 +1713,6 @@ def article_page(lang, data, a):
                 + (figure(country, food_photo, lang=lang) if food_photo else '') + f'<div class="food-list">{items}</div></section>')
 
     en_guide = data['bySlug'].get(a['slug']) or a
-    country_en = LANGS['en']['countries'][SLUGS.index(country)] if country in SLUGS else ''
-
-    en_offer_url = {o.get('id'): o.get('url', '') for o in en_guide.get('offers') or []}
-
-    def offers_block(offers, block_id):
-        # GetYourGuide and Klook sit under Viator's cards: one search for the guide's place. A destination guide with a
-        # one-place name searches that name; otherwise (itineraries, practical guides, compound names such as "Beppu and
-        # Yufuin") the city of the block's first Viator product, so a Kyoto tour in "Japan in 10 days" searches Kyoto,
-        # not Japan (affiliate-fit audit, November 2026). `searchQuery` on the English guide overrides both.
-        name = en_guide.get('name') or ''
-        if en_guide.get('kind') == 'destination' and name and not re.search(r' and |,|\(| in ', name):
-            place = name
-        else:
-            place = viator_city(en_offer_url.get(offers[0].get('id')) or offers[0].get('url', '')) if offers else ''
-            place = place or country_en
-        city = re.match(r'(?:where-to-stay|day-trips-from)-(.+)$', a['slug'])   # a stay guide for one city searches that city
-        if city and city.group(1) != country:
-            place = city.group(1).replace('-', ' ').title()
-        if en_guide.get('searchQuery'):
-            place = en_guide['searchQuery']
-        query = place if not country_en or country_en.lower() in place.lower() else f'{place}, {country_en}'
-        query = query.replace('’', "'")   # partner search boxes match Xi'an, not the typographic Xi’an
-        gyg = ext(gyg_url(query, lang, country, a['slug'], block_id.rsplit('-', 1)[-1] if block_id != 'experiences' else '1'),
-                  f'{e(u["gygButton"])} ↗', 'button', True, lang)
-        klook = ext(klook_url(query, lang), f'{e(u["klookButton"])} ↗', 'button', True, lang)
-        rows = []
-        for o in offers:
-            label = u['offerBrowse'] if o['type'] == 'collection' else u['offerDetails']
-            rows.append(f'<div class="offer"><div><span class="offer-place">{e(o["location"])}</span><h3>{e(o["title"])}</h3><p>{text(o["fit"], lang)}</p></div>'
-                        + ext(viator_url(o['url'], lang, country, a['slug'], o['id'], 'contextual'), f'{e(label)}<span class="sr-only">: {e(o["title"])}</span> ↗', 'button', True, lang) + '</div>')
-        return (f'<aside class="offers-box" id="{block_id}" data-pagefind-ignore><p class="kicker">{e(u["advertising"])} · Viator · GetYourGuide · Klook</p><h2>{e(u["offerTitle"])}</h2>'
-                + ''.join(rows) + f'<div class="booking-actions">{gyg}{klook}</div><p class="small">{e(u["offerCheck"])}</p></aside>')
 
     def travel_note():
         # A contributor's first-hand note (experience.by; the founder's diary by default), with their own photo when there is one.
@@ -1854,36 +1756,6 @@ def article_page(lang, data, a):
         g = cd and (cd['byLang'].get(code, {}).get(rs) or (cd['bySlug'].get(rs) if code == 'en' else None))
         return g['name'] if g else None
     area_maps = areamap.figures(country, a['slug'], lang, u, guide_name)   # content/<country>/areamaps/<slug>.json
-    klook_at = {}
-    for it in KLOOK['items']:
-        if it['guide'] == f"{country}/{a['slug']}":
-            klook_at.setdefault(min(it['section'], n - 1), []).append(it)
-
-    go_at = {}
-    for it in TWELVEGO['items']:
-        if it['guide'] == f"{country}/{a['slug']}":
-            go_at.setdefault(min(it['section'], n - 1), []).extend(it['routes'])
-
-    def twelvego_box(routes):
-        buttons = ''.join(ext(twelvego_url(r['from'], r['to'], lang), f'{e(u["twelveGoRoute"].replace("{from}", r["from"]).replace("{to}", r["to"]))} ↗', 'button', True, lang) for r in routes[:2])
-        return f'<aside class="booking-box twelvego-box" data-pagefind-ignore><p class="kicker">{e(u["advertising"])} · 12Go</p><div class="booking-actions">{buttons}</div></aside>'
-
-    def klook_box(items):
-        def label(it):   # an eSIM names the country in the reader's language; a ticket keeps the product's own name
-            if it.get('kind') == 'esim':
-                return u['klookEsim'].replace('{country}', LANGS[lang]['countries'][SLUGS.index(country)])
-            return u['klookTickets'].replace('{item}', it['item'])
-        out = ''
-        kl = [it for it in items if it.get('partner', 'klook') == 'klook']
-        gy = [it for it in items if it.get('partner') == 'gyg']
-        if kl:
-            buttons = ''.join(ext(klook_url(it['item'], lang), f'{e(label(it))} ↗', 'button', True, lang) for it in kl)
-            out += f'<aside class="booking-box klook-box" data-pagefind-ignore><p class="kicker">{e(u["advertising"])} · Klook</p><div class="booking-actions">{buttons}</div></aside>'
-        if gy:   # a GetYourGuide search for the tour the section describes (campaign placement "section")
-            buttons = ''.join(ext(gyg_url(it['item'], lang, country, a['slug'], str(j + 1), 'section'), f'{e(u["gygItem"].replace("{item}", it["item"]))} ↗', 'button', True, lang) for j, it in enumerate(gy))
-            out += f'<aside class="booking-box gyg-box" data-pagefind-ignore><p class="kicker">{e(u["advertising"])} · GetYourGuide</p><div class="booking-actions">{buttons}</div></aside>'
-        return out
-    offer_number = 0
     # positions come from the English guide, so they apply only while the page has the same sections
     same = len(en_guide['sections']) == n and a.get('kind') == 'itineraries'
     itin = glance_info(en_guide) if same else (set(), None, [], None, None)
@@ -1913,14 +1785,6 @@ def article_page(lang, data, a):
             parts.append(stay_block())
         if k == min(a.get('foodSection', 1), n - 1) and a.get('food'):   # nor a food section; foodSection moves it (e.g. to the end)
             parts.append(food_block()); toc.append(('food', u['foodHeading']))
-        if k in klook_at:   # site/klook.json: the ticket the section tells the reader to buy
-            parts.append(klook_box(klook_at[k]))
-        if k in go_at:   # site/twelvego.json: the journey the section describes
-            parts.append(twelvego_box(go_at[k]))
-        if k in offers_by_section:
-            offer_number += 1
-            block_id = 'experiences' if offer_number == 1 else f'experiences-{offer_number}'
-            parts.append(offers_block(offers_by_section[k], block_id))
     # Rules section 9 (Yuki, 4 November 2026): the flight box only where the guide covers arrival.
     if a.get('airport') and (a.get('kind') in ('destination', 'itineraries') or a['slug'].startswith('first-trip-')):
         parts.append(flight_block())
@@ -1930,17 +1794,14 @@ def article_page(lang, data, a):
     parts.append(festival_links(lang, data, a))
     parts.append(month_links(lang, data, a))
     parts.append(f'<section id="questions" class="faq"><h2>{e(u["questions"])}</h2>' + ''.join(f'<div><h3>{e(f["q"])}</h3><p>{text(f["a"], lang)}</p></div>' for f in a['faqs']) + '</section>')
-    def src_url(x):   # a Viator page cited as a source is a plain reference (no tracking), flagged as commercial
-        return x.split('?')[0] if x.startswith('https://www.viator.com/') else x
-    src_items = ''.join(f'<li>{ext(src_url(s["url"]), e(s["label"]) + " ↗", sponsored=s["url"].startswith("https://www.viator.com/"), lang=lang)}<span class="source-meta">' + (f'{e(u["supports"])}{colon(lang)} {e(body_dates(s["supports"], lang))}' if s.get('supports') else '') + (f' · {e(u["checked"])} {e(fmt_date(lang, s["checkedOn"]))}' if s.get('checkedOn') else (f' · {e(u["officialLink"])}' if s.get('supports') else '')) + '</span></li>' for s in a['sources'])
+    src_items = ''.join(f'<li>{ext(s["url"], e(s["label"]) + " ↗", lang=lang)}<span class="source-meta">' + (f'{e(u["supports"])}{colon(lang)} {e(body_dates(s["supports"], lang))}' if s.get('supports') else '') + (f' · {e(u["checked"])} {e(fmt_date(lang, s["checkedOn"]))}' if s.get('checkedOn') else (f' · {e(u["officialLink"])}' if s.get('supports') else '')) + '</span></li>' for s in a['sources'])
     # Sources and photo credits are collapsed by default; the advice line stays visible (Yuki, 2026-10-30).
     sources_html = (f'<section id="sources" class="sources" data-pagefind-ignore><details class="refs"><summary><h2>{e(u["sourcesTitle"])}</h2><span class="refs-count">({len(a["sources"])})</span></summary>'
                     f'<ul>{src_items}</ul><p><a href="/{lang}/editorial-policy/">{e(u["editorial"])} →</a></p></details>'
                     f'<p class="sources-advice">{e(u["sourcesIntro"])} {e(date_label)}{'' if date_label.endswith('.') else '.'} {e(u["sourcesAdvice"])}' + (f' {e(u["sourcesLanguage"])}' if u.get('sourcesLanguage') else '') + '</p></section>')
-    # The contents list names the guide's own chapters only: booking boxes (stay, experiences, flight) keep their ids but
+    # The contents list names the guide's own chapters only: booking boxes (stay, flight) keep their ids but
     # are not listed (design review, November 2026).
     toc += [('questions', u['questions']), ('sources', u['sourcesTitle'])]
-    # No closing Viator box: it repeated the first experience of the Viator box above (2026-10-29 review). 'cta' is kept in the data.
     credits = ''.join(
         f'<li id="credit-{e(p["id"])}"><p>{e(p.get("caption") or p["alt"])}</p><p>{e(u["photo"])}{colon(lang)} {ext(p.get("authorUrl") or p["source"], e(p["author"]), lang=lang)} · {ext(p["licenseUrl"], e(p["license"]), lang=lang)}</p>'
         f'<p>{e(u["changes"])}{colon(lang)} {e(photo_changes(p["changes"], lang))} · {ext(p["source"], e(u["originalPhoto"]) + " ↗", lang=lang)}</p></li>' for p in photos)
@@ -2035,7 +1896,7 @@ def article_page(lang, data, a):
     fallback = a.get('enFallback', False)
     if fallback:   # English text at a translated URL: kept out of this language's search index
         body = body.replace('<article class="guide" data-pagefind-body>', '<article class="guide">', 1)
-    shell(lang, path, page_title(a['title'], country), a['description'], body, country, indexable=(country in PUBLIC_SLUGS or country == REGION) and not fallback, lastmod=modified, og_type='article', og_image=og, jsonld=jsonld, extra_meta=meta, viator=bool(a.get('offers')),
+    shell(lang, path, page_title(a['title'], country), a['description'], body, country, indexable=(country in PUBLIC_SLUGS or country == REGION) and not fallback, lastmod=modified, og_type='article', og_image=og, jsonld=jsonld, extra_meta=meta,
           alternates=[l for l in data['byLang'] if a['slug'] in data['byLang'][l]] + ([lang] if fallback else []))
 
 

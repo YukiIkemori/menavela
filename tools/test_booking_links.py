@@ -1,5 +1,5 @@
 """Stay22 deep links, booking components and body dates (review of 2 November 2026, items 4, 6 and 10).
-Links are checked by construction only: never open or fetch a Stay22 or Viator URL from a test."""
+Links are checked by construction only: never open or fetch a Stay22 URL from a test."""
 import importlib.util
 import sys
 import unittest

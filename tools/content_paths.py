@@ -14,7 +14,6 @@ TOP = ('name', 'province', 'title', 'description', 'searchIntent', 'intro', 'ans
 ITEMS = {
     'food': ('name', 'description', 'whereToLook', 'mealPlan', 'caution'),
     'hotelBases': ('name', 'note'),
-    'offers': ('title', 'location', 'fit'),
     'sources': ('label', 'supports'),
 }
 HOTEL_FIELDS = ('note', 'rate')   # hotelBases[i].hotels[j]: names, addresses and bands stay English

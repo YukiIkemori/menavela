@@ -139,26 +139,15 @@ class PhotoCopy(unittest.TestCase):
         self.assertEqual(data['photos']['photo']['alt'], 'English alt')
 
 
-class OffersPlacement(unittest.TestCase):
-    def render(self, sections, lang='en', short=False):
-        data = generate.load_country('japan')
-        english = copy.deepcopy(data['bySlug']['japan-7-days'])
-        for offer, section in zip(english['offers'], sections):
-            offer.pop('section', None)
-            if section is not None:
-                offer['section'] = section
-        overlay = json.loads((ROOT / 'content/japan' / lang / 'japan-7-days.json').read_text()) if lang != 'en' else {}
-        # A translation cannot override the English placement metadata.
-        for offer in overlay.get('offers', []):
-            offer['section'] = 0
-        article = generate.merge(english, overlay, lang)
-        if short:
-            article['sections'] = article['sections'][:1]
-        generate.article_page(lang, data, article)
-        markup = generate.PAGES[f'/{lang}/japan/japan-7-days/']
-        boxes = re.findall(r'<aside class="offers-box" id="([^"]+)" data-pagefind-ignore>(.*?)</aside>', markup, re.S)
-        return article, markup, boxes
-
+class StayOnlyAffiliates(unittest.TestCase):
+    """Stay22 is the only affiliate partner (Yuki, 1 December 2026): no Viator, GetYourGuide, Klook or 12Go code or copy."""
+    def test_no_other_partner(self):
+        for name in ('viator_url', 'gyg_url', 'klook_url', 'twelvego_url', 'KLOOK', 'TWELVEGO'):
+            self.assertFalse(hasattr(generate, name), name)
+        for lang, u in generate.UI.items():
+            for key in ('gygButton', 'klookButton', 'klookTickets', 'klookEsim', 'twelveGoRoute', 'offerTitle'):
+                self.assertNotIn(key, u, (lang, key))
+            self.assertNotRegex(u['offerDisclosure'], 'Viator|Klook|GetYourGuide|12Go', lang)
 
 if __name__ == '__main__':
     unittest.main()

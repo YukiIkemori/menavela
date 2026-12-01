@@ -1,7 +1,8 @@
 # MenaVela — working rules
 
 MenaVela (planned https://menavela.com) is a static travel site for the Middle East and North Africa in
-15 languages, monetised through affiliate links (Stay22, Viator, GetYourGuide, Klook, 12Go).
+15 languages, monetised through Stay22 affiliate links only (Yuki, 2026-12-01: Viator, GetYourGuide, Klook and 12Go were
+removed from every page, tool and policy; do not add another partner unless Yuki asks).
 It is built the same way as its sister site AsiaVela (asiavela.com, in `YukiIkemori/mononippon` under
 `asiavela/`): the generator, tools, skills and rules were copied from there on 2026-11-28.
 Claude maintains it for Yuki Ikemori.
@@ -71,7 +72,7 @@ The basic English workflow (one writes, the other accepts, fixes and merges) is 
 
 - Build and check: `cd site && python3 generate.py --origin https://menavela.com && python3 ../tools/validate.py --origin https://menavela.com`
   (without `--origin` validate.py reports many false errors). Unit tests: `python3 -m unittest discover -s tools -p 'test_*.py'`.
-- Wikimedia Commons needs a descriptive User-Agent. Viator returns 403 to scripts: find product URLs by search.
+- Wikimedia Commons needs a descriptive User-Agent.
   Never get around a 403 or a bot wall.
 - No machine-translation service. Translate in bulk by stable IDs (`tools/translation_batch.py`), then
   `translation_numbers.py` and `translation_check.py` for every language.

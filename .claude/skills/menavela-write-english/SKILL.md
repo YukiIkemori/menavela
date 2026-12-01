@@ -1,9 +1,14 @@
 ---
 name: menavela-write-english
-description: Write or rebuild a country's English edition of MenaVela (content/<country>/en/*.json) - plan the guides, research official sources, write the article JSON, approve photos, set hotel/food boxes and Viator offers, draft the old-URL map and hand over for independent review. Use when asked to write English guides for a new or retired country (e.g. Singapore, the Philippines) or to add a batch of new English guides to a country (e.g. Tohoku guides for Japan).
+description: Write or rebuild a country's English edition of MenaVela (content/<country>/en/*.json) - plan the guides, research official sources, write the article JSON, approve photos, set hotel/food boxes, draft the old-URL map and hand over for independent review. Use when asked to write English guides for a new or retired country (e.g. Singapore, the Philippines) or to add a batch of new English guides to a country (e.g. Tohoku guides for Japan).
 ---
 
 # Write a country's English edition
+
+> **Stay22 only (Yuki, 1 December 2026).** Viator, GetYourGuide, Klook and 12Go were removed from the site, its
+> tools and its policy pages. Skip every step below about Viator offers, GetYourGuide or Klook searches, Klook
+> tickets or eSIMs and 12Go routes; write no `offers` or `searchQuery`, and never point the body at a tour "below".
+> `validate.py` rejects them. The only booking boxes are the generated Stay22 ones.
 
 You are the writer. Another agent reviews your work afterwards (skill `menavela-review-english`),
 so record honestly what you could and could not verify. Do not translate and do not publish.

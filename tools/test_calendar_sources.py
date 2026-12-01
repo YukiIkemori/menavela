@@ -254,19 +254,5 @@ class PrelaunchEntryValidation(unittest.TestCase):
         self.assertIn(message, self.check(entry_table(), [A], [])[1])   # B is not a page country
 
 
-class TwelveGoPlaces(unittest.TestCase):
-    def test_every_route_in_twelvego_json_has_both_places_and_a_valid_link(self):
-        for item in generate.TWELVEGO['items']:
-            for route in item['routes']:
-                with self.subTest(guide=item['guide'], route=route):
-                    for lang, loc in (('en', 'en'), ('de', 'de'), ('sv', 'en')):
-                        self.assertRegex(generate.twelvego_url(route['from'], route['to'], lang),
-                                         rf'^https://12go\.asia/{loc}/travel/[a-z-]+/[a-z-]+\?z=')
-
-    def test_an_unknown_place_fails_instead_of_guessing_a_slug(self):
-        with self.assertRaises(KeyError):
-            generate.twelvego_url('Cairo', 'Atlantis')
-
-
 if __name__ == '__main__':
     unittest.main()

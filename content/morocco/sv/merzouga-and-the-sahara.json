@@ -8,7 +8,7 @@
  "description": "Så planerar du en natt bland sanddynerna i Erg Chebbi: turer från Marrakech eller Fès, ökenläger, kamelritten, Khamlia, Rissani och de bästa månaderna för Sahara.",
  "searchIntent": "Planera en natt i ett ökenläger i Merzouga och Erg Chebbi: turer från Marrakech eller Fès, läger, kamelritter, Khamlia, Rissani och den bästa säsongen",
  "intro": "Merzouga är byn i utkanten av Erg Chebbi, det stora sanddynhavet i sydöstra Marocko, och den klassiska platsen för en natt i Sahara. Dynerna reser sig orange och rosa över den steniga slätten och skiftar färg med timmarna. Vid solnedgången går en rad kameler in bland dem, och natten i ett läger med nomadtält slutar med att solen går upp över sanden. Det verkliga beslutet är hur du tar dig dit: Merzouga ligger en lång bilresa från Marrakech eller Fès, så natten i öknen formar hela rutten.",
- "answer": "Planera minst en natt i ett läger bland sanddynerna i Erg Chebbi, dit du tar dig med kamel eller 4x4-bil från Merzouga. Räkna med tre dagar: den klassiska resan är en 3-dagarstur mellan Fès och Marrakech, i valfri riktning, och erbjudandena nedan är två sådana. Den delade 3-dagarsturen från Fès till Marrakech som vår guide till resekostnader budgeterar är listad på TourRadar för 274 USD per person. En natt i läger som bokas separat kostar från 99 USD per natt för ett tält på Madu Premium Camp till 375 EUR per natt med middag och frukost i huvudlägret hos Merzouga Luxury Desert Camps. Boka turen eller lägret först: den bokningen bestämmer datumen för hela rutten. Res mellan oktober och april: sommaren är extremt varm och vinternätterna är kalla. Merzouga och dess ökenläger ligger inom den 20 km breda zonen längs gränsen mot Algeriet där Kanada avråder från alla resor; andra regeringar ger andra råd, så kontrollera din egen regerings reseråd och din reseförsäkring innan du bokar.",
+ "answer": "Planera minst en natt i ett läger bland sanddynerna i Erg Chebbi, dit du tar dig med kamel eller 4x4-bil från Merzouga. Räkna med tre dagar: den klassiska resan är en 3-dagarstur mellan Fès och Marrakech, i valfri riktning. Den delade 3-dagarsturen från Fès till Marrakech som vår guide till resekostnader budgeterar är listad på TourRadar för 274 USD per person. En natt i läger som bokas separat kostar från 99 USD per natt för ett tält på Madu Premium Camp till 375 EUR per natt med middag och frukost i huvudlägret hos Merzouga Luxury Desert Camps. Boka turen eller lägret först: den bokningen bestämmer datumen för hela rutten. Res mellan oktober och april: sommaren är extremt varm och vinternätterna är kalla. Merzouga och dess ökenläger ligger inom den 20 km breda zonen längs gränsen mot Algeriet där Kanada avråder från alla resor; andra regeringar ger andra råd, så kontrollera din egen regerings reseråd och din reseförsäkring innan du bokar.",
  "duration": "1–2 nätter i Merzouga, minst en av dem i ett ökenläger",
  "base": "Ett läger bland sanddynerna i Erg Chebbi, eller ett kasbahotell i Merzouga eller Hassilabied",
  "season": "Oktober till april är den bästa tiden för öknen; sommaren är extremt varm och vinternätterna är kalla.",
@@ -51,7 +51,7 @@
   {
    "title": "Till Merzouga med tur, bil eller buss",
    "paragraphs": [
-    "En bokad tur är det enklaste sättet att åka. Den inkluderar chauffören, kamelritten och natten i lägret med middag och frukost. Den andra natten tillbringas vid det stopp som arrangören bestämmer: ett hotell på vägen eller en andra natt i lägret. Delade turer körs i en minibuss med andra resenärer; på privata turer bestämmer du själv var ni stannar. De två erbjudandena nedan täcker de klassiska rutterna, en från Fès och en från Marrakech, och båda slutar i den andra staden.",
+    "En bokad tur är det enklaste sättet att åka. Den inkluderar chauffören, kamelritten och natten i lägret med middag och frukost. Den andra natten tillbringas vid det stopp som arrangören bestämmer: ett hotell på vägen eller en andra natt i lägret. Delade turer körs i en minibuss med andra resenärer; på privata turer bestämmer du själv var ni stannar.",
     "Med egen bil kör du söderut från Fès över Mellersta Atlas via Azrou och Midelt och sedan genom Errachidia och Erfoud, eller österut från Ouarzazate förbi Dadèsravinen och Todraravinen. Lägrens mötesplatser ligger i byn, och deras 4x4-bilar eller kameler tar dig vidare in bland dynerna. Vår [transportguide](morocco/transport-morocco) tar upp biluthyrning och bilkörning i Marocko.",
     "Långfärdsbussar är det långsamma alternativet till en tur eller en bil. CTM trafikerar Erfoud och Errachidia, norr om sanddynerna; för busstider och biljettpriser till Erfoud, Rissani eller Merzouga söker du hos CTM på ctm.ma och Supratours på supratours.ma. Om du kommer med buss kan en lokal arrangör i byn ordna kamelritten och lägret. Fès och Marrakech är de vanliga ankomstorterna med flyg, och bilresan från endera staden är en del av resan."
    ]
@@ -126,18 +126,6 @@
   {
    "name": "Byn Merzouga",
    "note": "Byn i utkanten av sanddynerna, där lägren möter sina gäster för ritten in med kamel eller 4x4-bil."
-  }
- ],
- "offers": [
-  {
-   "title": "3-dagars ökentur från Fès till Marrakech med 2 nätter i Merzouga",
-   "location": "Fès",
-   "fit": "Börjar i Fès och slutar i Marrakech, med båda nätterna i Merzouga, som titeln säger, i stället för en natt på vägen västerut."
-  },
-  {
-   "title": "Delad 3-dagarstur från Marrakech till Fès via öknen vid Merzouga",
-   "location": "Marrakech",
-   "fit": "En delad tur med minibuss som börjar i Marrakech och slutar i Fès, med en natt i öknen vid Erg Chebbi."
   }
  ],
  "sources": [

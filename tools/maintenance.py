@@ -4,7 +4,7 @@
 
 Runs, reading only (nothing in content/ is changed):
 
-  tools/linkcheck.py   every external URL in the content and site data (sources, Viator offers, site copy)
+  tools/linkcheck.py   every external URL in the content and site data (sources, site copy)
   tools/prices.py      every reader-facing price and the age of its check
   tools/freshness.py   deadlines that have passed or are near, and old check dates
 
@@ -117,12 +117,11 @@ def main():
     n0 = len(md)
     if links:
         bad = sorted(((u, r) for u, r in links['urls'].items() if r['status'] == 'broken'),
-                     key=lambda ur: (not ur[1].get('repeat'), ur[1]['kind'] != 'offer', ur[0]))
+                     key=lambda ur: (not ur[1].get('repeat'), ur[0]))
         if bad:
             md += [f'### Broken links ({len(bad)})', '',
                    'Open each in a browser first (a few sites answer 404 to any script). If it is gone, replace the URL '
-                   'with the page that now carries the fact (re-read it), or drop the claim. A Viator '
-                   'offer whose product is gone: pick a new product or remove the offer. "repeat" = also broken in '
+                   'with the page that now carries the fact (re-read it), or drop the claim. "repeat" = also broken in '
                    f'the previous report ({links["previous"] or "none"}).', '']
             for u, r in bad:
                 md.append(f'- {"**repeat** " if r.get("repeat") else ""}{r["kind"]}: {u} — {r["detail"]} — {where(r["used"])}')
@@ -196,11 +195,7 @@ def main():
             md += [f'Errors in this and the previous report ({len(rep)}); open each, and replace or drop it if it is gone:', '']
             md += [f'- {u} — {r["detail"]} — {where(r["used"])}' for u, r in rep[:80]]
             md += ([f'- … {len(rep) - 80} more in `links-{a.today}.json`'] if len(rep) > 80 else []) + ['']
-        offers = [u for u, r in links['urls'].items() if r['kind'] == 'offer' and r['status'] in ('blocked', 'error')]
-        if offers:
-            md += [f'Viator offers that could not be read ({len(offers)} of '
-                   f'{sum(r["kind"] == "offer" for r in links["urls"].values())}): Viator often refuses scripts; '
-                   'spot-check a few in a browser.', '']
+
 
     (out / f'{a.today}.md').write_text('\n'.join(md).rstrip() + '\n')
     print(f'-> {out}/{a.today}.md')
