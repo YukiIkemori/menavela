@@ -23,7 +23,6 @@ CAL = json.loads((ROOT / 'site' / 'calendar.json').read_text())
 ENTRY = json.loads((ROOT / 'site' / 'entry-table.json').read_text())
 THEMES = json.loads((ROOT / 'site' / 'themes.json').read_text())
 OTHER_VELA = re.compile(r'(?i)(?:asia|latam|africa)vel|(?:Asia|Latam|Africa) Vela')   # another sister site's name (any inflection: AsiaVelát, AsiaVeli) or domain
-SISTER_LANGS = {lang for lang, copy in json.loads((ROOT / 'site' / 'ui.json').read_text()).items() if copy.get('sisterSites')}
 SOURCES_ADVICE = {lang: copy['sourcesAdvice'] for lang, copy in json.loads((ROOT / 'site' / 'ui.json').read_text()).items() if copy.get('sourcesAdvice')}
 CONTRIBUTORS = {p['id'] for p in json.loads((ROOT / 'site' / 'contributors.json').read_text())['people']}
 COUNTRY_STATES = POLICY.get('countries', {})
@@ -710,15 +709,13 @@ def check_dist(origin, published, live, retired_urls, cal_langs=(), entry_langs=
         if len(p.canon) != 1 or p.canon[0] != origin + rel: err(f'{where}: canonical {p.canon}')
         if not p.lang: err(f'{where}: no html lang')
         if p.lang != tags.get(code, code): err(f'{where}: html lang {p.lang}')
-        # The only allowed references to the other Vela sites are in the footer's sister-site block (Yuki 11/29); any other
+        # No page names another Vela site (the footer sister block was removed on 2 December 2026); any
         # mention of one (name in any inflection, or domain) is a copy leftover from the site this one was built from.
-        sister_free = re.sub(r'<div class="footer-sister">.*?</div></div>', '', html, flags=re.S)
+        sister_free = html
         for bad in ('chatgpt.site', 'mononippon.com'):
             if bad in sister_free: err(f'{where}: references {bad}')
         for leftover in sorted(set(m.group(0) for m in OTHER_VELA.finditer(sister_free))):
-            err(f'{where}: names another sister site outside the sister block: {leftover}')
-        if code in SISTER_LANGS and f'href="https://asiavela.com/{code}/"' not in html: err(f'{where}: no sister-site link to AsiaVela')
-        if code in SISTER_LANGS and 'href="https://latamvela.com/' not in html: err(f'{where}: no sister-site link to LatamVela')
+            err(f'{where}: names another sister site: {leftover}')
         # Guide cards (external review, 2 December 2026): every cover photo has an alt, and two different guides never share
         # one photo on a page (a stand-in country photo once showed Oaxaca on the Tulum and Bacalar cards, uncredited).
         covers = re.findall(r'<a class="guide-card" href="([^"]+)"><div class="guide-card-cover"><img src="([^"]+)"[^>]*?\balt="([^"]*)"', html)
