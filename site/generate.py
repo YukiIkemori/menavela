@@ -516,6 +516,8 @@ def borrowed_districts(lang, country, a):
     district's own note and an itinerary stop's note are dropped too: they speak of the source's nights and prices."""
     out = []
     for ent in CITY_HOTELS.get(country, {}).get(a['slug'], []):
+        if 'hotels' in ent:   # picked for this guide's own district, see with_own_picks
+            continue
         src_country, src_slug = ent['from'].split('/')
         src = COUNTRIES.get(src_country)
         en_g = src and src['bySlug'].get(src_slug)
@@ -544,6 +546,20 @@ def borrowed_districts(lang, country, a):
             b['after'] = ent['after']
         out.append(b)
     return out
+
+
+def with_own_picks(country, a):
+    """Yuki, 6 December 2026: where no guide has picked hotels for a place, city-hotels.json may pick them for one of
+    the guide's own districts (`base`, its index in hotelBases): each with name, street address, band and the
+    booking-site page (`source`, read on `checkedOn`) that gave the address and the price behind the band. They show
+    name, band and a Stay22 button only, so they need no translation and state no price."""
+    picks = [x for x in CITY_HOTELS.get(country, {}).get(a['slug'], []) if 'hotels' in x]
+    if not picks:
+        return a
+    bases = copy.deepcopy(a['hotelBases'])
+    for ent in picks:
+        bases[ent['base']]['hotels'] = [{k: h[k] for k in ('name', 'address', 'band') if k in h} for h in ent['hotels']]
+    return dict(a, hotelBases=bases)
 
 
 def hotel_button(lang, country, article, base, index, label, placement='contextual'):
@@ -1701,6 +1717,7 @@ def trip_summary(lang, data, a, info):
 
 def article_page(lang, data, a):
     u = UI[lang]; country = data['slug']; d = LANGS[lang]
+    a = with_own_picks(country, a)
     borrowed = borrowed_districts(lang, country, a)
     after_picks = [b for b in borrowed if 'after' in b]
     if len(after_picks) < len(borrowed):

@@ -1,5 +1,5 @@
 {
-  "_note": "Yuki, 6 December 2026: guides that name no hotel of their own show the hotels already picked for the same place in another guide (generate.py borrowed_districts). Each entry: `from` country/guide, `district` = the English hotelBases name there; `after` = section index for a box of its own (stopover and region guides), else the district joins the guide's stay box and quick picks (destination guides). Hotel names, notes and links come from the source guide, so a fix there reaches every page that borrows it.",
+  "_note": "Yuki, 6 December 2026: guides that name no hotel of their own show the hotels already picked for the same place in another guide (generate.py borrowed_districts). Each entry: `from` country/guide, `district` = the English hotelBases name there; `after` = section index for a box of its own (stopover and region guides), else the district joins the guide's stay box and quick picks (destination guides). Hotel names, notes and links come from the source guide, so a fix there reaches every page that borrows it. An entry may instead carry `base` (the index of the guide's own hotelBases district) and `hotels` picked for it, each with `name`, street `address`, `band` and `source` (the booking-site page that gave the address and the price behind the band, read on `checkedOn`); these show name, band and a Stay22 button only (generate.py with_own_picks).",
   "uae": {
     "dubai": [
       {
@@ -44,6 +44,66 @@
         "district": "Downtown Dubai",
         "after": 6
       }
+    ],
+    "sharjah": [
+      {
+        "base": 0,
+        "checkedOn": "2026-12-06",
+        "hotels": [
+          {
+            "name": "Al Sharq Hotel",
+            "address": "10 Al Ghuwair Street, Sharjah, United Arab Emirates",
+            "band": "budget",
+            "source": "https://www.kayak.ae/Sharjah-Hotels-Al-Sharq-Hotel.177976.ksp"
+          },
+          {
+            "name": "Swiss-Belhotel Sharjah",
+            "address": "Al Arouba Street, Sharjah, United Arab Emirates",
+            "band": "mid",
+            "source": "https://www.kayak.com/Sharjah-Hotels-Swiss-Belhotel-Sharjah.46392.ksp"
+          },
+          {
+            "name": "The Chedi Al Bait, Sharjah",
+            "address": "Heart of Sharjah, 79 Corniche Street, Sharjah, United Arab Emirates",
+            "band": "upper",
+            "source": "https://www.kayak.com/Sharjah-Hotels-Al-Bait-Sharjah.3929083.ksp"
+          }
+        ]
+      }
+    ],
+    "fujairah-and-east-coast": [
+      {
+        "base": 0,
+        "checkedOn": "2026-12-06",
+        "hotels": [
+          {
+            "name": "Sandy Beach Hotel & Resort",
+            "address": "Dibba-Khor Fakkan Road, Al Aqah, Fujairah, United Arab Emirates",
+            "band": "mid",
+            "source": "https://www.kayak.com/Al-Aqah-Hotels-Sandy-Beach-Hotel-and-Resort.159896.ksp"
+          },
+          {
+            "name": "Le Méridien Al Aqah Beach Resort",
+            "address": "Dibba Road, Al Aqah, Fujairah, United Arab Emirates",
+            "band": "upper",
+            "source": "https://www.kayak.com/Al-Aqah-Hotels-Le-Meridien-Al-Aqah-Beach-Resort.134393.ksp"
+          }
+        ]
+      }
+    ],
+    "hatta": [
+      {
+        "base": 1,
+        "checkedOn": "2026-12-06",
+        "hotels": [
+          {
+            "name": "JA Hatta Fort Hotel",
+            "address": "Hatta Oman Highway, Hatta, Dubai, United Arab Emirates",
+            "band": "upper",
+            "source": "https://www.kayak.com/Hatta-Hotels-JA-Hatta-Fort-Hotel.327049.ksp"
+          }
+        ]
+      }
     ]
   },
   "oman": {
@@ -86,6 +146,46 @@
         "from": "oman/where-to-stay-oman",
         "district": "Sur and Ras al Jinz"
       }
+    ],
+    "salalah": [
+      {
+        "base": 0,
+        "checkedOn": "2026-12-06",
+        "hotels": [
+          {
+            "name": "Crowne Plaza Resort Salalah",
+            "address": "Al Khandaq Street, Salalah, Oman",
+            "band": "mid",
+            "source": "https://www.kayak.co.uk/Salalah-Hotels-Crowne-Plaza-Hotels-Resorts-Salalah.16230.ksp"
+          },
+          {
+            "name": "Al Baleed Resort Salalah by Anantara",
+            "address": "Al Mansurah Street, Salalah, Oman",
+            "band": "upper",
+            "source": "https://www.kayak.com/Salalah-Hotels-Al-Baleed-Resort-Salalah-by-Anantara.2691289.ksp"
+          }
+        ]
+      }
+    ],
+    "musandam": [
+      {
+        "base": 0,
+        "checkedOn": "2026-12-06",
+        "hotels": [
+          {
+            "name": "Khasab Hotel",
+            "address": "Alhayy al Edari, Khasab, Musandam, Oman",
+            "band": "budget",
+            "source": "https://www.kayak.com/Khasab-Hotels-Khasab-Hotel.2041207.ksp"
+          },
+          {
+            "name": "Atana Musandam Resort",
+            "address": "Khasab, Musandam, Oman",
+            "band": "upper",
+            "source": "https://www.kayak.com/Khasab-Hotels-Atana-Musandam.59342.ksp"
+          }
+        ]
+      }
     ]
   },
   "jordan": {
@@ -123,6 +223,32 @@
       {
         "from": "jordan/where-to-stay-jordan",
         "district": "Dead Sea resorts, Sweimeh"
+      }
+    ],
+    "aqaba": [
+      {
+        "base": 0,
+        "checkedOn": "2026-12-06",
+        "hotels": [
+          {
+            "name": "Captain's Hotel",
+            "address": "Al-Saadeh Street, Aqaba, Jordan",
+            "band": "budget",
+            "source": "https://www.kayak.com/Aqaba-Hotels-Captain-s-Hotel.313207.ksp"
+          },
+          {
+            "name": "DoubleTree by Hilton Aqaba",
+            "address": "Al-Hammamat Al-Tunisyya Street, Aqaba, Jordan",
+            "band": "mid",
+            "source": "https://www.kayak.com/Aqaba-Hotels-DoubleTree-by-Hilton-Aqaba.366817.ksp"
+          },
+          {
+            "name": "Mövenpick Resort & Residences Aqaba",
+            "address": "King Hussein Street, Aqaba, Jordan",
+            "band": "upper",
+            "source": "https://www.kayak.com/Aqaba-Hotels-Moevenpick-Resort-Residences-Aqaba.99022.ksp"
+          }
+        ]
       }
     ]
   },
@@ -212,6 +338,118 @@
         "from": "morocco/where-to-stay-morocco",
         "district": "Merzouga and Hassilabied"
       }
+    ],
+    "essaouira": [
+      {
+        "base": 0,
+        "checkedOn": "2026-12-06",
+        "hotels": [
+          {
+            "name": "Dar Les Sirènes",
+            "address": "59 Rue Chbanate, Essaouira, Morocco",
+            "band": "mid",
+            "source": "https://www.kayak.com/Essaouira-Hotels-Dar-Les-Sirenes.542670.ksp"
+          },
+          {
+            "name": "Heure Bleue Palais",
+            "address": "2 Rue Ibn Batouta, Essaouira, Morocco",
+            "band": "upper",
+            "source": "https://www.kayak.com/Essaouira-Hotels-Heure-Bleue-Palais.115426.ksp"
+          }
+        ]
+      },
+      {
+        "from": "morocco/morocco-14-days",
+        "district": "Riad Baladin"
+      }
+    ],
+    "rabat": [
+      {
+        "base": 0,
+        "checkedOn": "2026-12-06",
+        "hotels": [
+          {
+            "name": "Riad Kalaa",
+            "address": "3-5 Rue Zebdi, Médina, Rabat, Morocco",
+            "band": "upper",
+            "source": "https://www.kayak.com/Rabat-Hotels-Riad-Kalaa.310801.ksp"
+          }
+        ]
+      },
+      {
+        "base": 1,
+        "checkedOn": "2026-12-06",
+        "hotels": [
+          {
+            "name": "Balima",
+            "address": "Avenue Mohammed V, Rabat, Morocco",
+            "band": "mid",
+            "source": "https://www.kayak.com/Rabat-Hotels-Balima.132073.ksp"
+          }
+        ]
+      },
+      {
+        "from": "morocco/morocco-10-days",
+        "district": "Riad Dar Soufa"
+      }
+    ],
+    "ouarzazate-and-ait-ben-haddou": [
+      {
+        "base": 0,
+        "checkedOn": "2026-12-06",
+        "hotels": [
+          {
+            "name": "Dar Joud",
+            "address": "N9, Ait Ben Haddou, Morocco",
+            "band": "budget",
+            "source": "https://www.kayak.com/Ait-Ben-Haddou-Hotels-Dar-Joud.2849366.ksp"
+          },
+          {
+            "name": "Riad Caravane",
+            "address": "Ait Ben Haddou, Morocco",
+            "band": "mid",
+            "source": "https://www.kayak.com/Ait-Ben-Haddou-Hotels-Caravane.708864.ksp"
+          },
+          {
+            "name": "Ksar Ighnda",
+            "address": "Douar Asfalou, Ait Ben Haddou, Morocco",
+            "band": "upper",
+            "source": "https://www.kayak.com/Ait-Ben-Haddou-Hotels-Riad-Ksar-Ighnda.406087.ksp"
+          }
+        ]
+      },
+      {
+        "base": 1,
+        "checkedOn": "2026-12-06",
+        "hotels": [
+          {
+            "name": "Le Berbère Palace",
+            "address": "Quartier Mansour Eddahbi, Ouarzazate, Morocco",
+            "band": "upper",
+            "source": "https://www.kayak.com/Ouarzazate-Hotels-Le-Berbere-Palace.86522.ksp"
+          }
+        ]
+      }
+    ],
+    "imlil-and-the-high-atlas": [
+      {
+        "base": 0,
+        "checkedOn": "2026-12-06",
+        "hotels": [
+          {
+            "name": "Riad Atlas Toubkal",
+            "address": "Centre Imlil, Imlil, Morocco",
+            "band": "budget",
+            "source": "https://www.kayak.com/Imlil-Hotels-Riad-Atlas-Toubkal.502155.ksp"
+          },
+          {
+            "name": "Kasbah du Toubkal",
+            "address": "Toubkal National Park, Imlil, Morocco",
+            "band": "upper",
+            "source": "https://nz.trip.com/hotels/imlil-hotel-detail-28794166/kasbah-du-toubkal"
+          }
+        ]
+      }
     ]
   },
   "turkey": {
@@ -279,6 +517,32 @@
         "from": "turkey/where-to-stay-turkey",
         "district": "Karaköy and Beyoğlu, Istanbul",
         "after": 5
+      }
+    ],
+    "canakkale-and-troy": [
+      {
+        "base": 0,
+        "checkedOn": "2026-12-06",
+        "hotels": [
+          {
+            "name": "Hotel Limani",
+            "address": "Yalı Caddesi No:12, Çanakkale, Türkiye",
+            "band": "budget",
+            "source": "https://www.kayak.com/Canakkale-Hotels-Hotel-Limani.183675.ksp"
+          },
+          {
+            "name": "Anzac Hotel",
+            "address": "Saat Kulesi Meydanı No:8, Çanakkale, Türkiye",
+            "band": "mid",
+            "source": "https://www.kayak.com/Canakkale-Hotels-Anzac-Hotel.115609.ksp"
+          },
+          {
+            "name": "Büyük Truva Oteli",
+            "address": "Mehmet Akif Ersoy Caddesi No:2, Cevat Paşa Mahallesi, Çanakkale, Türkiye",
+            "band": "upper",
+            "source": "https://www.kayak.com/Canakkale-Hotels-Bueyuek-Truva-Oteli.120245.ksp"
+          }
+        ]
       }
     ]
   },
