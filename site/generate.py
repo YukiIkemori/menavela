@@ -511,8 +511,9 @@ CITY_HOTELS = json.loads((SITE / 'city-hotels.json').read_text()) if (SITE / 'ci
 def borrowed_districts(lang, country, a):
     """Yuki, 6 December 2026: a guide that names no hotel of its own shows the hotels already picked for the same place
     in another guide (site/city-hotels.json): a destination guide in its stay box and quick picks, a stopover or
-    region guide in a box right after the section given as `after`. The district comes from the source guide in the
-    page's language; when that translation is not live, its notes are dropped rather than shown in English."""
+    region guide in a box right after the section given as `after`. The hotels come from the source guide in the
+    page's language; when that translation is not live, their notes are dropped rather than shown in English. The
+    district's own note and an itinerary stop's note are dropped too: they speak of the source's nights and prices."""
     out = []
     for ent in CITY_HOTELS.get(country, {}).get(a['slug'], []):
         src_country, src_slug = ent['from'].split('/')
@@ -529,12 +530,12 @@ def borrowed_districts(lang, country, a):
         hs = b.get('hotels') or ([b] if b.get('hotel') else [])
         if not hs:
             raise ValueError(f"city-hotels.json: {ent['from']} {ent['district']!r} names no hotel")
+        single = not b.get('hotels')
         for h in hs:
             h.pop('rate', None)   # prices stay with the dated section of the source guide
-            if lang != 'en' and not g:
+            if single or (lang != 'en' and not g):   # an itinerary stop's note carries its night and price
                 h.pop('note', None)
-        if lang != 'en' and not g:
-            b.pop('note', None)
+        b.pop('note', None)   # a district note speaks of the source guide's routes and nights
         if not b.get('hotels'):   # a single named hotel (an itinerary stop or a camp) as a one-hotel district
             h = {k: v for k, v in b.items() if k not in ('nights', 'checkin', 'checkout')}
             b = {'name': b['name'], 'address': b['address'], 'hotels': [dict(h, name=b.get('hotelName') or b['name'])]}
