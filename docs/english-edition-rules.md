@@ -264,6 +264,15 @@ A guide is not finished until it answers the questions that change a booking.
   backpacking; never a hotel in the answer box. `edition_lint` warns about a district without three.
   *Happened:* the 2 November 2026 review found no named hotel in 16 of 31 stay guides (Tokyo, Kyoto, Bangkok and
   Bali among them): the reader got six area searches and no hotel.
+- **Named hotels are links where the reader meets them (Yuki, 6 December 2026).** The generator turns the first
+  mention in the body (paragraphs, tables, bullets) of every named hotel in `hotelBases` (stay-guide `hotels`,
+  itinerary and trip-cost stops with `"hotel": true`) into a disclosed Stay22 link (`rel="sponsored noopener"`,
+  campaign placement `inline`), and puts each stay-guide district's three buttons right after the section that names
+  most of its hotels (placement `section`), besides the box after `staySection`. Write the hotel's exact `name`
+  (or its `hotelName`) in the body for this to work; do not write the link yourself, and keep hotel names untranslated.
+  This is the one exception to "no external links in body prose".
+  *Happened:* a reader review of LatamVela's Mexico stay guide (6 December 2026) found 24 named hotels whose only links sat
+  in one box at the end of a 13-minute read.
 - **Itinerary stops** keep one named hotel each (section 14), and every itinerary must have them. A stop's
   `hotelBases` entry is the hotel (`"hotel": true`, name, street address, optional `link`) with `"nights": N`;
   the generator writes the nights on the button and `site/assets/site.js` adds `checkin` = today + 30 days and

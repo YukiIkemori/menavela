@@ -462,6 +462,46 @@ def hotel_url(lang, country, article, base, index, placement='contextual'):
                       link=base.get('link'), checkin=base.get('checkin'), checkout=base.get('checkout'), placement=placement)
 
 
+def named_hotels(a):
+    """Every named hotel of a guide's Stay22 bases, as (hotel, campaign index, base index): the hotels of a
+    where-to-stay district (index k*10+j, as in the stay box) and itinerary or trip-cost stops that are a hotel."""
+    out = []
+    for k, b in enumerate(x for x in a.get('hotelBases', []) if not x.get('officialBookingUrl')):
+        if b.get('hotels'):
+            out.extend((h, k * 10 + j, k) for j, h in enumerate(b['hotels']))
+        elif b.get('hotel') or b.get('band'):
+            out.append((b, k, k))
+    return out
+
+
+def link_hotel_names(html_in, lang, country, a, hotels, linked):
+    """Yuki, 6 December 2026: a hotel the guide names is a disclosed Stay22 link where the reader meets it. The first
+    mention of each named hotel in the body (paragraphs, tables, bullets) becomes a sponsored link to that property;
+    later mentions stay text. Only text outside tags and links is touched; `linked` carries the done names across
+    sections. Hotel names are not translated, so translated pages get the same links."""
+    todo = sorted({(h.get('hotelName') or h['name']): (h, i) for h, i, _ in hotels if (h.get('hotelName') or h['name']) not in linked}.items(),
+                  key=lambda kv: -len(kv[0]))
+    if not todo:
+        return html_in
+    out, depth = [], 0
+    for part in re.split(r'(<[^>]+>)', html_in):
+        if part.startswith('<'):
+            depth += 1 if re.match(r'<a[\s>]', part) else -1 if part.startswith('</a') else 0
+        elif not depth and part:
+            links = []
+            for name, (h, idx) in todo:
+                if name in linked:
+                    continue
+                m = re.search(r'(?<![\w&])' + re.escape(e(name)) + r'(?!\w)', part)
+                if m:
+                    links.append(ext(hotel_url(lang, country, a['slug'], h, idx, 'inline'), m.group(0), 'hotel-link', True, lang))
+                    part = f'{part[:m.start()]}\x00{len(links) - 1}\x00{part[m.end():]}'   # a marker, so the link text is not searched again
+                    linked.add(name)
+            part = re.sub(r'\x00(\d+)\x00', lambda mm: links[int(mm.group(1))], part)
+        out.append(part)
+    return ''.join(out)
+
+
 def hotel_button(lang, country, article, base, index, label, placement='contextual'):
     """A disclosed Stay22 button; an itinerary stop's `nights` lets site.js add dates on click."""
     html = ext(hotel_url(lang, country, article, base, index, placement), label, 'button', True, lang)
@@ -1746,6 +1786,27 @@ def article_page(lang, data, a):
     # positions come from the English guide, so they apply only while the page has the same sections
     same = len(en_guide['sections']) == n and a.get('kind') == 'itineraries'
     itin = glance_info(en_guide) if same else (set(), None, [], None, None)
+    hotels = named_hotels(a)
+    linked = set()
+    # Yuki, 6 December 2026: each district of a stay guide also gets its three Stay22 buttons right after the section
+    # that discusses its hotels (the one naming most of them), not only in the box after `staySection`.
+    stay_at = min(a.get('staySection', 0), n - 1)
+    district_at = {}
+    for kb, b in enumerate(x for x in a.get('hotelBases', []) if not x.get('officialBookingUrl')):
+        if not b.get('hotels'):
+            continue
+        counts = [sum(h['name'] in '\n'.join(s['paragraphs'] + (s.get('bullets') or [])) for h in b['hotels']) for s in a['sections']]
+        best = max(range(n), key=lambda i: (counts[i], -i))
+        if counts[best] >= 2 and best != stay_at:
+            district_at.setdefault(best, []).append((kb, b))
+
+    def district_picks(kb, b):
+        bands = u['hotelBands']
+        btns = ''.join(hotel_button(lang, country, a['slug'], h, kb * 10 + j, f'{e(bands.get(h.get("band"), u["hotelButton"]))}{colon(lang)} {e(h["name"])} ↗', 'section')
+                       for j, h in enumerate(b['hotels']))
+        return (f'<aside class="answer-booking section-picks" aria-label="{e(u["advertising"])}" data-pagefind-ignore><p class="kicker">{e(u["advertising"])} · Stay22</p>'
+                f'<p class="answer-booking-title"><strong>{e(b["name"])}</strong></p><div class="booking-actions">{btns}</div></aside>')
+
     for k, s in enumerate(a['sections']):
         body = ''.join(section_paragraph(p, lang) for p in s['paragraphs'])
         table = day_table(s, lang) if k in itin[0] and len(s.get('bullets') or []) == len(en_guide['sections'][k]['bullets']) else None
@@ -1755,12 +1816,14 @@ def article_page(lang, data, a):
             body += '<ul>' + ''.join(f'<li>{text(b, lang)}</li>' for b in s['bullets']) + '</ul>'
         if s.get('asOf'):   # rules section 5: the check date of the section's prices and times, formatted per language
             body += f'<p class="section-checked small">{e(u["sectionChecked"].replace("{date}", fmt_date(lang, s["asOf"])))}</p>'
+        body = link_hotel_names(body, lang, country, a, hotels, linked) if hotels else body
         html_k = f'<section id="section-{k+1}"' + (' class="day-plan"' if table else '') + f'><h2>{e(s["title"])}</h2>{body}</section>'
         if k == itin[1]:   # the days at a glance open the body; its photos and boxes stay where they were
             parts.insert(0, html_k); toc.insert(0, (f'section-{k+1}', s['title']))
         else:
             parts.append(html_k); toc.append((f'section-{k+1}', s['title']))
         parts.extend(area_maps.get(k, []))
+        parts.extend(district_picks(kb, b) for kb, b in district_at.get(k, []))
         if k == note_at:
             parts.append(travel_note())
         if a.get('pick') and k == min(a['pick']['section'], n - 1):
