@@ -47,10 +47,33 @@ class HotelLinks(unittest.TestCase):
         html = generate.link_hotel_names('<p><a href="/en/x/">Hotel C</a> then Hotel C.</p>', 'en', 'mexico', GUIDE, self.hotels, set())
         self.assertTrue(html.startswith('<p><a href="/en/x/">Hotel C</a> then <a class="hotel-link"'))
 
+    def test_inline_link_keeps_itinerary_nights(self):
+        guide = {'slug': 'x-7-days', 'hotelBases': [{'name': 'Hotel D', 'address': '4 Rd', 'hotel': True, 'nights': 4}]}
+        html = generate.link_hotel_names('<p>Hotel D.</p>', 'en', 'uae', guide, generate.named_hotels(guide), set())
+        self.assertIn('data-stay-nights="4"', html)
+
     def test_word_boundaries(self):
         html = generate.link_hotel_names('<p>Casa Abierta is not Casa A.</p>', 'en', 'mexico', GUIDE, self.hotels, set())
         self.assertEqual([t for _, t in hrefs(html)], ['Casa A'])
         self.assertIn('<p>Casa Abierta is not <a', html)
+
+
+class BorrowedHotels(unittest.TestCase):
+    """site/city-hotels.json: every entry names a district with hotels in an English guide that exists."""
+    def test_every_entry_resolves(self):
+        import json
+        cfg = json.loads((ROOT / 'site/city-hotels.json').read_text())
+        for country, guides in cfg.items():
+            if country.startswith('_'):
+                continue
+            for slug, entries in guides.items():
+                self.assertTrue((ROOT / 'content' / country / 'en' / f'{slug}.json').exists(), (country, slug))
+                for ent in entries:
+                    src_country, src_slug = ent['from'].split('/')
+                    g = json.loads((ROOT / 'content' / src_country / 'en' / f'{src_slug}.json').read_text())
+                    b = next((b for b in g['hotelBases'] if b['name'] == ent['district']), None)
+                    self.assertIsNotNone(b, (country, slug, ent))
+                    self.assertTrue(b.get('hotels') or b.get('hotel'), (country, slug, ent))
 
 
 if __name__ == '__main__':
