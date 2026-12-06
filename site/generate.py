@@ -494,7 +494,10 @@ def link_hotel_names(html_in, lang, country, a, hotels, linked):
                     continue
                 m = re.search(r'(?<![\w&])' + re.escape(e(name)) + r'(?!\w)', part)
                 if m:
-                    links.append(ext(hotel_url(lang, country, a['slug'], h, idx, 'inline'), m.group(0), 'hotel-link', True, lang))
+                    link = ext(hotel_url(lang, country, a['slug'], h, idx, 'inline'), m.group(0), 'hotel-link', True, lang)
+                    if h.get('nights') and not h.get('checkin'):   # as hotel_button: site.js adds the stop's dates on click
+                        link = link.replace('<a ', f'<a data-stay-nights="{int(h["nights"])}" ', 1)
+                    links.append(link)
                     part = f'{part[:m.start()]}\x00{len(links) - 1}\x00{part[m.end():]}'   # a marker, so the link text is not searched again
                     linked.add(name)
             part = re.sub(r'\x00(\d+)\x00', lambda mm: links[int(mm.group(1))], part)

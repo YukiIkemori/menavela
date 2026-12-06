@@ -47,6 +47,11 @@ class HotelLinks(unittest.TestCase):
         html = generate.link_hotel_names('<p><a href="/en/x/">Hotel C</a> then Hotel C.</p>', 'en', 'mexico', GUIDE, self.hotels, set())
         self.assertTrue(html.startswith('<p><a href="/en/x/">Hotel C</a> then <a class="hotel-link"'))
 
+    def test_inline_link_keeps_itinerary_nights(self):
+        guide = {'slug': 'x-7-days', 'hotelBases': [{'name': 'Hotel D', 'address': '4 Rd', 'hotel': True, 'nights': 4}]}
+        html = generate.link_hotel_names('<p>Hotel D.</p>', 'en', 'uae', guide, generate.named_hotels(guide), set())
+        self.assertIn('data-stay-nights="4"', html)
+
     def test_word_boundaries(self):
         html = generate.link_hotel_names('<p>Casa Abierta is not Casa A.</p>', 'en', 'mexico', GUIDE, self.hotels, set())
         self.assertEqual([t for _, t in hrefs(html)], ['Casa A'])
