@@ -1,0 +1,314 @@
+{
+  "_note": "Yuki, 6 December 2026: guides that name no hotel of their own show the hotels already picked for the same place in another guide (generate.py borrowed_districts). Each entry: `from` country/guide, `district` = the English hotelBases name there; `after` = section index for a box of its own (stopover and region guides), else the district joins the guide's stay box and quick picks (destination guides). Hotel names, notes and links come from the source guide, so a fix there reaches every page that borrows it.",
+  "uae": {
+    "dubai": [
+      {
+        "from": "uae/where-to-stay-uae",
+        "district": "Old Dubai: Bur Dubai and Al Fahidi"
+      },
+      {
+        "from": "uae/where-to-stay-uae",
+        "district": "Downtown Dubai"
+      },
+      {
+        "from": "uae/where-to-stay-uae",
+        "district": "Dubai Marina and JBR"
+      }
+    ],
+    "abu-dhabi": [
+      {
+        "from": "uae/where-to-stay-uae",
+        "district": "Abu Dhabi Corniche"
+      }
+    ],
+    "ras-al-khaimah": [
+      {
+        "from": "uae/where-to-stay-uae",
+        "district": "Ras Al Khaimah: Al Marjan Island"
+      }
+    ],
+    "al-ain": [
+      {
+        "from": "uae/where-to-stay-uae",
+        "district": "Al Ain"
+      }
+    ],
+    "dubai-stopover": [
+      {
+        "from": "uae/where-to-stay-uae",
+        "district": "Old Dubai: Bur Dubai and Al Fahidi",
+        "after": 6
+      },
+      {
+        "from": "uae/where-to-stay-uae",
+        "district": "Downtown Dubai",
+        "after": 6
+      }
+    ]
+  },
+  "oman": {
+    "muscat": [
+      {
+        "from": "oman/where-to-stay-oman",
+        "district": "Mutrah and Old Muscat"
+      },
+      {
+        "from": "oman/where-to-stay-oman",
+        "district": "Qurum and Shatti al Qurum"
+      }
+    ],
+    "nizwa": [
+      {
+        "from": "oman/where-to-stay-oman",
+        "district": "Nizwa"
+      }
+    ],
+    "jebel-shams": [
+      {
+        "from": "oman/where-to-stay-oman",
+        "district": "Nizwa"
+      }
+    ],
+    "jebel-akhdar": [
+      {
+        "from": "oman/where-to-stay-oman",
+        "district": "Jebel Akhdar (Saiq)"
+      }
+    ],
+    "wahiba-sands": [
+      {
+        "from": "oman/where-to-stay-oman",
+        "district": "Wahiba Sands camps"
+      }
+    ],
+    "sur-and-ras-al-jinz": [
+      {
+        "from": "oman/where-to-stay-oman",
+        "district": "Sur and Ras al Jinz"
+      }
+    ]
+  },
+  "jordan": {
+    "amman": [
+      {
+        "from": "jordan/where-to-stay-jordan",
+        "district": "Downtown and Jabal Amman"
+      }
+    ],
+    "jerash": [
+      {
+        "from": "jordan/where-to-stay-jordan",
+        "district": "Downtown and Jabal Amman"
+      }
+    ],
+    "madaba-and-mount-nebo": [
+      {
+        "from": "jordan/where-to-stay-jordan",
+        "district": "Central Madaba"
+      }
+    ],
+    "petra": [
+      {
+        "from": "jordan/where-to-stay-jordan",
+        "district": "Wadi Musa (Petra)"
+      }
+    ],
+    "wadi-rum": [
+      {
+        "from": "jordan/where-to-stay-jordan",
+        "district": "Wadi Rum"
+      }
+    ],
+    "dead-sea": [
+      {
+        "from": "jordan/where-to-stay-jordan",
+        "district": "Dead Sea resorts, Sweimeh"
+      }
+    ]
+  },
+  "egypt": {
+    "cairo": [
+      {
+        "from": "egypt/where-to-stay-egypt",
+        "district": "Downtown Cairo"
+      },
+      {
+        "from": "egypt/where-to-stay-egypt",
+        "district": "Zamalek"
+      }
+    ],
+    "giza-pyramids": [
+      {
+        "from": "egypt/where-to-stay-egypt",
+        "district": "Giza"
+      }
+    ],
+    "luxor": [
+      {
+        "from": "egypt/where-to-stay-egypt",
+        "district": "Luxor east bank"
+      },
+      {
+        "from": "egypt/where-to-stay-egypt",
+        "district": "Luxor west bank"
+      }
+    ],
+    "aswan": [
+      {
+        "from": "egypt/where-to-stay-egypt",
+        "district": "Aswan"
+      }
+    ],
+    "abu-simbel": [
+      {
+        "from": "egypt/where-to-stay-egypt",
+        "district": "Aswan"
+      }
+    ],
+    "nile-cruise": [
+      {
+        "from": "egypt/where-to-stay-egypt",
+        "district": "Luxor east bank"
+      },
+      {
+        "from": "egypt/where-to-stay-egypt",
+        "district": "Aswan"
+      }
+    ],
+    "hurghada": [
+      {
+        "from": "egypt/where-to-stay-egypt",
+        "district": "Hurghada"
+      }
+    ],
+    "alexandria": [
+      {
+        "from": "egypt/where-to-stay-egypt",
+        "district": "Alexandria"
+      }
+    ]
+  },
+  "morocco": {
+    "marrakech": [
+      {
+        "from": "morocco/where-to-stay-morocco",
+        "district": "Marrakech medina"
+      }
+    ],
+    "fes": [
+      {
+        "from": "morocco/where-to-stay-morocco",
+        "district": "Fes el-Bali"
+      }
+    ],
+    "chefchaouen": [
+      {
+        "from": "morocco/where-to-stay-morocco",
+        "district": "Chefchaouen medina"
+      }
+    ],
+    "merzouga-and-the-sahara": [
+      {
+        "from": "morocco/where-to-stay-morocco",
+        "district": "Merzouga and Hassilabied"
+      }
+    ]
+  },
+  "turkey": {
+    "istanbul": [
+      {
+        "from": "turkey/where-to-stay-turkey",
+        "district": "Sultanahmet, Istanbul"
+      },
+      {
+        "from": "turkey/where-to-stay-turkey",
+        "district": "Karaköy and Beyoğlu, Istanbul"
+      }
+    ],
+    "cappadocia": [
+      {
+        "from": "turkey/where-to-stay-turkey",
+        "district": "Göreme, Cappadocia"
+      },
+      {
+        "from": "turkey/where-to-stay-turkey",
+        "district": "Ürgüp, Cappadocia"
+      }
+    ],
+    "ephesus-and-selcuk": [
+      {
+        "from": "turkey/where-to-stay-turkey",
+        "district": "Selçuk, for Ephesus"
+      }
+    ],
+    "pamukkale": [
+      {
+        "from": "turkey/where-to-stay-turkey",
+        "district": "Pamukkale village and Karahayıt"
+      }
+    ],
+    "fethiye": [
+      {
+        "from": "turkey/where-to-stay-turkey",
+        "district": "Fethiye town"
+      },
+      {
+        "from": "turkey/where-to-stay-turkey",
+        "district": "Ölüdeniz"
+      }
+    ],
+    "kas": [
+      {
+        "from": "turkey/where-to-stay-turkey",
+        "district": "Kaş"
+      }
+    ],
+    "antalya": [
+      {
+        "from": "turkey/turkey-14-days",
+        "district": "Tuvana Hotel, Antalya"
+      }
+    ],
+    "istanbul-stopover": [
+      {
+        "from": "turkey/where-to-stay-turkey",
+        "district": "Sultanahmet, Istanbul",
+        "after": 5
+      },
+      {
+        "from": "turkey/where-to-stay-turkey",
+        "district": "Karaköy and Beyoğlu, Istanbul",
+        "after": 5
+      }
+    ]
+  },
+  "middle-east": {
+    "desert-camps-middle-east": [
+      {
+        "from": "jordan/where-to-stay-jordan",
+        "district": "Wadi Rum",
+        "after": 1
+      },
+      {
+        "from": "oman/where-to-stay-oman",
+        "district": "Wahiba Sands camps",
+        "after": 2
+      },
+      {
+        "from": "morocco/where-to-stay-morocco",
+        "district": "Merzouga and Hassilabied",
+        "after": 3
+      },
+      {
+        "from": "uae/liwa",
+        "district": "Mezaira'a, Liwa oasis",
+        "after": 4
+      },
+      {
+        "from": "uae/liwa",
+        "district": "Qasr Al Sarab, in the Liwa desert",
+        "after": 4
+      }
+    ]
+  }
+}

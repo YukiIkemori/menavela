@@ -502,6 +502,46 @@ def link_hotel_names(html_in, lang, country, a, hotels, linked):
     return ''.join(out)
 
 
+CITY_HOTELS = json.loads((SITE / 'city-hotels.json').read_text()) if (SITE / 'city-hotels.json').exists() else {}
+
+
+def borrowed_districts(lang, country, a):
+    """Yuki, 6 December 2026: a guide that names no hotel of its own shows the hotels already picked for the same place
+    in another guide (site/city-hotels.json): a destination guide in its stay box and quick picks, a stopover or
+    region guide in a box right after the section given as `after`. The district comes from the source guide in the
+    page's language; when that translation is not live, its notes are dropped rather than shown in English."""
+    out = []
+    for ent in CITY_HOTELS.get(country, {}).get(a['slug'], []):
+        src_country, src_slug = ent['from'].split('/')
+        src = COUNTRIES.get(src_country)
+        en_g = src and src['bySlug'].get(src_slug)
+        if not en_g:   # the source guide is not published (yet)
+            continue
+        names = [b['name'] for b in en_g['hotelBases']]
+        if ent['district'] not in names:
+            raise ValueError(f"city-hotels.json: {country}/{a['slug']}: no district {ent['district']!r} in {ent['from']}")
+        i = names.index(ent['district'])
+        g = src['byLang'].get(lang, {}).get(src_slug)
+        b = copy.deepcopy((g or en_g)['hotelBases'][i])
+        hs = b.get('hotels') or ([b] if b.get('hotel') else [])
+        if not hs:
+            raise ValueError(f"city-hotels.json: {ent['from']} {ent['district']!r} names no hotel")
+        for h in hs:
+            h.pop('rate', None)   # prices stay with the dated section of the source guide
+            if lang != 'en' and not g:
+                h.pop('note', None)
+        if lang != 'en' and not g:
+            b.pop('note', None)
+        if not b.get('hotels'):   # a single named hotel (an itinerary stop or a camp) as a one-hotel district
+            h = {k: v for k, v in b.items() if k not in ('nights', 'checkin', 'checkout')}
+            b = {'name': b['name'], 'address': b['address'], 'hotels': [dict(h, name=b.get('hotelName') or b['name'])]}
+        b['borrowed'] = True
+        if 'after' in ent:
+            b['after'] = ent['after']
+        out.append(b)
+    return out
+
+
 def hotel_button(lang, country, article, base, index, label, placement='contextual'):
     """A disclosed Stay22 button; an itinerary stop's `nights` lets site.js add dates on click."""
     html = ext(hotel_url(lang, country, article, base, index, placement), label, 'button', True, lang)
@@ -1503,8 +1543,9 @@ def answer_booking(lang, country, a):
     # "Quick picks" (Yuki, 4 November 2026): the first district's named hotels by price band, else up to three
     # bases (Stay22 only since 1 December 2026); the label above is the box's only disclosure (rules section 9).
     commercial = [b for b in a.get('hotelBases', []) if not b.get('officialBookingUrl')]
-    if commercial[0].get('hotels'):
-        picks = [(h, f'{e(u["hotelBands"].get(h.get("band"), u["hotelButton"]))}{colon(lang)} {e(h["name"])} ↗') for h in commercial[0]['hotels'][:3]]
+    lead = next((b for b in commercial if b.get('hotels')), None)   # a destination's borrowed district (city-hotels.json) follows its areas
+    if lead:
+        picks = [(h, f'{e(u["hotelBands"].get(h.get("band"), u["hotelButton"]))}{colon(lang)} {e(h["name"])} ↗') for h in lead['hotels'][:3]]
     else:
         picks = [(b, f'{e(u["hotelButton"])}{colon(lang)} {e(b["name"])} ↗') for b in commercial[:3]]
     btns = ''.join(hotel_button(lang, country, a['slug'], b, k, label, 'answer') for k, (b, label) in enumerate(picks))
@@ -1656,6 +1697,10 @@ def trip_summary(lang, data, a, info):
 
 def article_page(lang, data, a):
     u = UI[lang]; country = data['slug']; d = LANGS[lang]
+    borrowed = borrowed_districts(lang, country, a)
+    after_picks = [b for b in borrowed if 'after' in b]
+    if len(after_picks) < len(borrowed):
+        a = dict(a, hotelBases=a.get('hotelBases', []) + [b for b in borrowed if 'after' not in b])
     cname = place_name(lang, country)
     path = f'/{lang}/{country}/{a["slug"]}/'
     photos = [photo_text(data, pid, a) for pid in a['photos']]
@@ -1684,7 +1729,7 @@ def article_page(lang, data, a):
         """A district of a where-to-stay guide with its named hotels, one per price band (rules section 9)."""
         bands = u['hotelBands']
         rows = ''.join(
-            f'<li class="named-hotel"><p><span class="hotel-band">{e(bands[h["band"]])}</span> <strong>{e(h["name"])}</strong></p>'   # the street address only feeds the Stay22 search (review 11/5)
+            f'<li class="named-hotel"><p>' + (f'<span class="hotel-band">{e(bands[h["band"]])}</span> ' if h.get('band') else '') + f'<strong>{e(h["name"])}</strong></p>'   # the street address only feeds the Stay22 search (review 11/5)
             + (f'<p>{text(h["note"], lang)}</p>' if h.get('note') else '') + (f'<p class="small">{text(h["rate"], lang)}</p>' if h.get('rate') else '')
             + hotel_button(lang, country, a['slug'], h, k * 10 + j, f'{e(u["hotelButton"])}{colon(lang)} {e(h["name"])} ↗') + '</li>'
             for j, h in enumerate(b['hotels']))
@@ -1704,7 +1749,7 @@ def article_page(lang, data, a):
                           + (f'<ul class="base-notes">{notes}</ul>' if notes else '')
                           + f'<div class="booking-actions">{buttons}</div></aside>')
         if commercial:
-            places = ' / '.join(b['name'] for b in commercial)
+            places = ' / '.join(b['name'] for b in commercial if not b.get('borrowed'))
             plain = [b for b in commercial if not b.get('hotels')]
             buttons = ''.join(hotel_button(lang, country, a['slug'], b, k, f'{e(u["hotelButton"])}{colon(lang)} {e(b["name"])} ↗') for k, b in enumerate(commercial) if not b.get('hotels'))
             notes = ''.join(f'<li><strong>{e(b["name"])}</strong> — {text(b["note"], lang)}</li>' for b in plain if b.get('note'))
@@ -1786,8 +1831,18 @@ def article_page(lang, data, a):
     # positions come from the English guide, so they apply only while the page has the same sections
     same = len(en_guide['sections']) == n and a.get('kind') == 'itineraries'
     itin = glance_info(en_guide) if same else (set(), None, [], None, None)
-    hotels = named_hotels(a)
+    hotels = named_hotels(a) + [(h, 50 + kb * 10 + j, kb) for kb, b in enumerate(after_picks) for j, h in enumerate(b['hotels'])]
     linked = set()
+
+    def after_box(kb, b):
+        """A borrowed district (city-hotels.json `after`) in its own disclosed box after the section about that place."""
+        rows = ''.join(
+            f'<li class="named-hotel"><p>' + (f'<span class="hotel-band">{e(u["hotelBands"][h["band"]])}</span> ' if h.get('band') else '') + f'<strong>{e(h["name"])}</strong></p>'
+            + (f'<p>{text(h["note"], lang)}</p>' if h.get('note') else '')
+            + hotel_button(lang, country, a['slug'], h, 50 + kb * 10 + j, f'{e(u["hotelButton"])}{colon(lang)} {e(h["name"])} ↗', 'section') + '</li>'
+            for j, h in enumerate(b['hotels']))
+        return (f'<aside class="booking-box section-stay" data-pagefind-ignore><p class="kicker">{e(u["advertising"])} · Stay22</p><h2>{e(b["name"])}</h2>'
+                + (f'<p>{text(b["note"], lang)}</p>' if b.get('note') else '') + f'<ul class="district-hotels">{rows}</ul><p class="small">{e(u["hotelCheck"])}</p></aside>')
     # Yuki, 6 December 2026: each district of a stay guide also gets its three Stay22 buttons right after the section
     # that discusses its hotels (the one naming most of them), not only in the box after `staySection`.
     stay_at = min(a.get('staySection', 0), n - 1)
@@ -1824,6 +1879,7 @@ def article_page(lang, data, a):
             parts.append(html_k); toc.append((f'section-{k+1}', s['title']))
         parts.extend(area_maps.get(k, []))
         parts.extend(district_picks(kb, b) for kb, b in district_at.get(k, []))
+        parts.extend(after_box(kb, b) for kb, b in enumerate(after_picks) if min(b['after'], n - 1) == k)
         if k == note_at:
             parts.append(travel_note())
         if a.get('pick') and k == min(a['pick']['section'], n - 1):

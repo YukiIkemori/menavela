@@ -53,5 +53,23 @@ class HotelLinks(unittest.TestCase):
         self.assertIn('<p>Casa Abierta is not <a', html)
 
 
+class BorrowedHotels(unittest.TestCase):
+    """site/city-hotels.json: every entry names a district with hotels in an English guide that exists."""
+    def test_every_entry_resolves(self):
+        import json
+        cfg = json.loads((ROOT / 'site/city-hotels.json').read_text())
+        for country, guides in cfg.items():
+            if country.startswith('_'):
+                continue
+            for slug, entries in guides.items():
+                self.assertTrue((ROOT / 'content' / country / 'en' / f'{slug}.json').exists(), (country, slug))
+                for ent in entries:
+                    src_country, src_slug = ent['from'].split('/')
+                    g = json.loads((ROOT / 'content' / src_country / 'en' / f'{src_slug}.json').read_text())
+                    b = next((b for b in g['hotelBases'] if b['name'] == ent['district']), None)
+                    self.assertIsNotNone(b, (country, slug, ent))
+                    self.assertTrue(b.get('hotels') or b.get('hotel'), (country, slug, ent))
+
+
 if __name__ == '__main__':
     unittest.main()
