@@ -69,6 +69,14 @@ class BorrowedHotels(unittest.TestCase):
             for slug, entries in guides.items():
                 self.assertTrue((ROOT / 'content' / country / 'en' / f'{slug}.json').exists(), (country, slug))
                 for ent in entries:
+                    if 'hotels' in ent:   # picked for the guide's own district
+                        own = json.loads((ROOT / 'content' / country / 'en' / f'{slug}.json').read_text())
+                        self.assertLess(ent['base'], len(own['hotelBases']), (country, slug))
+                        self.assertFalse(own['hotelBases'][ent['base']].get('officialBookingUrl'), (country, slug))
+                        for h in ent['hotels']:
+                            self.assertTrue(h['name'] and h['address'] and h['source'].startswith('https://'), (country, slug, h))
+                            self.assertIn(h.get('band', 'mid'), ('budget', 'mid', 'upper'))
+                        continue
                     src_country, src_slug = ent['from'].split('/')
                     g = json.loads((ROOT / 'content' / src_country / 'en' / f'{src_slug}.json').read_text())
                     b = next((b for b in g['hotelBases'] if b['name'] == ent['district']), None)
