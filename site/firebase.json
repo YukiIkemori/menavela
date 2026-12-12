@@ -91,6 +91,15 @@
             "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
           }
         ]
+      },
+      {
+        "source": "**",
+        "headers": [
+          {
+            "key": "X-Robots-Tag",
+            "value": "noindex"
+          }
+        ]
       }
     ],
     "redirects": [
