@@ -66,7 +66,9 @@ jobs:
           public = [k for k, v in json.load(open('country-policy.json'))['countries'].items() if v == 'public']
           sitewide = any(h['key'].lower() == 'x-robots-tag' and r.get('source') == '**' for r in c['headers'] for h in r['headers'])
           # Before launch the whole site stays noindex; a public country needs the per-path header instead.
-          assert not (public and sitewide), 'site-wide noindex header with public countries'
+          # Closed 2026-12-12 (Yuki): the content moved to AsiaVela; the whole site stays noindex (site/CLOSED).
+          closed = os.path.exists('CLOSED')
+          assert closed == sitewide or not public, 'a closed site needs the site-wide noindex header (and an open one must not have it)'
           assert public or sitewide, 'no public country yet, but the site-wide noindex header is missing'
           print(open('dist/build-report.json').read())
           PY
@@ -184,7 +186,7 @@ jobs:
               head, body = fetch(path)
               status = re.findall(r'HTTP/\S+ (\d+)', head)
               if not status or status[-1] != '200': out.append(f'{path} status {status}')
-              if public and 'noindex' in head.lower(): out.append(f'{path} noindex header')
+              if public and not os.path.exists('CLOSED') and 'noindex' in head.lower(): out.append(f'{path} noindex header')
               if f'<link rel="canonical" href="{origin}{path}">' not in body: out.append(f'{path} canonical')
               if 'letmeallez.js' in body: out.append(f'{path} Stay22 page script')
               if path in report['indexable'] and 'content="index,follow' not in body: out.append(f'{path} robots meta')
