@@ -1,5 +1,9 @@
 # MenaVela — working rules
 
+> **Closed.** The site closed on 2026-12-12 (content moved to AsiaVela) and its pages were removed on 2026-12-20 (Yuki):
+> only `site/closed/` is deployed (a "closed" page at `/`, 404 for every other URL, noindex, no sitemaps, no redirects).
+> The generator, tools and content below are kept for reference only and are no longer built or deployed.
+
 MenaVela (planned https://menavela.com) is a static travel site for the Middle East and North Africa in
 15 languages, monetised through Stay22 affiliate links only (Yuki, 2026-12-01: Viator, GetYourGuide, Klook and 12Go were
 removed from every page, tool and policy; do not add another partner unless Yuki asks).
