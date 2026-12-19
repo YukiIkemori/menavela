@@ -1,1 +1,3 @@
-Closed on 2026-12-12 (Yuki): every guide moved to AsiaVela (asiavela.com). The site stays online with a site-wide noindex header; no redirects.
+Closed on 2026-12-12 (Yuki): every guide moved to AsiaVela (asiavela.com); site-wide noindex, no redirects.
+Pages removed on 2026-12-20 (Yuki): only site/closed/ is deployed (one "closed" page at /, every other URL 404,
+no sitemaps or llms.txt). The generator, tools and content stay in the repository but are no longer built or deployed.

@@ -1,7 +1,7 @@
 {
   "hosting": {
     "site": "menavela-5d675",
-    "public": "dist",
+    "public": "closed",
     "ignore": [
       "firebase.json",
       "**/.*",
@@ -24,42 +24,6 @@
           {
             "key": "Cache-Control",
             "value": "public,max-age=300"
-          }
-        ]
-      },
-      {
-        "source": "assets/**/*.@(css|js|woff2)",
-        "headers": [
-          {
-            "key": "Cache-Control",
-            "value": "public,max-age=31536000,immutable"
-          }
-        ]
-      },
-      {
-        "source": "assets/**/*.svg",
-        "headers": [
-          {
-            "key": "Cache-Control",
-            "value": "public,max-age=3600"
-          }
-        ]
-      },
-      {
-        "source": "**/*.webp",
-        "headers": [
-          {
-            "key": "Cache-Control",
-            "value": "public,max-age=2592000"
-          }
-        ]
-      },
-      {
-        "source": "build-report.json",
-        "headers": [
-          {
-            "key": "X-Robots-Tag",
-            "value": "noindex"
           }
         ]
       },
@@ -100,18 +64,6 @@
             "value": "noindex"
           }
         ]
-      }
-    ],
-    "redirects": [
-      {
-        "regex": "^/index\\.html$",
-        "destination": "/",
-        "type": 301
-      },
-      {
-        "regex": "^/(.+/)index\\.html$",
-        "destination": "/:1",
-        "type": 301
       }
     ]
   }
